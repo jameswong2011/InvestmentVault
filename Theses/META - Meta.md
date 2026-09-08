@@ -7,7 +7,7 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: META
 source: Consolidated from Claude, ChatGPT, Grok, Gemini conversation exports; supplemented with April 2026 web research
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # META — Meta Platforms
@@ -190,10 +190,10 @@ The value chain dynamics are important: Meta owns the software/AI layer, Essilor
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$590 | Down ~26% from ATH $796 (Aug 2025); −12% since the July $669 print |
-| Market Cap | ~$1.50T | 9th most valuable company globally |
+| Stock Price | ~$579 | Down ~26% from ATH $796 (Aug 2025); −12% since the July $669 print |
+| Market Cap | ~$1.47T | 9th most valuable company globally |
 | Forward P/E | ~18x | Cheapest Magnificent 7 name; $589.85 / FY2026E EPS $32.00 |
-| P/E (TTM) | ~21.9x | EPS (TTM) $26.91 |
+| P/E (TTM) | ~21.5x | EPS (TTM) $26.91 |
 | EV/Revenue (FY2025) | ~8.0x | EV ~$1.60T on $201B FY2025; TTM 7.0x on $228B |
 | FY2025 Revenue | $201.0B | +22.2% YoY; first year above $200B |
 | Q4 2025 Revenue | $59.9B | +24% YoY; EPS $8.88 (beat by 8.4%) |
@@ -293,6 +293,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~$590→~$579. Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20260902-220649)]]
 ### 2026-01-06
 - Initial thesis created. Distilled from 3 source segments across 1 Claude conversation. Filtered for non-consensus views and differentiated analysis.
 

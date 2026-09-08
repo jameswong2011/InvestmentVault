@@ -7,6 +7,7 @@ conviction: medium
 sector: Athletic Footwear & Apparel
 ticker: ONON
 source: '[[Research/2026-07-14 - ONON - On Holding Business Breakdown - deep-dive.md]] + On Q4/FY2025 (2026-03-03) and Q1 2026 (2026-05-12) results'
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # ONON - On Holding
@@ -87,11 +88,11 @@ On sits in the design/brand layer of a ~$19-20B global running-shoe market growi
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$12.5B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
-| EV/Revenue | ~3.0x TTM (~2.6x FY26E) | Net cash ~CHF 1.0B (~$1.2B), debt-free → EV ~$11.3B; FY26E rev ≥CHF 3.44B |
-| Revenue Growth | +30% FY2025 reported / +35.6% cc; +26.4% cc Q1 2026; guide ≥23% cc FY2026 | Reported held back by strong CHF / weak USD |
-| Gross Margin | 64.2% Q1 2026 (62.8% FY2025); guide ≥64.5% FY2026 | After absorbing a 20% Vietnam→US tariff ($70M in Q1) |
-| FCF Yield | ~2.9% (FCF ~$358M TTM / ~$12.5B mcap) | Adj EBITDA margin 21.0% Q1 (18.8% FY2025); fwd P/E ~21-25x; EV/EBITDA ~16x |
+| Market Cap | ~$9.2B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
+| EV/Revenue | ~2.4x | Net cash ~CHF 1.0B (~$1.2B), debt-free → EV ~$11.3B; FY26E rev ≥CHF 3.44B |
+| Revenue Growth | +24.2% | Reported held back by strong CHF / weak USD |
+| Gross Margin | 64.8% | After absorbing a 20% Vietnam→US tariff ($70M in Q1) |
+| FCF Yield | ~5.6% | Adj EBITDA margin 21.0% Q1 (18.8% FY2025); fwd P/E ~21-25x; EV/EBITDA ~16x |
 
 ## Management and culture
 
@@ -154,6 +155,8 @@ On sustains 23-28% constant-currency growth through 2028 on four independent run
 - _No sector note exists yet for Athletic Footwear & Apparel; no cross-thesis peers in the vault (On is the first consumer-brand name of its kind here)._
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 2 material. Largest Δ: Market Cap ~$12.5B→~$9.2B. Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20260902-221542)]]
 ### 2026-07-15
 - Initial thesis created. Conviction: medium — the medium survives the bear case because the ~32% de-rate to ~3x EV/revenue / ~16x EBITDA has removed peak-multiple risk on a still-24-30%-growing, 64%-gross-margin, debt-free, founder-bought name, while the undisclosed cohort/LTV data ([G-12]) and adverse footwear base rate ([G-10]) keep "high" unearned.
 - [[Research/2026-07-14 - ONON - On Holding Business Breakdown - deep-dive]]: Source contradicts §Industry Context — On's 2022-24 bullwhip survival was a supply-constrained non-test (H1 2022 Vietnam/China lockdowns mechanically capped over-ordering), not proven premium discipline; the one apparent stress test does not count — conviction unchanged (medium): no trigger fired, but the bear ledger got heavier. Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-sync 2026-07-15-173001)]]

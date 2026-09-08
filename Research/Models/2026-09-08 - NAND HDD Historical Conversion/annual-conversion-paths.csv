@@ -1,0 +1,25 @@
+medium,year,annual_fraction_of_remaining_old_throughput,converted_fraction_start,converted_fraction_exit,converted_fraction_average,intra_year_convention
+nand,2027,0.2,0.0,0.19999999999999996,0.09999999999999998,linear conversion within year; arithmetic endpoint average
+nand,2028,0.2,0.19999999999999996,0.3599999999999999,0.2799999999999999,linear conversion within year; arithmetic endpoint average
+nand,2029,0.2,0.3599999999999999,0.4879999999999999,0.4239999999999999,linear conversion within year; arithmetic endpoint average
+nand,2030,0.2,0.4879999999999999,0.5903999999999999,0.5391999999999999,linear conversion within year; arithmetic endpoint average
+nand,2027,0.25,0.0,0.25,0.125,linear conversion within year; arithmetic endpoint average
+nand,2028,0.25,0.25,0.4375,0.34375,linear conversion within year; arithmetic endpoint average
+nand,2029,0.25,0.4375,0.578125,0.5078125,linear conversion within year; arithmetic endpoint average
+nand,2030,0.25,0.578125,0.68359375,0.630859375,linear conversion within year; arithmetic endpoint average
+nand,2027,0.3,0.0,0.30000000000000004,0.15000000000000002,linear conversion within year; arithmetic endpoint average
+nand,2028,0.3,0.30000000000000004,0.51,0.405,linear conversion within year; arithmetic endpoint average
+nand,2029,0.3,0.51,0.657,0.5835,linear conversion within year; arithmetic endpoint average
+nand,2030,0.3,0.657,0.7599,0.70845,linear conversion within year; arithmetic endpoint average
+hdd,2027,0.15,0.0,0.15000000000000002,0.07500000000000001,linear conversion within year; arithmetic endpoint average
+hdd,2028,0.15,0.15000000000000002,0.2775000000000001,0.21375000000000005,linear conversion within year; arithmetic endpoint average
+hdd,2029,0.15,0.2775000000000001,0.3858750000000001,0.3316875000000001,linear conversion within year; arithmetic endpoint average
+hdd,2030,0.15,0.3858750000000001,0.4779937500000001,0.4319343750000001,linear conversion within year; arithmetic endpoint average
+hdd,2027,0.2,0.0,0.19999999999999996,0.09999999999999998,linear conversion within year; arithmetic endpoint average
+hdd,2028,0.2,0.19999999999999996,0.3599999999999999,0.2799999999999999,linear conversion within year; arithmetic endpoint average
+hdd,2029,0.2,0.3599999999999999,0.4879999999999999,0.4239999999999999,linear conversion within year; arithmetic endpoint average
+hdd,2030,0.2,0.4879999999999999,0.5903999999999999,0.5391999999999999,linear conversion within year; arithmetic endpoint average
+hdd,2027,0.25,0.0,0.25,0.125,linear conversion within year; arithmetic endpoint average
+hdd,2028,0.25,0.25,0.4375,0.34375,linear conversion within year; arithmetic endpoint average
+hdd,2029,0.25,0.4375,0.578125,0.5078125,linear conversion within year; arithmetic endpoint average
+hdd,2030,0.25,0.578125,0.68359375,0.630859375,linear conversion within year; arithmetic endpoint average

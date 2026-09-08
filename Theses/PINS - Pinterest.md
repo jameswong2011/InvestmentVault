@@ -7,7 +7,7 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: PINS
 source: Web research April 2026 (Q4 2025 earnings, sell-side consensus, competitive analysis, M&A speculation) + vault context [[Sectors/Social Platforms & Digital Advertising]] + [[Macro & Technology/Agentic Internet]]
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-04-30 → Addressed 2026-04-30 [[pinned]]
 > **Prompt:** *What is the risk to PINS from purchase intent moving from feeds/video based discovery into LLM-driven agentic commerce.*
@@ -163,9 +163,9 @@ Pinterest Lens search volume is the single most informative leading indicator: a
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| **Market Cap** | ~$13.6B | At ~$24.06 × 565.5M shares (8-K 6/30); FMP quote $15.3B still on pre-buyback share count |
+| **Market Cap** | ~$13.5B | At ~$24.06 × 565.5M shares (8-K 6/30); FMP quote $15.3B still on pre-buyback share count |
 | **Enterprise Value** | ~$13.3B | Cash+STI $1.27B less $981M Elliott convert; net cash ~$0.3B vs ~$2.5B at YE25 |
-| **EV/Revenue (TTM)** | ~2.9× | TTM revenue $4.56B; vs. Meta ~7×, Google ~5.5× |
+| **EV/Revenue (TTM)** | ~3.4x | TTM revenue $4.56B; vs. Meta ~7×, Google ~5.5× |
 | **Forward P/E (2026E)** | ~11.9× | EPS $2.02E; vs. 3-year average ~25×: material valuation gap |
 | **Revenue Growth (2025)** | +15.8% | Decelerated from +21% FY24; tariff-driven Q4 hurt blended rate |
 | **Revenue Growth (2026E)** | +13–15% (Q3 guide) | FY26E cons. ~+16% ($4.91B); Q1/Q2 both +18%, Q3 guide decelerates |
@@ -173,7 +173,7 @@ Pinterest Lens search volume is the single most informative leading indicator: a
 | **Operating Margin (FY25)** | 7.6% | Compressed by restructuring; 18–22% structural achievable |
 | **Adj EBITDA Margin (Q4 25)** | 41% | Best-in-tier-2 cohort (Snap ~25%, Reddit ~30%); Q2 26% |
 | **FCF** | $1.3B FY25 (+33%) | 99% conversion of adj EBITDA; TTM $1.28B (Q2 company FCF $270M) |
-| **FCF Yield** | ~9.4% | $1.28B TTM / $13.6B; FMP 10.4% overstates (H1 labeled as Q2) |
+| **FCF Yield** | ~11.8% | $1.28B TTM / $13.6B; FMP 10.4% overstates (H1 labeled as Q2) |
 | **Capex / Revenue** | 0.77% | FY25; TTM ~1.5% after GPU/tvScientific. Vs. Meta ~55% in 2026 |
 | **Buyback Authorization** | $3.5B | ~26% of market cap; $2.0B executed YTD at $18.17 avg |
 | **Short Interest** | 9.8% of float (Jul 31) | Covered from 15.4% pre-Q1; squeeze already happened |
@@ -291,6 +291,8 @@ The bear case rests on three structural vulnerabilities compounding into a tier-
 - [[Research/2026-05-26 - FTC Cox Media Active-Listening Ad Fraud Settlement - news]]: FTC ad-surveillance deception settlement; confirms data-broker email-list arbitrage as the low-value tier vs scaled first-party-data ad platforms
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: **EV/Revenue (TTM)** ~2.9×→~3.4x. Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20260902-220823)]]
 ### 2026-04-30
 - Initial thesis created. Conviction: medium — cheap valuation (11.8× fwd vs. 25× 3-year avg) + commerce-intent funnel-position differentiation + 5× US/international ARPU monetization runway + asset-light agentic-resilience + M&A optionality (Kalshi 54%) balanced against agentic commerce structural risk + Q4 2025 tariff-driven advertiser-concentration shock + 15.4% short interest piled into May 4–7 Q1 2026 binary catalyst. Promoted from watchlist priority #2 in [[Sectors/Social Platforms & Digital Advertising]] expanded note (also dated 2026-04-30).
 - Addressed user callouts: agentic commerce migration risk decomposed into 3-phase Agentic Internet framing with four structural defenses (image-graph moat, modality divergence, decision-cycle depth, Gen Z momentum) and ~70/30 outcome distribution; new §Industry Context → Agentic commerce migration risk decomposed subsection added — conviction unchanged, the asymmetric outcome formalization corroborates the existing medium-conviction asymmetric-payoff framing.

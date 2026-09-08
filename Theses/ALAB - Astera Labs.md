@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: ALAB
 source: vault synthesis — [[Research/2026-08-06 - ALAB Astera Labs Switch Company Scorpio X - deep-dive]] + Astera Labs Q2 FY2026 results (reported 2026-08-04) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # ALAB — Astera Labs
@@ -156,12 +156,12 @@ Astera's stated strategy against Broadcom is to ship smaller, fewer-port switche
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$56B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
-| EV/Revenue | ~29x FY2026E ($1.9B) / ~20.8x fwd P/S (NTM ~$2.7B) | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
-| Revenue Growth | Q2 FY26 +104% YoY / +27% seq; FY26E ~+125% ($830M→~$1.9B) | Q3 guide $540–560M (+40% seq mid) |
-| Gross Margin | ~72–76% non-GAAP | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
-| FCF Yield | ~0.4% | LTM FCF ~$246M / ~$56B market cap: growth-stage, not a cash-return story |
-| Forward P/E | ~150x | Non-GAAP FY26E EPS ~$3.08; ~185M diluted shares; sector median ~32x |
+| Market Cap | ~$48B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
+| EV/Revenue | ~56.1x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
+| Revenue Growth | +115.1% YoY | Q3 guide $540–560M (+40% seq mid) |
+| Gross Margin | ~75% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
+| FCF Yield | ~0.6% | LTM FCF ~$246M / ~$56B market cap: growth-stage, not a cash-return story |
+| Forward P/E | ~70x | Non-GAAP FY26E EPS ~$3.08; ~185M diluted shares; sector median ~32x |
 | Q2 FY26 non-GAAP EPS | $0.80 | Beat $0.69; 8th consecutive beat |
 | Customer concentration | One customer >70% of 2025 revenue | Amazon $6.5B warrant (Feb 2026); several >10% customers in 2026 |
 
@@ -249,6 +249,8 @@ The world where this loses money is a great business bought at a price that alre
 - [[Macro & Technology/CXL Memory Disaggregation Framework]]: SAN-for-DRAM analog, QLogic/Emulex framing, Leo CXL positioning
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 6 metrics updated, 4 material. Largest Δ: Revenue Growth Q2 FY26 +104% YoY / +27% seq; FY26E ~+125% ($830M→~$1.9B)→+115.1% YoY. Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20260902-221121)]]
 ### 2026-08-16
 - Initial thesis created. Conviction: low — the switch-company reclassification is real (Scorpio largest family Q3, a quarter early; content/XPU $50–100 → multiple $1,000s; PCIe 6 >50% of revenue), but it survives to only low conviction because the bear case is un-cushioned: ~150x forward P/E with >70% of revenue from one customer (Amazon warrant deepens the dependence) and a moat whose closest historical analog (QLogic/Emulex) commoditized within ~5 years while Broadcom crowds the same layer with more scale. High-quality watch item pending a valuation reset + qual-conversion/customer-diversification proof, not a buy at this price. Status: draft (promote via /status ALAB status draft→active).
 - Addressed user callouts: ALAB — taxonomy + non-NVLink scale-up competitive set added to §Industry Context (TH Ultra/SUE breaks "Tomahawk = scale-out"; four-protocol war; AWS dual-warrant ALAB+MRVL tell; ALAB multi-protocol roadmap); Insight #1, Risk #3, competitor table, Mental Models (Semis L3) refined — conviction unchanged (low): competition is denser than the note carried, consistent with the priced-franchise bear.

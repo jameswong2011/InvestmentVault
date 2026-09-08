@@ -3,7 +3,7 @@ name: stress-test
 description: Adversarial thesis testing — act as a short seller to find the weakest points in a thesis. Use when user says "stress test", "devil's advocate", "challenge this thesis", or "break [TICKER]".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Bash(date * defuddle *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * defuddle * jq * ls * cat *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, no qualifiers, no softening. Dense, specific, evidence-backed.
@@ -90,6 +90,17 @@ Cluster-peer stress signals (graph primer):
 **Confirmation-bias mitigation** (contract §Confirmation-bias mitigations): if cluster peers are all showing parallel stress, explicitly surface the idiosyncratic failure modes FIRST in Phase 3 output, cluster-wide SECOND. This counters the primer's natural bias toward cluster framing.
 
 **Missing-graph fallback**: per `.claude/skills/_shared/graph-primer.md` §Missing-graph fallback. Phase 3 proceeds target-only.
+
+## Phase 2.45: Sell-side pushback from the tape (Quartr — 2026-09-09)
+
+The prosecutor's best ammunition is usually already on the record: the questions analysts actually pressed management on, and the answers that deflected. Before inventing pushback, harvest the real thing — per `_shared/quartr.md` (§1 tool loading, §3 companyId resolution via the shared ID cache):
+
+1. `list_events {companyId, expand: ["transcript"]}` → the last 2 transcript-bearing **earnings** events + up to 1 recent transcript-bearing **non-earnings** event (fireside/CMD/investor update — often blunter than earnings calls).
+2. Cache-first (`.data/transcripts/TICKER_QN-YYYY[.quartr].json`), then `read_transcript {eventId, section: "qna"}` for the rest — **cap 3 transcript reads per run**; large results persist to a file, jq-extract `(speakerName, speakerRole, text, url)` from disk.
+3. Extract every exchange where an analyst (exact `speakerRole`) challenged a load-bearing claim: guidance credibility, margin trajectory, competition, customer concentration, capex/financing, or any Conviction-Trigger variable. Note management's answer quality — a number, a mechanism, or a deflection (deflection is itself evidence).
+4. Feed these into Phase 2.6's independent hypothesis and Phase 3's attack vectors as **named, deep-linked exhibits** (`[Analyst, Firm](paragraph-url)` timestamped links in the research note's Evidence). Sell-side skepticism that management failed to neutralise on the record is stronger short-case material than any synthesised objection — and its absence is also a finding (a Q&A with zero hard questions on a claim the vault doubts means the Street has not yet probed it: genuinely non-consensus territory, flag it).
+
+Quartr unavailable or no coverage → emit `⚠️ Quartr unavailable — Phase 2.45 skipped, short case lacks tape-sourced pushback` and proceed; this phase complements Phase 2.5 (short interest, downgrades, litigation are not on Quartr) and never substitutes for it in the high-conviction mandate.
 
 ## Phase 2.5: External Evidence (parallel batch — MANDATORY-unless-waived for high conviction)
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: Advanced Semi Metrology
 ticker: CAMT
 source: Camtek Q1 2026 results (May 12 2026 earnings + PR) + FY2025 record results (Feb 2026) + Q1 2026 order announcements (OSAT >$90M, >$260M HBM VPA, late-June >$105M) + vault synthesis ([[Sectors/Advanced Semi Metrology]], [[Theses/ONTO - Onto Innovation]], [[Theses/KLA - KLA Corporation]]); web research 2026-07-11
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # Camtek
@@ -88,15 +88,15 @@ Camtek sits in **advanced-packaging process control**, the inspection + 3D-metro
 
 | Metric | Value | Notes |
 |:---|:---|:---|
-| Market Cap | ~$6.7B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
+| Market Cap | ~$6.0B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
 | Enterprise Value | ~$6.26B | Net cash ~$362M (~$670M cash − ~$488M convertibles) |
-| EV/Revenue | ~12.5x TTM | On ~$499M TTM revenue |
-| Forward P/E | ~41x | NTM; on rising 2027 estimates (consensus $663M, MS $716M) |
-| Trailing P/E | ~42x non-GAAP / ~145x GAAP | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
-| EV/EBITDA | ~45x | ~$130-140M EBITDA TTM |
-| Revenue Growth | FY24 +36% → FY25 +16% → FY26E ~+13-15% | $429M (FY24) → $496.1M (FY25) → ~$560-570M (FY26E implied by H2 >25% vs H1) |
-| Gross Margin | ~50.2% non-GAAP / 50.5% GAAP (FY25) | Q1'26 51%; structurally below KLA (~62%) and ONTO/Nova |
-| Operating Margin | ~24.6% (FY25 avg) → 25.5% (Q1'26) | Non-GAAP; the Q1 dip is the cyclical-beta tell |
+| EV/Revenue | ~12.6x | On ~$499M TTM revenue |
+| Forward P/E | ~35x | NTM; on rising 2027 estimates (consensus $663M, MS $716M) |
+| Trailing P/E | ~160x | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
+| EV/EBITDA | ~210x | ~$130-140M EBITDA TTM |
+| Revenue Growth | +16% | $429M (FY24) → $496.1M (FY25) → ~$560-570M (FY26E implied by H2 >25% vs H1) |
+| Gross Margin | ~50.0% | Q1'26 51%; structurally below KLA (~62%) and ONTO/Nova |
+| Operating Margin | ~23.2% | Non-GAAP; the Q1 dip is the cyclical-beta tell |
 | FCF Yield | ~0.0% | FY25 FCF ~$112M on ~$6.6B cap; low yield = premium multiple |
 | China revenue | ~49% (FY25, rising) | Highest of the KLA/Nova/ONTO/Camtek field; the two-sided swing variable |
 | HBM order visibility | >$260M (2026-27) | Two HBM makers; VPA-style; Q1-Q2 2027 deliveries in discussion |
@@ -214,6 +214,8 @@ The world where CAMT loses money: you buy a "de-rated" ~37x specialist, the HBM 
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 8 metrics updated, 2 material. Largest Δ: EV/EBITDA ~45x→~210x. Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20260902-221159)]]
 ### 2026-07-11
 - Initial thesis created. Conviction: medium — the medium survives the bear case because Camtek's HBM4 3D-metrology *tool-of-record at all three HBM makers* + >$260M committed 2026-27 orders is a real qualification-gate-like franchise (not the "commodity specialist" the vault sector note implies), so the downside is a de-rate + cyclical air-pocket, not a broken franchise; but it stays capped at medium (not high) because China is 49% and rising (the group's largest, a two-sided controls-vs-substitution double-cut), KLA is invading the high end (MS models HBM growth 31%→23% on KLA competition) while Nova out-invests from scale, the recurring-revenue cushion is thin (OM already dipped 30%→25.5% in Q1'26), and the base rate punishes near-pure cyclical specialists at ~37x fwd. Key data: FY25 rev $496.1M (+16%), non-GAAP GM 51.6%, non-GAAP NI $159M (+15%), FY25 OM ~30%; Q1'26 $121.7M, GM 51%, OM 25.5%, EPS $0.70; Q2'26 guide $129-131M; H2'26 >25% vs H1 (FY26E ~$560-570M); 2027 consensus $663M / MS $716M. Orders: Q1 OSAT >$90M, >$260M HBM VPA (2 makers, 2026-27), late-June >$105M ($55M AI + $50M Hawk). China ~49% (rising). Valuation: ~$143.79 / mkt cap ~$6.6B / EV ~$6.26B / ~37x fwd / ~42x trailing non-GAAP / EV/Rev ~12.5x / EV/EBITDA ~45x; de-rated from ~$190 peak (the vault's late-May "over-valued near KLA" call is partly spent — the mirror image of ONTO). Net cash ~$362M ($670M cash − $488M converts). Consensus Buy/Strong Buy, median PT ~$160-190. Mirror-trade vs [[Theses/ONTO - Onto Innovation]]; benchmarked to [[Theses/KLA - KLA Corporation]]; sector [[Sectors/Advanced Semi Metrology]] (Active Theses entry deferred per /thesis draft contract). Cross-thesis adjacencies: KLA, ONTO (competitors), BESI/AMAT (AP/SemiCap), SK Hynix/TSM/NVDA (customers/downstream). Manifest [[_Archive/Snapshots/_thesis-manifest (thesis-CAMT-2026-07-11-124159)]]. Next: run `/graph last` to register the new thesis + adjacencies; promote draft→active via `/status CAMT status draft→active` when ready.
 

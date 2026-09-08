@@ -6,7 +6,7 @@ status: monitoring
 conviction: high
 sector: Real Estate Data & SaaS
 ticker: CSGP
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # CSGP — CoStar Group
@@ -91,8 +91,8 @@ The February 2026 launch of Homes AI (powered by Azure OpenAI, integrated with M
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$28 | Down 62% from 52-week high $97; near 52-week low $34.75 |
-| Market Cap | ~$12B | |
+| Stock Price | ~$32 | Down 62% from 52-week high $97; near 52-week low $34.75 |
+| Market Cap | ~$13B |  |
 | Trailing P/S | ~4.7x | vs 5-year avg ~14x |
 | Forward EV/EBITDA | ~20x | On 2026E adj. EBITDA $770M midpoint |
 | PEG Ratio | ~0.69 | |
@@ -185,6 +185,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$28→~$32. Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20260902-220358)]]
 ### 2026-04-14
 - [Major thesis overhaul]: Restructured to Thesis Template; consolidated 6 source segments across Claude/Grok/ChatGPT/Gemini; all metrics updated to April 2026 — conviction unchanged (medium).
 - [Key data updates]: Stock $41 to ~$37 (new 52-wk low $34.75); Third Point exited Apr 10; $700M buyback announced; Homes AI launched Feb 17; traffic moderated 8% YoY; Crexi case remanded to trial — conviction unchanged, risk/reward improved but new concerns on traffic/cash.

@@ -2,12 +2,12 @@
 publish: true
 date: 2026-05-16
 tags: [thesis, semiconductors, semiconductor-test-equipment, ATE, HBM, AI-compute, 6857, ADVT]
-status: monitoring
+status: active
 conviction: medium
 sector: Semiconductor Test Equipment
 ticker: 6857.T
 source: Q4 FY2025 results (8 May 2026), sell-side reports, vault sector note [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # Advantest (6857.T)
@@ -135,7 +135,7 @@ Hyperscalers who actively multi-source ASIC test (Google maintaining both V93000
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥26.7T (~$172B USD) | At ¥36,870/share, 724M shares outstanding |
+| Market Cap | ¥23.6T | At ¥36,870/share, 724M shares outstanding |
 | Enterprise Value | ¥26.4T (~$170B USD) | Net cash position ~¥305B |
 | EV/Revenue (FY2026e) | 16.3x | Consensus FY2026e revenue ¥1.62T (FMP, 18 analysts); TTM EV/Sales 21.4x |
 | EV/EBITDA (FY2026e) | 34x | FY2026e on ¥1.62T × FY25 48% EBITDA margin; TTM 43x |
@@ -251,8 +251,15 @@ HBM4 test-time is compressed back to 10-12 hours through SK Hynix parallel-test 
 - [[Research/2026-05-31 - CPO Scale-Up Inflection and Supply Chain - deep-dive]]: SemiAnalysis CPO deep-dive: Advantest named among E/O photonic-test positioners (emerging un-standardized TAM); adjacent optionality to the core HBM/SoC ATE thesis
 - [[Research/2026-08-12 - 6857 000660 BESI - HBM 3D Assembly Test Yield - news]]: HBM3D/hybrid bonding test & DFT ownership blur
 - [[Research/2026-07-27 - FORM Advantest CPO HVM Testing Bottleneck - deep-dive]]: CPO HVM test stages; Advantest positioning
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 5 test-time adjacency; no HBM4 test-time print
+
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260902-215550)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260902-215034)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260902-213947)]]
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥26.7T (~$172B USD)→¥23.6T. Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260902-213309)]]
 ### 2026-05-16
 - Initial thesis created. Conviction: medium — HBM test-time step-function + V93000 monopoly + 3K→10K capacity trajectory offset by 40-57x forward P/E multiple risk. Filename uses TSE code 6857 per vault convention for Japanese-listed equities (consistent with 285A-Kioxia, 6981-Murata, 2802-Ajinomoto); user-supplied alias ADVT retained in tags for search continuity. Kill trigger: any Teradyne HBM5 hybrid-bonding qualification win at Samsung or SK Hynix by Q4 2027.
 
@@ -289,3 +296,9 @@ HBM4 test-time is compressed back to 10-12 hours through SK Hynix parallel-test 
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Inert (Gate 2 fail; org conversion Weak); 45.5x already prices the pipeline. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-08-27
+- Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium). Sector note annotation corrected in [[Sectors/Semiconductor Test Equipment]].
+
+### 2026-08-29
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer-5 adjacency (100-second / 4-stage CPO test stack); does not print HBM4 production test-time >14h or Teradyne HBM5 qual — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).

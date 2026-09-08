@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Foundries
 ticker: TSM
 source: https://pr.tsmc.com/english/news/3264
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # TSM — Taiwan Semiconductor Manufacturing Company
@@ -396,9 +396,15 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 - [[Research/2026-08-19 - TSM AVGO - TSPA Taiwan AI Five Tigers - news]]: foundry as system platform; industrial-density moat; bottleneck migrating off CoWoS
 - [[Research/2026-08-20 - TSM - TSPA US vs Taiwan Tech Podcasts - news]]: Narrative vs B2B Trust Economy; no foundry print
 - [[Research/2026-08-20 - 000660 NVDA MRVL - PhotonCap SKHY CPO Track - deep-dive]]: TSMC HIGH/LOW/CLOSE no-touch; CPO review is memory-layer colour
-
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: Foundry +29% Q2 / Samsung ~7%; CoWoS into 2027 constrained
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Adv. packaging + leading-edge wafer still short into 2027 on shipment clock
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: N12 logic base die into SKH HBM4; foundry annuity unchanged
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20260902-215621)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20260902-214011)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20260902-213343)]]
 ### 2026-04-19
 - Initial thesis created. Conviction: medium — monopoly on leading-edge logic with expanding pricing power (N2 +20% premium, 58.8% gross margin), counterweighted by Taiwan tail risk, 40% customer concentration (AAPL+NVDA), and Arizona margin dilution. Non-consensus angles: CoWoS as separable $10B+ annuity, silicon shield quantified via $165B US co-investment, A16 exclusivity to NVDA Feynman.
 - Formatting: consolidated the three Revenue Segmentation sub-tables (by node / platform / geography) into a single unified table with a `Dimension` column. No data changes — structural readability only.
@@ -516,3 +522,14 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 
 ### 2026-08-25
 - [[Macro & Technology/AI Supply-Demand Considerations to 2030]]: cross-cutting supply/demand synthesis places packaging outside the binding-constraint set (CoWoS gap 20→10%; bottleneck relocated to HBM bits + energised power) — already in Bear #6 / Risk #9 / the 2026-08-21 CoWoS-alternative trigger-touch; advanced-node rents intact, marginal-negative only to the packaging-scarcity leg — conviction unchanged (high).
+
+### 2026-08-27
+- Cross-thesis signal via [[Research/2026-08-27 - MU 000660 - Hot Chips 2026 Tuning into Memory Vibes - deep-dive]]: MU/SKH must partner TSMC for logic-node HBM base die while Samsung uses in-house 4nm — supports TSM as the landlord for everyone who is not Samsung; not a CoWoS/GM/Arizona print — conviction unchanged (high).
+- Cross-thesis signal via [[Research/2026-08-23 - MU 000660 - PhotonCap Samsung SK Hynix Went Optical - deep-dive]]: Samsung Foundry PDK + 2027 thermocompression optical engines / 2029 turnkey CPO is COUPE competitor colour for Insight #4 — HIGH-reaffirm / LOW / CLOSE no-touch — conviction unchanged (high).
+
+### 2026-09-01
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: Global foundry market +29% Q2 on AI silicon; Samsung ~7%; CoWoS talks into 2027 already demand-constrained — share/scarcity corroboration, no GM/capex/Arizona print — conviction unchanged (high).
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Manufacturing layer (leading-edge wafer + advanced packaging) still short into 2027 on shipment clock — packaging slot gates finished accelerators — conviction unchanged (high).
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: Touched as N12 logic-base-die supplier into SKH HBM4 — packaging/foundry annuity unchanged — conviction unchanged (high).

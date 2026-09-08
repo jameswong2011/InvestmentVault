@@ -7,6 +7,7 @@ conviction: low
 sector: Social Platforms & Digital Advertising
 ticker: GRND
 source: _Inbox WSB DD "The best setup in the market right now is a gay dating app" (2026-08-03) + multi-source web research (earnings, NINGI Research short report, FTC settlement, take-private filings)
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # GRND — Grindr
@@ -183,12 +184,12 @@ Three reads: (1) the bull's "double penetration toward Tinder's ~19%" is arithme
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$3.1B | ~$17.34 (Jul 31 2026) × ~185M sh; 52-wk high $18.69; ATH $36.50 (Nov 2022) |
-| EV/Revenue | ~6x fwd | EV ~$3.4B (incl. ~$250M net debt) / $535M FY26E revenue; ~7.7x on FY25 $440M |
-| EV/EBITDA | ~15x FY26E | On $227M adj. EBITDA guide; screens ~in line with Match (~11x) despite ~2x growth |
-| Revenue Growth | +28% FY25 / +38% Q1'26 | FY26 guide ≥$535M implies ~+22% |
-| Gross Margin | ~74% (est.) | App-store take + hosting + payments; 44% adj. EBITDA margin, 30% FCF margin |
-| FCF Yield | ~4–5% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
+| Market Cap | ~$2.8B | ~$17.34 (Jul 31 2026) × ~185M sh; 52-wk high $18.69; ATH $36.50 (Nov 2022) |
+| EV/Revenue | ~7x | EV ~$3.4B (incl. ~$250M net debt) / $535M FY26E revenue; ~7.7x on FY25 $440M |
+| EV/EBITDA | ~23x | On $227M adj. EBITDA guide; screens ~in line with Match (~11x) despite ~2x growth |
+| Revenue Growth | +28% | FY26 guide ≥$535M implies ~+22% |
+| Gross Margin | ~75% | App-store take + hosting + payments; 44% adj. EBITDA margin, 30% FCF margin |
+| FCF Yield | ~5% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
 | Paying Users | ~1.3M avg (FY25) | ~8–9% of 15.0M MAU; APU +19% Q1'26: **the metric NINGI alleges is under SEC review** |
 | ARPPU | $25.63 (Q1'26, +12%) | Price-led growth component |
 | Net Debt / Leverage | ~$250M / ~1.1x | $400M term loan, revolver undrawn, maturity Jan 2031 |
@@ -277,6 +278,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 6 metrics updated, 2 material. Largest Δ: EV/EBITDA ~15x FY26E→~23x. Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20260902-221333)]]
 ### 2026-08-04
 - Initial thesis created. Conviction: low — Grindr is genuinely profitable ($103M NI, $133M FCF, 44% EBITDA margin) and cheap-ish (~15x EV/EBITDA for 20%+ growth), but conviction cannot exceed low while (a) the paying-user metric is under an alleged undisclosed SEC probe (NINGI, Sept 2025), (b) the $18 take-private floor was withdrawn (Mar 2026), (c) Match-funded Sniffies attacks a near-zero-switching-cost moat, and (d) the stock has run ~75% YTD into an Aug 6 binary print. Value Layer Monopoly lens (applied adversarially) reads the "moat" as a melting liquidity asset being strip-mined, inverting the WSB/sell-side bull. Convex, downside-bounded sizing only. Source: _Inbox WSB DD + web research.
 - Addressed user callouts: [!question] on breaking the liquidity moat — added §Industry Context challenger playbook + scorecard (Archer clone failure = cold-start hypothesis confirmed; Sniffies modality/web-layer wedge; Match = buy-not-build) and VLM layer-renter trigger to Mental Models — conviction unchanged: moat holds vs. clones, contested vs. modality multi-homing.

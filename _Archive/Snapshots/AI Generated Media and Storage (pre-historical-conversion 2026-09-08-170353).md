@@ -1,0 +1,697 @@
+---
+snapshot_of: "[[Macro & Technology/AI Generated Media and Storage.md]]"
+snapshot_date: 2026-09-08
+snapshot_trigger: historical-conversion
+snapshot_batch: historical-conversion-2026-09-08-170353
+publish: false
+date: 2026-09-07
+tags: [macro, research, NAND, HDD, AI, semiconductors, storage]
+status: active
+sector: NAND Memory & Storage
+source: "User-provided starting analysis; expanded with company disclosures, industry research and an explicit analyst scenario model, as of 2026-09-06"
+---
+# AI-Generated Media and Storage: NAND and HDD to 2030
+
+## Summary
+
+The nearest numerically specified NAND phases support approximately 121–151 EB of additional annual output, equivalent to 10–13% of the 2026 output calibration, while Resonac's announced disk-media expansion supports 150–250 EB, equivalent to 7–12% of HDD output; these are full-run-rate contributions at assumed new-production densities, before offsets, rather than complete industry growth forecasts. [est.] The operating bridge is 80,000 additional wafers/month × twelve months × 126–157 good TB/wafer for NAND, and 50 million additional disks/year × 3–5 TB/disk for HDD, with density improvements on existing production counted separately in §5 and §7.
+
+AI-generated media can create a durable new storage market without requiring every output to be retained indefinitely or every retained byte to reside on NAND; the central adoption scenario produces 92 EB of annual media-related NAND purchases in 2030, of which 42 EB is incremental to the model's embedded allowance, while mass adoption raises the increment to approximately 319 EB. [est.] Video activity, byte-weighted retention and the share of persistent payloads kept on flash determine the size of that opportunity, rather than chatbot user counts alone.
+
+| Annual capacity or demand, 2030 unless stated [est.] | NAND | HDD | Interpretation |
+|---|---:|---:|---|
+| 2026 output calibration | 1.20 ZB | 2.05 ZB | Annual production, not installed storage |
+| Supply at 5–10% conversion of starting throughput | 1.62–1.80 ZB | 2.38–2.63 ZB | Constrained-migration stress |
+| Supply at 50% conversion of starting throughput | 1.94–2.28 ZB | 3.15–3.67 ZB | Illustrative migration sensitivity, not a probability-weighted forecast |
+| Moderated demand | 2.07 ZB | 3.42 ZB | Segmented demand growth of approximately 13.2% / 13.7% CAGR |
+| Strong-demand baseline | 2.52 ZB | 4.25 ZB | Assumed 19% / 20% demand CAGR |
+| Central media increment above the strong-demand allowance | +42 EB | +146 EB | Incremental annual purchases, not the accumulated retained corpus |
+
+Supply depends on net wafers multiplied by good bits per wafer for NAND, and drive units multiplied by shipment-weighted TB per drive for HDD; replacement cleanrooms, higher-density recording and more components per drive allow bit output to grow within an existing manufacturing footprint, while longer process cycles, yields and customer qualification constrain how quickly those gains become sellable capacity. The supply scenarios assume +20% net NAND wafers and +8.2% nearline HDD units through 2030, but supplier disclosures do not establish either aggregate throughput endpoint or the industry-wide migration share. [est.]
+
+Moderated demand can clear within the 50% conversion supply bands, whereas the strong-demand path leaves shortages; persistent scarcity therefore requires evidence on realised production and purchases, while HDD's acquisition-cost advantage and storage-tiering economics prevent us from treating a growing AI-media corpus as an equivalent pool of all-flash demand.
+
+### Accounting and provenance
+
+All capacity units are decimal: 1 EB = 1 million TB = 1 billion GB; 1 ZB = 1,000 EB. NAND output means good memory-array bits, HDD output means marketed drive capacity, and the model uses an illustrative raw-NAND/host-capacity factor of 1.08 when comparing usable SSD capacity with HDD; manufacturer overprovisioning varies, so this adjustment is a sensitivity rather than a universal specification. [est.]
+
+| Quantity | Correct interpretation | Mistake that inflates demand |
+|---|---|---|
+| Generated data, EB/year | A flow of unique encoded outputs, before retention and substitution adjustments | Counting streamed traffic, tokens processed or repeated training epochs as newly stored files |
+| Retained logical data, EB | The accumulated corpus after deletion, including genuine versions and derivatives | Treating the entire accumulated corpus as a fresh purchase every year |
+| Physical storage requirement, EB | Logical bytes × protection overhead ÷ target occupancy, allocated across media | Adding triple replication, erasure coding, backups and a general 'copies' multiplier to the same protection requirement |
+| Annual hardware purchases, EB/year | New required capacity plus replacement of retired equipment, net of reusable capacity | Buying the same cache again whenever its contents turn over |
+| Fab utilisation | Actual wafer processing relative to currently operating manufacturing capacity | Treating retired tools as idle capacity available to restart immediately |
+| Drive occupancy | Stored bytes relative to installed usable capacity | Interpreting full fabs as evidence that every deployed drive is full |
+
+Company statements carry `[IR]`, industry estimates carry a named source tag, and our assumptions and calculations carry `[est.]`; all forward model tables are estimates, with rounded presentation and unrounded calculations in the accompanying data files. The media and aggregate-demand model is documented in [[Research/Models/2026-09-06 - NAND HDD 2030/model-results.json]], production-cohort sensitivities in [[Research/Models/2026-09-07 - NAND HDD Conversion Scenarios/model-results.json]], and the supplier ledger and demand/migration matrix in [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/model-results.json]].
+
+The aggregate supply scenarios describe full-year-average 2030 throughput; the separately identified project contributions in §5 and §7 are annualised mature run-rates, whose full-rate dates are not all disclosed, and must be adjusted for in-year ramp before inclusion in a dated shipment forecast. Public conversion schedules do not support a precise intervening annual ramp, and the model does not fit an endogenous price response, inventory-release path or supplier investment function; a calculated gap between desired purchases and supply is therefore a scenario imbalance, not a prediction that unfilled orders persist without changes in price, retention, efficiency or investment.
+
+## 1. Why would we retain so much AI-generated content?
+
+### Retention creates a durable corpus, but not a universal obligation
+
+Persistent personal libraries, unfinished creative projects, business records and reusable agent context create reasons to retain outputs that would previously never have existed; AI also makes it cheap to create variations that users may preserve without revisiting, so low viewing frequency does not imply immediate deletion, although it does weaken the case for keeping the full payload on expensive, continuously accessible flash.
+
+| Retention motive | Mechanism for additional stored bytes | Limitation on the NAND claim |
+|---|---|---|
+| Personal media libraries | Users preserve synthetic photographs, avatars, music and family videos alongside captured media | Rarely accessed originals can migrate to HDD; an SSD index or thumbnail does not imply an SSD copy of every original |
+| Creative workflows | Edits, source assets, revisions, alternate takes and collaboration create more than one useful object per finished output | Rejected generations and reproducible intermediate states can expire; derivatives must be measured rather than assigned a blanket multiplier |
+| Enterprise records | Approved designs, communications, customer interactions and agent actions may need an auditable history | Retention differs by organisation and data class; preserving an action log need not preserve every inference tensor or rejected media draft |
+| Persistent agents | User preferences, task history and retrieved evidence improve future actions | Summaries, structured state and pointers can replace full replay; valuable context is not proportional to raw byte volume |
+| Personalised entertainment | Many users receive different assets rather than consuming one shared master | Ephemeral streams may never become a durable library, and users' willingness to pay governs how much production is economical |
+
+The literal proposition that all LLM, chatbot and AI-service output must be stored indefinitely is contradicted by current product policies, although default persistence in some products gives the weaker proposition, that useful user libraries will accumulate, a real commercial foundation.
+
+| Service or interface, checked September 2026 | Published retention behaviour | Model implication |
+|---|---|---|
+| ChatGPT consumer chat history | Ordinary chats remain until deleted; deletion is generally scheduled within 30 days, subject to stated exceptions; Temporary Chats are retained for up to 30 days; Library files have separate management rules | Default persistence is real, but temporary usage, deletion and separate file policies invalidate an all-content assumption. [web: help.openai.com] [Policy](https://help.openai.com/en/articles/8983778-chatgpt-data-controls-faq) |
+| OpenAI API | Retention depends on endpoint and controls; Responses normally has a 30-day application-state period, some conversation/file objects persist until deletion, and video outputs have a 48-hour download period followed by abuse-monitoring retention | API generation does not automatically create a permanent provider-hosted user library; a downstream application may separately retain the output. [IR] [Endpoint policies](https://developers.openai.com/api/docs/guides/your-data) |
+| Gemini Apps | Activity auto-deletes after 18 months by default; users can choose other periods or disable auto-deletion; with activity off, some conversations are retained for 72 hours | Retention is policy-dependent and finite by default for this product; activity history is not a direct measure of all Google media storage. [web: support.google.com] [Privacy hub](https://support.google.com/gemini/answer/13278892) |
+| Anthropic commercial services | API inputs/outputs are generally deleted within 30 days, with exceptions including Files, agreed controls and specified safety/legal needs; saved product conversations follow different rules | Persistent applications and transient API traffic must be modelled separately. [web: privacy.claude.com] [Commercial retention policy](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) |
+
+These policies establish product behaviour, not the physical storage tier used behind each service, and neither a provider's deletion policy nor its default persistence tells us how many copies the user, employer or third-party application keeps elsewhere; we therefore separate the retained fraction from the proportion of that retained corpus kept on NAND, with no assumption that privacy deletion eliminates all downstream copies or that a saved chat proves an all-flash architecture.
+
+### The economics favour retaining useful outputs, not unlimited free retention
+
+Cloudflare R2 Standard charges $0.015/GB-month for storage, before operation charges, while Google's listed Veo 3.1 Lite generation price starts at $0.05/second for 720p video. [IR] [R2 pricing](https://developers.cloudflare.com/r2/pricing/) · [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) At an assumed encoded bitrate of 10 Mbps, a minute occupies 75 MB and costs approximately $0.0135 per year to retain at the R2 storage rate, against $3 to generate at that Veo rate; retaining a useful result is inexpensive relative to generating it, but this comparison uses retail service prices, not the operator's NAND cost or proof that R2 stores the payload on SSD. [est.]
+
+| Library example at unchanged prices | Logical storage | Annual storage charge at $0.015/GB-month |
+|---|---:|---:|
+| One minute of 10 Mbps video | 0.075 GB | $0.0135 |
+| Ten minutes/day, one year's accumulated output | 273.75 GB per user | Approximately $49 to carry the completed library for another year |
+| Same production for five years, no deletion | 1.37 TB per user | Approximately $246/year at the end of year five |
+| One billion users with that five-year library | 1.37 ZB logical | Approximately $246 billion/year |
+
+Entire table `[est.]`; the first year's average bill is lower because the library accumulates during the year, and future service prices may fall. At the same generation tariff, one billion users generating ten minutes every day would spend approximately $10.95 trillion annually, so mass adoption requires radically lower generation cost, restricted output, cross-subsidy or monetisation that does not exist at today's listed price; cheap storage relative to generation strengthens the retention argument only after the generation-economics constraint is addressed. [est.]
+
+### The strongest observed challenge is low reuse and alternative representation
+
+LatentBox, a May 2026 research prototype, studies a generative-image platform with 92.3 million images and 2.07 billion view events; its trace finds that 69% of images receive fewer than ten views, while its latent-representation design reports a 78.7% persistent-storage reduction. [1×: LatentBox preprint] [Paper and methodology](https://arxiv.org/html/2605.19385v1) This is evidence that generated-image libraries can become cold and that exact pixel files are not the only possible stored representation, not a production-wide savings forecast; the design retains compressed latent information and a decoder rather than assuming that a prompt alone can faithfully recreate an output, and its image results cannot be applied wholesale to video, enterprise audit records or every generative model.
+
+## 2. How large could AI media become in NAND terms?
+
+### Today's activity counters are not storage forecasts
+
+| Public activity disclosure | What the company actually counted | Scale check, not a storage measurement |
+|---|---|---|
+| Google, I/O 2026: over 100 billion SynthID-watermarked images and videos | Cumulative outputs across products, with no disclosed image/video byte mix or retained inventory [IR] | At 5 MB each, 100 billion images are 0.5 EB; at eight seconds and 10 Mbps each, 100 billion videos are 1 EB [est.]. [Google disclosure](https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/) |
+| Google Flow, February 2026: over 1.5 billion images and videos | Cumulative product activity, potentially overlapping the broader Google count [IR] | Do not add it to SynthID as an independent global volume. [Flow update](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026/) |
+| Adobe: over 29 billion Firefly images | Cumulative generated images, not daily users or retained bytes [IR] | At 5 MB each, approximately 0.145 EB before protection and retention adjustments [est.]. [Adobe facts](https://www.adobe.com/about-adobe.html) |
+| OpenAI, August 2026: over one billion people using ChatGPT | Product reach, not one billion daily video generators [IR] | Neither registered users nor the share of multimedia-related messages supplies a video-minutes/day denominator. [Usage analysis](https://openai.com/index/how-the-world-is-putting-chatgpt-to-work/) |
+
+There is no public global census of retained AI-media bytes, nor a disclosed industry-wide split between HDD and NAND for those bytes; these company counters demonstrate adoption but do not establish that user-generated media already consumes hundreds of EB of new NAND annually, and their mixture of cumulative outputs, users and activity categories prevents an honest conversion into a precise measured 2026 market share.
+
+### Gross-byte sensitivities
+
+For video, annual encoded output in EB equals `daily-equivalent users in billions × minutes per user per day × Mbps × 2.7375`; for images, it equals `daily-equivalent users in billions × images/day × MB/image × 0.365`. A 'daily-equivalent user' is an activity normalisation, not necessarily a distinct human opening an app daily, and machine-generated creative workflows can contribute to the same denominator without permitting us to count one person separately for every service.
+
+| Illustrative activity | Annual unique encoded output |
+|---|---:|
+| 100 million daily-equivalent users, one video minute/day, 10 Mbps | 2.74 EB |
+| 100 million, ten minutes/day, 10 Mbps | 27.38 EB |
+| One billion, ten minutes/day, 10 Mbps | 273.75 EB |
+| One billion, ten minutes/day, 25 Mbps | 684.38 EB |
+| One billion, ten images/day, 5 MB/image | 18.25 EB |
+| One billion, ten audio minutes/day, 128 kbps | 3.50 EB |
+| One billion, twenty text outputs/day, 2 KB/output | 0.0146 EB |
+| Same text activity with 100 KB of stored text/trace per output | 0.73 EB |
+
+Entire table `[est.]`; these are before retention, derivative files, protection or substitution. Video dominates this particular byte model, whereas text conversations can create commercially valuable persistent state without creating a comparably large media-capacity market; KV tensors, embeddings, attachments and tool traces are separate objects, so none of the small text calculations should be misread as an estimate of total inference-memory demand.
+
+### A cohort model, rather than a generated-bytes multiplier
+
+The model starts an incremental AI-media corpus in 2026 and follows its annual additions and deletions through 2030; pre-2026 media stock is excluded, so this is a forward scenario rather than a reconstructed global installed base. The equations preserve the distinction between a growing persistent library and a reusable hot working set:
+
+```text
+G[t] = encoded video + images + audio generated during year t
+B[t] = B[t-1] × (1 - deletion) + G[t] × retention × derivatives × net_new
+P_N[t] = B[t] × flash_share × protection / occupancy × raw_to_host
+P_H[t] = B[t] × (1 - flash_share) × protection / occupancy
+Q_N[t] = G[t] × derivatives × net_new × (1 - retention × flash_share)
+         × protection / occupancy × raw_to_host × hot_days / 365
+NAND purchases[t] = max(0, P_N[t] + Q_N[t]
+                          - (1 - NAND_replacement) × A_N[t-1])
+HDD purchases[t] = max(0, P_H[t] - (1 - HDD_replacement) × A_H[t-1])
+A_N[t] = A_N[t-1] × (1 - NAND_replacement) + NAND purchases[t]
+A_H[t] = A_H[t-1] × (1 - HDD_replacement) + HDD purchases[t]
+```
+
+`B` is logical retained stock; `P` is required provisioned persistent capacity; `Q` is a short-lived processing/staging copy for bytes not already represented by a persistent flash copy; `A` is actual installed capacity in the modelled pool, preserving reusable spare capacity if the corpus contracts. The model does not append another generic CDN, backup or training-copy multiplier, and its `net_new` parameter deducts the portion of AI media that substitutes for conventional media that would already have been stored; without that deduction, generating an AI advertisement instead of filming one would be counted entirely as new storage demand.
+
+| Central-case storage assumption | Value [est.] | What must be measured to replace the assumption |
+|---|---:|---|
+| Initially retained fraction | 65% | Retained bytes after rejection, temporary-mode usage and initial deletion |
+| Versions and derivatives | 1.8× | Actual distinct stored assets, including genuine exports; no additional unspecified copy multiplier |
+| Net-new versus substituted conventional content | 75% | Incremental byte volume after displaced captured media, existing advertising and software-generated content |
+| Physical protection overhead | 1.5× | Erasure-code/replication policy across the defined system boundary |
+| Target capacity occupancy | 80% | Provisioning headroom; separate from redundancy and device overprovisioning |
+| Persistent logical bytes on flash | 20% | Payload placement, not whether the service has an SSD index |
+| Raw NAND per host-capacity byte | 1.08× | Device-specific spare area, controller needs and product mix |
+| Annual deletion from the retained corpus | 5% | Age-dependent deletion would be preferable to this simplified hazard |
+| Hot processing/staging residence | Seven days | Byte-weighted working-set duration, not conversation count |
+| Annual early replacement hazard | 2% for both media | Early retirement/failure sensitivity; not an assumption that a new fleet is refreshed every five years immediately |
+
+Normal five-year replacement of the first modelled cohort begins after the forecast window, in 2031, whereas the small replacement hazard above permits earlier retirement; using a mature-fleet annual replacement rate on every new cohort would overstate purchases before 2030. A constant-size seven-day cache with no equipment retirement requires its initial capacity purchase and then no additional capacity when files rotate, which is tested explicitly in the accompanying code.
+
+Indefinite retention alone does not create exponential annual hardware demand: at constant annual generation and unchanged storage policy, the retained stock grows linearly and the annual new-capacity requirement stays roughly constant before replacement, while the percentage growth rate of the accumulated library declines. Accelerating purchases require rising generation, larger files, higher retention, more derivatives or a larger flash share; the model's hot capacity uses each year's average generation rate rather than an intra-year peak, so burst provisioning remains an additional operational sensitivity.
+
+The procurement paths assume that providers scale this pool while preserving the stated occupancy target; they do not include a separate drawdown of unused capacity elsewhere in today's fleet, which could absorb some early media growth before new drives are required. That unknown headroom is one reason these outputs are conditional purchase requirements rather than estimates of actual AI-media hardware orders already placed.
+
+### Central adoption path and resulting purchases
+
+| Calendar year | Video daily-equivalent users | Minutes/day | Effective Mbps | Total gross media, EB/year | Retained logical corpus, EB | Annual NAND purchases, EB | Annual HDD purchases, EB |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 2026 | 80 million | 1 | 10 | 2.9 | 2.6 | 1.2 | 3.8 |
+| 2027 | 200 million | 2 | 10 | 13.0 | 13.9 | 5.1 | 17.0 |
+| 2028 | 400 million | 4 | 10 | 48.3 | 55.5 | 18.6 | 63.0 |
+| 2029 | 650 million | 6 | 11 | 124.5 | 162.0 | 47.1 | 161.4 |
+| 2030 | 900 million | 8 | 12 | 248.3 | 371.8 | 92.0 | 319.5 |
+
+Entire table `[est.]`; images reach one billion daily-equivalent users generating ten 3 MB images/day, and audio reaches 400 million generating six minutes/day at 128 kbps in 2030. The bitrate path is an effective delivered-file assumption after competing codec improvements and higher-resolution output, so an additional automatic annual codec discount would double-count efficiency; these activity levels already require a major change from today's disclosed usage, and 'central' denotes the planning case, not an empirically estimated median outcome.
+
+By 2030 this case needs approximately 151 EB of persistent raw NAND and 11 EB of additional hot NAND, an installed requirement of approximately 162 EB, but only 92 EB of purchases during that year; the distinction prevents the accumulated library from being counted again as a new 162 EB annual order. [est.] Persistent HDD capacity reaches approximately 558 EB, with 320 EB of annual purchases, because most durable payload bytes reside on the cheaper medium in this allocation rather than disappearing when they leave the flash working set. [est.]
+
+### Retention and adoption scenarios
+
+| 2030 scenario | Gross media, EB/year | Retention / persistent flash | Annual NAND purchases, EB | Increment above 50 EB embedded allowance | Annual HDD purchases, EB |
+|---|---:|---|---:|---:|---:|
+| Ephemeral/lower video adoption | 44.6 | 30% / 10% | 1.9 | −48.1 | 13.8 |
+| Central adoption | 248.3 | 65% / 20% | 92.0 | +42.0 | 319.5 |
+| Mass adoption | 686.1 | 70% / 25% | 368.6 | +318.6 | 967.5 |
+| Central generation, everything retained indefinitely, mixed media | 248.3 | 100%, no deletion / 20% | 143.1 | +93.1 | 510.5 |
+| Central generation, everything retained indefinitely on flash | 248.3 | 100%, no deletion / 100% | 689.1 | +639.1 | 0 |
+
+Entire table `[est.]`. The mass case reaches two billion daily-equivalent video users, ten minutes/day and 12 Mbps, with a 1.8× derivative multiplier, 80% net-new content and 3% annual deletion; the ephemeral case uses 400 million video users, three minutes/day and 10 Mbps, a 1.5× derivative multiplier, 50% net-new content, 20% deletion and a three-day working set. The last two rows isolate indefinite retention at identical central generation levels, showing that the NAND consequence depends more on where content is retained than on the word 'indefinitely'.
+
+| One central-case input changed at a time | 2030 annual media NAND purchases, EB [est.] |
+|---|---:|
+| Persistent flash share 10% / 20% / 40% | 49 / 92 / 178 |
+| Initial retention 30% / 65% / 100%, deletion otherwise unchanged | 46 / 92 / 138 |
+| Derivatives 1× / 1.8× / 3× | 51 / 92 / 153 |
+| Hot residence one / seven / thirty days | 87 / 92 / 111 |
+| Occupancy 70% / 80% / 90% | 105 / 92 / 82 |
+| Early NAND replacement 0% / 2% / 10% | 91 / 92 / 98 |
+
+The central result is more sensitive to durable flash allocation, the retained fraction and genuinely distinct derivatives than to whether the hot cache lasts one week or one month; this gives us a measurable research agenda, because tracking output counts without tracking byte-weighted retention and media placement leaves the largest investment assumptions unresolved.
+
+## 3. How much of the media actually lands on NAND?
+
+### HDD and flash perform different jobs in the same service
+
+| Storage layer | Likely role for NAND | Likely role for HDD or other media |
+|---|---|---|
+| Generation and editing | Active assets, scratch space, intermediate tensors and rapid random access | Source archives and completed projects outside the active working set |
+| Training and retrieval | Staging, random sampling, embeddings, vector indexes and selected fast data lakes | Full historical datasets, infrequently accessed objects and older checkpoints |
+| User-facing library | Metadata, thumbnails, frequently opened assets and editing copies | Cold originals that can tolerate retrieval latency and prefetching |
+| Distribution | High-throughput edge caches and popular catalogues | Origin libraries and low-reuse tails, depending on system design |
+| Deep archive | Some flash where power, density or access requirements justify it | HDD; tape remains an additional outlet outside this NAND/HDD model |
+
+Netflix's Open Connect appliance specification includes a 2U SSD-based storage appliance with up to 120 TB and approximately 200 Gbps of delivery throughput. [IR] [Appliance specification](https://openconnect.netflix.com/en/appliances/) This establishes that video delivery can justify flash without establishing that every source master or every user's infrequently accessed output should stay on flash; personalised content can reduce cache sharing and increase unique stored bytes per viewing hour, but it can also be streamed once and discarded, so lower reuse is a demand amplifier only when retention remains high.
+
+### Shares: identify the denominator before inferring a transition
+
+| Measure | Earlier observation | Current observation or model | What the comparison permits |
+|---|---|---|---|
+| eSSD as a share of NAND bit shipments | 26%, Q2 2025 | 48%, Q2 2026 [web: counterpointresearch.com] | NAND is moving from edge/consumer applications towards enterprise; HDD is absent from this denominator. [Counterpoint](https://counterpointresearch.com/en/insights/server-led-essds-hit-48-percent-of-nand-shipments) |
+| All NAND versus HDD annual nominal bits | Approximately 997 EB NAND and 1,621 EB HDD in 2025 | Approximately 1,200 EB NAND and 2,050 EB HDD in 2026 | NAND's approximate share falls from 38.1% to 36.9%, even while enterprise becomes a much larger part of NAND. [est.; sources below] |
+| Installed cloud capacity | WD cites HDD at approximately 80% [IR] | No independently observed universal 2030 installed-share forecast used here | Installed cloud stock is not annual global NAND shipments. [WD Innovation Day](https://wdc.gcs-web.com/static-files/c4cec531-0128-4c17-b9c2-f25644c658db) |
+| Hyperscaler capacity shipped, 2019–23 | Seagate's presentation uses approximately 87% HDD / 13% SSD [IR] | Different time window and scope from WD's installed cloud figure | Subtracting these figures does not establish a seven-percentage-point migration to SSD. [Seagate Analyst Day, p.72](https://s24.q4cdn.com/101481333/files/doc_downloads/2025/05/v3/Analyst-Day-2025.pdf) |
+
+The historical all-media comparison uses Kioxia's market estimate and Coughlin's full-year HDD estimate, rather than NAND revenue share or the number of storage devices sold. [IR; 1×: Coughlin] [Kioxia, p.15](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/event/asset/Kioxia-Investor-Day-2026-en.pdf) · [2025 HDD review](https://www.forbes.com/sites/tomcoughlin/2026/02/02/c4q-2025-and-2025-hard-disk-drive-industry-update/?ss=enterprisetech) Phones and embedded devices contain NAND without an SSD, so replacing 'NAND' with 'enterprise SSD' would change the question being answered.
+
+| Nominal annual supply mix [est.] | NAND share | HDD share | Scope |
+|---|---:|---:|---|
+| 2026 calibration | 36.9% | 63.1% | 1.20 ZB NAND and 2.05 ZB HDD |
+| 50% conversion sensitivity, 2030 | 34.6–42.0% | 58.0–65.4% | Independent density combinations of 1.944–2.280 / 3.145–3.669 ZB; not a market-share forecast |
+| Constrained-migration scenarios, 2030 | 38.1–43.1% | 56.9–61.9% | Independent combinations of 1.62–1.80 ZB NAND and 2.38–2.63 ZB HDD |
+
+These are potential production shares, not realised sales, installed storage or the percentage of AI payloads allocated to flash; the range reflects relative supply constraints, so a higher flash share can arise because HDD supply grows more slowly, without any change in customers' preferred storage architecture.
+
+For a data-centre-only scale check, allocating half of 2026 NAND output to enterprise and applying the 1.08× raw/host adjustment gives approximately 556 EB of SSD host capacity versus 1,900 EB of nearline HDD, or a 23% SSD share; that allocation is ours, and scenario supply constraints make it inappropriate to compare unconstrained 2030 enterprise NAND demand with constrained HDD production and call the result a shipment-share forecast. [est.]
+
+Faster HDD conversion can reverse the direction: at the separately sourced approximately 4.95 ZB HDD alternative in §7, limited-conversion NAND would represent only approximately 25–27% of nominal new bits, illustrating why the enterprise mix shift within NAND does not establish that flash takes an ever-growing share of all storage. [est.]
+
+### Bit cost: distinguish fabrication cost, drive price and system economics
+
+| Cost measure | Included | Why it cannot be substituted for another measure |
+|---|---|---|
+| NAND manufacturing cost per good bit | Process steps, capital depreciation, wafer throughput and yield | Excludes much of the controller, packaging, firmware, spare capacity and supplier margin in an SSD |
+| SSD/HDD purchase price per marketed TB | Finished device and its current channel or contract economics | Moves with shortages and bargaining power, even while underlying manufacturing cost falls |
+| System cost per usable TB | Protection, spare capacity, racks, power, cooling, networking, software and operations | Workload assumptions can reverse the purchase-price ranking |
+| Cost per useful I/O, streamed GB/s or GPU hour saved | Performance and utilisation of the whole application | A flash premium can be rational without price parity per stored bit |
+
+Seagate's 2025 analyst material placed capacity-oriented QLC SSD at roughly six times HDD cost per TB in its 2024/2028 comparison, while WD's February 2026 roadmap discussion described a six-to-ten-times flash premium. [IR] [Seagate comparison, pp.72–73](https://s24.q4cdn.com/101481333/files/doc_downloads/2025/05/v3/Analyst-Day-2025.pdf) · [WD roadmap](https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-02-03-western-digital-accelerates-storage-innovation-for-ai-era) Both companies benefit from defending HDD economics, so these are supplier-framed comparisons rather than independent forecasts of an immutable physical cost gap.
+
+| VDURA's 30 TB enterprise-device quote index | Q3 2025 | Q3 2026 observation, dated 1 August |
+|---|---:|---:|
+| TLC SSD purchase price | $3,460 | $22,600 |
+| QLC SSD purchase price | $2,768 | $18,080 |
+| HDD purchase price | $495 | $1,216 |
+| Implied TLC / HDD price per TB | 7.0× | 18.6× |
+| Implied QLC / HDD price per TB | 5.6× | 14.9× |
+
+Prices `[1×: VDURA index]`; ratios `[est.]`. [Index release and table](https://www.vdura.com/2026/08/11/ssd-prices-settle-into-a-costly-new-normal-at-6-5x-year-ago-levels-reshaping-the-economics-of-ai-factories-vdura-flash-volatility-index-shows/) VDURA sells hybrid-storage software; its quote basket is not a volume-weighted hyperscaler contract average, and the methodology does not establish an independent NAND fabrication-cost series. The defensible conclusion is that this disclosed purchase-price comparison has diverged sharply during the shortage, not that every buyer pays these prices or that a roughly fifteen-times QLC premium is permanent.
+
+There is no public, comparable, audited industry series of NAND and HDD manufacturing cost per bit that permits us to announce an exact parity year; the available evidence supports a continuing acquisition-cost disadvantage for capacity flash, while system-level convergence is workload-specific and can occur much earlier when flash prevents expensive GPU idle time, removes racks or serves a high-throughput catalogue.
+
+### What would have to happen for bit-price parity by 2030?
+
+With a starting SSD/HDD price ratio `R`, annual flash cost reduction `cN` and HDD cost reduction `cH`, a constant-margin illustrative ratio after four years is `R × [(1-cN)/(1-cH)]^4`; this isolates the technology arithmetic and deliberately excludes the cyclical margins that drive today's purchase-price index.
+
+| Normalised starting ratio 6× | NAND annual cost reduction | HDD annual cost reduction | Implied 2030 ratio |
+|---|---:|---:|---:|
+| Both improve equally | 10% | 10% | 6.0× |
+| Moderate flash advantage | 15% | 10% | 4.8× |
+| Aggressive sustained flash advantage | 25% | 10% | 2.9× |
+| HDD improves faster | 10% | 15% | 7.5× |
+| Parity requirement | Approximately 42.5% | 10% | 1.0× |
+
+Entire table `[est.]`; it is not a 2030 contract-price forecast. Kioxia targets annual front-end cost/GB reductions in the 10% range, while Sandisk's technology presentation separates vertical, lateral, logical and architectural scaling because their bit-density gains do not translate equally into cost reductions. [IR] [Kioxia, p.18](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/event/asset/Kioxia-Investor-Day-2026-en.pdf) · [Sandisk technology presentation](https://investor.sandisk.com/static-files/7e962d0c-94fe-4c68-9f0d-80854df4d083) We should not equate a generation's approximately 60% density improvement with a 60% industry-wide annual cost reduction, nor assume that a falling NAND spot price during a future downturn demonstrates permanent fabrication-cost parity.
+
+QLC stores four bits per cell versus TLC's three, a theoretical 33% bit-density gain and 25% cost-per-bit reduction at unchanged cell cost; PLC's five versus QLC's four offers another theoretical 25% density gain and 20% cost reduction, before endurance, yield, latency and controller penalties. [est.: arithmetic] Those transitions help capacity flash, but they are finite steps rather than a recurring elimination of the HDD cost advantage; compressed video also cannot automatically inherit the large deduplication ratios sometimes advertised for virtual machines or repetitive enterprise datasets.
+
+The mechanisms that could narrow the economic gap are higher flash density, cheaper controller and package cost per TB, better flash utilisation and more performance-sensitive workloads; the mechanisms that preserve it are HDD areal-density gains, flash's increasing process complexity, costly write endurance and the coldness of accumulated user libraries, with the resulting mix determined by the price of useful access rather than the label 'AI'.
+
+## 4. How much AI media is already in the forecast?
+
+### Public forecasts already contain an AI storage expansion
+
+| Disclosure and date | Published quantity | What is and is not identifiable |
+|---|---|---|
+| Sandisk Investor Day, 13 August 2026 | Approximately 1.2 ZB total flash market in 2026; high-teens growth framing [IR] | All applications, not 1.2 ZB of generated media. [Market presentation](https://investor.sandisk.com/static-files/d358f35b-da68-4517-a2d6-ca220dc96f42) |
+| Kioxia Investor Day, 2 June 2026 | Total flash 997 EB in 2025 → 1,807 EB in 2028; data centres 295 → 909 EB, with 86% inference CAGR within that DC breakdown [IR] | Already a large inference-driven expansion; the inference growth rate is not the whole NAND industry's growth rate. [Deck, p.15](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/event/asset/Kioxia-Investor-Day-2026-en.pdf) |
+| Sandisk AI infrastructure presentation, 13 August 2026 | 2030 AI DC TAM of 1.2 ZB; 40% staging, 35% KV cache, 25% fast data lakes; 66% TLC / 34% QLC [IR] | Implies approximately 480 / 420 / 300 EB by workload and 792 / 408 EB by technology [est.]; there is no dedicated generated-media row. [AI presentation, p.5](https://investor.sandisk.com/static-files/9ee604b4-b810-4fba-bbd3-c4c605f690f9) |
+| SK hynix, 7 August 2026, citing Omdia | 19% NAND demand CAGR through 2030 [IR] | The release does not define the demand unit; our use of 19% as a bit-growth assumption is a modelling choice, cross-checked against explicit EB forecasts, not a separately verified Omdia bit series. [Fab announcement](https://news.skhynix.com/en/fab-facility-investment-2026/) |
+| Coughlin, May 2026 HDD analysis | Approximately 363 EB of 2026 HDD demand attributed to AI, approximately 18% of forecast shipments; 58% attributed to AI by 2030 [1×: Coughlin] | Attribution is residual growth versus a historical trend, not an independently measured AI-media workload census. [AI-demand attribution methodology](https://www.forbes.com/sites/tomcoughlin/2026/05/30/how-has-ai-changed-hard-disk-drive-storage-demand/) |
+
+Kioxia explicitly includes storage of generated outputs in its AI-server framework, and Sandisk's workflow includes new content generation alongside preparation, training and inference; neither permits us to start from zero AI-media demand and add every simulated media byte on top. [IR] [Kioxia, p.24](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/event/asset/Kioxia-Investor-Day-2026-en.pdf) · [Sandisk AI workflow](https://investor.sandisk.com/static-files/9ee604b4-b810-4fba-bbd3-c4c605f690f9) Both presentations draw on TechInsights, so they are not two independent confirmations of the same underlying forecast, and Sandisk's AI/DC presentation must not be added as a second market above total NAND.
+
+The important unknown is narrower than whether AI was included: public forecasts do not disclose the retained video/image bytes, number of persistent user libraries, age profile, physical media allocation or AI-versus-conventional substitution rate embedded in those forecasts; an exact present-day 'consensus AI-media EB' answer would therefore be invented, even though the broader AI/DC demand framework is quantifiable.
+
+### An explicit media allowance within the strong-demand baseline
+
+The strong-demand baseline incorporates 50 EB of 2030 annual media-related NAND purchases, equal to 4.2% of Sandisk's AI/DC TAM and one-sixth of its fast-data-lake bucket, without claiming that Sandisk allocates its categories this way; the allowance includes our media working set as well as durable storage, so it is a conservative bookkeeping separation across overlapping AI workloads, not a reconstructed vendor line item. [est.]
+
+The allowance is generated by scaling every year's central activity to approximately 54% while keeping identical retention and storage policies, which also creates a coherent HDD allowance rather than treating all cold AI media as additional to an already AI-heavy HDD forecast. [est.]
+
+| Embedded media allowance within the strong-demand baseline | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---:|---:|---:|---:|---:|
+| Annual NAND purchases, EB | 0.6 | 2.7 | 10.1 | 25.6 | 50.0 |
+| Annual HDD purchases, EB | 2.1 | 9.3 | 34.2 | 87.7 | 173.6 |
+
+Entire table `[est.]`, not published consensus. The 2030 allowance corresponds to approximately 135 EB/year of gross generated media in this particular retention architecture, demonstrating that the strong-demand baseline assumes substantial proliferation rather than freezing today's activity; incremental demand is always `scenario media purchases minus embedded media purchases`, with a negative result retained when adoption disappoints.
+
+| Alternative embedded 2030 NAND allowance | Central incremental demand | Mass-adoption incremental demand |
+|---|---:|---:|
+| 20 EB | +72 EB, +2.9% of baseline NAND demand | +349 EB, +13.8% |
+| 50 EB | +42 EB, +1.7% | +319 EB, +12.6% |
+| 100 EB | −8 EB, −0.3% | +269 EB, +10.7% |
+
+Entire table `[est.]`. We would underwrite tens of EB of incremental annual NAND demand in the central planning case, rather than several hundred EB as a foregone conclusion; approximately zero to 100 EB is a useful non-statistical sensitivity band around that case, while the mass scenario becomes a separate, testable upside exposure requiring much greater activity and sustained retention, not an inference that follows merely from the existence of billion-user chat services.
+
+### Other AI demand can offset the media upside
+
+Longer contexts, reusable KV state, retrieval indexes, checkpoints and staging can create flash demand outside this media model, but the strong-demand baseline includes their growth, and efficiency in those workloads can offset media-related upside; for example, Google's TurboQuant research reports at least sixfold KV-memory compression in its tested settings, which challenges bytes per unit of context without reducing a stored video's encoded payload. [IR] [Google Research](https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/)
+
+At Sandisk's illustrated 420 EB KV-cache workload, an unanticipated 20% reduction in required flash would represent approximately 84 EB, twice our central +42 EB media increment. [est.] This is a sensitivity, not a claim that a published laboratory compression ratio maps directly onto all production KV storage; it explains why measuring only media growth can produce a bullish answer while aggregate NAND demand still undershoots, and why compute-efficiency-driven adoption must be tested against the lower bytes required per task.
+
+Meta's published AV1 work describes approximately 30% better compression efficiency relative to VP9/HEVC in its comparison. [IR] [Meta Engineering](https://engineering.fb.com/2023/02/21/video-engineering/av1-codec-facebook-instagram-reels/) That is a technology transition at a defined quality point, not a perpetual annual discount; resolution, frame rate, stereo views and interactive world generation can offset such gains, but there is no defensible reason to assume either that video bytes per minute never improve or that codec improvement automatically overwhelms increased usage.
+
+## 5. NAND supply: wafer throughput, density and technology migration
+
+### Model good bits, not fab announcements
+
+`Annual NAND supply (EB) = array wafers/month × 12 × good TB/wafer ÷ 1,000,000`.
+
+Sandisk's market presentation describes approximately 1.83 million industry wafers/month at the 2022 peak and approximately 560,000 retired thereafter, leaving roughly 1.27 million operating wafers/month near full utilisation; this is our approximate array-wafer-equivalent starting point, not an audited fab census, and calibrating it to 1,200 EB/year implies 78.7 good TB/wafer. [IR; derived density est.] [Market presentation, p.5](https://investor.sandisk.com/static-files/d358f35b-da68-4517-a2d6-ca220dc96f42)
+
+Each additional 10,000 array wafers/month therefore produces 9.45 EB/year at the starting good-bit density, or 15.1–18.9 EB/year at the assumed 1.6–2.0× density of new production; the multiplier applies to those additional wafers alone and does not require an upgrade of the existing production base. [est.] This coefficient also makes undisclosed projects measurable when their net wafer throughput becomes available, without inventing a conversion from construction budgets or cleanroom area.
+
+The model splits production into unconverted existing throughput, converted existing throughput and genuinely additional throughput, and applies the new density only to the latter two cohorts; more layers, lateral scaling, TLC/QLC mix and yield belong inside each cohort's good bits per wafer, bonded CMOS wafers are excluded from the array-wafer count, and Kioxia/Sandisk joint-venture output is counted once.
+
+Define `g` as net additional array-wafer throughput versus 2026, `r` as the fraction of the 2026 throughput converted, and `d` as good bits on a new/converted wafer relative to the 2026 industry average:
+
+`2030 supply / 2026 supply = (1 − r) + r × d + g × d = 1 + g × d + r × (d − 1)`.
+
+| Constrained-migration inputs [est.] | Assumption | Boundary |
+|---|---|---|
+| Additional wafer throughput, `g` | +20%; 1.270m → 1.524m wafers/month | Assumed net growth after retirements and throughput effects; supplier-level operating capacity must substantiate this endpoint |
+| Existing throughput converted, `r` | 5–10% over 2026–30 | A scenario choice, not an observed global retrofit programme |
+| New/converted good-bit density, `d` | 1.6–2.0× | Relative to the starting industry average, after yield; 2.0× is a technology/mix scenario, not a reported single-node gain |
+| Unconverted throughput | Retains 2026 good bits/wafer | Deliberately excludes minor upgrades on the remaining base |
+
+| Existing throughput converted by 2030 [est.] | Total bit growth at 1.6× new density | Total bit growth at 2.0× new density |
+|---|---:|---:|
+| 0% | +32% | +40% |
+| 5% | +35% | +45% |
+| 10% | +38% | +50% |
+| 20% | +44% | +60% |
+
+The 5–10% conversion range produces 1,620–1,800 EB/year, with additional wafers contributing 384–480 EB and conversion contributing 36–120 EB; industry-average good bits per wafer rises 12.5–25%, because most of the production base retains its starting density, so the higher intensity of the new cohort cannot be applied across all wafers. [est.]
+
+| Worked case: 10% conversion, 2.0× density [est.] | Annual supply |
+|---|---:|
+| Unconverted starting throughput: 90% × 1,200 | 1,080 EB |
+| Converted starting throughput: 10% × 1,200 × 2.0 | 240 EB |
+| Additional throughput: 20% × 1,200 × 2.0 | 480 EB |
+| Total | 1,800 EB, +50% |
+
+The conversion fraction measures annual production throughput receiving the assumed density improvement, not the percentage of fab buildings rebuilt or the share of installed storage replaced; a production line transferred into a new cleanroom can count as converted throughput without being a net wafer addition, and the achievable good-bit uplift must reflect the cohort's starting technology, process yield and product mix.
+
+### Density announcements are inputs to a migration curve
+
+| Supplier development | Disclosed milestone | Model treatment |
+|---|---|---|
+| Kioxia 332-layer TLC | July samples, approximately 59% density improvement versus BiCS8 [IR] | New-product improvement; only the proportion of production actually migrated receives it. [TLC announcement](https://www.kioxia.com/en-jp/about/news/2026/20260703-1.html) |
+| Kioxia 332-layer QLC | August samples, approximately 60% density improvement and over 37 Gb/mm² [IR] | Compare QLC with QLC; do not add another full TLC-to-QLC uplift to a number that already includes it. [QLC announcement](https://apac.kioxia.com/en-apac/about/news/2026/20260804-2.html) |
+| Samsung V10 bonded V-NAND | More than 400 word-line layers and approximately 58% density improvement [IR] | A technology milestone, not an industry-wide annual bit-growth forecast. [Samsung technology update](https://news.samsungsemiconductor.com/global/fms-2026-3d-nand-innovation-award-v10-bv-nand-pushing-the-boundaries-of-ai-storage-beyond-400-layers/) |
+
+Sandisk describes BiCS9 as the BiCS8 array paired with BiCS10-based CMOS, while BiCS10 QLC increases bit density by 60% versus BiCS8; thus generation names do not count additional NAND layers, and a product-specific density comparison cannot be applied to the entire industry without a production-weighted starting mix. [IR] [Sandisk Investor Day](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-13-sandisk-investor-day-2026) A global average layer count for 2030 cannot be inferred from product announcements; good-bit output must be estimated by production cohort, including its starting node and migration-related throughput loss.
+
+### Fab additions, replacement production and net wafer capacity
+
+K2 opened in September 2025 and began BiCS10 production in July 2026, placing its opening and initial ramp within the starting-period capacity assessment. [IR] [Opening](https://www.kioxia.com/en-jp/about/news/2025/20250930-1.html) · [Node-production milestone](https://www.kioxia.com/en-jp/about/news/2026/20260703-2.html) The supplier ledger distinguishes cleanroom completion, initial wafer output and qualified full-rate production, and its undisclosed capacities remain blank rather than being inferred from investment dollars or square metres.
+
+| Supplier / project | Disclosed timing and scope | Net wafer treatment |
+|---|---|---|
+| Micron Singapore | $24bn over ten years; initial wafers H2 2028; eventual 700,000 sq ft cleanroom [IR] | No net WPM disclosed; supports transitions as well as capacity. HBM packaging excluded. [Release](https://micron.gcs-web.com/news-releases/news-release-details/micron-breaks-ground-advanced-wafer-fabrication-facility) |
+| SK hynix M17 | First cleanroom December 2028, operations H1 2029; ₩19.1tn construction/infrastructure within the ₩80tn M17 masterplan [IR] | No WPM; separate packaging and Yongin DRAM excluded, overlapping budgets not added. [Approval](https://news.skhynix.com/en/fab-facility-investment-2026/) · [Masterplan](https://news.skhynix.com/en/fact-07/) |
+| SK hynix/Solidigm Dalian phase 2 | Reported equipment investment for 30,000 WPM against a reported 50,000 WPM design capacity; initial production H1 2027 [1×: each report] | Alternative phase descriptions, not 80,000 additional WPM; ramp and offsets unresolved. [August 24 report](https://zdnet.co.kr/view/?no=20260824150803) · [August 11 report](https://www.tomshardware.com/pc-components/ssds/sk-hynix-to-expand-production-capacity-in-china-as-it-mulls-solidigm-ipo-report-claims-second-phase-of-fab-could-boost-local-production-by-50-percent) |
+| Kioxia/Sandisk K2, K3 and Yokkaichi | K2 already ramping; K3 operations FY2029; combined Japan investment over $31bn through 2032 [IR] | No net WPM; one physical JV, not two sets of fabs; some replacement and post-2030 investment. [K3](https://www.kioxia.com/en-jp/about/news/2026/20260827-2.html) · [Joint programme](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-27-kioxia-and-sandisk-to-invest-over-31-billion-in-japan-extending-leadership-in-memory-industry) |
+| Samsung Pyeongtaek / Xi'an / older lines | P5 memory production planned 2028; Xi'an V9 conversion of 40,000–50,000 WPM reported in 2026 [company statement via Reuters; 1×: ZDNet] | P5 NAND allocation unknown; Xi'an is retrofit, partly in the base; older planar retirements need a comparable denominator. [P5](https://finance.yahoo.com/news/samsung-electronics-add-chip-production-085256389.html) · [Xi'an](https://zdnet.co.kr/view/?no=20260824150803) |
+| YMTC | Third fab: reported 50,000 WPM in 2027, eventual 100,000; two further 100,000-WPM projects lack firm dates [1×: Reuters] | Alternatives in the bridge below; no assumption that all eventual nameplate is NAND output by 2030. [Reuters](https://www.investing.com/news/stock-market-news/exclusivechinese-chipmaker-ymtc-plans-new-factories-amid-heightened-ussino-trade-tensions-sources-say-4611690) |
+
+Sandisk's FY2026 filing describes K1, Y7 and K2 primarily as cleanroom for transitioning existing wafer capacity, so a replacement line belongs in `r` even when housed in a new building; only throughput remaining after displaced lines, closures, product reallocations and process constraints belongs in `g`. [10-K] [Note 10](https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm) Micron's next-node volume target in H2 2027 also precedes its new Singapore fab, directly opposing the assumption that technology upgrades arrive only through greenfield additions. [IR] [Prepared remarks](https://s25.q4cdn.com/621799436/files/doc_financials/2026/q3/Q3-FY26-Prepared-Remarks.pdf)
+
+### What the quantified wafer additions produce
+
+The closest phased-capacity subtotal is 30,000 WPM at Dalian plus YMTC's 50,000-WPM milestone, totalling 80,000 WPM; Dalian's separate 50,000-WPM design figure produces a larger alternative subtotal, rather than another addition to the initial equipment programme. [1×: ZDNet; 1×: Reuters; earlier Dalian design report above] The following calculations assume the quoted wafers are comparable memory-array wafers, entirely allocated to NAND, additional to the starting base and operating at the modelled mature productivity; neither the wafer reports nor the density assumptions establish actual 2027 shipments.
+
+| Reported capacity or model comparator | Additional WPM | Wafer increase vs 1.27m base [est.] | Additional annual NAND at 1.6–2.0× density [est.] | Equivalent share of 1,200 EB opening output [est.] |
+|---|---:|---:|---:|---:|
+| Dalian initial equipment programme [1×: ZDNet] | 30,000 | 2.4% | 45–57 EB | 3.8–4.7% |
+| YMTC third-fab 2027 milestone [1×: Reuters] | 50,000 | 3.9% | 76–94 EB | 6.3–7.9% |
+| Nearest quantified phases: the two rows above | 80,000 | 6.3% | 121–151 EB | 10.1–12.6% |
+| Alternative: Dalian at 50,000 design + YMTC at 50,000 | 100,000 | 7.9% | 151–189 EB | 12.6–15.7% |
+| Alternative: YMTC third fab at 100,000 design + Dalian at 30,000–50,000 | 130,000–150,000 | 10.2–11.8% | 197–283 EB | 16.4–23.6% |
+| Undated outer case: all three new YMTC fabs at design + Dalian | 330,000–350,000 | 26.0–27.6% | 499–661 EB | 41.6–55.1% |
+| Aggregate +20% net-wafer assumption; not a project disclosure | 254,000 | 20.0% | 384–480 EB | 32.0–40.0% |
+
+For the nearest phases, the 121–151 EB contribution comprises approximately 76 EB from additional wafers at starting density plus 45–76 EB from higher density on those same additional wafers; conversion of 5–10% of existing throughput contributes a separate 36–120 EB. [est.] If we deliberately count only those phases, assume no offsets and hold the rest of the production base unchanged, annual NAND output reaches 1.357–1.471 ZB, or +13.1–22.6%; this is a quantified-project subtotal plus a specified conversion scenario, not a global supply forecast that assigns zero capacity to undisclosed fabs. [est.]
+
+The 80,000-WPM subtotal covers approximately 32% of the assumed 254,000-WPM net addition, leaving 174,000 WPM, equivalent to another 263–329 EB/year at the same density, to come from Micron Singapore, M17, the Kioxia/Sandisk system, Samsung's actual NAND allocations or other net additions. [est.] Counting Dalian's larger design instead reduces that wafer residual to 154,000; counting all three planned YMTC fabs at full design exceeds the +20% target before those other projects, so that outer case requires deferrals, DRAM allocation or other offsets if aggregate growth is to remain at +20%. [est.]
+
+Reuters reports some DRAM allocation in all three planned YMTC fabs without specifying its size, while late-2026 initial output can overlap the opening calibration; these effects, replacements and ramp execution must be deducted before a gross reported WPM figure becomes a net NAND increment. [1×: Reuters] An illustrative 80% realisation of the nominal nearest-phase NAND contribution reduces 121–151 EB to 97–121 EB; this factor represents allocation/ramp/output shortfall relative to the model's already yield-adjusted productivity, not a second blanket die-yield deduction. [est.] The undated outer case is not committed 2030 capacity, and array-versus-peripheral wafer counting remains an unresolved comparability check.
+
+The full project, retrofit, retirement and exclusion record is [[Research/2026-09-07 - NAND HDD Fab and Retrofit Reconciliation - synthesis]], with [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/project-ledger.csv]] retaining the source and counting treatment for each item; §8 compares supply and demand across the conversion sensitivities.
+
+### NAND equipment spending is rising, but dollars are not bits
+
+SEMI's July 2026 forecast projects NAND manufacturing-equipment sales of $13.9 billion in 2026, approximately $18.2 billion in 2027 and $20.8 billion in 2028, following the disclosed growth rates of 30.7%, 31.1% and 14.5%. [web: semi.org; 2027 value derived] [SEMI mid-year forecast](https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports) This establishes that the response is being funded, while its emphasis on layer migration and denser architectures cautions against converting equipment-spending growth directly into wafer or bit growth.
+
+More layers, additional process modules and bonding can consume equipment investment merely to sustain or improve output in an existing footprint; the sequence from purchase order to installation, process qualification, acceptable yield and qualified enterprise shipment creates a lag, and the investment thesis benefits from that lag only while demand outruns the resulting good bits, not indefinitely after the equipment is operational.
+
+## 6. YMTC and the global supply response
+
+Counterpoint estimates YMTC at 14% of NAND bit shipments in Q2 2026, while TrendForce expects Chinese suppliers to approach 19% of bits in 2027. [web: counterpointresearch.com; web: trendforce.com] [Counterpoint](https://counterpointresearch.com/en/insights/server-led-essds-hit-48-percent-of-nand-shipments) · [TrendForce outlook](https://www.trendforce.com/presscenter/news/20260721-13148.html) Their bit shares should not be replaced with revenue shares, because consumer-heavy output can deliver substantial physical capacity without the same revenue per bit as qualified enterprise SSDs.
+
+Reuters reported two existing YMTC fabs with approximately 200,000 wafers/month combined, a third reaching approximately 50,000 during 2027, and plans for three new fabs in total, including that third fab, each with eventual 100,000-wafer/month design capacity. [1×: Reuters source reporting] [Reuters report, syndicated](https://www.investing.com/news/stock-market-news/exclusivechinese-chipmaker-ymtc-plans-new-factories-amid-heightened-ussino-trade-tensions-sources-say-4611690) The later projects have no firm disclosed start dates and may allocate some capacity to DRAM, so potential eventual nameplate of approximately 500,000 wafers/month is not committed NAND production by 2030; it is a high-supply sensitivity, with actual good bits depending on equipment capability and yields.
+
+| Illustrative global bit-growth bridge, starting YMTC share 14% | Other suppliers | YMTC | Global growth |
+|---|---:|---:|---:|
+| Uniform industry growth | 15% | 15% | 15.0% |
+| Faster YMTC ramp | 15% | 35% | 17.8% |
+| Very fast YMTC ramp | 15% | 50% | 19.9% |
+
+Entire table `[est.]`: `86% × other growth + 14% × YMTC growth`; the last row adds 4.9 percentage points, approximately 59 EB on a 1,200 EB base, relative to uniform growth. This is a comparison between alternative supply paths, not an extra 59 EB to add on top of the global supply scenarios, whose opening base includes Chinese production and whose net wafer-growth assumption must accommodate future Chinese output.
+
+YMTC does not need to win every Western hyperscaler qualification to affect the clearing price: supplying Chinese consumer and enterprise demand can displace incumbent imports, freeing those incumbent bits to compete elsewhere, although differences in controllers, endurance, firmware, customer qualification and procurement restrictions mean the substitution is neither immediate nor one-for-one. The geopolitical segmentation hypothesis therefore cuts both ways, protecting the highest-value qualified sockets while potentially increasing surplus pressure in the lower-value bits that incumbents would otherwise sell.
+
+## 7. HDD supply: drive units, storage intensity and component capacity
+
+### A production-cohort model for HDD
+
+`Annual nearline HDD supply (EB) = drives shipped (million) × shipment-weighted average TB/drive`.
+
+Coughlin estimates 981.8 EB of total HDD shipments in the first half of 2026, supporting our 2,050 EB full-year calibration without making it a reported result; the calibration assigns 1,900 EB to an assumed 90 million nearline drives, implying 21.1 TB each, plus 150 EB of legacy HDD, compared with the author's approximately 81 million nearline units in 2025. [1×: Coughlin; allocation and 2026 estimates est.] [August review](https://www.forbes.com/sites/tomcoughlin/2026/08/09/hdd-industry-revenue-could-top-30b-in-2026/) · [2025 review](https://www.forbes.com/sites/tomcoughlin/2026/02/02/c4q-2025-and-2025-hard-disk-drive-industry-update/?ss=enterprisetech)
+
+The model assumes 2% annual nearline unit growth, or 90.0 million → 97.4 million units by 2030, with all 7.4 million additional units and a specified fraction of the starting production base averaging 40–50 TB; the unconverted cohort holds its 2026 average capacity, allowing the effect of migration to be separated from net unit expansion. [est.] The starting average includes a technology mix, so the unconverted cohort is not assumed to consist entirely of pre-HAMR drives, and the conversion fraction is neither a share of installed drives nor a share of factories.
+
+`2030 nearline EB = U₀ × (1 − r) × T₀ + U₀ × r × Tnew + (U₁ − U₀) × Tnew`.
+
+`2030 total HDD EB = nearline EB + 150 × 0.9⁴ = nearline EB + 98.4 EB`.
+
+Here `U₀ = 90m`, `U₁ = 97.4m`, `T₀ = 21.1 TB`; `Tnew` is the cohort's average shipped capacity, not the vendor's largest advertised drive, and unit growth is net of head/media, testing, yield and cycle-time constraints. [est.]
+
+| Existing throughput converted by 2030 [est.] | Total HDD output at 40 TB new/converted average | Total HDD output at 50 TB new/converted average |
+|---|---:|---:|
+| 0% | 2.30 ZB; +12% | 2.37 ZB; +16% |
+| 5% | 2.38 ZB; +16% | 2.50 ZB; +22% |
+| 10% | 2.47 ZB; +20% | 2.63 ZB; +28% |
+| 20% | 2.64 ZB; +29% | 2.89 ZB; +41% |
+| 50% | 3.15 ZB; +53% | 3.67 ZB; +79% |
+
+Growth is versus all-HDD 2026 output of 2.05 ZB, not the smaller nearline denominator; the 5–10% conversion cases generate 2.28–2.53 ZB of nearline output, +20–33%, and 2.38–2.63 ZB of total HDD, +16–28%, with the legacy category's decline explaining the difference. [est.]
+
+Within the 5–10% conversion cases, the weighted nearline average reaches approximately 23.4–26.0 TB despite the new cohort's 40–50 TB capacity, because leading products apply to only part of annual production. [est.]
+
+### Disclosed HDD investment is concentrated in components and migration
+
+Seagate reports approximately 15–20% more head/disk content with flat drive units, while its July call confirms that HAMR reached approximately 40% of nearline exabytes at the FY2026 exit and was on track for its 70% FY2027 goal; longer processing of denser products also consumes tools, so component growth cannot be read as finished-unit growth. [transcript] [July call, pp.12–13](https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/STX-US-CORRECTED-TRANSCRIPT-Seagate-Technology-Holdings-PlcSTXUS-Q4-2026-Earnings-Call-28-ET-PM-27-07-2026-2026-07-27-0.pdf)
+
+| Manufacturer or component supplier | Disclosed addition / retrofit | Consequence for the unit forecast |
+|---|---|---|
+| Seagate | Existing head/media conversions and £115m Springtown development/expansion programme [IR; 10-K] | No quantified new finished-drive unit addition; higher density can come through existing sites. [Springtown](https://www.seagate.com/stories/articles/seagate-and-invest-northern-ireland-strengthen-collaboration-to-spur-data-storage-innovation-and-boost-economy-pr/) · [Facilities](https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/stx-20260703.htm) |
+| Western Digital | THB23.5bn Thailand expansion confirmed in 2024; FY2027 capex rising for heads/media/automation [government; 10-K] | Some production already enters the 2026 base; project and annual capex are not separate streams of drive units. [Thai investment](https://www.mfa.go.th/en/content/western-digital-2024-en) · [Filing](https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm) |
+| Toshiba | Philippines/China expansion targeted a doubling of nearline capacity over FY2020–FY2025 [IR] | The target period ends before the 2026–30 forecast window; no net-unit increment for that window is verified. [Capacity plan](https://www.global.toshiba/content/dam/toshiba/ww/ir/corporate/pr/pdf/tpr20220208_4e.pdf) |
+| Resonac disk media | Group capacity 160m → 210m disks/year, new lines from 2027, partly relocated Taiwan equipment and existing Singapore space [IR] | +50m disks/year supports 150–250 EB at 3–5 TB/disk [est.]; conversion below separates storage output from drive count. [Company release](https://uk.marketscreener.com/news/resonac-expanding-hard-disk-media-production-capacity-in-response-to-growing-storage-demand-towar-ce7f5bd8dd8af220) |
+| HOYA glass substrates | Laos equipment fill; ¥50bn Vietnam first phase, operations FY2028 [transcript] | New substrate capacity partly serves glass-for-aluminium substitution; global capacity increment undisclosed. [Transcript](https://www.hoya.com/wp-content/uploads/2026/05/FY25-Q4-Transcript_E.pdf) |
+| NHK Spring suspensions | ¥15bn inspection building within ¥35bn total programme; site expandable up to 1.6×; completion December 2027 [IR] | More site capacity and better use of existing space, not equivalent global HDD growth. [Release](https://www.nhkspg.co.jp/hubfs/nhkspg.co.jp/pdf/news/management_business/2026/20260716.pdf) |
+| TDK, JX, Nitto and motors | Head/suspension and sputtering-target investment; reported Nitto circuit expansion; no verified incremental spindle-unit figure | Full source ledger distinguishes company disclosures from reporting and leaves unknown quantities blank; do not sum serial supply-chain stages. [[Research/2026-09-07 - NAND HDD Fab and Retrofit Reconciliation - synthesis]] |
+
+`Effective units = min(assembly, good heads / heads per drive, good disks / disks per drive, qualified test-hours / test-hours per drive, other component limits)`.
+
+### What the additional disks produce
+
+Resonac's target represents 50 million additional disks per year versus its current company-wide capacity, including the contribution from relocated idle tools; those tools should neither be counted again as another expansion nor automatically subtracted from an increase that the company already expresses relative to its current base. [IR] The expansion begins progressively from 2027, with no full-rate completion date specified in the release, and the storage consequence depends on good disks delivered, the recording density supported by their head/media combination and whether they add to or displace other suppliers' production.
+
+`HDD EB/year = drives (million/year) × platters/drive × marketed TB/platter = disks (million/year) × marketed TB/disk`.
+
+A physical disk is one platter, and TB/disk here includes both recording surfaces; each extra 10 million disks/year therefore supports 30–50 EB at 3–5 TB/disk, without multiplying by two surfaces or by the platter count again. [est.]
+
+| Resonac's additional 50m disks/year [est.; density assumptions, not its guidance] | Annual HDD capacity supported | Share of 2,050 EB opening HDD output |
+|---|---:|---:|
+| 3 TB/disk | 150 EB | 7.3% |
+| 3.33 TB/disk; equivalent to 40 TB across twelve platters | 167 EB | 8.1% |
+| 4 TB/disk | 200 EB | 9.8% |
+| 5 TB/disk | 250 EB | 12.2% |
+
+Seagate discloses production at more than 4 TB/disk, establishing that such recording density exists rather than that Resonac's entire increment will achieve it; the 3–5 TB range remains our product-mix sensitivity, and an illustrative 80% effective realisation would yield 120–200 EB rather than 150–250 EB. [IR; scenario est.] [Seagate production release](https://investors.seagate.com/news/news-details/2026/Seagate-Delivers-Industrys-Highest-Capacity-Hard-Drives-with-Next-Generation-Mozaic-4/default.aspx)
+
+The disk increase can raise storage output by accommodating more platters in existing drive production, more completed drives, or both; with an illustrative starting 160m disks supporting 16m ten-platter drives, the allocation is:
+
+| Use of the additional 50m disks [est.] | Extra disks consumed by the existing 16m drives | Additional completed drive-equivalents supported |
+|---|---:|---:|
+| Ten platters throughout | 0 | 5.00m |
+| Existing drives retain ten; only additional drives use twelve | 0 | 4.17m |
+| All covered drive production moves from ten to twelve | 32m | 1.50m; 18m remaining disks ÷ twelve |
+
+The last row raises drive-equivalents from 16m to 17.5m, or 9.4%, because it assumes a full-base increase in platter content; under the small-conversion premise, most extra disks remain available for additional drives instead, so this 9.4% result cannot stand in for every deployment case. [est.] Increasing platters/drive raises TB/drive even at unchanged recording density, but that benefit is already captured in the disk count; only higher TB per physical disk is an independent density multiplier.
+
+### How much of the assumed drive expansion is covered?
+
+The 90.0m → 97.4m nearline-unit scenario requires approximately 7.4m additional drives/year, and its disk requirement can be tested against Resonac's 50m increment by assuming ten starting platters and separating extra drives from additional platter content in the existing production base. [est.]
+
+| Content assumption for the unit-growth scenario [est.] | Extra disks required annually | Residual beyond Resonac's 50m addition |
+|---|---:|---:|
+| All drives retain ten platters; density can still improve | 74m | 24m |
+| New drives use twelve; 5–10% of existing drives move to twelve | 98–107m | 48–57m |
+| New drives use twelve; 50% of existing drives move to twelve | 179m | 129m |
+
+Thus the quantified disk addition covers approximately 67% of the assumed unit expansion's media requirement with unchanged platter count, 47–51% with limited twelve-platter migration, or 28% with broad twelve-platter migration; the remainder requires further captive or merchant media output, and every case still needs compatible heads, suspensions, assembly and testing. [est.] These are physical-quantity comparisons, not a claim that Resonac can supply every manufacturer's proprietary recording system; HOYA substrates, NHK suspensions, TDK heads and Resonac disks are serial production inputs and cannot be added as separate pools of HDD exabytes.
+
+Capacity migration includes ePMR, MAMR, HAMR, additional platters and shingling: WD targets 40 TB UltraSMR ePMR volume in H2 2026 and HAMR ramping in 2027, while Toshiba targets 40 TB with twelve platters and MAMR in 2027, so restricting the analysis to HAMR conversions would omit other routes to higher TB/drive. [IR] [WD roadmap](https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-02-03-western-digital-accelerates-storage-innovation-for-ai-era) · [Toshiba outlook](https://www.toshiba-storage.com/wp/wp-content/uploads/2026/03/TOSHIBA_Article-Storage-Trends-2026.pdf)
+
+Seagate's 70% HAMR exabyte target would equal approximately 54–62% of its units if HAMR averaged 40 TB and other drives 20–28 TB; these illustrative unit shares cannot be substituted for a global post-2026 conversion fraction, especially because the starting mix already contains HAMR. [est.] A small converted share holds down the shipment average even when leading products advance rapidly, while a broad industry transition requires adequate component throughput and customer qualification across suppliers.
+
+Coughlin's separate higher-supply scenario implies approximately 4.95 ZB annual HDD shipments from a 2.7× average-capacity increase and 13% unit growth over 2025–30; its 2025 base year and all-HDD denominator differ from the 2026-based nearline cohort model, so it is an outside comparator rather than extra supply to add to the ledger. [1×: Coughlin; implied output est.] [Projection](https://www.forbes.com/sites/tomcoughlin/2026/05/30/how-has-ai-changed-hard-disk-drive-storage-demand/)
+
+## 8. Supply–demand scenarios through 2030
+
+### Disclosed-capacity contributions against the demand requirement
+
+The nearest quantified NAND phases cover approximately 14–17% of the extra annual output needed for the moderated demand case, while Resonac's disk expansion covers approximately 11–18% of the required nearline HDD increase after allowing for declining legacy output; the remaining requirement must be met by density gains on existing production and other net capacity additions, rather than being labelled either a guaranteed shortage or already funded supply. [est.]
+
+| Annual-output bridge to moderated 2030 demand [est.] | NAND | HDD |
+|---|---:|---:|
+| Opening annual output | 1,200 EB | 2,050 EB |
+| Moderated demand to supply | 2,066 EB | 3,422 EB |
+| Net increase required | 866 EB | 1,372 EB |
+| Declining legacy output to replace | 0 | 52 EB |
+| Required increase in the growing production pool | 866 EB | 1,423 EB nearline |
+| Quantified additions at assumed density and full realisation | 121–151 EB; 80,000 WPM phases | 150–250 EB; Resonac's 50m disks |
+| Remaining output required from existing-production density and other additions | 715–746 EB | 1,173–1,273 EB |
+
+Existing-production density can supply a large part of that residual without another greenfield factory: converting half the opening NAND throughput at 1.6–2.0× good-bit density adds 360–600 EB, leaving 115–386 EB still required after the nearest quantified wafer phases; for HDD, every 100m existing disks upgraded from the illustrative opening 2.11 TB/disk to 4 TB/disk adds approximately 189 EB without increasing disk count. [est.] The latter starting density is the model's 21.1 TB/drive divided by an assumed ten platters, not a measured global disk mix or Resonac customer specification.
+
+The project contributions in this bridge are components of the aggregate production scenarios below, never additions on top of them; the broader +20% net-wafer and +8.2% nearline-unit assumptions require the residual capacity identified in §5 and §7, while unquantified Singapore, M17, K3 and captive HDD projects remain unresolved rather than zero. [est.] Calculations, phase alternatives and the platter-allocation bridge are retained in [[Research/2026-09-07 - NAND HDD Disclosed Capacity to Exabytes - synthesis]] and [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/model-results.json]].
+
+### Migration determines the response of the production base
+
+The supply matrix holds net NAND-wafer growth at 20% and nearline HDD-unit growth at 8.2%, then varies the share of starting production adopting higher storage intensity; these throughput assumptions are not fully verified by supplier disclosures, and the conversion rows are operating sensitivities rather than probabilities inferred from announced capex. [est.] Separate moderated and strong-demand paths test whether ordinary storage growth absorbs the resulting output before any additional AI-media overlay.
+
+| Share of opening throughput converted by 2030 [est.] | NAND supply, ZB/year | NAND growth from 1.20 ZB | Total HDD supply, ZB/year | HDD growth from 2.05 ZB |
+|---|---:|---:|---:|---:|
+| Constrained migration: 5–10% | 1.620–1.800 | +35–50% | 2.380–2.629 | +16–28% |
+| 25% sensitivity | 1.764–1.980 | +47–65% | 2.720–3.019 | +33–47% |
+| 50% sensitivity | 1.944–2.280 | +62–90% | 3.145–3.669 | +53–79% |
+| 75% sensitivity | 2.124–2.580 | +77–115% | 3.570–4.319 | +74–111% |
+
+All new/converted NAND throughput uses 1.6–2.0× starting good-bit density and HDD 40–50 TB; these are scenario bands, not confidence intervals, and none is presented as an empirically established central forecast. Holding nearline drive units completely flat still gives 2.848–3.298 ZB of all-HDD supply at 50% conversion, +39–61%, so much of the bit response can come from the existing unit-production footprint. [est.]
+
+### Moderated demand and strong-demand scenarios
+
+The strong-demand NAND path starts at 1,200 EB / 95.5% sufficiency, approximately 1,257 EB desired purchases, then grows 19% annually; HDD starts at 2,050 EB and grows 20%, calibrated against §4 but not independently established as a consensus forecast. [est.] [Starting-shortage estimate](https://www.trendforce.com/presscenter/news/20260721-13148.html) The moderated scenario lets half of opening NAND demand grow 20% and half 5%, and nearline HDD grow 15% while legacy declines 10%; these are illustrative segment weights and rates, yielding aggregate CAGRs of 13.2% and 13.7%. [est.]
+
+| 2030 balance at an illustrative 50% conversion [est.] | NAND | HDD |
+|---|---:|---:|
+| Annual supply | 1.944–2.280 ZB | 3.145–3.669 ZB |
+| Segmented moderation demand | 2.066 ZB | 3.422 ZB |
+| Supply / moderation demand − 1 | −5.9% to +10.3% | −8.1% to +7.2% |
+| Strong demand | 2.520 ZB | 4.251 ZB |
+| Supply / strong demand − 1 | −22.9% to −9.5% | −26.0% to −13.7% |
+| Strong demand plus central media | 2.562 ZB | 4.397 ZB |
+
+The strong-demand framework incorporates the embedded-media allowance in §4, with central adoption adding 42 EB NAND and 146 EB HDD above that allowance, and mass adoption adding 319 EB and 794 EB. [est.] The moderated scenario is evaluated without a separate media overlay because it has no independently specified embedded-media allocation; adding the same increment to both demand paths would imply more knowledge of their workload composition than the assumptions support.
+
+| Conversion needed with net throughput growth fixed [est.] | For segmented moderation demand | For strong demand |
+|---|---:|---:|
+| NAND, 1.6× new-cohort good bits | 67% | 130%; infeasible without another change |
+| NAND, 2.0× new-cohort good bits | 32% | 70% |
+| HDD, 40 TB new-cohort average | 66% | 115%; infeasible without another change |
+| HDD, 50 TB new-cohort average | 40% | 72% |
+
+These are reverse-engineered requirements rather than forecasts: lower actual density must be offset by more wafers or drives, stronger conversion, efficiency or weaker desired purchases, while the higher-intensity cases need materially less migration under moderated demand than under the strong-demand path. Central media within the strong-demand framework lifts the higher-intensity conversion requirements to approximately 73% NAND and 78% HDD. [est.]
+
+### Strong demand with constrained migration
+
+| Strong-demand case [est.] | Demand, ZB/year | Supply under 5–10% conversion, ZB/year | Uncovered share of desired purchases |
+|---|---:|---:|---:|
+| NAND, strong baseline | 2.520 | 1.620–1.800 | 28.6–35.7% |
+| NAND, strong baseline plus central media | 2.562 | 1.620–1.800 | 29.7–36.8% |
+| NAND, strong baseline plus mass adoption | 2.838 | 1.620–1.800 | 36.6–42.9% |
+| HDD, strong baseline | 4.251 | 2.380–2.629 | 38.1–44.0% |
+| HDD, strong baseline plus central media | 4.397 | 2.380–2.629 | 40.2–45.9% |
+| HDD, strong baseline plus mass adoption | 5.045 | 2.380–2.629 | 47.9–52.8% |
+
+`Uncovered share = 1 − supply/demand`; the signed tables above use `supply/demand − 1`, so shortages are negative there. These gaps are counterfactual desired purchases, not forecasts of permanently unfilled orders: the model has no fitted price elasticity, inventory-release path or endogenous supplier response, and combining sustained strong demand with constrained migration creates the shortage by construction.
+
+TrendForce's July outlook expects NAND sufficiency to turn positive in H2 2027 and describes memory-price pressure on smartphone/notebook demand, providing an opposing near-term view rather than validation of a multi-year shortage. [web: trendforce.com] [July outlook](https://www.trendforce.com/presscenter/news/20260721-13148.html) Late-period fabs can still undershoot, but scarcity must be demonstrated through realised good bits and qualified enterprise availability rather than inherited from the restrained-conversion assumption.
+
+### HDD substitution depends on spare flash and workload economics
+
+Under the low-conversion stress, NAND has no surplus available to absorb the HDD gap; shifting an illustrative 10% of the central HDD shortfall to flash would require another 191–218 EB of raw NAND after the 1.08× raw/host adjustment, on top of the NAND deficit, whereas broader migration and moderated demand can leave some flash available. [est.] This is a substitution sensitivity excluded from the demand totals, and tape, colder placement, less replication where appropriate, higher occupancy and purchase deferral can absorb pressure without equivalent NAND purchases.
+
+Relative HDD scarcity can strengthen the case for capacity flash, but component investment and ePMR/MAMR/HAMR migration also increase HDD's supply response; the cost comparisons in §3 show why a manufacturing constraint does not establish bit-cost convergence or make every archive economical to retain on NAND.
+
+### Growth required to absorb output is different from filling installed drives
+
+| Capacity definition [est.] | Annual output to absorb | Desired-demand growth required from the opening calibration |
+|---|---:|---|
+| Today's NAND throughput, unchanged technology | 1,200 EB | None; normalised desired purchases already exceed output |
+| Constrained-migration NAND, including +20% wafers | 1,620–1,800 EB | +28.9–43.3% cumulative; 6.6–9.4% CAGR |
+| 50% conversion NAND sensitivity | 1,944–2,280 EB | +54.7–81.5% cumulative; 11.5–16.1% CAGR |
+| Constrained-migration total HDD | 2,380–2,629 EB | +16.1–28.3% cumulative; 3.8–6.4% CAGR |
+| 50% conversion total HDD sensitivity | 3,145–3,669 EB | +53.4–79.0% cumulative; 11.3–15.7% CAGR |
+
+NAND's demand-growth threshold is below its output-growth rate because the opening calibration includes unmet demand, while a fixed installed pool fills when stored bytes grow by `1/current occupancy − 1`; neither relationship identifies today's global installed occupancy, and annual new production cannot be substituted for the accumulated stock of drives already deployed.
+
+| Assumed installed-capacity occupancy [est.] | Additional stored bytes to fill that fixed pool |
+|---|---:|
+| 60% | +66.7% |
+| 70% | +42.9% |
+| 80% | +25.0% |
+| 90% | +11.1% |
+
+For an expanding fleet, `capacity[t] = capacity[t−1] × (1−retirement) + shipments[t]`, so stored-byte growth needed to preserve occupancy equals `shipments / opening capacity − retirement`; an illustrative 12 ZB pool, 3.16 ZB host-capacity additions and 8% retirement requires 18.3% stored-byte growth, not 26.3%. [est.] No annual conversion timing has been imposed, so the endpoint sensitivities cannot be summed into a cumulative shipment or installed-fleet forecast through 2030.
+
+IDC figures reproduced in Huawei's 2025 digitalisation report project installed storage from 10.2 ZB in 2024 to 19.3 ZB in 2029, approximately 13.6% CAGR, while annual generated/replicated data grows from 173.4 to 527.5 ZB; this older, broader-scope stock forecast is an outside comparison, not a measured global vacancy rate or a forecast of annual NAND/HDD purchases. [web: huawei.com, citing IDC] [Figure 23](https://www-file.huawei.com/admin/asset/v1/pro/view/15f502d6621c4a3bade5c5d8dc188b24.pdf)
+
+### What would resolve the supply forecast?
+
+| Missing operating input | Why it changes the balance |
+|---|---|
+| Net equipped array WPM by supplier after replacement and product reallocation | Completes or falsifies the +254,000-WPM residual rather than treating every new building as additional production |
+| Good bits per migrated cohort, with yield and sustained throughput | Distinguishes an advertised density improvement from realised bit supply |
+| Shipment-weighted TB/drive and qualified head/media/test capacity | Tests broad migration without assuming new assembly plants or substituting exabyte shares for unit shares |
+| Retained bytes, device capacity per shipment and storage-demand elasticity | Tests whether the strong-demand comparator is achieved after price, efficiency and retention responses |
+| Qualified eSSD availability and customer acceptance | Determines whether aggregate supply relief reaches the portfolio's higher-value products |
+
+The strongest case against a broader supply response is that denser processes consume more equipment time and cleanroom while customer qualification delays sellable output, a risk raised by Micron and Seagate rather than removed by their investment plans; conversely, replacement production and component-intensity growth oppose the premise that most existing throughput stays technologically frozen. We have high confidence in the accounting, medium confidence in disclosed project timing as management targets, and low confidence in a precise global net-capacity or conversion endpoint; the investment case must therefore survive a demand/migration matrix rather than depend on one asserted scarcity forecast.
+
+## Portfolio implications
+
+| Live holding or related exposure | Storage-demand and supply exposure | Investment limitation |
+|---|---|---|
+| [[Theses/SNDK - SanDisk]] and [[Theses/285A - Kioxia]]; both Low-weight positions in [[Live Portfolio]] | Long-duration scarcity depends on net wafer additions, realised migration and qualified enterprise availability, rather than aggregate generated-media volume | Large generated-byte totals do not independently prove a shortage through 2030 or permanent peak margins |
+| [[Theses/000660 - SK Hynix]]; High-weight position | Dalian and M17 are part of the supply response; reported Dalian equipment capacity and eventual design must not be added together | NAND media demand is not a direct forecast for HBM pricing, and the portfolio's larger memory exposure carries distinct DRAM/HBM risks |
+| [[Theses/NVDA - Nvidia]] | Fast storage can raise GPU utilisation and enable larger inference working sets | A valuable storage layer need not be owned by one NAND supplier, and efficiency can reduce storage per task |
+| [[Theses/NET - Cloudflare]] and [[Theses/NBIS - Nebius Group]] | More media can increase storage/service demand, but hardware scarcity is also an input-cost and capacity-planning problem | A rising NAND price is not automatically bullish for the service buyer; pass-through and retention pricing matter |
+| [[Theses/PLTR - Palantir]] | Persistent enterprise context can be valuable without video-scale bytes | Economic value of an agent's memory should not be used as a proxy for physical NAND demand |
+
+Portfolio weights above are the live holdings-table classifications, not a recommendation to rebalance. The sector-level work belongs with [[Sectors/NAND Memory & Storage]], while the HBM/NAND distinction should remain explicit in [[Sectors/DRAM & HBM Memory]] rather than allowing a common 'AI memory' label to erase different supply cycles.
+
+## Mental Models
+
+| Lens consulted | Hypothesis | Adversarial test |
+|---|---|---|
+| [[Mental Models/Generalist - Overview]]: cyclicality versus structural change; outside view; expectations; Jevons | Lower generation cost can increase unique retained media faster than bytes per file fall, but a structural demand source can coexist with a commodity supply cycle | Track retained physical bytes per unit of useful activity, and compare realised bit growth with demand across the production and retention scenarios |
+| [[Mental Models/Industry - Semiconductors]]: capital cycle, architecture, geopolitical segmentation and supply lag | NAND migration and new fabs create delayed supply, while Chinese output can affect global clearing without full Western qualification | The thesis weakens if good-bit growth and qualified eSSD availability accelerate before retained-byte demand; announced capex alone is insufficient in either direction |
+| [[Mental Models/Lens - Automation & AI Readiness]] | Persistent agent and user context creates a new corpus, but structured state and cold payloads can carry the same functional value with different storage intensity | Ask whether retained GB and durable-flash allocation rise with agent adoption, not merely whether the service becomes more useful |
+| [[Mental Models/Lens - Value Layer Monopoly]] | Flash can be a necessary performance layer without any individual NAND supplier owning an unbypassable monopoly | Qualification, contractual protection and customer switching costs must survive aggregate bit relief; indispensability of the medium is not proof of permanent supplier rent |
+
+[[Mental Models/Industry - Semiconductors]] #19 directs attention to operating throughput: translate additional wafers and disks into annual good storage output, separate density on existing production, and reconcile the residual against the aggregate throughput assumption; component expansion can be absorbed by content per drive, while a new NAND cleanroom can replace existing production. Model #4 tests whether competitive cost pressure forces broader migration, and #3 examines the margin risk from delayed capacity additions. [[Mental Models/Generalist - Overview]] [G-10] challenges both aggressive whole-base density growth and a scarcity conclusion drawn from an incomplete project subtotal; low visibility into unquantified fabs is not evidence of zero output, while mature nameplate is not evidence of timely qualified shipments.
+
+## Related Research
+
+- [[Research/2026-09-07 - NAND HDD Disclosed Capacity to Exabytes - synthesis]]: reported wafer phases and disclosed disk additions translated into annual EB, with residual capacity and demand requirements.
+- [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/capacity-model.py]] and [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/model-results.json]]: reproducible quantity/density bridge; [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/nand-wafer-additions.csv]], [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/hdd-disk-additions.csv]], [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/hdd-platter-allocation.csv]], [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/hdd-unit-capacity-bridge.csv]], [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/demand-capacity-bridge.csv]] and [[Research/Models/2026-09-07 - NAND HDD Capacity to Exabytes/nand-conversion-subtotals.csv]].
+- [[Research/2026-09-07 - NAND HDD Fab and Retrofit Reconciliation - synthesis]]: supplier/project ledger, gross-to-net residual, component-content adjustment and demand/migration comparison.
+- [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/reconciliation-model.py]]: reproducible source ledger, endpoint sensitivities and input-integrity checks.
+- [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/project-ledger.csv]]: named additions, retrofits, reported phases and exclusions; unknown net capacities remain blank.
+- [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/wafer-bridge.csv]]: reported gross additions and residual to the assumed net-wafer endpoint.
+- [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/model-results.json]]: unrounded project and scenario calculations, with [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/supply-sensitivities.csv]], [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/2030-balance.csv]] and [[Research/Models/2026-09-07 - NAND HDD Fab Reconciliation/conversion-requirements.csv]].
+- [[Research/2026-09-07 - NAND HDD Conversion and Supply Demand - synthesis]]: production-cohort scenarios and evidence on manufacturing migration.
+- [[Research/Models/2026-09-07 - NAND HDD Conversion Scenarios/conversion-model.py]]: reproducible cohort calculations, input validation and accounting tests.
+- [[Research/Models/2026-09-07 - NAND HDD Conversion Scenarios/model-results.json]]: conversion inputs, thresholds and unrounded results.
+- [[Research/Models/2026-09-07 - NAND HDD Conversion Scenarios/2030-balance.csv]]: demand scenarios crossed with production-cohort supply cases.
+- [[Research/Models/2026-09-07 - NAND HDD Conversion Scenarios/supply-cohorts.csv]]: unconverted, converted and additional-throughput supply bridge.
+- [[Research/Models/2026-09-07 - NAND HDD Conversion Scenarios/demand-paths.csv]]: annual baseline and media-demand paths.
+- [[Research/2026-09-06 - NAND HDD and AI Media to 2030 - synthesis]]: media-demand assumptions, source limitations and model methodology.
+- [[Research/Models/2026-09-06 - NAND HDD 2030/annual-balance.csv]]: annual supply, demand, media increments and balances for all scenarios.
+- [[Research/Models/2026-09-06 - NAND HDD 2030/media-cohorts.csv]]: generated flows, retained stocks, working sets and annual purchases.
+- [[Research/Models/2026-09-06 - NAND HDD 2030/model.py]]: standard-library Python model with exposed assumptions and accounting tests.
+- [[Research/Models/2026-09-06 - NAND HDD 2030/model-results.json]]: complete machine-readable inputs and unrounded results.
+- [[Research/2026-07-12 - SNDK - Industry Context (Cost, HBF, Supply-Demand to 2030) Deep Dive]]: industry context, cost structure, HBF and long-term supply–demand research.
+
+## Bottom line
+
+AI-generated media can add tens of EB of annual NAND demand in a central adoption case and hundreds under mass adoption, but useful persistent libraries can combine small flash working sets with much larger cold HDD corpora; retention policy, byte intensity, media placement and substitution for conventional content determine the incremental hardware purchases, while a provider's promise to save a conversation does not establish an all-flash storage obligation.
+
+A 50% production-conversion sensitivity produces NAND growth of 62–90% and HDD growth of 53–79% by 2030 under the assumed net throughput paths, sufficient to accommodate moderated demand within the density bands but insufficient for the strong-demand case. [est.] Supplier disclosures identify material fab and component investments without establishing complete net operating capacity, so the investable question is how quickly good-bit output and qualified enterprise availability grow relative to retained-byte demand; neither perpetual scarcity nor NAND/HDD bit-cost parity follows from AI adoption alone.
+
+## Log
+
+### 2026-09-06
+- Deepened NAND/HDD supply–demand and AI-media retention: central 2030 NAND increment +42 EB, mass adoption +319 EB; added cohort model and Mental Models tests — conviction unchanged; media upside does not remove supply-cycle risk. Snapshot: [[_Archive/Snapshots/AI Generated Media and Storage (pre-deepen 2026-09-06-220903)]].
+
+### 2026-09-07
+- Deepened supply decomposition: NAND +20% wafers and +84% good bits/wafer; nearline HDD +8% units and +94% TB/drive through 2030 — conviction unchanged; assumptions unchanged. Snapshot: [[_Archive/Snapshots/AI Generated Media and Storage (pre-deepen 2026-09-07-193302)]].
+
+- Deepened conversion cohorts: NAND +35–50%, HDD +16–28% to 2030; unchanged baseline demand leaves 29–36% / 38–44% gaps; #19/[G-10] migration checks updated — conviction unchanged; conversion shares unverified. Snapshot: [[_Archive/Snapshots/AI Generated Media and Storage (pre-deepen 2026-09-07-200602)]].
+
+- Deepened fab/retrofit ledger: +254k net NAND WPM remains unreconciled; HDD component growth need not add units; #19/[G-10] updated — conviction unchanged; migration and demand remain conditional. Snapshot: [[_Archive/Snapshots/AI Generated Media and Storage (pre-deepen 2026-09-07-211527)]].
+
+- Deepened capacity-to-EB bridge: reported 80k WPM supports +121–151 EB/year; Resonac +50m disks supports +150–250 EB/year [est.]; #19/[G-10] clarified — conviction unchanged; net ramps remain unverified. Snapshot: [[_Archive/Snapshots/AI Generated Media and Storage (pre-deepen 2026-09-07-222022)]].

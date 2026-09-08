@@ -6,7 +6,7 @@ status: monitoring
 conviction: medium
 sector: Product Tankers & Maritime Shipping
 ticker: STNG
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # STNG — Scorpio Tankers
@@ -158,8 +158,8 @@ During the Iran-Iraq Tanker War, 451 attacks were carried out on merchant vessel
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$3.95B | As of April 13, 2026 |
-| Stock Price | ~$79 | 52-week range: $30.63 - $81.85 |
+| Market Cap | ~$3.99B | As of April 13, 2026 |
+| Stock Price | ~$80 | 52-week range: $30.63 - $81.85 |
 | Fleet Size | 90 vessels | 34 LR2, 42 MR, 14 Handymax |
 | Avg Fleet Age | 10.1 years | Industry avg ~12-13yr; 17% of global fleet >20yr |
 | Net Cash | ~$334M | From $3.1B net debt in 2021 |
@@ -168,7 +168,7 @@ During the Iran-Iraq Tanker War, 451 attacks were carried out on merchant vessel
 | Q1 2026 TCE (LR2) | $51,000/day | Pool/spot rate |
 | Q1 2026 TCE (MR) | $32,000/day | Pool/spot rate |
 | Q1 2026 TCE (Handy) | $34,000/day | Pool/spot rate |
-| FY2025 Revenue | ~$938M+ | Q4: $252.7M (+31.5% YoY) |
+| FY2025 Revenue | ~$938M | Q4: $252.7M (+31.5% YoY) |
 | FY2025 Adj. EBITDA | ~$568M | Q4: $151.6M |
 | FY2026E EPS | $3.06-$11.10 | Wide range reflects scenario dependence |
 | P/NAV | ~0.9-1.05x | Compressed from 0.7-0.85x discount |
@@ -252,6 +252,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$3.95B→~$3.99B. Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20260902-220924)]]
 ### 2026-04-15 (Comprehensive thesis rebuild)
 - Template restructure: Added Outstanding Questions, Business Model, Industry Context. Consolidated all LLM exports. Tightened non-consensus insights from 9 to 5.
 - Data update: Stock ~$77 ($3.96B mcap), fleet corrected to 90 vessels, net cash $334M, $11,000/day breakeven, Q1 TCE LR2 $51K/MR $32K, $375M convertible at $100.39, 2 VLCC orders ($128M each), orderbook 19% of fleet, Hafnia 13.97% TORM stake.

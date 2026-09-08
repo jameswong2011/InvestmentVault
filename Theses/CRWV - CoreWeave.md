@@ -2,12 +2,12 @@
 publish: true
 date: 2026-05-15
 tags: [thesis, neoclouds, GPU-as-a-Service, AI-infrastructure, CRWV]
-status: monitoring
+status: active
 conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: CRWV
 source: CoreWeave Q1 2026 earnings (May 7 2026, $2.08B revenue, $99.4B backlog), DDTL 4.0 facility disclosure (March 2026, $8.5B IG-rated GPU-collateralized debt), NVIDIA $2B follow-on equity investment (January 2026), [[Research/2025-06-09 - CRWV - CoreWeave Deep Dive]]
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # CRWV - CoreWeave
@@ -106,7 +106,7 @@ CoreWeave sits in the **non-hyperscaler GPU infrastructure layer**, between NVID
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$48B (~$120/share, ~490M shares) | Mid-Q2 2026; range $43-200 12-month analyst targets |
+| Market Cap | ~$45B | Mid-Q2 2026; range $43-200 12-month analyst targets |
 | EV/Revenue (FY26E) | ~6.5x ($59B equity + $21.6B debt - $1.6B cash = $79B EV / $12-13B FY26 revenue) | Premium to AWS/Azure-comp (3-5x) but discount to early Snowflake-comparable hypergrowth (12-15x) |
 | Revenue Growth (FY25→FY26E) | $5.13B → $12-13B = +134-153% | Q1 2026 +112% YoY; backlog 17x current revenue suggests multi-year continuation |
 | Gross Margin (FY25) | 71.7% | Pre-D&A and pre-interest; the 56% adj EBITDA margin is post-SG&A but pre-D&A/interest |
@@ -268,7 +268,12 @@ The drivers that break the thesis:
 - [[Research/2026-08-17 - SNDK MU SPCX - PhotonCap Aschenbrenner Baker 13F - deep-dive]]: named in the Baker book parse; no active-MW or residual-value print in this 13F
 - [[Research/2026-08-15 - CRWV - Stress Test]]: late-cycle GPU-rental + leverage; Q2 backlog does not retire model
 - [[Research/2026-08-26 - NBIS CRWV IREN vs Neocloud Complex - Competitive Comparison]]: twelve-name comparison; coordination proof (1.5 GW active, +25% list vs +17% input) against credit (covenant-lite over on the $2.6B facility); CRWV is the tenant at APLD 400 MW and CORZ 590 MW
+- [[Research/2026-08-29 - NVDA NBIS - Denies Pausing AI Compute Partnership - news]]: ACP denial vs WSJ pause; tenant-control optics risk for neoclouds
+- [[Research/2026-08-29 - NBIS CRWV IREN - Neocloud Tape on Nvidia ACP Pause Report - news]]: CRWV/NBIS/IREN fell on Nvidia revenue-share pause report
 
+- [[Research/2026-08-31 - NBIS CRWV NVDA - SemiAnalysis Neocloud Security ClusterMAX - deep-dive]]: SemiAnalysis ClusterMAX 3.0 security chapter — isolation/patch as CISO gate, not TCO badge
+
+- [[Research/2026-09-02 - NBIS - Nscale 3B IG Debt Package - news]]: Nscale ~$3B IG delayed-draw (JPM/GS) for Ward Co / Madison Co; Rubin inside bank paper; backlog→cash falsifier
 ## Log
 ### 2026-05-15
 - Initial thesis created. Conviction: medium — best-in-class operating execution (56% adj EBITDA margin, $99.4B backlog, IG-rated GPU-collateralized debt) is genuinely impressive, but the structural setup (67% Microsoft concentration, $46B liabilities vs $3.3B equity, NVIDIA's 13% equity stake as vendor-financing flywheel, OpenAI's $22.4B contract serviceability, second-cycle DDTL re-rent risk) keeps this from being a high-conviction long. Sized as a credit-risk position, not a pure AI demand position; the trade is "long the cleanest neocloud equity while short its counterparty-concentration credit risk via NVDA pair or sector hedges." Primary sources: CoreWeave Q1 2026 earnings ($2.08B revenue +112% YoY, $99.4B backlog, $40B+ Q1 new commitments), DDTL 4.0 disclosure ($8.5B at A3/A-low IG ratings), NVIDIA $2B follow-on equity Jan 2026 (13% stake, $4.7B value), [[Research/2025-06-09 - CRWV - CoreWeave Deep Dive]], [[Sectors/Neoclouds & GPU-as-a-Service]].
@@ -333,3 +338,17 @@ The drivers that break the thesis:
 
 ### 2026-08-26 (/compare)
 - Comparison [[Research/2026-08-26 - NBIS CRWV IREN vs Neocloud Complex - Competitive Comparison]]: best coordination proof in the complex (1.5 GW active, +~500 MW in Q2, list +25% vs Nvidia +17%, ~8 pts kept above the layer below) against the worst credit (the $2.6B facility repriced +100–125bp with a 1.35x DSCR maintenance covenant; Jefferies / Citi Buy→Hold; CDS round-trip 452→~855bp [T2]) — conviction unchanged (medium, monitoring): operating leg strengthened, credit leg weakened, net flat.
+
+### 2026-08-27
+- Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium). Neoclouds sector note annotation corrected (was mislabeled draft).
+
+### 2026-08-29
+- [[Research/2026-08-29 - NVDA NBIS - Denies Pausing AI Compute Partnership - news]]: Same ACP-optics risk as peers (tenant-approval / steering); denial keeps $36B take-or-pay stock live and is not a cancelled offtake — Insight #3 vendor-financing-as-validation still the live flag — conviction unchanged (medium).
+- [[Research/2026-08-29 - NBIS CRWV IREN - Neocloud Tape on Nvidia ACP Pause Report - news]]: Early-Friday tape on WSJ pause/shelve; first named ACP partners Sharon AI / Firmus; CRWV $8.5B Meta-backed March loan + $6.3B leftover-capacity deal cited as circular-financing overlay — not a cancelled offtake — conviction unchanged (medium).
+
+### 2026-09-01
+- [[Research/2026-08-31 - NBIS CRWV NVDA - SemiAnalysis Neocloud Security ClusterMAX - deep-dive]]: SemiAnalysis ClusterMAX security audit — tenant isolation as a fifth differentiation axis beside power/credit/goodput; ranks not re-issued here — conviction unchanged (medium).
+
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$48B (~$120/share, ~490M shares)→~$45B. Snapshot: [[_Archive/Snapshots/CRWV - CoreWeave (pre-numbers 20260902-220341)]]
+- [[Research/2026-09-02 - NBIS - Nscale 3B IG Debt Package - news]]: Peer funding — Nscale ~$3B IG delayed-draw beside CRWV's large GPU-backed facilities; sector rail is bank debt underwriting HW+offtake — conviction unchanged (medium).

@@ -7,7 +7,7 @@ conviction: medium
 sector: PropTech & Real Estate Marketplaces
 ticker: OPEN
 source: Multi-source synthesis (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # OPEN — Opendoor Technologies
@@ -103,11 +103,11 @@ Opendoor's ~67% share of the dedicated iBuyer segment sounds commanding, but the
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$4.77 | 52-week range: $0.51 - $10.87 |
-| Market Cap | ~$3.7B | 958M shares outstanding |
-| EV/Revenue (TTM) | ~1.0x | FY2025 revenue $4,371M |
+| Stock Price | ~$3.04 | 52-week range: $0.51 - $10.87 |
+| Market Cap | ~$2.9B | 958M shares outstanding |
+| EV/Revenue (TTM) | ~0.5x | FY2025 revenue $4,371M |
 | Revenue Growth | -15.2% YoY | FY2025 $4,371M vs FY2024 $5,153M |
-| Gross Margin | ~7.9% | Q4 2025: 7.7% (up 50bps QoQ) |
+| Gross Margin | ~8.3% | Q4 2025: 7.7% (up 50bps QoQ) |
 | Contribution Margin | 1-4.8% | Q4 2025: 1% (legacy inventory clearing); target: 5-7% |
 | Adj. EBITDA (Q4 2025) | -$43M | Q2 2025 was +$23M (first positive since 2022) |
 | FCF (Q4 2025) | +$67M | Swung positive from -$83M YoY |
@@ -189,6 +189,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (US iBuying
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: EV/Revenue (TTM) ~1.0x→~0.5x. Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20260902-220749)]]
 ### 2026-04-15
 - Template restructure: Complete rewrite to Thesis Template format. Consolidated all LLM sources (ChatGPT, Gemini, Claude). Added 5 non-consensus insights, 8 outstanding questions, Business Model, Industry Context — conviction unchanged at low.
 - Data update: FY2025 $4,371M rev (-15%), Q4 $736M (beat), 7.7% gross margin, +$67M FCF, 1,706 homes (+46% QoQ), ~$4.93 (~$4.2B mcap), analyst median $1.60. March 2026 existing sales 9-month low, mortgage rates ~6.5%.

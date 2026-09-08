@@ -7,7 +7,7 @@ conviction: medium
 sector: Enterprise Storage Infrastructure
 ticker: PSTG
 source: Consolidated — Gemini Canvas, ChatGPT deep-dive, Claude, web research April 2026
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # PSTG — Pure Storage (Everpure)
@@ -179,16 +179,16 @@ Pure's strategic insight was recognizing that the commodity SSD layer is a **val
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$28.49B | 330M shares at ~$60.75 (April 2026) |
-| EV/Revenue (TTM) | 5.41x | Forward (FY2027): 4.74x |
-| Revenue Growth | +15.6% YoY (FY26); +18.8% guided (FY27) | Q4 FY26 accelerated to +20% |
-| Gross Margin | 70.2% (non-GAAP) | Product: 68.4%, Subscription: 76.6% |
+| EV/Revenue (TTM) | 7.61x | Forward (FY2027): 4.74x |
+| Revenue Growth | +15.6% YoY | Q4 FY26 accelerated to +20% |
+| Gross Margin | 70.2% | Product: 68.4%, Subscription: 76.6% |
 | FCF Yield | ~0.6% | $616M FCF / $21.15B market cap; 16.8% FCF margin |
-| Forward P/E | 37.6x | PEG: 0.57 — attractive relative to growth |
+| Forward P/E | 35.2x | PEG: 0.57 — attractive relative to growth |
 | Subscription ARR | $1.924B (+16% YoY) | ~45% of total revenue |
 | RPO | $3.67B (+40% YoY) | Fastest-growing visibility metric |
 | Cash & Investments | >$1.5B | Fortress balance sheet; Debt/Equity: 0.15 |
 | Customers | 14,500+ | Fortune 500: 64%, Global 2000: 42%, NPS: 84 |
-| Operating Margin | 4.2% (FY26); Q4 peak: 21.3% | Record; +390bps YoY improvement in Q4 |
+| Operating Margin | 4.2% | Record; +390bps YoY improvement in Q4 |
 | ESS Market Share | 6.8% (#4) | Double-digit growth; +13pts since 2013 |
 
 ## Management and culture
@@ -267,6 +267,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 - [[Theses/285A - Kioxia]]: NAND supply dynamics; Flash Ventures JV impacts input costs
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: EV/Revenue (TTM) 5.41x→7.61x. Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20260902-220838)]]
 ### 2026-04-16 (NAND sector research sync)
 - [NAND sector creation]: NAND Q2 2026 contract prices +70-75% QoQ (TrendForce) — significantly exceeds the +55-60% QoQ cited in current thesis. NAND supply deficit now projected to persist through 2027 (no greenfield capacity until Micron Fab 10B H2 2028). Reinforces NAND cost pressure risk on product gross margins — "lower end of 65-70%" guide may prove optimistic if Q2 pricing materializes. Counterpoint: DirectFlash's raw NAND procurement may face different pricing dynamics than commodity SSD buyers. YMTC's consumer market pressure does not affect Pure's enterprise NAND procurement. Conviction unchanged.
 

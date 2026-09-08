@@ -17,6 +17,7 @@ Place the tag immediately after the figure or at the end of the Evidence row/bul
 | Tag | Meaning | Sourcing strength |
 |---|---|---|
 | `[FMP]` | Financial Modeling Prep API | structured, high |
+| `[Quartr]` | Quartr MCP (standardized financials, filings, transcripts — per `_shared/quartr.md`) | structured, high — carries a click-to-verify deep link |
 | `[10-K]` `[10-Q]` `[8-K]` | named SEC filing | primary, high |
 | `[filing]` | unspecified regulatory filing | primary |
 | `[IR]` | company IR deck / press release | primary-ish (company-framed) |

@@ -7,7 +7,7 @@ conviction: medium
 sector: Industrial IoT & Connected Operations
 ticker: IOT
 source: Vault research synthesis + web search (investor.samsara.com, G2, SaaStr, MIT News, IDC, Samsara Safety Report)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # IOT — Samsara
@@ -151,8 +151,8 @@ Safety is both the primary customer value proposition and a regulatory tailwind.
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$37 | Down ~40% from 52-wk highs |
-| Market Cap | ~$21.2B | |
+| Stock Price | ~$39 | Down ~40% from 52-wk highs |
+| Market Cap | ~$22.5B |  |
 | FY2026 ARR | $1.89B | +30% YoY |
 | FY2026 Revenue | $1.6B | +30% YoY |
 | Q4 FY2026 Revenue | $444.3M | +28% YoY |
@@ -250,6 +250,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (physical-
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$21.2B→~$22.5B. Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20260902-220601)]]
 ### 2026-04-15
 - [Thesis created]: Built from vault research + web search. Framing: Samsara as physical operations system-of-record mispriced as fleet mgmt. Q4 FY2026 integrated ($444.3M rev, $1.89B ARR, FY2027 guide $1.97B). Conviction medium — strong moat offset by growth deceleration and Motive convergence.
 

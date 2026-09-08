@@ -8,7 +8,7 @@ sector: Indian Digital Conglomerates
 ticker: RELIANCE
 fmp_symbol: RELIANCE.NS
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # RELIANCE — Reliance Industries
@@ -174,15 +174,15 @@ The advantage is cross-subsidization and integrated capital allocation: O2C cash
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ₹1,308 | Down ~19% from 52w high ₹1,608; 52w low ₹1,156 |
-| Market Cap | ~₹17.7T (~$210B) | S&P credit rating: A- |
-| EV/EBITDA | ~13x | vs T-Mobile ~14x, Broadcom ~25x |
+| Stock Price | ₹1,313 | Down ~19% from 52w high ₹1,608; 52w low ₹1,156 |
+| Market Cap | ~₹17.8T | S&P credit rating: A- |
+| EV/EBITDA | ~8x | vs T-Mobile ~14x, Broadcom ~25x |
 | Revenue (FY25) | ₹9.65 lakh crore | +7.3% YoY |
 | EBITDA (FY25) | ₹1.83 lakh crore | +2.9% YoY |
 | Net Profit (FY25) | ₹80,787 crore | +2.7% YoY |
 | Q3 FY26 Revenue | ₹2.70 lakh crore | +10.5% YoY |
 | Net Debt (Sep 2025) | ₹2.37 lakh crore | Nearly doubled from ₹1.35 lakh crore (Mar 2025) |
-| Net Debt/EBITDA | 1.2x | Interest coverage 10.6x |
+| Net Debt/EBITDA | -1.3x | Interest coverage 10.6x |
 | Consumer EBITDA Share | 54% | Up from ~0% a decade ago |
 | Analyst Consensus | 33 Buy / 2 Sell | Avg target ₹1,500–1,721 (+23–41% upside) |
 | Jio Subscribers | 515.3M | +8.9M in Q3; 250M+ on 5G |
@@ -269,6 +269,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (Jio di
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: EV/EBITDA ~13x→~8x. Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20260902-220851)]]
 ### 2026-04-15
 - [Full restructure + web research]: Aligned to Thesis Template, consolidated duplicate content from LLM exports. Key new data: Samsung C&T $3B offtake, Jio IPO DRHP imminent, JioMart 1.6M daily orders (contribution-margin positive), net debt doubled to ₹2.37L cr, Indian crude $69->$113/bbl — conviction unchanged at medium.
 

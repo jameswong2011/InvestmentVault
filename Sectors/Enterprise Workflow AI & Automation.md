@@ -366,7 +366,10 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 
 - [[Research/2026-08-14 - PLTR - Pentagon 244M No-Bid Memo - news]]
 - [[Research/2026-08-15 - PLTR - HHS Biometric Sponsor Vetting - news]]: HHS/ORR Horizon = ACF Foundry instance; draft PWS, no Palantir $
+- [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Judge Lin blocks Pentagon Anthropic supply-chain designation; Maven POR rewrite tail shrinks
 
+
+- [[Research/2026-09-03 - PLTR - Army TITAN 192m Production Orders - news]]: Army TITAN production — Palantir USG 127M software/production prime + Anduril 65M hardware; 8 systems / 18 months
 ## Log
 ### 2026-04-22
 - Initial sector note created consolidating commercial workflow (ServiceNow) + defense AI OS (Palantir) under unified enterprise-AI-platform framing — from [[_Archive/Sectors/Enterprise Software]] and [[_Archive/Sectors/Defense & Geopolitics]] — pending prompt-fill of sector analysis sections.
@@ -399,3 +402,8 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 
+### 2026-08-30
+- [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Judge Lin permanently blocks Pentagon Anthropic supply-chain designation; Maven-Claude rewrite tail into Sep POR shrinks — PLTR CLOSE unfired; no sector conviction/status change.
+
+### 2026-09-03
+- [[Research/2026-09-03 - PLTR - Army TITAN 192m Production Orders - news]]: TITAN production conversion; Palantir USG 127M software/production prime; Anduril 65M hardware; 8 systems / 18 months.

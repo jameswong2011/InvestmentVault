@@ -7,7 +7,7 @@ conviction: medium
 sector: Precious Metals
 ticker: GLD
 source: Vault synthesis — central-bank reserve rotation + debasement trade + Iran-era stagflation retrace
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # GLD — SPDR Gold Shares (Physical Gold Thesis)
@@ -256,6 +256,8 @@ Path: $4,708 → $4,200 (Warsh confirmation) → $3,800 (real yields break 2.5%)
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/GLD - SPDR Gold Shares (pre-numbers 20260902-220512)]]
 ### 2026-04-24
 - Initial thesis created. Conviction: medium — structural central-bank bid + Basel III Tier 1 HQLA + debasement trade masked by cyclical Fed hawkishness; contrarian entry at $4,400–4,800 with asymmetric Fed-pivot upside toward $6,000+ by YE 2026. Commodity-adapted structure per user discretion (sections 4-5 restructured for instrument mechanics + market structure; 13-section framework retained).
 

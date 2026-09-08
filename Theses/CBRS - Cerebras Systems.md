@@ -2,12 +2,12 @@
 publish: true
 date: 2026-07-09
 tags: [thesis, semiconductors, ai-compute, CBRS]
-status: draft
+status: active
 conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: CBRS
 source: Cerebras Systems S-1 / IPO prospectus (Apr–May 2026); Q1 2026 results (23 Jun 2026); web research 2026-07-09
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # CBRS - Cerebras Systems
@@ -165,11 +165,11 @@ The fixed-cost penalty is (F/N) per request. Using the earlier **$0.003405** WSE
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$48.7B (7 Jul 2026; ~$176/sh) | Down ~54% from 14 May 2026 ATH $386 / ~$95B first-day peak; IPO raised ~$6B (largest semiconductor IPO on record) |
+| Market Cap | ~$39.1B | Down ~54% from 14 May 2026 ATH $386 / ~$95B first-day peak; IPO raised ~$6B (largest semiconductor IPO on record) |
 | EV/Revenue | ~95–100x trailing (FY25 rev $510M); ~63x on Q1-26 annualized (~$770M run-rate) | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
-| Revenue Growth | +76% FY2025 ($290M→$510M); +92% YoY Q1-26 (core $191M) | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
-| Gross Margin | 40% FY2025 (42% FY2024) | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
-| FCF Yield | negative (~−0.3%; FCF −$393M FY2025) | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
+| Revenue Growth | +76% YoY | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
+| Gross Margin | 35% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
+| FCF Yield | -2.3% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
 
 Supplemental: RPO $24.6B (≈48x FY25 revenue; 15% ≤24mo / 43% mo25–48 / 42% post-2029). Cash $701.7M (YE25). Analyst avg 12-mo PT ~$291 (range $209–$340), 10 buy / 0 sell.
 
@@ -270,9 +270,12 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 - [[Research/2026-08-17 - SNDK MU SPCX - PhotonCap Aschenbrenner Baker 13F - deep-dive]]: Atreides 3.11M Class A on the 13F is <30% of a 10.54M / 10.7%-of-SO 13G; AUM $5.0B→$14.3B is listing-visibility of private CBRS/SPCX, not a Q2 buy ticket
 - [[Research/2026-08-19 - CBRS NVDA - SemiAnalysis Cerebras CS-4 - deep-dive]]: CS-4 = WSE-3 rack refresh; 2× clock / 2× I/O / 44GB unchanged / ~4,000 tok/s/user
 - [[Research/2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news]]: parametric-yield / shmoo print; 20% compound-yield model not updated; Vicor current-multiplier colour
+- [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: CS-6 hybrid-bonded DRAM on SRAM wafer as capacity fix for SRAM-only decode
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Market Cap ~$48.7B (7 Jul 2026; ~$176/sh)→~$39.1B. Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20260902-220252)]]
 ### 2026-07-09
 - Initial thesis created. Conviction: low — fastest-inference architecture + last independent pure-play after the Nvidia–Groq deal, but 86% UAE concentration, a $24.6B backlog ~85% one customer (OpenAI), no ecosystem moat, ~100x trailing sales, and a Nov-2026 lockup cliff make this a binary, barbell-convex bet, not a compounder.
 - Mental models pass: batch-3 evidence sweep appended ## Mental Models update — SambaNova $1B Series F (Jul 8) refutes the "last independent" leg of Insight #1; binding constraint moved to data centers (Q2 GM guide 36-38%, a failure mode the thesis doesn't enumerate); Jalapeño shipped = in-house-silicon risk now hardware; scoreboard 0/3/0/3/0/3; cash-fragility leg weakened (~$8B+ post-IPO) — conviction unchanged (low); reflexivity line $150 vs Jul low $160.81, first unlock ~Sep.
@@ -310,3 +313,9 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 - [[Research/2026-08-19 - CBRS NVDA - SemiAnalysis Cerebras CS-4 - deep-dive]]: same-silicon clock-and-rack refresh doubles tok/s/user; SRAM-capacity liability intact; LOW ~3× GPU decode **dir=away / not fired** (SA 20–40×); HIGH/CLOSE no-touch — conviction unchanged (low, draft).
 - [[Research/2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news]]: clock-double as parametric-yield tell; 20% compound-yield / 60%+ HW GM unanswered; Q4 WSE-4 still open — conviction unchanged (low, draft).
 - ⚡ Trigger hit: CBRS → LOW “Rubin + Groq decode within ~3× of CS-3” — evidence-touched **away from LOW**, not fired. Flag-only; no /status.
+
+### 2026-08-27
+- Status change: draft → active — watchlist coverage-tier review; conviction unchanged (low). Added to [[Sectors/Compute & AI Compute Accelerators]] Active Theses.
+
+### 2026-08-29
+- [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: CS-6 hybrid-bonded DRAM on the SRAM wafer is framed as the capacity fix for SRAM-only decode (Insight #3 direction); CS-4 ignored — conviction unchanged (low).

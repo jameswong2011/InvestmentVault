@@ -3,7 +3,7 @@ name: ingest
 description: Ingest content into the vault as structured research notes. Accepts a URL, a local file path, `--from-brief [date]` (pick stories from an n8n Daily Intel news brief), or no arguments (batch-processes _Inbox/). Use when user shares a URL, says "clip this", "ingest", "ingest from the brief", or "process inbox".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebFetch Bash(date * mv * mkdir * ls * find * defuddle * python3 *)
+allowed-tools: Read Grep Glob Edit Write WebFetch ToolSearch mcp__quartr Bash(date * mv * mkdir * ls * find * defuddle * python3 *)
 ---
 
 Ingest raw content into the vault as structured research notes. **This skill creates research notes only — it does NOT propagate insights to theses, sector notes, or macro notes. Run `/sync` after ingesting to propagate.**
@@ -89,6 +89,10 @@ Parse $ARGUMENTS to determine mode:
 ## Mode A: URL Ingest
 
 1. **Fetch and extract** the content from the URL. Use `defuddle` for web URLs when available, otherwise use WebFetch.
+
+   **`web.quartr.com` URLs route through the Quartr MCP, never defuddle/WebFetch** (the web app is a JS shell — scraping it returns chrome, not content). Per `_shared/quartr.md` §1: ToolSearch-load the quartr tools, parse the URL's `companyId` / `eventId` / `documentId` params, then fetch the primary source directly — `read_document` for reports/filings/slides (`documentId`), `read_transcript` for transcript documents or events, `get_event_summary` when the user shared an event overview URL and wants the event (ask which document if ambiguous: an event typically carries report + slides + transcript). Large results persist to a file (`_shared/quartr.md` §4) — process from disk. The research note's `source:` keeps the user's original Quartr URL; `source_type` follows the document type (report/filing → `data` or `deep-dive` per content, transcript → route the user to `/transcript` instead if it is an earnings call for a thesis ticker — that skill owns the earnings-delta pipeline). Quartr MCP unavailable → report it; do not fall back to scraping the URL.
+
+   **Filing-hunt assist (any mode)**: when the ingest brief names a company's filing/report but carries no usable URL (e.g. "ingest NVDA's latest 10-K risk factors"), `mcp__quartr__search_documents` / `list_documents` finds the primary source directly — prefer that over a WebSearch for a hosted copy; cite the Quartr `reportUrl` in `source:`.
 2. Proceed to **Processing Pipeline** (Step 1) with the extracted content.
 3. **Post-write verification gate** (mandatory): after Processing Pipeline writes the research note, re-read it and apply the verification checks listed under `Post-write verification` below. URL ingest is HIGH-RISK for silent content corruption (paywalls, CAPTCHAs, anti-bot pages return non-error content that looks valid until you read it) — content-quality checks block on failure for this mode.
 

@@ -2,12 +2,12 @@
 publish: true
 date: 2026-04-14
 tags: [thesis, DUOL, consumer-digital, edtech, AI, gamification]
-status: monitoring
+status: active
 conviction: medium
 sector: Consumer Edtech
 ticker: DUOL
 source: Consolidated from Claude, ChatGPT, Gemini conversation exports; Quartr article; web research April 2026
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # DUOL — Duolingo
@@ -91,9 +91,9 @@ DAU/MAU ratio of 37.3%, extraordinary for a consumer app, reflecting genuine dai
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$125 | Down 77% from ATH of $540 (May 2025); up 34% from the ~$93 prior level |
-| Market Cap | ~$5.8B | |
-| P/E (TTM) | 10.5x | Based on $414M net income in FY2025 |
+| Stock Price | ~$159 | Down 77% from ATH of $540 (May 2025); up 34% from the ~$93 prior level |
+| Market Cap | ~$7.4B |  |
+| P/E (TTM) | 17.8x | Based on $414M net income in FY2025 |
 | P/E (Fwd NTM) | 32.1x | Reflects expected margin compression in 2026 |
 | EPS (TTM) | $8.48 | |
 | FY2025 Revenue | $1.04B | +39% YoY |
@@ -177,6 +177,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI tutors
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 3 material. Largest Δ: P/E (TTM) 10.5x→17.8x. Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20260902-220443)]]
 ### 2026-04-15
 - [Template restructure]: Renamed/repositioned Business Model & Product Description section per updated template — conviction unchanged.
 
@@ -216,3 +218,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI tutors
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail after multiple rebound); founder dual-class quality is consensus, not a ≤0 psychosis gap. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-08-27
+- Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium).

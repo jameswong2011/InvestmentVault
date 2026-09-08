@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: LRCX
 source: Synthesis of Q3 FY26 print (2026-04-22), 2025 Investor Day, multi-source vault research, primary web research
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # Lam Research (LRCX)
@@ -99,14 +99,14 @@ The WFE market is a five-vendor oligopoly with a non-overlapping product structu
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$416B | Spot ~$332/share, ~1.25B shares post-split |
-| EV/Revenue | ~17.8x | FY26 TTM $23.2B; FY27 cons. ~$35B; net cash |
+| Market Cap | ~$363B | Spot ~$332/share, ~1.25B shares post-split |
+| EV/Revenue | ~15.6x | FY26 TTM $23.2B; FY27 cons. ~$35B; net cash |
 | Revenue Growth | +26% YoY | Above 5-yr average; raised CY26 WFE forecast to $140B |
 | Gross Margin | ~50% | Q3 FY26 above guide; 2028 IDay target 50% |
-| FCF Yield | ~1.2% | FCF ~$4.9B trailing; capex light |
-| Forward P/E | ~35x | +86% above 5Y average ~19x (NTM FY27 $9.38; LTM 57x) |
+| FCF Yield | ~1.4% | FCF ~$4.9B trailing; capex light |
+| Forward P/E | ~31x | +86% above 5Y average ~19x (NTM FY27 $9.38; LTM 57x) |
 | Beta | 1.78 | Reflects historical memory-cycle exposure; thesis argues for compression to 1.4-1.5 with 50/50 mix |
-| Dividend Yield | ~0.31% | $1.15B FY25; 12% CAGR over 5 years |
+| Dividend Yield | ~0.36% | $1.15B FY25; 12% CAGR over 5 years |
 | Buyback | $3.31B FY25 | Active capital return; ~3-4% annual share count reduction |
 
 ## Management and culture
@@ -242,6 +242,9 @@ The market correctly prices Lam as a memory-cycle vendor that is now overrated o
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~17.8x→~15.6x. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260902-215802)]]
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$416B→~$363B. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260902-214140)]]
 ### 2026-04-29
 - Initial thesis created. Conviction: medium — strong 4-vector structural case (Akara sub-3nm ~80% share + Aether dry resist TOR at SK Hynix + Cryo 3.0/Mo ALD NAND restart + AP +40% full-stack) balanced against +86% above 5Y avg P/E, NAND restart timing risk, and China <30% guide execution risk.
 

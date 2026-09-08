@@ -8,7 +8,7 @@ sector: Semiconductor Test Equipment
 ticker: 6515
 fmp_symbol: 6515.TW
 source: Web research June 2026 — WinWay investor materials (winwayglobal.com), Digitimes, Taipei Times, CommonWealth, stockanalysis.com (TPE:6515), Simply Wall St, Goldman Sachs note (via Investing.com). Disambiguated from MA-tek / 3587.
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # 6515 - WinWay Technology
@@ -81,10 +81,10 @@ The market is fragmented (50+ socket suppliers), which is the bear's anchor, but
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$279.8B (~US$10.2B) | TWSE:6515, early-June 2026; ~36.0M shares; +680% over 12 mo; ~25% below NT$11,490 April-2026 high. Trailing P/E ~171x / forward P/E ~76x |
-| EV/Revenue | ~35x TTM / ~23x 2026E | EV ~NT$298.6B; net cash ~NT$3.4B; EV/EBITDA ~126x: rich on any horizon |
-| Revenue Growth | +35.5% FY25 (NT$7.86B) → ~+66% 2026E, ~+30% 2027E | TTM ~NT$8.54B; Q1'26 ~NT$2.98B; FY24 was +57%. 2026/27E per Goldman |
-| Gross Margin | ~43.3% (TTM) | Operating margin ~24.8%; net margin ~20.6%; EBITDA margin ~30%; EPS (TTM) ~NT$48.9 |
+| Market Cap | ~NT$254.1B | TWSE:6515, early-June 2026; ~36.0M shares; +680% over 12 mo; ~25% below NT$11,490 April-2026 high. Trailing P/E ~171x / forward P/E ~76x |
+| EV/Revenue | ~32x | EV ~NT$298.6B; net cash ~NT$3.4B; EV/EBITDA ~126x: rich on any horizon |
+| Revenue Growth | +35.5% | TTM ~NT$8.54B; Q1'26 ~NT$2.98B; FY24 was +57%. 2026/27E per Goldman |
+| Gross Margin | ~40.9% | Operating margin ~24.8%; net margin ~20.6%; EBITDA margin ~30%; EPS (TTM) ~NT$48.9 |
 | FCF Yield | ~0.2% | FCF ~NT$596M (OCF ~NT$1.12B) vs ~NT$302B cap: suppressed by capacity-expansion capex. Quality offsets: ROIC ~49.7%, ROE ~29.8%; div NT$25 (~0.3% yield) |
 
 ## Management and culture
@@ -150,6 +150,8 @@ The valuation prices multi-year flawless execution and offers no margin of safet
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~NT$279.8B (~US$10.2B)→~NT$254.1B. Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20260902-221940)]]
 ### 2026-06-08
 - Initial thesis created. Conviction: medium — world's #1 AI test-socket supplier with a world-first liquid-cooling thermal moat (sub-7nm 87% of book, AI/HPC ~42-50%) compounding on per-chip test-interface content growth, but ~171x trailing / ~76x forward P/E and ~67-80% North-American AI-customer concentration cap the case. Disambiguated from MA-tek (3587). Status draft pending `/status 6515 status draft→active`.
 

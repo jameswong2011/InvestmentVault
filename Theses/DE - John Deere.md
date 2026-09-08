@@ -2,12 +2,12 @@
 publish: true
 date: 2026-04-14
 tags: [thesis, DE, agriculture, industrials, precision-ag, autonomy, platform]
-status: monitoring
+status: active
 conviction: medium
 ticker: DE
 sector: Agriculture & Industrial Equipment
 source: Consolidated from Claude, ChatGPT, Gemini, Grok exports + web research
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # DE — John Deere
@@ -98,10 +98,10 @@ Equipment financing, operating leases, revolving credit, and crop insurance for 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$587 (Apr 13) | Down from ATH $674.19 (Feb 19 intraday) |
-| Market Cap | ~$158B | |
+| Stock Price | ~$676 | Down from ATH $674.19 (Feb 19 intraday) |
+| Market Cap | ~$182B |  |
 | 52-Week Range | $433 - $674.19 | |
-| Trailing P/E | ~32x | At trough earnings |
+| Trailing P/E | ~37x | At trough earnings |
 | Forward P/E (FY2026) | ~28-33x | On $4.5-5.0B net income guidance |
 | Q1 FY2026 EPS | $2.42 actual | vs $2.02 consensus (18% beat) |
 | Q1 FY2026 Revenue | $9.611B actual | vs $7.59B consensus (27% beat) |
@@ -113,7 +113,7 @@ Equipment financing, operating leases, revolving credit, and crop insurance for 
 | See & Spray Acres | 5M+ (2025) | Saved 31M gallons herbicide mix |
 | Automation Attach Rate | 80%+ | On new combine "ultimate" packages |
 | R&D Spend | ~$2.3B/yr | ~5-6% of revenue; +45% from 2021 |
-| Gross Margin | 35.4% | vs CNH ~21.8%, AGCO ~23-24% |
+| Gross Margin | 35.7% | vs CNH ~21.8%, AGCO ~23-24% |
 | Consensus Price Target | ~$665 | 13 Buy, 0 Sell (Stock Analysis, Apr 2026) |
 
 ## Management and culture
@@ -188,6 +188,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Trailing P/E ~32x→~37x. Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20260902-220427)]]
 ### 2026-04-15
 - [Template restructure]: Renamed and repositioned Business Model & Product Description section per template — conviction unchanged.
 - [Research sync]: Linked [[Research/2026-04-15 - DE - Investment Evaluation]] — FY2025 $45.7B (-17.8%), valuation scenarios (base $655/bull $850+/low $520) — conviction unchanged.
@@ -223,3 +225,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); 35x trough already prices the platform pipeline. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-08-27
+- Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium).

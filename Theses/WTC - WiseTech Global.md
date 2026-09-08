@@ -2,13 +2,13 @@
 publish: true
 date: 2026-04-15
 tags: [thesis, enterprise-software, WTC, logistics, supply-chain, cargowise]
-status: monitoring
+status: active
 conviction: high
 sector: Logistics & Supply Chain Software
 ticker: WTC
 fmp_symbol: WTC.AX
 source: Multi-source synthesis (ChatGPT deep research, Grok analysis, WiseTech investor presentations, web research April 2026)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
 > **Prompt:** *What is the product and revenue synergies opportunity available from combining E2Open and CargoWise.*
@@ -325,19 +325,19 @@ Last-Mile / Delivery → Consignee
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | A$34.00 | As of April 13, 2026; down ~60% from 2024 highs |
+| Stock Price | $37.65 | As of April 13, 2026; down ~60% from 2024 highs |
 | Shares Outstanding | 336.1M | |
-| Market Cap | A$11.4B (~US$8.6B) | Governance-driven discount; was ~A$33B pre-scandal |
+| Market Cap | $12.7B | Governance-driven discount; was ~A$33B pre-scandal |
 | Net Debt | ~A$3.2B | E2open acquisition entirely debt-funded |
 | Enterprise Value | ~A$16.5B (~US$10.7B) | |
 | EV/Revenue (FY2026E) | ~7.5x | On guided US$1.39-1.44B; historically traded 20-30x |
 | EV/EBITDA (FY2026E) | ~18-19x | On guided US$550-585M EBITDA |
 | H1 FY2026 Revenue | US$672M | +76% YoY; E2open contributed A$249.4M |
-| FY2026 Revenue Guidance | US$1.39-1.44B | +79-85% YoY (organic + E2open) |
+| FY2026 Revenue Guidance | $2.06B | +79-85% YoY (organic + E2open) |
 | FY2026 EBITDA Guidance | US$550-585M | ~38-41% margin |
 | CargoWise Organic Growth (H1) | 9% | Guided 14-21% for full year; H2 acceleration expected |
 | EBITDA Margin | 38% | H1 FY2026; E2open at 34% (+6pp vs. pro forma) |
-| Gross Margin | 74.8% | World-class for enterprise software; reflects cloud-native platform |
+| Gross Margin | 68.0% | World-class for enterprise software; reflects cloud-native platform |
 | Revenue Recurring % | 97% | Transaction-based + subscription |
 | Customer Churn | <1% annually | Among lowest in enterprise software globally |
 | R&D Investment | 34% of revenue | A$264M in FY2025; $940M+ cumulative over 5 years |
@@ -471,6 +471,8 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: FY2026 Revenue Guidance US$1.39-1.44B→$2.06B. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20260902-221042)]]
 - **2026-04-14**: Initial thesis created from ChatGPT deep research on CargoWise freight forwarding monopoly — conviction unchanged, Bloomberg Terminal-like lock-in thesis established.
 - **2026-04-14**: Grok tech debt/M&A analysis ingested. Research note created: [[Research/2025-11-25 - WTC - Cargowise Impact on Freight Forwarding]].
 - **2026-04-15**: Major thesis overhaul: Template restructure, consolidated all LLM sources, added Outstanding Questions/Business Model/Industry Context. Deep web research revealed governance crisis severity (White ouster Oct 2024, forced return Feb 2025, ASIC/AFP raid Oct 2025), stock down ~60% to A$37 — conviction unchanged but elevated from draft to active. H1 FY2026: US$672M rev (+76%), 38% EBITDA, E2open synergies 18 months ahead.
@@ -512,3 +514,6 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Anti-fit; §4 founder-return inverted (four independents out, White still CIO/~35%). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-08-27
+- Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (high).

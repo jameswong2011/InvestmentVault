@@ -7,7 +7,7 @@ conviction: low
 sector: Optical Networking & Photonics
 ticker: AAOI
 source: Vault synthesis 2026-05-24 (Semiconductor Portfolio Rebalancing) + AAOI Q1 2026 earnings (2026-05-07) + Culper Research short thesis + sector note positioning
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # AAOI — Applied Optoelectronics
@@ -85,13 +85,13 @@ AAOI is best understood as a vertically integrated optical components and module
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$10B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
-| Stock Price | ~$120 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
+| Market Cap | ~$8B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
+| Stock Price | ~$103 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
 | EV/Revenue | ~5-7x FY26E | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
 | Revenue Growth (CFY) | +128.3% | FY25 $455.7M → FY26E $1.1B; +128% YoY |
 | Gross Margin (Q1 2026) | 29.2% non-GAAP | Flat YoY despite 51% revenue growth; margin not scaling |
 | Q2 2026 GM Guide | 29-30% non-GAAP | Persistent flat margin signal |
-| FCF Yield | Negative | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
+| FCF Yield | -5% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
 | ROIC NTM | -22.1% | Highly negative; among worst in vault portfolio |
 | FY26 Revenue Guide | >$1.1B | Raised from prior; assumes Microsoft + Amazon + Oracle ramping |
 | FY26 Non-GAAP OI Guide | >$140M | Implies ~12.5% blended OM; below bull case 18-22% |
@@ -226,6 +226,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$10B→~$8B. Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20260902-220115)]]
 ### 2026-05-24
 - Initial thesis created. Conviction: low — AAOI is a "Western Innolight with an InP fab" but the InP fab does not protect 1.6T economics; gross margin not scaling despite 50%+ revenue growth; Microsoft concentration with Culper IP-exclusivity allegation; CPO disintermediation 2027-2028. Sized 0.5–1% of semi NAV per [[Research/2026-05-24 - Semiconductor Portfolio Rebalancing - synthesis]] Tier 5 convex-bet category.
 

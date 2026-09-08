@@ -7,7 +7,7 @@ conviction: medium
 sector: Music Streaming
 ticker: SPOT
 source: Multi-source synthesis (Claude conversation, web research, earnings data)
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # SPOT — Spotify
@@ -302,17 +302,17 @@ Even in the **full-unwind scenario** (15% probability) gross margin lands at ~29
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$513 | August 2026; down ~31% from 52-week high ($745) |
-| Market Cap | ~$105B | |
-| EV/Revenue | ~4.5x | On ~€17.2B FY2025 revenue |
+| Stock Price | ~$544 | August 2026; down ~31% from 52-week high ($745) |
+| Market Cap | ~$112B |  |
+| EV/Revenue | ~5.3x | On ~€17.2B FY2025 revenue |
 | FY2025 Revenue | ~€17.2B | +10% YoY |
-| Revenue Growth | +10% FY2025 | Q1 2026 guided at ~15% (accelerating) |
+| Revenue Growth | +10% | Q1 2026 guided at ~15% (accelerating) |
 | FY2025 Operating Income | ~€2.5B | +50%+ YoY; second consecutive profitable year |
-| Gross Margin | 32.8% (Q4) | +640bps in two years; FY2025 ~32% |
+| Gross Margin | 32.8% | +640bps in two years; FY2025 ~32% |
 | Operating Margin | ~15% | From chronic unprofitability |
 | FCF | €2.9B | 17% cash margin; record |
-| FCF Yield | ~3.7% | |
-| Forward P/E | ~41x | Compressed from ~50x at peak |
+| FCF Yield | ~3.5% |  |
+| Forward P/E | ~44x | Compressed from ~50x at peak |
 | Premium Subscribers | 290M | +10% YoY; Q1 2026 guide 293M |
 | MAUs | 751M | +38M in Q4: record quarterly net additions |
 | Premium ARPU | €4.57/month | +3% YoY; Q1 2026 guide +5-6% |
@@ -392,6 +392,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (audio 
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~4.5x→~5.3x. Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20260902-215935)]]
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: Forward P/E ~41x→~44x. Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20260902-214330)]]
 ### 2026-04-15
 - [Major thesis restructure]: Complete rewrite to Thesis Template; consolidated all LLM sources; added Summary, Outstanding Questions, Business Model, Industry Context; updated all financials to Q4 2025/FY2025; ZIP audit found no missed content — conviction unchanged (medium), status draft to active.
 

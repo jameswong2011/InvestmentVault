@@ -2,12 +2,12 @@
 publish: true
 date: 2026-05-22
 tags: [thesis, construction-tech, vertical-saas, building-construction-software, PCOR]
-status: active
+status: draft
 conviction: high
 sector: Building & Construction Software
 ticker: PCOR
 source: Multi-source synthesis — Procore FY24/Q1-26 filings, AIA Consensus Construction Forecast, ENR Top 400 contractor reports, sector competitive intelligence (Autodesk ACC, Trimble Viewpoint, SAP Industry Cloud), Davis CEO transition coverage, Datagrid acquisition rationale
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-05-24 → Addressed 2026-05-24
 > **Prompt:** *What actual value is there to adding agentic AI to the workflows of a Procore customer. Doesnt the typical Procore customer deal with physical world problems where there cannot really be an end to end automation opportunity available in the software / digital twin of the construction site. Please critically evaluate this assumption.*
@@ -113,14 +113,14 @@ The agent value proposition is real but structurally narrower than horizontal-Sa
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$9.0B | At ~$59.80/share, ~151M shares outstanding |
-| EV/Revenue | ~5.7x | FY26E revenue ~$1.51B; net cash ~$435M; TTM EV/S 6.0x; premium to software median (~2.35x) but discount to vertical-SaaS peers (Veeva 8x, Tyler 9x) |
-| Revenue Growth | 15% FY25 / guided 14.5% FY26 | Q2 +16%; deceleration is the FY25 print + guide, not a new cliff; mega-project mix improving ARPU |
-| Gross Margin | ~84% non-GAAP | Q2 GAAP 80% / non-GAAP 84%; industry-leading pure-SaaS, no services drag |
+| Market Cap | ~$9.1B | At ~$59.80/share, ~151M shares outstanding |
+| EV/Revenue | ~6.6x | FY26E revenue ~$1.51B; net cash ~$435M; TTM EV/S 6.0x; premium to software median (~2.35x) but discount to vertical-SaaS peers (Veeva 8x, Tyler 9x) |
+| Revenue Growth | 14.8% | Q2 +16%; deceleration is the FY25 print + guide, not a new cliff; mega-project mix improving ARPU |
+| Gross Margin | ~80% | Q2 GAAP 80% / non-GAAP 84%; industry-leading pure-SaaS, no services drag |
 | FCF Yield | ~3% | FCF margin ~20% TTM / 19.5% FY26 guide on $1.51B; ~$295M FCF |
 | NRR | ~110% | FY25 106% (annual); Q2 GRR 95%; no intra-year NRR: 1pt above 105% LOW line |
 | Customers | ~16,000+ | Total count discontinued; $100K+ ARR customers 2,871 (+14% YoY) as of 2026-06-30 |
-| Operating Margin (non-GAAP) | ~21% | Q2 21%; FY26 guide 18.5–19%; FY27 25%: Ansys lift pulled forward vs prior FY28 20%+ target |
+| Operating Margin (non-GAAP) | ~-4% | Q2 21%; FY26 guide 18.5–19%; FY27 25%: Ansys lift pulled forward vs prior FY28 20%+ target |
 | Stock vs 52-wk range | $46-48 vs $45.54-$82.32 | $59.80 vs 52-wk $38.03–$82.32; mid-range, 57% off the $38 trough: trough framing retired |
 
 ## Management and culture
@@ -217,6 +217,8 @@ Tail risk: GenAI horizontal agents (OpenAI, Anthropic Claude, Google Gemini) dem
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 2 material. Largest Δ: Operating Margin (non-GAAP) ~21%→~-4%. Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20260902-220811)]]
 ### 2026-05-22
 - Initial thesis created. Conviction: medium — vertical-SaaS leader in under-digitized industry with AI agent transition optionality, offset by AIA sub-50 cyclicality, ACC competitive intensity, and unproven Davis CEO transition. Stock at $47 inside $2 of 52-week low ($45.54); pessimism priced but platform shift not yet. Key watch items: Q3 2026 AI ARPU disclosure, NRR durability through trough, Datagrid integration milestones, ACC competitive dynamics in mid-market.
 - Sector migrated: Accounting & ERP Software → [[Building & Construction Software]] (new construction-specific sector MOC created same day; reflects PCOR's vertical positioning more precisely than ERP categorization). Tags updated: `accounting-erp` → `building-construction-software`.
@@ -250,3 +252,6 @@ Tail risk: GenAI horizontal agents (OpenAI, Anthropic Claude, Google Gemini) dem
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; Gate 2 fails (5.7x already premia software, AI/Gopal narrated). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-08-27
+- Status change: active → draft — watchlist coverage-tier review; conviction unchanged (high).

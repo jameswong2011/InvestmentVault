@@ -243,3 +243,5 @@ Applied per the READING PROTOCOL in [[Generalist - Overview]]: hypotheses to tes
 
 ### 2026-08-26 (/sync all)
 - [[Research/2026-08-25 - NBIS - ClickHouse and Avride Private Stakes - synthesis]]: T4 residual funded by corporate converts, not T3 — NBIS closed $5.75B (0.50% 2030 / 4.50% 2034 at 40–45% premia) on 24 Aug plus a 2029-note exchange; 2026 external funding ~$15.7B; the ClickHouse/Avride 'reserve' (booked ~$1.5B vs $3.75–4.2B headline; Avride unpriced) untouched — §T4 updated; template grid unchanged. Snapshot: [[_Archive/Snapshots/AI Datacenter Financing Mechanism Design (pre-sync 2026-08-25-000009)]]
+### 2026-09-02
+- [[Research/2026-09-02 - NVDA NBIS - Anthropic Lambda 35B Nvidia Lease - news]]: Reported Nvidia leasehold at Hut 8 Beacon Point under Anthropic–Lambda ~$35B / ~350MW wrap — T5/vendor-support + infra-wrap adjacency (IG landlord between Hut 8 and neocloud), not a new template; confirmation still pending — framework unchanged.

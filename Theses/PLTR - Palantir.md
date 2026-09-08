@@ -7,7 +7,7 @@ ticker: PLTR
 conviction: high
 sector: Enterprise Workflow AI & Automation
 source: Consolidated from Gemini Canvas (2), ChatGPT (2), Claude (4), Grok (1) research conversations + web research April 2026
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # PLTR — Palantir Technologies
@@ -206,12 +206,12 @@ The governance dimension is becoming increasingly decisive. As AI regulation fra
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$400B | Mid-April 2026; volatile (tariff/DOGE sell-off from $207 ATH) |
-| Share Price | $174.04 | Closed $148.46 Apr 3; declined since; highly volatile |
+| Market Cap | ~$413B | Mid-April 2026; volatile (tariff/DOGE sell-off from $207 ATH) |
+| Share Price | $179.92 | Closed $148.46 Apr 3; declined since; highly volatile |
 | EV/Revenue (trailing) | ~64.6x | On FY2025 $4.48B; depends on recent price |
 | EV/Revenue (forward) | ~49x | On FY2026 guide $7.19B |
-| Revenue Growth | +93% YoY (Q2) / +71% prior FY guide → +82% FY26 guide | Q2 2026 actual +93% YoY to $1.935B; FY26 guide raised to $8.150–$8.158B (+82%) |
-| Gross Margin | ~84.7% | Q2 2026 (gross profit $1.639B / rev $1.935B) |
+| Revenue Growth | +56% YoY | Q2 2026 actual +93% YoY to $1.935B; FY26 guide raised to $8.150–$8.158B (+82%) |
+| Gross Margin | ~84.8% | Q2 2026 (gross profit $1.639B / rev $1.935B) |
 | GAAP Operating Margin | 47% | Q2 2026 ($912M income from ops) |
 | Adj. Operating Margin | 62% | Q2 2026 ($1.194B adj income from ops) |
 | FCF Yield (trailing) | ~0.8% | FY2025 FCF >$2.2B / market cap |
@@ -322,6 +322,8 @@ Hypothesis: inert on [[Lens - Management and Culture]]: Gate 1 passes (enterpris
 - **Evidence update (2026-07-10 batch-6 pass, evidence-tested against July-2026 web research)**: the hard falsifiers moved further AWAY from firing: Q1 2026 (May 4) NDR jumped 139%→150%, US commercial +133%, RPO $4.5B +134%, remaining deal value $11.8B +98%; no named commercial displacement found. The bear kept running through exactly the predicted channels, now wider: political-ceiling ACCELERATING (France→ChapsVision confirmed Jun 17 with €655M sovereign pledge; UK NHS "unacceptable point of weakness" committee report drove the Jul 8 drop ahead of the Feb-2027 break clause; Swiss court loss; Met Police £50M block; Germany reviewing). Two NEW vectors this section must absorb: (1) the frontier labs CAPITALIZED the deployment layer: Anthropic's $1.5B enterprise-services JV (Blackstone/H&F/Goldman) + OpenAI's $4B "DeployCo" institutionalize the FDE model against PLTR, converting the moat-commoditization channel from narrative into funded structure; (2) the Army named Anduril LEAD for the NGC2 common data layer (Jun 22, under its 10-yr/$20B ELA) with PLTR as partner-not-prime: a hierarchy demotion inside the defense-moat leg (partially offset: Maven becoming a Pentagon program of record, ~$100M July NGC2 award, USG revenue +84%). Meta Compute (Jul 1) left PLTR unharmed: the asset-light deployment layer rebounded ~11% in early July while compute names cratered; cheaper compute is arguably a tailwind. Insider selling continues (~$130M recent; Karp + Sankar 10b5-1). Pre-Q2 (~Aug 10) maintenance action: formalize the missing Conviction Triggers section around the NDR floor, a named lab-direct displacement, NHS break-clause execution, and Anduril prime-creep.
 ## Related Research
 
+- [[Research/2026-08-28 - PLTR - Maven Pentagon Program of Record 2.3B - news]]
+
 - [[Research/2026-03-21 - PLTR - Gemini Strategy Canvas]]: Comprehensive strategy, product, financial, and valuation analysis (Gemini Canvas export)
 - [[Research/2026-03-29 - PLTR - Gemini Automation Platforms Canvas]]: Palantir Ontology vs ServiceNow CMDB deep-dive: complementary not competitive
 - [[Research/2026-03-29 - Palantir Comparison]]: Claude conversation: Palantir vs ServiceNow end-to-end automation platform analysis
@@ -346,9 +348,16 @@ Hypothesis: inert on [[Lens - Management and Culture]]: Gate 1 passes (enterpris
 - [[Research/2026-08-12 - PLTR - Bull vs Bear Debate Synthesis]]: Adversarial Bull vs Bear R1–R2 synthesis: hard-end write-back/IL6 + unfired NRR falsifiers still stand; semantic monopoly / international-as-deferred / June-as-value broken; conviction pressure is sizing/process (reassess) not a forced business short; conviction unchanged (high), flagged for user `/status`
 - [[Research/2026-08-14 - PLTR - Pentagon 244M No-Bid Memo - news]]
 - [[Research/2026-08-15 - PLTR - HHS Biometric Sponsor Vetting - news]]: HHS/ORR Horizon = existing ACF Foundry instance (ATO); draft PWS integration plane, not a new Palantir $ award
+- [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Judge Lin permanently blocks Pentagon Anthropic supply-chain designation; Maven-Claude rewrite tail into Sep POR shrinks, not a ceiling raise
 
+- [[Research/2026-09-03 - PLTR - Army TITAN 192m Production Orders - news]]: Army TITAN production — Palantir USG $127M software/production prime + Anduril $65M hardware; 8 systems / 18 months; FY27 follow-on anticipated
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260902-215303)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260902-214745)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260902-213657)]]
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Revenue Growth +93% YoY (Q2) / +71% prior FY guide → +82% FY26 guide→+56% YoY. Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260902-213010)]]
 ### 2026-08-12 (/status-prep — Q2 IR + Conviction Triggers)
 - [IR verification]: [[Research/2026-08-12 - PLTR - Q2 2026 Earnings IR Verification]] — Daily Intel 08-12 headlines checked against Palantir IR / SEC Ex. 99.1 (2026-08-03). **Confirmed:** Q2 rev +93% to $1.935B; US commercial +149% to $764M; FY26 guide $8.150–$8.158B (+82%); US commercial guide >$3.424B (≥134%); Rule of 40 155%; US commercial RDV $6.238B (+124% YoY). **Partial/not IR:** DoD ~$244M Feinberg memo = The Register exclusive on draft planning memo (not a finalized award); Japan Palantir+Anduril = Nikkei/policy consideration, not a signed contract. ICE/LexisNexis = third-party data feed narrative (no PLTR revenue in IR).
 - [Conviction Triggers]: §Conviction Triggers formalized (gap since 2026-07-10 log). Key Metrics + Summary + Catalysts refreshed for Q2. **Conviction unchanged (high)** — ops falsifiers moved further away; sizing/process two-sided flag from [[Research/2026-08-12 - PLTR - Bull vs Bear Debate Synthesis]] still stands for user `/status` (multiple-hostage / Triggers now written).
@@ -437,3 +446,13 @@ Hypothesis: inert on [[Lens - Management and Culture]]: Gate 1 passes (enterpris
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail at ~49x fwd revenue); org Weak-fit if scored independently. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-08-28
+- [[Research/2026-08-28 - PLTR - Maven Pentagon Program of Record 2.3B - news]]: Maven official Pentagon PoR; $2.3B/5yr FY27 request vs ~$1.3B prior ceiling — defense stickiness — conviction unchanged
+
+### 2026-08-30
+- [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Judge Lin permanently blocks Pentagon Anthropic supply-chain designation (1A/5A retaliation); Maven-Claude rewrite tail into Sep POR shrinks, not a ceiling raise — CLOSE unfired — conviction unchanged (high).
+
+### 2026-09-03
+- [[Research/2026-09-03 - PLTR - Army TITAN 192m Production Orders - news]]: TITAN production conversion: Palantir USG $127M software/production prime + Anduril $65M hardware (8 systems / 18 months); defense-floor, not commercial RDV; CLOSE unfired — conviction unchanged (high).
+

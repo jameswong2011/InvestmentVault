@@ -7,7 +7,7 @@ conviction: medium
 sector: Uranium & Nuclear Fuel
 ticker: CCJ
 source: Vault research synthesis + web search (Sprott, WNA, Motley Fool, Nasdaq, Cameco IR, DOE, TrendForce, Zacks)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # CCJ — Cameco
@@ -137,11 +137,11 @@ Uranium is ranked #1 most positively impacted commodity by the Iran conflict in 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$41.8B USD | +169% in 1 year |
-| Share Price | ~$95.99 USD | April 13, 2026; 52-wk range $38.98–$135.24 |
+| Market Cap | ~$41.9B | +169% in 1 year |
+| Share Price | ~$96.26 | April 13, 2026; 52-wk range $38.98–$135.24 |
 | Uranium Spot Price | ~$78–84/lb | April 2026; peaked ~$101.50 in late Jan; LT contract at $90/lb |
 | 12-Month Price Outlook | $100–150/lb | Citi: $100–125; Sprott survey: $100–120 base, $135 upside |
-| FY2025 Revenue | ~CAD 3.5B | Uranium + Fuel Services + Westinghouse |
+| FY2025 Revenue | ~3.5B | Uranium + Fuel Services + Westinghouse |
 | FY2026E Revenue Guidance | CAD 3.13–3.37B | Midpoint ~7% decline from FY2025 |
 | FY2026E Uranium Deliveries | 29–32M lbs | vs. 33M lbs in FY2025 |
 | Avg Realized Price Guidance | CAD 85–89/lb | FY2026 |
@@ -238,6 +238,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FY2025 Revenue ~CAD 3.5B→~3.5B. Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20260902-220240)]]
 ### 2026-04-15
 - Template restructure: Renamed/repositioned Business Model section. Added framing paragraph with analogies — conviction unchanged.
 

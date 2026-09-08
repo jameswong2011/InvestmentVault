@@ -7,6 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: IREN
 source: "IREN Q3 FY26 business update (quarter ended 2026-03-31); $9.7B Microsoft AI cloud agreement (Nov 2025, https://iren.com/resources/blog/iren-signs97-billion-agreement-with-microsoft-to-deploy-ai-cloud-infrastructure); NVIDIA strategic partnership + $2.1B share-purchase right (2026-05-07, https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure); July 2026 $2.8B new-contract / >$4B ARR update; vault Mental Models + [[Sectors/Neoclouds & GPU-as-a-Service]]"
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # IREN - IREN Limited
@@ -93,10 +94,10 @@ IREN is the only operator that pairs the landlord's durable owned-power base wit
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$13–14 B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
-| EV/Revenue | ~25–30× trailing / ~3.5× fwd ARR | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
-| Revenue Growth | AI Cloud +94% QoQ, +839% YoY | Total revenue lumpy (BTC wind-down offsets AI ramp): Q2 FY26 $184.7 M → Q3 FY26 $144.8 M |
-| Gross Margin | ~68% blended / ~90% AI Cloud | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
+| Market Cap | ~$13B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
+| EV/Revenue | ~21.3x | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
+| Revenue Growth | +41% YoY | Total revenue lumpy (BTC wind-down offsets AI ramp): Q2 FY26 $184.7 M → Q3 FY26 $144.8 M |
+| Gross Margin | ~69% | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
 | FCF Yield | Deeply negative | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
 | Balance sheet | $2.6 B cash / $3.7 B converts | Incl. $3.0 B 1.00% converts due 2033 (closed May 2026, ~$73 conversion, capped calls @ $110) |
 
@@ -177,8 +178,13 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 - [[Research/2026-07-17 - Power 10x Musk Turbine Bet AI Bottleneck - deep-dive]]
 - [[Research/2026-07-29 - LEGO Modular Datacenter Construction - deep-dive]]
 - [[Research/2026-08-26 - NBIS CRWV IREN vs Neocloud Complex - Competitive Comparison]]: twelve-name comparison; IREN ranked risk-adjusted first on the owned-power layer; Horizon 1 Microsoft acceptance + Futurum #1 (~$40M contracted revenue/MW); preference triggers keyed to the 27 Aug Q4 FY26 print
+- [[Research/2026-08-29 - NBIS CRWV IREN - Neocloud Tape on Nvidia ACP Pause Report - news]]: >7% toward ~$38 on ACP headline plus prior-evening earnings miss
+- [[Research/2026-08-29 - IREN NBIS - IREN 4B Contracted ARR vs Earnings Miss - news]]: $4B contracted 2026 ARR vs ~$1B live; Q4 $137.2M miss + $450.4M mining impairment
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: $4B contracted ARR restated (already live)
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Market Cap ~$13–14 B→~$13B. Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20260902-221353)]]
 ### 2026-08-04
 - Initial thesis created. Conviction: medium — the variant (durable asset is the owned 5.8 GW power/land/shell layer, not the melting GPU fleet) survives the bear case only because the revert-to-power-arbitrage floor bounds the downside; it does NOT clear high conviction because the ~$21 B funding gap, fragile-tranche base rate ([G-10]), counterparty consolidation, and Lens-B value-capture ceiling all cut against it. Sized as a barbell/convex tail ([G-9]), not a core compounder. Draft pending `/status IREN status draft→active`. Note: vault framework ([[Sectors/Neoclouds & GPU-as-a-Service]], [[_Archive/Docs/Semiconductor bear market hedges 2]]) rates the sector bearishly and IREN as "the middle" — this thesis deliberately inverts the "poor short" read into a "convex long," held as a hypothesis to test at the 2026-09-16 print.
 
@@ -197,3 +203,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 
 ### 2026-08-26 (/compare)
 - Comparison [[Research/2026-08-26 - NBIS CRWV IREN vs Neocloud Complex - Competitive Comparison]]: the one full-stack operator that owns the layer the property-developer frame describes; Horizon 1 50 MW IT accepted by Microsoft 13 Aug (only in-window contracted→billing conversion with hyperscaler sign-off), Futurum #1 at ~$40M contracted revenue/MW vs CRWV ~$28M — conviction strengthened at the margin, level unchanged (medium): ~$21B funding-gap bear untouched; Q4 FY26 prints 27 Aug.
+
+### 2026-08-29
+- [[Research/2026-08-29 - NBIS CRWV IREN - Neocloud Tape on Nvidia ACP Pause Report - news]]: Hardest tape hit (>7% toward ~$38); TipRanks overlays the prior-evening Q4 miss ($0.41 / $137.23M, −27% YoY) so ACP is not a clean single-factor gap-down — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
+- [[Research/2026-08-29 - IREN NBIS - IREN 4B Contracted ARR vs Earnings Miss - news]]: Management cites $4B contracted 2026 ARR (only ~$1B live after Horizon 1) from <10% of 5GW+ grid; 3-yr pricing >$20M/MW (talks ~$25M); Q4 $137.2M miss / $684M GAAP loss / $450.4M mining impairment; 45–55% customer prepay + $6.5B GPU paper ($3.6B IG ~6% MSFT-tied; $2.4B 9% Blue Owl/PIMCO) — markets still punish P&L — conviction unchanged (medium).
+
+### 2026-09-01
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: Restates $4B contracted ARR for 2026 capacity + multi-year frontier-lab contract already live in [[Research/2026-08-29 - IREN NBIS - IREN 4B Contracted ARR vs Earnings Miss - news]] — conviction unchanged (medium, draft).

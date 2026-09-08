@@ -3,7 +3,7 @@ name: retro
 description: Generate a backward-looking retrospective of vault activity (addressed callouts + Log entries) over a time window (1w / 1m / 1q), overlay with newsflow + earnings transcripts + price action, and rank trade ideas by the gap between official narrative and market reaction. Output is an immutable Research note. Use when user says "retro", "retrospective", "what did I do this week/month/quarter", "review activity against market", or "recommend trades from recent research".
 model: opus
 effort: max
-allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch Bash(date * find * awk * defuddle * grep * mkdir * cat * printf * test *)
+allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * find * awk * defuddle * grep * mkdir * cat * printf * test * jq *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -228,13 +228,19 @@ If the non-cached set is small (≤5 tickers) — including every scoped-mode ru
 
 ### 3.3: Targeted fetches (earnings transcripts only)
 
-If the Earnings WebSearch surfaces a canonical transcript URL (e.g., Seeking Alpha transcript page, company IR page, Motley Fool coverage), capture the URL but do NOT auto-fetch. Fetch selectively only when:
+Fetch selectively only when:
 
 - An earnings event landed inside the window, AND
 - The ticker already appears likely to rank in Top 5 by preliminary narrative-price gap (rough pre-screen on WebSearch snippets), AND
 - The vault thesis has an active Log entry or addressed callout from the window (i.e., we care what the earnings said relative to our thinking)
 
-For each qualifying URL, issue `defuddle [URL]` via Bash (preferred for transcript pages — strips navigation and comment noise) or `WebFetch` (fallback). Cap at **5 transcript fetches per retro run** — earnings transcripts are long (~8-15K tokens each); unbounded fetches would blow the context budget. If >5 tickers qualify, fetch the top 5 by preliminary gap magnitude.
+**Fetch order per qualifying ticker (2026-09-09 — Quartr first)**:
+
+1. **`.data/transcripts/` cache** — a `TICKER_QN-YYYY[.quartr].json` covering the window's earnings event costs zero fetches (a prior `/transcript` run already paid).
+2. **Quartr** (per `_shared/quartr.md` §1–§3: ToolSearch-load, resolve companyId via the shared ID cache): `mcp__quartr__get_event_summary` on the window's earnings event is the cheap first read (structured summary, no paywall, ~1K tokens); escalate to `mcp__quartr__read_transcript {section: "qna"}` only when the summary leaves the narrative side of the gap ambiguous — Q&A is where the narrative lives, at roughly a third of a full transcript's size.
+3. **Legacy web path** (Quartr unavailable or no coverage): if the Earnings WebSearch surfaced a canonical transcript URL (Seeking Alpha, company IR, Motley Fool), `defuddle [URL]` via Bash (strips navigation/comment noise) or `WebFetch` (fallback) — these pages are paywall/consent-wall-prone, which is why they are last.
+
+Cap at **5 transcript-content pulls per retro run** (summaries don't count toward the cap; full/qna reads and defuddle fetches do) — transcripts are long (~8-15K tokens each); unbounded fetches would blow the context budget. If >5 tickers qualify, fetch the top 5 by preliminary gap magnitude.
 
 ### 3.4: Extraction schema per ticker
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VICR
 source: https://www.vicorpower.com/about-the-company/fact-sheet
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-04-28 → Addressed 2026-04-28
 > **Prompt:** *What are the patent and technology or manufacturing technique advantages that prevent competitors from encroaching on VICR's market share*
@@ -142,7 +142,7 @@ Vicor designs and manufactures modular power conversion components, meaning phys
 
 | Metric                          | Value                              | Notes                                                                                                                                                                                                                                                                            |
 | ------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Market Cap                      | ~$10.6B                            | At $234.74 (Aug 16, 2026)                                                                                                                                                                                                                                                        |
+| Market Cap | ~$8.0B | At $234.74 (Aug 16, 2026) |
 | Stock Performance               | +400% TTM, −36% off July $366 peak | 52w $45.44–$382.65; Apr-27 $273.50 now −14%; Q1 print Apr 21 was the first-leg catalyst                                                                                                                                                                                           |
 | EV/Revenue (FY26E)              | ~18x                               | On $570M FY26 guide + ~$10.2B EV; still high vs industrial peers                                                                                                                                                                                                                 |
 | P/E (Trailing FY25)             | ~90x                               | $234.74 / $2.61 FY25 EPS; FY25 NI $118.6M includes $45M one-time Delta/Cyntec/Foxconn ITC settlement (ex-settlement NI ~$73M, ex-settlement trailing P/E ~146x)                                                                                                                   |
@@ -151,7 +151,7 @@ Vicor designs and manufactures modular power conversion components, meaning phys
 | Revenue Growth (FY26 guide)     | +26% YoY                           | $570M vs $452M FY25; "contingent on licensing agreements awaiting resolution in 2027"                                                                                                                                                                                            |
 | Gross Margin (Q1 2026)          | 55.2%                              | Up from ~37% FY24; ~50-52% product-only                                                                                                                                                                                                                                          |
 | Operating Margin (Q1 2026 est.) | ~21%                               | Levered to capacity utilization; rising                                                                                                                                                                                                                                          |
-| FCF Yield                       | ~0.5%                              | Working capital build for Andover ramp suppressing near-term FCF; yield tighter on a lower cap but still sub-1%                                                                                                                                                                 |
+| FCF Yield | ~0.6% | Working capital build for Andover ramp suppressing near-term FCF; yield tighter on a lower cap but still sub-1% |
 | Backlog (Q1 2026)               | $300.6M                            | +70% YoY                                                                                                                                                                                                                                                                         |
 | Book-to-Bill (Q1 2026)          | >2.0x                              | Highest in company history                                                                                                                                                                                                                                                       |
 | Net Income FY25                 | $118.6M                            | Includes $45M Delta/Cyntec/Foxconn ITC settlement                                                                                                                                                                                                                                |
@@ -305,9 +305,13 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 - [[Research/2026-08-12 - 6981 VICR - MLCC AI Demand Price Hikes Premiums - news]]: AI rack MLCC counts corroborate power-delivery intensity
 - [[Research/2026-07-29 - LEGO Modular Datacenter Construction - deep-dive]]
 - [[Research/2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news]]: final current-multiplier stage inferred on the WSE package; article-linked, not a socket 8-K
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 12 high-density power conversion is thin archive coverage; no Vicor print
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20260902-215948)]]
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$10.6B→~$8.0B. Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20260902-214351)]]
 ### 2026-04-28
 - Initial thesis created. Conviction: medium — architectural-necessity case for Rubin VPD adoption + ITC LEO licensing rents are non-consensus reframes of the "Vicor lost the H100" narrative; offset by founder concentration risk (Vinciarelli 78yo with >25% stake), Federal Circuit appeal risk on LEO scope, and stock having already run +400% TTM pricing in Q1 2026 inflection but not yet a structural rerate. Status: draft per /thesis Step 4 default — promote to active via /status VICR status draft→active when ready for /catalyst, /prune, conviction-drift inclusion. Next research priorities: (1) NVIDIA Rubin Ultra reference design partner disclosure (likely H2 2026 GTC), (2) 10-K customer concentration on NVIDIA share, (3) Federal Circuit appeal docket monitoring on LEO scope.
 - Manual edit: Added wikilink to new [[Sectors/Modular Power Conversion Components]] sector note as primary sector reference (chip-level layer); retained [[Sectors/Data Center Power & Cooling]] as adjacent rack/facility-level sector. Conviction unchanged — purely organizational addition of MoC navigation entry.
@@ -358,3 +362,6 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 ### 2026-08-21
 - [[Research/2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news]]: SuperNova render attaches the Vicor-as-possible-partner hypothesis to an on-package current multiplier — colour, not a BOM/8-K — conviction unchanged (medium).
+
+### 2026-08-29
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 12 (VICR / MPS high-density power, P=I²R last 1.5mm) flagged as thin archive coverage (2 articles, not 3), not a Vicor socket number — conviction unchanged (medium).

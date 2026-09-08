@@ -7,7 +7,7 @@ conviction: low
 sector: Semiconductor Foundries
 ticker: TSEM
 source: https://towersemi.com/2026/05/13/05132026/
-key_metrics_last_refreshed: 2026-07-14
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # TSEM — Tower Semiconductor
@@ -154,11 +154,11 @@ Pricing power is strongest during qualification and capacity scarcity. Tower's 1
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$25.5B | $229.68 per share on 2026-07-14 market-data snapshot |
-| EV/Revenue | ~15.7x FY2025; ~13.2x 2026E | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
-| Revenue Growth | +15% YoY Q1 2026; Q2 guide +22% | FY2025 revenue was $1.566B, +9% YoY; Q2 midpoint is a record $455M |
-| Gross Margin | 26.8% Q1 2026 | 23.2% FY2025; management's 2028 model targets 40% with 59% incremental gross margin |
-| FCF Yield | -0.2% FY2025; ~1.1% Q1 normalized run-rate | FY2025 OCF $395.5M less net capex $436.5M; Q1 excludes the increase in customer advances before subtracting $156M capex |
+| Market Cap | ~$22.5B | $229.68 per share on 2026-07-14 market-data snapshot |
+| EV/Revenue | ~14.6x | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
+| Revenue Growth | +9% YoY | FY2025 revenue was $1.566B, +9% YoY; Q2 midpoint is a record $455M |
+| Gross Margin | 26.9% | 23.2% FY2025; management's 2028 model targets 40% with 59% incremental gross margin |
+| FCF Yield | 1.3% | FY2025 OCF $395.5M less net capex $436.5M; Q1 excludes the increase in customer advances before subtracting $156M capex |
 
 ## Management and culture
 
@@ -287,6 +287,8 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 - [[Research/2026-08-13 - LITE COHR Optical Investing Round Two Names - deep-dive]]: Damnang L5 pick: SiPh >$680M ARR / $1B Q4 target; $1.3B 2027 + $290M prepay restated; already-in-price
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Market Cap ~$25.5B→~$22.5B. Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20260902-221856)]]
 ### 2026-07-14
 - Initial thesis created. Conviction: low — contracted SiPho reclassification is real, but the current value prices management's 2028 target before capacity, concentration, competitive and litigation risks.
 

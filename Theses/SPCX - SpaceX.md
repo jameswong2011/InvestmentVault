@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: SPCX
 source: "SpaceX Q2 2026 8-K/10-Q + earnings call; vault research (Shanaka capital-recovery clock, PhotonCap first-earnings reframe, SemiAnalysis 10GW, Terafab filings, Reddit workplace synthesis); web sweep 2026-08-13. Rebuild of superseded panel file (batch thesis-SPCX-2026-08-13-124943)."
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # SPCX - SpaceX
@@ -31,13 +31,13 @@ SPCX at ~$140 is two capital pools consolidated into one Class A residual: a **p
 
 - **The "Musk repeats the Starlink playbook in AI" transfer inverts the ownership structure that made Starlink work**
   - **Consensus:** The firm that collapsed launch cost and internalized the resulting demand (Starlink) will repeat the move in AI compute: SemiAnalysis's 10 GW by 2027, ~$500B ARR, Microsoft-as-largest-offtaker.
-  - **Variant:** Starlink internalized Jevons because SpaceX owned the scarce complement (Falcon; 28 of 38 Q2 launches were internal constellation builds). The AI campus rents every scarce layer (Rubin-exclusive silicon from NVDA, HBM, optics, gas turbines it has agreed to remove from Memphis by 2027) and sells the output on cancellable paper. The MSFT anchor remains unverified: the rumored 3 GW Azure lease has no public confirmation from either party; printed tenants are Anthropic/Google/Reflection. Starlink's 2026 lead does not even need Starship. Flight 13 (24 July) deployed 20 production V3 sats (1 Tbps downlink each) on a suborbital test profile that burned them up by design; Falcon carries the constellation math.
+  - **Variant:** Starlink internalized Jevons because SpaceX owned the scarce complement (Falcon; 28 of 38 Q2 launches were internal constellation builds). The AI campus rents every scarce layer (Rubin-exclusive silicon from NVDA, HBM, optics, gas turbines it has agreed to remove from Memphis by 2027) and sells the output on cancellable paper. The MSFT anchor remains unverified: the rumored 3 GW Azure lease has no public confirmation from either party; printed tenants are Anthropic/Google/Reflection. Starlink's 2026 lead does not even need Starship. Flight 13 (24 July) deployed 20 production V3 sats (1 Tbps downlink each) on a suborbital test profile that burned them up by design; Falcon carries the constellation math. Narrative add (Munster/Yahoo 27 Aug): sell-side now claims Nvidia mix tables reclassed SPCX ACIE→Hyperscalers at ~5% of NVDA revenue (~$4.8–5B on $96.2B — Munster estimate, not NVDA-confirmed) on an "8 GW next year" rationale; company-side colour is Kress naming SpaceXAI a Vera lead partner with Oracle/AWS — classification/narrative, not CSA duration or YE26 ≥2 GW.
   - **First confirming observable [2027-03]:** a disclosed GW-scale hyperscaler CSA on 2026–27 MW with duration beyond 90-day post-ramp, the one print that would make the Azure-substitute narrative load-bearing.
   - **Breaks if:** YE26 nameplate <2 GW on the same definition as the printed 1.4 GW (→ LOW).
 
 - **A $63-to-$800 valuation dispersion means the market has not agreed what this company is; the variable that collapses it is disclosure, not execution**
   - **Consensus:** There is no consensus; that is the point. Morningstar FV ~$63/sh, Tilson "overvalued by $1T+", CFRA "almost comical growth" needed, vs MS $300 and an $800 high; a $121-wide 52-week range ($104.83–$225.64) in a two-month-old listing; the Aug 6 911M-share unlock absorbed +6% on the day.
-  - **Variant:** With dispersion this wide, flow and narrative set the marginal price (lock-up tranches to Dec, ~40% tradeable by year-end; retail momentum), and the single operating disclosure that would collapse the dispersion (CSA duration/cohort payback) is absent from both bull and bear models. Position for the disclosure, not the GW headline: 10 GW / $100B-per-GW / Terafab IDM ($16.8B initial Grimes County filing, up to $119B four-phase, off-grid claim resting on tax-abatement language) are not load-bearing and should be priced at option value until tool POs and named counterparties print.
+  - **Variant:** With dispersion this wide, flow and narrative set the marginal price (Group-1 lock-up *permission* windows through 8 Dec — remaining 7% stages 9 Sep / 24 Sep / 9 Oct / 24 Oct, then post-Q3 28%, then remainder; ~40% of the book *sellable* by year-end if holders take every window; Group 2+3 ~7.8B sh / >63% locked through 2026; 6 Aug 911.5M permitted absorbed +6% as anticipation-then-relief, so 9 Sep is the next sell-through falsifier — permission ≠ assumed volume; retail momentum), and the single operating disclosure that would collapse the dispersion (CSA duration/cohort payback) is absent from both bull and bear models. Position for the disclosure, not the GW headline: 10 GW / $100B-per-GW / Terafab IDM ($16.8B initial Grimes County filing, up to $119B four-phase, off-grid claim resting on tax-abatement language) are not load-bearing and should be priced at option value until tool POs and named counterparties print.
   - **First confirming observable [2026-12]:** YE26 nameplate ≥2 GW on the 1.4 GW definition, or any duration/payback disclosure in Q3/Q4 filings.
   - **Breaks if:** capital-recovery clock fails (D&A lives < 90-day exits) with no Connectivity residual (→ CLOSE).
 
@@ -94,16 +94,16 @@ Structural force: the Perez frenzy is funding GPU/power/optics over-build across
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.12T Class A / ~$1.90T A+B at $140.00 (post-Cursor +389.3M Class A) | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
+| Market Cap | ~$1.86T | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
 | EV/Revenue | ~34× Class A / ~59× A+B on Q2 run-rate | Q2 annualized $31.3B. Cash + marketable $100.0B; debt + leases $39.4B; net cash ~$60.6B. |
-| Revenue Growth | +92% YoY | $7.814B vs $4.071B. Connectivity +66%, AI +247%, Space +29%. H1 $12.508B. |
-| Gross Margin | 55.3% | COGS $3,495M. Group adj. EBITDA margin 45.3%; Connectivity segment 60.5%. |
+| Revenue Growth | +33% YoY | $7.814B vs $4.071B. Connectivity +66%, AI +247%, Space +29%. H1 $12.508B. |
+| Gross Margin | 52.7% | COGS $3,495M. Group adj. EBITDA margin 45.3%; Connectivity segment 60.5%. |
 | FCF Yield | Deeply negative | Q2 capex $18.369B vs adj. EBITDA $3.538B; H1 CFO $3.466B vs investing $(34.487)B. FY25 FCF was $(13.8)B pre-AI-surge. |
 | Nameplate compute | 1.4 GW | 1.0 GW Q1; 0.4 GW Q2'25. YE26 company target ~2 GW (same-definition print is the trigger); 10 GW = 2027 aspiration. |
 | Starlink | 12.0M subs / ARPU $66 | ARPU flat q/q, −22% YoY (mix). June hike +$5–10 consumer, aviation up to 2×. |
 | Contracted CSA sales | $14.1B Q2 + $6.7B early Q3 | Note 2 non-cancellable window; 90-day post-ramp exits. = 89% of one quarter's AI capex. |
 | Sell-side | Avg PT ~$232 ($62–$800; 28 buy / 2 sell) | 24 buy / 5 hold / 2 sell. MS OW $300; Argus $160; Morningstar FV ~$63. |
-| Float / lock-up | 911M sh unlocked 6 Aug (+140% float), absorbed +6%; next ~319M 20 Aug | Staggered tranches into Dec; ~40% tradeable by year-end. |
+| Float / lock-up | 911.5M permitted 6 Aug (+6% absorb); 20 Aug 7% past; next ~320M envelope 9 Sep | Group-1 calendar: 9/24 Sep, 9/24 Oct 7%, post-Q3 28%, 8 Dec remainder; permission≠sell-through; G2+G3 locked CY26. |
 
 ## Management and culture
 
@@ -117,7 +117,7 @@ What has to go right: Connectivity margin band holds, CSA duration prints, YE26 
 
 ## Bear Case
 
-The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a depreciating Rubin book ($1.885B quarterly AI D&A and compounding) whose customers can walk on 90 days' notice after ramp, and those customers are competitors (Anthropic, Google) with structural exit incentive the moment Meta's excess-compute resale or neocloud capacity offers an alternative. First termination cascade, or YE26 <2 GW, or a Connectivity margin break, and the ~$1.9T full valuation compresses toward the satellite-broadband + launch stub. Morningstar's $63 FV marks where sum-of-parts-ex-AI pessimism already sits, and the market briefly priced $104.83 (−11% on the capex print) before the unlock-week recovery. Starlink is not immune: ARPU already fell $99→$66, the June extraction tests price-anger-vs-churn with Leo's commercial start slipped to late-2026 but its enterprise beta already carrying carrier distribution (Verizon/AT&T/Vodafone) and Jassy signaling sub-Starlink pricing, and the Jul-2025 global outage + congestion complaints are the product-quality tell in an underserved-rural base with rising alternatives. The 10 GW / $500B-ARR / Terafab / MSFT-largest narrative stack is unverified aspiration priced as pipeline by the bullish half of a $62–$800 dispersion. Supply overhang persists into December (next ~319M unlock 20 Aug; ~40% tradeable by year-end); Cursor's $60B all-stock close issued 389.3M Class A shares (~3% dilution) for an application-layer asset that does not move the capital-recovery clock; related-party interest ($327M Q2) and key-person concentration compound governance discount. World where this loses money: stranded Rubin fleet + Connectivity churn inflection + multiple compression from 34×/59× run-rate toward the stub. No fundamental miss required, just duration disclosure that never arrives.
+The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a depreciating Rubin book ($1.885B quarterly AI D&A and compounding) whose customers can walk on 90 days' notice after ramp, and those customers are competitors (Anthropic, Google) with structural exit incentive the moment Meta's excess-compute resale or neocloud capacity offers an alternative. First termination cascade, or YE26 <2 GW, or a Connectivity margin break, and the ~$1.9T full valuation compresses toward the satellite-broadband + launch stub. Morningstar's $63 FV marks where sum-of-parts-ex-AI pessimism already sits, and the market briefly priced $104.83 (−11% on the capex print) before the unlock-week recovery. Starlink is not immune: ARPU already fell $99→$66, the June extraction tests price-anger-vs-churn with Leo's commercial start slipped to late-2026 but its enterprise beta already carrying carrier distribution (Verizon/AT&T/Vodafone) and Jassy signaling sub-Starlink pricing, and the Jul-2025 global outage + congestion complaints are the product-quality tell in an underserved-rural base with rising alternatives. The 10 GW / $500B-ARR / Terafab / MSFT-largest narrative stack is unverified aspiration priced as pipeline by the bullish half of a $62–$800 dispersion. Supply *permission* overhang persists into December (next ~320M envelope 9 Sep after 20 Aug 7% past; remaining Group-1 windows through 8 Dec; ~40% sellable by year-end only if holders take every window — 6 Aug was relief not dump); Cursor's $60B all-stock close issued 389.3M Class A shares (~3% dilution) for an application-layer asset that does not move the capital-recovery clock; related-party interest ($327M Q2) and key-person concentration compound governance discount. World where this loses money: stranded Rubin fleet + Connectivity churn inflection + multiple compression from 34×/59× run-rate toward the stub. No fundamental miss required, just duration disclosure that never arrives.
 
 ## Catalysts
 
@@ -126,7 +126,7 @@ The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a 
 | 14 Aug 2026 (done) | Cursor close printed (8-K: +389.3M Class A, ~3% dilution); Grok rebrand execution now the live variable | − if enterprise attrition / + if attach prints |
 | Q3'26 print (Nov) | ARPU post-June-hike; Connectivity margin; CSA adds vs terminations; cohort/duration disclosure | +/− (the thesis-defining print) |
 | Oct'26 ramp | CFO's +$6.7B six-month cloud services ramp begins recognizing | + if on-schedule; − if delayed |
-| 2H26 | Lock-up tranches through mid-Dec (next ~319M 20 Aug; ~40% tradeable by year-end) | − supply |
+| 2H26 | Group-1 lock-up windows: 9 Sep / 24 Sep / 9 Oct / 24 Oct (7% ea ~320M env.), post-Q3 28%, 8 Dec remainder; sell-through TBD (6 Aug +6% absorb) | − supply *if* holders sell; calendar alone is permission |
 | Late 2026 | Amazon Leo commercial launch (slipped from mid-2026; enterprise beta live) + carrier bundles | − Connectivity if churn evidences |
 | YE26 | Nameplate ≥2 GW same definition as 1.4 GW | + HIGH path / − LOW path |
 | 2026–27 | Named GW-scale hyperscaler CSA (>90-day duration) vs unverified MSFT 3 GW rumor | + only if same-MW, long-duration |
@@ -146,7 +146,7 @@ The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a 
 
 **Position risks (thesis right, stock down anyway)**
 - **Dispersion/flow regime:** $62–$800 PT range means narrative sets the marginal price; multiple compression from 34×/59× run-rate needs no fundamental miss.
-- **Supply:** lock-up tranches into December (next ~319M unlock 20 Aug; ~40% tradeable by year-end); Cursor close added 389.3M Class A shares (~3% count).
+- **Supply:** Group-1 permission windows into December (next ~320M envelope 9 Sep; 24 Sep / 9 Oct / 24 Oct / post-Q3 28% / 8 Dec remainder; sell-through not required — 6 Aug absorbed +6%); Cursor close added 389.3M Class A shares (~3% count).
 - **Key-person / governance:** Musk concentration, $327M Q2 related-party interest, dual-class structure; unverified ~2–2.5y median tenure as execution-fragility signal.
 - **Narrative unwind:** 10 GW / Terafab / MSFT-largest headlines deflating hits the multiple even while Connectivity prints.
 
@@ -183,6 +183,11 @@ The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a 
 
 ## Related Research
 
+- [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]]: 2027 GW counts need a delivered turbine or signed ESA; Bastrop blades foundry is the upstream layer that actually gates turbine output
+- [[Research/2026-08-28 - SPCX - 100B Louisiana Starbase Spaceport - news]]
+- [[Research/2026-08-31 - SPCX - Lockup Release Calendar Group1 Through Dec 2026 - news]]: Group-1 424B4 calendar (9/24 Sep, 9/24 Oct, post-Q3 28%, 8 Dec); permission≠sell-through; 6 Aug +6% absorb; 9 Sep next falsifier
+- [[Research/2026-08-31 - SPCX NVDA - Munster 5pct NVDA Revenue Hyperscaler Reclass - news]]: Munster ~5% NVDA rev / ACIE→Hyperscalers (estimate); Kress Vera lead-partner SpaceXAI; no CSA/YE26 print
+
 - [[Sectors/Neoclouds & GPU-as-a-Service]]
 - [[Theses/CRWV - CoreWeave]]
 - [[Theses/NBIS - Nebius Group]]
@@ -212,6 +217,15 @@ The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a 
 - [[Research/2026-08-18 - SPCX - Sum of the Parts - synthesis]]: user-assumption SOTP ~$2.1T (Grok $1T + neocloud $500B + Starlink $400B + launch-ex-internal $40B + Terafab $100B + cash); vault-consistent ~$0.8T. Launch is a $40B railroad; mobile is $150–250B terminal, not a fourth carrier
 - [[Website/2026-08-19 - SpaceX - How Much of 1.9 Trillion Is Already a Business]]: public essay, one section per SOTP slice: finite base $776B (41% of $1.9T) vs bull $2.09T (110%); implied multi-gen residual $1.12T / 59% vs base, $(186)B / (10)% vs bull. Mars is not in the tape.
 - [[Research/2026-08-18 - SNDK MRVL SPCX AMAT - PhotonCap Portfolio Q Review - synthesis]]: new 3.3% personal seat from 12 June, +8%; listing-visibility, not YE26 ≥2 GW / Connectivity ~60%
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: 10GW orbital compute as alternative to powered land, not YE26 nameplate
+- [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]]: Anthropic $1.25B/month through May 2029 + Colossus 1 >220k Nvidia — Insight #2 cash-rate restated; HIGH unfired
+- [[Research/2026-08-30 - SPCX - Bastrop Turbine Blade Foundry AI Power - news]]: Circumstantial Bastrop blades/vanes foundry (jobs/830 acres/July buildings; no permits) — power-architecture Q still open
+
+- [[Research/2026-09-02 - SPCX - Lockup Sep9 vs November Earnings Tranche - news]]: Nov earnings-triggered ~1.3B unlock (~4× Sep9) is the load-bearing float event; SPV lag reframes 6 Aug quiet
+- [[Research/2026-09-04 - SPCX - Musk Power Tight Google Anthropic Compute Leases - news]]: Musk: Google and Anthropic leasing SpaceX AI compute because power is tight; SPCX built own plants to move faster
+
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: Nvidia ~$21bn disclosed SpaceX mark (30 Jun) inside $99bn equity book — strategic-holder / secondary watch, not YE26 ≥2 GW
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B / ≥14.8GW decade compute lock; Amazon+Google 11GW majority ASIC; SpaceX ≤$45B; AVGO TPU seat
 
 ## Log
 
@@ -245,3 +259,35 @@ The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a 
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 ### 2026-08-21
 - [[Research/2026-08-18 - SNDK MRVL SPCX AMAT - PhotonCap Portfolio Q Review - synthesis]]: 3.3% seat is listing-visibility, not a Connectivity/CSA/YE26-GW print — HIGH unfired — conviction unchanged (medium).
+
+### 2026-08-28
+- [[Research/2026-08-28 - SPCX - 100B Louisiana Starbase Spaceport - news]]: SpaceX $100B Louisiana Starbase #2; build 2027 / launch 2029 (ops ~2030 LED); Starship reuse still unproven — conviction unchanged
+
+### 2026-08-29
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 18 frames 10GW orbital compute as an alternative to powered land, not a YE26 nameplate / CSA-duration print — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
+
+### 2026-08-30
+- [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]]: Anthropic $1.25B/month through May 2029 + Colossus 1 >220k Nvidia — Insight #2 cash-rate restated; HIGH (duration + YE26 nameplate + Connectivity margin) unfired — conviction unchanged (medium).
+- [[Research/2026-08-30 - SPCX - Bastrop Turbine Blade Foundry AI Power - news]]: Circumstantial Bastrop blades/vanes foundry (jobs/830 acres/July buildings; no permits/confirmation) — power-architecture Q still open; not a qualified blade or MW — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
+- [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]]: US energisable IT ceiling 16–18 GW (2026) → 36–40 GW (2030); 2027 GW without a turbine/ESA is not a print; Bastrop is the airfoil layer Musk named 29 Aug — HIGH unfired — conviction unchanged (medium).
+
+### 2026-08-31
+- [[Research/2026-08-31 - SPCX - Lockup Release Calendar Group1 Through Dec 2026 - news]]: Group-1 remaining windows named (9 Sep next); permission≠assumed flow; 6 Aug +6% absorb mechanism — conviction unchanged (medium)
+- [[Research/2026-08-31 - SPCX NVDA - Munster 5pct NVDA Revenue Hyperscaler Reclass - news]]: Munster ~5% NVDA / Hyperscaler reclass is sell-side; Kress Vera lead-partner is company colour — HIGH unfired — conviction unchanged (medium)
+
+### 2026-09-02
+- Numbers refresh: restored EV/Revenue narrative Value cell from snapshot after FMP EV/Sales alias overwrote Class A/B framing (batch hygiene).
+- Numbers refresh: 1 metrics updated, 1 material. Largest Δ: EV/Revenue ~34× Class A / ~59× A+B on Q2 run-rate→~97x. Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20260902-215341)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20260902-214839)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20260902-213808)]]
+- Numbers refresh: 3 metrics updated, 2 material. Largest Δ: Market Cap ~$1.12T Class A / ~$1.90T A+B at $140.00 (post-Cursor +389.3M Class A)→~$1.86T. Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20260902-213100)]]
+- [[Research/2026-09-02 - SPCX - Lockup Sep9 vs November Earnings Tranche - news]]: Nov ~1.3B earnings-trigger unlock dwarfs Sep9 (~319M); SPV lag explains 6 Aug absorb — Sep9 still live falsifier inside first-tranche distribution window — conviction unchanged (medium).
+
+### 2026-09-04
+- [[Research/2026-09-04 - SPCX - Musk Power Tight Google Anthropic Compute Leases - news]]: Musk says Google and Anthropic turned to SpaceX for AI compute because power is tight; claims SPCX built own plants to move faster — power-architecture / YE26 nameplate colour, HIGH still unfired — conviction unchanged (medium).
+
+### 2026-09-07
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: Nvidia disclosed ~$21bn SpaceX holding (as of 30 Jun) inside $99bn equity-investment book — secondary/lock-up/strategic-holder colour; HIGH unfired — conviction unchanged (medium).
+
+### 2026-09-08
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B tally restates SpaceX ≤$45B / $1.25B/mo through 2029 + 90-day cancel — CSA confirmation inside pre-IPO stack, not a new contract — conviction unchanged (medium).

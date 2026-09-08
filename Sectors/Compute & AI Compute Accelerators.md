@@ -12,6 +12,7 @@ sector: Compute & AI Compute Accelerators
 - [[Theses/NVDA - Nvidia]]: Nvidia (AI compute monopoly / CUDA + Blackwell + Vera Rubin / networking + simulation moat / sovereign AI floor; FY2026 $215.9B revenue +65%; 71.1% GM; share moderating 87%→75%; conviction: medium)
 - [[Theses/AMD - Advanced Micro Devices]]: AMD (sole merchant full-stack Nvidia alternative: CPU+GPU+DPU+FPGA / OpenAI 6GW + Meta 6GW hyperscaler-imposed diversification / MI355X 97–111% of B200 on MLPerf 6.0 / 38–41x fwd P/E embeds flawless execution; conviction: medium)
 - [[Theses/INTC - Intel]]: Intel (Lip-Bu Tan turnaround / 18A HVM Oct 2025 + Tesla 14A first external customer / 10% US gov't stake + Nvidia $5B + SoftBank $2B cap-table validation / Q1 2026 $13.6B revenue +13% YoY / Diamond Rapids SMT regression at agentic-AI inflection it claims to lead / 145x fwd P/E embeds compound execution on 18A yield + 14A scale + Coral Rapids 2028; conviction: low)
+- [[Theses/CBRS - Cerebras Systems]]: Cerebras (wafer-scale SRAM-only inference specialist / last independent fast-decode pure-play post-Nvidia-Groq deal / 86% UAE customer concentration / $24.6B backlog ~85% OpenAI / binary barbell-convex bet, not a compounder; promoted to active 2026-08-27; conviction: low)
 
 ## Recent Research (Apr 2026)
 - [[Theses/INTC - Intel]]: New thesis (Apr 27 2026, conviction medium): Lip-Bu Tan turnaround / 18A HVM Oct 2025 + Tesla 14A first external customer / 10% US gov't stake / Diamond Rapids SMT regression at agentic-AI inflection / 145x fwd P/E embeds compound execution on three independent multi-year trajectories
@@ -24,7 +25,7 @@ sector: Compute & AI Compute Accelerators
 - Is ROCm catch-up asymptotic (consensus view: perpetually 12–24 months behind CUDA) or step-function (MLPerf Inference 6.0 showed MI355X at 97–119% of B200 on Llama 2 70B and 111–115% on GPT-OSS-120B, framework-native ROCm in PyTorch/vLLM/SGLang)? A step-function interpretation implies merchant-GPU duopolization rather than Nvidia monopoly.
 - How much 2026–2030 incremental accelerator TAM is Physical AI (robotics, AV, industrial digital twins) rather than LLM training/inference, and is the end-to-end training→simulation→edge deployment pipeline (Nvidia's DGX + Omniverse/OVX + Jetson/Thor) a structural moat no merchant competitor or hyperscaler ASIC can match?
 - Does the $20B Nvidia–Groq non-exclusive licensing deal (Groq 3 LPU: 315 PFLOPS FP8, 40 PB/s SRAM bandwidth, 35x Blackwell efficiency on trillion-parameter decode) signal GPU architectural insufficiency for dedicated inference, and if so, does SRAM-first inference silicon (Groq derivatives, Cerebras WSE, specialist LPUs) fragment the inference market faster than NVDA's market-segmentation framing assumes?
-- At what aggregate cost-per-token deflation does algorithmic efficiency (MoE routing like DeepSeek V4, KV-cache compression like Google TurboQuant 6x, quantization, Muon-style optimizers) overwhelm Jevons-Paradox expansion and reduce net accelerator demand, and is the inflection point inside the current 2026–2028 AI capex horizon or structurally beyond it?
+- At what aggregate cost-per-token deflation does algorithmic efficiency (MoE routing like DeepSeek V4, KV-cache compression like Google TurboQuant 6x, quantization, Muon-style optimizers) overwhelm Jevons-Paradox expansion and reduce net accelerator demand, and is the inflection point inside the current 2026–2028 AI capex horizon or structurally beyond it? The 2026-08-30 split: hardware tokens/watt is already in the 3× token-supply line; active-param collapse at a frozen bar (Qwen 3.8 Flash Next, 6B active, vendor Opus-class SWE-bench Pro) and output-tokens-per-task (Opus 4.5 −76%) raise a **~6–9× completed-job** utilisation hurdle, with a mix-shift year at 25×+ [est.]. Training of the next teacher still wants scale; inference serving of last-year-frontier is the exposed slice ([[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]).
 - Does the CPU layer bifurcate permanently along reasoning (NVDA Vera Olympus ARM 5/2) vs action (AMD Venice Dense x86 3/5) lines, with hyperscaler-captive ARM (Graviton5, Cobalt, Axion) absorbing perf/watt-driven steady-state workloads, and does [[Theses/INTC - Intel|Intel]]'s 3/3 Diamond Rapids regression compound into structural CPU share loss before SMT-restored Coral Rapids ships in 2028, or does Intel's foundry success (18A external customer wins) offset the product weakness via cross-subsidy economics?
 
 ## Industry history
@@ -212,6 +213,8 @@ With tool processing at 50–90% of agentic latency, the host-CPU stack is now p
 
 **Concrete portfolio implications (non-consensus).** (i) Pair-trade logic: long Broadcom + short Nvidia as ASIC-rent-capture hedge, if hyperscaler diversification accelerates Broadcom wins regardless of which hyperscaler. (ii) Physical AI as the non-consensus Nvidia moat: long NVDA specifically for Jetson + Omniverse + DRIVE Hyperion attach revenue, not data-center GPU share. (iii) AMD call options (not outright long) on Helios Q3 2026 + MLPerf Training v5.0 Fall 2026, binary catalysts with asymmetric upside if ROCm training parity demonstrated. (iv) Memory stocks (SK Hynix, Micron, SNDK) as less-volatile exposure to the same AI capex tailwind. (v) Huawei-threat hedge: consider thesis-level exposure to Chinese equipment suppliers and non-US sovereign AI beneficiaries. (vi) Taiwan tail hedge: LMT/NOC/RTX defense pair vs TSM/NVDA/AMD GPU basket (per TSM stress test analysis).
 
+10. **AgentX remaps the CUDA-moat debate from rewrite-cost / day-zero tok/s onto systems velocity.** SemiAnalysis AgentX 1.0 (24 Aug) is InferenceXv3's primary scenario: multi-turn, 142k median ISL, sub-agent bursts, KV offload. NVIDIA's lead is the rate and breadth of upstream stack maturation (vLLM/SGLang/TRT-LLM/Dynamo + DCP/PCP) plus the lifecycle integral of tokens at a fixed interactivity SLO — B200 53.8B vs MI355X 35.2B on Kimi K2.5 despite ATOM's 4,081 peak [1×: SemiAnalysis]. AMD can win ATOM/e2e slices and still lose the customer-relevant upstream comparison (labs refuse ATOM; every AMD vLLM backend unsupported for DCP/PCP; Qwen3.5 SGLang >20×). Consensus that still prices CUDA as developer rewrite cost, or AMD displacement off MLPerf/day-zero snapshots, is reading the wrong variable. Falsify if AMD closes DCP/PCP + lab-adopted engine parity before the next AgentX update (promised 3–4 weeks). Per [[Research/2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive]].
+
 9. **Open-model catch-up is cyclic, not a secular death of the intelligence premium; the incremental-MW auction is the new allocator.** SemiAnalysis (Aug 2026) dates catch-up half-life as ~8.5 mo → 4.8–6 mo → default <3 mo next era, puts ARR in the model+harness product (Claude Code $65B+ since May 2025), and prices frontier-token API at as high as $100M/MW vs sub-$30M/MW open TaaS [1×: SemiAnalysis]. Consensus FUD ("open catching up = lab margins die = GPU demand dies") has the sequence wrong: Fireworks >40T tokens/day is Jevons-positive for merchant GPUs, and the auction reallocates incremental GW toward OAI/Anthropic (today 27% of 2026 net new GW) rather than shrinking the pool. Falsify if the next era's initial gap does not re-widen, or if open TaaS ROI converges on $100M/MW.
 
 ## Mental Models
@@ -225,6 +228,10 @@ With tool processing at 50–90% of agentic latency, the host-CPU stack is now p
 - **Disconfirming check**: Models agree financing extends the surge; hunt the bear: first closed platform tickets stay tiny, residual-value marks hit NVDA/partners, or hyperscaler dollar CapEx guides cut (not just MW slips). Single falsifier: a disclosed large closed ticket without residual put utilization alongside stable interest cover.
   - Generalist [G-14] · Jevons / [G-3] cyclic vs secular [added 2026-08-22]: Fireworks >40T tokens/day is volume; next-era gap failing to re-widen (or open TaaS ROI → $100M/MW) is the joint falsifier (per [[Research/2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive]]).
 ## Related Research
+
+- [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: 6–9× job hurdle; mix-shift is inference serving of last-year-frontier
+- [[Research/2026-08-28 - NVDA NBIS MRVL 000660 - AWS 2M GPUs NVHBM Vera Expansion - news]]
+- [[Research/2026-08-28 - AVGO NVDA - OpenAI Jalapeno InferenceX First Results - news]]
 
 - [[Research/2026-06-02 - Datacenter CPU Landscape 2026 - deep-dive]]: SemiAnalysis "CPUs are Back": Intel-vs-AMD divergence widens (Diamond Rapids SMT-less + 8-ch Diamond Rapids-SP cancelled vs new AMD Venice SP8; Clearwater Forest +17% low-yield "learning vehicle"); ARM/hyperscaler vertical integration (Graviton5/Cobalt/Axion/Phoenix/Venom) permanently closing Intel's TAM; Fairwater 1:6 CPU:GPU power ratio (rising); Bluefield-4 KV-cache-to-NAND "third network"; CPU role taxonomy + interconnect-scaling-ladder frameworks. Integrated into §Product Level Analysis (Intel CPU entry).
 - [[Research/2026-05-22 - NVDA Q1-2027 - earnings]]: NVDA Q1 FY2027 earnings transcript (call 2026-05-20): $82B rev (+85% YoY, +20% seq) beat $78B prior Q1 guide by $4B; Q2 guide $91B (+11% seq); GAAP GM recovered 71.1%→74.9%; reshaped reporting into **Hyperscale / ACIE / Edge Computing** segments makes sovereign + Vera CPU visible as discrete growth lines; **Vera CPU surfaced as "$200B brand-new TAM"**, a net-new bull driver beyond GPU not yet in NVDA thesis Bull Case; sovereign +80% YoY across 40 countries / $50T GDP; $1T Blackwell+Rubin visibility 2025–2027; "AI is now a necessity" Jevons reframe on inference deflation; hyperscaler concentration steady at 50% top-customer (bear-case unchanged); Q&A skeptical-keyword density = 0 vs prior-2-Q non-zero baseline (sell-side capitulation, a contrarian indicator). Hedging −30%, specificity +48% vs prior-2-Q avg → management confidence inflection. Strengthens sector demand-floor framing; bear cases on hyperscaler-ASIC + China remained unaddressed in management commentary.
@@ -288,6 +295,40 @@ With tool processing at 50–90% of agentic latency, the host-CPU stack is now p
 - [[Research/2026-08-19 - CBRS NVDA - SemiAnalysis Cerebras CS-4 - deep-dive]]: CS-4 same-silicon decode refresh; 44GB wall; heterogeneous disagg
 - [[Research/2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news]]: parametric-yield / shmoo; Vicor current-multiplier colour
 - [[Research/2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive]]: cyclic open-vs-closed gap + $100M/MW auction; Jevons confirmed, intelligence-premium commoditization not already done
+
+- [[Research/2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive]]: AgentX 1.0 — CUDA moat as DCP/PCP + TTFI + lifecycle integral; ATOM ≠ customer stack
+- [[Research/2026-08-27 - NVDA - Q2 FY27 Earnings Vera Rubin Production - earnings]]
+- [[Research/2026-08-27 - NVDA 000660 AVGO MRVL - NVLink Fusion NVHBM Custom HBM - news]]
+- [[Research/2026-08-27 - AVGO NVDA 000660 - OpenAI Jalapeno ASIC Hot Chips - news]]
+- [[Research/2026-08-27 - NVDA NBIS - Nscale 45B Vera Rubin Anthropic - news]]
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: 19-layer AI-infra coverage map; NVIDIA guidance as spreading bottlenecks
+- [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Hot Chips Day 3: Spectrum-X multiplane, BlueField-4, Jalapeño process/moat, MX1 CXL
+- [[Research/2026-08-29 - NVDA NBIS - Denies Pausing AI Compute Partnership - news]]: Nvidia denies pausing AI Compute Partnership; $36B commitments
+- [[Research/2026-08-29 - NVDA 000660 - Samsung 8-Layer HBM4E for NVHBM - news]]: Samsung 8-Hi HBM4E for NVHBM (SEDaily, unverified)
+- [[Research/2026-08-29 - NVDA NBIS - AI Rack Density Power Cooling Limits - news]]: AI rack density capped by power delivery and failure risk
+- [[Research/2026-08-30 - NVDA 000660 NBIS - Chip Tariff Phase 2 Kills DC Carve-Outs - news]]: Phase 2 may drop DC carve-outs and tax servers — NVDA Risk #9 as US-DC BOM
+- [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]]: Anthropic-MatX partnership talks; custom-silicon hedge vs 2027 GPU tightness, not cancelled offtake
+- [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Nemotron Ultra AIP-surface colour inside Palantir (not a GPU print)
+
+- [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]]: Nvidia named on Samsung memory LTAs to 2031
+- [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]]: MTIA 300 recsys accelerator with in-package Ethernet; not a general GPU replacement
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: Custom XPUs onto NVLink Fusion / MGX via MediaTek; $3.5B convertible
+- [[Research/2026-08-30 - NVDA MU 000660 - Damnang NVHBM Contest for Power Over HBM - deep-dive]]
+
+- [[Research/2026-09-02 - NVDA 000660 - Rubin CPX Revived With HBM4 - news]]: Kuo — Rubin CPX revived 1Q27 with 168 GB HBM4 (not GDDR7); standalone MGX ETL 1:1 with NVL72
+- [[Research/2026-09-02 - NVDA NBIS - Anthropic Lambda 35B Nvidia Lease - news]]: Anthropic–Lambda ~$35B / ~350MW; Nvidia holds Beacon Point lease (reported) — landlord+GPU, not chip-sale-only
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Bottlenecks stack; accelerator supply set below; data-movement share ↑
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: Korea sovereign AI GW + SK/Naver Rubin MW
+- [[Research/2026-09-04 - NVDA - Hugging Face 12.93B Acquisition Agreement - news]]: Nvidia reported $12.93B Hugging Face acquisition — open-source model hub under CUDA ecosystem
+
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped Sep 3 — HF $12.93B GitHub-style distribution framing; AVGO flywheel vs Google TPU overhang colour; TSMC HBM HB CapEx pause
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — memory→optics BOM reallocation; Spectrum-X partner chain; optical −42% = multiple not demand
+
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: Nvidia equity investments $99bn — flywheel financing of labs/neoclouds/photonics as demand+path-control layer beside GPU sales
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA — Groq+Rubin rack <1yr; Dark Silicon / vertical-disagg takeaway; Spectrum-X multiplane SerDes mapping; sparsity skepticism
+- [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: SemiAnalysis InferenceX — Ironwood vs Blackwell FP8; up to ~50% better perf/$ @ matched interactivity; TorchTPU software path
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B / ≥14.8GW decade compute lock; Amazon+Google 11GW majority ASIC; SpaceX ≤$45B; AVGO TPU seat
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS end-2027 capacity →260k wpm; CPO Insertion-2 test bottleneck; CoPoS MP 2028
 
 ## Log
 
@@ -373,3 +414,46 @@ With tool processing at 50–90% of agentic latency, the host-CPU stack is now p
 - [[Research/2026-08-19 - CBRS NVDA - SemiAnalysis Cerebras CS-4 - deep-dive]]: CS-4 is WSE-3 reuse, not a new wafer; layer-renter on AWS EFA.
 ### 2026-08-22
 - [[Research/2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive]]: open catch-up half-life is an efficiency channel; $100M/MW vs sub-$30M/MW auction reallocates incremental GW to frontier labs — Jevons sign confirmed, not a GPU-demand cut.
+
+### 2026-08-27
+- [[Research/2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive]]: agentic production traffic is a systems problem; NVIDIA leads on customer-relevant upstream stacks; AMD velocity is real and ATOM-local. Cross-thesis: NVDA Insight #1 supported (not a permanent tok/s monopoly); AMD Insight #3 velocity supported, ATOM-as-customer challenged.
+- [[Research/2026-08-27 - NVDA - Q2 FY27 Earnings Vera Rubin Production - earnings]]: NVDA Q2 $96.2B / Rubin full production — sector demand print, not a share-split.
+- [[Research/2026-08-27 - AVGO NVDA 000660 - OpenAI Jalapeno ASIC Hot Chips - news]]: OpenAI Jalapeño (Broadcom) is a live inference ASIC on InferenceX; CUDA vs XPU remains workload-conditional.
+- [[Research/2026-08-27 - NVDA 000660 AVGO MRVL - NVLink Fusion NVHBM Custom HBM - news]]: NVHBM pulls custom XPUs onto NVIDIA's memory+Fusion stack.
+- Status change: [[Theses/CBRS - Cerebras Systems]] draft → active — watchlist coverage-tier review; added to Active Theses.
+
+### 2026-08-28
+- Daily Intel triage: linked new research (AWS 2M / NVHBM / Jalapeño / HBM packaging / memory hike / HBF / Maven / Starbase as applicable).
+
+### 2026-08-29
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]], [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]], [[Research/2026-08-29 - NVDA NBIS - Denies Pausing AI Compute Partnership - news]], [[Research/2026-08-29 - NVDA 000660 - Samsung 8-Layer HBM4E for NVHBM - news]], [[Research/2026-08-29 - NVDA NBIS - AI Rack Density Power Cooling Limits - news]]: PhotonCap 19-layer map + Hot Chips Day 3 (Spectrum-X multiplane / Jalapeño process) + ACP denial + unverified 8-Hi NVHBM + rack-density power ceiling — NVDA/CBRS adjacency; no conviction/status change.
+
+### 2026-08-30
+- [[Research/2026-08-30 - NVDA 000660 NBIS - Chip Tariff Phase 2 Kills DC Carve-Outs - news]], [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]], [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Phase 2 may kill DC carve-outs and tax servers (NVDA Risk #9 as US-DC BOM, not enacted rate); Anthropic-MatX is a 2027-supply hedge not a cancelled GPU book; Nemotron Ultra is AIP-surface colour — no conviction/status change.
+- [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: 6–9× completed-job hurdle; Qwen 6B-active mix-shift is inference not training — Jevons industry question rewritten. Snapshot: [[_Archive/Snapshots/Compute & AI Compute Accelerators (pre-sync 2026-08-30-151400)]]
+
+### 2026-09-01
+- [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]], [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]], [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: Samsung LTA names Nvidia (HBM insurance); MTIA 300 is recsys-envelope ASIC not a CUDA break; Fusion/MGX + $3.5B MediaTek convert is containment of other people's XPUs. No conviction/status change.
+
+### 2026-09-02
+- [[Research/2026-08-30 - NVDA MU 000660 - Damnang NVHBM Contest for Power Over HBM - deep-dive]]: NVHBM pulls memory controller/interface into NVIDIA platform layer (Fusion/Annapurna Trainium4 named); memory competition shifts to manufacturing/MoL — platform-boundary expansion colour, not GPU TAM. No conviction/status change.
+- [[Research/2026-09-02 - NVDA 000660 - Rubin CPX Revived With HBM4 - news]]: Kuo — Rubin CPX revived with HBM4 (not GDDR7); prefill sidekick now HBM-consuming; confirmation still supply-chain not Nvidia. No conviction/status change.
+- [[Research/2026-09-02 - NVDA NBIS - Anthropic Lambda 35B Nvidia Lease - news]]: Anthropic–Lambda ~$35B / ~350MW at Beacon Point; Nvidia reported leaseholder — demand+landlord seat for NVDA; no conviction/status change.
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Accelerator supply set by layers below (HBM/packaging + power); data-movement share ↑ through 2028 — no conviction/status change.
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: Korea sovereign GW program + SK/Naver Rubin MW; open-source as commoditize-complements — no conviction/status change.
+- [[Research/2026-09-04 - NVDA - Hugging Face 12.93B Acquisition Agreement - news]]: NVDA–Hugging Face $12.93B agreement print — distribution/ecosystem seat beside accelerators.
+
+### 2026-09-06
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped daily — HF developer-distribution colour + AVGO $115B/$230B defense vs Google 4× TPU overhang + TSMC HBM HB CapEx pause (Samsung/SK first window). No conviction/status change.
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — optical dollars moving (not shrinking) inside AI system budget; Spectrum-X CPO chain named. No conviction/status change.
+
+### 2026-09-07
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: NVDA equity book $99bn (26 Jul) with named Live Portfolio sleeves (SPCX/NBIS/MRVL) — circular financing + private-mark risk beside GPU flywheel. No conviction/status change.
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: Vertical absorb of SRAM-inference (Groq) + Spectrum-X multiplane deepen NVDA systems edge; multi-vendor disagg temporary — no conviction/status change.
+- [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: First third-party InferenceX Ironwood vs Blackwell — CUDA software-moat under $/tok pressure; disagg/FP4 still incomplete on TPU — no conviction/status change.
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic decade lock $517B/≥14.8GW; majority GW on hyperscaler custom silicon — no conviction/status change.
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS raises CoWoS end-2027 to 260k wpm; CPO MP limited by optical-engine test — no conviction/status change.

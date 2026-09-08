@@ -337,6 +337,7 @@ The quantum transition creates three investable dynamics:
 - [[Stablecoin Regulation as Geopolitical Infrastructure]]: Stablecoin regulatory framework (GENIUS Act, MiCA); USDC as US strategic asset vs BRICS mBridge
 - [[Sectors/Blockchain & Stablecoins]]: Primary sector: stablecoin regulatory infrastructure, USDC/Tether competitive dynamics, blockchain rails
 - [[Sectors/Precious Metals]]: Precious metals macro context; digital gold comparison; commodity market structure parallels
+- [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
 
 ## Log
 
@@ -367,3 +368,6 @@ The quantum transition creates three investable dynamics:
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; protocol/commodity, no organisation to grade. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-02
+- [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]: UK settlement-finality unfinished conversion (reg 20 system business day vs collateral reg 13 unqualified day) under near-24x7 CHAPS — diligence/catalyst map for settlement-layer temporal buffers, not directional crypto; adjacency only — conviction unchanged.

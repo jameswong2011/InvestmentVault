@@ -8,7 +8,7 @@ sector: Optical Networking & Photonics
 ticker: IQE
 fmp_symbol: IQE.L
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok conversations; web research April 2026)
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # IQE — IQE plc
@@ -135,9 +135,9 @@ Silicon photonics is on the cusp of a significant growth surge as data centers s
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~46.6p | Up >1,000% from Nov 2025 low of 4.7p; ~16% through analyst consensus (40p) |
-| Market Cap | ~£620M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
-| EV/Revenue | ~7.1x | Through peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p |
+| Stock Price | ~45.0 | Up >1,000% from Nov 2025 low of 4.7p; ~16% through analyst consensus (40p) |
+| Market Cap | ~£599M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
+| EV/Revenue | ~6.9x | Through peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p |
 | FY2025 Revenue | ~£97M | Upper end of £90-100M guidance; five consecutive years of decline from FY2020 peak |
 | Adj. EBITDA | ~£2.0M | Returned to positive after H1 2025 was -£0.4M; vs Win Semi ~33% margin |
 | Net Debt | ~£70M | Quarterly HSBC covenant waivers required; CLNs maturing 2026 |
@@ -226,6 +226,8 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 - [[Research/2026-08-15 - IQE - Stress Test]]: M&A premise dead Apr 27; rewrite to MACOM/InP foundry
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~46.6p→~45.0. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20260902-220100)]]
 ### 2026-04-15
 - [Full restructure + web research]: Aligned to Thesis Template. Critical: stock rallied from 19p to ~52.5p (EV/Revenue 2.3x->6.1x), exceeding analyst consensus. New data: Taiwan sale negotiations, InP supply gap (70% shortfall), LandMark at $4.77B on $60M revenue, China Ga/In export controls — risk/reward fundamentally changed, conviction unchanged at low.
 

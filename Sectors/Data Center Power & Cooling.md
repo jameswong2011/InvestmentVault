@@ -277,6 +277,11 @@ The "AI/NVIDIA-linked vs. traditional enterprise" split for Vertiv FY26E maps to
 - [[Research/2026-08-04 - MPWR Vicor MLCC Power Delivery Bottleneck - deep-dive]]
 - [[Research/2026-08-07 - SpaceX 10GW 2027 Microsoft Offtake - deep-dive]]
 - [[Research/2026-08-16 - Macro PJM - SemiAnalysis 12B Modeling Mistake - deep-dive]]: $12B 2025–27 overcharge as RRS error (~4 GW winter capability uncredited); backstop 11–15y to 2043; queue still unaccelerated
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: 19-layer AI-infra coverage map; NVIDIA guidance as spreading bottlenecks
+- [[Research/2026-08-29 - NVDA NBIS - AI Rack Density Power Cooling Limits - news]]: AI rack density capped by power delivery and failure risk
+- [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]]: grid-to-rack bottleneck map and US IT-GW energisation ceiling (16–18 GW 2026 → 36–40 GW 2030); binding layer rotates near-fence electricals → heavy-duty turbine slots (big-3 backlog 220 GW vs ~50 GW output) → firm capacity and the political ceiling (Texas pause, PJM backstop, 26 Aug grid-equipment order) → airfoil castings; investable-layer scoring on 30 Aug 2026 multiples
+- [[Research/2026-09-04 - 000660 - KEPCO 25T Won Power Bill Prepay Ask - news]]: KEPCO ~25T won prepay ask to Korean memory fabs — grid funding via customer prepay
+
 ## Log
 ### 2026-04-22
 - Initial sector note created via subsector split from [[_Archive/Sectors/Semiconductors]] — pending prompt-fill of sector analysis sections.
@@ -320,3 +325,13 @@ The "AI/NVIDIA-linked vs. traditional enterprise" split for Vertiv FY26E maps to
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-08-29
+- [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]], [[Research/2026-08-29 - NVDA NBIS - AI Rack Density Power Cooling Limits - news]]: PhotonCap layer-12/13–15 coverage gaps + DCK rack-density / 800VDC / ~200 kW 54 VDC copper wall — no conviction/status change.
+
+### 2026-08-30
+- Manual edit: linked new macro [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]] in §Related Research — component-by-component ceiling puts US energisable IT load at 16–18 GW (2026) rising to 36–40 GW (2030), with near-fence electricals (this sector's grey space) the layer loosening first on 2–3× capacity plans and heavy-duty turbine slots / firm capacity / politics binding after; VRT read unchanged (2027 risk is order normalisation, not demand) — conviction unchanged (medium).
+
+### 2026-09-04
+- [[Research/2026-09-04 - 000660 - KEPCO 25T Won Power Bill Prepay Ask - news]]: KEPCO power-bill prepay ask (~25T won) to Samsung/SK Hynix — utility shifting grid cost onto chipmakers.
+

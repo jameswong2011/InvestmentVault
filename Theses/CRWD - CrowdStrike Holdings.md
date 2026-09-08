@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: CRWD
 source: vault synthesis ([[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]) + public filings (Q4 FY26 release, Apr 2026)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # CRWD — CrowdStrike Holdings
@@ -175,13 +175,13 @@ Not listed but worth flagging: **SentinelOne** (Purple AI autonomous endpoint, L
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$191B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
-| EV/Revenue | ~18x forward | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
-| Revenue Growth | ~22% FY26 (Q4) | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
-| Gross Margin | ~75% non-GAAP | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
-| FCF Yield | ~0.8% (trailing) → ~2%+ (FY27) | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
+| Market Cap | ~$219B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
+| EV/Revenue | ~45x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
+| Revenue Growth | ~22% | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
+| Gross Margin | ~75% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
+| FCF Yield | ~0.7% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
 | Falcon Flex ARR | $1.69B (+120% YoY) | 27% of ending ARR; consumption-pricing mechanic |
-| Operating Margin | -4% FY26 → 24%+ FY27 guide | Scaling with gross-margin durability + opex leverage |
+| Operating Margin | -2% | Scaling with gross-margin durability + opex leverage |
 | Net Retention | 115% (FY26 10-K; corrected 2026-07-10 from ">120%") | Exactly on the → CLOSE threshold (sub-115% for 2 consecutive qtrs); module expansion + Flex upsell; post-outage retention >95% |
 | RPO | +36% YoY | Forward contracted revenue; key leading indicator post-outage |
 | Customers | 30,000+ subscription | F500 penetration high; no single-customer concentration |
@@ -278,6 +278,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 6 metrics updated, 1 material. Largest Δ: EV/Revenue ~18x forward→~45x. Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20260902-220327)]]
 ### 2026-04-22
 - Initial thesis created. Conviction: medium — supported by [[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]: 24% ARR growth, single-agent moat vs PANW five-pillar federation, Falcon Flex consumption-pricing, 12-24mo agentic-AI lead, post-outage >95% retention validating switching cost. Not HIGH because 18x forward revenue prices in near-perfect execution and second-reliability-incident risk is irreducible; not LOW because structural moats (architecture, Flex, agentic AI, integration-discipline asymmetry vs PANW) are genuine and cleanly identifiable.
 - Status change: draft → active — promoted to active portfolio coverage scope. Snapshot: skipped (draft→active exception). Enters /catalyst, /prune, and conviction-drift detection scope.

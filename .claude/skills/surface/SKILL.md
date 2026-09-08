@@ -3,7 +3,7 @@ name: surface
 description: Surface new insights, potential trades, and research opportunities from existing vault content. Use when user says "surface", "what am I missing", "find opportunities", or "what should I research next".
 model: opus
 effort: max
-allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch Bash(date * find * defuddle * python3 *)
+allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * find * defuddle * python3 * jq *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -216,6 +216,15 @@ The n8n Workflow 3 news sweep writes one machine-readable story log per run to `
 4. **Output**: add a `### Registry drift` section to the Phase 4 report listing proposed row additions/retirements — proposals only, the user edits `_watchers.md` (or asks Claude to). Registry drift findings do NOT go to `_followups.md` (they are config hygiene, not research opportunities) — EXCEPT when a missing-watcher subject also generates a Phase 3 opportunity, in which case the opportunity entry carries it.
 
 This phase feeds Phase 3: a recurring high-score subject with no thesis anchor anywhere in the vault is itself a candidate opportunity (new-thesis or macro-note gap).
+
+## Phase 2.7: Coverage blind-spot screen (Quartr GICS census — unscoped, `all`, and sector-scoped modes; 2026-09-09)
+
+The vault's blind spots include companies it has never SEEN, which no amount of re-reading existing notes surfaces. Census the universe against coverage — per `_shared/quartr.md` (§1 loading; degrade with a `⚠️ Quartr unavailable — blind-spot screen skipped` if the server is down):
+
+1. Pick the 1-3 **densest sectors in scope** (by active+monitoring thesis count — unscoped modes; sector-scoped mode uses its sector). Map each to Quartr GICS industry name(s) (e.g. vault `semiconductors` → "Semiconductor Materials and Equipment" + "Semiconductors").
+2. `list_companies {gics, countries, marketCaps}` — countries chosen from where the vault's edge in that sector actually lives (the book's semicap coverage is KR/TW/JP/EU-heavy; a US-only census misses the point), market caps from the tier the vault hunts in (typically Small/Micro for new ideas, since Mega-caps are rarely blind spots). **Cap: ≤3 GICS queries per run, ≤2 pages each.**
+3. Diff the returned companies against vault coverage: thesis tickers (any status) + `Watchlist.md` tickers. The residue is the **coverage gap**: names in the vault's densest hunting ground that it has never looked at (validated live 2026-09-09: the KR/TW/JP semicap small-cap census returned 13 names of which the vault covered ~4 — Tazmo, Wonik QnC, Techwing, Tri Chemical, AIMECHATEC et al. were unexamined).
+4. Output: a `### Coverage gaps` subsection in the Phase 4 note — company, country, market-cap tier, Quartr link — as raw census. A gap name is NOT automatically an opportunity: to be promoted into Phase 3 it must still clear the ≥2-cross-note-datapoint bar (e.g. a gap company that is a named supplier/customer in an existing thesis's value chain, or sits on a fired mental-model trigger). Unpromoted names stay in the census list for the user to eyeball — the census's value is making the unexamined visible, not manufacturing theses.
 
 ## Phase 3: Opportunity Generation
 

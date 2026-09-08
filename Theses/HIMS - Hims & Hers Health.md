@@ -7,7 +7,7 @@ conviction: low
 sector: Consumer Telehealth
 ticker: HIMS
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, web research)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # HIMS — Hims & Hers Health
@@ -122,8 +122,8 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$34.38 | Apr 14, 2026; down ~37% from Jan 2026 |
-| Market Cap | ~$7.7B | Estimated |
+| Stock Price | ~$28.44 | Apr 14, 2026; down ~37% from Jan 2026 |
+| Market Cap | ~$6.3B | Estimated |
 | FY2025 Revenue | $2.35B | +59% YoY |
 | Q4 2025 Revenue | $617.8M | +28.4% YoY; in-line with estimates |
 | FY2025 Net Income | $128M | 5.5% margin; GAAP |
@@ -131,7 +131,7 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 | FY2025 FCF | $57M | Collapsed from $198M (FY2024); $243M capex |
 | Subscribers | 2.5M | +13% YoY |
 | Monthly ARPU | $83 | +19% YoY |
-| Gross Margin | 68% | -5pp from mix shift and international |
+| Gross Margin | 65% | -5pp from mix shift and international |
 | Subscription Revenue | >90% | Recurring |
 | Cohort Retention | 85% | Long-lived |
 | Personalized Plans | 58% | Of subscribers |
@@ -146,7 +146,7 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 | 2030 Revenue Target | $6.5B | Management guidance |
 | 2030 EBITDA Target | $1.3B | Management guidance |
 | P/S (TTM) | ~1.5x | Compressed from ~2.2x (Jan 2026) |
-| P/E | ~32x | Compressed from ~42x (Jan 2026) |
+| P/E | ~-47x | Compressed from ~42x (Jan 2026) |
 | Analyst Consensus | Hold (69%) | 23% Strong Buy, 8% Buy; avg. PT ~$29-30 |
 
 ## Management and culture
@@ -231,6 +231,8 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (GLP-1-
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: P/E ~32x→~-47x. Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20260902-220527)]]
 ### 2026-04-15
 - [Comprehensive thesis restructure]: Rebuilt to Thesis Template; consolidated all LLM sources; added Outstanding Questions, Industry Context, Catalysts; updated metrics to April 2026 — conviction unchanged (medium).
 - [Novo termination]: Partnership lasted ~30 days, terminated citing "deceptive marketing" — stock -30%, thesis-changing development reversing de-risking narrative — conviction unchanged but position sized to 2-3% with $14 hard stop.

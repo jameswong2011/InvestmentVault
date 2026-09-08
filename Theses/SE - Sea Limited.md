@@ -7,6 +7,7 @@ conviction: medium
 sector: E-commerce Infrastructure
 ticker: SE
 source: https://www.sea.com/investor/home
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # Sea Limited (SE)
@@ -184,13 +185,13 @@ Metrics use the 10 July 2026 close and trailing results through Q1 2026. Price-b
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$68.1B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
-| EV/Revenue | ~2.4x | ~$61.1B enterprise value / $25.19B trailing revenue |
-| Revenue Growth | 46.6% YoY | Q1 2026 revenue $7.10B; FY2025 growth was 36.4% |
+| Market Cap | ~$67.6B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
+| EV/Revenue | ~3.0x | ~$61.1B enterprise value / $25.19B trailing revenue |
+| Revenue Growth | 36.4% YoY | Q1 2026 revenue $7.10B; FY2025 growth was 36.4% |
 | Gross Margin | 44.3% | Q1 gross profit $3.15B; consistent with trailing margin |
-| FCF Yield | ~6.9% reported | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
+| FCF Yield | ~4.6% | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
 | Net Cash | ~$7.0B | About $10.54B cash and short-term investments less ~$3.58B debt-like obligations in market-data convention |
-| Forward P/E | ~26.5x | Consensus-based; sensitive to credit provisions and Garena bookings |
+| Forward P/E | ~30.9x | Consensus-based; sensitive to credit provisions and Garena bookings |
 | Share Count | 612.5M | Up about 2.9% YoY despite Q1 repurchase; dilution remains live |
 | Analyst Consensus | $140.26 average target | 29 analysts; $101–195 range; consensus was Strong Buy |
 
@@ -307,6 +308,8 @@ Under a bear framework, Shopee reaches only $165–180B of 2028 GMV with 0.3–0
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 2 material. Largest Δ: EV/Revenue ~2.4x→~3.0x. Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20260902-221735)]]
 ### 2026-07-13
 - Initial thesis created. Conviction: medium — Shopee's layered moat, Monee's distribution, and Garena's durability survive the base bear case, but TikTok's faster share gain and unseasoned 71% loan growth block high conviction.
 - Deepened Industry Context: Shopee-TikTok is a split-layer contest—TikTok discovery versus Shopee execution/retention; Value Layer §1 changed to a medium-fit split-layer trigger — conviction unchanged (medium) because TikTok's repeat/direct-search mix and Shopee's post-subsidy cohort contribution remain undisclosed. Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-deepen 2026-07-13-180450)]]
