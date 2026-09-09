@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: CBRS
 source: Cerebras Systems S-1 / IPO prospectus (Apr–May 2026); Q1 2026 results (23 Jun 2026); web research 2026-07-09
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # CBRS - Cerebras Systems
@@ -165,11 +165,11 @@ The fixed-cost penalty is (F/N) per request. Using the earlier **$0.003405** WSE
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$48.7B (7 Jul 2026; ~$176/sh) | Down ~54% from 14 May 2026 ATH $386 / ~$95B first-day peak; IPO raised ~$6B (largest semiconductor IPO on record) |
+| Market Cap | ~$39.1B | Down ~54% from 14 May 2026 ATH $386 / ~$95B first-day peak; IPO raised ~$6B (largest semiconductor IPO on record) |
 | EV/Revenue | ~95–100x trailing (FY25 rev $510M); ~63x on Q1-26 annualized (~$770M run-rate) | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
-| Revenue Growth | +76% FY2025 ($290M→$510M); +92% YoY Q1-26 (core $191M) | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
-| Gross Margin | 40% FY2025 (42% FY2024) | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
-| FCF Yield | negative (~−0.3%; FCF −$393M FY2025) | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
+| Revenue Growth | +76% YoY | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
+| Gross Margin | 35% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
+| FCF Yield | -2.3% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
 
 Supplemental: RPO $24.6B (≈48x FY25 revenue; 15% ≤24mo / 43% mo25–48 / 42% post-2029). Cash $701.7M (YE25). Analyst avg 12-mo PT ~$291 (range $209–$340), 10 buy / 0 sell.
 
@@ -274,6 +274,8 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Market Cap ~$48.7B (7 Jul 2026; ~$176/sh)→~$39.1B. Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20260902-220252)]]
 ### 2026-07-09
 - Initial thesis created. Conviction: low — fastest-inference architecture + last independent pure-play after the Nvidia–Groq deal, but 86% UAE concentration, a $24.6B backlog ~85% one customer (OpenAI), no ecosystem moat, ~100x trailing sales, and a Nov-2026 lockup cliff make this a binary, barbell-convex bet, not a compounder.
 - Mental models pass: batch-3 evidence sweep appended ## Mental Models update — SambaNova $1B Series F (Jul 8) refutes the "last independent" leg of Insight #1; binding constraint moved to data centers (Q2 GM guide 36-38%, a failure mode the thesis doesn't enumerate); Jalapeño shipped = in-house-silicon risk now hardware; scoreboard 0/3/0/3/0/3; cash-fragility leg weakened (~$8B+ post-IPO) — conviction unchanged (low); reflexivity line $150 vs Jul low $160.81, first unlock ~Sep.

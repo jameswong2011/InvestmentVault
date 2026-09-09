@@ -1,43 +1,37 @@
 ---
 publish: false
-date: 2026-08-29
+date: 2026-09-09
 tags: [meta, hot-cache]
 ---
-# Hot Cache — Last Updated: 2026-08-29 (neocloud sector expand)
+# Hot Cache — Last Updated: 2026-09-08 ($surface active-book + prior file-specified sync)
 
 ## Active Research Thread
-
-- **2026-08-29 neocloud sector expand** — [[Sectors/Neoclouds & GPU-as-a-Service]] folded in [[Website/2026-08-22 - Neoclouds - The Property Developers of Compute]], [[Website/2026-08-26 - AI Compute - The Token Factory and the Demand Hurdle]], circular-financing / capex essays, and [[Research/2026-08-29 - NBIS - Rubin Hour 5GW Funding and Hyperscaler EBIT per GW - synthesis]]. Working Rubin hour **$10** vs essay $12 vs Nscale ~$7.3; 5GW self-funding from building three at $10–12; layer-renter holds; glut-multiple on Full-weight [[Theses/NBIS - Nebius Group]] is the live mispricing hypothesis. Next: `$sync` (propagate) then `$graph last`. Q3 NBIS active MW remains the load-bearing binary.
-*Previous 2026-08-29:* `$sync` specified-file (11 notes) — recovered aborted sync; MRVL Q2 / VICR PhotonCap; no conviction change.
-*Previous 2026-08-29:* `$thesis ESTC` — draft low; monthly Elastic Cloud +1% is the consumption falsifier.
-*Previous 2026-08-29:* `$thesis TWLO` — draft medium; agent-to-human last mile; Q3 organic 11–12% (29 Oct) is the duration test.
-*Previous 2026-08-28:* `/sync NET` — Website essay → thesis/sector/macro; DBNR 120% retires NGR-half falsifier.
-*Previous 2026-08-27:* `/sync` default Daily Intel triage (8 keepers) — NVDA Q2/HBM4/memory capex; no triggers fired.
-
+- 2026-09-08: NAND/HDD historical-conversion recalibration: central 2030 supply 2.24/3.49 ZB; moderation clears, strong-demand gaps 11%/18%. Annual-average conversion 63%/54%; 5–10% retained as stress. Next: supplier-weighted good-bit output and qualified eSSD availability. [[Research/2026-09-08 - NAND HDD Historical Conversion Base Rates - synthesis]]; [[Macro & Technology/AI Generated Media and Storage]]. Conviction/status unchanged.
+*Previous 2026-09-08:* Active-book surface priorities; [[Research/2026-09-08 - Insight Surface Scan]].
+*Previous 2026-09-08:* Synced 6 Research notes (InferenceX/SF4/inventory/Anthropic/Apple LTA/CoWoS) — conviction unchanged.
+*Previous 2026-09-08:* Hot Chips / prior morning sync threads — conviction unchanged.
+*Previous 2026-09-07:* TEM draft + NAND/HDD supply/conversion/retrofit model threads + surface scan — conviction unchanged.
+*Previous 2026-09-07:* Active-book inflections and memory stress-test priorities; conviction unchanged. [[Research/2026-09-07 - Insight Surface Scan]].
 
 ## Latest Sync
 
-*Date: 2026-08-29 (`/sync` specified-file — 11 research notes; recovered aborted sync-2026-08-29-164058)*
-
-- **MRVL**: Q2 $2.739B / DC 79%; Q3 $3.15B ±5% GM 57.5–58.5%; FY28 ~$18B — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
-- **NBIS**: $5.75B convert close + 15.8M exchange shares; ACP intact with tenant-approval risk; IREN $4B/$1B ARR peer — LOW dilution evidence-touch continues — conviction unchanged (medium).
-- **NVDA**: ACP denial ($36B 6-yr); unverified 8-Hi NVHBM; rack-density / 800VDC ceiling; PhotonCap 19-layer + Day 3 multiplane/BlueField-4 — no registered triggers — conviction unchanged (high).
-- **AVGO**: $70–80B Anthropic SPV talks (guarantee risk); PhotonCap layers 1/6/9; Day 3 Thor / Jalapeño process flag — conviction unchanged (high).
-- **000660**: Indiana H2 2029 MP (~1yr slip vs 2H28); unverified Samsung 8-Hi NVHBM — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
-- **CRWV / IREN**: Friday ACP tape + IREN $4B ARR vs Q4 miss / $450.4M impairment — conviction unchanged (medium).
-- **SNDK / 285A / CBRS / LITE / COHR / FORM / 6857 / SPCX / VICR**: PhotonCap map + Day 3 optics/NAND/CS-6 adjacency only — conviction unchanged.
-- **Sectors**: 9 already had today's Log (idempotent); Modular Power Conversion added PhotonCap layer-12 RR+Log.
-- **Macros**: none.
-- **Next**: `/graph last`. Manifest: [[_Archive/Snapshots/_sync-manifest (sync-2026-08-29-164058)]].
-
+- **PLTR**: Nebius preferred sovereign AI infra partner; $0 disclosed/no MW — stack colour — conviction unchanged
+- **NBIS**: Palantir preferred-partner channel after Aug raise; $0/no MW — distribution colour, MW trigger unbound — conviction unchanged
+- **SPCX**: NDX ~1.25%→~1.51% / JPM ~$12.4B passive vs >2.3B unlock mid-Nov — flow/supply map — conviction unchanged
+- **000660**: Samsung P5 Phase1 piping (₩148bn→2027 RFE/late-2028) + CXMT 10% DRAM / mix-shift +214% — conviction unchanged
+- **SNDK / 285A**: CXMT 10% DRAM China share-displacement colour (secondary) — conviction unchanged
 ## Sync Archive
 
-- **2026-08-28** (`/sync NET` ticker-scoped): DBNR 120% retires NGR-half falsifier; x402 ~$41.2M; G&A 10%→11%. Conviction unchanged (medium). Manifest: [[_Archive/Snapshots/_sync-manifest (sync-NET-2026-08-28-202004)]].
-- **2026-08-27** (`/sync` default — Daily Intel triage, 8 keepers): NVDA AWS 2M GPUs / 000660 HBM4E MR-MUF / AVGO Jalapeño InferenceX / MRVL Google warrant peel / SNDK-285A HBF / NBIS / PLTR Maven PoR / SPCX Louisiana. All conviction unchanged.
-- **2026-08-27** (`/sync` default — Hot Chips + AgentX + PhotonCap, 4 notes): custom B-die / MR-MUF vs TC-NCF flag / AgentX CUDA surface. Conviction unchanged. Manifest: [[_Archive/Snapshots/_sync-manifest (sync-2026-08-27-094232)]].
-
+- 2026-09-08 prior Latest Sync compressed (7 bullets) — see thesis Logs
+- **2026-09-08 (earlier)**: IA Hot Chips Tier B across NVDA/000660/AVGO/MRVL/SNDK/285A/LITE/COHR/BESI/NBIS — conviction unchanged
+- **2026-09-07**: NVDA $99bn equity flywheel + NBIS/SPCX/MRVL sleeves; 000660 tariff/CXMT/YMTC; SNDK/285A YMTC IPO context — conviction unchanged
+- **2026-09-06**: **NBIS**: H100 specialist mid-tier + Nscale ~$3.5B@$30B pe; **NVDA**: H100 median ~$3.38/hr / FY28 bottleneck + Nscale; **000660**: wafer +104% QoQ HBM4 stockpile + VEU→annual/AM;…
 
 ## Recent Conviction Changes
+
+- **2026-09-07 — TEM (Tempus AI) initial LOW** (draft [[Theses/TEM - Tempus AI]]). Value Layer Monopoly disqualifiers both bite: layer-renter beneath Illumina (COGS) and CMS (price), plus commoditising layer as Illumina's TSO 500 PMA lets hospitals in-source the CGP assay that feeds the data corpus. Growth is acquisition-refreshed (Ambry Feb-25 $600M → FY25 +83% vs 33.5% organic; Q2-26 +22%, Diagnostics +20%; Personalis $1.5B agreed 20 Jul-26). ~7.9× FY26E EV/rev, 64.4% GM, −$239M LTM FCF, $1.21B converts vs $820.7M cash, founder sold in six tranches Feb–Aug 2026. Surviving bull leg: mechanical ~$500 ASP migration + Epic ordering-interface position. Excluded from `/catalyst`, `/prune`, conviction-drift (draft). Run `/graph last`.
+- **2026-08-31 — Elon-bottleneck $thesis batch, 8× initial LOW** (drafts [[Theses/AAON - AAON]], [[Theses/NVT - nVent Electric]], [[Theses/MOD - Modine]], [[Theses/IESC - IES Holdings]], [[Theses/MTRS - Munters]], [[Theses/JCI - Johnson Controls]], [[Theses/HPS.A - Hammond Power Solutions]], [[Theses/PRY.MI - Prysmian]]). Tweet tagged Musk's 15GW 2027 bind; each failed the layer/multiple test (facility HVAC, dry-type≠GSU, fibre 3–4% of PRY, contractor hours). Excluded from /catalyst, /prune, conviction-drift (draft). Run `$graph last`.
+- **2026-08-31 — SIVE CLOSE (e) fired (flag-only, no `$status`)**: Photonics -32% Q1 and -8% Q2 are two consecutive YoY declines in the 2026-27 window. HIGH still 0/3. Conviction/status unchanged (low/monitoring). Consider `$status SIVE`. Rationale: [[Theses/SIVE - Sivers Semiconductors]] §Log + [[Research/2026-08-31 - SIVE - Q2 Print Catalysts Deep Dive]].
 
 - **2026-08-29 — ESTC (Elastic) initial LOW** (draft [[Theses/ESTC - Elastic]]). Retrieval-layer / cost-at-scale-SIEM mechanisms real (37% AI attach, CISA, FedRAMP High) but monthly Elastic Cloud +1%, NER 111%, OpenSearch+DDOG+platform SIEM contest every front, and the +19% print put the stock on the $101 PT. Excluded from /catalyst, /prune, conviction-drift (draft). Run `$graph last`.
 - **2026-08-29 — TWLO (Twilio) initial MEDIUM** (draft [[Theses/TWLO - Twilio]]). Agent-to-human last-mile layer next to NET/SHOP/CRCL; Q2 17% organic / 19% nGAAP OM / $353M FCF is a finished operator company, not the 2023–24 turnaround. MEDIUM not high: 25% one-day re-rate to $36.5B / ~5.8× FY26 sales / 3.1% FCF yield leaves Street $252 only ~6% above the $238 close, and Q3 organic guided 11–12% vs 17% is the duration test. 49% GM structurally capped by carrier COGS; Segment-as-CDP failed, Segment-as-conversation-memory is unproven attach. Excluded from /catalyst, /prune, conviction-drift (draft). Run `/graph last`.
@@ -132,8 +126,37 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
-- 207. **NBIS Rubin hour vs Nscale $7.3** — does a 2026–27 Nebius Rubin cash rate print at ≥$9 on five-year-equivalent prompt MW, or does Nscale–Anthropic ~$7.3 (or a facility-MW ~$10.4) become the going-forward book? Falsifier of the $10 self-funding residual. See [[Sectors/Neoclouds & GPU-as-a-Service]] §Product level analysis; [[Research/2026-08-29 - NBIS - Rubin Hour 5GW Funding and Hyperscaler EBIT per GW - synthesis]].
-- 206. **NBIS YE2026 1GW live** — Q3 (Nov) active MW ≥600 (HIGH) vs >20% miss (LOW); every $10 residual-equity row assumes 1GW live and billing. See [[Theses/NBIS - Nebius Group]] §Conviction Triggers.
+- **TEM net 2027 reimbursement bridge (new 2026-09-07):** the +$85M ADLT uplift on tumour-only xT CDx is disclosed; the PAMA offset on the Ambry hereditary book (standard CLFS codes, cuts capped 15%/yr from 1 Jan 2027, hereditary breast/colon panels named) is not. Rates were already set by the reporting window that closed 31 Jul 2026, so the offset is determined and merely undisclosed. Resolve at the autumn CMS preliminary CLFS and the Q3-26 call. [theses: TEM]. See [[Theses/TEM - Tempus AI]] §Key Non-consensus Insights.
+- **TEM in-sourcing vs corpus compounding (new 2026-09-07):** does Illumina's TSO 500 PMA approval move CGP into hospital labs fast enough to decouple Tempus's record growth from market growth? Test: oncology volume growth below 15% for two consecutive quarters while the market grows (the `→ CLOSE` trigger). Q2-26 ran 31% volume vs 29% oncology revenue, i.e. ASP erosion outrun by units. [theses: TEM]. See [[Theses/TEM - Tempus AI]] §Conviction Triggers.
+- **Unlogged Aug–Sep print cluster (refreshed 2026-09-08):** NVDA/MRVL/CRDO/PANW/AVGO all beat 26 Aug–2 Sep; Catalysts sections still forward-dated; 5 of 11 live positions lack Triggers. Hygiene via `$transcript`/`$sync` then `$deepen AVGO Triggers` — now also against Anthropic $517B/14.8GW + InferenceX. [theses: AVGO, NVDA, MRVL]. (raised `$surface` 09-07; refreshed 09-08)
+
+
+- **NAND/HDD retained-media demand (2026-09-06):** what are retained GB per daily-equivalent user and the durable payload's flash share, rather than generated-file counts? Central +42 EB/year of 2030 NAND is conditional on a 50 EB embedded allowance, 65% retention and 20% persistent flash [est.]. [theses: SNDK, 285A, 000660, NET, NBIS]. See [[Macro & Technology/AI Generated Media and Storage]] §2 and §4.
+- **NAND/HDD supply conversion (2026-09-07):** EB conversion resolved; net WPM, product allocation, qualified disk density and retrofit shares remain open [est.]. [theses: SNDK, 285A, 000660]. [[Macro & Technology/AI Generated Media and Storage]] §5–8; [[Research/2026-09-07 - NAND HDD Fab and Retrofit Reconciliation - synthesis]].
+
+- **AVGO post-print untriggered HIGH (refreshed 2026-09-08):** Q3 AI $16.7B / Q4 AI $21.7B printed; Anthropic #1 + FY27 ~$115B / FY28 ~$230B retained; NEW $517B/14.8GW decade lock + InferenceX external-TPU TCO. Still no `## Conviction Triggers`; Catalysts still forward-dated. Resolve via `$transcript AVGO` then `$deepen AVGO Triggers`. (raised `$surface` 09-01; escalated 09-02/09-04/09-07/09-08)
+
+- **Memory sleeve (refreshed 2026-09-08):** NEW <10-day finished inventories (Samsung+SKH) + Samsung SF4 50–60% HBM4 base dies (~15k wpm) + Apple–Kioxia NAND LTA 3–5yr no-cap (unconfirmed); prior Samsung 33% HBM rev-share + KEPCO ₩5T + Micron ~100k wpm + SKH wafer +104% + tariff colour + YMTC ~$4.9B + eSSD $37.59B retained. Revenue ≠ Rubin allocation ≠ base-die foundry mix. [theses: 000660, SNDK, 285A, NVDA, MU]. (raised `$surface` 09-01; escalated 09-02/09-04/09-07/09-08)
+
+- **NBIS Full vs MW + pricing/funding menu (refreshed 2026-09-08):** still no active-MW; ORCL Major **tomorrow (10 Sep)** colour into Nov Q3 MW binary; H100 median ~$3.38 + Crusoe/Nscale ~$30B + Blue Owl 9% retained. [theses: NBIS, NVDA]. (raised `$surface` 09-01; escalated 09-02/09-04/09-07/09-08)
+
+- **NET Sep 15 taxonomy shipped (refreshed 2026-09-08):** Content Independence Day in **7 days** — still $0 Act IV; still no Triggers. Falsifier if publishers opt out at scale. [theses: NET]. (raised `$surface` 09-02; escalated 09-04/09-07/09-08)
+
+- **NVDA HF $12.93B + $99bn stake flywheel + InferenceX/CoWoS (refreshed 2026-09-08):** Hub/HSR + $99bn equity book retained; NEW InferenceX Ironwood ~19–50% better $/MTok vs Blackwell FP8 + UBS CoWoS EOY27 260k wpm / CPO Insertion-2 test bottleneck. [theses: NVDA, SPCX, NBIS, MRVL, AVGO]. (raised `$surface` 09-04; escalated 09-07/09-08)
+
+- **SPCX Sep 9 vs Nov ~1.3B unlock (refreshed 2026-09-08):** Group-1 window opens **tomorrow** (~7% / ~320M equiv); Anthropic ≤$45B CSA restated inside $517B tally; Nov ~1.3B still load-bearing; NVDA ~$21bn stake correlated mark. [theses: SPCX, NVDA, AVGO]. (raised `$surface` 09-02; refreshed 09-07/09-08)
+
+- 212. **Facility chillers vs GW bind** — do AAON Coil Products GM, Modine DC adj. EBITDA, Munters DCT conversion, or JCI mix prints show a qualification-gated rent, or stay dual-sourced HVAC? [theses: AAON, MOD, MTRS, JCI]. See each §Conviction Triggers.
+- 213. **HPS.A dry-type vs GSU** — does Q3 Transformers mix or a primary survey show NA dry-type waits >12 months with Hammond declining orders, or does sequential backlog keep rolling as capacity lands? See [[Theses/HPS.A - Hammond Power Solutions]] §Outstanding Questions.
+- 214. **IESC RPO vs LOI** — does Communications+C&I hold ≥20% op margin on *rising remaining performance obligations* (not the $1.72B unenforceable slice), or does prefab move electrician hours off the P&L? See [[Theses/IESC - IES Holdings]] §Conviction Triggers.
+- 209. **SIVE CLOSE (e)** — Photonics -32% Q1 and -8% Q2 fires the two-quarter YoY decline trigger. Is NRE-withdrawal a void, or does `$status` action it? See [[Theses/SIVE - Sivers Semiconductors]] §Conviction Triggers.
+- 210. **SIVE unnamed foundry / Q4 inflection** — named partner, wafer diameter, and a Q4 2026 LiDAR PO or Photonics product step-up vs a third YoY decline. See [[Theses/SIVE - Sivers Semiconductors]] §Outstanding Questions #1 #5 #9.
+- 211. **SIVE Jabil H1 2027 PO** — do 'initial production orders' print as named-customer dollars, or stay beta/qual IR? Same handle as HIGH (b). See [[Theses/SIVE - Sivers Semiconductors]] §Catalysts.
+
+- 209. **NBIS Tavily/Blueprint attach** — does a Tavily enterprise contract or Token Factory mix print name Nebius inference as the default runtime, or does agent search stay a multi-cloud API (the W&B attach failure on the serving layer)? See [[Theses/NBIS - Nebius Group]] §Outstanding Questions #10; [[Research/2026-08-31 - NBIS CRWV - Neocloud Software Stack Tavily Blueprint Echo vs WandB - synthesis]].
+- 207. **NBIS Rubin hour vs Nscale $7.3** — does a 2026–27 Nebius Rubin cash rate print at ≥$9 on five-year-equivalent prompt MW, or does Nscale–Anthropic ~$7.3 (or a facility-MW ~$10.4) become the going-forward book? The $10 self-funding residual is retired ($22bn / 32% at $10); the rate still sets how large the construction-cheque hole is. See [[Theses/NBIS - Nebius Group]] §Business Model; [[Website/2026-08-29 - Nebius - Three Prices for a GPU-Hour]].
+- 208. **NBIS who signs 5GW / 50→10 prepay** — does the first new hall's $23.5bn advance arrive against a >$9bn 2026 prepay guide, or does prefund fail to step down? See [[Theses/NBIS - Nebius Group]] §Outstanding Questions #7.
+- 206. **NBIS YE2026 1GW live** — Q3 (Nov) active MW ≥600 (HIGH) vs >20% miss (LOW); every $10 row still assumes the 2026 gigawatt exists to bill from. See [[Theses/NBIS - Nebius Group]] §Conviction Triggers.
 - 205. **ESTC monthly cloud vs AI attach** — does monthly Elastic Cloud re-accelerate out of +1% YoY through Q2–Q4 FY27, or does 37%+ AI attach stay a feature-flag while annual commits keep doing the growth? Same condition as → LOW / → CLOSE. See [[Theses/ESTC - Elastic]] §Outstanding Questions.
 - 204. **ESTC NER inflection** — does four-quarter NER print ≥115% by FY27 exit as CC growth accelerates, or stay in the 110–112% band on the $100k cohort that is already 90% of sales-led? See [[Theses/ESTC - Elastic]] §Conviction Triggers.
 - 203. **ESTC security mix / CISA** — what is security as a % of revenue, and is CISA SIEM-as-a-service a one-contract or a federal distribution system (agency-add count, second named civilian/DoD displacement)? See [[Theses/ESTC - Elastic]] §Outstanding Questions.
@@ -141,7 +164,6 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - 201. **TWLO voice mix** — what share of >20% voice growth is AI-agent minutes vs branded-calling mix vs ordinary IVR replacement? Without an AI-native-ISV % of voice, the Jevons claim is commentary. See [[Theses/TWLO - Twilio]] §Outstanding Questions.
 - 202. **TWLO software-attach** — do Conversation Memory / Intelligence / Relay show up as a disclosed attach on the voice base by the FY26 10-K (Feb 2027), or do customers take the pipe and refuse the context layer? Same condition as Insight #3 falsifier. See [[Theses/TWLO - Twilio]] §Key Non-consensus Insights.
 
-- [[NET - Cloudflare]]: does the **September 15 2026** mixed-use crawler default hold? Ad-funded publishers who block Training also block Googlebot on ad pages, and Google-Extended does not help (AI Overviews draw on the Search index). If publishers opt out at scale, the enforcement leg of Act IV is falsified before monetization is ever tested. Observable: Cloudflare's own bot reports through Q4 2026. (raised by /sync NET 2026-08-28)
 - Cross-thesis: the ~$41.2M lifetime x402 settlement figure is a hard near-term bound on the agent-payment pool that [[CRCL - Circle Internet Group]]'s layer-5 case draws on — it applies protocol-wide, not to any one vendor's share. Not propagated to CRCL this run (ticker:NET lock scope). Resolve via `/sync CRCL` or `/ingest` of the underlying source. (raised by /sync NET 2026-08-28)
 
 - 198. **000660 HBM4 ship process** — is current HBM4 MR-MUF (Viks 16-Hi @ 775 µm slides) or already TC-NCF (Jason Hot Chips aside)? Second source before rewriting the process-moat table. See [[Theses/000660 - SK Hynix]] §Insight #2 + Q2.
@@ -159,34 +181,17 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - 189. **CRDO optical leg margin** — does FY27 optical track to >$600M with GM ≥66%, or does mix + LPO/CPO compress blended GM below 64% (DustPhotonics integration risk)? See [[Theses/CRDO - Credo Technology]] §Outstanding Questions.
 - 188. **CRDO customer-concentration tail** — top-4 ~87%; does any single anchor in-source/pause a socket, or does top-customer fall <25% with neoclouds ≥15% (genuine de-risk)? See [[Theses/CRDO - Credo Technology]] §Outstanding Questions.
 - 187. **MRVL Aug 27 / remaining Google share** — does the print raise FY27 Interconnect growth and the Q3 guide, and what share of Google inference-silicon spend is contractually available to the fourth seat? HIGH still 1/3. See [[Theses/MRVL - Marvell Technology]] §Outstanding Questions + §Conviction Triggers.
-- 185. **ASMI 1.4nm POR verification + annuity-insulation test** — does a third party (TSMC channel / tool-shipment commentary) confirm ASMI holds *incremental* HKMG POR at A14 before AMAT Trillium / Lam Halo take a dipole/WFM slot — and given quarterly bookings disclosure was discontinued from Q1 2026, what still-observable signal monitors it? Separately: is ASMI's recurring/service revenue % genuinely the WFE basket's thinnest (the insulation-gap test)? See [[Research/2026-08-16 - ASMI - Stress Test]] §Kill Trigger + §Research Gaps.
-- 183. **6146 DISCO consumables-annuity cyclicality** — does consumables revenue hold or grow through the next equipment air-pocket (proving the installed-base annuity de-cyclicalizes the P&L), or does it fall *with* equipment (utilization-linked)? The single most thesis-determinative test; same condition as → HIGH / → LOW. See [[Theses/6146 - DISCO]] §Outstanding Questions.
-- 184. **6146 DISCO China — driver or competitor-in-training** — is the 35% China-OSAT Q1 mix durable demand or pull-forward, and how fast do JSG/domestic dicing entrants climb from low-end toward leading-edge dice/grind? See [[Theses/6146 - DISCO]] §Outstanding Questions.
-- 179. **COHR 6-inch GM convergence** — does FY27 non-GAAP GM cross ~44% (toward the 42%+ target) with the gap to LITE narrowing to <5pts, or stall in the low-40s while 6-inch share rises (IA "yield is bad" validated)? Same condition as → HIGH / → LOW. See [[Theses/COHR - Coherent]] §Outstanding Questions.
-- 180. **COHR cash-conversion inflection** — does FQ1'27 (~Nov 2026) OCF turn positive with inventory-to-forward-rev falling, proving the −$1.02B FCF is demand-pull capex on an 18-mo payback, or does the payback slip into a decelerating tape? See [[Theses/COHR - Coherent]] §Outstanding Questions.
-- 181. **ALAB customer concentration trajectory** — does the FY26 10-K show top-customer % rising toward ~80% (Trainium ramp + Amazon $6.5B warrant) or falling as the 10 quals convert? The single most thesis-determinative disclosure; same condition as → LOW/HIGH. See [[Theses/ALAB - Astera Labs]] §Outstanding Questions.
-- 182. **ALAB scale-up standard risk** — does PCIe scale-up hold the intra-rack socket, or do Broadcom SUE / UALink strand Scorpio X on the wrong protocol? See [[Theses/ALAB - Astera Labs]] §Outstanding Questions.
-- **LITE / COHR 6-inch yield contradiction (2026-08-15):** PhotonCap says 6-inch already > 3-inch on EML/CW/PD; IA says the numbers only work if yield is still bad. Arbiter: COHR 50°C four-plots, hyperscaler 200G EML qual, or FQ1 miss vs $2.2B. See [[Theses/LITE - Lumentum]] §Outstanding Questions.
-- **TSM ODM-money bottleneck (2026-08-15):** can an already-allocated CoWoS/GPU wafer fail to become a shipped rack because Foxconn–Quanta–Wistron–Wiwynn cannot finance the box? See [[Theses/TSM - Taiwan Semiconductor]] §Outstanding Questions #9.
-- **SE / MELI Brazil spend-to-defend (2026-08-15):** does MELI 2026 capex ~3× 2024 change Shopee Brazil economics, or is it still scale-not-economics? See [[Theses/SE - Sea Limited]] §Outstanding Questions #8.
-- **SPCX Q2 transcript:** next two quarters CapEx “similar” to $18.4B vs management <1-year AI payback — does Q3/Q4 print matched-cohort recovery, or just another $15.8B AI bill? See [[Research/2026-08-13 - SPCX Q2-2026 - earnings]].
-177. **6976 Taiyo Yuden — shortage rent vs structural mix** — how much of the FY27 OP bridge (¥20B→¥45B) is durable mix vs utilization/shortage ASP/FX/restructuring, and does OPM hold ≥12% through a book-to-bill <1.0 quarter? Same condition as → LOW. See [[Theses/6976 - Taiyo Yuden]] §Outstanding Questions.
-176. **6976 Taiyo Yuden — frontier lock-out** — can it credibly enter volume 008004 (merchant powder, no chemistry gate), or does AI share stay sub-scale in the "~15% others" bucket vs Murata ~45% / SEMCO ~40%? Same condition as → HIGH. See [[Theses/6976 - Taiyo Yuden]] §Outstanding Questions.
-175. **MU HBM4 stack-yield print** — does MU IR or a channel ever publish an HBM4 headline stack-yield % (Samsung/SKH both ~80%), or does silence persist through the Q3 board meter? See [[Theses/MU - Micron Technology]] §Industry Context + [[Research/2026-08-13 - MU - DDR HBM Yield vs Samsung SK Hynix Deep Dive]].
-172. **MU Q3 Rubin board meter** — does a Q3 2026 board meter print MU cubes at >0% of first-wave HBM4 bits, or does ~70/30/0 hold? Same condition as → HIGH / → LOW. See [[Theses/MU - Micron Technology]] §Outstanding Questions.
-173. **MU queue vs rent / LTA caps** — does MU remove LTA caps on the SKH (2 Jul) pattern, or does the 13–18% protected band cap incremental rent while the physical queue stays tight? See [[Theses/MU - Micron Technology]] §Outstanding Questions.
-174. **MU 2018 destock analog** — do the next two TrendForce DRAM contract prints stay ≥+13% with OEM inventory days flat, or does 2017–18 TTID → 2019 destock complete? Same condition as → CLOSE. See [[Theses/MU - Micron Technology]] §Outstanding Questions.
-178. **TSM physical-AI eyes** — do Sony–TSMC Koshi CIS + Superposition IR-stack notes change the durability-beyond-2028 leg, or is CIS correctly ignored as a 2026 non-driver? See [[Research/2026-08-14 - Insight Surface Scan]].
-170. **SNDK HBF vs CBA-QLC** — ANSWERED 2026-08-14/15: HBF taped out, samples 2027; NBM now $93.9B / 10 agreements / ~50% FY27 bits; Visoso 80% GM even at the floor (untested). Next: write Conviction Triggers. See [[Theses/SNDK - SanDisk]] + [[Research/2026-08-14 - SNDK - Asymmetrical Bets Investor Day Recap - deep-dive]].
-171. **TER CPO test / Quantifi exclusivity** — Spectrum-6 is shipping; ASE says no multi-vendor test flow; TER Jul 28 Q2 still unlogged. See [[Theses/TER - Teradyne]] + surface scan.
-167. **SPCX CSA duration / capital-recovery clock** — does matched-cohort payback or long-duration non-cancellable paper print, or do 90-day post-ramp exits sit inside GPU/turbine D&A lives? Shanaka paid half not ingested. Same condition as → HIGH / → CLOSE. See [[Theses/SPCX - SpaceX]] §Outstanding Questions.
-168. **SPCX YE26 nameplate definition** — does YE26 print ≥2 GW on the same definition as the 1.4 GW Q2 nameplate (the only company YE26 compute target)? Same condition as → HIGH / → LOW. See [[Theses/SPCX - SpaceX]] §Outstanding Questions.
-169. **SPCX Q3 ARPU after June hike** — does Connectivity ARPU lift without evidenced churn, and does adj. EBITDA stay in the ~60% band? See [[Theses/SPCX - SpaceX]] §Outstanding Questions.
-186. **SPCX orbital compute (Starmind) — near-term revenue or 2029+ option?** Is any sell-side PT crediting orbital as near-term, or is it correctly option-valued given ~165–275 Starship flights per orbital GW, production starting end-2027, prospectus deployment "as early as 2028"? See [[Theses/SPCX - SpaceX]] §Outstanding Questions.
-163. **CATL margin durability — cost leadership vs lithium pass-through** — how much of the 2025–26 gross-margin expansion is durable cost advantage vs a transient lithium-cost-cycle pass-through that reverses as raw materials re-inflate through 2026? Same condition as the → LOW power-battery-GM-below-18% trigger. See [[Theses/CATL - Contemporary Amperex Technology]] §Outstanding Questions.
-164. **CATL LRS scalability vs the US wall** — can licensing (Ford Michigan LFP live 2026 + GM in talks + ~a dozen OEMs) become a material high-margin royalty line before the 1260H direct-procurement ban (6/30/26) and FEOC optics make Western OEMs walk? See [[Theses/CATL - Contemporary Amperex Technology]] §Outstanding Questions.
-165. **CATL geopolitical TAM cap** — does the ESS + non-China + LRS mix outrun the hardening US ceiling (FEOC, tariffs→~54%, ~$32B storage cancellations, 50+ BESS bans), or is the Western portion of the battery layer a melting asset? See [[Theses/CATL - Contemporary Amperex Technology]] §Outstanding Questions.
-166. **CATL ESS-segment gross margin (H1'26) — the insight-#1 kill test** — has energy-storage-systems GM fallen to/below power-battery GM (the premium gone)? Blended GM already −1.09pp→23.93% via an identified fixed-price/lithium-reflation compression channel; the ESS-segment print is the single datapoint that voids the "higher-margin second engine" pillar. See [[Research/2026-08-08 - CATL - Stress Test]] §Kill Trigger + §Research Gaps.
+- 172-175. **MU questions** (Aug 13 cohort, 24d) — see [[Theses/MU - Micron Technology]] §Outstanding Questions.
+- 176-177. **6976 questions** (Aug 14 cohort, 23d) — see [[Theses/6976 - Taiyo Yuden]] §Outstanding Questions.
+- 178. **TSM physical-AI eyes** (Aug 14, 23d) — see [[Theses/TSM - Taiwan Semiconductor]] §Outstanding Questions.
+- 179-180. **COHR questions** (Aug 16 cohort, 21d) — see [[Theses/COHR - Coherent]] §Outstanding Questions.
+- 181-182. **ALAB questions** (Aug 16 cohort, 21d) — see [[Theses/ALAB - Astera Labs]] §Outstanding Questions.
+- 183-184. **6146 questions** (Aug 16 cohort, 21d) — see [[Theses/6146 - DISCO]] §Outstanding Questions.
+- 185. **ASMI 1.4nm POR + annuity-insulation** (Aug 16, 21d) — see [[Theses/ASMI - ASM International]] §Outstanding Questions.
+- 167-169, 186. **SPCX questions** (Aug 13-16 cohort, 21-24d) — see [[Theses/SPCX - SpaceX]] §Outstanding Questions.
+- 170-171. **SNDK / TER questions** (Aug 14-15 cohort, 22-23d) — see [[Theses/SNDK - SanDisk]] + [[Theses/TER - Teradyne]] §Outstanding Questions.
+- **Aug 13-15 cross-thesis pairs** (LITE/COHR 6-inch yield, TSM ODM-money, SE/MELI Brazil spend-to-defend, SPCX Q2 capex vs payback) — see [[Theses/LITE - Lumentum]], [[Theses/TSM - Taiwan Semiconductor]], [[Theses/SE - Sea Limited]], [[Theses/SPCX - SpaceX]] §Outstanding Questions.
+163-166. **CATL questions** (Aug 8 cohort, 23d) — see [[Theses/CATL - Contemporary Amperex Technology]] §Outstanding Questions + [[Research/2026-08-08 - CATL - Stress Test]] §Kill Trigger.
 162. **UBER AV supplier-fragmentation / capital returns** — will exclusive non-Waymo AVs reach ≥1,000 paid units by end-2027 at ~25–30+ trips/day, will Waymo supply remain after May 2028, and will AV plus Delivery Hero returns beat buybacks at a ~7% FCF yield? See [[Theses/UBER - Uber]] §Key Non-consensus Insights + [[Research/2026-08-06 - UBER - Sentiment Valuation and Autonomous Vehicle Risk - deep-dive]].
 159. **IREN funding gap / dilution** — how is the ~$21B build funded without value-destroying equity issuance, given $2.6B cash, $3.7B converts (strike ~$70-73), and deeply negative FCF? Same condition as the → LOW >20%-dilution trigger. See [[Theses/IREN - IREN Limited]] §Outstanding Questions.
 160. **IREN GPU re-rent economics** — when B300/GB300 clusters roll off initial contracts, what re-rent rate/utilization holds? >30% compression turns the vertical-integration margin edge into an amortization trap (the melting-asset test). See [[Theses/IREN - IREN Limited]] §Outstanding Questions.
@@ -203,6 +208,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 151. **2454 MediaTek — mobile funding-base durability** — how fast do OEM in-sourcing (Xiaomi XRing) + Chinese domestic substitution (30%→60%) + memory-cost squeeze erode the cash cow funding the ASIC bet? See [[Theses/2454 - MediaTek]] §Outstanding Questions.
 146-148. **ORCL questions** (Jul 29 cohort, 15d) — see [[Theses/ORCL - Oracle Corporation]] §Outstanding Questions.
 143-145. **BE questions** (Jul 29 cohort, 15d) — see [[Theses/BE - Bloom Energy]] §Outstanding Questions.
+- 212. **BE demand-pool denominator** — is Rystad's 10.4 GW cumulative 2026–30 DC fuel-cell pool revised up, or do Oracle 2.8 GW + AEP 1 GW + Nebius 0.3 GW (~40% of the pool from three names) mean the named gigawatts are soft? Consensus ~$8B by 2029 needs ~100% share of the unrevised pool. See [[Research/2026-08-31 - BE - Capacity Revenue Ramp and Product Inferiority Deep Dive]] §Contradiction Check.
+- 213. **BE permitted-vs-denied combustion MW** — the bull falsifier is regulatory, not technical: does the ratio of permitted to denied combustion megawatts in constrained jurisdictions fall far enough that no-combustion becomes a monopoly? Project Jupiter's gas lateral already slipped to 2027. See [[Theses/BE - Bloom Energy]] §Business Model.
 1-24. **Pre-May-10 thesis cohorts** (Apr 29 + Apr 30 + May 1 init, 23-25d old) — INTU, PINS, AMAT, KLA, LRCX, ASMI, FORM, AEHR. Full questions: [[Theses/INTU - Intuit]], [[Theses/PINS - Pinterest]], [[Theses/AMAT - Applied Materials]], [[Theses/KLA - KLA Corporation]], [[Theses/LRCX - Lam Research]], [[Theses/ASMI - ASM International]], [[Theses/FORM - FormFactor]], [[Theses/AEHR - Aehr Test Systems]] §Outstanding Questions.
 25-27. **6981 Murata questions** (May 15 init, 18d) — see [[Theses/6981 - Murata Manufacturing]] §Outstanding Questions.
 28-30. **CRWV questions** (May 15 init, 18d) — see [[Theses/CRWV - CoreWeave]] §Outstanding Questions.
@@ -244,10 +251,20 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 138-140. **ONON questions** (2026-07-15 cohort, 20 days old) — see [[Theses/ONON - On Holding]] §Outstanding Questions.
 141. **TSM fully-priced vs entry-restoration** (Jul 24 cohort, 21d) — see [[Theses/TSM - Taiwan Semiconductor]] §Mental Models + §Conviction Triggers.
 142. **KAMBI catalyst reignition** (Jul 26 cohort, 19d) — see [[Theses/KAMBI - Kambi Group]] §Outstanding Questions.
+143. [[Theses/SHOP - Shopify]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30 — active/high, no dated catalyst, no triggers)
+144. [[Theses/WTC - WiseTech Global]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30 — next print 23 Feb 2027)
+145. [[Theses/APP - AppLovin]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30)
+146. [[Theses/SPOT - Spotify]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30)
+147. [[Theses/DE - John Deere]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30 — only undated FTC discovery remains)
+148. [[Theses/CCJ - Cameco]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30)
+149. [[Theses/ISRG - Intuitive Surgical]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30)
+151. [[Theses/STNG - Scorpio Tankers]]: what catalyst in next 90 days could reignite this thesis? (flagged by /catalyst 2026-08-30 — sole catalyst expired 21 Apr 2026)
 
+- **Resolution note (`/catalyst` 2026-09-06):** of the 2026-08-30 `/catalyst` no-catalyst cohort (#143-151), every ticker except [[Theses/WTC - WiseTech Global]] now carries a confirmed FMP earnings date inside 90 days — ISRG 20 Oct, CCJ 30 Oct, STNG 29 Oct, SHOP 3 Nov, SPOT 3 Nov, APP 4 Nov, DE 25 Nov. Resolvable by `/sync` Step 6 #5b.
+- [[Theses/GAW - Games Workshop]]: what catalyst in next 90 days could reignite this thesis? Next scheduled print 19 Jan 2027 (135d out); every remaining thesis catalyst is undated; no `## Conviction Triggers`; active / high conviction. (flagged by /catalyst 2026-09-06)
 
 ## Portfolio Snapshot
-<!-- Regenerated 2026-08-26; NBIS status touch 2026-08-27 (/status) — top-level counts only per the 400-word section budget. -->
-- **Coverage**: 97 theses across 53 sector notes, 12 macro notes (graph stale 2026-08-25; run `/graph last` after this sync).
-- **Conviction**: NBIS status draft → active (2026-08-27, `/status`) — no conviction-level change. Live book (Holdings table 2026-08-25): PLTR, NBIS Full (25%+); 000660, SPCX High (10–25%); NVDA, NET, AVGO, MRVL Medium (3.5–10%); SNDK, 285A, 6857 Low (<3.5%).
-- **Open followups touching this sync**: UBER reassess high→medium (stress test 08-15) still open; YAL.AX thesis gap still open.
+<!-- Regenerated 2026-09-01; `$sync` Daily Intel five notes — top-level counts only per the 400-word section budget. -->
+- **Coverage**: 107 theses across 53 sector notes, 14 macro notes (run `$graph last` after this sync).
+- **Conviction**: no level or status change this run. Live book still from Holdings table (not JS array).
+- **This sync**: Daily Intel five notes (NBIS overlay; Samsung 70%/2031; MTIA 300; MediaTek Fusion+$3.5B; VMware AI Factory). Tier A: 2454. No triggers fired. Conviction/status unchanged.

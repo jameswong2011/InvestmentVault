@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: SOI
 fmp_symbol: SOI.PA
 source: FY26 full-year results (May 27, 2026) + Q3'26 release (Feb 3, 2026) + Skyworks/POI agreement (Mar 4, 2026) + NSIG/Simgui 10-year extension (Mar 13, 2026) + CEO transition announcements (Oct 2025 / Jan 2026) + sell-side coverage + sector context
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # SOI — Soitec SA
@@ -142,7 +142,7 @@ See [[Sectors/Semiconductor Capital Equipment]] for parent-sector context and [[
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€3.50B / ~$7.3B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
+| Market Cap | ~€3.94B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
 | EV | ~€6.8B | Net debt minimal; net debt/EBITDA 0.4x |
 | EV/Revenue (FY26) | ~11.5x | On €592M trailing revenue; expensive vs photonics picks-and-shovels basket |
 | EV/EBITDA (FY26) | ~45x | On €151M FY26 EBITDA |
@@ -152,7 +152,7 @@ See [[Sectors/Semiconductor Capital Equipment]] for parent-sector context and [[
 | EBITDA Margin (FY26) | 25.4% | Down from ~40% prior peak; fab underloading + mix shift |
 | Net Income (FY26) | -€222M | Net loss reflects impairments / cycle-related charges |
 | FCF (FY26) | +€63M | Beat expectations; supported the Q4 share rally |
-| Net debt/EBITDA | 0.4x | Robust balance sheet |
+| Net debt/EBITDA | 1.0x | Robust balance sheet |
 | FY27 Capex guide | €100M | Down from €135M FY26; capital discipline signal |
 | Mobile Communications (FY26) | €309M (-41% YoY CC) | RF-SOI inventory correction; Q4 -52% YoY |
 | Edge & Cloud AI (FY26) | €214M (+8% YoY CC) | +19% ex-Imager-SOI phase-out |
@@ -306,6 +306,8 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: Market Cap ~€3.50B / ~$7.3B→~€3.94B. Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20260902-221759)]]
 ### 2026-06-08
 - Initial thesis created. Conviction: medium — Photonics-SOI near-monopoly (sole volume-qualified at TSMC COUPE / GFS Fotonix / Tower PH18) at the CPO commercialisation inflection is the underweighted structural insight; sell-side anchored to RF-SOI / Mobile (52% revenue, -41% FY26) and treats Photonics-SOI ($100M+, mgmt 20-30% CAGR) as optionality; POI is a structurally durable hidden second leg (Skyworks Sky5 multi-year Mar 2026 + Qualcomm HVM + content/phone 4mm²→11mm²); Smart Cut royalty on ~80% of global SOI volume is uncounted annuity (Simgui 10-yr extension Mar 2026 with no new tech transfer defuses China substitution); CEO transition (Barnabé out Mar 31 → Rémont in Apr 1, ex-Infineon SVP RF/sensor/auto/AI) is mispriced as continuity risk vs. positive signal of strategic acceleration. Medium not high: ~11.5x EV/Revenue / ~45x EV/EBITDA on FY26 leaves no margin for cyclical earnings miss + FY27 explicitly guided lower-fab-loading / FX / lower-CIR-funding + CEO integration 6-12mo + analyst PT dispersion €26-250 signals incoming narrative volatility. Medium not low: Photonics-SOI moat is real and durable, royalty stream is annuity, POI design wins are signed, net cash position robust, multiple catalysts within 6-12mo (Q1'27 print Jul-Aug, AGM Jul, H1 FY27 Nov). Status: draft (excluded from /catalyst, /prune, conviction drift). /thesis run. Run `/graph last`.
 

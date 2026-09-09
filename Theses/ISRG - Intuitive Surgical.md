@@ -13,7 +13,7 @@ conviction: medium
 sector: Surgical Robotics
 ticker: ISRG
 source: Vault synthesis (3 research notes, 4 LLM archive exports) + web research
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # ISRG — Intuitive Surgical
@@ -323,8 +323,8 @@ NVIDIA is playing Switzerland in surgical robotics, powering all sides. **ISRG i
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$407 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
-| Market Cap | ~$144B | |
+| Stock Price | ~$369 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
+| Market Cap | ~$130B |  |
 | Forward P/E (2026) | ~45x | Based on consensus EPS ~$10.22; Q1 consensus $2.08 |
 | EV/Revenue (FY2025) | ~15x | |
 | FY2025 Revenue | $10.06B | +21% YoY |
@@ -333,10 +333,10 @@ NVIDIA is playing Switzerland in surgical robotics, powering all sides. **ISRG i
 | Installed Base | ~11,106 | +13% YoY |
 | dV5 Placements (Q4 2025) | 303 of 532 | 57% of quarterly placements |
 | Recurring Revenue | 83-85% | Instruments + services |
-| Gross Margin (non-GAAP) | 66% | Down ~250bps from FY2024 (dV5 mix shift) |
-| Operating Margin (non-GAAP) | ~30% | Expense growth (11-13%) below revenue growth (21%) |
+| Gross Margin (non-GAAP) | 67% | Down ~250bps from FY2024 (dV5 mix shift) |
+| Operating Margin (non-GAAP) | ~31% | Expense growth (11-13%) below revenue growth (21%) |
 | FCF | ~$2.5B | |
-| FCF Yield | ~2.0% | On ~$165B market cap |
+| FCF Yield | ~2.5% | On ~$165B market cap |
 | Cash & Investments | $9.03B | Fortress balance sheet |
 | Instrument Revenue | $6.02B | 60% of total; ~80% gross margin |
 | Ion Procedure Growth | +52% | FY2025; system placements -28% (utilization focus) |
@@ -430,6 +430,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (dV5, Ion,
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market Cap ~$144B→~$130B. Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20260902-220619)]]
 ### 2026-04-14
 - [Initial thesis creation]: Synthesized from 3 vault research sources + web research. Key angle: ISRG transcended hardware into surgical intelligence ecosystem — conviction set at medium.
 

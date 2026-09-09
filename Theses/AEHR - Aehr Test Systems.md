@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: AEHR
 source: Q3 FY2026 earnings (April 2026) + market data + sell-side coverage
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-05-26 → Addressed 2026-05-26
 > **Prompt:** *What is the engineering / physics moat that prevents traditional semi test vendors like Advantest or Teradyne's equipment or newly R&D equipment from competing against AEHR's products. Is this simply a case of photonics test being too small of a market to care about, which presents risk to the case as photonics now becomes a relevant market.*
@@ -146,7 +146,7 @@ See [[Sectors/Semiconductor Capital Equipment.md]] for full sector context: AEHR
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$4.37B | At $134.06/share (Aug 2026), ~32.6M shares; +54% since April $86.91 print; 52w high $147.40 |
+| Market Cap | ~$2.50B | At $134.06/share (Aug 2026), ~32.6M shares; +54% since April $86.91 print; 52w high $147.40 |
 | EV | ~$4.27B | Net cash ~$106M (cash $116.5M, debt $9.9M) |
 | 52-week range | $16.38–$147.40 | Massive re-rating on AI WLBI design-ins |
 | EV/Revenue (FY26E) | ~85x | FY26 printed $50.0M; FY27 $130-150M is ~28-33x |
@@ -156,7 +156,7 @@ See [[Sectors/Semiconductor Capital Equipment.md]] for full sector context: AEHR
 | Bookings (Q3 FY26) | $37.2M | 5x QoQ; book-to-bill >3.5x; Q4 bookings $60.7M record |
 | Effective backlog (Q3 FY26) | $50.9M | Q4 print $80.6M / $100.6M effective (Jul 14) |
 | Gross Margin (Q3 FY26) | 36.5% | FY26 35.3%; Q4 40.6% GAAP — still below historical 45-50% |
-| FCF Yield | Negative on FY26 | Path to non-GAAP profitability in Q4 FY26 |
+| FCF Yield | -0% | Path to non-GAAP profitability in Q4 FY26 |
 | Operating Cash | Modestly negative | FY26 OCF -$3.3M / FCF -$5.4M; cash $116.5M covers OpEx through cycle |
 | Customer concentration (Q3 FY26) | ~88% | Q3 thesis figure; FY26 10-K 26%/14%/11%, top 5 70% (Q3 10-Q Customer A 42.1%) |
 | Sell-side targets | $29.50 (Stifel Hold) — $62-68 (Buy) | Street now ~$137 consensus (high $175 / low $110); Hold — the $29-68 book is stale |
@@ -215,6 +215,9 @@ The bear case is twofold: cycle compression and competitive dilution.
 - **Lead customer revenue cliff (FY27)**: Concentration risk realization.
 - **SiC cycle extension into 2028+**: Validates Yole bear case.
 - **CPO volume disappointment**: Compresses SiPh thesis.
+
+- **Optical dollar-pool wideners (Damnang Sep 2026):** Second major SiPh customer already confirmed; next map-promote triggers are repeat capacity from customer #2 or a third major SiPh production customer — not "get a second customer" ([[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]).
+
 
 ## Risks
 
@@ -287,8 +290,11 @@ The bear case is twofold: cycle compression and competitive dilution.
 
 - [[Research/2026-08-13 - LITE COHR Optical Investing Round Two Names - deep-dive]]: Damnang L7 pick: FY27 $130–150M / $100.6M backlog; SiPh unmanned line + follow-on; holders' territory
 - [[Research/2026-08-15 - AEHR - Stress Test]]: single AI customer remains binary; prior stress tests on file
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — AEHR Worth-paying-up (moat 3 / substance 1.8 vs ~65×); 2nd SiPh customer done; next trigger = repeat capacity from #2 or 3rd major SiPh (widens optical dollar pool)
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 2 material. Largest Δ: Market Cap ~$4.37B→~$2.50B. Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20260902-220034)]]
 ### 2026-04-29
 - Initial thesis created. Conviction: medium — AI WLBI inflection real (Q3 FY26 bookings $37.2M, book-to-bill >3.5x, AI processors >35% mix), platform non-fungible inside 4-7yr competitive gap; offset by ~88% customer concentration, ~30-60x EV/sales, equipment lumpiness. Bull case requires second AI customer + SiPh systems revenue + GM recovery. /thesis run.
 - Manual edit: Added [[Sectors/Photonic Metrology]] wikilink and [[Theses/FORM - FormFactor]] sister-thesis cross-reference to Related Research. Photonic Metrology sector created same day as a focused sub-cluster of Semiconductor Capital Equipment covering optical wafer-test / burn-in / metrology — AEHR and FORM are the sector's two Photonic Test Pure-Plays. Conviction unchanged.
@@ -342,3 +348,6 @@ The bear case is twofold: cycle compression and competitive dilution.
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 2 fail (AI/SiPh already in ~85x/story multiple after SiC bust). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-06
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — Worth-paying-up holders' territory; next optical-pool wideners are repeat #2 capacity or 3rd SiPh customer — conviction unchanged (medium).

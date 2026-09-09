@@ -7,6 +7,7 @@ conviction: low
 sector: MLCC & Power Semiconductors
 ticker: VSH
 source: Vishay Q2 2026 results (record adj. rev $919M, +20.5%); company IR + Q2 2026 call; [[Sectors/MLCC & Power Semiconductors]]; sell-side + trade press (Aug 2026)
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # VSH - Vishay Intertechnology
@@ -68,11 +69,11 @@ The 2026 setup is a genuine industry-wide upcycle: pricing is firming across the
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5.2B | ~$36/share (Aug 2026); ~+124% off the cyclical low; ~153M shares (incl. Class B) |
-| EV/Revenue | ~1.6x FY25A / ~1.3x FY26E | EV ~$5.0B; net cash ~$0.2-0.35B after $830M raise, $950.9M total debt incl. $750M convert |
-| Revenue Growth | +4.5% FY25A; +20.5% YoY Q2'26 (adj.) | 2028 target ~$4B (9-11% CAGR off 2023 base $3.4B) |
-| Gross Margin | 23.3% Q2'26 (GAAP) / 24% Q3'26 guide | Trough ~19%; target 31-33% by 2028 |
-| FCF Yield | negative (FY2026) | $400-440M capex in 2026; $2.6B through 2028; FCF positive only as capex normalises post-2027 |
+| Market Cap | ~$4.2B | ~$36/share (Aug 2026); ~+124% off the cyclical low; ~153M shares (incl. Class B) |
+| EV/Revenue | ~1.3x | EV ~$5.0B; net cash ~$0.2-0.35B after $830M raise, $950.9M total debt incl. $750M convert |
+| Revenue Growth | +4.5% YoY | 2028 target ~$4B (9-11% CAGR off 2023 base $3.4B) |
+| Gross Margin | 20.9% | Trough ~19%; target 31-33% by 2028 |
+| FCF Yield | -0% | $400-440M capex in 2026; $2.6B through 2028; FCF positive only as capex normalises post-2027 |
 
 ## Management and culture
 Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 fails: broad-line passives/discretes is a mature, capacity-cyclical, low-differentiation industry, not the high-frequency-optionality environment (SpaceX, Stripe, Cloudflare) the lens calibrates against, and Vishay 3.0 is a capacity/margin reset within the existing business, not a new-optionality pipeline; grade on other models, chiefly [G-7]/[G-8] (ROIIC on the $2.6B capex, already this thesis's central question). [MC-2] 13 May 2025 Form 4s: CEO Smejkal and newly-named COO-Semiconductors Roy Shoshani each bought 10,000 shares on the open market at $14.70-14.95, dated evidence predating the ~124% run to ~$36 and clean of the halo guard. Founder-family control is durable and dated: Class B carries 10 votes/share (~45% of voting power), held via a Zandman family trust (Marc Zandman, Ruta Zandman, Ziv Shoshani co-trustees) since founder Felix Zandman's death, Marc Zandman Executive Chairman since 2011. Smejkal is a 33-year internal veteran (joined 1990; CEO since Jan 2023), so this is a textbook internal-promotion turnaround, not a prodigal-founder-return; two 2024-2025 C-suite hires (O'Sullivan, Shoshani) accompany the plan, but three years in is early to score against the calibration test (blocking stakeholders removed, high performers promoted, processes re-examined). Swing: whether German-fab and Newport ROIIC (2027-2028) shows capital allocated by a management team that has actually changed decision quality, not just balance-sheet capacity.
@@ -132,6 +133,8 @@ Vishay has no moat: broad-line commodity passives and discretes with pricing pow
 - [[Theses/VRT - Vertiv Holdings]] — AI-power systems demand driver above the component layer
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: FCF Yield negative (FY2026)→-0%. Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20260902-221919)]]
 ### 2026-08-24
 - Initial thesis created. Conviction: low — genuine broad-based components upcycle (book-to-bill 1.32, backlog 6.1mo) plus a credible Vishay 3.0 self-help, but a no-moat broad-line commodity maker deploying $2.6B of capex into the cycle peak, negative FCF, a 33-40% tax drag, and a 30%+ GM target that must beat the mean-reversion base rate; risk/reward poor after a ~124% run.
 

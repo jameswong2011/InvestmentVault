@@ -7,7 +7,7 @@ conviction: high
 sector: E-commerce Infrastructure
 ticker: SHOP
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # SHOP — Shopify
@@ -241,8 +241,8 @@ Each expansion increases the share of merchant economics Shopify captures. The t
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$154.32 | −15% off 52w high $182; Q2 beat erased most of the April −29% YTD drawdown |
-| Market Cap | ~$200.3B | |
+| Stock Price | ~$139.82 | −15% off 52w high $182; Q2 beat erased most of the April −29% YTD drawdown |
+| Market Cap | ~$181.4B |  |
 | FY2025 Revenue | $11.6B | +30% YoY |
 | Q4 2025 Revenue | $3.672B | +31% YoY |
 | FY2025 GMV | $378.4B | +29% YoY; Q4 first $100B+ quarter ($123.8B) |
@@ -263,7 +263,7 @@ Each expansion increases the share of merchant economics Shopify captures. The t
 | EV/Revenue (FY2025) | ~17.2x | $11.6B FY25; EV ~$199B (~$1.5B net cash); TTM ~15.0x on $13.3B |
 | EV/EBITDA (FY2025) | ~133x | OI $1.47B + $31M D&A ≈ $1.50B (prior ~$200M D&A was overstated); EV/EBIT-like |
 | P/FCF (trailing) | ~85x | $200B / $2.35B TTM FCF |
-| FCF Yield | ~1.2% | Inverse of P/FCF; still a buyback story, not a yield story |
+| FCF Yield | ~1.3% | Inverse of P/FCF; still a buyback story, not a yield story |
 | P/E (FY2026E consensus) | ~81x | At $1.90 FY26E EPS; stockanalysis headline fwd 74x |
 | PEG (FY2026E) | ~2.5x | Vs ~32% FY26E revenue growth ($15.2B) |
 
@@ -336,6 +336,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (agentic c
 - [[Research/2026-08-15 - SHOP - Stress Test]]: Q2'26 print unlogged; Insight #3 Instant Checkout false; deepen not downgrade
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20260902-215731)]]
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~$154.32→~$139.82. Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20260902-214109)]]
 ### 2026-04-10
 - Initial thesis distilled from 2 source segments across 1 Claude conversation. Filtered for non-consensus views and differentiated analysis.
 

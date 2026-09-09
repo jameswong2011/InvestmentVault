@@ -1,0 +1,4 @@
+case,starting_covered_units_m,extra_disks_for_existing_units_m,disks_for_extra_units_m,incremental_units_m,ending_units_m,unit_growth_pct
+Ten platters throughout,16.0,0.0,50.0,5.0,21.0,31.25
+Existing stays ten; incremental drives use twelve,16.0,0.0,50.0,4.166666666666667,20.166666666666668,26.041666666666668
+All covered production moves from ten to twelve,16.0,32.0,18.0,1.5,17.5,9.375

@@ -7,7 +7,7 @@ conviction: high
 sector: Enterprise Workflow AI & Automation
 ticker: NOW
 source: Consolidated from ChatGPT, Gemini Canvas, Claude deep-dive, web research
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # NOW — ServiceNow
@@ -115,14 +115,14 @@ The dominant industry narrative in 2026 is whether AI productivity gains for cus
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$128B | Post 5-for-1 split (Dec 18, 2025); stock at ~$124, down ~36% from July 2025 ~$195 peak |
-| EV/Revenue | ~9.1x | TTM; ~8.6x on FY2026 guided ~$15.5B sub rev; multiple re-expanded as $106→$124 outran TTM sales |
+| Market Cap | ~$148B | Post 5-for-1 split (Dec 18, 2025); stock at ~$124, down ~36% from July 2025 ~$195 peak |
+| EV/Revenue | ~11.6x | TTM; ~8.6x on FY2026 guided ~$15.5B sub rev; multiple re-expanded as $106→$124 outran TTM sales |
 | Revenue (FY2025) | $13.28B (+21% YoY) | $3.466B Q4 subscription revenue (+19.5% YoY) |
 | Revenue Guide (FY2026) | $15.53-15.57B sub rev | 19.5-20% CC growth; includes ~1pt from Moveworks |
-| Gross Margin | 74.8% GAAP / ~82% sub | FY2025 GAAP was −1.6pp YoY; TTM has compressed further on mix; hyperscaler shift still a headwind, expected to improve at scale |
+| Gross Margin | 74.8% | FY2025 GAAP was −1.6pp YoY; TTM has compressed further on mix; hyperscaler shift still a headwind, expected to improve at scale |
 | Non-GAAP Op Margin | 31% (FY2025) | Guiding 32% FY2026 (+100bps); "Rule of 55" consistently met |
 | FCF | $4.6B / 35% margin | +34% YoY; Q4 peaked at 57%; guiding 36% margin FY2026 |
-| P/E | ~77.0x | Trailing GAAP; re-expanded toward the 80x historical zone as TTM EPS (~$1.61) lagged the $124 bounce; no longer the ~50x trough |
+| P/E | ~88.8x | Trailing GAAP; re-expanded toward the 80x historical zone as TTM EPS (~$1.61) lagged the $124 bounce; no longer the ~50x trough |
 | RPO | $24.3B | +24% YoY; cRPO $11.35B (+21% YoY) |
 | Renewal Rate | 98% | Dollar-based net retention >120% |
 | Now Assist ACV | $600M+ | Targeting $1B+ by end 2026; fastest product launch in company history |
@@ -215,6 +215,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (workfl
 - [[Research/2026-08-12 - NVDA AVGO MRVL NOW - Damodaran Situational Awareness Blow-up - news]]: Conviction/leverage blow-up framework; positioning hygiene
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: EV/Revenue ~9.1x→~11.6x. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20260902-215843)]]
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$128B→~$148B. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20260902-214242)]]
 ### 2026-04-15
 - [Full thesis restructure]: Consolidated 9 research notes into template format. Updated to April 2026: $89 post-split (~$93B mkt cap), FY2025 $13.28B rev, $4.6B FCF, Now Assist $600M ACV. Upgraded draft → active — conviction medium, governance thesis strengthened but seat compression and integration risk warrant patience.
 

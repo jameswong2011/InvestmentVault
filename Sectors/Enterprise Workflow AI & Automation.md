@@ -345,6 +345,8 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 - **Disconfirming check**: all lenses point the same way (governance/context layer wins); per the READING PROTOCOL that agreement is the cue to hunt the falsifier, not commit. Single falsifying datapoint: a named mid-market displacement of NOW/PLTR to a "good enough" hyperscaler layer (Fabric IQ / Databricks Genie Ontology) or a frontier-lab-direct deal winning first-time enterprise budgets. Base rate to beat: no enterprise-software category has sustained >45% dollar growth for 5+ years at $100B+ scale: the sector's winners earn their multiple only as justified outliers, and "context is the moat" is now consensus (crowding-already-priced, the Automation Lens's own warning).
 
 ## Related Research
+
+- [[Research/2026-09-09 - PLTR NBIS - Palantir Nebius Sovereign AI Preferred Partner - news]]
 - [[Research/2026-04-14 - NOW - AI Disruption Risk - deep-dive]]: disruption probability bounded (10–15% 3yr / 25–30% 5yr / 40–50% 10yr); CMDB+compliance fortress thesis; AI tools erode TAM at expansion margin not core
 - [[Research/2026-01-06 - NOW - Gemini Acquisition Strategy Canvas]]: exhaustive M&A transformation analysis (2023–2025); Cognitive Enterprise Architecture; See-Think-Act framework
 - [[Research/2025-12-26 - ServiceNow Acquisition Strategy]]: competitive positioning vs. Microsoft, Salesforce, Celonis; 21 acquisitions since 2021
@@ -366,7 +368,10 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 
 - [[Research/2026-08-14 - PLTR - Pentagon 244M No-Bid Memo - news]]
 - [[Research/2026-08-15 - PLTR - HHS Biometric Sponsor Vetting - news]]: HHS/ORR Horizon = ACF Foundry instance; draft PWS, no Palantir $
+- [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Judge Lin blocks Pentagon Anthropic supply-chain designation; Maven POR rewrite tail shrinks
 
+
+- [[Research/2026-09-03 - PLTR - Army TITAN 192m Production Orders - news]]: Army TITAN production — Palantir USG 127M software/production prime + Anduril 65M hardware; 8 systems / 18 months
 ## Log
 ### 2026-04-22
 - Initial sector note created consolidating commercial workflow (ServiceNow) + defense AI OS (Palantir) under unified enterprise-AI-platform framing — from [[_Archive/Sectors/Enterprise Software]] and [[_Archive/Sectors/Defense & Geopolitics]] — pending prompt-fill of sector analysis sections.
@@ -399,3 +404,11 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 
+### 2026-08-30
+- [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Judge Lin permanently blocks Pentagon Anthropic supply-chain designation; Maven-Claude rewrite tail into Sep POR shrinks — PLTR CLOSE unfired; no sector conviction/status change.
+
+### 2026-09-03
+- [[Research/2026-09-03 - PLTR - Army TITAN 192m Production Orders - news]]: TITAN production conversion; Palantir USG 127M software/production prime; Anduril 65M hardware; 8 systems / 18 months.
+
+### 2026-09-09
+- [[Research/2026-09-09 - PLTR NBIS - Palantir Nebius Sovereign AI Preferred Partner - news]]: PLTR–NBIS preferred-partner framework ($0 disclosed) — sovereign stack compute-layer colour for PLTR book

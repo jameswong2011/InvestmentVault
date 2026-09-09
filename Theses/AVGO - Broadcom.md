@@ -6,7 +6,7 @@ status: active
 conviction: high
 sector: Custom Silicon & Networking Semiconductors
 ticker: AVGO
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # AVGO — Broadcom
@@ -172,10 +172,10 @@ The pre-vs-post operating margin delta of **13–22% → 78% in 24 months** is t
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.87T | As of April 2026 |
-| Stock Price | ~$393 | As of April 10, 2026 |
-| Forward P/E | 33.9x | FY2026E consensus earnings |
-| Trailing P/E | ~63x | Inflated by VMware acquisition accounting |
+| Market Cap | ~$1.76T | As of April 2026 |
+| Stock Price | ~$370 | As of April 10, 2026 |
+| Forward P/E | 31.9x | FY2026E consensus earnings |
+| Trailing P/E | ~60x | Inflated by VMware acquisition accounting |
 | Q1 FY2026 Revenue | $19.3B | +29% YoY (record quarter) |
 | Q1 AI Revenue | $8.4B | +106% YoY; ~44% of total revenue |
 | FY2025 Revenue | $63.9B | Based on quarterly run rate |
@@ -228,6 +228,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - **OpenAI first-generation XPU initial deliveries**: Expected late 2026; successful ramp-up confirms Broadcom's ability to manage 5+ simultaneous custom programs
 - **Tomahawk 6 enterprise adoption data**: Volume shipment metrics and design win announcements through 2026 will quantify the Ethernet vs. InfiniBand market share shift
 - **VMware churn stabilization**: Evidence that enterprise customer migration has peaked and remaining base is growing ARPU would de-risk the software segment narrative
+- **VMware AI Factory / Private AI Cloud (Explore 31 Aug 2026)**: no-extra-cost VCF packaging (weeks→hours claim); Flexential all-in / building offerings. Watch **Q3 FY2026 (~Sep 2)** for named production deployments or VCF AI attach — Explore is product/marketing, not a bookings print ([[Research/2026-09-01 - AVGO - VMware AI Factory Private AI Cloud Explore - news]])
 - **New XPU customer announcements**: Customer 6 or 7 would further diversify the base and validate the platform model
 - **Hock Tan AI revenue 2027 guidance update**: Target held (not raised) at the Jun 3 print; any upward revision from "in excess of $100B" at the September 2 earnings would catalyze re-rating
 
@@ -240,6 +241,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 5. **Key person risk**: Hock Tan succession: the company's strategy, culture, and customer relationships are deeply tied to one executive with no clear successor identified
 6. **Apple wireless headwind**: Largely contracted away July 2026: >$30B multiyear FBAR + custom wireless agreement through 2031; residual risk shifts to Proxima Wi-Fi/BT insourcing and post-2031 renewal rather than the ~$5-7B near-term revenue removal previously modeled
 7. **China/geopolitical exposure**: FY2024 China revenue ~$10.5B (~20% of total); trade sanctions or Taiwan conflict would disrupt TSMC manufacturing dependency
+
+- **Google in-house TPU cadence overhang (Sep 2026 colour):** Semi Doped names reported fully in-house TPU + ~4× rollout acceleration (part eaten by MediaTek) as the tape’s explanation for selling a bullish FY28 >$30 EPS / $115B→$230B chip-line print; Austin/Vik counter that second-sourcing/CoT are price negotiations and Jalapeño proves design velocity — concentration risk remains live but is not by itself a walk-away falsifier ([[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]).
+
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -260,6 +264,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - **Disconfirming check** (evidence-updated): post-derate AVGO is the cheapest AI-complex name (~33.5x NTM, watchlist-consistent) with the hardest 2027 revenue visibility ($73B backlog, 3x b2b). The quality-but-priced verdict inverted into quality-repriced within five weeks. The surviving bear is single-threaded: Google share migration compounding into the >$100B 2027 target. Single falsifiers, dated: FQ3 print (~early Sep: first chips-only-basis AI number + any 2027 reaffirmation), TPU v9 partner confirmation, MediaTek DC revenue trajectory (~$3.2B 2027E). Maintenance: **no Conviction Triggers section exists**; write one (suggested LOW: Google-attributable AI revenue share disclosed/estimated <70% for 2027; CLOSE: 2027 target cut below $80B); Log the Jun 3 print; refresh Key Metrics (Apr vintage). Management & Culture [MC-6]/[G-10]: PE firing fights deadweight on acquired franchises but does not beat the new-venture-destruction base rate for internally originated optionalities; XPU conversion is customer-pull (existing business), so a Strong-fit claim on this lens would be halo.
 
 ## Related Research
+- [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: XPU captures η_hw internally; does not protect the buyer if the served model is 6B-active
 - [[Research/2026-08-28 - AVGO NVDA - OpenAI Jalapeno InferenceX First Results - news]]
 
 - [[Macro & Technology/AI Datacenter Financing Mechanism Design]]: T5 vendor-support template: XPV backstop = 5yr customer-lease guarantee, $29B dynamic max EAD (rises with deployment, falls with payments); BofA scaling model → max RVG exposure ~$370B / max loss ~$42B at full 20GW [web, single-source, needs ingest]
@@ -303,6 +308,26 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Tomahawk/Ethernet in the data path regardless of compute vendor; archive coverage map
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Thor Ultra NIC + Jalapeño process risk vs in-sourcing Insight; no allocation print
 - [[Research/2026-08-29 - AVGO - 70B AI Chip SPV Debt Talks Anthropic - news]]: Talks ~$70–80B Anthropic SPV debt (senior ~$45B / junior ~$35B); not closed
+- [[Research/2026-08-30 - NVDA 000660 NBIS - Chip Tariff Phase 2 Kills DC Carve-Outs - news]]: Server-side duty stack raises BOM on TSMC-leading-edge XPU/Ethernet fabrics — second-order, not a Tomahawk print
+- [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]]: Anthropic training-chip hedge (MatX) beside OpenAI inference Jalapeno — mix expansion not XPU award change
+
+- [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]]: Meta MTIA 300 in-package Ethernet NICs; Scale-Up + Scale-Out on one Ethernet pool — architecture evidence for Ethernet + Meta XPU pillars
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: MediaTek Fusion XPU shepherd is a watch vs Broadcom custom-ASIC seats; Tomahawk still scale-out
+- [[Research/2026-09-01 - AVGO - VMware AI Factory Private AI Cloud Explore - news]]: Explore AI Factory / Private AI Cloud; no attach/ARPU; CISPE/Siemens untouched
+- [[Research/2026-08-30 - Macro - P Equity Speedrun Events Aug31-Sep4 - news]]
+
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip reportedly Google TPU ASIC partner (CTEE/TechSoda); unconfirmed; supplier-spread watch vs AVGO/MRVL
+
+- [[Research/2026-09-03 - AVGO - Q3 FY2026 Earnings AI Chip Sales Tripled - earnings]]: Q3 29.59B / AI 16.7B beats company guide; Q4 AI 21.7B vs total 34.8B; software 8.8B +29%
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Scale-out Ethernet vs scale-up lock as data-movement share of AI economics rises through 2028
+- [[Research/2026-09-04 - AVGO - Anthropic Largest XPU Customer FY27 FY28 Roadmap - news]]: Anthropic largest XPU customer; FY27/FY28 roadmap; AI demand outstrips Broadcom capacity narrative
+
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped — Austin defends FY28 >$30 EPS / $115B→$230B chip lines via <½ cost/GW XPU claim; Google 4× in-house TPU + MediaTek overhang explains tape selloff as price-negotiation not walk-away
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — Thor Ultra keeps Ethernet-NIC seat (+ Meta OCP timing/sync); BlueField-4 small-pkg tput color vs Thor; Meta dual-mandate ASIC stupidity supports XPU flywheel (more merchant GPU) — no Tomahawk share print
+- [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: SemiAnalysis InferenceX — Ironwood vs Blackwell FP8; up to ~50% better perf/$ @ matched interactivity; TorchTPU software path
+- [[Research/2026-09-08 - 000660 NVDA - Samsung SF4 Half Capacity HBM4 Base Dies - news]]: Samsung SF4 50–60% on HBM4 base dies (~15k wpm); Q3 HBM4 rev >3× Q2; captive base-die vs SKH→TSMC
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B / ≥14.8GW decade compute lock; Amazon+Google 11GW majority ASIC; SpaceX ≤$45B; AVGO TPU seat
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS end-2027 capacity →260k wpm; CPO Insertion-2 test bottleneck; CoPoS MP 2028
 
 ## Log
 
@@ -421,3 +446,38 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layers 1+6 restates Insight #1/#4 (Tomahawk sits regardless of compute vendor; Ethernet vs IB already tipped); layer 9 CPO is adjacency, not a Tomahawk-6 / 2027-target print — no AVGO triggers — conviction unchanged (high).
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Thor Ultra remains the NIC/transceiver seat on Ethernet scale-out; Jalapeño process/moat (small team + AI-written RTL) is a flag on Insight #3 in-sourcing-overstated, not an AVGO allocation or yield print — conviction unchanged (high).
 - [[Research/2026-08-29 - AVGO - 70B AI Chip SPV Debt Talks Anthropic - news]]: CNBC/Yahoo: talks to raise ~$70–80B (Bloomberg path ~$100B; senior ~$45B / junior ~$35B, fluid) via SPV that buys custom chips and leases them to labs including Anthropic; extends June $35B Apollo/Blackstone 20 GW by 2028 package; AVGO guarantees part of the senior paper ('where the risk sits'); terms not final — no registered triggers — conviction unchanged (high).
+
+### 2026-08-30
+- [[Research/2026-08-30 - NVDA 000660 NBIS - Chip Tariff Phase 2 Kills DC Carve-Outs - news]]: Server-side duty stack raises BOM on TSMC-leading-edge XPU/Ethernet fabrics — second-order, not a Tomahawk/2027 AI-revenue print — no AVGO triggers — conviction unchanged (high).
+- [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]]: Anthropic training-chip hedge (MatX) beside OpenAI inference Jalapeño — mix expansion not XPU award change; mild Insight #3 in-source flag if RTL internalises — conviction unchanged (high).
+- [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: custom silicon captures hardware tokens/watt; a 6B-active mix shift still cuts FLOPs per last-year-frontier job on XPUs too — second-order, no AVGO trigger — conviction unchanged (high).
+
+### 2026-09-01
+- [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]]: Package-level Ethernet RDMA for both Scale-Up and Scale-Out is architecture evidence for Insight Ethernet-tipped + Meta among XPU customers; no Tomahawk attach or backlog print. No AVGO triggers — conviction unchanged (high).
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: MediaTek Fusion/MGX custom-XPU channel is a watch if it contests Broadcom XPU seats; this article names no customer and leaves Tomahawk on scale-out Ethernet. No AVGO triggers — conviction unchanged (high).
+- [[Research/2026-09-01 - AVGO - VMware AI Factory Private AI Cloud Explore - news]]: AI Factory is not a separate SKU / does not cost extra; Flexential all-in is directional for Insight #2 remaining-base wallet, while Gartner 76% negative / 55% full-migration-by-2029 keeps the diaspora half intact. CISPE/Siemens/antitrust untouched. Catalyst path opened, not fired — watch Sep 2 for named production / VCF AI attach. No AVGO triggers — conviction unchanged (high).
+
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Trailing P/E ~63x→~60x. Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20260902-215427)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20260902-214926)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20260902-213850)]]
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E 33.9x→31.9x. Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20260902-213149)]]
+- [[Research/2026-08-30 - Macro - P Equity Speedrun Events Aug31-Sep4 - news]]: Calendar confirmation — AVGO still in Aug 31–Sep 4 AI-hardware earnings slate; oil/Hormuz + Sep 4 NFP overlays, not structural AI-networking revise — conviction unchanged.
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip reportedly positioning as further Google TPU ASIC partner (unconfirmed CTEE/TechSoda); supplier-spread / CoWoS-seat dilution watch — not a named award; primary BRCM hard-IP seat intact — conviction unchanged (high).
+
+### 2026-09-03
+- [[Research/2026-09-03 - AVGO - Q3 FY2026 Earnings AI Chip Sales Tripled - earnings]]: Q3 29.59B / AI 16.7B (+54% QoQ) beats company 29.4B/16.0B; Q4 AI 21.7B vs total 34.8B; software 8.8B +29%; Google 2031 intact, Marvell dual-source not a contract break; 2027 100B target untested — no trigger fire.
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Scale-out Ethernet vs scale-up platform lock as data-movement share of AI system economics rises through 2028 — conviction unchanged (high).
+- [[Research/2026-09-04 - AVGO - Anthropic Largest XPU Customer FY27 FY28 Roadmap - news]]: Anthropic framed as largest XPU customer on FY27/FY28 roadmap; demand still outrunning capacity after Q3 AI $16.7B/$21.7B guide — conviction unchanged (high).
+
+### 2026-09-06
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped — FY28 >$30 EPS path + Austin $115B/$230B chip lines restated; Google 4× TPU/MediaTek is live concentration overhang Austin/Vik push back (price not walk-away) — conviction unchanged (high).
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: Thor Ultra incremental NIC evidence; BlueField competitive color only; Meta dual-mandate supports flywheel — no triggers — conviction unchanged (high).
+- [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: InferenceX validates external TPU perf/$ vs Blackwell — custom-silicon / Google-ASIC path colour for AVGO — conviction unchanged (high).
+- [[Research/2026-09-08 - 000660 NVDA - Samsung SF4 Half Capacity HBM4 Base Dies - news]]: Samsung HBM4 base-die SF4 ramp names Broadcom as socket — memory-attach colour for XPU — conviction unchanged (high).
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B lock — direct TPU via Broadcom/Google + Samsung foundry for Broadcom-designed chips; reinforces largest-XPU-customer arc — conviction unchanged (high).
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS 260k + CPO test bottleneck — switch/XPU packaging cadence constraint, not a design-win print — conviction unchanged (high).

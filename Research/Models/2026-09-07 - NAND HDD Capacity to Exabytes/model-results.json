@@ -1,0 +1,440 @@
+{
+  "as_of": "2026-09-07",
+  "inputs": {
+    "nand_2026_output_eb": 1200.0,
+    "array_equivalent_wpm": 1270000.0,
+    "good_tb_per_array_wafer": 78.74015748031496,
+    "additional_cohort_density_range": [
+      1.6,
+      2.0
+    ],
+    "hdd_2026_output_eb": 2050.0,
+    "nearline_2026_units_m": 90.0,
+    "nearline_2030_units_m": 97.4188944,
+    "nearline_2026_tb_per_drive": 21.11111111111111,
+    "assumed_starting_platters": 10.0,
+    "illustrative_starting_tb_per_disk": 2.111111111111111,
+    "resonac_starting_disks_m": 160.0,
+    "resonac_target_disks_m": 210.0
+  },
+  "limitations": [
+    "All project EB are full-year-equivalent run-rates, not dated shipment guidance.",
+    "NAND nominal calculation assumes all quoted WPM are comparable array wafers allocated to NAND, incremental to the base, with mature model good-output productivity.",
+    "Reported YMTC plans allocate some capacity to DRAM; the allocation fraction and qualified output are not disclosed.",
+    "Resonac +50m is its announced group capacity increase versus current capacity; moved idle tools are included once, not another addition.",
+    "Resonac density, yields, product mix and full-rate year are not disclosed; 3-5 TB per disk is an analyst sensitivity, not customer guidance.",
+    "Supplier market-share displacement and other component bottlenecks can reduce global incremental finished-drive output.",
+    "Unit bridge assumes ten starting platters; this is an illustrative global content proxy, not a measured disk census.",
+    "No capacity addition inferred from dollars, floor area or an unknown site denominator."
+  ],
+  "sources": {
+    "ymtc_report": "https://www.investing.com/news/stock-market-news/exclusivechinese-chipmaker-ymtc-plans-new-factories-amid-heightened-ussino-trade-tensions-sources-say-4611690",
+    "dalian_equipment_report": "https://zdnet.co.kr/view/?no=20260824150803",
+    "dalian_design_report": "https://www.tomshardware.com/pc-components/ssds/sk-hynix-to-expand-production-capacity-in-china-as-it-mulls-solidigm-ipo-report-claims-second-phase-of-fab-could-boost-local-production-by-50-percent",
+    "resonac_company_release": "https://uk.marketscreener.com/news/resonac-expanding-hard-disk-media-production-capacity-in-response-to-growing-storage-demand-towar-ce7f5bd8dd8af220",
+    "seagate_density_example": "https://investors.seagate.com/news/news-details/2026/Seagate-Delivers-Industrys-Highest-Capacity-Hard-Drives-with-Next-Generation-Mozaic-4/default.aspx",
+    "toshiba_content_example": "https://www.toshiba-storage.com/wp/wp-content/uploads/2026/03/TOSHIBA_Article-Storage-Trends-2026.pdf"
+  },
+  "source_calibration_sha256": "12fadb2a358a16adc03a8e122cb46cfde3970a72a81847c06a4cb23189e4ef6c",
+  "nand_phases": [
+    {
+      "case": "Dalian initial equipment programme",
+      "wpm_low": 30000,
+      "wpm_high": 30000,
+      "wafer_growth_low_pct": 2.3622047244094486,
+      "wafer_growth_high_pct": 2.3622047244094486,
+      "annual_eb_at_starting_density_low": 28.346456692913385,
+      "annual_eb_at_starting_density_high": 28.346456692913385,
+      "annual_eb_low": 45.35433070866142,
+      "annual_eb_high": 56.69291338582677,
+      "global_output_equivalent_low_pct": 3.779527559055119,
+      "global_output_equivalent_high_pct": 4.724409448818897,
+      "residual_to_20pct_target_low_wpm": 224000.0,
+      "residual_to_20pct_target_high_wpm": 224000.0,
+      "timing": "H1 2027 equipment target; ramp not a full-year shipment forecast"
+    },
+    {
+      "case": "YMTC third fab 2027 milestone",
+      "wpm_low": 50000,
+      "wpm_high": 50000,
+      "wafer_growth_low_pct": 3.937007874015748,
+      "wafer_growth_high_pct": 3.937007874015748,
+      "annual_eb_at_starting_density_low": 47.24409448818898,
+      "annual_eb_at_starting_density_high": 47.24409448818898,
+      "annual_eb_low": 75.59055118110237,
+      "annual_eb_high": 94.48818897637796,
+      "global_output_equivalent_low_pct": 6.299212598425198,
+      "global_output_equivalent_high_pct": 7.874015748031496,
+      "residual_to_20pct_target_low_wpm": 204000.0,
+      "residual_to_20pct_target_high_wpm": 204000.0,
+      "timing": "50k WPM by 2027; NAND share not specified"
+    },
+    {
+      "case": "Nearest quantified phases combined",
+      "wpm_low": 80000,
+      "wpm_high": 80000,
+      "wafer_growth_low_pct": 6.299212598425196,
+      "wafer_growth_high_pct": 6.299212598425196,
+      "annual_eb_at_starting_density_low": 75.59055118110237,
+      "annual_eb_at_starting_density_high": 75.59055118110237,
+      "annual_eb_low": 120.94488188976379,
+      "annual_eb_high": 151.18110236220474,
+      "global_output_equivalent_low_pct": 10.078740157480317,
+      "global_output_equivalent_high_pct": 12.598425196850396,
+      "residual_to_20pct_target_low_wpm": 174000.0,
+      "residual_to_20pct_target_high_wpm": 174000.0,
+      "timing": "30k Dalian plus 50k YMTC; alternatives below are not additive"
+    },
+    {
+      "case": "Dalian full design plus YMTC 50k milestone",
+      "wpm_low": 100000,
+      "wpm_high": 100000,
+      "wafer_growth_low_pct": 7.874015748031496,
+      "wafer_growth_high_pct": 7.874015748031496,
+      "annual_eb_at_starting_density_low": 94.48818897637796,
+      "annual_eb_at_starting_density_high": 94.48818897637796,
+      "annual_eb_low": 151.18110236220474,
+      "annual_eb_high": 188.9763779527559,
+      "global_output_equivalent_low_pct": 12.598425196850396,
+      "global_output_equivalent_high_pct": 15.748031496062993,
+      "residual_to_20pct_target_low_wpm": 154000.0,
+      "residual_to_20pct_target_high_wpm": 154000.0,
+      "timing": "Dalian 50k replaces its 30k phase; mature date unresolved"
+    },
+    {
+      "case": "YMTC third fab full design plus Dalian",
+      "wpm_low": 130000,
+      "wpm_high": 150000,
+      "wafer_growth_low_pct": 10.236220472440944,
+      "wafer_growth_high_pct": 11.811023622047244,
+      "annual_eb_at_starting_density_low": 122.83464566929135,
+      "annual_eb_at_starting_density_high": 141.73228346456693,
+      "annual_eb_low": 196.53543307086616,
+      "annual_eb_high": 283.46456692913387,
+      "global_output_equivalent_low_pct": 16.377952755905515,
+      "global_output_equivalent_high_pct": 23.62204724409449,
+      "residual_to_20pct_target_low_wpm": 104000.0,
+      "residual_to_20pct_target_high_wpm": 124000.0,
+      "timing": "YMTC 100k plus Dalian 30-50k; full-rate date unresolved"
+    },
+    {
+      "case": "All three planned new YMTC fabs plus Dalian",
+      "wpm_low": 330000,
+      "wpm_high": 350000,
+      "wafer_growth_low_pct": 25.984251968503933,
+      "wafer_growth_high_pct": 27.559055118110237,
+      "annual_eb_at_starting_density_low": 311.81102362204723,
+      "annual_eb_at_starting_density_high": 330.7086614173228,
+      "annual_eb_low": 498.8976377952756,
+      "annual_eb_high": 661.4173228346456,
+      "global_output_equivalent_low_pct": 41.574803149606296,
+      "global_output_equivalent_high_pct": 55.11811023622046,
+      "residual_to_20pct_target_low_wpm": -96000.0,
+      "residual_to_20pct_target_high_wpm": -76000.0,
+      "timing": "Undated outer case, NOT committed 2030 capacity"
+    },
+    {
+      "case": "Assumed 20 percent net wafer addition",
+      "wpm_low": 254000.0,
+      "wpm_high": 254000.0,
+      "wafer_growth_low_pct": 20.0,
+      "wafer_growth_high_pct": 20.0,
+      "annual_eb_at_starting_density_low": 240.0,
+      "annual_eb_at_starting_density_high": 240.0,
+      "annual_eb_low": 384.0,
+      "annual_eb_high": 480.0,
+      "global_output_equivalent_low_pct": 32.0,
+      "global_output_equivalent_high_pct": 40.0,
+      "residual_to_20pct_target_low_wpm": 0.0,
+      "residual_to_20pct_target_high_wpm": 0.0,
+      "timing": "Analyst aggregate target, NOT disclosed project capacity"
+    }
+  ],
+  "hdd_disk_output": [
+    {
+      "tb_per_physical_disk_both_sides": 2.111111111111111,
+      "added_disks_m_per_year": 50.0,
+      "annual_eb": 105.55555555555556,
+      "global_2026_hdd_output_equivalent_pct": 5.149051490514905,
+      "quantity_effect_at_starting_density_eb": 105.55555555555556,
+      "density_premium_on_added_disks_eb": 0.0,
+      "annual_eb_at_80pct_realisation": 84.44444444444446
+    },
+    {
+      "tb_per_physical_disk_both_sides": 3.0,
+      "added_disks_m_per_year": 50.0,
+      "annual_eb": 150.0,
+      "global_2026_hdd_output_equivalent_pct": 7.317073170731707,
+      "quantity_effect_at_starting_density_eb": 105.55555555555556,
+      "density_premium_on_added_disks_eb": 44.44444444444444,
+      "annual_eb_at_80pct_realisation": 120.0
+    },
+    {
+      "tb_per_physical_disk_both_sides": 3.3333333333333335,
+      "added_disks_m_per_year": 50.0,
+      "annual_eb": 166.66666666666669,
+      "global_2026_hdd_output_equivalent_pct": 8.130081300813009,
+      "quantity_effect_at_starting_density_eb": 105.55555555555556,
+      "density_premium_on_added_disks_eb": 61.111111111111114,
+      "annual_eb_at_80pct_realisation": 133.33333333333334
+    },
+    {
+      "tb_per_physical_disk_both_sides": 4.0,
+      "added_disks_m_per_year": 50.0,
+      "annual_eb": 200.0,
+      "global_2026_hdd_output_equivalent_pct": 9.75609756097561,
+      "quantity_effect_at_starting_density_eb": 105.55555555555556,
+      "density_premium_on_added_disks_eb": 94.44444444444444,
+      "annual_eb_at_80pct_realisation": 160.0
+    },
+    {
+      "tb_per_physical_disk_both_sides": 5.0,
+      "added_disks_m_per_year": 50.0,
+      "annual_eb": 250.0,
+      "global_2026_hdd_output_equivalent_pct": 12.195121951219512,
+      "quantity_effect_at_starting_density_eb": 105.55555555555556,
+      "density_premium_on_added_disks_eb": 144.44444444444443,
+      "annual_eb_at_80pct_realisation": 200.0
+    }
+  ],
+  "hdd_platter_allocation": [
+    {
+      "case": "Ten platters throughout",
+      "starting_covered_units_m": 16.0,
+      "extra_disks_for_existing_units_m": 0.0,
+      "disks_for_extra_units_m": 50.0,
+      "incremental_units_m": 5.0,
+      "ending_units_m": 21.0,
+      "unit_growth_pct": 31.25
+    },
+    {
+      "case": "Existing stays ten; incremental drives use twelve",
+      "starting_covered_units_m": 16.0,
+      "extra_disks_for_existing_units_m": 0.0,
+      "disks_for_extra_units_m": 50.0,
+      "incremental_units_m": 4.166666666666667,
+      "ending_units_m": 20.166666666666668,
+      "unit_growth_pct": 26.041666666666668
+    },
+    {
+      "case": "All covered production moves from ten to twelve",
+      "starting_covered_units_m": 16.0,
+      "extra_disks_for_existing_units_m": 32.0,
+      "disks_for_extra_units_m": 18.0,
+      "incremental_units_m": 1.5,
+      "ending_units_m": 17.5,
+      "unit_growth_pct": 9.375
+    }
+  ],
+  "hdd_unit_target_disk_requirements": [
+    {
+      "converted_starting_drive_fraction": 0.0,
+      "starting_platters": 10.0,
+      "converted_platters": 10.0,
+      "new_drive_platters": 10.0,
+      "additional_units_m": 7.418894399999999,
+      "disks_for_incremental_units_m": 74.18894399999999,
+      "additional_disks_for_existing_units_m": 0.0,
+      "total_extra_disks_required_m": 74.18894399999999,
+      "resonac_arithmetic_coverage_pct": 67.39548685313544,
+      "further_extra_disks_required_m": 24.188943999999992
+    },
+    {
+      "converted_starting_drive_fraction": 0.05,
+      "starting_platters": 10.0,
+      "converted_platters": 12.0,
+      "new_drive_platters": 12.0,
+      "additional_units_m": 7.418894399999999,
+      "disks_for_incremental_units_m": 89.02673279999999,
+      "additional_disks_for_existing_units_m": 9.0,
+      "total_extra_disks_required_m": 98.02673279999999,
+      "resonac_arithmetic_coverage_pct": 51.00649442434544,
+      "further_extra_disks_required_m": 48.02673279999999
+    },
+    {
+      "converted_starting_drive_fraction": 0.1,
+      "starting_platters": 10.0,
+      "converted_platters": 12.0,
+      "new_drive_platters": 12.0,
+      "additional_units_m": 7.418894399999999,
+      "disks_for_incremental_units_m": 89.02673279999999,
+      "additional_disks_for_existing_units_m": 18.0,
+      "total_extra_disks_required_m": 107.02673279999999,
+      "resonac_arithmetic_coverage_pct": 46.71730014727685,
+      "further_extra_disks_required_m": 57.02673279999999
+    },
+    {
+      "converted_starting_drive_fraction": 0.5,
+      "starting_platters": 10.0,
+      "converted_platters": 12.0,
+      "new_drive_platters": 12.0,
+      "additional_units_m": 7.418894399999999,
+      "disks_for_incremental_units_m": 89.02673279999999,
+      "additional_disks_for_existing_units_m": 90.0,
+      "total_extra_disks_required_m": 179.0267328,
+      "resonac_arithmetic_coverage_pct": 27.92878986171165,
+      "further_extra_disks_required_m": 129.0267328
+    }
+  ],
+  "moderated_demand_bridge": [
+    {
+      "medium": "NAND",
+      "opening_total_output_eb": 1200.0,
+      "moderated_2030_demand_eb": 2066.4541884816754,
+      "net_output_increase_needed_eb": 866.4541884816754,
+      "assumed_legacy_decline_to_offset_eb": 0.0,
+      "output_increase_needed_in_growing_pool_eb": 866.4541884816754,
+      "quantified_project_contribution_low_eb": 120.94488188976379,
+      "quantified_project_contribution_high_eb": 151.18110236220474,
+      "contribution_coverage_low_pct": 13.958600869793319,
+      "contribution_coverage_high_pct": 17.44825108724165,
+      "residual_for_conversion_and_other_projects_low_eb": 715.2730861194707,
+      "residual_for_conversion_and_other_projects_high_eb": 745.5093065919116
+    },
+    {
+      "medium": "HDD",
+      "opening_total_output_eb": 2050.0,
+      "moderated_2030_demand_eb": 3421.5268749999987,
+      "net_output_increase_needed_eb": 1371.5268749999987,
+      "assumed_legacy_decline_to_offset_eb": 51.584999999999994,
+      "output_increase_needed_in_growing_pool_eb": 1423.1118749999987,
+      "quantified_project_contribution_low_eb": 150.0,
+      "quantified_project_contribution_high_eb": 250.0,
+      "contribution_coverage_low_pct": 10.54028166267674,
+      "contribution_coverage_high_pct": 17.567136104461234,
+      "residual_for_conversion_and_other_projects_low_eb": 1173.1118749999987,
+      "residual_for_conversion_and_other_projects_high_eb": 1273.1118749999987
+    }
+  ],
+  "nand_quantified_project_plus_conversion": [
+    {
+      "reported_phase_wpm": 80000.0,
+      "converted_fraction": 0.05,
+      "new_density_multiple": 1.6,
+      "new_wafer_contribution_eb": 120.94488188976379,
+      "existing_conversion_increment_eb": 36.00000000000001,
+      "subtotal_annual_eb": 1356.9448818897638,
+      "output_growth_pct": 13.078740157480318,
+      "residual_to_moderated_demand_eb": 709.5093065919116
+    },
+    {
+      "reported_phase_wpm": 80000.0,
+      "converted_fraction": 0.05,
+      "new_density_multiple": 2.0,
+      "new_wafer_contribution_eb": 151.18110236220474,
+      "existing_conversion_increment_eb": 60.0,
+      "subtotal_annual_eb": 1411.1811023622047,
+      "output_growth_pct": 17.5984251968504,
+      "residual_to_moderated_demand_eb": 655.2730861194707
+    },
+    {
+      "reported_phase_wpm": 80000.0,
+      "converted_fraction": 0.1,
+      "new_density_multiple": 1.6,
+      "new_wafer_contribution_eb": 120.94488188976379,
+      "existing_conversion_increment_eb": 72.00000000000001,
+      "subtotal_annual_eb": 1392.9448818897638,
+      "output_growth_pct": 16.07874015748032,
+      "residual_to_moderated_demand_eb": 673.5093065919116
+    },
+    {
+      "reported_phase_wpm": 80000.0,
+      "converted_fraction": 0.1,
+      "new_density_multiple": 2.0,
+      "new_wafer_contribution_eb": 151.18110236220474,
+      "existing_conversion_increment_eb": 120.0,
+      "subtotal_annual_eb": 1471.1811023622047,
+      "output_growth_pct": 22.59842519685038,
+      "residual_to_moderated_demand_eb": 595.2730861194707
+    },
+    {
+      "reported_phase_wpm": 80000.0,
+      "converted_fraction": 0.5,
+      "new_density_multiple": 1.6,
+      "new_wafer_contribution_eb": 120.94488188976379,
+      "existing_conversion_increment_eb": 360.00000000000006,
+      "subtotal_annual_eb": 1680.9448818897638,
+      "output_growth_pct": 40.07874015748032,
+      "residual_to_moderated_demand_eb": 385.5093065919116
+    },
+    {
+      "reported_phase_wpm": 80000.0,
+      "converted_fraction": 0.5,
+      "new_density_multiple": 2.0,
+      "new_wafer_contribution_eb": 151.18110236220474,
+      "existing_conversion_increment_eb": 600.0,
+      "subtotal_annual_eb": 1951.1811023622047,
+      "output_growth_pct": 62.59842519685039,
+      "residual_to_moderated_demand_eb": 115.27308611947069
+    },
+    {
+      "reported_phase_wpm": 100000.0,
+      "converted_fraction": 0.05,
+      "new_density_multiple": 1.6,
+      "new_wafer_contribution_eb": 151.18110236220474,
+      "existing_conversion_increment_eb": 36.00000000000001,
+      "subtotal_annual_eb": 1387.1811023622047,
+      "output_growth_pct": 15.598425196850396,
+      "residual_to_moderated_demand_eb": 679.2730861194707
+    },
+    {
+      "reported_phase_wpm": 100000.0,
+      "converted_fraction": 0.05,
+      "new_density_multiple": 2.0,
+      "new_wafer_contribution_eb": 188.9763779527559,
+      "existing_conversion_increment_eb": 60.0,
+      "subtotal_annual_eb": 1448.976377952756,
+      "output_growth_pct": 20.748031496062993,
+      "residual_to_moderated_demand_eb": 617.4778105289195
+    },
+    {
+      "reported_phase_wpm": 100000.0,
+      "converted_fraction": 0.1,
+      "new_density_multiple": 1.6,
+      "new_wafer_contribution_eb": 151.18110236220474,
+      "existing_conversion_increment_eb": 72.00000000000001,
+      "subtotal_annual_eb": 1423.1811023622047,
+      "output_growth_pct": 18.5984251968504,
+      "residual_to_moderated_demand_eb": 643.2730861194707
+    },
+    {
+      "reported_phase_wpm": 100000.0,
+      "converted_fraction": 0.1,
+      "new_density_multiple": 2.0,
+      "new_wafer_contribution_eb": 188.9763779527559,
+      "existing_conversion_increment_eb": 120.0,
+      "subtotal_annual_eb": 1508.976377952756,
+      "output_growth_pct": 25.748031496062996,
+      "residual_to_moderated_demand_eb": 557.4778105289195
+    },
+    {
+      "reported_phase_wpm": 100000.0,
+      "converted_fraction": 0.5,
+      "new_density_multiple": 1.6,
+      "new_wafer_contribution_eb": 151.18110236220474,
+      "existing_conversion_increment_eb": 360.00000000000006,
+      "subtotal_annual_eb": 1711.1811023622047,
+      "output_growth_pct": 42.5984251968504,
+      "residual_to_moderated_demand_eb": 355.2730861194707
+    },
+    {
+      "reported_phase_wpm": 100000.0,
+      "converted_fraction": 0.5,
+      "new_density_multiple": 2.0,
+      "new_wafer_contribution_eb": 188.9763779527559,
+      "existing_conversion_increment_eb": 600.0,
+      "subtotal_annual_eb": 1988.976377952756,
+      "output_growth_pct": 65.74803149606299,
+      "residual_to_moderated_demand_eb": 77.47781052891946
+    }
+  ],
+  "nand_per_10000_wpm_eb": {
+    "1.0": 9.448818897637796,
+    "1.6": 15.118110236220474,
+    "2.0": 18.897637795275593
+  },
+  "nand_nearest_phases_80pct_realisation_eb": [
+    96.75590551181104,
+    120.94488188976379
+  ]
+}

@@ -7,6 +7,7 @@ conviction: medium
 sector: Cloud Infrastructure
 ticker: ORCL
 source: "Web research — Oracle Q4/FY2026 results (2026-06-10), S&P downgrade to BBB- (2026-07-09), OCI margin/RPO disclosures — synthesized against the vault coverage-gap flag in [[_Archive/Docs/Semiconductor bear market hedges 2]]"
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # ORCL - Oracle Corporation
@@ -90,11 +91,11 @@ Structural forces reshaping the field: (1) the AI-capex supercycle (Perez frenzy
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$333B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
-| EV/Revenue | ~6.7x FY26 / ~5.0x FY27E | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
-| Revenue Growth | +17% FY26; +34% cc FY27 guide | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
-| Gross Margin | ~68% blended | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
-| FCF Yield | −7% FY26 / −13% FY27E | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
+| Market Cap | ~$407B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
+| EV/Revenue | ~7.9x | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
+| Revenue Growth | +17% | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
+| Gross Margin | ~66% | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
+| FCF Yield | -6% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
 | Valuation cross-check | ~15x FY27 non-GAAP EPS ($8.05) | Optically cheap for 30%+ growth, but the EPS excludes the capex/FCF drain and assumes RPO converts |
 | Balance sheet | ~$130B gross debt; BBB- | S&P cut to BBB- (one notch above junk) 2026-07-09; adj. leverage ~mid-4x FY27E |
 | RPO | $638B | +363% YoY; OpenAI ≈ half; $75B prepaid/customer-supplied hardware offsets some capital need |
@@ -179,6 +180,8 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 - [[Research/2026-07-17 - Power 10x Musk Turbine Bet AI Bottleneck - deep-dive]]
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Market Cap ~$333B→~$407B. Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20260902-221657)]]
 ### 2026-07-29
 - Initial thesis created. Conviction: medium — skeptical/short-biased coverage fill of a gap flagged in [[_Archive/Docs/Semiconductor bear market hedges 2]]. Medium not high because the bear case (OpenAI ≈ half of RPO, ~16% OCI margins, −$42B FY27E FCF, BBB-) is strong but the disconfirming case survives it: interest/revenue ~7% (not CoreWeave's 25.8%) means the database annuity funds the build, and the multicloud-database layer-monopoly (+531%) is a genuine mispriced long hiding inside the AI-capex panic. Sector: Cloud Infrastructure (no sector note — user-confirmed proceed-without). Cross-thesis links accepted: NVDA, CRWV, NBIS, META.
 ### 2026-08-14

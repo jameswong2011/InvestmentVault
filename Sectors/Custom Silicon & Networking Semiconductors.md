@@ -362,6 +362,28 @@ The sector has an unusually asymmetric structure: one incumbent (Broadcom) holds
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Hot Chips Day 3: Spectrum-X multiplane, BlueField-4, Jalapeño process/moat, MX1 CXL
 - [[Research/2026-08-29 - MRVL - Q2 FY27 Record Revenue FY28 Raise - news]]: Marvell Q2 FY27 record + FY28 ~$18B raise on scale-up optics/switching
 - [[Research/2026-08-29 - AVGO - 70B AI Chip SPV Debt Talks Anthropic - news]]: Broadcom ~$70–80B Anthropic SPV debt talks
+- [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]]: Anthropic training-chip hedge (MatX) beside OpenAI Jalapeno — mix expansion not XPU award change
+- [[Research/2026-08-30 - NVDA 000660 NBIS - Chip Tariff Phase 2 Kills DC Carve-Outs - news]]: Server-side duty stack raises BOM on TSMC-leading-edge XPU/Ethernet fabrics
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: MRVL Google timing / custom pacing after beat-and-raise
+
+- [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]]: MTIA 300 in-package 12×800G Ethernet NICs; Scale-Up + Scale-Out on one Ethernet pool
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: MediaTek Fusion/MGX custom XPUs + $3.5B Nvidia convertible; Kimball trichotomy Ethernet / Fusion / UALink
+- [[Research/2026-09-01 - AVGO - VMware AI Factory Private AI Cloud Explore - news]]: VMware AI Factory no-extra-SKU packaging; not an XPU/Ethernet attach print
+
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip reportedly Google TPU ASIC partner (CTEE/TechSoda); unconfirmed; supplier-spread watch vs AVGO/MRVL
+- [[Research/2026-09-03 - MRVL - Optics Still Driving AI Business More Than Custom Chips - news]]: TPM mix Q2 AI ~1.4B optics vs ~425M XPUs [1x]; Murphy FY27 12B / FY28 18B restated
+- [[Research/2026-09-03 - AVGO - Q3 FY2026 Earnings AI Chip Sales Tripled - earnings]]: AVGO Q3 AI 16.7B beats company 16.0B; Q4 AI 21.7B vs total 34.8B
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Scale-out Ethernet vs scale-up; data-movement share ↑ through 2028
+- [[Research/2026-09-04 - AVGO - Anthropic Largest XPU Customer FY27 FY28 Roadmap - news]]: Anthropic largest Broadcom XPU customer; FY27/FY28 roadmap demand ahead of capacity
+
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped — Austin <½ cost/GW XPU claim defending $115B→$230B; Google/MediaTek concentration overhang on tape
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — MRVL Worth-paying-up for Photonic Fabric/scale-up optics; gap sizes position
+
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: Marvell $2bn inside Nvidia ≥$6.5bn photonics/optics sleeve — architecture-lock colour for interconnect path
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA — Thor Ultra NIC seat; BlueField-4 neocloud/overprice color; Meta dual-mandate ASIC → more merchant GPU; Marvell on Samsung D2D PHY list
+- [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: SemiAnalysis InferenceX — Ironwood vs Blackwell FP8; up to ~50% better perf/$ @ matched interactivity; TorchTPU software path
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B / ≥14.8GW decade compute lock; Amazon+Google 11GW majority ASIC; SpaceX ≤$45B; AVGO TPU seat
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS end-2027 capacity →260k wpm; CPO Insertion-2 test bottleneck; CoPoS MP 2028
 
 ## Log
 ### 2026-04-22
@@ -423,3 +445,34 @@ The sector has an unusually asymmetric structure: one incumbent (Broadcom) holds
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]], [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]], [[Research/2026-08-29 - MRVL - Q2 FY27 Record Revenue FY28 Raise - news]], [[Research/2026-08-29 - AVGO - 70B AI Chip SPV Debt Talks Anthropic - news]]: PhotonCap layer map + Day 3 Thor/Jalapeño + MRVL Q2 $2.74B / FY28 ~$18B raise + AVGO ~$70–80B Anthropic SPV talks — no conviction/status change.
+
+### 2026-08-30
+- [[Research/2026-08-30 - NVDA AVGO SPCX - Anthropic MatX Talks Custom Silicon Hedge - news]], [[Research/2026-08-30 - NVDA 000660 NBIS - Chip Tariff Phase 2 Kills DC Carve-Outs - news]]: Anthropic-MatX is a training-chip hedge beside Jalapeño inference (mix expansion, not an XPU award change); server-side duties are second-order BOM on TSMC-leading-edge fabrics — no conviction/status change.
+
+### 2026-09-01
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: MRVL Google-timing selloff after beat; $120B multi-year cumulative framing — custom-silicon pacing, not a new PO.
+- [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]], [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]], [[Research/2026-09-01 - AVGO - VMware AI Factory Private AI Cloud Explore - news]]: Meta wires Scale-Up and Scale-Out onto in-package Ethernet (AVGO Ethernet + Meta XPU architecture evidence); Nvidia contains custom XPUs via MediaTek Fusion/MGX + $3.5B convert (MRVL contained-set widens); VMware Explore is software-sleeve colour, not a Tomahawk/XPU print. No conviction/status change.
+
+### 2026-09-02
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip reportedly Google TPU ASIC partner (unconfirmed) — supplier-set expansion beside BRCM/MTK/MRVL; watch CoWoS/design-seat dilution, not a named award. No conviction/status change.
+
+### 2026-09-03
+- [[Research/2026-09-03 - AVGO - Q3 FY2026 Earnings AI Chip Sales Tripled - earnings]]: Q3 AI 16.7B beats company 16.0B; Q4 AI 21.7B vs total 34.8B; Google 2031 intact, Marvell dual-source.
+- [[Research/2026-09-03 - MRVL - Optics Still Driving AI Business More Than Custom Chips - news]]: TPM mix still optics-heavy (~1.4B vs ~425M XPUs [1x]); FY28 18B restated; Celestial HW ~150M of ~300M FY28 scale-up.
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Scale-out Ethernet vs scale-up lock as data-movement share of AI system economics rises through 2028 — no conviction/status change.
+- [[Research/2026-09-04 - AVGO - Anthropic Largest XPU Customer FY27 FY28 Roadmap - news]]: Anthropic largest AVGO XPU customer on FY27/FY28 roadmap — custom demand still capacity-bound.
+
+### 2026-09-06
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped — AVGO FY28 path restated; Google in-house TPU cadence is live concentration narrative Austin/Vik push back. No conviction/status change.
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — MRVL Worth-paying-up optical seat (Photonic Fabric); Google FY29 slip = timing noise. No conviction/status change.
+
+### 2026-09-07
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: Nvidia ≥$6.5bn photonics sleeve ($2bn Marvell) — optics switching-cost / CUDA-path capital, not a new XPU award print. No conviction/status change.
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: Thor Ultra + Meta OCP sync incremental; Meta dual-mandate supports merchant/XPU flywheel color — no conviction/status change.
+- [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: InferenceX Ironwood ~50% better FP8 perf/$ vs Blackwell — external TPU path validates custom-silicon narrative — no conviction/status change.
+- [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B/14.8GW — majority Amazon+Google ASIC/TPU; AVGO Broadcom-design + Samsung foundry seat — no conviction/status change.
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS →260k wpm; CPO test bottleneck at Insertion 2/3 — packaging binds XPU/switch attach — no conviction/status change.

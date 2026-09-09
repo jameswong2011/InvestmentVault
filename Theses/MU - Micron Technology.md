@@ -7,6 +7,7 @@ conviction: low
 sector: DRAM & HBM Memory
 ticker: MU
 source: "FQ3-26 8-K (24 Jun, period ended 28 May) + 16 Mar IR (HBM4 12H HVP) + Huang 1 Jun GTC Taipei qualification + vault research (Shanaka queue/rent, PhotonCap, Damnang 8-Hi, TSPA CXMT) + panel re-run 2026-08-13 (Round 1+2: Bull/Bear/Tech/Competition/Value Chain/Historian/Sentiment) replacing the morning draft"
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # MU - Micron Technology
@@ -271,6 +272,9 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 - [[Research/2026-08-27 - MU 000660 - Hot Chips 2026 Tuning into Memory Vibes - deep-dive]]: no custom base die / no external cooling vs Samsung 1c+4nm + HPB — supports list≠boards / later architectural follower; HIGH/LOW/CLOSE no-touch
 - [[Research/2026-08-23 - MU 000660 - PhotonCap Samsung SK Hynix Went Optical - deep-dive]]: SiPh silence is outward-facing activity stopping, not the filing record; JR95848 + 2023 pending via — character rewrite, not a bull case or VLM upgrade
 - [[Research/2026-08-24 - 000660 MU SNDK - Hot Chips Day 1 Precious Memories - deep-dive]]: custom B-die / PIM is "great for Samsung" because MU/SKH partner TSMC — hygiene, not a board meter
+- [[Research/2026-08-30 - NVDA MU 000660 - Damnang NVHBM Contest for Power Over HBM - deep-dive]]
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: HBM scarcity→earnings co-score with 000660; 2027 bit tightness + GB/accelerator content
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: Outside Nvidia sweetheart HBM path; qualified third ≠ allocated
 ## Log
 
 ### 2026-08-13
@@ -307,3 +311,11 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 - [[Research/2026-08-27 - MU 000660 - Hot Chips 2026 Tuning into Memory Vibes - deep-dive]]: Micron talk omitted custom base die and external cooling while Samsung showed 1c+4nm + HPB — supports catch-up hygiene, not a Q3 meter — HIGH/LOW/CLOSE no-touch — conviction unchanged (low).
 - [[Research/2026-08-23 - MU 000660 - PhotonCap Samsung SK Hynix Went Optical - deep-dive]]: ten-year optics silence is announcement-volume, not abandoned research; pending 2023 via + JR95848 do not mint cubes or lift VLM none 2027+ — conviction unchanged (low).
 - [[Research/2026-08-24 - 000660 MU SNDK - Hot Chips Day 1 Precious Memories - deep-dive]]: Samsung IDM logic B-die vs TSMC-partnered MU — process hygiene for a non-holding — conviction unchanged (low).
+
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/MU - Micron Technology (pre-numbers 20260902-221438)]]
+- [[Research/2026-08-30 - NVDA MU 000660 - Damnang NVHBM Contest for Power Over HBM - deep-dive]]: Near-term constructive on customized HBM4E / NVHBM mix/share vs MoL; GP/accelerator identity over bit-share alone — no HIGH/LOW/CLOSE — conviction unchanged (low).
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: HBM with 000660 as highest-scoring scarcity→earnings layer if price + GB/accelerator both rise; 2027 bit shipments +50–60% still short — conviction unchanged (low).
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: Outside sweetheart path (~+89% Nvidia HBM inflation on SA stack); qualified third ≠ allocated — conviction unchanged (low).

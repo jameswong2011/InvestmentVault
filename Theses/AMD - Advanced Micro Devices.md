@@ -7,7 +7,7 @@ conviction: medium
 sector: Compute & AI Compute Accelerators
 ticker: AMD
 source: AMD Q4 2025 earnings (Feb 2026), MLPerf Inference v6.0 (Apr 1 2026), OpenAI 6GW deal (Oct 2025), Meta 6GW deal (Feb/Mar 2026)
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # AMD - Advanced Micro Devices
@@ -97,12 +97,12 @@ AMD designs and licenses x86 CPUs, discrete GPUs, AI accelerators, DPUs, and FPG
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$839B | Implied ~$514/share ($839B ÷ ~1.63B diluted shares); live quote $514.39 confirms the Apr $278 / July $560 prints |
-| EV/Revenue | ~20x | TTM revenue ~$41B; FY2026 consensus ~$51B implies forward EV/Rev ~16x |
-| Revenue Growth | +34% YoY Q4 2025; +32% YoY Q1 2026 guided | Data Center +40%+ YoY; guided >60% CAGR 3–5 years |
+| Market Cap | ~$749B | Implied ~$514/share ($839B ÷ ~1.63B diluted shares); live quote $514.39 confirms the Apr $278 / July $560 prints |
+| EV/Revenue | ~22x | TTM revenue ~$41B; FY2026 consensus ~$51B implies forward EV/Rev ~16x |
+| Revenue Growth | +34% YoY | Data Center +40%+ YoY; guided >60% CAGR 3–5 years |
 | Gross Margin | ~53% | 45–55% client/embedded, 55–60% data center, 15–25% gaming drag |
-| FCF Yield | ~1.0% | Elevated capex for TSMC/HBM prepayments; OpenAI warrant dilution adds shadow cost |
-| Forward P/E | 68x | Sector median ~31x; 68x is ~2.2× median (23% was leftover 38x/31x math); still embeds execution |
+| FCF Yield | ~1.1% | Elevated capex for TSMC/HBM prepayments; OpenAI warrant dilution adds shadow cost |
+| Forward P/E | 60x | Sector median ~31x; 68x is ~2.2× median (23% was leftover 38x/31x math); still embeds execution |
 | AI Revenue Guidance | "Tens of billions" FY2027; $100B cumulative with hyperscaler bucket | OpenAI management framing, not formal guidance |
 | Data Center share of revenue | >50% | First quarter in AMD history |
 | Server CPU market share | 41% Q2 2025 | Tracking to parity with Intel by 2026 (Mercury Research) |
@@ -247,6 +247,10 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 - [[Research/2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive]]: ATOM can win AgentX bands; labs refuse ATOM; DCP/PCP + hipMemcpyBatchAsync gap — CLOSE CUDA-only de-prioritization evidence-touched, not fired
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~20x→~22x. Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20260902-215602)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20260902-214001)]]
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E 68x→60x. Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20260902-213324)]]
 ### 2026-04-21
 - Initial thesis created. Conviction: medium — AMD is the sole merchant full-stack Nvidia alternative (CPU+GPU+DPU+FPGA) benefiting from hyperscaler-imposed diversification (OpenAI 6GW + Meta 6GW = 12GW signed in 5 months), but valuation at 38–41x forward P/E embeds flawless execution across MI400/MI450 hardware parity, ROCm training-parity, EPYC 50% share capture, and CoWoS allocation expansion — each plausible, the combination demanding.
 - Status change: draft → active — promoted to active portfolio consideration after initial thesis review. Thesis snapshot skipped (no analytical content change); sector snapshot: [[_Archive/Snapshots/Semiconductors (pre-status 2026-04-21-112827)]]

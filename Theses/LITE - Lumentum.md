@@ -7,7 +7,7 @@ conviction: high
 ticker: LITE
 sector: Optical Networking & Photonics
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # LITE - Lumentum Holdings
@@ -27,6 +27,9 @@ Lumentum occupies arguably the single most strategically important chokepoint in
 - **NVIDIA's $2B investment is a capacity lock-out strategy that mirrors NVIDIA's previous monopolization of HBM and advanced packaging supply, rather than a standard supplier relationship.** Multi-year purchase commitments with guaranteed future capacity access rights effectively pre-allocate Lumentum's most advanced fabrication lines, limiting competing hyperscalers' access. The mandate to build a new US fab (Greensboro, NC) de-risks NVIDIA's supply chain from geopolitical disruption (~75% of optical module capacity is in China, indium feedstock ~70% from Chinese zinc smelters) while tying Lumentum's expansion to NVIDIA's Spectrum-X and Quantum-X CPO platform requirements.
 
 - **Optical circuit switches represent a more durable revenue stream than transceivers because they are inherently protocol and data-rate agnostic, a property the market has not valued.** MEMS mirrors physically redirect photons without optical-electrical conversion; the array remains functional when edge modules upgrade from 800G to 1.6T to 3.2T. ~100W per OCS vs ~3,000W for traditional electrical switches (95% reduction). Google's Ironwood TPU deploys the Apollo OCS. OCS market revised from $500M to ~$1.5B for 2026, projected $2.5B by 2029. Lumentum's MEMS switches operate in milliseconds vs seconds for Coherent's liquid crystal approach, critical for bursty AI training traffic.
+
+- **Valuation-bucket update, not tech downgrade (Sep 2026):** Damnang Round Two moves LITE from Aug 13 accumulate-on-dips into Worth-paying-up (confirmed/expensive). ELS/OCS/high-power CW scarcity and named NVDA partner status intact; map-breaker if CPO laser seat weakens quickly. Execution markers: ELS 2H27, OCS $100M+ quarter ([[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]).
+
 
 ## Outstanding Questions
 
@@ -121,9 +124,9 @@ For CPO assembly, the equipment chain compresses to four chokepoints, all alread
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$72B | At ~$926 per share |
-| Stock Price | ~$926 | +733% from 52w low ($111); ~15% below $1,086 ATH |
-| Forward P/E | ~50x | Street FY27 EPS $18.58; premium for physics-gated monopoly |
+| Market Cap | ~$68B | At ~$926 per share |
+| Stock Price | ~$869 | +733% from 52w low ($111); ~15% below $1,086 ATH |
+| Forward P/E | ~40x | Street FY27 EPS $18.58; premium for physics-gated monopoly |
 | PEG Ratio | ~0.40 | ~50x / +126% Street FY27 EPS vs FY26 $8.23: growth still not fully captured |
 | FY2025 Revenue | $1.65B | FY2026 $3.01B (+83%); Street FY2027E $5.67B |
 | Q2 FY2026 Revenue | $665.5M | +65.5% YoY, +24.7% QoQ (then-record; FQ4 $1,006M) |
@@ -257,9 +260,15 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 - [[Research/2026-08-18 - SNDK MRVL SPCX AMAT - PhotonCap Portfolio Q Review - synthesis]]: CMA trim of LITE is flow, not a DSP downgrade
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Optics layers already covered in archive; no new Lumentum primary number
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: 1.7× fewer Spectrum-X switches is an optics unit headwind on multiplane scale-out
-
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Light sources/InP tight past 2027 (to 2031 contracts); upstream lasers not module TAM; CPO content risk
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — LITE moved to Worth-paying-up (confirmed/expensive upper-right); ELS/OCS/high-power CW scarcity intact; kill if CPO laser seat weakens quickly; OCS $100M+ fiscal Q1 guide
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — AMS OSRAM 850 nm + OM3 packaging edge vs LITE/COHR 1060 nm fiber/GR-468 (~5k h HTOL, 6–12 mo) schedule tax on slow-and-wide <30 m NPO/CPO; high-power ELS/OCS seats intact
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260902-215714)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260902-214055)]]
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~50x→~40x. Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260902-213433)]]
 ### 2026-04-15 (cross-thesis sync)
 - [SEMICAP sync]: CPO bottleneck is test/metrology, not laser supply — if CPO slips, pluggable market persists longer but EML demand persists either way — conviction unchanged.
 
@@ -347,3 +356,13 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Named on layers 7–9 (transceivers / InP / SiPh); archive already has the $1B quarter; no new LITE print — conviction unchanged (high).
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Multiplane 1.7× fewer switches is an optics unit headwind even while CPO on scale-out remains a power argument — conviction unchanged (high).
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Light sources/InP substrate tight past 2027 (contracts to 2031); invest upstream lasers/InP not module TAM; CPO can grow bandwidth while shrinking pluggable $ — conviction unchanged (high).
+
+### 2026-09-06
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — bucket update Aug13 accumulate-on-dips → Worth-paying-up (confirmed but expensive); execution (ELS 2H27, OCS $100M+ qtr, CPO laser durability) must arrive — conviction unchanged (high).
+- Cross-thesis signal via [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: relative-value assumption (LITE as cheaper accumulate-on-dips vs COHR) contradicted by Damnang map — LITE Worth-paying-up / COHR Mispriced — mechanism is expectation-gap screen not tech downgrade. Review §Non-consensus / sizing.
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: AMS 850 nm packaging vs 1060 nm GR-468/OM-fiber tax is schedule/process challenge, not ELS/OCS seat loss — conviction unchanged (high).

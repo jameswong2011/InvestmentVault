@@ -8,7 +8,7 @@ sector: Online Gambling
 ticker: KAMBI
 fmp_symbol: KAMBI.ST
 source: Multi-source synthesis (ChatGPT, web research, Kambi IR)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # KAMBI — Kambi Group plc
@@ -95,14 +95,14 @@ Kambi is the "arms dealer" of the sports betting industry: a pure B2B technology
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~SEK 4.3B (~€320M / ~$352M) | Nasdaq First North Stockholm, 27M shares |
+| Market Cap | ~€4.6B | Nasdaq First North Stockholm, 27M shares |
 | Revenue (FY2025) | €162.0M | Down 8.2% YoY; down 1.2% ex-transition fees |
 | Revenue (FY2024) | €176.4M | Includes one-off transition fees |
 | Adj. EBITA (FY2025) | €17.6M (ex-FX); €15.5M reported | Down from €25.3M in FY2024 |
 | Operating Profit (FY2025) | €8.1M | Down from €18.8M in FY2024 |
 | Adj. EBITDA (FY2024) | ~€59.7M | Includes depreciation/amortization |
-| Gross Margin | ~100% | Software-like cost structure |
-| Operating Margin | ~8% | Heavily burdened by R&D + amortization |
+| Gross Margin | ~98% | Software-like cost structure |
+| Operating Margin | ~11% | Heavily burdened by R&D + amortization |
 | Cash Position | €32.9M (YE2025); >€40M post-Q1 receipts | Debt-free balance sheet |
 | Operator Turnover (FY2025) | Down 2.5% YoY | Key volume metric |
 | Operator Trading Margin | 10.8% (FY2025) | Up from 10.0% (FY2024); AI/Bet Builder driven |
@@ -170,6 +170,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (B2B sp
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~SEK 4.3B (~€320M / ~$352M)→~€4.6B. Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20260902-220636)]]
 ### 2026-04-15
 - [Full thesis restructure]: Rebuilt to template with FY2025 results (€162M rev, €15.5M adj. EBITA), 2026 guide (€20-25M EBITA). Elevated draft/low → active/medium — conviction strengthened by FDJ UNITED boomerang, Hard Rock Odds Feed+ deal, AI pricing ~50% of bets, 15 new partnerships.
 

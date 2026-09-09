@@ -7,7 +7,7 @@ conviction: high
 sector: Mobility & Ridesharing
 ticker: UBER
 source: Multi-source synthesis (Claude, ChatGPT, Grok, web research)
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # UBER — Uber Technologies
@@ -172,10 +172,10 @@ This orchestration position becomes more valuable, not less, in an AV future, be
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$76 | ~25% below Oct 2025 ATH ($100 close / $102 high); −7% YTD; −16% 52w; still under $77.60 200-day |
-| Market Cap | ~$155B | 2.04B shares outstanding |
-| Forward P/E | ~23x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x |
-| EV/Revenue | ~2.9x | TTM on $55.2B; ~2.8x on FY2026E $57.9B |
+| Stock Price | ~$75 | ~25% below Oct 2025 ATH ($100 close / $102 high); −7% YTD; −16% 52w; still under $77.60 200-day |
+| Market Cap | ~$153B | 2.04B shares outstanding |
+| Forward P/E | ~22x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x |
+| EV/Revenue | ~3.1x | TTM on $55.2B; ~2.8x on FY2026E $57.9B |
 | Adj. EBITDA Growth | +35% | FY2025 adj. EBITDA $8.7B |
 | Annual FCF | ~$10.1B | TTM; 6.5% yield; Q2 2026 $2.8B |
 | Q4 2025 Revenue | $14.4B | +20% YoY |
@@ -273,6 +273,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~2.9x→~3.1x. Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20260902-221000)]]
 ### 2026-04-15
 - [Full restructure + web research]: Aligned to Thesis Template. Key new data: Rivian $1.25B/50K robotaxi deal, WeRide Dubai driverless launch, Tesla Austin fleet expanding, Waymo 20+ cities 2026, FTC Uber One complaint, AB 1340 unionisation rights, agentic AI disintermediation risk, $20B buyback authorization — conviction unchanged at high.
 

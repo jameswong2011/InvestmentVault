@@ -408,6 +408,8 @@ Estimated **$30-50B of cumulative Chinese WFE purchases (2022-2025)** represent 
 
 ---
 
+**Irrational Hot Chips 2026 — HB-for-HBM equipment timing (2026-09-06):** IA argues customer de-spec to 8-Hi / 4-Hi removes the near-term need for hybrid bonding on HBM stacks and reports liquidating its entire BESI position, reallocating toward EU/Japan optics [1×: IA]. Vault read stays split: **logic / SoIC / CPO / Foveros Direct HB demand is intact**; HBM-cube HB remains timing-sensitive and shipment-mix gated (aligns Sep 3 Hybrid Bonding Roadmap — 2026 HB volume logic-weighted; HBM4 cubes microbumps). Treat IA's liquidation as a material sector contradiction to any "BESI = HBM HB winner near-term" shorthand — not an auto status change on the BESI thesis. Per [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]].
+
 ## Investor heuristics
 
 ### Current consensus
@@ -602,6 +604,8 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 - [[Research/2026-08-15 - AEHR - Stress Test]]: single AI customer remains binary; prior stress tests on file
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: 19-layer AI-infra coverage map; NVIDIA guidance as spreading bottlenecks
 
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — AEHR Worth-paying-up (SiPh test/burn-in); next trigger 3rd SiPh or repeat #2 capacity
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA liquidated BESI on HBM de-spec → no near-term HB-for-HBM; logic/CPO HB path still live
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
@@ -686,3 +690,9 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: PhotonCap layer-5 FORM adjacency; no new tool print — no conviction/status change.
+
+### 2026-09-06
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — AEHR Worth-paying-up; optical dollar pool still small vs ~65×; promote on pool-widening event. No conviction/status change.
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA BESI liquidation on HB-for-HBM timing; reinforces logic-ahead / HBM-delayed HB split — no conviction/status change.

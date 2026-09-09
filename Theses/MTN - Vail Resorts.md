@@ -7,7 +7,7 @@ conviction: medium
 sector: Ski Resorts & Destination Leisure
 ticker: MTN
 source: Multi-source consolidation (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # MTN — Vail Resorts
@@ -135,16 +135,16 @@ Climate change is a present, compounding structural headwind for the ski industr
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5.4B | At ~$130/share (April 2026) |
+| Market Cap | ~$4.7B | At ~$130/share (April 2026) |
 | Enterprise Value | ~$7.2B | Leverage is 3.9x EBITDA (up from 3.0x); see the dedicated Net Debt/EBITDA row (3.9x, Liquidity $1.5B); the weather-driven EBITDA cut is doing as much work here as any debt increase |
-| EV/Revenue | ~2.4x | On FY2025 $2.96B revenue |
+| EV/Revenue | ~2.6x | On FY2025 $2.96B revenue |
 | EV/EBITDA (trailing) | ~8.5x | On FY2025 $844M Resort EBITDA |
 | EV/EBITDA (forward) | ~9.5x | On revised FY2026 $760M midpoint |
 | Revenue (FY2025) | $2.96B | +2.7% YoY |
 | Resort EBITDA (FY2025) | $844M | +2.3% YoY; 28.5% margin |
 | Net Income (FY2025) | $280M | +21.2% YoY |
 | FY2026 EBITDA Guide | $745-$775M | Cut from $842-$898M (weather) |
-| Dividend Yield | 5.9% | $8.88/year; ~$320M annual payout |
+| Dividend Yield | 6.7% | $8.88/year; ~$320M annual payout |
 | P/E Ratio | ~20.9x | Trailing; forward ~28x on FY2026 guide midpoint |
 | Epic Pass Holders | ~2.3M | Units -2-3% YoY (2nd consecutive decline) |
 | N.A. Skier Visits (FY2025) | Down 3% | Through Jan 4, 2026: down 20% |
@@ -215,6 +215,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: ski/destin
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~$5.4B→~$4.7B. Snapshot: [[_Archive/Snapshots/MTN - Vail Resorts (pre-numbers 20260902-220702)]]
 ### 2026-04-15
 - [Major thesis restructure]: Complete rewrite to Thesis Template format — consolidated ChatGPT, Gemini, Claude, web research; added Summary, Business Model, Industry Context, Catalysts; updated all metrics to April 2026 — conviction unchanged (low).
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: Optical Networking & Photonics
 ticker: COHR
 source: FQ4'26 earnings (2026-08-12) + [[Research/2026-08-08 - LITE COHR Laser Market Repriced by Scale-Up CPO - deep-dive]] + PhotonCap/Irrational Analysis Q4 FY26 recaps + web research
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # COHR — Coherent Corp
@@ -47,6 +47,9 @@ Coherent is the vertically integrated #2 of the AI-optics supercycle, the only c
   - **Variant:** Coherent's own read ("absolutely no push-out of CPO demand," NPO engagement up sharply, NPO-vs-CPO optical content "very comparable, very similar") makes the investable variable copper→optics conversion in scale-up, not CPO-beats-NPO. Because COHR sells the integrated optical content (PhotonLink) whether the attach point is on-package (CPO) or on-board (NPO), the acronym war is a distraction; the volume lands either way. COHR guides scale-out CPO revenue H2 CY26 and scale-up CPO H2 CY27, a year earlier than the [[Research/2026-08-08 - LITE COHR Laser Market Repriced by Scale-Up CPO - deep-dive|Damnang]] model's 2028 scale-up assumption.
   - **First confirming observable [2026-H2 → 2027-H2]:** Scale-out CPO revenue recognition begins (H2 CY26 per guide); scale-up CPO revenue H2 CY27.
   - **Falsifier:** A cross-vendor CPO push-out confirmed by AVGO/NVDA (downgrading COHR's "no push-out" to a vendor claim), OR scale-up optics converting to copper retention (NVLink copper reach extends), collapsing the content-per-link step (= → LOW trigger).
+
+- **Mispriced on substance; FCF is the gate (Sep 2026):** Damnang ranks COHR Mispriced with the thickest substance among the asymmetric three (~23× 2027E; 6" InP + CPO CW Texas ramp with Dec-quarter revenue-recognition claim). Open gate is cash conversion ($1.1B FY26 capex vs $79.5M OCF; ~−$1.02B FCF) — substance-ahead-of-price is not a blank-check long ([[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]).
+
 
 ## Outstanding Questions
 
@@ -111,12 +114,12 @@ Coherent spans **five of the six optical strata**: III-V epitaxy/substrate, EML/
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$63.8B | At ~$326 (2026-08-14); ~24% below $426.89 ATH (2026-06-02); +214% 52-wk |
-| EV/Revenue | ~9.0x trailing / ~6.5x fwd | EV ~$64.4B (net debt ~$0.6B); FY26 rev $7.12B; FY27E ~$9.5–10B |
-| Revenue Growth | +22.5% FY26; +34% YoY Q4 | DC&Comms +58.6% YoY (79% of mix); FQ1'27 guide $2.2–2.4B; >$3B/qtr target by end-FY27 |
-| Gross Margin | 40.2% non-GAAP (Q4) | vs LITE 50.4%; FQ1'27 guide 39.5–41.5%; >42% investor-day target |
-| FCF Yield | negative (~−1.6%) | FY26 FCF −$1.02B (OCF $79.5M − capex $1.1B); inventory $1.44B→$2.58B |
-| Forward P/E | ~44.6x | vs LITE ~50x; trailing P/E ~139x |
+| Market Cap | ~$53.2B | At ~$326 (2026-08-14); ~24% below $426.89 ATH (2026-06-02); +214% 52-wk |
+| EV/Revenue | ~7.8x | EV ~$64.4B (net debt ~$0.6B); FY26 rev $7.12B; FY27E ~$9.5–10B |
+| Revenue Growth | +22.5% YoY | DC&Comms +58.6% YoY (79% of mix); FQ1'27 guide $2.2–2.4B; >$3B/qtr target by end-FY27 |
+| Gross Margin | 37.5% | vs LITE 50.4%; FQ1'27 guide 39.5–41.5%; >42% investor-day target |
+| FCF Yield | -1.9% | FY26 FCF −$1.02B (OCF $79.5M − capex $1.1B); inventory $1.44B→$2.58B |
+| Forward P/E | ~28.8x | vs LITE ~50x; trailing P/E ~139x |
 | Net Debt / Leverage | ~$0.6B / 0.7x | Cash $2.59B, debt ~$3.22B; deleveraged from 2.0x (NVIDIA $2B + $513M FY26 repay) |
 | NVIDIA stake | $2B / ~4% | 7.79M common @ $256.80 (Mar 2026); non-convertible; multi-year purchase commitment |
 | Order book | FY27 "booked out" | Calendar-2028 POs in hand; take-or-pay LTAs to end of decade |
@@ -223,8 +226,12 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]; Gate 1 passes (InP/CP
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Optics layers already covered in archive; no new Coherent primary number
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: 1.7× fewer Spectrum-X switches is an optics unit headwind on multiplane scale-out
 
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — COHR Mispriced (thickest substance of three; ~23× 2027E); 6" InP + CPO CW Texas ramp (Dec-qtr rev claim); open gate = FCF conversion ($1.1B capex / $79.5M OCF / ~−$1.02B FCF)
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — AMS 850 nm packaging path vs COHR/LITE 1060 nm characterization latency on NPO/CPO <30 m; VI/InP seats from prior maps intact
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 6 metrics updated, 2 material. Largest Δ: Forward P/E ~44.6x→~28.8x. Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20260902-221219)]]
 ### 2026-08-16
 - Initial thesis created. Conviction: medium — vertically integrated #2 optics platform (InP→lasers→SiPh→module→OCS→transport) with booked FY27, NVIDIA $2B common-equity stake, 0.7× leverage, at ~44x fwd (discount to LITE ~50x). Held below high because the 6-inch cost lead has not converted to margin (40.2% GM vs LITE 50.4%), FY26 FCF is −$1.02B, and COHR remains the parametric-yield #2 that still buys EMLs from Lumentum — the bear (yield-quality gap + cash conversion + #2 anchor risk) is genuinely unresolved, not softballed.
 
@@ -239,3 +246,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]; Gate 1 passes (InP/CP
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Named on layers 7–9 / 11 (InP / engines / scale-across); CPO vs NPO is the wrong axis — no new COHR print — conviction unchanged (medium).
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Multiplane 1.7× fewer switches is an optics unit headwind even while CPO on scale-out remains a power argument — conviction unchanged (medium).
+
+### 2026-09-06
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — Mispriced / thickest substance; CPO CW laser Dec-qtr recognition claim; cash conversion is the open gate — no conviction/status change (draft/medium).
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: 1060 nm fiber/GR-468 schedule tax flagged vs AMS 850 nm packaging; no FCF/VI print — conviction unchanged (medium, draft).

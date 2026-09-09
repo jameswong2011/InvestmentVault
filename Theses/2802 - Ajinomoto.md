@@ -8,7 +8,7 @@ sector: ABF Substrates & Advanced Packaging Supply Chain
 ticker: 2802
 fmp_symbol: 2802.T
 source: https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2026_05_07_03E.pdf (Ajinomoto Consolidated Financial Results FY2025) + [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]] vault sector primer
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-05-16 → Addressed 2026-05-16
 > **Prompt:** *What is the projected share of the ABF business as a % of total revenues and EBIT by 2030 if the volume of advanced packaging doubles as finished product from 2026 baseline - using substrate-AREA × layer-count × yield-adjusted-throughput logic to estimate total ABF demand given doubling chip level deliveries.*
@@ -231,16 +231,16 @@ This directionally insulates Ajinomoto's ABF franchise from the 2030+ glass-subs
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~¥5.47T (~US$34B) | May 15, 2026; stock ¥5,269; ~957M shares outstanding |
-| EV/Revenue | ~3.2× consolidated | ¥5.04T MC + ~¥150B net debt against ¥1,584B FY2025 sales |
+| Market Cap | ~¥4.99T | May 15, 2026; stock ¥5,269; ~957M shares outstanding |
+| EV/Revenue | ~3.4x | ¥5.04T MC + ~¥150B net debt against ¥1,584B FY2025 sales |
 | Revenue Growth (FY2025) | +3% consolidated / +31% Electronic Materials | Electronic Materials segment is the growth engine; food + amino acid grew low single digits |
-| Gross Margin | ~38% consolidated | Electronic Materials segment >65% gross margin (implied from >50% operating margin); food + amino acid ~30-32% |
-| Operating Margin | ~10.9% consolidated / >50% Electronic Materials | Segment-level Electronic Materials margin is the structural driver |
+| Gross Margin | ~38% | Electronic Materials segment >65% gross margin (implied from >50% operating margin); food + amino acid ~30-32% |
+| Operating Margin | ~11.4% | Segment-level Electronic Materials margin is the structural driver |
 | Business Profit (FY2025) | ¥181.1B (+13% YoY) | Of which Electronic Materials ¥54.6B (+35% YoY) ≈ 30% of total |
 | FCF Yield | ~2.6% | Capex elevated 2024-2030 (Gunma + Kawasaki ¥25B + Gifu plant from 2028); FCF compressed during capex cycle |
-| Forward P/E | ~40× FY2026E | EPS guided ~¥140; stock ¥5,269 |
+| Forward P/E | ~36x | EPS guided ~¥140; stock ¥5,269 |
 | Forward EV/Adj. EBITDA | ~16-18× | Conglomerate multiple; Electronic Materials alone at standalone semi-materials multiples would imply 25-30× |
-| Dividend yield | ~0.8% | ¥80/share annual; payout ratio ~55-60% |
+| Dividend yield | ~0.9% | ¥80/share annual; payout ratio ~55-60% |
 | Net cash position | ~¥150B net debt | Modest leverage; ample capacity for ABF capex commitments |
 | Sell-side consensus 12M PT | ¥4,288-4,939 avg (Buy bias; 10 buys / 3 holds / 0 sells across 13 analysts) | Stock trades above most consensus PTs; Morningstar fair value ¥8,178 |
 | ABF segment standalone implied value (SOTP) | ¥1.5-2.5T at 25-30× run-rate EBIT | Consolidated MC ¥5.04T less ¥3-3.5T implied for food + amino + pharma at peer multiples = ¥1.5-2T residual for Electronic Materials franchise |
@@ -462,6 +462,10 @@ A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~3.2× consolidated→~3.4x. Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260902-215650)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260902-214044)]]
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Forward P/E ~40× FY2026E→~36x. Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260902-213416)]]
 ### 2026-05-16
 - Initial thesis created. Conviction: medium — ~95% ABF film monopoly inside ¥1.6T food + amino-acid conglomerate; Electronic Materials segment ¥101B sales (+31% YoY) / ¥55B OP (+35% YoY) / >50% segment margin / 30% of consolidated business profit despite <7% of revenue. AI substrate body-size growth (50×50mm → 120×180mm) + layer-count growth (8 → 16-20) + AI mix shift (40% → 70% → guided 75-85% by FY2030) compound ABF consumption per package on a steeper curve than substrate-vendor ASP step-up the market has already priced. Three credible competitive entrants (Hanwha E-ssential HBF 2026 launch, Sekisui SAP ~5% share, glass substrates at TSMC R&D) cap conviction at MEDIUM; rally to ¥5,269 (vs ~¥4,288-4,939 sell-side avg, Morningstar fair value ¥8,178) has absorbed easy SOTP arbitrage. Three-to-five year compounder bet on a tightening AI-substrate cycle, not a 12-month re-rate. Stock above most consensus price targets but Morningstar fair value implies ~55% upside; bull case ¥8,000-10,000 on AI substrate compounding through FY2028. Reminder to user: run `/graph last` to register new thesis in vault adjacency map.
 - Addressed user callouts: 4 [!question] callouts — FY2030 ABF share projection (composite 7.6× revenue multiplier → 32-36% of revenue / 73-76% of EBIT bull, 16-20% / 45-50% bear-bull; Bull Case → FY2030 extension); pre-ABF food peer multiple 20-25× P/E, SOTP attributes ~¥2.6T (~52% MC) to food+amino+healthcare and ~¥2.4T (~48% MC) to Electronic Materials at ~44× standalone OP multiple (Key Metrics → Valuation Decomposition); glass substrate physics — 5-vector advantage (CTE / TGV precision / loss tangent / Young's modulus / thermal conductivity) but glass-core+organic-build-up intermediate architecture preserves ABF demand through 2032+ (Industry Context → Glass substrate displacement physics); P/E-FCF reconciliation — 100-140bps spread driven by D&A lag + working capital release + cash-tax deferral + JV dividends, normalized FCF yield 4-5% near-term and 6-7% by FY2030 closer to reported FCF than P/E-implied 2.6% (Key Metrics → Valuation Decomposition). Conviction unchanged at MEDIUM — analyses validate existing structural framing; no new disconfirming evidence surfaced.

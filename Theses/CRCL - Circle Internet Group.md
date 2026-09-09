@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Blockchain & Stablecoins
 ticker: CRCL
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # Circle Internet Group (CRCL): The Regulated Dollar Protocol Mispriced as a Money Market Fund
@@ -260,8 +260,8 @@ Cross-border correspondent banking: 3-5 day settlement, $25-50 per retail transf
 
 | Metric | Value | Notes |
 |---|---|---|
-| **Stock Price** | ~$66.14 | April 14, 2026; IPO at $31 (June 5, 2025) |
-| **Market Cap** | ~$18B | |
+| **Stock Price** | ~$89.48 | April 14, 2026; IPO at $31 (June 5, 2025) |
+| **Market Cap** | ~$24B |  |
 | **EV/Revenue (FY25)** | ~7.8x | On $2.7B revenue |
 | **P/S (TTM)** | ~11.2x | vs peer average 10.3x |
 | **FY2025 Revenue** | $2.7B | +64% YoY |
@@ -369,6 +369,7 @@ Circle remains a leveraged bet on interest rates with a permanently value-destru
 - [[Agentic Internet]]: Macro framework: CRCL is the primary equity expression at layer-5 (programmable-money settlement) of the 8-layer stack; 99% USDC share of x402 settlement and Programmable Wallets as agent-wallet substrate position CRCL as the structural payments rail for agent-mediated commerce; macro estimates ~$70B agent-payment TAM at 5% e-commerce capture by 2030, reinforces CRCL Insight #3 (x402 bypasses Coinbase distribution at 50-60% higher gross margin)
 - [[Sectors/Blockchain & Stablecoins]]: Sector Note with stablecoin competitive landscape
 - [[Research/2026-06-09 - NET - Cloudflare 2026 Investor Day - deep-dive]]: Cross-reference (x402 / agentic-payment rails): Cloudflare co-founded the x402 Foundation with Coinbase & Stripe and serves 2B HTTP 402 responses/day at the network edge; validates the agentic-payment-rail adoption underpinning USDC's 99% x402 settlement share (Insight #3)
+- [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
 
 ## Log
 
@@ -409,3 +410,7 @@ Circle remains a leveraged bet on interest rates with a permanently value-destru
 
 ### 2026-08-27
 - Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium).
+
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 2 material. Largest Δ: **Stock Price** ~$66.14→~$89.48. Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20260902-220315)]]
+- [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]: Settlement-finality / value-date vs system-business-day gap is payment-rail temporal-buffer context for tokenised settlement debates — not a USDC demand print; no triggers — conviction unchanged (medium).

@@ -247,7 +247,8 @@ Per [[Research/2026-06-05 - AI Silicon Shortage - N3 and Memory Constraint - dee
 - [[Research/2026-08-18 - TSM NVDA AVGO - TSPA TSMC 75pct US Revenue - news]]: H1 US-HQ 75.64%; Arizona H1 profit; HQ ≠ wafer share
 - [[Research/2026-08-19 - TSM AVGO - TSPA Taiwan AI Five Tigers - news]]: system-platform foundry; industrial-density moat; bottleneck off CoWoS
 - [[Research/2026-08-20 - TSM - TSPA US vs Taiwan Tech Podcasts - news]]: B2B Trust Economy vs Narrative Economy; no wafer print
-
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Wafer + advanced packaging short into 2027
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: N12 logic base die into SKH HBM4
 ## Log
 ### 2026-04-22
 - Initial sector note created via subsector split from [[_Archive/Sectors/Semiconductors]] — pending prompt-fill of sector analysis sections.
@@ -299,3 +300,7 @@ Per [[Research/2026-06-05 - AI Silicon Shortage - N3 and Memory Constraint - dee
 ### 2026-08-21
 - [[Research/2026-08-18 - TSM NVDA AVGO - TSPA TSMC 75pct US Revenue - news]]: Arizona recast as customer-pull; 75.64% is the commercial centre-of-gravity, not a factory map.
 - [[Research/2026-08-19 - TSM AVGO - TSPA Taiwan AI Five Tigers - news]]: Five Tigers = design+logic+OSAT+ABF+rack; competitive unit chip→package→rack→AI factory.
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Leading-edge wafer + advanced packaging still short into 2027 on shipment clock — no conviction/status change.
+- [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: TSMC N12 as SKH HBM4 logic base die — annuity colour only — no conviction/status change.

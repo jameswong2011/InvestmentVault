@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: NET
 source: Multi-source synthesis (Claude, ChatGPT, Gemini Canvas, Grok, web research)
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
 > **Prompt:** *What is the latest view on NET's competitive position against Netskope, PANW and ZScaler in SASE. How far behind is their DLP and CASB solution. To what extent does this prevent meaningful share gains in this area and how hard is it to catch up. What is Cloudflare's pricing discount vs. incumbents. Does being behind on product make NET a mid-market vendor targetting price sensitive customers only. If so, what is their market share trajectory cap relative to total SASE market growth, from this estimate their maximum revenue potential in SASE.*
@@ -372,8 +372,15 @@ Q2/Q3 2026 update (dated evidence, per the § 3 hierarchy). Headcount was **4,70
 - [[Research/2026-08-16 - Macro PJM - SemiAnalysis 12B Modeling Mistake - deep-dive]]: second-order: a market that over-pays existing plants and locks 11–15y contracts does not accelerate interconnection for edge/compute campuses in PJM
 - [[Research/2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive]]: 40T tokens/day + $100M/MW auction is volume-positive and re-centralization-leaning for incremental MW; OQ on edge-GPU stranding stays open
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]] — published essay (Website pipeline, not a Research note). Carries primary-sourced material not yet held in any Research note: Q2 2026 call detail (>50% non-human traffic, DBNR 120%, opex-line split with G&A at 11%, headcount 4,700), the Jul-Aug agent-payments ship record (Monetization Gateway, Wallets, cloudflare.pay), Cloudflare OS open-sourcing (Aug 5), the x402 lifetime settlement figure, the Aug 7-14 incident cluster, the Sept 15 mixed-use crawler mechanism, and Aug Form 4 activity. **These primary sources warrant their own Research notes via `/ingest` — this essay is the current provenance of record until they exist**
+- [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Sep 15 AI crawler defaults block training/agents — Content Independence Day; retention/control lever
+
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260902-215412)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260902-214915)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260902-213835)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260902-213128)]]
 ### 2026-04-15 (cross-thesis sync)
 - PANW thesis created: Prisma SASE competes directly with Cloudflare One; "CISO career insurance" dynamic is a headwind for NET enterprise SASE. DLP/CASB/SD-WAN gaps 2-3 years from closing — conviction unchanged.
 
@@ -455,3 +462,7 @@ Q2/Q3 2026 update (dated evidence, per the § 3 hierarchy). Headcount was **4,70
 ### 2026-08-28
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]]: Q2 print + Jul-Aug record synced — DBNR 120% (+6pts) retires the NGR half of the falsifier, G&A rose 10%→11% against a 3-5% target, x402 lifetime settlement ~$41.2M sizes Act IV's pool, Sept 15 crawler default and the Aug 7-14 13-incident cluster added as Risks #10/#11 — conviction unchanged (medium): retention leg strengthened, Act IV timing leg weakened, they offset.
 - Gap re-flagged: NET still has NO `## Conviction Triggers` section, so no registered trigger could be tested this run (the NGR/Act IV/outage thresholds live only in the stress test and Mental Models prose). Resolve via `/deepen NET "Conviction Triggers"`.
+
+### 2026-09-04
+- [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Cloudflare Content Independence Day — Sep 15 defaults block AI training crawlers/agents unless opted in; strengthens content-control / monetisation lever beside bot fight — conviction unchanged (medium).
+

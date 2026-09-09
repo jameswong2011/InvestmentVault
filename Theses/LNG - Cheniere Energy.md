@@ -7,7 +7,7 @@ conviction: medium
 sector: LNG & Natural Gas Infrastructure
 ticker: LNG
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # LNG — Cheniere Energy
@@ -141,8 +141,8 @@ Asian demand provides the structural growth driver. Japan and South Korea (combi
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$272 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
-| Market Cap | ~$57B | ~210M diluted shares |
+| Stock Price | ~$294 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
+| Market Cap | ~$62B | ~210M diluted shares |
 | Enterprise Value | ~$83B | Including ~$26.5B debt |
 | Trailing EV/EBITDA | 10.0x | In line with 5-year avg ~9.8x |
 | FY2025 Revenue | $19.6B | +26% YoY |
@@ -229,6 +229,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$272→~$294. Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20260902-220132)]]
 ### 2026-04-15 (Major restructure)
 - Template rewrite: Consolidated all LLM sources. Added Business Model (SPA mechanics, IPM, growth pipeline), Industry Context (10 competitors, value chain, insurance mechanism), 5 non-consensus insights, 8 outstanding questions.
 - Data update: 53+ mtpa capacity, FY2025 $20B rev / $6.94B EBITDA / Q4 EPS $10.68 beat, stock ~$284 (+45% YTD). Ras Laffan: North restart ~1 month, South late summer, Trains 4/6 gas turbines 2-4yr lead. JKM pulled back to high-$17s. Venture Global won Repsol arbitration — conviction unchanged at high.

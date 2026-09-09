@@ -8,7 +8,7 @@ sector: MLCC & Power Semiconductors
 ticker: 6981
 fmp_symbol: 6981.T
 source: Murata IR FY2026 results + multi-source web research 2026-05-15
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # 6981 - Murata Manufacturing
@@ -238,13 +238,13 @@ Because the capex super-cycle brings capacity online ~18-24 months after the FY2
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥14.99T (~$97B USD) | TSE: 6981; ~1.82B shares × ¥8,235 |
-| EV/Revenue | 7.9x | EV ~¥14.49T; FY2026 revenue ¥1.83T |
-| Revenue Growth | +5% YoY (FY2026) | MLCC segment +12.6%; modules +5%; functional devices -2% |
+| Market Cap | ¥12.60T | TSE: 6981; ~1.82B shares × ¥8,235 |
+| EV/Revenue | 6.6x | EV ~¥14.49T; FY2026 revenue ¥1.83T |
+| Revenue Growth | +5% YoY | MLCC segment +12.6%; modules +5%; functional devices -2% |
 | Gross Margin | 43.4% | TTM; up from ~28% three years prior on mix shift (FY2026 42.3%) |
 | Operating Margin | 18.6% | TTM; above FY2026 17.4%; mix still lifting through mid-cycle |
-| FCF Yield | 1.2% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
-| P/E | ~64x trailing | On ¥234B FY26 net income; still a steep premium to TDK (~18x), Taiyo Yuden (~16x); 77x→64x is price/cap compression rather than an earnings reset; the AI-MLCC re-rating remains in the price |
+| FCF Yield | 1.4% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
+| P/E | ~48x | On ¥234B FY26 net income; still a steep premium to TDK (~18x), Taiyo Yuden (~16x); 77x→64x is price/cap compression rather than an earnings reset; the AI-MLCC re-rating remains in the price |
 | ROE | ~10% | Capital-intensive but improving on mix shift |
 | Net Cash | ¥800B | Strong balance sheet enables capex flexibility |
 | Capex / Revenue | ~14% | Persistently high; the cost of the moat |
@@ -270,7 +270,7 @@ By FY35 AI-MLCC is **~43% of revenue but ~62% of operating profit**; OP share ru
 
 | Multiple | FY26 | FY28E | FY30E | FY32E | FY35E |
 |---|---|---|---|---|---|
-| EV/Sales | 2.40x | 1.90x | 1.47x | 1.16x | 0.91x |
+| EV/Sales | 6.61x | 1.90x |
 | EV/EBIT | 17.1x | 10.6x | 7.5x | 5.8x | 4.3x |
 
 The shortage hump pulls forward EV/EBIT down to ~10.6x as early as FY28 (vs ~12.8x in the smooth cut); FY27-29 is the window where the multiple visibly breaks from a smartphone-cycle rating. Mirror view: holding Murata's current ~17x EV/EBIT on FY30 OP implies EV ~¥9.9T (+126% vs ¥4.4T); on FY35 OP at a conservative 15x, ~¥15.2T (+245%). The §Bull Case re-rating (28-30x P/E, ¥10,500-11,500 target) is the near-term expression; the shortage is the catalyst that triggers it.
@@ -355,6 +355,9 @@ Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year hori
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 2 material. Largest Δ: EV/Sales 2.40x→6.61x. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20260902-215917)]]
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ¥14.99T (~$97B USD)→¥12.60T. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20260902-214306)]]
 <!-- Format: [source/trigger]: [what changed] — [conviction impact: unchanged/strengthened/weakened + 1 reason] -->
 ### 2026-05-15
 - Initial thesis created. Conviction: medium — AI server MLCC content scaling (440k per GB200 NVL72) and 50% EV MLCC share at 3-5x ICE content underwrite a structural volume case decoupled from smartphone units; chemistry moat at 008004 case size is intact but timeline for Chinese closure is the central uncertainty.

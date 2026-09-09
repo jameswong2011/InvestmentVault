@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: BESI
 fmp_symbol: BESI.AS
 source: Vault research synthesis + web search (TrendForce, Investing.com, Simply Wall St, Reuters, 36Kr, EE Times, BESI IR)
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # BESI — BE Semiconductor Industries
@@ -129,14 +129,14 @@ Reuters reported in March 2026 that BESI is fielding takeover interest from Lam 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€18.49B (~$21.4B) | ~29% below €328.4 52-wk high |
-| Share Price | ~€233.50 | 2026-08-15; 52-wk €105.40–€328.40 |
+| Market Cap | ~€15.12B | ~29% below €328.4 52-wk high |
+| Share Price | ~€190.90 | 2026-08-15; 52-wk €105.40–€328.40 |
 | FY2025 Revenue | €591.3M | Down 2.7% YoY — printed trough; 2026E consensus +67.8% |
 | FY2025 Orders | €685M | +16.8% YoY — inflection signal |
 | Q4 2025 Orders | €250.4M | +105.4% YoY — hybrid bonding driven |
 | Q1 2026 Guidance | €175–191M rev | +5–15% QoQ; GM 63–65% |
 | FY2025 Gross Margin | 63.3% | |
-| Trailing P/E | ~89.1x | |
+| Trailing P/E | ~72.9x |  |
 | Forward P/E (2026E) | ~53.2x | Based on ~€4.39 consensus EPS |
 | Price/Sales (ttm) | ~25.2x | |
 | D2W Market Share | ~67% | Dominant position |
@@ -170,7 +170,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 
 ## Bear Case
 
-- **Bear-pillar #1 partially actualized (2026-05-11): JEDEC has already relaxed HBM4 to 900µm** ([[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]). Mass hybrid bonding adoption is delayed to HBM5+ 24-Hi (2029-2030), pushing BESI's HBM-driven revenue inflection out ~2 years vs prior expectations. Stock is exposed to 40x+ 2027E P/E re-rating risk if BESI cannot bridge the 2026-2028 gap with logic-line (TSMC SoIC-X, 2nm logic) + CPO/photonics revenue; if guidance for FY2026 fails to reflect logic-side substitution, multiple compression is the base case
+- **Bear-pillar #1 partially actualized (2026-05-11): JEDEC has already relaxed HBM4 to 900µm**
+- **Hot Chips 2026 IA de-spec liquidation signal (2026-09-06):** Irrational Analysis liquidated its entire BESI position on customer HBM de-spec (12-Hi → 8-Hi / 4-Hi), arguing **8-Hi does not need hybrid bonding** and therefore "HB-for-HBM is fucked" [1×: IA]. Confirms the timing bear already in pillar #1 and [[Research/2026-09-03 - 000660 - Hybrid Bonding Roadmap Examined - news]] (2026 HB volume logic-weighted; HBM4 cubes stay microbumps). Does **not** liquidate the logic / CPO / SoIC installed-base half of Insight #1; does force any HBM-as-near-term growth narrative to wait on shipment-mix confirmation. Per [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]. Flag only — no conviction/status change. ([[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]). Mass hybrid bonding adoption is delayed to HBM5+ 24-Hi (2029-2030), pushing BESI's HBM-driven revenue inflection out ~2 years vs prior expectations. Stock is exposed to 40x+ 2027E P/E re-rating risk if BESI cannot bridge the 2026-2028 gap with logic-line (TSMC SoIC-X, 2nm logic) + CPO/photonics revenue; if guidance for FY2026 fails to reflect logic-side substitution, multiple compression is the base case
 - Competitors gain traction: ASMPT LITHOBOLT qualifies at a major memory customer, SUSS XBC300 Gen2 wins business, Samsung Semes closes the internal quality gap
 - Extreme valuation (127x trailing P/E) leaves zero margin for timing disappointments: any guidance miss triggers severe multiple compression
 - AI capex cycle decelerates, reducing urgency for HBM capacity expansion and advanced packaging equipment orders
@@ -254,8 +255,14 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 - [[Research/2026-08-18 - NVDA TSM BESI 000660 - BEP Qualcomm HBC 133TBs - news]]: packaging tax migrates to DRAM-to-logic hybrid bonding / SoIC / Foveros; Besi–EVG–SUSS plausible, not confirmed
 - [[Research/2026-08-18 - SNDK MRVL SPCX AMAT - PhotonCap Portfolio Q Review - synthesis]]: optical-interposer bonding seat kept; basis weaker once POET is gone
 
+
+- [[Research/2026-09-03 - 000660 - Hybrid Bonding Roadmap Examined - news]]: 2026 HB volume is logic (SoIC/Foveros Direct); HBM4 cubes stay microbumps; Kinex dual-use/HBM4 line bookings are not shipping cubes hybrid-bonded
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — author liquidated entire BESI on HBM de-spec (8-Hi needs no HB); HB-for-HBM timing bear; logic/CPO/SoIC installed-base half of Insight #1 not deleted — shipment-mix confirmation still required
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Trailing P/E ~89.1x→~72.9x. Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20260902-215855)]]
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€18.49B (~$21.4B)→~€15.12B. Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20260902-214254)]]
 ### 2026-04-19 (TSM stress test sync)
 - [[Research/2026-04-19 - TSM - Stress Test]]: TSM Kaohsiung/Chunan CoWoS under invasion/destruction scenario = 100% loss of BESI's TSMC advanced-packaging equipment pipeline (HBM4 hybrid bonding + SoIC lines). Partial offset via Arizona/Japan/Germany rebuild demand but 5-7yr EUV replication lag and ASML 60-unit/yr global output constraint cap near-term substitution — indirect Taiwan exposure materially higher than sector consensus; conviction unchanged.
 
@@ -342,3 +349,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 
 ### 2026-08-27
 - Cross-thesis signal via [[Research/2026-08-27 - MU 000660 - Hot Chips 2026 Tuning into Memory Vibes - deep-dive]] + [[Research/2026-08-24 - 000660 MU SNDK - Hot Chips Day 1 Precious Memories - deep-dive]]: hybrid bonding remains the terminal packaging path that erases MR-MUF chemistry (and is implied by zHBM / thermal-mitigation); no Kinex 16-Hi qual print — conviction unchanged (medium).
+
+### 2026-09-03
+- [[Research/2026-09-03 - 000660 - Hybrid Bonding Roadmap Examined - news]]: 2026 HB volume is logic-weighted; HBM4 cubes stay microbumps; Kinex dual-use bookings are not shipping cubes hybrid-bonded.
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA liquidated BESI on de-spec→no-HB-for-HBM; confirms timing bear (pillar #1 / Sep3 roadmap) without killing logic/CPO half — conviction unchanged (medium).

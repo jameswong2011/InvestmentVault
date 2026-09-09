@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: 036930
 fmp_symbol: 036930.KQ
 source: Jusung Engineering Q1 2026 earnings; ALG product launch announcement May-18-2026 (Korea Times, The Elec, Businesskorea); cross-referenced against [[Sectors/Semiconductor Capital Equipment]] and Korean tech market context (KOSPI +75% YTD, KOSDAQ retail bubble dynamics)
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # 036930 - Jusung Engineering
@@ -125,14 +125,14 @@ Jusung competes in the deposition sub-segment of semiconductor capital equipment
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~8.8T KRW (~$8.0B) | At ~243K KRW × 45.69M shares. Was ~3.22T KRW (~$2.4B) at April 2026 (~70K KRW) — +245% in 6 weeks. |
-| EV/Revenue | ~22x trailing (FY25 310.6B); ~24x forward (FY26 sell-side 450B) | Industry semicap median ~5-7x; ASMI ~10.5x; KLAC ~12x — Jusung at 2-4× peer median |
+| Market Cap | ~KRW 7.9T | At ~243K KRW × 45.69M shares. Was ~3.22T KRW (~$2.4B) at April 2026 (~70K KRW) — +245% in 6 weeks. |
+| EV/Revenue | ~25.3x | Industry semicap median ~5-7x; ASMI ~10.5x; KLAC ~12x — Jusung at 2-4× peer median |
 | Forward P/E | ~110-130x FY26E (on sell-side 121B OP × ~75% NI ratio = ~90B NI) | Sector median 30-45x; -2-3σ above |
-| Trailing P/E | ~241x | Per ad-hoc-news / getdir; 7× industry 34x average |
-| Revenue Growth | Q1 2026 -54.6% YoY; FY26 guide +27% requires H2 hockey-stick | Q1 was 54.9B vs Q1 2025 121.0B; remaining 9 months need ~395B KRW = 2.4× Q1 run rate |
-| Operating margin | Q1 2026 -12.7% (operating loss); FY26 guide ~27% requires H2 ramp + ALG contribution | FY24 ~30%+ at cycle peak; FY25 ~10%; Q1 2026 negative |
-| Gross Margin | ~54% (industry typical for Korean semicap; not disclosed at segment level) | Likely expands as ALG mix grows |
-| FCF Yield | Negative trailing on Q1 burn; FY26 dependent on H2 ramp | Net cash position with current ratio 4.73 |
+| Trailing P/E | ~1238x | Per ad-hoc-news / getdir; 7× industry 34x average |
+| Revenue Growth | -24.1% YoY | Q1 was 54.9B vs Q1 2025 121.0B; remaining 9 months need ~395B KRW = 2.4× Q1 run rate |
+| Operating margin | -6.6% | FY24 ~30%+ at cycle peak; FY25 ~10%; Q1 2026 negative |
+| Gross Margin | ~53% | Likely expands as ALG mix grows |
+| FCF Yield | -0% | Net cash position with current ratio 4.73 |
 | Net cash | Positive (current ratio 4.73, D/E 0.08) | Conservative balance sheet protects against speculative volatility |
 | Dividend | 287 KRW annual (yield 0.12% at 243K) | Near-immaterial at current price; was 1% at 70K April price |
 | Analyst PT (stale) | 43,833 KRW average (high 60K / low 38K) | 6 analysts Strong Buy; PTs ~6-8 weeks stale (pre-rally) — disconnect is data quality not directional signal |
@@ -276,6 +276,8 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 <!-- Auto-managed by /archive-callouts. Do NOT hand-edit. -->
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 7 metrics updated, 4 material. Largest Δ: FCF Yield Negative trailing on Q1 burn; FY26 dependent on H2 ramp→-0%. Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20260902-220146)]]
 ### 2026-06-07
 - Initial thesis created. Conviction: low — ALG technology + Hwang-SK Hynix relationship are real but valuation already prices 2030 bull-case scenario before HVM validation; P/E 241x trailing, P/B 14.1x, Q1 2026 -54.6% revenue with operating loss, sell-side PT avg 43,833 KRW (-82% vs current 243K KRW) reflects pre-rally staleness rather than directional bearish call; KOSDAQ retail bubble dynamics compound the position risk.
 

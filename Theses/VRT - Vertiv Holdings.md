@@ -7,7 +7,7 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VRT
 source: https://investors.vertiv.com/news/news-details/2025/Vertiv-Reports-Strong-Third-Quarter-Results-including-Organic-Orders-60-Diluted-EPS-122-Adjusted-EPS-63-Raises-2025-Guidance/default.aspx
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # VRT — Vertiv Holdings
@@ -116,14 +116,14 @@ Vertiv sells capital goods that sit between the utility grid and the data center
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$122.5B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
+| Market Cap | ~$98.5B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
 | Stock Performance | +336% TTM, +59.7% YTD | Down 17% from ATH of $312.46 (Apr 14, 2026) |
 | EV/Revenue (2026E) | ~8.7x | On $13.5B midpoint 2026 guide |
 | P/E (2026E) | ~43x | On $6.02 midpoint adj EPS guide |
 | Revenue Growth (2026 guide) | 27-29% organic | Total ~22-24% (FX drag); 2025 was ~19% |
-| Gross Margin | ~36% | Stable; liquid cooling mix-accretive |
+| Gross Margin | ~38% | Stable; liquid cooling mix-accretive |
 | Operating Margin (2026 guide) | 22.0-23.0% | Up from ~20% in 2025, ~17% in 2024 |
-| FCF Yield | ~1.9% | ~$2.1B FCF on $117.6B cap; working capital drag from backlog |
+| FCF Yield | ~3.0% | ~$2.1B FCF on $117.6B cap; working capital drag from backlog |
 | Backlog | $15.0B | +109% YoY; book-to-bill ~2.9x Q4 |
 | Organic Order Growth (Q4 2025) | +252% YoY | Largest single quarter in company history |
 | Adjusted EPS (2026 guide) | $5.97-$6.07 | +42-45% YoY |
@@ -213,6 +213,8 @@ AI capex peaks 2H 2026 as hyperscaler ROI concerns surface (training returns dim
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~$122.5B→~$98.5B. Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20260902-221027)]]
 ### 2026-04-21
 - Initial thesis created. Conviction: medium — strong AI infra structural position priced against near-cycle-peak sentiment; non-consensus angle is moat quality (physics + standards authorship) vs. consensus capacity framing.
 - Status change: status draft → active — promoted to active portfolio consideration. Thesis snapshot skipped per draft→active exception; sector snapshot: [[_Archive/Snapshots/Semiconductors (pre-status 2026-04-21-125747)]].

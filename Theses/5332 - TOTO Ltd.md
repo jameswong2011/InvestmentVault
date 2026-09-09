@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: TOTO
 fmp_symbol: 5332.T
 source: TOTO Ltd. FY3/2025 Integrated Report + IR briefings (https://jp.toto.com/en/ir/); Nikkei Asia coverage on Ceramics segment; Trendforce ESC supplier coverage 2024–2025
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 ## Summary
@@ -101,13 +101,13 @@ Structural forces reshaping the industry:
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥1.33T (~$7.0B) | At ¥6,820 spot, 160 JPY/USD |
-| EV/Revenue | ~1.5x | Trailing FY3/2025 revenue ¥740B; modest net cash |
-| Revenue Growth | +1.8% YoY (FY25) | Group; Ceramics segment +18% YoY |
-| Gross Margin | ~36% group; ~70% Ceramics | Ceramics carries the group |
+| Market Cap | ¥0.97T | At ¥6,820 spot, 160 JPY/USD |
+| EV/Revenue | ~1.2x | Trailing FY3/2025 revenue ¥740B; modest net cash |
+| Revenue Growth | +1.8% YoY | Group; Ceramics segment +18% YoY |
+| Gross Margin | ~36% | Ceramics carries the group |
 | FCF Yield | ~0.0% | After ¥30B+ annual capex bias to Ceramics expansion |
 | P/E (trailing) | 26.4 | Sector mean ~17.8: implies re-rating begun but incomplete |
-| Dividend Yield | ~1.4% | ¥120/share annual (corrected 2026-07-10 from ¥110); stable payer |
+| Dividend Yield | ~1.9% | ¥120/share annual (corrected 2026-07-10 from ¥110); stable payer |
 | Net Debt / Equity | 0.13 | Underlevered relative to industrial-products peers |
 | Ceramics Segment OP | ¥28.9B (FY25) | ~55% of group OP |
 | Ceramics Segment OP Margin | ~43% | Vs ~3% group ex-Ceramics |
@@ -207,6 +207,8 @@ This is the genuine downside rather than a polite "what if growth slows". The be
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Market Cap ¥1.33T (~$7.0B)→¥0.97T. Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20260902-220209)]]
 ### 2026-05-24
 - Initial thesis created. Conviction: medium — Ceramics segment (~55% of OP) structurally compounds on 3D NAND layer ramp and AlN node transition, but Shinko/in-housing risks and PE 26.4 (vs sector 17.8, RSI 70.7) cap initial conviction. Sector classified as Semiconductor Capital Equipment with cross-link to ABF Substrates for chiplet-fixture optionality.
 

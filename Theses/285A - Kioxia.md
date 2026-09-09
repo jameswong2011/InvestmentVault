@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: 285A.T
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # Kioxia Holdings (285A.T) — The Inventor's Edge in a Structurally Tight NAND Market
@@ -116,15 +116,18 @@ Meaningful relief from new greenfield capacity arrives no earlier than 2028. The
 
 Kioxia occupies a unique competitive niche as the only major NAND supplier that: (1) has no HBM/DRAM business competing for management attention and capex; (2) operates through a cost-sharing JV that halves capital intensity; (3) is willing to sell bare die to hyperscalers rather than insisting on finished SSD products; and (4) has the deepest 3D NAND process heritage in the industry. The primary competitive risk is not from peers (Samsung/Micron are focused on HBM) but from YMTC, which could disrupt commodity NAND pricing if its Phase III ramp succeeds, though export controls constrain its technology roadmap.
 
+- **Chey Asahi "one option" colour (Sep 2026):** Semi Doped — joint production with Kioxia remains optionality language; overseas (Japan) plant decision could come this year; continuous with Japan JV feasibility, not a closed stake or wafer-start ([[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]).
+
+
 ## Key Metrics
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ¥53,740 | Up ~2,371% from Dec 2024 IPO at ¥1,455 |
-| Market Cap | ¥29.41T (~$185B) | As of April 10, 2026 |
-| Trailing P/E | ~21x | Reflects LBO-era earnings base |
+| Stock Price | ¥51,000 | Up ~2,371% from Dec 2024 IPO at ¥1,455 |
+| Market Cap | ¥27.91T | As of April 10, 2026 |
+| Trailing P/E | ~20x | Reflects LBO-era earnings base |
 | Forward P/E | ~6–7x | Massive earnings inflection expected |
-| FY2025 Revenue (guided) | ¥2,337.6B (actual) | +28–33% YoY |
+| FY2025 Revenue (guided) | ¥1706.5B | +28–33% YoY |
 | Q3 FY2025 OP Margin | 26.6% | Non-GAAP; record quarter |
 | NAND Market Share | ~14% | 3rd globally |
 | JV Capacity Share | ~30% | Combined with SanDisk via Flash Ventures |
@@ -193,6 +196,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - **Management & Culture [MC-6]/[G-10] adversary (2026-08-20):** Weak-fit claim must beat the entropy / new-venture-destruction base rate; dated artifacts (TSR-only PSU, residual Bain directors, 15k functional org, competitor 14% vote-cap) do not yet show the fighting mechanism: defer to the base rate until Bain seats and HBF org/comp are redesigned.
 
 ## Related Research
+
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
 - [[Research/2026-08-28 - 000660 SNDK 285A NVDA - Memory 68pct Capex NVIDIA 15pct Server Hike - news]]
 
 - [[Research/2026-08-28 - SNDK 285A - HBF Capacity Tier Not HBM Replacement Hot Chips - news]]
@@ -224,6 +229,21 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - [[Research/2026-08-27 - 000660 SNDK 285A - Micron 22B Prepay Memory Crunch 2028 - news]]: MU CEO tightness through 2028 vs Yole 2027 inflection
 - [[Research/2026-08-27 - 000660 SNDK 285A - Memory 68pct Cloud Capex 2027 - news]]: NAND co-equal in 68% CSP-capex share; +27% server DRAM+HBM bits in 2027
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: NAND-tier CXL adjacency via MX1; no Kioxia-specific handle
+- [[Research/2026-08-30 - 000660 - CEO Shortage Through 2030 More US Solidigm Kioxia - news]]: SK Hynix largest Kioxia shareholder post-Toshiba August sales; Kwak no decision on stake — overhang upgraded, not a sale
+- [[Research/2026-08-30 - 000660 SNDK - 64GB DDR5 Kit 1118 AI Datacenters Eat Supply - news]]: NAND forecast +55-60% Q1 on eSSD; HBM wafer diversion is the 285A setup (no conflicting HBM sprint)
+- [[Research/2026-08-30 - 285A SNDK - 31B Japan NAND Kitakami Fab3 FY2029 - news]]: Kitakami Fab3 FY2029 + Y5T envelope + Y243B METI converts third-fab-under-evaluation into dated 2028-29 bit-add
+
+- [[Research/2026-09-02 - 000660 285A - SK Hynix Japan Memory JV Feasibility - news]]: SK Hynix Japan memory JV feasibility study only (Chey power/water); no fab/partner/bits; Kioxia stake open
+- [[Research/2026-09-01 - 000660 SNDK 285A - Semi Doped Daily Update September 1 - news]]: Same $31B JV — gov support + schedule/equipment undecided; not booked bit-add
+
+- [[Research/2026-09-05 - 000660 SNDK 285A - TrendForce Enterprise SSD Revenue Doubles 37B 2Q26 - news]]: Kioxia eSSD $4.64B (>2× QoQ) on 218L after NA cloud qualify + server-brand share — CSP/enterprise mix colour
+
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped — Chey Asahi "one option" joint production with Kioxia + overseas plant decision could come this year; Phison 2027 shortage colour; ~$31B Kioxia–SanDisk combo timeline unresolved
+
+- [[Research/2026-09-07 - SNDK 285A 000660 - YMTC Parent STAR IPO Inquiry 4.9B - news]]: YMTC ~14% NAND bits still ahead of Kioxia; CCSH ~$4.9B STAR IPO + >300L roadmap — 2027–28 PO/capex pressure colour
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — HBF long-context multi-turn KV niche restated; hard to size — shared SNDK/Kioxia HBF option color
+- [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: KB Securities — Samsung/SKH finished memory inventory <10 days; HBM4 ~3× wafer vs DDR; 2027 bit gap >10pp
+- [[Research/2026-09-08 - 285A SNDK - Apple NAND LTA Kioxia 3-5yr No Cap - news]]: Apple→Kioxia NAND LTA 3–5yr no price cap (unconfirmed); allocation-over-ASP; foldable iPhone supply colour
 
 ## Log
 ### 2026-04-16 (NAND sector research sync)
@@ -310,3 +330,35 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 
 ### 2026-08-29
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: MX1 CXL near-memory is NAND-tier adjacency (same as SNDK), not a Kioxia HBF/HBM handle — conviction unchanged (medium).
+
+### 2026-08-30
+- [[Research/2026-08-30 - 000660 - CEO Shortage Through 2030 More US Solidigm Kioxia - news]]: SK Hynix largest Kioxia shareholder post-Toshiba August sales; Kwak no decision on stake — overhang question upgraded, not a sale/re-merger — no 285A triggers — conviction unchanged (medium).
+- [[Research/2026-08-30 - 000660 SNDK - 64GB DDR5 Kit 1118 AI Datacenters Eat Supply - news]]: NAND forecast +55-60% Q1 on eSSD; HBM wafer diversion is the 285A setup (no conflicting HBM sprint) — not BiCS10/LC9 — conviction unchanged (medium).
+- [[Research/2026-08-30 - 285A SNDK - 31B Japan NAND Kitakami Fab3 FY2029 - news]]: Kitakami Fab3 FY2029 + ¥5T envelope + ¥243B METI converts third-fab-under-evaluation into dated 2028-29 bit-add — Q#1 cycle-end live, Insight #3 subsidy moat supported — conviction unchanged (medium).
+
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Trailing P/E ~21x→~20x. Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20260902-215527)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20260902-215009)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20260902-213933)]]
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FY2025 Revenue (guided) ¥2,337.6B (actual)→¥1706.5B. Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20260902-213245)]]
+- [[Research/2026-09-02 - 000660 285A - SK Hynix Japan Memory JV Feasibility - news]]: Bloomberg Japan JV feasibility does not fire stake sale/merger or NAND co-develop print; SK overhang question open, not answered — conviction unchanged (medium).
+
+### 2026-09-04
+- [[Research/2026-09-01 - 000660 SNDK 285A - Semi Doped Daily Update September 1 - news]]: Same $31B JV headline as SNDK — gov-support contingency + site prep only blocks treating as booked Kitakami-class bit-add — conviction unchanged (medium).
+
+### 2026-09-05
+- [[Research/2026-09-05 - 000660 SNDK 285A - TrendForce Enterprise SSD Revenue Doubles 37B 2Q26 - news]]: Kioxia eSSD $4.64B (>2× QoQ) on 218L after leading NA cloud qualification + higher server-brand procurement — supports BiCS/enterprise mix; no 285A triggers — conviction unchanged (medium).
+
+### 2026-09-06
+- [[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]: Semi Doped — Chey Asahi "one option" + overseas-plant-this-year language keeps Japan JV optionality open without closed stake/wafer print; Phison 2027 shortage = messaging — conviction unchanged (medium).
+
+### 2026-09-07
+- [[Research/2026-09-07 - SNDK 285A 000660 - YMTC Parent STAR IPO Inquiry 4.9B - news]]: TechTimes — YMTC still #3 bits (~14%) ahead of Kioxia / #5 revenue; parent STAR ~$4.9B + >300L roadmap is 2027–28 funding pressure — no 285A triggers — conviction unchanged (medium).
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: HBF niche restated, unsized — optionality color only — conviction unchanged (medium).
+- [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: <10-day memory inventories + NAND tier drain with HBM4 squeeze — supports allocation/pricing power into 2027 — conviction unchanged (medium).
+- [[Research/2026-09-08 - 285A SNDK - Apple NAND LTA Kioxia 3-5yr No Cap - news]]: Apple NAND LTA 3–5yr no price cap most-likely Kioxia (unconfirmed; no IR) — multiyear allocation over ASP; foldable supply colour — conviction unchanged (medium).
+
+### 2026-09-09
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% DRAM + Big-3 <90% — China conventional-memory share/pricing intensity colour via Flash Ventures sleeve; not HBM contest — conviction unchanged

@@ -469,6 +469,9 @@ Photonic chips test fundamentally differently from electrical ICs: each device r
 
 **Cross-cycle valuation context.** The 2000 telecom bubble peaked at JDSU $153B + Nortel $398B = ~$550B optical equipment-and-component sector cap. The 2026 AI photonics sector cap (LITE + COHR + FN + AAOI + MRVL optical share + AVGO optical share + Innolight + Eoptolink + Accelink) ≈ $400-500B at current multiples, approaching but not yet matching the 2000 absolute peak. Critical difference: 2026 optical revenue runs ~$30B vs 2000 peak ~$40B (in nominal dollars; ~$70B inflation-adjusted), but customer concentration is healthier (8+ hyperscalers vs 1990s telco oligopoly), order visibility extends 18-24 months (vs 1990s build-on-spec), and the demand driver is physics-mandatory (vs 1990s speculative dark fiber). The 2000-2002 collapse was a 99% derate over 24 months on an industry that overbuilt 5-7x demand on dark fiber speculation. The 2026 cycle is supply-constrained, not demand-speculative; this asymmetry caps the symmetric downside risk.
 
+- **Damnang Sep 2026 bucket map:** Mispriced = COHR (thickest substance; FCF gate) / CRDO / FN; Worth-paying-up = LITE / MRVL / AEHR; drawdown −42% avg is multiple compression (rates, cash burn, layer-local headlines) while Aug reporters grew >20% YoY. Relative-value: LITE no longer the cheap accumulate vs COHR on Damnang’s screen ([[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]).
+
+
 ## Adjacent applications and TAM extension vectors
 
 Optical networking IP and component supply chain extends across multiple adjacent verticals that compound the supercycle thesis. These are second-order beneficiaries with longer-duration adoption curves but materially expand the addressable market for the same Western III-V chokepoint suppliers.
@@ -582,7 +585,9 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 - [[Research/2026-08-23 - MU 000660 - PhotonCap Samsung SK Hynix Went Optical - deep-dive]]: announcement vs priority ranking; four layers (align / optical probe / glass / EDA); memory volume later
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: 19-layer AI-infra coverage map; NVIDIA guidance as spreading bottlenecks
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Hot Chips Day 3: Spectrum-X multiplane, BlueField-4, Jalapeño process/moat, MX1 CXL
-
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Light sources/InP tight; CPO pluggable-content risk
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two factor map — Mispriced COHR/CRDO/FN; Conditional CIEN/GLW/…; Worth-paying-up LITE/MRVL/AEHR; −42% drawdown = multiple compression
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA — AMS OSRAM 850 nm + OM3 packaging vs LITE/COHR 1060 nm GR-468/OM-fiber schedule tax on <30 m NPO/CPO
 ## Log
 ### 2026-04-22
 - Initial sector note created via subsector split from [[_Archive/Sectors/Semiconductors]] — pending prompt-fill of sector analysis sections.
@@ -641,3 +646,12 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]], [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: PhotonCap optics-layer coverage + Day 3 multiplane 1.7× fewer switches (unit headwind) — no conviction/status change.
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Light sources/InP substrate tight past 2027; CPO architecture risk on pluggable dollar content — no conviction/status change.
+
+### 2026-09-06
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Sep 4 redraw — substance-vs-expectation buckets; optical dollars move to light sources/materials/OCS/DCI/scale-up; LITE Worth-paying-up / COHR Mispriced relative-value flip. No conviction/status change.
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: Wavelength/packaging fork (850 vs 1060) is schedule tax, not ELS/OCS seat rewrite — no conviction/status change.

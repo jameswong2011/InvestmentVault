@@ -168,3 +168,6 @@ The GENIUS Act Section 4(a)(11) prohibition on yield for payment stablecoins is 
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-02
+- [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]: British unfinished conversion — Settlement Finality reg 20 (system business day) vs collateral reg 13 ("on the day of") under BoE option-one 20:00 value-date reopen; narrowest-window / legal-interoperability diligence for near-24x7 rails — validates temporal-buffer framing, not a stablecoin demand revise.

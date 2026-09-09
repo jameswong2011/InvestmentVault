@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: INTC
 source: Intel Q1 2026 earnings (April 23, 2026), Lip-Bu Tan turnaround strategy + Tesla 14A customer (April 2026), US government 10% equity stake (Aug 2025), Nvidia $5B investment (Sept 2025 / closed Dec 2025), SoftBank $2B investment (Aug 2025), web research April 2026
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
 > **Prompt:** *What are the likely yield achievements for 18A and 14A. Will Intel be at a structural disadvantage vs. TSMC 2nm and be a second source supplier when TSMC is unable to fulfil orders due to capacity issues.*
@@ -192,12 +192,12 @@ The structural conflict (IDM running merchant foundry while competing with found
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$552B (data-provider variance) | Post NVDA/SoftBank/USG issuance; May 2026 |
+| Market Cap | ~$449B | Post NVDA/SoftBank/USG issuance; May 2026 |
 | Share Price (May 9, 2026 close) | ~$109 | 52-wk range $18.97–$133.48; +30–60% above thesis-date $82.73 |
 | Shares Outstanding | ~5.03B | Diluted; ~5.16B fully-diluted incl. warrants |
-| EV/Revenue (TTM) | ~10x | TTM revenue ~$55B; EV ~$555–600B |
+| EV/Revenue (TTM) | ~9x | TTM revenue ~$55B; EV ~$555–600B |
 | EV/EBITDA NTM | ~25.8x | vs TSMC 13.1x |
-| Forward P/E | ~102x | vs TSMC 22x, AMD 45x |
+| Forward P/E | ~59x | vs TSMC 22x, AMD 45x |
 | Sell-side consensus target | ~$66 (range $25–$118) | ~50% below current; HSBC $95 (most bullish) still ~15% below May 9 close |
 | SOTP fair value (illustrative) | $43–73 / share | Products 4–6x 2027E ($180–270B) + Foundry 2–5x + asset value ($40–100B) + Altera 49% (~$4B) + Mobileye residual (~$1B) − net debt; 60%+ below current at lower bound |
 | Q1 2026 Revenue | $13.58B (+7% YoY) | Sixth consecutive beat |
@@ -367,6 +367,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Forward P/E ~102x→~59x. Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20260902-220539)]]
 ### 2026-04-27
 - Initial thesis created. Conviction: medium — Intel under Lip-Bu Tan is a real turnaround with government backstop limiting downside, but the 100%+ rally has captured the easy upside and the next leg requires compound execution across 18A profitable yield (end-2026), 14A external customer scale (2028), and Coral Rapids agentic-AI competitive return (2028+) — each individually plausible, the combination tight; non-consensus angle is that Diamond Rapids SMT regression makes Intel structurally weakest x86 vendor at the agentic-AI inflection it claims to lead, and the CHIPS-Act 50.1% IFS ownership rule forecloses the optimal capital structure (pure-play foundry spin) for 5+ years.
 - Linked to [[Compute & AI Compute Accelerators]] sector note (renamed from `GPU & AI Compute Accelerators` to `Compute & AI Accelerators` per H1). Frontmatter `sector:` updated to `Compute & AI Accelerators`. Intel added to sector Active Theses + Recent Research; CPU-layer competitive analysis (Sekar 9-metric framework, latency advantage of CPU-heavy mix, three-way price/perf/watt positioning across NVDA Vera Olympus ARM / AMD Venice Dense x86 / hyperscaler-captive ARM Graviton5+Cobalt+Axion / merchant ARM Ampere+Phoenix / Intel Diamond Rapids+Granite Rapids+Clearwater Forest) integrated into sector Competitive Dynamics + Product Level Analysis + Investor Heuristics non-consensus insight #7. Wikilinks added at all Intel mentions in sector note.

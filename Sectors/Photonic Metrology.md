@@ -270,6 +270,7 @@ FormFactor coverage is dominated by HBM probe-card narrative (genuinely the larg
 - [[Sectors/Semiconductor Capital Equipment]]: Parent hub; Insight #6 (photonics picks-and-shovels) and Section 7 (Test Equipment) provide cross-sector context
 - [[Sectors/Optical Networking & Photonics]]: Demand-side sister sector covering laser/transceiver/CPO market dynamics
 
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — AEHR S6 yield/test bottleneck seat; 2nd SiPh customer confirmed; moat 3 / substance 1.8
 ## Legacy Callouts
 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -289,3 +290,6 @@ FormFactor coverage is dominated by HBM probe-card narrative (genuinely the larg
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-06
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — package-integrated optics raises known-good-die/burn-in intensity; AEHR next = repeat #2 or 3rd SiPh. No conviction/status change.

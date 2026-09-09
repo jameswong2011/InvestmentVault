@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: FORM
 source: https://www.formfactor.com
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # FORM - FormFactor
@@ -105,12 +105,12 @@ The probe-card market is ~$3B globally and consolidates around three pure-play v
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$9.2B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
-| EV/Revenue | ~5.0x LTM / ~3.6x FY27E | Premium to historical 2-3x; reflects HBM growth premium |
-| Revenue Growth | +3% LTM, consensus +24% FY26E | HBM4 ramp + foundry recovery driving |
-| Gross Margin | ~42% LTM, target 45% LT | HBM mix + scale leverage; 200bps short of historical peak |
-| FCF Yield | ~0.4% LTM | Light by historical standards; capex cycle elevated for HBM4 capacity |
-| Trailing P/E | ~130x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
+| Market Cap | ~$7.4B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
+| EV/Revenue | ~9.4x | Premium to historical 2-3x; reflects HBM growth premium |
+| Revenue Growth | +3% | HBM4 ramp + foundry recovery driving |
+| Gross Margin | ~46% | HBM mix + scale leverage; 200bps short of historical peak |
+| FCF Yield | ~1.8% | Light by historical standards; capex cycle elevated for HBM4 capacity |
+| Trailing P/E | ~64x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
 | Net Cash | ~$300M | No debt; capacity for $400-500M tuck-in M&A |
 | Top Customer Concentration | ~22.9% (Samsung) | Top 3 (SK Hynix + Samsung + Micron) >50% |
 
@@ -202,6 +202,8 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 6 metrics updated, 4 material. Largest Δ: EV/Revenue ~5.0x LTM / ~3.6x FY27E→~9.4x. Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20260902-220458)]]
 ### 2026-04-29
 - Initial thesis created. Conviction: medium — HBM4 test-intensity inflection is structural but valuation (~130x trailing P/E) and Technoprobe encroachment require Q1 earnings (today 1:25pm PT) confirmation before HIGH.
 - Manual edit: Added [[Sectors/Photonic Metrology]] wikilink and [[Theses/AEHR - Aehr Test Systems]] sister-thesis cross-reference to Related Research. Photonic Metrology sector created same day as a focused sub-cluster of Semiconductor Capital Equipment covering optical wafer-test / burn-in / metrology — FORM and AEHR are the sector's two Photonic Test Pure-Plays. Conviction unchanged.

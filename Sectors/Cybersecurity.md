@@ -386,6 +386,7 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 - [[Research/2026-08-13 - NET PANW - Cloudflare FedRAMP High - news]]
 - [[Research/2026-08-07 - Citrini Protection Matters Cybersecurity Winners - deep-dive]]
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]] — published essay (Website pipeline, not a Research note); source of the >50% non-human-traffic crossing, the Sept 15 mixed-use crawler taxonomy, and NET's Q2 2026 opex/retention detail. Primary sources warrant their own Research notes via `/ingest`
+- [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Cloudflare Sep 15 AI crawler defaults block training/agents
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -431,3 +432,7 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]]: NET Q2 2026 + Jul-Aug record. §Macro shifts gains the >50%-non-human-traffic crossing and the Sept 15 mixed-use crawler re-categorisation (bot management → policy/commerce control plane with a regulatory dimension). §Product level analysis: NET network updated to 335+ cities / 534 Tbps, FedRAMP High added, and Prince's "agents-first SASE is taking share" logged as an unevidenced claim-to-test (structural #4 position unchanged). Conviction unchanged on all three active theses (CRWD medium, PANW medium, NET medium).
 - Mental Models section populated for the first time (was template scaffold through 6 prior syncs; CHG-14 empty-scaffold exception): VLM §1B regulatory fixed-cost moat + procurement filter, VLM §3 AI-era enforcement/answer split, [G-14] Jevons on attack surface, [G-6] identity-vs-SASE substitution test, Automation Lens B execution-path presence. Disconfirming check flags the three-model agreement on "inline enforcement is durable" as a possible echo off one shared source. No conviction change.
 - Cross-thesis sweep (CRWD, PANW): no material contradiction. NET's Q2 contains no SASE share datapoint, so PANW's Prisma and CRWD's Falcon assumptions are untouched; the >50% non-human crossing is directionally supportive of the inline-enforcement leg both rely on.
+
+### 2026-09-04
+- [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: NET Content Independence Day — Sep 15 AI crawler/training defaults to block.
+

@@ -1,0 +1,17 @@
+medium,demand_case,new_cohort_intensity,required_conversion_fraction,feasible
+nand,segmented_moderation_sensitivity,1.6,0.6700752617801045,True
+nand,segmented_moderation_sensitivity,2.0,0.3220451570680628,True
+hdd,segmented_moderation_sensitivity,40.0,0.6625624111764699,True
+hdd,segmented_moderation_sensitivity,50.0,0.4046796749999995,True
+nand,original_strong_demand,1.6,1.2997193891797552,False
+nand,original_strong_demand,2.0,0.6998316335078533,True
+hdd,original_strong_demand,40.0,1.1504171905882354,False
+hdd,original_strong_demand,50.0,0.7236616461538462,True
+nand,original_strong_plus_central_media,1.6,1.3581042218235686,False
+nand,original_strong_plus_central_media,2.0,0.7348625330941413,True
+hdd,original_strong_plus_central_media,40.0,1.2362702322841543,False
+hdd,original_strong_plus_central_media,50.0,0.7797963272627163,True
+nand,original_strong_plus_mass_media,1.6,1.7421741785766225,False
+nand,original_strong_plus_mass_media,2.0,0.9653045071459737,True
+hdd,original_strong_plus_mass_media,40.0,1.6174483945252836,False
+hdd,original_strong_plus_mass_media,50.0,1.029028202574224,False

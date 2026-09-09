@@ -369,8 +369,11 @@ Existing NET / CRCL / SHOP are 3 high-conviction expressions; adding MSFT and a 
 
 8. **What does Phase 4 (inter-agent commerce) actually enable that does not exist today?** Per-second leasing, micro-licensing, agent-aggregated demand are the speculative upside categories. None has a current commercial prototype at scale; whether they materialize into investable businesses (vs. features inside existing platforms) is the largest unknown in the 2030+ projection.
 
-## Log
+## Related Research
 
+- [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Cloudflare Sep 15 defaults block AI training crawlers/agents — content-control / agent-access layer
+
+## Log
 ### 2026-08-28 (/sync NET)
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]]: two opposing facts landed together. §Why now — layer-1 threshold CROSSED (>50% of Cloudflare network traffic non-human, Q2 2026, first time, ~1yr ahead of the SXSW 2027 call); layer-5 pool SIZED and small (~160.6M x402 transactions / **~$41.2M lifetime** / 7 chains / 18 facilitators / ~26c avg [1×: Agent Economy]) — the first dollar figure for the agent-payment rail, and a hard near-term bound that also constrains [[Theses/CRCL - Circle Internet Group]]'s layer-5 case. §Hurdles #5 now carries a date (Sept 15 mixed-use crawler default) and a self-harm mechanism (publishers, not Cloudflare, pay for enforcement in lost Googlebot access; Google-Extended does not help because AI Overviews draw on the Search index). §NET layer-5 rewritten: Wallets + cloudflare.pay shipped, NET Dollar still unshipped, AWS cloned the rail free in CloudFront — the defensible claim is wallet custody + merchant-of-record on top of enforcement, not the coin. Infrastructure-ahead-of-adoption pattern holds as specified; Phase-2 revenue reads as 2027-28, not 2026. Conviction unchanged.
 
@@ -396,3 +399,7 @@ Existing NET / CRCL / SHOP are 3 high-conviction expressions; adding MSFT and a 
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 ### 2026-08-22
 - [[Research/2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive]]: Era 3 is economically used and ARR sits in the harness; $100M/MW auction re-centralizes incremental MW even as token volume fans out.
+
+### 2026-09-04
+- [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: NET Sep 15 Content Independence Day — default block on AI training crawlers/agents.
+

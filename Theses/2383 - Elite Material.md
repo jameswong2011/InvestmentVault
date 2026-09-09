@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 2383
 fmp_symbol: 2383.TW
 source: Web research 2026-06-10 (Digitimes, TrendForce, TSPA Semiconductor, Tom's Hardware, sell-side via stockanalysis/Simply Wall St); see Related Research
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-06-10 → Addressed 2026-06-10
 > **Prompt:** *What is the engineering / physics capabilities that differentiates EMC's high grade product from its competitors. How easily are competitors able to catch up in this area. Where does the engineering requirement for high grade CCL products come from and how is the intensity rising in high end AI chips and switch boards to date and where is this projected to go.*
@@ -153,11 +153,11 @@ The conclusion is the calibration the thesis hangs on: EMC's durability comes le
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$1.90T (~US$57B) | 358.3M shares; price ~NT$5,050; **+542% in 52 weeks** |
+| Market Cap | ~NT$1.95T | 358.3M shares; price ~NT$5,050; **+542% in 52 weeks** |
 | EV/Revenue | ~19x trailing / ~12–13x forward | On FY25 rev ~NT$94B; FY26E run-rate ~NT$140–150B (Q1'26 ~NT$33B, Q2'26E ~NT$39B). EV≈mkt cap (approx; net-cash balance sheet) |
-| Revenue Growth | +46% FY25 (NT$94B); +50%+ FY24 | 10M-2025 +49.9%; recent monthly +38–40% YoY |
-| Gross Margin | ~29% and rising | 30.1% Q3'25 (+3.1pp YoY); TTM ~29%; OpM ~20%, net margin ~15.8% |
-| FCF Yield | Minimal / negative | Peak capex cycle: NT$12.4B Guanyin plant + NT$2.8B factory + broader Taiwan/China/SE-Asia build; not an FCF story at this multiple |
+| Revenue Growth | +46% | 10M-2025 +49.9%; recent monthly +38–40% YoY |
+| Gross Margin | ~31% | 30.1% Q3'25 (+3.1pp YoY); TTM ~29%; OpM ~20%, net margin ~15.8% |
+| FCF Yield | -0% | Peak capex cycle: NT$12.4B Guanyin plant + NT$2.8B factory + broader Taiwan/China/SE-Asia build; not an FCF story at this multiple |
 
 Earnings anchor: 9M-2025 EPS NT$31.23; Q1'26 EPS NT$14.89 (−0.85% vs consensus). Trailing P/E ~62–110x depending on source; forward P/E ~47x. Consensus target ~NT$4,750–5,224 (≈ current).
 
@@ -236,6 +236,8 @@ This is a +542%-in-a-year laminate stock at ~47x forward / ~90x trailing in an i
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~NT$1.90T (~US$57B)→~NT$1.95T. Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20260902-221310)]]
 ### 2026-06-10
 - Initial thesis created. Conviction: medium — global #1 high-speed CCL (~28% share, dominant on hyperscaler ASIC + 1.6T switch sockets) with expanding margin, but +542% LTM / ~47x forward P/E discounts years of flawless execution into a historically cyclical industry adding capacity industry-wide.
 - Addressed user callouts: 3 fresh `[!question]` (2026-06-10) — (1) high-grade CCL engineering/physics moat + competitor catch-up + rising SerDes-driven intensity → new §Business Model "The engineering moat"; (2) 2026 price-hike decomposition (Nittobo pass-through ~3-6% of COGS vs ~15-35pts genuine pricing power, proven by margin expansion) → new §Industry Context "Decomposing the 2026 price hike"; (3) CCL supply/demand, brownfield conversion limits, ~2yr equipment lead times → new §Industry Context "CCL manufacturing... bottleneck". Cross-linked [[Theses/3110 - Nitto Boseki]].

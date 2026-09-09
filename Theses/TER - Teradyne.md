@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: TER
 source: Teradyne Q1 2026 earnings + Northland sell-side initiation (Apr 2026) + Quantifi Photonics partnership announcement (Jan 2026) + sector primary research at [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # TER — Teradyne
@@ -135,16 +135,16 @@ Demand drivers (2026-2028):
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$56B | TER ~$155 × ~166M shares |
-| EV/Revenue (TTM) | ~9.0x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
+| Market Cap | ~$52B | TER ~$155 × ~166M shares |
+| EV/Revenue (TTM) | ~16.4x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
 | EV/Revenue (NTM) | ~7.5x | On $3.4-3.6B 2026E revenue (consensus + upside on Compute SoC trajectory) |
 | Revenue Growth (TTM) | +13% | $2.62B 2024 → $2.94B TTM; accelerating on Compute SoC trajectory |
 | Compute SoC Mix | ~50% of SoC test | Up from 10% in 2023; +90% YoY; key bull-case operating metric |
 | UltraFLEXplus Lead Time | 12-16 weeks | Stable through March 2026; >18 weeks signals continued shortage |
 | Gross Margin | ~59% | Industry-standard ATE GM; robotics segment ~50% pulls blended down ~150bp |
-| Operating Margin | ~27% | Lower than Advantest's ~25%+ due to robotics segment dilution |
-| FCF Yield | ~1.0% | ~$900M FCF on $26B market cap; modest given premium multiple |
-| Trailing P/E | ~62x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
+| Operating Margin | ~31% | Lower than Advantest's ~25%+ due to robotics segment dilution |
+| FCF Yield | ~1.5% | ~$900M FCF on $26B market cap; modest given premium multiple |
+| Trailing P/E | ~46x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
 | HBM Wafer Test Share | >50% | Magnum EPIC platform; sell-side conflates with HBM final test (Advantest 95%) |
 | Robotics Revenue | ~$375M | ~13% of total; Flex partnership scaling, not divesting |
 
@@ -241,6 +241,8 @@ The first merchant GPU win is AMD MI400 (not Nvidia), worth $100-150M and confin
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 3 material. Largest Δ: EV/Revenue (TTM) ~9.0x→~16.4x. Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20260902-220936)]]
 ### 2026-05-16
 - Initial thesis created. Conviction: medium — operating thesis is strong (Compute SoC mix 50%, first merchant GPU win, HBM wafer test leadership, CPO test capture via Quantifi, UR robotics scaling not divesting), but 62x trailing P/E + 2027-2028 AI digestion risk + customer concentration cap conviction at medium not high. Kill trigger: Compute SoC mix <35% for 2 consecutive quarters. Paired with [[Theses/6857 - Advantest]] as the ATE duopoly long (TER as higher-beta catch-up leg at ~9x EV/Rev vs ADVT ~15x).
 

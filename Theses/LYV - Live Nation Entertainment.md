@@ -7,6 +7,7 @@ conviction: medium
 sector: Live Entertainment & Ticketing
 ticker: LYV
 source: 'https://quartr.com/insights/edge/master-of-tickets-breaking-down-live-nation-entertainment + web research (DOJ settlement, state jury verdict, FY25/Q1-26 results, July 2026)'
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # LYV — Live Nation Entertainment
@@ -82,11 +83,11 @@ The choice of ticketer is rarely the organizer's; it is the venue's corporate af
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$42.6B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
+| Market Cap | ~$41.2B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
 | EV/Revenue | ~1.7x | EV ~$44B on $25.2B FY25 rev: reads "commodity promoter"; misleading (3%-margin Concerts dominates revenue). Cash caveat: much of $7.1B cash is client/deferred-event cash ($6.6B deferred rev); true corporate net leverage ~2–2.5x AOI, higher than the ~$1.1B reported net debt implies |
-| Revenue Growth | +9% FY25, +12% Q1-26 | AOI +10% FY25 to $2.4B; double-digit AOI growth reaffirmed for 2026; deferred revenue $6.6B (+22%) |
-| Gross Margin | n/m (blended AOI ~9.5%) | No clean GAAP gross margin; segment AOI margins are the real story: Concerts 3.3% / Ticketing ~37% / Sponsorship ~64%. **EV/AOI ~18x** is the more meaningful multiple (~20x EV/EBITDA, 13% above 10Y median 17.7x) |
-| FCF Yield | ~0.8% reported / ~3% adjusted | Reported FCF $333.6M (−69% YoY, depressed by $450M Q1-26 legal accrual + working capital); adjusted FCF ~$1.30B FY25. Capex >$1B (mostly Venue Nation) |
+| Revenue Growth | +9% | AOI +10% FY25 to $2.4B; double-digit AOI growth reaffirmed for 2026; deferred revenue $6.6B (+22%) |
+| Gross Margin | 44.8% | No clean GAAP gross margin; segment AOI margins are the real story: Concerts 3.3% / Ticketing ~37% / Sponsorship ~64%. **EV/AOI ~18x** is the more meaningful multiple (~20x EV/EBITDA, 13% above 10Y median 17.7x) |
+| FCF Yield | ~3.3% | Reported FCF $333.6M (−69% YoY, depressed by $450M Q1-26 legal accrual + working capital); adjusted FCF ~$1.30B FY25. Capex >$1B (mostly Venue Nation) |
 
 Analyst consensus: Strong Buy (~20 Buy / 3 Hold / 1 Sell); targets median ~$165–185, recent raises to Wells Fargo $222 / Goldman $202 (early July 2026); bear DCFs value shares $93–124.
 
@@ -175,6 +176,8 @@ You are paying an all-time-high, full multiple (~18x EV/AOI, 20x EV/EBITDA vs 17
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Gross Margin n/m (blended AOI ~9.5%)→44.8%. Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20260902-221415)]]
 ### 2026-07-14
 - Initial thesis created. Conviction: medium — the flywheel is a genuine value-layer monopoly (37%/64%-margin layers, 30 yrs of failed artist revolts) and the recorded→live trend is durable, which supports a real position; but conviction is capped below high because the stock is at an all-time high (~18x EV/AOI, easy money made), the regulatory outcome is a live bimodal tail (April 2026 jury monopoly verdict + remedy phase, years of appeals), and the edge is event-driven special-situation, not clean compounder mispricing. A case for `low` exists on valuation + tail alone; `medium` rests on the SOTP-optionality and international/sponsorship compounding surviving even a separation. Created as draft pending remedy-phase clarity.
 

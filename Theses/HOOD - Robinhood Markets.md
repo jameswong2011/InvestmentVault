@@ -7,7 +7,7 @@ conviction: medium
 sector: Retail Brokerage & Fintech Platforms
 ticker: HOOD
 source: Robinhood Q2 2026 earnings (reported 2026-07-29, investors.robinhood.com) + Q1 2026 / FY2025 releases, sell-side coverage, and web research 2026-08-04
-key_metrics_last_refreshed: 2026-08-04
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # Robinhood Markets (HOOD): A Cyclical Trading App Repricing as a Platform-Asset Compounder
@@ -101,11 +101,11 @@ Robinhood is best understood as **a consumer-attention business wearing a broker
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$82.5B | $92.15/sh (Aug 3 2026); ~899M shares (790M Class A + 109M Class B); 52-wk range $63.52–$153.86 |
-| EV/Revenue | ~15x FY26E / ~17.6x FY25 | EV ~$79.3B (net of $5.4B cash, +$2.17B LT debt); FY25 rev $4.5B, FY26E ~$5.2B |
-| Revenue Growth | +32% YoY (Q2'26) | FY2025 +53% ($2.95B→$4.5B); Q2'26 transaction +44%, NII +9%, other +54% |
-| Gross Margin | n/a (financial); ~57% adj-EBITDA margin | Net margin ~44% Q2'26 ($573M/$1.31B); brokers don't report a gross margin |
-| FCF Yield | ~2.3% (proxy) | FY25 net income $1.9B / market cap; true FCF noisy from broker balance-sheet flows |
+| Market Cap | ~$93.1B | $92.15/sh (Aug 3 2026); ~899M shares (790M Class A + 109M Class B); 52-wk range $63.52–$153.86 |
+| EV/Revenue | ~25.8x | EV ~$79.3B (net of $5.4B cash, +$2.17B LT debt); FY25 rev $4.5B, FY26E ~$5.2B |
+| Revenue Growth | +52% YoY | FY2025 +53% ($2.95B→$4.5B); Q2'26 transaction +44%, NII +9%, other +54% |
+| Gross Margin | 79% | Net margin ~44% Q2'26 ($573M/$1.31B); brokers don't report a gross margin |
+| FCF Yield | ~-0.7% | FY25 net income $1.9B / market cap; true FCF noisy from broker balance-sheet flows |
 | P/E (trailing) | ~40x | vs. incumbent brokers/exchanges ~15–25x; prices in continued execution |
 | Funded Customers | 28.4M (+7% YoY) | Investment accounts 29.9M (+9%); ~1M net-new in Q2 (best in 5 yrs); ARPU $187 annualized (+24%) |
 | Total Platform Assets | $369B (+32% YoY) | Net deposits $21.7B Q2 / $75.7B TTM (+27%); Gold 4.8M (+39%), 17% adoption |
@@ -194,6 +194,8 @@ Robinhood is a cyclical financial dressed as a compounder, and the diversificati
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 4 material. Largest Δ: EV/Revenue ~15x FY26E / ~17.6x FY25→~25.8x. Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20260902-221712)]]
 ### 2026-08-04
 - Initial thesis created at ~$92 (~$82.5B market cap, ~40x P/E) off Q2 2026 results (rev $1.31B +32%, net income $573M +48%, 57% adj-EBITDA margin; prediction markets $156M now exceed crypto $100M). Conviction: **medium** — best-in-class automation/operating leverage and a genuine platform-asset annuity (net deposits +27% TTM, ARPU +24%, Gold +39%) are building a rising through-cycle earnings floor, but the ~40x multiple prices in continued flawless execution while 59% of revenue is cyclical transaction activity that plausibly behaves as one correlated retail-risk factor and already round-tripped the stock −51% in early 2026; high cannot survive that bear case until the NII+subscription annuity visibly de-cyclicalizes the mix. Sector note deferred (proceed-without per user); cross-thesis peer links declined per user. Status draft — promote via `/status HOOD status draft→active` when ready.
 

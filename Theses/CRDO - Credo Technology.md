@@ -7,6 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: CRDO
 source: Credo Q4/FY2026 results (revenue $1.3B, +206%); company IR; [[Sectors/Custom Silicon & Networking Semiconductors]]; SemiAnalysis, Chipstrat, sell-side (Aug 2026)
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # CRDO - Credo Technology
@@ -78,11 +79,11 @@ Structural forces reshaping the layer: the $660–690B 2026 hyperscaler capex wa
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$43B | ~$230/share (23 Aug 2026); off ATH $302.52 (22 Jun 2026) |
-| EV/Revenue | ~29x FY26A / ~16x FY27E | Net cash ~$3.8B (debt-free), EV ~$39B; on $1.34B FY26A and ~$2.4B FY27E guide |
-| Revenue Growth | +206% FY26A; >80% guided FY27E | Q4 FY26 $437M (+157% YoY); Q1 FY27 guide $465–475M |
-| Gross Margin | ~68% (non-GAAP FY26) | Guided to moderate toward 64–66% on optical/cable mix + competition |
-| FCF Yield | ~1% (ramping) | Q4 FY26 FCF $177.5M on $4.8M capex (~$710M annualised run-rate); trailing yield <1% — growth-priced |
+| Market Cap | ~$39B | ~$230/share (23 Aug 2026); off ATH $302.52 (22 Jun 2026) |
+| EV/Revenue | ~29x | Net cash ~$3.8B (debt-free), EV ~$39B; on $1.34B FY26A and ~$2.4B FY27E guide |
+| Revenue Growth | +2% | Q4 FY26 $437M (+157% YoY); Q1 FY27 guide $465–475M |
+| Gross Margin | ~67% | Guided to moderate toward 64–66% on optical/cable mix + competition |
+| FCF Yield | ~1% | Q4 FY26 FCF $177.5M on $4.8M capex (~$710M annualised run-rate); trailing yield <1% — growth-priced |
 
 ## Management and culture
 Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (AEC/optical/PCIe-retimer/scale-up/silicon-photonics feed, widening via the DustPhotonics deal); Gate 2 fails, the ~29x EV/revenue multiple and sell-side's 'bear case is dead' framing already price the multi-leg pipeline in full; grade on other models. [MC-2] 12 May 2026 Form 4: CEO Brennan granted 1,437,000 PSUs (~0.8% of shares out), 0% time-vest, six tranches to FY2031 gated jointly on revenue ($2.5B→$7.5B) and share price ($244.70→$489.40), struck after the run to ~$230 and so ratifying the market's extrapolation more than predicting it; Brennan holds ~2.2M shares (~1.2%, incl. family trust), no open-market buys surfaced. [MC-7] ~807 employees (FY2026, +30% YoY), far below the ~5,000 matrix ceiling; org form undisclosed. Chairman Lip-Bu Tan (Walden International, appointed Jan 2022, not an operating co-founder) became Intel CEO in 2025, a full-time mandate that caps his board bandwidth exactly as the DustPhotonics integration and the Marvell optical fight peak. Swing: the FY2027 proxy's AIP design and say-on-pay result, and whether Tan's committee load shows visible drop-off.
@@ -149,6 +150,8 @@ At ~29x trailing EV/revenue, ~30–40x sales and ~93x earnings, the stock prices
 - [[Macro & Technology/Sustainability of AI Capex]] — the swing macro variable for the whole position
 
 ## Log
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Revenue Growth +206% FY26A; >80% guided FY27E→+2%. Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20260902-221246)]]
 ### 2026-08-24
 - Initial thesis created. Conviction: low — category-leading AEC franchise (73–88% share) and 206% FY26 growth, but priced at ~29x EV/revenue with top-four customers at ~87% and a reliability-based (not qualification-gated) copper layer; risk/reward does not clear the bar at this entry until AEC-share durability through 224G and the optical leg's margins are proven.
 

@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 3110
 fmp_symbol: 3110.T
 source: Web research 2026-06-10 (Digitimes, TrendForce, Tom's Hardware, Nikkei Asia, CompositesWorld, Goldman Sachs initiation via Investing.com, stockanalysis, MarketScreener, GlobalTechResearch); see Related Research
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 # 3110 - Nitto Boseki
@@ -92,11 +92,11 @@ Japanese makers (Nittobo + Asahi Kasei + AGC) collectively control the overwhelm
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥627.1B (~US$4.2B) | 36.4M shares; price ~¥17,400; **+244% LTM** but **−47% from ¥32,900 ATH (7 May 2026)**; 52-wk range ¥4,790–32,900 |
-| EV/Revenue | ~5x trailing / ~4.5x forward | On ~¥118B trailing / ~¥137B guided sales; net cash (asset-sale proceeds) so EV ≲ mkt cap |
-| Revenue Growth | +8.4% trailing / +15.9% guided | Electronic Materials +18–20% YoY is the driver; legacy segments low-single-digit |
-| Gross Margin | ~40% blended (est.) | Not separately disclosed; OP margin ~18% (ROS 17.6%→~19%), EBITDA margin ~26–27%; Electronic Materials segment margin structurally higher |
-| FCF Yield | Low / compressed | Peak capex: ¥15B near-term + >¥50B 2026–2027 (Japan + Taiwan); not an FCF story at this multiple |
+| Market Cap | ~¥571.6B | 36.4M shares; price ~¥17,400; **+244% LTM** but **−47% from ¥32,900 ATH (7 May 2026)**; 52-wk range ¥4,790–32,900 |
+| EV/Revenue | ~4.9x | On ~¥118B trailing / ~¥137B guided sales; net cash (asset-sale proceeds) so EV ≲ mkt cap |
+| Revenue Growth | +8.4% | Electronic Materials +18–20% YoY is the driver; legacy segments low-single-digit |
+| Gross Margin | ~42% | Not separately disclosed; OP margin ~18% (ROS 17.6%→~19%), EBITDA margin ~26–27%; Electronic Materials segment margin structurally higher |
+| FCF Yield | 0% | Peak capex: ¥15B near-term + >¥50B 2026–2027 (Japan + Taiwan); not an FCF story at this multiple |
 
 Earnings anchor: trailing net ¥41.8B (+225%) **inflated by extraordinary asset/securities-sale gains** → trailing P/E ~16x is misleading; clean **forward P/E ~35x** (current-year net ~¥17B), **~18x on Goldman FY2027E**. Coverage split: 6 buy / 0 sell on most screens (avg PT ¥19,103–27,144, wide dispersion post-run), but **Goldman initiated Neutral, PT ¥10,840**: the rigorous bear anchor.
 
@@ -178,6 +178,8 @@ This is a +244%-in-a-year glass stock, still up huge even after a −47% peak-to
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market Cap ~¥627.1B (~US$4.2B)→~¥571.6B. Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20260902-221532)]]
 ### 2026-06-10
 - Initial thesis created. Conviction: medium — deepest, most-upstream monopoly in the AI board/substrate stack (~90% T-glass, ~60–70% NER-glass) gating both the CCL and ABF-substrate toll roads at a ~US$4.2B mcap (1/14th of downstream customer EMC), but ~35x forward / +244% LTM prices the growth (Goldman Neutral) into a node-specific moat facing Asahi Kasei quartz at M9 (2H 2026) and glass-core displacement of the T-glass franchise (2030+).
 

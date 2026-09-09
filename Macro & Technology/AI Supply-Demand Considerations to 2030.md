@@ -78,7 +78,9 @@ Serving cost compounds at +53% a year and the full fleet at +41%; the slope is t
 
 The balance condition is thus: demand must compound ~3x per year (~×10 cumulative to end-2028, i.e. today's ~6-10 quadrillion tokens/month reaching ~60-100 quadrillion) for the current pricing structure to hold. The labs' own internal growth budgets (OpenAI 2.2x, Anthropic ≤4x for 2026) bracket this line, which we read as the industry procuring supply for a ~3x demand world.
 
-Measured demand runs above it: Google 9.7T→480T→3.2 quadrillion tokens/month (April 2024→May 2025→May 2026), OpenAI 6B→15B tokens/min in five months, OpenRouter 25T/week with agentic volumes up 14x in six months, aggregate ~5-9x YoY. Two distortions roughly offset: rationing (rate limits, quota tiers, $496B of AWS backlog) means the prints understate demand at current prices, while tokens-per-task compression (Opus 4.5 delivering with 76% fewer output tokens) means token demand grows structurally slower than task demand.
+Measured demand runs above it: Google 9.7T→480T→3.2 quadrillion tokens/month (April 2024→May 2025→May 2026), OpenAI 6B→15B tokens/min in five months, OpenRouter 25T/week with agentic volumes up 14x in six months, aggregate ~5-9x YoY. Two distortions do not wash: rationing (rate limits, quota tiers, $496B of AWS backlog) means the prints understate demand at current prices, while tokens-per-task compression (Opus 4.5 delivering with 76% fewer output tokens) means token demand grows structurally slower than task demand, so 5–9× tokens already imply 8–18× jobs if η_tok is 1.5–2×. That is bullish for utilisation at the current mix, not a wash.
+
+GPU-hours per completed job of a given quality are tokens-per-task × FLOPs-per-token / GPU-throughput. The 3× token-supply line prices only hardware tokens-per-watt (η_hw, fleet 1.7–2.0×/yr). Two omitted terms multiply. Active parameters at a frozen quality bar (η_size) have been collapsing ~2.5–3×/yr 2023–26 (GPT-4-class ~90–200B active vs Qwen 3.8 Flash Next 6B of 125B total, vendor SWE-bench Pro 62.5 vs Opus 4.6 Max 53.4); a verified 6B-active = Opus-class-on-long-horizon mix shift is 5–15× in a single year. Output tokens per completed task (η_tok) ran ~flat on knowledge benches 2023–25 (Epoch: eval cost within 2× of $/token) then compressed 2–4× per generation on coding/math from late 2025 (Opus 4.5 −76% output vs Sonnet 4.5; FrontierMath 43M→5M output tokens in eight months). To fill a fleet growing ~40% in watts: ΔN ≈ 1.4 × η_hw × η_size × η_tok. Planning number for 2026–28: **~6–9× completed jobs a year** [est.]. A mix-shift year is 25–45×, which adoption cannot print; take-or-pay delays the rate cut to renewal. The other direction is larger: a 2023 'task' was a 1–5k-token chat turn, a 2026 agentic SWE-bench session averages 4.17M tokens, and METR's 50% horizon doubles every 4.3 months post-2023. Jevons [G-14] has historically been task-inflation, not more of the same query. Full identity, table and falsifiers: [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]; public cut: [[Website/2026-08-26 - AI Compute - The Token Factory and the Demand Hurdle]] §The hurdle demand has to clear.
 
 The composition is the forecast. Token intensity per seat spans two orders of magnitude, so aggregate growth is increasingly set by the agentic S-curve alone:
 
@@ -172,7 +174,8 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 | Energised-vs-shipped wedge | Stargate 0.3/9GW; idle-chip commentary | NVDA inventory days stretching quarters → watts strangling silicon; then HBM orders wobble with a 2-3q lag |
 | 2027-28 HBM bit revisions; Samsung Rubin HBM4 share | +50-60% 2027; Samsung 25-30% | share >40% erodes the Hynix rent; bit growth >70% pulls glut forward |
 | Hyperscaler capex guidance vs operating cash flow | crossover ~Q3 2026 | first anchor-buyer cut of 25-30% = the glut trigger, worth more than any demand datapoint |
-| Tokens-per-task in frontier releases | Opus 4.5 −76% output tokens | systematic 2x+ annual compression caps token demand below the balance line even in a strong adoption world |
+| Tokens-per-task in frontier releases | Opus 4.5 −76% output tokens | systematic 2x+ annual compression caps *token* demand below the 3× line even in a strong adoption world; the utilisation read is implied jobs (tokens × η_tok) staying above ~6× |
+| Independent 6B-active vs Opus-class long-horizon | Qwen 3.8 Flash Next vendor SWE-bench Pro 62.5 vs Opus 4.6 Max 53.4; HLE still 35.9 vs 40.0 | independent SWE-bench Pro / METR within ~20% of Opus 4.6 = mix-shift year (25×+ jobs to hold utilisation); vendor harnesses are not this |
 | DDR5/HBM4 contract pricing | +93-98% QoQ 1Q26; HBM4 ~2x into 2027 | conventional DRAM rolling over = memory cycle peaking (equities lead the physical peak ~12 months) |
 | Rent per MW-yr on new Rubin paper vs energised-watt growth (compute-dollar demand ÷ watts) | contracted $21-26M ($9.60-12/GPU-hr); merchant H100 +40% YoY | new signings below $17.6M ($8.20) = 15% floor breached; above $26M with renewals above launch = famine extends (§7) |
 | Blended realised $/M tokens at the labs vs the serving cost curve | Opus 4.7 agentic ~$0.99/M realised on a $5/$25 sticker; serving cost ~$0.75/M accounting | price falling faster than ~1.5x/yr on the mix = Jevons pass-through, revenue per capex dollar falls; slower = labs keep the efficiency gain and the bridge holds (§6) |
@@ -219,7 +222,7 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 ## Mental Models
 
 - Generalist [G-10] · base-rate check — no computing input has sustained rising unit prices over a multi-year window; the frontier token tier is currently violating this. Hypothesis to test: regime break (agentic inelasticity) vs unsustainable famine artefact; the 2028 convergence call assumes the latter.
-- Generalist [G-14] · Jevons elasticity — commodity-tier deflation keeps unlocking latent workloads, which is why demand fades toward the supply line rather than through it; a rising-price world would choke the very migration the demand thesis requires.
+- Generalist [G-14] · Jevons elasticity — commodity-tier deflation keeps unlocking latent workloads, which is why demand fades toward the supply line rather than through it; a rising-price world would choke the very migration the demand thesis requires. 2026-08-30: the utilisation identity is η_hw × η_size × η_tok; planning ~6–9× jobs/yr; mix-shift onto 6B-active is the falsifier that empties the box. (per [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]])
 - Generalist [G-4] · Perez frenzy — capex>operating-cash-flow crossover (Q3 2026) plus vendor financing is the frenzy signature; the glut scenario is financing-led, not adoption-led.
 - Generalist [G-3] · reflexivity — backlog-as-demand feeds the overshoot both directions; measured commitments ≠ demand-in-use.
 - Semis #1 · bottleneck relocation — logic (2021) → CoWoS (2024) → HBM (2026) → watts (2027-28); the alpha is in re-identifying the binding segment before consensus.
@@ -254,10 +257,16 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 - [[Research/2026-08-05 - NBIS CRWV - Rubin Fleet Economics - Rate Sensitivity Model - deep-dive]]
 - [[Research/2026-08-13 - NBIS CRWV - Economics of a Neocloud Unit Model - deep-dive]]
 - [[Website/2026-08-26 - AI Compute - The Token Factory and the Demand Hurdle]]
+- [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]
 
 - [[Research/2026-08-27 - NVDA - Q2 FY27 Earnings Vera Rubin Production - earnings]]
 - [[Research/2026-08-27 - 000660 SNDK 285A - Memory 68pct Cloud Capex 2027 - news]]
 - [[Research/2026-08-27 - 000660 - SK hynix HBM4 12-Hi MP 16-Hi Qual - news]]
+
+### 2026-08-30
+- [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: 40% dollar hurdle is utilisation-conditional; η_hw × η_size × η_tok implies ~6–9× completed jobs/yr to fill the growing fleet; Qwen 6B-active mix-shift is the one-year print adoption cannot clear. Snapshot: [[_Archive/Snapshots/AI Supply-Demand Considerations to 2030 (pre-sync 2026-08-30-151400)]]
+
+- [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]]: Samsung 70%/2031 memory LTAs; HBM4 layer-count chokes non-HBM DRAM
 
 ## Log
 
@@ -271,3 +280,6 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 ### 2026-08-27
 - [[Research/2026-08-27 - NVDA - Q2 FY27 Earnings Vera Rubin Production - earnings]]: Rubin full production + $96.2B Q2 is a token-factory run-rate print; China still zeroed in Q3 guide.
 - [[Research/2026-08-27 - 000660 SNDK 285A - Memory 68pct Cloud Capex 2027 - news]]: HBM+RDIMM 51% of DRAM bits in 2026; +27% server DRAM+HBM bits in 2027 is the supply-add that can end tightness if ceilings bind.
+
+### 2026-09-01
+- [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]]: Contracted HBM/DRAM visibility through 2031 (Samsung 70%) plus HBM4 reverse-scaling (more layers → less commodity DRAM) is supply-side structure, not a 2026 glut print.

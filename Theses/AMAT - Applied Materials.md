@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: AMAT
 source: Vault research synthesis (2026-02-26 Lam vs AMAT canvas, 2026-03-20 LRCX/AMAT evaluation, 2026-03-20 WFE Equipment Canvas, 2026-04-10 Hybrid Bonding/BESI, 2026-04-24 Dylan Patel transcript) + web research (Q1 FY26 8-K, sell-side coverage, EPIC Center coverage, WFE share data)
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 
 ## Summary
@@ -112,7 +112,7 @@ Tool vendors maintain pricing power via (1) tool-of-record qualification cost, (
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | $403B | Stock $507.18 (2026-08-15); ~794M shares; −31% from $740 52w high |
+| Market Cap | $351B | Stock $507.18 (2026-08-15); ~794M shares; −31% from $740 52w high |
 | EV/Revenue (FY25) | 14.2x | EV $402B / FY25 $28.37B; TTM EV/S 13.0x on ~$30.8B TTM sales |
 | Revenue Growth (FY25) | +4.4% | $28.37B vs. $27.18B FY24; muted by ICAPS soft + China hit |
 | Forward Revenue (FY26E) | ~$33.4B | FMP FY26E +17.9% CFY; Q3 $9.12B, Q4 guide $10.25B±$0.5B; China headwind $600–710M vintage |
@@ -284,6 +284,9 @@ The bear case is real and is why conviction is medium, not high. Three structura
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20260902-215817)]]
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap $403B→$351B. Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20260902-214200)]]
 ### 2026-04-29
 - Initial thesis created. Conviction: medium — AMAT is best-in-WFE breadth (PVD 85%, CMP 65%, implant 70%+) facing 4 simultaneous architectural inflections (GAA + BSPDN + HBM/advanced packaging + ICAPS recovery) plus EPIC Center customer-lock-in flywheel from Spring 2026, but ASML overtook #1 WFE share in 2024, ASMI structurally leads ALD into 2nm, and 32x forward P/E leaves limited valuation cushion.
 

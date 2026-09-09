@@ -7,6 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: BE
 source: "Synthesis — [[Website/2026-07-29 - Sustainability of AI Capex]] + BE Q2 2026 earnings/10-Q + Brookfield/Oracle/AEP deal disclosures + Hunterbrook short report (2026-07-08) + web research (2026-07-29)"
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-08-16 → Addressed 2026-08-16
 > **Prompt:** *Who are the main competitors to Bloom Energy. Benchmark the technology / cost and functionality / and manufacturing volume capacity differences between each of these vendors. Also provide valuation and growth benchmark if these companies are listed.*
@@ -58,18 +59,74 @@ Bloom Energy is the only scaled commercial solid-oxide fuel-cell (SOFC) platform
 
 ## Business Model & Product Description
 
-Bloom is a **"power-plant-in-a-box" manufacturer**: it sells modular, natural-gas-fed electrochemical generators the way a datacenter buys racks, plus a razor-and-blade service annuity on the stacks. The core product, the **Energy Server**, is built from SOFC modules (~850 kW each; ~54% net electrical efficiency) that electrochemically convert natural gas, biogas, or hydrogen to electricity without combustion. Installed base: ~1,100 sites, 22,000+ modules across 9 countries. Deploys in 50–90 days, ~100 MW/acre (~2x turbines), no combustion (simpler air permitting), low water/noise. A 100MW site needs ~118 modules (vs ~2 GE LM6000 turbines); density and speed are the sell rather than absolute scale.
+Bloom sells a "power plant in a box" the way a datacenter buys racks, then sells the consumable inside it for the next fifteen years: modular solid-oxide generators that convert natural gas, biogas or hydrogen electrochemically rather than by combustion, bolted to a long-term service agreement under which Bloom, not the customer, owns the stack-replacement obligation. That is three businesses with three different economics stacked into one P&L, and the market currently underwrites all three at the multiple appropriate to the first.
 
-**Revenue segmentation (FY2025 ~$2.02B):**
+**Product architecture, and the kW definition Bloom's own documents do not agree on.** Parts count per 100 MW governs field labour, failure surface and the installation-margin problem below, so the discrepancy is not pedantry.
 
-| Segment | FY25 | Notes |
+| Layer | Spec | Source |
 |---|---|---|
-| Product | ~$1.53B (76%) | Energy Server hardware; the growth engine |
-| Service (LTSAs) | ~$228M | 10–20yr O&M + stack replacements — the durable annuity that compounds with the installed base |
-| Installation | ~$204M | *Negative* gross margin in FY25 — a scaling drag |
-| Electricity (PPA/EaaS) | ~$60M | Power-as-a-service; legacy PPA losses deconsolidated |
+| Cell | 25 W | 2022 *Resilient Microgrids* PDF [[Research/2026-08-16 - Bloom Energy Whitepapers - deep-dive\|whitepaper corpus]] |
+| Power module | 50 kW | same |
+| Energy Server (legacy) | 200 / 250 / 300 kW | same |
+| **ES 6.5 (current flagship)** | **325 kW net AC; 53–65% LHV net electrical; heat rate 5,811–7,127 Btu/kWh HHV** | Feb-2026 datasheet |
+| Figure this note previously carried | ~850 kW "module", ~118 modules per 100 MW | unreconciled in any Bloom document |
 
-**Financing model is central to the story.** Most datacenter deals run through Brookfield ($5→$25B partnership) and similar vehicles as Electricity/Power-as-a-Service, so customers pay per-MW rather than upfront capex. This expands addressable demand but concentrates counterparty/related-party exposure and can round-trip financing into reported product revenue (Q1 related-party sales $373M). The solid-oxide **electrolyzer** (SOEC, hydrogen production) is optionality, currently immaterial and impaired by hydrogen defunding.
+At the datasheet's 325 kW, **a 100 MW hall is 300-plus cabinets rather than the ~118 modules this note previously assumed**, against roughly two GE frames or ten Wärtsilä 50SG engines for the same output. Density (100 MW/acre, ~2x a turbine or engine plant), no combustion, no process water, sub-65 dBA at 10 ft and a 12–18 psig gas feed (against the 300–500 psig and on-site compression a heavy-duty frame demands) are what the customer buys; the count of independently-fallible cabinets is what he inherits.
+
+**Revenue segmentation (FY2025 ~$2.02B), and where the annuity actually is.**
+
+| Segment | FY25 | Gross margin | Notes |
+|---|---|---|---|
+| Product | ~$1.53B (76%) | mid-30s% | Q2'26 product revenue $935.4M, +215% YoY, now **88% of the quarter** [8-K] — the mix is getting *more* hardware, not less |
+| Service (LTSAs) | ~$228M | **~10% in FY25, from −1% in FY24 (+$24.3M)** [web: multiple] | 10–20yr O&M plus stack replacements. Real revenue, near-zero profit: the razor blades currently pay for themselves and nothing more |
+| Installation | ~$204M | *negative* | **"Power Connect" (19 Aug 2026), a pre-wired, pre-tested skid, targets >40% less on-site install time** [IR] — the first direct attack on this line |
+| Electricity (PPA/EaaS) | ~$60M | thin | Legacy PPA losses deconsolidated |
+
+The service line is the part of the story that a "razor-and-blade" framing gets wrong. Ten percent gross margin on $228M is ~$23M of gross profit against a ~1.5 GW installed base across 1,200-plus sites, which is not an annuity compounding underneath a hardware cycle, it is a cost-recovery contract that has only just crossed breakeven, and it will stay that way until stack life extends far enough that a replacement cycle stops consuming the fee that was collected to fund it. **We should stop underwriting the LTSA as the durable back half of the business until service gross margin is above 25% on a base twice this size.**
+
+### Capacity is the revenue model: what 2 GW actually converts into
+
+Bloom's revenue is close to a linear function of factory throughput, which makes the 2030 ramp arithmetic unusually legible for a growth name. Bloom's own initial FY26 guide of $3.1–3.3B was set against roughly 1 GW of shipped capacity, giving a blended conversion of **~$3.2B of revenue per GW/yr of nameplate** [est., derived from guide-to-GW mapping], of which ~88% is product at Q2 mix.
+
+| Year | Nameplate | Revenue capacity at ~$3.2B/GW | Incremental capex to get there |
+|---|---|---|---|
+| 2026 (exit) | 2 GW | ~$6.4B | ~$100M committed [10-K] |
+| 2028 | 3–4 GW | ~$10–13B | ~$100–150M and 6–9 months per GW [web: fool.com] |
+| 2030 (Fremont building ceiling) | **~5 GW** [10-K] | **~$16B** | ~$300–450M cumulative from here |
+
+Three things fall out of that table, and they are not the things the bull case emphasises. First, the FY26 guide of $3.9–4.2B against ~1 GW of nameplate means Bloom is already running the line above its stated rating, so the 2 GW exit is a catch-up to demand already booked rather than capacity built ahead of it. Second, the capital intensity of capacity is trivially low: $100–150M buys a gigawatt that carries ~$3.2B of annual revenue, a roughly 4% capital-to-revenue ratio that would be an extraordinary ROIIC statistic ([[Generalist - Overview|G-7]]) if the returns were durable, and is instead the clearest evidence that **the factory is not the moat**, since $450M and two years is a rounding error for GE Vernova, Caterpillar or Doosan should the SOFC layer ever prove worth contesting. Third, the widely-repeated "25 GW" number is doing double duty in Bloom's own disclosure: the 30 Jul 2026 8-K rebutting the short report claims "clear visibility into our supply chain to support production of **25GW of fuel cells per year**", while Sridhar on the Q2 call cited visibility on **25 GW of deployments** over "a decade or so", answering a question about scandium. A supply-chain capability 12–25x the physical line, and a decade-long demand pipeline, should not share a headline figure.
+
+### What the capacity is bidding into: sizing the shortage that actually reaches Bloom
+
+The power shortage is enormous and the fuel-cell-addressable slice of it is not. Working from the outside in:
+
+| Layer of the shortage | Size | Bloom's access |
+|---|---|---|
+| US datacenter gross demand growth | +21 GW (2026) → **+84 GW (2030)** [[Research/2026-08-13 - BE VRT - US Grid Constraints 40GW BTM Datacenter 2028 - deep-dive\|vault]] | Indirect |
+| Announced on-site (BTM) gas generation | **~101 GW announced** [web: projectfinance.law]; BTM equipment TAM crosses **50 GW/yr by 2029** [[Research/2026-08-13 - BE VRT - US Grid Constraints 40GW BTM Datacenter 2028 - deep-dive\|vault]] | Contested by RICE, aero and HD frames |
+| Datacenter fuel-cell demand, all chemistries | **10.4 GW cumulative 2026–2030** (Rystad) [web: rystadenergy.com]; sector revenue ~$2.8B (2025) → **~$30B (2030)** | Bloom holds effectively the whole visible SOFC book |
+| Bloom nameplate over the same window | 2 GW/yr from EOY-26, ~8 GW cumulative 2027–30 | — |
+
+Bloom's exit-2026 factory is sized at roughly **77% of the entire five-year fuel-cell datacenter demand pool that Rystad forecasts**, and the Fremont building's ~5 GW ceiling is twice that pool. The binding constraint on the 2030 revenue ramp is therefore neither manufacturing nor capital, it is whether SOFC's ~4% slice of the BTM equipment TAM widens, and that turns on permitting rather than on physics: at $2.00–2.50/MMBtu contracted BTM gas an engine or a combined-cycle frame beats Bloom on fuelled cost, so the slice only widens where combustion cannot be permitted at all. Consensus modelling of ~$8B of revenue by 2029 quietly requires Bloom to absorb nearly the whole forecast pool with no share left for Doosan, Elcogen, Bosch or FuelCell Energy, and with the forecast itself unrevised.
+
+The disconfirming reading, which we should hold open rather than resolve: Rystad's 10.4 GW predates Oracle's 2.8 GW, AEP's 1 GW and Nebius's 300 MW New Jersey selection, so three customers already account for ~40% of a five-year pool, and if air-permit denials proliferate on the Project Jupiter template (whose gas lateral has itself now slipped to 2027 [web: sourcenm.com]) then no-combustion becomes a regulatory monopoly rather than an engineering preference and the slice re-rates violently upward. The tell is not order announcements, it is the ratio of permitted combustion megawatts to denied ones in the constrained jurisdictions.
+
+### Where the box is still worse than the thing it replaces
+
+| Dimension | Bloom | Traditional source | Why it bites |
+|---|---|---|---|
+| **Fuelled cost** | 53–65% LHV, heat rate 5,811–7,127 Btu/kWh HHV | GE 7HA-class CCGT 54–57% net; Wärtsilä/INNIO RICE 47–49% | Bloom's own TCO exhibits run **$5.00–9.50/MMBtu gas and compare against OCGT or microturbines, never CCGT**; at the $2.00–2.50 BTM contract gas the vault observes, the efficiency premium stops paying for the capex premium |
+| **Reliability tier** | Sep-2025 flagship quotes **99.9% (three nines)**, down from "up to six nines" in the 2018 two-pager | Hyperscale primary-power spec is 99.995% / Tier IV, N+3 to N+4 | Three nines is Tier III. Bloom markets Tier-IV-*equivalent* configurations, but the flagship datasheet number is the one that gets underwritten |
+| **Measured degradation** | Hunterbrook's second report (late Jul 2026) metered **37 NYSERDA systems and found all 37 below the efficiency benchmark at a median of 20 months, with one on pace to last five years**; Bloom paid **$18M of performance-guarantee shortfalls in FY25 and $8.4M in Q1'26 alone** [web: hntrbrk.com] | Turbine heat-rate decay is measured in tenths of a percent per year and reversed by a hot-gas-path overhaul | Not yet rebutted on the performance claims: Bloom's 8-K answered the accounting and scandium allegations and was silent on efficiency, output and lifespan |
+| **Load following** | Stack cannot follow load; 40→100% transients are carried by **supercapacitor banks** that the stack then recharges | RICE reaches full load in 45s–2min natively; aero frames in 5–10 min | AI training loads swing hard, so the transient response is bought as a separate bolted-on subsystem |
+| **Cycling and start-up** | DOE-listed SOFC constraints: high-temperature corrosion, long start-up, **limited shutdown cycles** | Turbines and engines start and stop as often as required | A machine that must run continuously has no value as reserve or peaking capacity, which removes a revenue option turbine owners hold |
+| **Carbon, versus the real comparator** | 818 lb CO₂/MWh | Turbine with SCR 1,238 (−34%); **gas engine 957 (−14%)** | The headline decarbonisation claim shrinks to 14% against the machine Bloom actually loses bids to |
+| **Parts count** | 300-plus ES 6.5 cabinets per 100 MW | Two HD frames, or roughly ten large engines | Field labour, spares logistics and the negative-margin installation line all scale with cabinet count |
+| **Fuel dependency** | Firm gas plus a pipeline lateral | Identical exposure for RICE and turbines | No relative advantage. BTM gas demand of ~6.1 Bcf/d by 2030 puts Bloom in the same lateral-construction and firm-transport queue as everyone else |
+
+The genuine, non-marketing advantages that survive this list are narrow and real: no combustion permit (the Project Jupiter swap was ~37 tpy NOx against a turbine request of 250–388 tpy), 100 MW/acre, no process water, near-flat part-load efficiency, and a 50–90 day clock from order to power. Each of those is a siting and timing advantage rather than an operating-cost advantage, which is why the thesis reads Bloom as a time-to-power arbitrage and not a layer monopoly.
+
+**Financing is the fourth business, and the one that most distorts the reported numbers.** Most datacenter deals route through Brookfield ($5→$25B partnership) and comparable vehicles as Electricity or Power-as-a-Service, so the customer pays per MW rather than up front. This widens addressable demand to counterparties who could never write the cheque, and it concentrates related-party and counterparty exposure while allowing financing capacity to be recognised through reported product revenue (Q1'26 related-party sales $373M). The solid-oxide electrolyser line (SOEC) remains optionality, immaterial and impaired by hydrogen defunding.
 
 ## Industry Context
 
@@ -159,11 +216,11 @@ Bloom is the only scaled commercial SOFC; that fact is real and is why Rystad co
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$50–54B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
+| Market Cap | ~$63B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
 | EV/Revenue | ~12–13x FY26E / ~16x TTM | EV ~$50–54B (net debt roughly neutral); FY26E rev ~$4B; TTM ~$3.1B |
-| Revenue Growth | +166% Q2'26 YoY; FY26E ~+95% | FY25 $2.02B → FY26E $3.9–4.2B guide (raised twice) |
-| Gross Margin | ~34% non-GAAP (2026E); ~30% GAAP | Install segment negative; product margin flattered by PPA deconsolidation |
-| FCF Yield | ~0–0.5% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
+| Revenue Growth | +37% YoY | FY25 $2.02B → FY26E $3.9–4.2B guide (raised twice) |
+| Gross Margin | ~31% | Install segment negative; product margin flattered by PPA deconsolidation |
+| FCF Yield | ~1.0% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
 | Forward P/E | ~60–67x | FY26 non-GAAP EPS guide $2.55–2.85; GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
 | Price/Book | ~50–55x | Book ~$2.75/sh; ~293M shares (+36% over 3yr — dilution) |
 
@@ -211,10 +268,11 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 
 - **Models applied:** [[Generalist - Overview]] (base rates [G-10], Perez cycle [G-4], reflexivity [G-3], ROIIC/runway [G-7], Jevons [G-14], expectations investing [G-13]); [[Lens - Value Layer Monopoly]]; [[Lens - Automation & AI Readiness]]; [[Lens - Management and Culture]].
 - **Triggers that fired (hypotheses to test, not verdicts):**
-  - **VLM · layer test, WEAK FIT:** Bloom owns the "scaled commercial SOFC platform" layer but fails non-rivalry / near-zero-marginal-cost (hardware, real per-unit cost, stack degradation), and durability is contestable (turbine/grid/SMR catch-up). AI overlay = infrastructure (power) but a manufactured toll, not an information toll: scarcity rent rather than monopoly. Hypothesis: timing arbitrage, not durable layer.
+  - **VLM · layer test, WEAK FIT:** Bloom owns the "scaled commercial SOFC platform" layer but fails non-rivalry / near-zero-marginal-cost (hardware, real per-unit cost, stack degradation), and durability is contestable (turbine/grid/SMR catch-up). AI overlay = infrastructure (power) but a manufactured toll, not an information toll: scarcity rent rather than monopoly. Hypothesis: timing arbitrage, not durable layer. **Reinforced 2026-08-31 (Business Model deepen):** the capacity barrier is ~$100–150M and 6–9 months per GW, so ~$450M and two years takes any scaled OEM to Bloom's 5 GW Fremont ceiling; a layer defended by $450M of assembly capex is not a layer.
   - **Generalist [G-4] · Perez frenzy/installation:** stock-funded, reflexive, over-funded infrastructure, the kind that installs capacity deployment-phase winners later use cheaply; the builder can lose while the datacenters it powered compound.
+  - **Generalist [G-7] · ROIIC / runway, fired 2026-08-31:** capacity converts at ~$3.2B of revenue per GW/yr against $100–150M and 6–9 months of capex per incremental GW, roughly 4% capital-to-revenue. Hypothesis to test: the incremental returns are genuinely exceptional *and* the runway is short, because Fremont's building ceiling (~5 GW/yr, ~$16B of revenue capacity) is reached for ~$450M, after which growth needs a new site, not a new line. Falsifier: Bloom announces a second multi-GW campus with committed anchor orders rather than filling Fremont.
   - **Generalist [G-10] · base rates:** sub-scale hardware manufacturer at ~55× book / 16–17× FY26 sales. The right reference class is generation OEM (INNIO 6.6× sales on the same BTM TAM; Wärtsilä ~3×; CAT/CMI 2.6–5×), not SOFC cousins (FCEL/PLUG 4–10× on <$1B revenue) and not a software platform. Sustained >100% growth + margin expansion through a demand digestion is a rare outlier the price already assumes.
-  - **Generalist [G-13] · expectations investing:** the price embeds durable winner-take-most primary-power adoption; the single variable to isolate is audited backlog conversion (RPO), not TAM.
+  - **Generalist [G-13] · expectations investing:** the price embeds durable winner-take-most primary-power adoption; the single variable to isolate is audited backlog conversion (RPO), not TAM. **Sharpened 2026-08-31:** consensus ~$8B of revenue by 2029 requires Bloom to absorb close to 100% of Rystad's 10.4 GW cumulative 2026–2030 datacenter fuel-cell pool, leaving nothing for Doosan / Elcogen / Bosch / FCEL and assuming the forecast is not revised; the price therefore embeds a share assumption, not just a conversion assumption.
   - **Generalist [G-14] · Jevons:** cheaper on-site power expands the pool of siteable AI load (supports demand), but the gain accrues to whoever owns the durable layer, not necessarily the interchangeable-hardware builder.
   - **Automation Lens · energy/industrials overlay, Anti-fit/bounded:** Bloom is a demand beneficiary of AI, not an operating-leverage automation story; down-weight any "AI-readiness" margin narrative.
   - **Management & Culture [MC-1] · gates: Gate 1 pass (BTM SOFC / time-to-power feed live 2026); Gate 2 fail (2025–26 re-rate already prices the pipeline as AI-power platform) → lens inert as conviction modifier.**
@@ -240,9 +298,12 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 - [[Research/2026-08-13 - Datacenter Capacity Cancellation Myth - deep-dive]]
 - [[Research/2026-07-17 - Power 10x Musk Turbine Bet AI Bottleneck - deep-dive]]
 - [[Research/2026-07-29 - LEGO Modular Datacenter Construction - deep-dive]]
+- [[Research/2026-08-31 - BE - Capacity Revenue Ramp and Product Inferiority Deep Dive]]: capacity→revenue arithmetic (~$3.2B per GW/yr; ~5 GW Fremont ceiling ≈ $16B; $100–150M per incremental GW), Rystad's 10.4 GW 2026–30 fuel-cell demand pool as the binding constraint rather than the factory, and the unrebutted Hunterbrook #2 metered-degradation dataset
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Market Cap ~$50–54B→~$63B. Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20260902-221139)]]
 ### 2026-07-29
 - Initial thesis created. Conviction: low — real power bottleneck + 166% Q2 growth, but priced ~55x book / ~12x fwd sales as a durable toll while backlog is 40x audited RPO ($20B vs $492.6M), the deployment-speed edge decays as turbine supply normalizes into the 2028–29 AI-capex digestion, and the Value-Layer-Monopoly lens scores WEAK FIT (scarcity rent, not monopoly).
 
@@ -269,3 +330,8 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: 2025–26 re-rate already prices BTM pipeline); founder 2.0%, no dual-class, PSU is product-revenue/GM not ROIC, Form 4s sales. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+
+### 2026-08-31
+- Deepened Business Model & Product Description: capacity is not the binding constraint on the 2030 ramp. 2 GW exit-2026 nameplate is ~77% of Rystad's entire 10.4 GW cumulative 2026–30 datacenter fuel-cell pool, capacity costs $100–150M/GW against ~$3.2B/GW of revenue (so the factory is not the moat), service GM is only 10%, and Hunterbrook's metered NYSERDA data (37/37 systems below the efficiency benchmark at a median 20 months; $18M FY25 + $8.4M Q1'26 performance-guarantee payments) remains unrebutted by Bloom's 8-K.
+- Conviction unchanged (low, draft): the bear leg is now better evidenced (share assumption embedded in price, measured degradation, 10% service margin), while the bull falsifier sharpens to permitting scarcity rather than backlog size. Mental Models side-update: [G-7] fired; VLM + [G-13] sharpened. Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-deepen 2026-08-31-154944)]]

@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: MRVL
 source: vault synthesis — [[Research/2026-04-23 - Insight Surface Scan.md]] Opportunity 5
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
 > **Prompt:** *What is Marvell's upside from its earlier move in silicon photonics and adjacent areas. What advantage, if any, does Marvell have over Broadcom in this area. How much market share could Marvell achieve in broader photonics and especially CPO.*
@@ -47,6 +47,9 @@ At $222.02 (Aug 14 close, ~$194B cap) MRVL is -33% off its June 22 peak of $329.
   - **Variant:** The loss was execution-driven (Trainium 2 RDL interposer defects Alchip had to fix): a design-services firm failing the advanced-packaging hand-off that defines the category. The 500K allocation is aspirational, contingent on Trainium 2.5 mass-production performance, and unconfirmed. Three validation events decide whether the credibility gap closes: Trainium 4 socket assignment, Google contract form (signed vs talks), Microsoft Maia re-engagement scope. The EAM-lacks-COUPE-PDK gate on Celestial is the same class of hand-off risk.
   - **First confirming observable [2026-11/12]:** AWS re:Invent: T4 design-partner disclosure and any T3 Marvell-packaged confirmation.
   - **Falsifier:** T4 co-lead awarded to Marvell + ≥400K-unit T3 allocation confirmed in production: execution credibility restored, insight retired.
+
+- **Worth-paying-up optical seat (Sep 2026):** Damnang’s substance-vs-expectation map places MRVL in Worth-paying-up for Photonic Fabric / scale-up optics — negative gap sizes the position and closes on optical revenue growth, not on waiting for a cheaper multiple; Aug 27 −14% Google slip tagged as fiscal-calendar/customer-timing noise ([[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]).
+
 
 ## Outstanding Questions
 
@@ -198,12 +201,12 @@ Comparable scale references: Nvidia NVLink franchise generates ~$3–4B in fabri
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$194B | $188.30 Jul 16 2026 close; -8.7% on the day, -43% off $329.88 peak (Jun 22) |
-| EV/Revenue (TTM) | ~22x | EV $166B / TTM revenue $8.7B |
-| Revenue Growth | FY26 +42% ($8.19B); Q1 FY27 +28% ($2.418B); Q2 printed $2.739B (+37% / +13% QoQ) | FY27 and FY28 outlooks raised on 27 Aug call; FY28 ~$18B (+$1.5B vs prior-quarter outlook); custom silicon >$10B FY29 still Investor Day |
-| Gross Margin | GAAP 53.1% / non-GAAP 58.9% (Q2 FY27 printed); Q3 non-GAAP GM guided 57.5–58.5% | Custom-mix + LPO transition compressing; Insight #1 mix-drag now a dated Q3 observable |
+| Market Cap | ~$184B | $188.30 Jul 16 2026 close; -8.7% on the day, -43% off $329.88 peak (Jun 22) |
+| EV/Revenue (TTM) | ~23x | EV $166B / TTM revenue $8.7B |
+| Revenue Growth | +42.09% | FY27 and FY28 outlooks raised on 27 Aug call; FY28 ~$18B (+$1.5B vs prior-quarter outlook); custom silicon >$10B FY29 still Investor Day |
+| Gross Margin | 51.4% | Custom-mix + LPO transition compressing; Insight #1 mix-drag now a dated Q3 observable |
 | FCF Yield | ~0.9% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
-| Forward P/E | 55x FY27E ($4.05) / 36x FY28E ($6.24) / 24x FY29E ($9.16) | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
+| Forward P/E | 50.20x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
 | Data Center Revenue | Q2 FY27 $2.172B (+46% YoY / +18% QoQ, 79% of sales); Q1 $1.83B (76%) | Communications and Other $567.8M (+10% YoY / −3% QoQ) |
 | Consensus FY28 Revenue | Street was ~$16.7B on the prior $16.5B company outlook; call now ~$18B | Second consecutive FY28 raise; Investor Day 6 Oct 2026 will reset the long-term model |
 
@@ -351,6 +354,23 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Celestial as memory-disaggregation not CPO re-skin; 1.6T LPO/DSP owned optical layer
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Day-3 networking adjacency (Spectrum-X / Thor); not a Celestial or custom-silicon print
 - [[Research/2026-08-29 - MRVL - Q2 FY27 Record Revenue FY28 Raise - news]]: Q2 FY27 $2.739B / DC 79%; Q3 ~$3.15B; FY28 raise ~$18B on scale-up optics/switching
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: Daily restates Google timing / $120B-as-ceiling; reject source $1.87B vs vault $2.739B Q2
+
+- [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]]: In-package Ethernet NICs are Meta/Broadcom content; MRVL fabric optionality is second-order if Scale-Up Ethernet standardises
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: MediaTek joins Fusion custom-silicon supporter list (with Marvell/ALAB/Samsung/Alchip); containment set widens
+
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip reportedly Google TPU ASIC partner (CTEE/TechSoda); unconfirmed; supplier-spread watch vs AVGO/MRVL
+
+- [[Research/2026-09-03 - MRVL - Optics Still Driving AI Business More Than Custom Chips - news]]: TPM mix Q2 AI ~1.4B optics vs ~425M XPUs [1x]; Murphy FY27 12B / FY28 18B restated; Celestial HW ~150M of ~300M FY28 scale-up
+- [[Research/2026-09-03 - AVGO - Q3 FY2026 Earnings AI Chip Sales Tripled - earnings]]: Fool recap of last-month Google/Marvell custom-chip deal as dual-source procurement (Insight #1); not a signed MPU/TPU 8-K
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Ethernet/optics attach vs platform lock; CPO can grow bandwidth while shrinking pluggable $
+- [[Research/2026-09-04 - AVGO - Anthropic Largest XPU Customer FY27 FY28 Roadmap - news]]: Anthropic–AVGO XPU roadmap print — peer custom-silicon demand confirmation; MRVL optics/custom mix still separate
+
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — MRVL in Worth-paying-up (Photonic Fabric / scale-up optics); negative expectation gap sizes position, closes on optical revenue growth; Aug 27 −14% Google slip = timing noise not optical-thesis crack
+
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: $2bn Nvidia cheque inside ≥$6.5bn photonics sleeve (Lumentum/Coherent/Marvell) — architecture-lock / switching-cost colour
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — Marvell 64G bidi D2D named on Samsung HBM base-die real-PHY list (UCIe/NVLink D2D/Broadcom MAX/Elyian) — D2D/Photonic Fabric adjacency color, not Celestial win/loss
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS end-2027 capacity →260k wpm; CPO Insertion-2 test bottleneck; CoPoS MP 2028
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -451,3 +471,34 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Map puts MRVL on layers 1/6/9/19 — Celestial as memory-disaggregation (Insight #2) and 1.6T LPO/DSP as the owned optical layer (Insight #4); 'no such thing as a CPO stock' — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: Day 3 networking recap is Spectrum-X / BlueField-4 / Thor adjacency (Insight #2 falsifier neighborhood), not a Celestial PO or custom-silicon print — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
 - [[Research/2026-08-29 - MRVL - Q2 FY27 Record Revenue FY28 Raise - news]]: Record Q2 $2.739B (+37% YoY), DC $2.172B / 79% of sales; Q3 guide $3.150B ±5% (~15% QoQ) with non-GAAP GM 57.5–58.5% (Insight #1 mix-drag print); call FY28 ~$18B (+$1.5B QoQ, ~50% company / >60% DC) on 1.6T DSP + 51.2T scale-out doubling + NPO/CPO 'and, not an or' + CXL high volumes — HIGH legs 2–3 / LOW / CLOSE no-touch — conviction unchanged (medium).
+
+### 2026-09-01
+- [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: Beat + raise restated; Next Platform frames widely cited $120B as multi-year cumulative not near-term booking — corroborates OQ#1 / Insight #1 timing; do NOT adopt source $1.87B vs vault IR $2.739B — conviction unchanged (medium).
+- [[Research/2026-09-01 - NVDA AVGO MRVL - Meta MTIA 300 Ethernet NIC Accelerator - news]]: Meta-class package Ethernet NICs are a directional Ethernet Scale-Up datapoint for Insight #3 / OQ#4 (ESUN/UEC/Teralynx vs Fusion); source does not name Marvell as MTIA NIC/SerDes/switch supplier. HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: Kimball lists MediaTek alongside Marvell as Fusion custom-silicon supporters — widens the contained set rather than privileging Marvell's seat. OCP Global Summit Oct 2026 remains first confirming observable. CLOSE leg 4 (UALink ≥50% CY28) unmoved (Helios is one AMD rack, not a hyperscaler share). HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
+- Cross-thesis signal via [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: Insight #3 (Fusion as UALink containment) — MediaTek is a new design-services competitor inside the same Nvidia perimeter Marvell already occupies. Review §Industry Context / Insight #3.
+
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue (TTM) ~22x→~23x. Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20260902-215438)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20260902-214938)]]
+- Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20260902-213905)]]
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Revenue Growth FY26 +42% ($8.19B); Q1 FY27 +28% ($2.418B); Q2 printed $2.739B (+37% / +13% QoQ)→+42.09%. Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20260902-213207)]]
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip named as another Google TPU design-services competitor beside signed MRVL commercial seat — Medium Google-seat competition, not LOW BRCM+MTK lockout — conviction unchanged (medium).
+
+### 2026-09-03
+- [[Research/2026-09-03 - MRVL - Optics Still Driving AI Business More Than Custom Chips - news]]: TPM mix: Q2 AI ~1.4B optics vs ~425M XPUs [1x]; Murphy FY27 12B / FY28 18B restated; Celestial HW ~150M of ~300M FY28 scale-up vs 1B thesis run-rate — author mix not a slip; HIGH Google-contract unfired.
+- [[Research/2026-09-03 - AVGO - Q3 FY2026 Earnings AI Chip Sales Tripled - earnings]]: Fool recap restates last-month Google/Marvell custom-chip deal as dual-source procurement (Insight #1); not a signed MPU/TPU 8-K — HIGH leg 1 unfired; opposite of LOW lockout.
+
+### 2026-09-04
+- [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Same data-movement share thesis as AVGO — Ethernet/optics attach vs platform lock; CPO architecture risk on pluggable content — conviction unchanged (medium).
+- [[Research/2026-09-04 - AVGO - Anthropic Largest XPU Customer FY27 FY28 Roadmap - news]]: Peer AVGO — Anthropic largest XPU customer / FY27–28 roadmap full; demand-outstrips-supply colour for custom seat, not a Marvell award change — conviction unchanged (medium).
+
+### 2026-09-06
+- [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — Worth-paying-up classification for Photonic Fabric/scale-up optics; gap sets size not veto; Google FY29 slip tagged fiscal-calendar noise — conviction unchanged (medium).
+
+### 2026-09-07
+- [[Research/2026-09-07 - NVDA NBIS SPCX MRVL - Equity Portfolio Hits 99bn Flywheel - news]]: Nvidia ≥$6.5bn photonics sleeve includes $2bn Marvell — Chhabra switching-cost / CUDA-path colour, not a new XPU award; CLOSE fabric legs unfired — conviction unchanged (medium).
+
+### 2026-09-08
+- [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: Named on Samsung HBM base-die D2D PHY list — supportive adjacency, not a design-win print — conviction unchanged (medium).
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS 260k + CPO Insertion-2/3 test bottleneck — optics/custom attach timing constraint; tool lead times ~2y — conviction unchanged (medium).

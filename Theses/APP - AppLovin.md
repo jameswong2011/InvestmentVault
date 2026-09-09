@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Mobile Advertising Technology
 ticker: APP
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-09-02
 ---
 > [!tip] 2026-04-28 → Addressed 2026-04-28
 > **Prompt:** *Summarise the short case as compiled from short seller reports.*
@@ -124,9 +124,9 @@ Short sellers will continue publishing. The thesis-determining variable is wheth
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$507 | Down ~32% from ATH $745 (Sep 2025); 52wk range $222–$746 |
-| Market Cap | ~$170B | |
-| Forward P/E | ~31x | On FY2026E EPS ~$14–15 |
+| Stock Price | ~$312 | Down ~32% from ATH $745 (Sep 2025); 52wk range $222–$746 |
+| Market Cap | ~$105B |  |
+| Forward P/E | ~20x | On FY2026E EPS ~$14–15 |
 | PEG Ratio | ~0.51 | Undervalued relative to growth rate |
 | FY2025 Revenue | $5.48B | +70% YoY |
 | FY2025 Net Income | $3.33B | +111% YoY |
@@ -211,6 +211,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 
 ## Log
 
+### 2026-09-02
+- Numbers refresh: 3 metrics updated, 3 material. Largest Δ: Stock Price ~$507→~$312. Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20260902-220227)]]
 ### 2026-04-28
 - Addressed user callouts: APP — compiled four-claim short case (incrementality, TOS/SEC, churn, governance) with synthesis table into expanded §Industry Context → Short-Seller Attacks subsection — conviction unchanged.
 

@@ -86,7 +86,7 @@ MediaTek (founded 1997, spun out of UMC; Hsinchu, Taiwan) is a fabless SoC desig
 **Structural forces reshaping the industry:**
 - AI inference migrating from merchant GPU to custom ASIC (TrendForce: custom-ASIC revenue +45% in 2026 vs GPU +16%), enlarging the design-services TAM MediaTek is entering (management's 2027 SAM estimate: ~$80B; data-center ASIC market ~$70B by 2028).
 - Hyperscaler multi-sourcing fragmenting the ASIC design-partner base: a pricing-power risk to Broadcom and the opportunity for MediaTek (Google now runs a four-partner chain: Broadcom + MediaTek + Marvell + TSMC).
-- Mobile SoC commoditizing under Chinese vertical integration (XRing and peers), pushing self-developed silicon from ~30% to ~60% of Chinese-brand volume and forcing an expected 10-15% decline in merchant mobile-chip prices.
+- Mobile SoC commoditizing under Chinese vertical integration (XRing and peers), pushing self-developed silicon from ~30% to ~60% of Chinese-brand volume and forcing an expected 10-15% decline in merchant mobile-chip prices. Nvidia's expanded MediaTek partnership (custom XPUs on pre-validated NVLink Fusion into MGX racks; $3.5B convertible [web: datacenterknowledge.com]) puts MediaTek on the Fusion custom-silicon supporter list with Marvell / Astera Labs / Samsung / Alchip — a design-and-packaging channel, not a named second DC customer.
 
 ## Key Metrics
 
@@ -111,7 +111,7 @@ Data-center ASIC compounds from ~$2B (2026) toward $7-12B (2027, at a 10-15% sha
 
 ## Bear Case
 
-The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross margin (HBM/CoWoS pass-through), diluting group GM toward the low-40s; "ASIC > mobile by 2027" proves revenue-vanity with flat EPS. Google (the near-sole anchor, and by design the party whose whole purpose in hiring MediaTek is to cap silicon pricing) dual-sources aggressively and, in the 2028-29 AI-capex digestion ([[Macro & Technology/Sustainability of AI Capex]]), trims TPU volume; MediaTek's single-customer design-services backlog reprices like every other second-source. Simultaneously the mobile base erodes: Xiaomi XRing plus Chinese self-development (30%→60%) strip flagship sockets, the ~200% memory-cost surge and 10-15% price declines compress margins, and China subsidy-fade triggers an inventory correction. Growth decelerates, margins fall, and the multiple compresses from 55x toward its 15-20x history: the stock halves even if revenue grows. The $5B financing amplifies the downside if ASIC ROIIC disappoints.
+The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross margin (HBM/CoWoS pass-through), diluting group GM toward the low-40s; "ASIC > mobile by 2027" proves revenue-vanity with flat EPS. Google (the near-sole anchor, and by design the party whose whole purpose in hiring MediaTek is to cap silicon pricing) dual-sources aggressively and, in the 2028-29 AI-capex digestion ([[Macro & Technology/Sustainability of AI Capex]]), trims TPU volume; MediaTek's single-customer design-services backlog reprices like every other second-source. Simultaneously the mobile base erodes: Xiaomi XRing plus Chinese self-development (30%→60%) strip flagship sockets, the ~200% memory-cost surge and 10-15% price declines compress margins, and China subsidy-fade triggers an inventory correction. Growth decelerates, margins fall, and the multiple compresses from 55x toward its 15-20x history: the stock halves even if revenue grows. The $5B financing — now with Nvidia named as a $3.5B convertible-bond taker into the MediaTek NVLink Fusion custom-XPU channel [web: datacenterknowledge.com] — amplifies the downside if ASIC ROIIC disappoints. The convert is also a Fusion-containment payment: it does not name a second hyperscaler ASIC anchor (OQ#2 still open) and it rents Nvidia's scale-up fabric beside Arm above and TSMC below (Insight #3).
 
 ## Catalysts
 
@@ -169,6 +169,9 @@ The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross marg
 - [[Research/2026-04-24 - Thomas Kurian on TPU Capacity Anthropic Hosting and Agentic Chip Design - video-transcript]]: Google TPU strategy + agentic chip design
 - [[Research/2026-06-02 - Datacenter CPU Landscape 2026 - deep-dive]]: Arm PC / server-CPU context for N1X
 
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: Nvidia $3.5B MediaTek convertible + Fusion/MGX custom-XPU channel; no named DC customer; OQ#2/#3 unanswered
+
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip reportedly Google TPU ASIC partner (CTEE/TechSoda); unconfirmed; supplier-spread watch vs AVGO/MRVL
 ## Log
 
 ### 2026-08-04
@@ -177,3 +180,9 @@ The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross marg
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); 55x already prices ASIC pipeline. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-01
+- [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: Nvidia takes $3.5B of MediaTek convertibles and expands Fusion/MGX custom-XPU design/packaging — names Nvidia as the $5B-financing taker the bear case lacked; does not print a second hyperscaler ASIC anchor (OQ#2) or defensible packaging IP (OQ#3); HIGH/LOW/CLOSE no-touch — conviction unchanged (medium). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-sync 2026-09-01-131302)]]
+
+### 2026-09-02
+- [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Google TPU supplier-set reportedly adds Alchip beside MediaTek/Marvell/Broadcom — second-seat competition colour, not a MediaTek award change — conviction unchanged (medium).
