@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 snapshot_of: "[[Theses/NET - Cloudflare]]"
 snapshot_date: 2026-08-28
 snapshot_trigger: sync

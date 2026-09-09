@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/AMD - Advanced Micro Devices]]"
 snapshot_date: 2026-08-27
 snapshot_trigger: sync
 snapshot_batch: sync-2026-08-27-094232
-publish: true
+publish: false
 date: 2026-04-21
 tags: [thesis, semiconductors, AMD]
 status: active

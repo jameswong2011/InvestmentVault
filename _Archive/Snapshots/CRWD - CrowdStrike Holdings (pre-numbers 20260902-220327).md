@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-04-22
 tags: [thesis, cybersecurity, CRWD]
 status: monitoring

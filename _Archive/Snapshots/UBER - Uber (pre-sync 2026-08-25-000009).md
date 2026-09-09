@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/UBER - Uber]]"
 snapshot_date: 2026-08-25
 snapshot_trigger: sync
 snapshot_batch: sync-2026-08-25-000009
-publish: true
+publish: false
 date: 2026-04-15
 tags: [thesis, uber, UBER, consumer-digital, rideshare, delivery, autonomous-vehicles]
 status: active

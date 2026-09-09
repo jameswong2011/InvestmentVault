@@ -3,7 +3,7 @@ snapshot_of: "[[Sectors/Neoclouds & GPU-as-a-Service]]"
 snapshot_date: 2026-08-26
 snapshot_trigger: compare
 snapshot_batch: compare-2026-08-26-015403-neoclouds-gpu-as-a-service
-publish: true
+publish: false
 date: 2026-05-15
 tags: [sector, moc, neoclouds, GPU-as-a-Service, AI-infrastructure]
 status: active
