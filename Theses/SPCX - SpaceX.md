@@ -183,6 +183,8 @@ The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a 
 
 ## Related Research
 
+
+- [[Research/2026-09-09 - SPCX - NDX Reweight 12.4B Passive vs 2.3B Unlock - news]]
 - [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]]: 2027 GW counts need a delivered turbine or signed ESA; Bastrop blades foundry is the upstream layer that actually gates turbine output
 - [[Research/2026-08-28 - SPCX - 100B Louisiana Starbase Spaceport - news]]
 - [[Research/2026-08-31 - SPCX - Lockup Release Calendar Group1 Through Dec 2026 - news]]: Group-1 424B4 calendar (9/24 Sep, 9/24 Oct, post-Q3 28%, 8 Dec); permission≠sell-through; 6 Aug +6% absorb; 9 Sep next falsifier
@@ -291,3 +293,6 @@ The High-multiple pool is the unproven one. AI capex at $15.8B/quarter builds a 
 
 ### 2026-09-08
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B tally restates SpaceX ≤$45B / $1.25B/mo through 2029 + 90-day cancel — CSA confirmation inside pre-IPO stack, not a new contract — conviction unchanged (medium).
+
+### 2026-09-09
+- [[Research/2026-09-09 - SPCX - NDX Reweight 12.4B Passive vs 2.3B Unlock - news]]: NDX free-float reweight ~1.25%→~1.51% effective 21 Sep; JPM ~$12.4B passive buy vs >2.3B still-to-unlock by mid-Nov Q3 — flow/supply map, not CSA print — conviction unchanged

@@ -1,6 +1,6 @@
 ---
 publish: false
-date: 2026-09-08
+date: 2026-09-09
 tags: [meta, hot-cache]
 ---
 # Hot Cache — Last Updated: 2026-09-08 ($surface active-book + prior file-specified sync)
@@ -14,16 +14,15 @@ tags: [meta, hot-cache]
 *Previous 2026-09-07:* Active-book inflections and memory stress-test priorities; conviction unchanged. [[Research/2026-09-07 - Insight Surface Scan]].
 
 ## Latest Sync
-- **NVDA**: InferenceX CUDA-moat stress + Samsung HBM4 base-die + Anthropic residual GW + CoWoS 260k — conviction unchanged (high)
-- **AVGO**: InferenceX TPU path + Anthropic TPU/Broadcom-design seat + CoWoS/CPO timing — conviction unchanged (high)
-- **000660**: Samsung captive base-die vs TSMC-outsource; <10-day inventories; Anthropic HBM4 colour — conviction unchanged (medium)
-- **SNDK / 285A**: Inventory squeeze + Apple–Kioxia NAND LTA (unconfirmed) — conviction unchanged (medium)
-- **MRVL**: UBS CoWoS/CPO test bottleneck — conviction unchanged (medium)
-- **SPCX**: Anthropic ≤$45B CSA restated inside $517B tally — conviction unchanged (medium)
-- **Sectors**: Custom Silicon / DRAM&HBM / Compute / NAND / Neoclouds — Tier B Log+RR
 
-
+- **PLTR**: Nebius preferred sovereign AI infra partner; $0 disclosed/no MW — stack colour — conviction unchanged
+- **NBIS**: Palantir preferred-partner channel after Aug raise; $0/no MW — distribution colour, MW trigger unbound — conviction unchanged
+- **SPCX**: NDX ~1.25%→~1.51% / JPM ~$12.4B passive vs >2.3B unlock mid-Nov — flow/supply map — conviction unchanged
+- **000660**: Samsung P5 Phase1 piping (₩148bn→2027 RFE/late-2028) + CXMT 10% DRAM / mix-shift +214% — conviction unchanged
+- **SNDK / 285A**: CXMT 10% DRAM China share-displacement colour (secondary) — conviction unchanged
 ## Sync Archive
+
+- 2026-09-08 prior Latest Sync compressed (7 bullets) — see thesis Logs
 - **2026-09-08 (earlier)**: IA Hot Chips Tier B across NVDA/000660/AVGO/MRVL/SNDK/285A/LITE/COHR/BESI/NBIS — conviction unchanged
 - **2026-09-07**: NVDA $99bn equity flywheel + NBIS/SPCX/MRVL sleeves; 000660 tariff/CXMT/YMTC; SNDK/285A YMTC IPO context — conviction unchanged
 - **2026-09-06**: **NBIS**: H100 specialist mid-tier + Nscale ~$3.5B@$30B pe; **NVDA**: H100 median ~$3.38/hr / FY28 bottleneck + Nscale; **000660**: wafer +104% QoQ HBM4 stockpile + VEU→annual/AM;…

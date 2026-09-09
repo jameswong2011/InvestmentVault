@@ -231,6 +231,10 @@ SK Hynix is the cash engine at the bottom of a control pyramid whose controlling
 
 ## Related Research
 
+
+
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
+- [[Research/2026-09-09 - 000660 - Samsung P5 Cleanroom Piping Phase One Active - news]]
 - [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: smaller active params cut FLOPs; MoE/KV still wants HBM; 10× concurrent sessions at same quality is HBM-positive if on-box
 - [[Research/2026-08-28 - 000660 SNDK 285A NVDA - Memory 68pct Capex NVIDIA 15pct Server Hike - news]]
 
@@ -543,3 +547,7 @@ SK Hynix is the cash engine at the bottom of a control pyramid whose controlling
 - [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: KB <10-day finished inventory + HBM4 ~3× wafer squeeze; SKH ~30% DRAM→HBM 2026 — pricing-power confirm, triggers no-touch — conviction unchanged (medium).
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic July supply agreements colour — SKH HBM4→Nvidia→Anthropic partner (foundry seat is Samsung) — pull-through not a foundry win — conviction unchanged (medium).
 - [[Research/2026-09-08 - 285A SNDK - Apple NAND LTA Kioxia 3-5yr No Cap - news]]: Apple NAND LTA points at Kioxia (unconfirmed); SKH remains Apple NAND peer — allocation-cycle colour, not an SKH award — conviction unchanged (medium).
+
+### 2026-09-09
+- [[Research/2026-09-09 - 000660 - Samsung P5 Cleanroom Piping Phase One Active - news]]: Samsung P5 Phase 1 cleanroom piping under signed ₩148bn Hanyang ENG contract; RFE ~mid-2027 / mass-prod late-2028 — medium-term capacity overhang clock, not near-term share-leg →LOW — conviction unchanged
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% global DRAM Q2; SKH share 39%→26% YoY while DRAM rev +214% YoY — mix-shift intact; HBM3E small-batch + T-Head/Cambricon testing is longer-dated China HBM risk — conviction unchanged

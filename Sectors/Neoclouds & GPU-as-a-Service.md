@@ -330,6 +330,10 @@ The strongest case this expansion is wrong is that Nscale–Anthropic is the fir
 
 ## Related Research
 
+
+
+- [[Research/2026-09-09 - SPCX - NDX Reweight 12.4B Passive vs 2.3B Unlock - news]]
+- [[Research/2026-09-09 - PLTR NBIS - Palantir Nebius Sovereign AI Preferred Partner - news]]
 - [[Research/2026-08-31 - NBIS CRWV - Neocloud Software Stack Tavily Blueprint Echo vs WandB - synthesis]]: serving-lifecycle (Tavily/Token Factory/Echo) vs training-lifecycle (W&B 1B runs, multi-cloud) vs cluster-ops (Mirantis); attach unproven on both buys
 - [[Research/2026-08-31 - SPCX - Lockup Release Calendar Group1 Through Dec 2026 - news]]: SPCX Group-1 424B4 permission calendar through 8 Dec; 6 Aug absorb; 9 Sep next sell-through test
 - [[Research/2026-08-31 - SPCX NVDA - Munster 5pct NVDA Revenue Hyperscaler Reclass - news]]: Munster SPCX~5% NVDA rev / Hyperscaler reclass (estimate); Kress Vera lead-partner — narrative not CSA duration
@@ -552,3 +556,7 @@ The strongest case this expansion is wrong is that Nscale–Anthropic is the fir
 ### 2026-09-08
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: BlueField-4 neocloud-NIC color; not MW/GPU-credit print — no conviction/status change.
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B stack restates SpaceX ≤$45B CSA + Lambda/nScale $80B/460MW neocloud paper inside pre-IPO tally — no conviction/status change.
+
+### 2026-09-09
+- [[Research/2026-09-09 - PLTR NBIS - Palantir Nebius Sovereign AI Preferred Partner - news]]: NBIS named PLTR preferred sovereign AI infra partner; $0 disclosed/no MW — enterprise distribution colour, not a capacity print
+- [[Research/2026-09-09 - SPCX - NDX Reweight 12.4B Passive vs 2.3B Unlock - news]]: SPCX NDX reweight ~$12.4B passive (21 Sep) vs >2.3B unlock by mid-Nov — mechanical flow/supply colour for listed SPCX tape

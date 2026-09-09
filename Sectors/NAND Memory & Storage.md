@@ -724,6 +724,8 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - **Disconfirming check**: Models agree HBF is a real category and a free-ish call at cycle-peak NAND multiples; hunt the bear: first-gen on-package HBF absorbs KV-cache so the increment never leaves the package, or CPO energy-per-bit stalls (OFC next March). Single falsifier: 2027 customer samples slip again and optically connected flash appliances do not appear in a hyperscaler BOM.
 
 ## Related Research
+
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
 - [[Research/2026-08-28 - SNDK 285A - HBF Capacity Tier Not HBM Replacement Hot Chips - news]]
 - [[Research/2026-08-28 - 000660 SNDK 285A NVDA - Memory 68pct Capex NVIDIA 15pct Server Hike - news]]
 
@@ -847,3 +849,6 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: HBF economic niche restated, unsized — optionality only — no conviction/status change.
 - [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: Simultaneous DRAM+NAND inventory drain; 2027 bit-demand > supply by >10pp — cycle colour for eSSD/QLC — no conviction/status change.
 - [[Research/2026-09-08 - 285A SNDK - Apple NAND LTA Kioxia 3-5yr No Cap - news]]: Apple–Kioxia NAND LTA 3–5yr no-cap (unconfirmed) — OEM allocation race under HBM reallocation — no conviction/status change.
+
+### 2026-09-09
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% DRAM / Big-3 <90% — China share displacement colour for commodity memory pricing (SNDK/285A secondary)

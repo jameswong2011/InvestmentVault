@@ -250,6 +250,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (NAND/H
 - **Disconfirming check** (evidence-updated): the models genuinely split: L1/contracted-book says regime change, #3/#7 says the sharpest NAND price ramp in history just ended and five suppliers are adding capacity into it. The thesis has **no Conviction Triggers section** to arbitrate (structural gap: write one; suggested LOW: FY27 guide implies GM <65% OR NAND contract prices -10%+ for 2 consecutive quarters; suggested HIGH: NBM coverage >50% of FY27 bits at fixed pricing). Single falsifiers, dated: the ~early-Aug Q4 print has reported bull-side (84.6% GM printed; Q1 FY27 guided 83–85%); next falsifiers: the late-Oct Q1 FY27 print vs its guide, two consecutive quarters of NAND contract-price declines, Kioxia US listing (spring 2027) as the "cheaper NAND play" relative-value drain. Base rate: no NAND vendor has held >70% GM for more than 3 consecutive quarters in the industry's history; the Q1 FY27 guide (83–85%) would be the third, betting against that base rate with contracts as the justification. Management & Culture [MC-6] + [G-10]: a Weak-fit conversion claim on a same-CEO spin must beat the spin-out deadweight and new-venture-destruction base rates: 11k-flat headcount, no open-market insider buys, and a 49.9% JV that declined HBF are the current falsifiers, not yet beaten.
 - Industry Semiconductors #8 / VLM §1 interface · beside/above/beyond: hypothesis: HBF is three processes × three seats; only TSV/package stacking changes the interface, and the *increment* of capacity once beachfront fills sits on optically connected flash, not another on-package stack. Sell-memory-because-optics-wins is the wrong reading (per [[Research/2026-08-16 - SNDK MU 000660 - PhotonCap HBF vs Optics - deep-dive]], 2026-08-16).
 ## Related Research
+
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
 - [[Research/2026-08-28 - 000660 SNDK 285A NVDA - Memory 68pct Capex NVIDIA 15pct Server Hike - news]]
 
 - [[Research/2026-08-28 - SNDK 285A - HBF Capacity Tier Not HBM Replacement Hot Chips - news]]
@@ -448,3 +450,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (NAND/H
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: HBF niche (long-context multi-turn KV) hard to size — optionality intact, no registered trigger fire — conviction unchanged (medium).
 - [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: Memory inventories <10 days + 2027 bit-gap >10pp across DRAM/NAND — cycle-tightness confirms eSSD/QLC pricing power — conviction unchanged (medium).
 - [[Research/2026-09-08 - 285A SNDK - Apple NAND LTA Kioxia 3-5yr No Cap - news]]: Apple→Kioxia NAND LTA 3–5yr no-cap (unconfirmed) — peer OEM allocation race; SNDK not named awardee — conviction unchanged (medium).
+
+### 2026-09-09
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% DRAM + Big-3 <90% — China commodity-memory share displacement / pricing intensity colour for NAND sleeve; not a direct HBM contest — conviction unchanged

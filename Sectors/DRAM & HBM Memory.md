@@ -569,6 +569,10 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
   - Industry Semiconductors #8 · zHBM vs HBF seats. Hypothesis: Samsung zHBM is a placement of HBM (above the accelerator; wall = heat), not a fourth stacking process and not a 2026 cube; HBF beside the processor is zero-sum with an HBM seat (per [[Research/2026-08-16 - SNDK MU 000660 - PhotonCap HBF vs Optics - deep-dive]]).
 ## Related Research
 
+
+
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
+- [[Research/2026-09-09 - 000660 - Samsung P5 Cleanroom Piping Phase One Active - news]]
 - [[Research/2026-08-28 - 000660 - SK Hynix HBM4E MR-MUF HBM5 Hybrid Bonding - news]]
 - [[Research/2026-08-28 - NVDA MRVL 000660 - NVHBM Annapurna Trainium4 Controller - news]]
 - [[Research/2026-08-28 - 000660 SNDK 285A NVDA - Memory 68pct Capex NVIDIA 15pct Server Hike - news]]
@@ -795,3 +799,7 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-09-08 - 000660 NVDA - Samsung SF4 Half Capacity HBM4 Base Dies - news]]: Samsung SF4 50–60% on HBM4 base dies (~15k wpm); captive vs SKH→TSMC outsourcing split — no conviction/status change.
 - [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: KB Securities <10-day finished inventories; HBM4 ~3× wafer vs DDR; 2027 demand-supply gap >10pp — no conviction/status change.
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic HBM4→Nvidia partner colour via SKH July agreements; foundry seat Samsung — no conviction/status change.
+
+### 2026-09-09
+- [[Research/2026-09-09 - 000660 - Samsung P5 Cleanroom Piping Phase One Active - news]]: Samsung P5 Phase 1 piping contract active (₩148bn); 2027 RFE → late-2028 HBM hub volume — competitive capacity calendar colour for SKH book
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% global DRAM Q2; SKH 26% share / +214% DRAM rev YoY mix-shift; small-batch HBM3E test path — China commodity + longer-dated HBM risk colour

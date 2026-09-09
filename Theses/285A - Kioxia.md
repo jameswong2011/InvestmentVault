@@ -196,6 +196,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - **Management & Culture [MC-6]/[G-10] adversary (2026-08-20):** Weak-fit claim must beat the entropy / new-venture-destruction base rate; dated artifacts (TSR-only PSU, residual Bain directors, 15k functional org, competitor 14% vote-cap) do not yet show the fighting mechanism: defer to the base rate until Bain seats and HBF org/comp are redesigned.
 
 ## Related Research
+
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
 - [[Research/2026-08-28 - 000660 SNDK 285A NVDA - Memory 68pct Capex NVIDIA 15pct Server Hike - news]]
 
 - [[Research/2026-08-28 - SNDK 285A - HBF Capacity Tier Not HBM Replacement Hot Chips - news]]
@@ -357,3 +359,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: HBF niche restated, unsized — optionality color only — conviction unchanged (medium).
 - [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: <10-day memory inventories + NAND tier drain with HBM4 squeeze — supports allocation/pricing power into 2027 — conviction unchanged (medium).
 - [[Research/2026-09-08 - 285A SNDK - Apple NAND LTA Kioxia 3-5yr No Cap - news]]: Apple NAND LTA 3–5yr no price cap most-likely Kioxia (unconfirmed; no IR) — multiyear allocation over ASP; foldable supply colour — conviction unchanged (medium).
+
+### 2026-09-09
+- [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% DRAM + Big-3 <90% — China conventional-memory share/pricing intensity colour via Flash Ventures sleeve; not HBM contest — conviction unchanged
