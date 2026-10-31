@@ -3,7 +3,7 @@ name: compare
 description: Side-by-side competitive comparison of two or more companies. Use when user says "compare", "X vs Y", "which is better", or asks about competitive dynamics between specific companies.
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Bash(date * cp * mkdir * defuddle *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * cp * mkdir * defuddle * jq * ls * cat *)
 ---
 
 Build a rigorous side-by-side comparison focused on competitive dynamics and investment merit.
@@ -106,6 +106,16 @@ Phase 2 framing: "Shared adjacency establishes the comparison baseline. Differen
 **Orientation not filter** (contract §Anti-patterns): cluster co-membership does NOT imply substitutability. Ticker-specific content reads from Phase 1 remain primary.
 
 **Missing-graph fallback**: per `.claude/skills/_shared/graph-primer.md` §Missing-graph fallback. Phase 2 proceeds without shared-adjacency context; comparison quality matches pre-retrofit behavior.
+
+## Phase 1.75: Same-quarter framing pulls (Quartr — 2026-09-09)
+
+Both theses were probably written by the same analyst; the freshest independent input is what each management said in the SAME reporting season. Per `_shared/quartr.md` (§1 loading, §3 resolution via the shared ID cache): for EACH compared ticker, `list_events {companyId, expand: ["transcript"]}` → latest reported earnings event → `get_event_summary` (one summary per ticker — cheap, ~1.5K tokens; never full transcripts in this phase). From the aligned summaries build a **management-framing row set** consumed by Phase 2 (Competitive Position) and Phase 3 (dynamic analysis):
+
+- What each management LED with (the pitch), what each hedged, what each did not mention that the other emphasised — the asymmetry between two same-quarter pitches is a live competitive-dynamics datapoint (who is on offence, who is explaining)
+- Guidance construction side-by-side (range vs point, raised vs reaffirmed), named customers/technologies claimed by both (contested territory), and any direct or oblique reference to the other company
+- Cite the event URLs; summaries are pointers per the contract — a figure that becomes load-bearing in the verdict gets verified via `/transcript` or the filing before the note is written
+
+Fiscal-calendar misalignment (e.g. a January-FY name vs a December-FY name) → use each company's most recent report and state the date gap in the row set. Quartr unavailable / a ticker unresolved → emit `⚠️ framing pulls skipped for [TICKER]` and proceed; this phase is an accelerant, not a gate, and does not count toward Phase 3.5's external-evidence mandate (same-quarter framing is management's own voice, not third-party evidence).
 
 ## Phase 2: Structural Comparison
 

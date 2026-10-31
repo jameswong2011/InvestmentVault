@@ -136,7 +136,24 @@
       "Bash(mkdir -p /Users/alexcohen/InvestmentVault/.claude/skills/numbers /Users/alexcohen/InvestmentVault/.claude/skills/transcript /Users/alexcohen/InvestmentVault/.data/transcripts && ls /Users/alexcohen/InvestmentVault/.claude/skills/numbers /Users/alexcohen/InvestmentVault/.claude/skills/transcript)",
       "Edit(/.claude/skills/numbers/**)",
       "Edit(/.claude/skills/transcript/**)",
-      "Bash(rm -f .claude/locks/vault.lock && echo \"RELEASED\")"
+      "Bash(rm -f .claude/locks/vault.lock && echo \"RELEASED\")",
+      "Skill(event-sweep)",
+      "ToolSearch",
+      "mcp__quartr",
+      "Write(//Users/alexcohen/InvestmentVault/Daily Intel/**)",
+      "Write(//Users/alexcohen/InvestmentVault/.data/**)",
+      "Edit(//Users/alexcohen/InvestmentVault/.data/**)",
+      "Bash(date *)",
+      "Bash(jq *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Bash(mkdir *)",
+      "Bash(printf *)",
+      "Bash(wc *)",
+      "Bash(find *)",
+      "Bash(awk *)",
+      "Bash(rm -f .vault-lock*)"
     ]
   },
   "hooks": {

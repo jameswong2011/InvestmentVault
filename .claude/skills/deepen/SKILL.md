@@ -3,7 +3,7 @@ name: deepen
 description: Targeted deep research to fill a specific gap in an existing thesis. Use when user says "deepen", "flesh out", "expand on", "fill in", or specifies a thesis section to improve. Also supports --sync-metrics mode — detects stale financial metrics across every in-scope analytical section of a thesis (not just Key Metrics or Summary) and coherently updates every sentence that depends on them, using a Key-Metrics-table / FMP / web-search waterfall. Use when user says "sync metrics", "update the numbers throughout the note", or "fix stale figures across the whole thesis". The batch form `--sync-metrics --all-flagged` syncs every thesis flagged by the latest `/numbers --all-open` in one operation — detection fanned out to capped READ-ONLY agents, one consolidated confirmation gate, direct sequential writes (agents never write).
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Task Bash(date * cp * mkdir * defuddle * curl * jq *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Task ToolSearch mcp__quartr Bash(date * cp * mkdir * defuddle * curl * jq *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -392,6 +392,7 @@ Peer-section comparative primer (graph primer):
 
 ## Phase 3: Deep Research
 1. **Vault research first**: Extract every relevant data point from existing research notes, sector notes, and macro notes. Do not duplicate what's already captured.
+1.5. **Primary sources via Quartr, before generic web search** (2026-09-09; per `_shared/quartr.md` — soft-skip if unavailable). For claims a primary source settles better than commentary: `search_documents` / `list_documents` for filings, reports, slides (segment splits, capacity numbers, risk-factor language); `read_transcript {section: "qna"}` on recent earnings/CMD events for management's own framing of the target section's question (the analyst Q&A frequently contains the exact bear-case pushback Phase 3's web search hunts for); `get_event_summary` as the cheap scout before a full read. Quartr-sourced figures tag `[Quartr]` and cite the returned deep-link URLs (claim-level provenance rule #4 below applies). Sell-side consensus, market-share estimates, and news remain web-search territory — Quartr replaces the primary-source leg, not the commentary leg.
 2. **Web research**: Search for recent developments specific to the target section:
    - For Key Non-consensus Insights: search for sell-side consensus, then find evidence that contradicts it
    - For Outstanding Questions: search for answers to existing questions AND identify new questions a skeptical investor would ask

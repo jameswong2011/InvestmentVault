@@ -3,7 +3,7 @@ name: catalyst
 description: Extract and maintain a cross-portfolio catalyst calendar from all thesis notes. Use when user says "catalyst", "calendar", "what's coming up", "upcoming events", or "what could move the portfolio".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Bash(date * defuddle * cp * mkdir * curl * grep * sed * cat * jq * printf * awk * rm * ls *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * defuddle * cp * mkdir * curl * grep * sed * cat * jq * printf * awk * rm * ls *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -114,6 +114,8 @@ fi
 
 Record `FMP_OK` and `API_KEY` for Phase 2. The skill's primary deliverable (the calendar) is functional in either mode — FMP is a speed/precision upgrade, not a correctness gate.
 
+**Quartr probe (soft, same discipline)**: per `_shared/quartr.md` §1–§2, ToolSearch-load `mcp__quartr__search_companies,mcp__quartr__list_events`; set `QUARTR_OK=1` on success, `0` otherwise (emit `⚠️ no Quartr — Phase 2a-bis skipped, WebSearch fallback takes the full miss queue`). Quartr feeds Phase 2a-bis (structured earnings dates for FMP-miss tickers — precisely the non-US listings FMP's universe calendar drops — plus non-earnings catalyst events FMP cannot see at all).
+
 ## Phase 1: Load the Portfolio (Parallel Full Reads)
 
 📍 **Emit before**: `📍 Phase 1: launching parallel read batch (<N> theses + <M> macros = <N+M> Reads in one round-trip)`
@@ -216,13 +218,43 @@ Per thesis:
   **FMP call failure handling** (after retry):
   - Both attempts fail (HTTP error, curl error, or empty array) → `FMP_OK=0` set by the retry block above. Phase 2b enters capped-fallback mode. Do NOT retry a third time — by this point the failure is persistent (API key wrong, quota exhausted, or sustained upstream outage), and further retries cost time without changing outcome.
 
+  ### 2a-bis. Quartr per-ticker events for the miss queue (when `QUARTR_OK=1`)
+
+  📍 **Emit before**: `📍 Phase 2a-bis: Quartr event lookup for <queue_size> FMP-miss tickers`
+  ✅ **Emit after**: `✅ Phase 2a-bis: <hits> earnings dates resolved via Quartr, <extras> non-earnings events captured, <remainder> tickers → WebSearch queue`
+
+  Runs on the Phase 2a **miss queue** (or the full active+monitoring list when `FMP_OK=0`) BEFORE any WebSearch. Per queued ticker, per `_shared/quartr.md` §3: resolve companyId (`quartr_id:` frontmatter → `.data/quartr_ids.json` cache → `search_companies` by company name with verification; cache verified hits), then:
+
+  ```
+  mcp__quartr__list_events {companyId: ID, expand: [], startDate: TODAY, order: "asc", limit: 10}
+  ```
+
+  - **Next earnings**: first event with `parentEventType: "earnings_call"` → record date (+ exact datetime — Quartr carries call time, so BMO/AMC falls out of the timestamp) with source label `Quartr`. Remove the ticker from the WebSearch queue.
+  - **Non-earnings catalyst events** (bonus rows no other source provides): any `capital_markets_day` / `investor_day` / `analyst_day` / `r_and_d_day` / `annual_general_meeting` / `guidance` event inside the 90-day window → add as its own calendar row, type tagged (`CMD`, `AGM`, `guidance`), source `Quartr`. Plain `conference` appearances are NOT calendar rows (too noisy — a fireside is not a catalyst) unless the thesis's Catalysts section already names that conference.
+  - **No confident company match / no events**: ticker stays in the WebSearch queue (`QUARTR_MISS` — never guess).
+
+  Cost profile: resolution is one `search_companies` per ticker ONCE ever (the ID cache persists); steady-state is one `list_events` per queued ticker (~5-9 international names on a healthy FMP run). No retry loops — a failed call sends the ticker to the WebSearch queue. This phase typically empties the queue that previously consumed the WebSearch cap: coverage confirmed 2026-09-09 for the hard cases (KOSDAQ 036930, TWSE 2383/8069, `.NS`, `.ST`, `.L` listings).
+
+  ### 2a-ter. Conference clustering (when `QUARTR_OK=1` and `.data/quartr_watchlist.json` exists)
+
+  📍 **Emit before**: `📍 Phase 2a-ter: clustering upcoming conference appearances (watchlist <id>)`
+  ✅ **Emit after**: `✅ Phase 2a-ter: <N> conference events grouped into <M> conferences, <K> multi-name clusters`
+
+  A conference where several portfolio names present in the same week is a catalyst in its own right (management access, cross-company signal, sector-wide narrative moves) — and no other source sees it. One call against the `/event-sweep`-maintained watchlist (read-only per that skill's constraint #3; state file absent → skip with `ℹ️ no Quartr watchlist — run /event-sweep --setup`, no per-ticker fan-out substitute):
+
+  ```
+  mcp__quartr__list_events {watchlistId, startDate: TODAY, endDate: TODAY+90d, eventTypes: ["conference", "fireside_chat", "capital_markets_day", "investor_day", "analyst_day", "r_and_d_day"], expand: [], limit: 200, order: "asc"}
+  ```
+
+  Group returned events by conference `title`. For clusters of **≥2 portfolio names**, optionally `get_conference` (via the event's conference linkage where available; **cap 5 calls**) for full presenter counts/dates. Feed Phase 4 two ways: (1) each CMD/investor-day/analyst-day event becomes its own calendar row (type-tagged, source `Quartr` — these are per-company catalysts regardless of clustering); (2) multi-name conference clusters render in the new `**Conference clusters (next 90d)**` block of `_catalyst.md` (see Phase 4 Structure) with conference name, dates, and the portfolio names presenting. Plain single-name conference appearances still do NOT become calendar rows (the 2a-bis noise rule stands) — they surface only inside a multi-name cluster where the co-presence is the signal.
+
   ### 2b. WebSearch fallback (CAPPED — hard limit 20 per run)
 
   📍 **Emit before**: `📍 Phase 2b: WebSearch fallback for <queue_size> tickers (cap=20, mode=<healthy-int'l | overflow | full-fallback>)`
   ⚠️ **Emit when cap activates**: `⚠️ Phase 2b: queue (<queue_size>) exceeds cap — running top 20 by conviction+recency, surfacing <queue_size-20> dropped tickers in Notes block`
   ✅ **Emit after**: `✅ Phase 2b: <N> WebSearches complete, <hits> dates extracted`
 
-  For the queued (uncovered) ticker set — or for the full thesis list if `FMP_OK=0` — send WebSearch invocations in parallel: up to 25 invocations per message, then the next batch, never serialized.
+  For the ticker set still uncovered after Phases 2a + 2a-bis (with `QUARTR_OK=0` and `FMP_OK=0` this is the full active+monitoring list) — send WebSearch invocations in parallel: up to 25 invocations per message, then the next batch, never serialized.
 
   Query pattern: `"[Company name] next earnings date 2026"`.
 
@@ -241,7 +273,7 @@ Per thesis:
 
   ### 2c. Record source per ticker
 
-  In the in-memory earnings map, tag every entry with its source (`FMP` or `WebSearch`). Phase 4's `_catalyst.md` `Notes` column surfaces this — `FMP` entries get a `confirmed via FMP` tag, `WebSearch` entries get `est. via news search`. Lets the user weight the calendar's confidence at a glance.
+  In the in-memory earnings map, tag every entry with its source (`FMP`, `Quartr`, or `WebSearch`). Phase 4's `_catalyst.md` `Notes` column surfaces this — `FMP` entries get a `confirmed via FMP` tag, `Quartr` entries `confirmed via Quartr` (equal confidence — structured event data, and the only source carrying exact call datetimes for non-US listings), `WebSearch` entries get `est. via news search`. Lets the user weight the calendar's confidence at a glance.
 
   ### 2d. Clean up
 
@@ -282,6 +314,12 @@ tags: [meta, catalyst-calendar]
 **Weeks 3-4**
 | Week of | Ticker(s) | Event | Expected Impact | Thesis test | Notes |
 |---------|-----------|-------|-----------------|-------------|-------|
+
+**Conference clusters (next 90d)** (present only when Phase 2a-ter ran and found ≥1 multi-name cluster)
+| Conference | Dates | Portfolio names presenting | Notes |
+|------------|-------|----------------------------|-------|
+
+Cluster rows carry the Quartr conference/event links; a cluster within the next 2 weeks also earns a one-line mention in the relevant day rows of the Next 2 Weeks table (`part of [Conference] cluster — see Conference clusters`). Post-event, `/event-sweep`'s weekly digest picks up the transcripts — the calendar's job ends at the appointment.
 
 **`Thesis test` column (falsification layer — READING PROTOCOL).** Format: `[observable + threshold] → [confirms Insight #n | fires "→ LOW/HIGH/CLOSE if …" trigger of [[TICKER]] | untested-unmatched | untested-no-trigger]`. Populate from the Phase 1.2 Conviction-Triggers extraction — the thesis is already fully loaded, zero extra reads. This converts the calendar from a when-and-which-way schedule into a pre-registered hypothesis-test schedule: for each event, what outcome would CONFIRM or REFUTE which thesis.
 

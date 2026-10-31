@@ -8,8 +8,19 @@ reproducible script (the generate_graph.py / lint.py precedent). The LLM keeps
 Step 6 (cross-referencing signals against the thesis Bull/Bear/Triggers) — the
 genuinely qualitative work. This script only computes the counts/deltas.
 
-Input: the cached FMP transcript JSON files (each an array; content in [0].content),
-target quarter + up to 2 prior quarters. Emits one JSON object matching the
+Input: cached transcript JSON files in EITHER format, auto-detected per file
+(mixed current/prior sources are fine — a Quartr current vs FMP priors run is
+the normal case right after the 2026-09-09 Quartr migration):
+  - Quartr combined cache: a dict with `full` and `qna` paragraph arrays (from
+    mcp__quartr__read_transcript) plus a metadata header (symbol/period/year/
+    date/eventId/eventUrl). Gives an EXACT prepared/Q&A split (qna paragraph-id
+    set difference — no boundary heuristics) and exact speaker roles
+    ("Analyst", "CEO", ...) for turn analysis, making the evasiveness signal
+    reliably computable (it is mostly null on FMP input, whose speaker labels
+    carry no firm affiliation).
+  - FMP legacy cache: an array; content in [0].content. Heuristic split_qa +
+    regex speaker-turn parsing (unchanged legacy behavior).
+Target quarter + up to 2 prior quarters. Emits one JSON object matching the
 Step 4 output contract consumed by Steps 6/7/10/11/12.
 
 Usage:
@@ -146,6 +157,57 @@ def load_content(path):
     return _paragraphs_to_content(data), data
 
 
+def _q_text(paras):
+    return " ".join((p.get("text") or "").strip() for p in paras or [])
+
+
+def _q_turns(paras):
+    """Merge consecutive same-speaker Quartr paragraphs into (speaker, role, body)
+    turns. Role comes from Quartr's speakerRole ("Analyst", "CEO", "CFO", ...;
+    None for operator/unlabelled paragraphs)."""
+    turns = []
+    for p in paras or []:
+        spk = (p.get("speakerName") or "").strip() or "Unknown"
+        role = (p.get("speakerRole") or "").strip() or None
+        txt = (p.get("text") or "").strip()
+        if turns and turns[-1][0] == spk:
+            prev_spk, prev_role, prev_txt = turns[-1]
+            turns[-1] = (prev_spk, prev_role or role, prev_txt + " " + txt)
+        else:
+            turns.append((spk, role, txt))
+    return turns
+
+
+def load_doc(path):
+    """Load a cached transcript in either format into a uniform doc dict:
+    {content, prepared, qa, turns, meta, exact_split, source}.
+
+    Quartr combined cache (dict with 'full'): exact prepared/Q&A split via the
+    qna paragraph-id set; exact speaker roles for turn analysis. If Quartr
+    served no qna section, fall back to the split_qa heuristic on joined text.
+    FMP cache (array; content in [0].content): heuristic split_qa, turns=None
+    (evasiveness derives them via regex — legacy path, unchanged)."""
+    data = json.loads(Path(path).read_text(encoding="utf-8", errors="replace"))
+    if isinstance(data, dict) and "full" in data:
+        full, qna = data.get("full") or [], data.get("qna") or []
+        content = _q_text(full)
+        if qna:
+            qna_ids = {p.get("paragraphId") for p in qna}
+            prepared = _q_text([p for p in full if p.get("paragraphId") not in qna_ids])
+            return {"content": content, "prepared": prepared,
+                    "qa": _q_text(qna) or None, "turns": _q_turns(qna),
+                    "meta": data, "exact_split": True, "source": "quartr"}
+        prepared, qa = split_qa(content)
+        return {"content": content, "prepared": prepared, "qa": qa, "turns": None,
+                "meta": data, "exact_split": False, "source": "quartr"}
+    if isinstance(data, list):
+        data = data[0] if data else {}
+    content = (data.get("content") or "").strip()
+    prepared, qa = split_qa(content)
+    return {"content": content, "prepared": prepared, "qa": qa, "turns": None,
+            "meta": data, "exact_split": False, "source": "fmp"}
+
+
 # forward-looking preambles that precede the boilerplate "…a Q&A session" mention
 # in the operator's opening remarks (NOT the real transition). Any Q&A marker whose
 # preceding ~45 chars contain one of these is the announcement, not the boundary.
@@ -268,23 +330,42 @@ def _is_analyst(spk):
     return bool(re.search(r"\s[-–]\s", spk)) and not _is_operator(spk)
 
 
-def evasiveness(qa_text):
+def _role_is_analyst(role, spk):
+    if role:
+        return "analyst" in role.lower()
+    return _is_analyst(spk)
+
+
+def _role_is_operator(role, spk):
+    if role:
+        return "operator" in role.lower()
+    return _is_operator(spk)
+
+
+def evasiveness(qa_text, exact_turns=None):
     """Fraction of analyst questions whose answer ignores the question's content
     words. Scores ONLY analyst-question → next-speaker-answer pairs — the prior
     code paired every adjacent turn (incl. operator hand-offs and exec→exec
-    continuations), inflating the rate to a meaningless ~85%. Returns None when
-    speaker labels lack firm affiliations (can't identify analysts) — an honest
-    'not computable' beats a confident wrong number."""
-    turns = qa_turns(qa_text)
+    continuations), inflating the rate to a meaningless ~85%.
+
+    exact_turns (Quartr path): (speaker, role, body) tuples with authoritative
+    roles — analyst identification is exact, so the measure is reliably
+    computable. Legacy FMP path (exact_turns=None): turns derived by regex;
+    returns None when speaker labels lack firm affiliations (can't identify
+    analysts) — an honest 'not computable' beats a confident wrong number."""
+    if exact_turns is not None:
+        turns = exact_turns
+    else:
+        turns = [(spk, None, body) for spk, body in qa_turns(qa_text)]
     if len(turns) < 2:
         return None
     evasive = pairs = 0
     for i in range(len(turns) - 1):
-        spk, q = turns[i]
-        nxt_spk, a = turns[i + 1]
-        if not _is_analyst(spk):        # question must come from an analyst
+        spk, role, q = turns[i]
+        nxt_spk, nxt_role, a = turns[i + 1]
+        if not _role_is_analyst(role, spk):        # question must come from an analyst
             continue
-        if _is_operator(nxt_spk):       # operator hand-off, not the management answer
+        if _role_is_operator(nxt_role, nxt_spk):   # operator hand-off, not the answer
             continue
         content_words = [w for w in norm(q).split()
                          if w not in STOPWORDS and len(w) > 3][:7]
@@ -298,7 +379,9 @@ def evasiveness(qa_text):
         return None
     return {"evasive_turns": evasive, "total_qa_turns": pairs,
             "evasive_pct": round(evasive / pairs * 100, 1),
-            "basis": "analyst-question → management-answer pairs only"}
+            "basis": ("analyst-question → management-answer pairs, exact Quartr "
+                      "speaker roles" if exact_turns is not None else
+                      "analyst-question → management-answer pairs only")}
 
 
 def guidance(text):
@@ -318,11 +401,12 @@ def main():
     args = ap.parse_args()
 
     try:
-        cur_content, cur_meta = load_content(args.current)
+        cur = load_doc(args.current)
     except (OSError, ValueError, json.JSONDecodeError) as e:
         print(f"SELF-VALIDATION FAILED: cannot load current transcript {args.current}: {e}",
               file=sys.stderr)
         return 3
+    cur_content, cur_meta = cur["content"], cur["meta"]
     if len(cur_content) < 500:
         print(f"SELF-VALIDATION FAILED: current transcript content <500 chars "
               f"({len(cur_content)}) — likely tier-gated / empty", file=sys.stderr)
@@ -331,15 +415,16 @@ def main():
     priors = []
     for p in args.prior[:2]:
         try:
-            c, _ = load_content(p)
-            if len(c) >= 500:
-                priors.append(c)
+            d = load_doc(p)
+            if len(d["content"]) >= 500:
+                priors.append(d)
         except (OSError, ValueError, json.JSONDecodeError):
             pass  # missing prior degrades gracefully
 
-    cur_prep, cur_qa = split_qa(cur_content)
-    prior_preps = [split_qa(c)[0] for c in priors]
-    prior_qas = [split_qa(c)[1] for c in priors]
+    cur_prep, cur_qa = cur["prepared"], cur["qa"]
+    prior_preps = [d["prepared"] for d in priors]
+    prior_qas = [d["qa"] for d in priors]
+    prior_turns = [d.get("turns") for d in priors]
 
     n_priors = len(priors)
     degraded = n_priors < 2
@@ -392,9 +477,11 @@ def main():
     else:
         cur_skep = prior_skep = skep_d = None
 
-    # 4.6 evasiveness
-    cur_evas = evasiveness(cur_qa)
-    prior_evas_vals = [e["evasive_pct"] for e in (evasiveness(q) for q in prior_qas if q) if e]
+    # 4.6 evasiveness (exact Quartr turns when available, regex-derived otherwise)
+    cur_evas = evasiveness(cur_qa, cur.get("turns"))
+    prior_evas_vals = [e["evasive_pct"]
+                       for e in (evasiveness(q, t) for q, t in zip(prior_qas, prior_turns) if q)
+                       if e]
     prior_evas = round(sum(prior_evas_vals) / len(prior_evas_vals), 1) if prior_evas_vals else None
 
     # 4.7 guidance
@@ -415,6 +502,9 @@ def main():
         "ticker": cur_meta.get("symbol"),
         "current_label": args.label or _period_label(cur_meta),
         "current_date": cur_meta.get("date"),
+        "transcript_source": cur["source"],
+        "exact_split": cur["exact_split"],
+        "prior_sources": [d["source"] for d in priors],
         "priors_used": n_priors,
         "degraded_single_prior": degraded,
         "qa_detected": cur_qa is not None,
@@ -435,12 +525,15 @@ def main():
                          "delta_pct": skep_d,
                          "flag_rise_ge50pct": qa_reliable and skep_d is not None and skep_d >= 50},
         "evasiveness": {"current": cur_evas, "prior2_avg_pct": prior_evas,
-                        "caveat": "heuristic scored over analyst-question→management-answer "
-                                  "pairs; null when FMP speaker labels carry no firm "
-                                  "affiliation (analysts unidentifiable — most FMP transcripts). "
-                                  "Even when computed, disclosure-restricted topics (M&A/legal/"
-                                  "pricing) read as evasive but are legitimate non-disclosure; "
-                                  "surface as evidence to inspect, not a conclusion"},
+                        "caveat": ("heuristic scored over analyst-question→management-answer "
+                                   "pairs; "
+                                   + ("analyst identification is exact (Quartr speaker roles). "
+                                      if cur.get("turns") is not None else
+                                      "null when FMP speaker labels carry no firm affiliation "
+                                      "(analysts unidentifiable — most FMP transcripts). ")
+                                   + "Even when computed, disclosure-restricted topics (M&A/legal/"
+                                     "pricing) read as evasive but are legitimate non-disclosure; "
+                                     "surface as evidence to inspect, not a conclusion")},
         "guidance": guid,
     }
     print(json.dumps(out, indent=2))
