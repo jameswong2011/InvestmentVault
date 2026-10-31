@@ -1,7 +1,7 @@
 ---
 type: shared-contract
 purpose: Single source of truth for Log-entry prefixes that carry cross-skill semantic weight.
-last_reviewed: 2026-07-12
+last_reviewed: 2026-09-09
 ---
 
 <!--
@@ -521,5 +521,7 @@ breakage_if_changed: "/sync Step 2.5 stops classifying post-sync theses as skill
 
 These prefixes appear in vault content but are NOT contracts:
 - `Deepened [Section Name]: [findings]` — the `[Section Name]` part is freeform and NOT load-bearing. Only the `Deepened` prefix matters.
-- `Transcript ingested:` — **produced by `/transcript`** but deliberately **NON-skill-origin**: a transcript delta IS a research finding that must reach sector/macro notes, so `/sync` treats it like manual research and propagates normally. Do NOT add it to the skill-origin classification list (that would silently suppress transcript-driven propagation). Listed here so its omission from the skill-origin set reads as intentional, not drift.
+- `Transcript ingested:` / `Transcript diff:` — **produced by `/transcript`** but deliberately **NON-skill-origin**: a transcript delta IS a research finding that must reach sector/macro notes, so `/sync` treats it like manual research and propagates normally. Do NOT add it to the skill-origin classification list (that would silently suppress transcript-driven propagation). Listed here so its omission from the skill-origin set reads as intentional, not drift. Firesides, CMDs, and keynotes use the same prefix (the event type lives in the rest of the bullet).
+- `Filing ingested:` — **produced by `/filing`**. NON-skill-origin for the same reason: a 10-K/10-Q/8-K delta is research.
+- `Deck ingested:` — **produced by `/slides`**. NON-skill-origin.
 - Any text produced by manual edits — users can write arbitrary Log entries. Consumers must tolerate unknown prefixes (treat as audit-only, not anchors/exclusions).

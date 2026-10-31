@@ -7,6 +7,7 @@ conviction: low
 sector: Cybersecurity
 ticker: ESTC
 source: Elastic Q1 FY27 earnings (27 Aug 2026), https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Reports-First-Quarter-Fiscal-2027-Financial-Results/default.aspx
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # ESTC — Elastic
@@ -112,11 +113,11 @@ Live-book transmission: PANW is a holding, and Elastic is already named in that 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $10.5B | $99.91 close 28 Aug 2026 (+19.3% on the Q1 print); ~105.1M shares out; 52-week $42.05–$108 |
-| EV / Revenue | 5.4× TTM / 4.8× FY27 | EV $9.64B (cash $1.46B, debt $571M); TTM revenue ~$1.80B; FY27 midpoint $2.004B |
-| Revenue Growth | 15% total / 18% sales-led | Q1 FY27 $478M; FY27 guide 15.2% total, 17.4% sales-led; FY26 was $1.739B +17% |
-| Gross Margin | 74.5% GAAP / 76.6% nGAAP | Subscription nGAAP ~81%; GAAP GM −220 bps YoY on cloud mix (subscription COGS +32% vs revenue +15%) |
-| FCF Yield | ~4.1% mkt / ~4.5% EV | Q1 adj. FCF $143M (30% margin, includes $13M restructuring cash); FY27 adj. FCF margin 21.5% ≈ $430M |
+| Market Cap | $11.2B | $99.91 close 28 Aug 2026 (+19.3% on the Q1 print); ~105.1M shares out; 52-week $42.05–$108 |
+| EV / Revenue | 5.14 | EV $9.64B (cash $1.46B, debt $571M); TTM revenue ~$1.80B; FY27 midpoint $2.004B |
+| Revenue Growth | +17.3% | Q1 FY27 $478M; FY27 guide 15.2% total, 17.4% sales-led; FY26 was $1.739B +17% |
+| Gross Margin | 75.5% | Subscription nGAAP ~81%; GAAP GM −220 bps YoY on cloud mix (subscription COGS +32% vs revenue +15%) |
+| FCF Yield | ~3.1% | Q1 adj. FCF $143M (30% margin, includes $13M restructuring cash); FY27 adj. FCF margin 21.5% ≈ $430M |
 | nGAAP op. margin | 16.2% Q1 → ~19.4% FY27 | FY29 target ~25%; GAAP OM −5% Q1, guided positive from Q2 |
 | NER | 111% | Four-quarter trailing; 112% prior quarter; $100k+ cohort is 90% of sales-led |
 | cRPO / RPO | $1.15B / $1.85B | +21% / +27% YoY; second consecutive quarter of ~20% CC cRPO |
@@ -190,8 +191,30 @@ The +19% print was a duration re-rate on a 60-basis-point raise, and the stock a
 - [[Theses/NET - Cloudflare]]: same-sector adjacency (edge/SASE), weak product overlap; agentic-traffic context
 - [[Theses/NOW - ServiceNow]]: CMDB as enterprise memory versus the index as memory; Deductive investigation loop lands in ServiceNow
 - [[Theses/PLTR - Palantir]]: Ontology as the other context-layer claim, scoped to operational objects rather than unstructured retrieval
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]] — Cloudflare AI Search: free-tier, self-serve hybrid retrieval aimed at greenfield RAG; 1M files/instance (500K hybrid); keyword engine "has limits" at large stores
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $10.3B→$11.2B (Δ8.7). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~3.6%→~3.4% (Δ-0.21). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap $9.7B→$9.8B (Δ0.6). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~3.7%→~3.6% (Δ-0.1). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap $8.9B→$9.5B (Δ7.1). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20260930-003639)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market Cap $10.5B→$8.9B. Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20260917-005936).md]]
 ### 2026-08-29
 - Initial thesis created. Conviction: low — retrieval-layer and cost-at-scale-SIEM mechanisms are real (37% AI attach, CISA, FedRAMP High, hybrid-search bake-off wins) but do not survive the bear: monthly Elastic Cloud +1% is the consumption falsifier already blinking, 111% NER is not compounder-grade, OpenSearch/DDOG/PANW-CRWD-MSFT contest every front, and the +19% print put the stock on the $101 Street target so [G-13] duration is no longer the mispriced variable.
+
+### 2026-10-06
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]]: weak — another free-tier, self-serve hybrid retrieval option aimed at the greenfield RAG slot ("vector specialists still get the greenfield meeting"); published limits (1M files/instance, 500K with hybrid; keyword engine limits at large stores) do not contest the petabyte-scale hybrid search + document-level security edge — low-end pressure, none on the core — conviction unchanged (low).

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Weekly /watchlist-sync. Canonical copy; install to ~/Library/LaunchAgents/. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.investmentvault.watchlist-sync</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/alexcohen/InvestmentVault/.claude/schedule/run-grok-skill.sh</string>
+    <string>watchlist-sync</string>
+  </array>
+
+  <!-- Sunday 17:30 local time (Weekday 0 = Sunday), 30 min before /catalyst
+       so watchlist membership is current for the calendar pull. Quartr-backed:
+       must run via grok, not claude. -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key><integer>0</integer>
+    <key>Hour</key><integer>17</integer>
+    <key>Minute</key><integer>30</integer>
+  </dict>
+
+  <key>StandardOutPath</key>
+  <string>/Users/alexcohen/InvestmentVault/.claude/schedule/logs/watchlist-sync.launchd.out</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/alexcohen/InvestmentVault/.claude/schedule/logs/watchlist-sync.launchd.err</string>
+
+  <key>ProcessType</key>
+  <string>Background</string>
+</dict>
+</plist>

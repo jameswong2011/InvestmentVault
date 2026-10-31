@@ -6,7 +6,8 @@ status: active
 conviction: high
 sector: Custom Silicon & Networking Semiconductors
 ticker: AVGO
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5734
 ---
 
 # AVGO — Broadcom
@@ -172,10 +173,10 @@ The pre-vs-post operating margin delta of **13–22% → 78% in 24 months** is t
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.76T | As of April 2026 |
-| Stock Price | ~$370 | As of April 10, 2026 |
-| Forward P/E | 31.9x | FY2026E consensus earnings |
-| Trailing P/E | ~60x | Inflated by VMware acquisition accounting |
+| Market Cap | ~$1.65T | As of April 2026 |
+| Stock Price | $346.46 | As of April 10, 2026 |
+| Forward P/E | 29.6x | FY2026E consensus earnings |
+| Trailing P/E | ~43.9x | Inflated by VMware acquisition accounting |
 | Q1 FY2026 Revenue | $19.3B | +29% YoY (record quarter) |
 | Q1 AI Revenue | $8.4B | +106% YoY; ~44% of total revenue |
 | FY2025 Revenue | $63.9B | Based on quarterly run rate |
@@ -214,6 +215,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 
 ## Bear Case
 
+**InferenceX Peeled Apple (BEP, Sep 2026):** If buyers standardize on best-vs-best tokens/$ (NVL72 as shipped vs TPU7x), the measured ~8–12× NVIDIA rack lead undercuts the narrative that externalized Ironwood already wins the buyer metric — pressuring the *share-of-open-inference* leg for custom TPU programs even while AVGO still collects near-term ASIC build fees. Volume-where-tokens-run remains the open falsifier. [1×: BEP] *(propagated 2026-09-17)*
+
 - **Hyperscaler customer concentration creates binary risk**: Six customers (Google, Meta, ByteDance, OpenAI, Anthropic, one undisclosed) likely represent >60% of AI semiconductor revenue. Loss of any single customer would be material. The "frenemy" dynamic, where Broadcom's largest customers are also the most capable of eventually in-sourcing, is a permanent structural tension.
 - **EU CISPE adverse outcome could break European pricing model (~25% of software revenue)**: AT&T settled (Nov 2024), but Siemens litigation in US District Court Delaware remains active (magistrate recommended keeping the case in Delaware April 2026; no final district-court ruling as of August 2026). CISPE filed EU competition complaint March 2026 over VCSP termination + 1,000%+ cumulative price increases; separately appealed General Court to overturn original Commission approval. If EU imposes interim measures, forced unbundling, or price ceilings, or if Siemens wins establishing a legal template for Global 2000 contract refusal, the VCF subscription pricing stretch breaks. The October 2027 forced VCF 9 upgrade deadline creates a second customer migration window that could exceed the first wave (30K Nutanix wins so far → Gartner forecast 70% of enterprise base migrating 50%+ workloads by 2028). If VMware becomes a shrinking asset rather than stable annuity, the diversification premium that justifies AVGO's ~33.9× forward P/E vs sector ~17× evaporates.
 - **AI capex deceleration could compress the entire demand curve**: The $100B+ AI revenue target for 2027 requires sustained hyperscaler spending acceleration. If AI monetization disappoints (per the J.P. Morgan $650B annual revenue threshold), capex could plateau or decline, compressing both revenue growth and multiples simultaneously.
@@ -243,6 +246,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 7. **China/geopolitical exposure**: FY2024 China revenue ~$10.5B (~20% of total); trade sanctions or Taiwan conflict would disrupt TSMC manufacturing dependency
 
 - **Google in-house TPU cadence overhang (Sep 2026 colour):** Semi Doped names reported fully in-house TPU + ~4× rollout acceleration (part eaten by MediaTek) as the tape’s explanation for selling a bullish FY28 >$30 EPS / $115B→$230B chip-line print; Austin/Vik counter that second-sourcing/CoT are price negotiations and Jalapeño proves design velocity — concentration risk remains live but is not by itself a walk-away falsifier ([[Research/2026-09-03 - NVDA AVGO 000660 SNDK - Semi Doped Daily Update September 3 - news]]).
+- **Vendor-financing contingent liability (Oct 2026):** *2026-10-27 update — now company-disclosed:* on the $63B BofA/Blackstone/Citi/Morgan Stanley XPU SPV for Anthropic, Broadcom writes residual value support equal to the ~$43.5B first lien, set at the gap between 72.5% of the outstanding lease balance and rack resale value, peaking at ~$43B and amortising straight-line over five years; deliveries from 2027 `[2×: Broadcom deck, Reuters]` ([[Research/2026-10-26 - AVGO NVDA MRVL NBIS SPCX - BofA Blackstone Citi Morgan Stanley 63B Broadcom XPU SPV for Anthropic Residual Value Support - news]]). With the June $29B backstop the contingent book could peak ~$72B [est.] on one BB+ customer, and support is weakest exactly when drawn (Anthropic default and rack-value collapse share the same shock). Prior reported framing: Broadcom reportedly guarantees the ~$42B senior layer of Anthropic's $60B Project North Star TPU financing [2 sources, FT-derived; may be the same money as the up-to-$42B Broadcom facility in Anthropic's IPO filing, so do not add]. That ties custom-silicon revenue quality to a BB+ lab's lease payments and puts a contingent liability against the backlog: the AI-infrastructure circularity worry, now attached to a named ASIC supplier ([[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]]).
 
 
 ## Mental Models
@@ -264,6 +268,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - **Disconfirming check** (evidence-updated): post-derate AVGO is the cheapest AI-complex name (~33.5x NTM, watchlist-consistent) with the hardest 2027 revenue visibility ($73B backlog, 3x b2b). The quality-but-priced verdict inverted into quality-repriced within five weeks. The surviving bear is single-threaded: Google share migration compounding into the >$100B 2027 target. Single falsifiers, dated: FQ3 print (~early Sep: first chips-only-basis AI number + any 2027 reaffirmation), TPU v9 partner confirmation, MediaTek DC revenue trajectory (~$3.2B 2027E). Maintenance: **no Conviction Triggers section exists**; write one (suggested LOW: Google-attributable AI revenue share disclosed/estimated <70% for 2027; CLOSE: 2027 target cut below $80B); Log the Jun 3 print; refresh Key Metrics (Apr vintage). Management & Culture [MC-6]/[G-10]: PE firing fights deadweight on acquired franchises but does not beat the new-venture-destruction base rate for internally originated optionalities; XPU conversion is customer-pull (existing business), so a Strong-fit claim on this lens would be halo.
 
 ## Related Research
+- [[Research/2026-09-17 - NVDA - Apple NVLink Fusion M8 Baltra Servers - news]]: Apple NVLink Fusion / M8 Baltra servers
 - [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: XPU captures η_hw internally; does not protect the buyer if the served model is 6B-active
 - [[Research/2026-08-28 - AVGO NVDA - OpenAI Jalapeno InferenceX First Results - news]]
 
@@ -328,9 +333,63 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - [[Research/2026-09-08 - 000660 NVDA - Samsung SF4 Half Capacity HBM4 Base Dies - news]]: Samsung SF4 50–60% on HBM4 base dies (~15k wpm); Q3 HBM4 rev >3× Q2; captive base-die vs SKH→TSMC
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B / ≥14.8GW decade compute lock; Amazon+Google 11GW majority ASIC; SpaceX ≤$45B; AVGO TPU seat
 - [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS end-2027 capacity →260k wpm; CPO Insertion-2 test bottleneck; CoPoS MP 2028
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — Anthropic $517B nine-corridor / FluidStack $50B / mid-Oct IPO calendar colour
+
+- [[Research/2026-09-11 - NVDA CRWV NBIS AVGO - SemiAnalysis Nvidia Backstop Universe - deep-dive]]
+- [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-09-15 - TSM NVDA AMAT ASML AVGO - Semi Doped Daily Update September 15 - news]]: Semi Doped — Hock Tan AI revenue targets held through pacing selloff
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: SemiAnalysis — AVGO-class scale-out NIC/switch on weak-link side of MoE hierarchy (KV torrents, pipeline activations)
+- [[Research/2026-10-03 - MRVL - 1.6T Optical DSP Yield Power Ramp - news]]
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA reads the 25% Jalapeño A0→B0 perf/watt delta as a catastrophic stepping miss (no Broadcom-vs-OpenAI blame assigned)
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]] — weak: SemiAnalysis Anthropic blended ~$66.7M revenue/MW (API ~$102.9M, subscriptions ~$16M) — unit-economics backdrop for Anthropic's TPU commitments [1×: SemiAnalysis]
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — US$60bn financing structure: Broadcom-guaranteed US$42bn sold first, unguaranteed US$18bn later (extends the 2 Oct US$42bn disclosure)
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]] — Meta chose Nvidia Spectrum-6 for Vera Rubin scale-out fabrics; Google Falcon on ConnectX-10; merchant-switching share risk inside Nvidia clusters
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]] — Broadcom named AMAT EPIC innovation partner (systems/packaging requirements)
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]] — Anthropic $60B North Star: ~1.5 GW Google TPUs; Broadcom-guaranteed ~$42B senior; $18B junior at 10%+
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]] — UBS (Aug model): Google 18%→31% of 2027 HBM bits, ~46% of the increment; TPU v8i/v8t ≈88% of 2027 TPU HBM
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]] — GF: MediaTek-side TPU v9 slip to 1Q28 extends Broadcom-led v7/v8 through 2027
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]] — AWS upstream de-CUDA PyTorch patches help every non-Nvidia backend (weak match)
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-20 - NBIS NVDA AVGO - Anthropic Updated S-1 80p7B Half-Year Loss 750B Compute Tab - news]] — Anthropic updated S-1 (WSJ via ZeroHedge): 1H26 revenue ~$16.3B vs $80.7B GAAP loss (~$72B convert reval), >$600B contracted compute heading to ~$750B, two customers 20% of revenue [1×: ZeroHedge]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Noncancelable lab compute floor; Google TorchTPU open-sourced (mildly supportive of the TPU programme)
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+- [[Research/2026-10-26 - SPCX NVDA NBIS MRVL - Anthropic Files S-1 417B Compute Commitments - news]] — Anthropic S-1: ~$161.2bn five-year Broadcom TPU master equipment leases (finance leases), $42bn convertible-note route — largest line in the book
+- [[Research/2026-10-26 - AVGO NVDA MRVL NBIS SPCX - BofA Blackstone Citi Morgan Stanley 63B Broadcom XPU SPV for Anthropic Residual Value Support - news]] — $63B XPU SPV: Broadcom RVS at 72.5% of lease balance, ~$43B peak, five-year amortisation
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]] — Oracle to offer Google TPUs in OCI from 2027 ('multi-year, multi-gigawatt', unsized) plus Cerebras CS-4 and SambaNova SN50 (GPU prefill / RDU decode); first non-Google hyperscale TPU channel
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]] — Alphabet Q3 2026: revenue $127.6B (+25%), Cloud backlog $561B, supply-constrained and renting third-party bridging compute from end-Q3; capex $51.4B vs ~$55.1B expected, 2027 capex to 'increase significantly'; TPU merchant-system channel (~100 customers, Oracle, Crux AI/Blackstone JV, customer DCs, TorchTPU with Meta); FCF −$9.1B; −$8.2B OI&E mostly SpaceX mark; GAAP EPS $2.12 vs adjusted $2.67 (LSEG) — sources disagree on basis [Investing.com transcript + CNBC]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$1.59T→~$1.65T (Δ4.0). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $351.94→$333.60 (Δ-5.2). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E 31.9x→30.1x (Δ-5.5). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E 30.3x→31.9x (Δ5.1). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Trailing P/E ~42.5x→~43.9x (Δ3.4). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$1.63T→~$1.70T (+4.1%). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: Scale-out networking color (AVGO-class silicon on amortized links) — conviction impact: unchanged (no AVGO SKU/ASP print)
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Trailing P/E ~60x→~42.5x. Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20260917-005936).md]]
 ### 2026-04-19 (TSM stress test sync)
 - [[Research/2026-04-19 - TSM - Stress Test]]: TSM Taiwan tail = -85-95% permanent impairment vs thesis-modeled -30%. AVGO AI ASIC volume (Google TPU, Meta MTIA, OpenAI/Anthropic XPU designs) runs on TSMC N3/N2 Kaohsiung — identical foundry-exit shock as NVDA. Joint Sword 2024 blockade rehearsal + "destroy the fabs" US contingency imply 2-4yr customer-transfer window to Samsung/Intel if scenario materializes — XPU revenue tail re-quantified; conviction unchanged (TSMC concentration already directionally priced).
 
@@ -481,3 +540,70 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - [[Research/2026-09-08 - 000660 NVDA - Samsung SF4 Half Capacity HBM4 Base Dies - news]]: Samsung HBM4 base-die SF4 ramp names Broadcom as socket — memory-attach colour for XPU — conviction unchanged (high).
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B lock — direct TPU via Broadcom/Google + Samsung foundry for Broadcom-designed chips; reinforces largest-XPU-customer arc — conviction unchanged (high).
 - [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS 260k + CPO test bottleneck — switch/XPU packaging cadence constraint, not a design-win print — conviction unchanged (high).
+
+### 2026-09-10
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — Anthropic $517B nine-corridor / FluidStack $50B / mid-October IPO calendar colour (GW/AVGO $ split live in Sep-4/Sep-8 notes, not restated) — conviction unchanged (high).
+
+### 2026-09-17
+- [[Research/2026-09-11 - NVDA CRWV NBIS AVGO - SemiAnalysis Nvidia Backstop Universe - deep-dive]]: Google–Broadcom–Anthropic–Apollo TPU dual-backstop cited as the template Nvidia is weaning investors from (25% RVG, silent on DC backstop) — conviction unchanged.
+- [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]: Best-vs-best InferenceX squeeze questions custom-accelerator *open-inference share* (not near-term AVGO build fees through 2027–28) — conviction unchanged (weakens measured TPU cost-win narrative).
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Korea sovereign AI optics blank — packet-switch / CPO seats (Teralynx etc.) land with US silicon/optics names — conviction unchanged.
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]: Semi Doped 11 Sep cross-check colour (Jalapeno/OpenAI ASIC path already on tape) — conviction unchanged.
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: Soft adjacency vs CRDO/ALAB networking colour in IA memo — conviction unchanged.
+- Cross-thesis signal via [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]: open-inference share / cheap-TPU cost assumption contradicted by NVDA NVL72 tokens/$ evidence (Peeled Apple) — Review §Bear Case.
+- [[Research/2026-09-17 - NVDA - Apple NVLink Fusion M8 Baltra Servers - news]]: Cross-thesis — Apple M8 Baltra + NVLink Fusion frames custom silicon as co-existence / interconnect attach, not pure AVGO ASIC displacement of NVIDIA — conviction unchanged.
+
+### 2026-09-18
+- [[Research/2026-09-15 - TSM NVDA AMAT ASML AVGO - Semi Doped Daily Update September 15 - news]]: Semi Doped 15 Sep — Hock Tan CNBC: AI revenue targets unchanged despite Anthropic pacing rhetoric that hit NVDA/MU — offtake not rewritten by safety talk — conviction unchanged (high).
+
+### 2026-10-03
+- [[Research/2026-10-03 - MRVL - 1.6T Optical DSP Yield Power Ramp - news]]: Asia Tech Research — AVGO 1.6T DSP smoother on TSMC 3nm vs MRVL Samsung lag; elevated share into 2027 40–45M-unit 1.6T wave; soft Tomahawk 6/Helios UALoE adjacency from same-day fabric colour — conviction unchanged (high).
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap — switch engines packaging/optical-probe constrained (SoIC + optical probe) beside laser rationing — conviction unchanged.
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang — scale-out CPO mass-prod colour; path-agnostic optical test supports interconnect attach — conviction unchanged.
+
+### 2026-10-06
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA reads SemiAnalysis' 25% Jalapeño A0→B0 perf/watt delta as a catastrophic stepping miss, contradicting the "Jalapeño proves design velocity" counter (§Risks Google TPU bullet) and Insight #5 "shipped on schedule"; IA assigns no Broadcom-vs-OpenAI blame; single-source — review §Risks — conviction unchanged (high).
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]]: weak — Anthropic's ~42%-of-compute subscription slice lowers blended revenue/MW to ~$67M [1×: SemiAnalysis]; Broadcom's Anthropic TPU exposure sits on the take-or-pay side of the 10-07 waterfall, so subscription-limit cuts would land on flexible neocloud MW before contracted TPU capacity [inference] — no trigger — conviction unchanged (high).
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: the unguaranteed US$18bn tranche's placement speed is the dated test of appetite for model-maker credit without the Broadcom guarantee; the guaranteed first tranche concentrates contingent exposure on AVGO [VB read] — no trigger section — conviction unchanged (high).
+
+### 2026-10-14
+- Cross-thesis signal via [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]]: Insight "Tomahawk sits in the data path regardless of compute vendor" / "Ethernet tipped" read-through contradicted by NVDA evidence — Meta, a primary Arista-on-Broadcom account, is adopting Spectrum-6 + Multiplane as the scale-out fabric for its Vera Rubin builds even though Tomahawk 6 shipped first; Ethernet won, but the winning ASIC inside Nvidia GPU clusters can be Nvidia's (MTIA/non-AI fabrics not addressed). Review §Risks/§Bear Case.
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]]: Broadcom is the only systems company in AMAT's EPIC innovation tier (packaging requirements fed back into process) — conviction unchanged (high): neutral colour.
+
+### 2026-10-17
+- Cross-thesis signal via [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: the six-XPU-customer flywheel (ByteDance a named account) contradicted at the margin — ByteDance is reportedly near an AI data-centre chip supply deal with MediaTek (Bloomberg; terms, node, volume undisclosed), a second-source path for a Broadcom XPU customer, though TSMC's ≤7nm China AI halt points to older-node or offshore parts. Review §Risks (customer concentration / frenemy). Conviction unchanged (high).
+
+### 2026-10-19
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]]: Anthropic buys ~1.5 GW of TPUs via $60B North Star with Broadcom guaranteeing ~$42B senior → TPU volume widens beyond Google's own capex (supports custom-silicon demand) but adds vendor-financing contingent exposure (new Risk bullet) — conviction unchanged (high).
+
+### 2026-10-20
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]]: Google rises to 31% of 2027 accelerator HBM bits and ~46% of the increment in UBS's model (unchanged since Aug) → validates the TPU-volume leg — conviction unchanged (high).
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]: MediaTek-side TPU v9 slip to 1Q28 extends Broadcom-led v7/v8 through 2027, raising Broadcom's relative share of 2027 Google dollars — conviction unchanged (high).
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]]: weak match — upstream PyTorch de-CUDA patches help TPU and other non-Nvidia backends if merged — conviction unchanged (high).
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: Broadcom/Molex 224G AEC data quality and the Meta + Broadcom CPO trial support technical leadership; the xAI 6 m AEC failure applies to Broadcom too; low signal — conviction unchanged (high).
+- [[Research/2026-10-20 - NBIS NVDA AVGO - Anthropic Updated S-1 80p7B Half-Year Loss 750B Compute Tab - news]]: S-1 tab splits Broadcom TPU lease >$160B (single-source) plus Google Cloud $111B → Anthropic is a custom-silicon customer first; AVGO gains most from the increase since September — conviction unchanged.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: weak match — noncancelable compute framing supports the custom-silicon demand floor; TorchTPU (native PyTorch on TPU) is mildly supportive of the Broadcom-built TPU programme — conviction unchanged (high).
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: Broadcom supplies Anthropic on installment-payment terms (vendor financing) and is named among design houses whose margins hyperscalers aim to strip (~$20B same-compute claim, base undefined) — conviction unchanged (high).
+
+### 2026-10-27
+- [[Research/2026-10-26 - AVGO NVDA MRVL NBIS SPCX - BofA Blackstone Citi Morgan Stanley 63B Broadcom XPU SPV for Anthropic Residual Value Support - news]]: ~$42B North Star guarantee now a disclosed RVS formula (72.5% trigger, ~$43B peak) → §Risks vendor-financing bullet updated; combined contingent book ~$72B [est.] on one BB+ lab; Insight #5 supported on demand, complicated on revenue quality — conviction unchanged (high).
+- [[Research/2026-10-26 - SPCX NVDA NBIS MRVL - Anthropic Files S-1 417B Compute Commitments - news]]: ~$161.2bn five-year TPU lease is Anthropic's largest commitment line → supports XPU flywheel demand; same counterparty concentration — conviction unchanged (high).
+
+### 2026-10-28
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]]: weak match — custom-silicon competition now a contest of financing capacity (Nvidia/AMD equity checks vs the 26 Oct $63B SPV) — conviction unchanged.
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]]: TPU distribution widens via OCI from 2027 → incremental volume for the 8t compute-die seat if it holds; size undisclosed — conviction unchanged (high).
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Austin frames Broadcom's residual value support on the $63B Anthropic facility as the new element vs CRWV's 2023 GPU-debt precedent; adds Pimco $4B / pension-insurer buyer-base colour and Azure HAMR-SMR qualification with Broadcom HBAs (small storage-connectivity positive) — RVS already carried in §Risks; no Conviction Triggers to test — conviction unchanged (high).
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]]: Google confirms the Anthropic TPU relationship runs 'directly and via Broadcom'; merchant TPU-system ramp in 2027 = incremental XPU volume — supports Insight #3 (in-sourcing risk overstated) — conviction unchanged (high).
+

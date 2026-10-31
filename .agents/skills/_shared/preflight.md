@@ -1,7 +1,7 @@
 ---
 type: shared-contract
 purpose: Canonical pre-flight checks every skill runs before modifying vault state. Covers vault locking (concurrency), rename-marker awareness, and name normalization.
-last_reviewed: 2026-07-09
+last_reviewed: 2026-09-09
 ---
 
 <!--
@@ -59,10 +59,10 @@ Held by $sync (token a7f3b2e8-1729432842) since 2026-04-19T15:30:42Z. Scope: vau
 
 | Skill | Lock scope | Typical timeout |
 |---|---|---|
-| `$sync all`, `$graph` (any mode), `$prune` (full or sector), `$lint` (full), `$clean`, `$catalyst`, `$ingest` (any mode — URL, single file, or batch all lock vault-wide per ingest SKILL.md 0.1), `$scenario` (forward or reverse), `$surface` (unscoped or sector-scoped), `$rollback` (cascade) | `vault-wide` | 10m (`$sync all`, `$graph`), 15m (`$prune`), 5m (others) |
-| `$sync TICKER`, `$deepen`, `$stress-test`, `$status TICKER`, `$brief`, `$rename`, `$thesis`, `$surface TICKER` | `ticker:TICKER` | 3–10m per skill (see individual SKILL.md) |
+| `$sync all`, `$graph` (any mode), `$prune` (full or sector), `$lint` (full), `$clean`, `$catalyst`, `$ingest` (any mode — URL, single file, or batch all lock vault-wide per ingest SKILL.md 0.1), `$scenario` (forward or reverse), `$surface` (unscoped or sector-scoped), `$rollback` (cascade), `$event-sweep`, `$watchlist-sync` | `vault-wide` | 10m (`$sync all`, `$graph`), 15m (`$prune`), 5m (others) |
+| `$sync TICKER`, `$deepen`, `$stress-test`, `$status TICKER`, `$brief`, `$rename`, `$thesis`, `$surface TICKER`, `$transcript`, `$numbers TICKER`, `$filing`, `$slides` | `ticker:TICKER` | 3–10m per skill (see individual SKILL.md) |
 | `$compare A vs B [vs C]` | N × `ticker:TICKER` (one lock per ticker in the compare set) | 10m |
-| `$rollback` (list mode), `$lint TICKER` | `read-only` | 2m |
+| `$rollback` (list mode), `$lint TICKER`, `$transcript --list` | `read-only` | 2m |
 
 ### 1.3 Acquisition (Step 0.1 — single shell block)
 
@@ -402,7 +402,7 @@ No PID check anymore — the token + timeout model is the authoritative signal.
 
 ### 2.1 When this check runs
 
-At Step 0 of every **ticker-scoped** skill. Applies to: `$status`, `$sync TICKER`, `$stress-test`, `$compare` (per-ticker iteration), `$deepen`, `$brief`, `$surface TICKER`, `$thesis` (defined at Step 0.2, executed as part of the Step 1.0 parallel probe batch — hard-block priority beats active-thesis and archive-collision results).
+At Step 0 of every **ticker-scoped** skill. Applies to: `$status`, `$sync TICKER`, `$stress-test`, `$compare` (per-ticker iteration), `$deepen`, `$brief`, `$surface TICKER`, `$thesis` (defined at Step 0.2, executed as part of the Step 1.0 parallel probe batch — hard-block priority beats active-thesis and archive-collision results), `$transcript`, `$numbers TICKER`, `$filing`, `$slides`.
 
 **Exceptions** (skill proceeds regardless of marker):
 - `$lint` — read-only; marker already surfaced via `$lint #37`

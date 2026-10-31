@@ -1,0 +1,22 @@
+{
+  "proposed_path": "Research/2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive.md",
+  "source_type": "deep-dive",
+  "source_words": 6179,
+  "body_words": 4286,
+  "url": "https://photoncap.net/p/the-dispersion-problem-in-microled",
+  "title": "The Dispersion Problem in microLED Optical Interconnects: Credo's 30 Meters, MOSAIC's Data, and the Hyperlume Patent",
+  "tickers": [
+    "CRDO",
+    "MRVL",
+    "000660",
+    "NVDA",
+    "MU",
+    "GLW"
+  ],
+  "floor": 2224,
+  "ok": true,
+  "draft_path": "/workspace/substack-ingest-2026-09-18/drafts/pc-dispersion.md",
+  "pub": "PhotonCap",
+  "date": "2026-09-16",
+  "retention_R": 0.36
+}

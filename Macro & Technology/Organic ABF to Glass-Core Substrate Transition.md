@@ -242,6 +242,8 @@ The widely-discussed glass-substrate names (Intel as customer, NVIDIA via reticl
 - [[Theses/LRCX - Lam Research]]: semicap equipment adjacent (etch, deposition)
 - [[Mental Models/Industry - Semiconductors]]: #1 (emerging bottlenecks), #2 (qualification-gate monopolies hidden behind share data), #8 (architecture transitions remap bottleneck), #13/14 (compounder vs cyclical classification; reclassification triggers), #18 (cycle vs structural shifts)
 - [[AI Bubble Risk and Semiconductor Valuations]]: AI accelerator demand cycle overlay; substrate-body-size growth gated by AI demand
+- [[Research/2026-09-24 - AMAT - Absolics Rights SKC Stake to 82pct - news]]: Absolics Georgia rights — AMAT under-subscribes; SKC to ~82%; two-track embedded/non-embedded commercialization (Sedaily)
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 
 ## Log
 
@@ -259,3 +261,12 @@ The widely-discussed glass-substrate names (Intel as customer, NVIDIA via reticl
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-24
+- [[Research/2026-09-24 - AMAT - Absolics Rights SKC Stake to 82pct - news]]: TheElec/Sedaily — Absolics rights offering; AMAT takes ~₩28bn of ~₩120.2bn pro-rata; SKC 70.05%→82.37% and pays early (28 Sep vs 24 Nov); two-track embedded (Georgia reliability) / non-embedded (2H26 supplier review). Soft capital-allocation signal on AMAT glass-equity perimeter; Absolics remains on Samsung mid-stack / Georgia fabrication cohort — framework S-curve unchanged.
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: Nittobo T-glass to 3x FY2025 'only meets expectations', ABF 48–56W → organic substrate bottleneck persists.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: Patel ranks substrates the #2 AI bottleneck after memory (Japanese materials suppliers expanding conservatively), constraining accelerators for two years.

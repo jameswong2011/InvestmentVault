@@ -217,6 +217,12 @@ The transition-year value concentrates in qualification-gated equipment layers 1
 
 - [[Research/2026-08-15 - TSM AMAT LRCX - Chip Industry Week In Review - news]]: SPIL Douliu CoWoS 2028 (OSAT complement, not a CoPoS timing reset)
 
+## Related Research
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]] — Goldman CoWoS annual capacity 675k (2025) → 2.73M (2027) → 3.48M (2028) wafers; 2027→28 step ~+27% [est.]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Unimicron chairman: substrate panel sizes 14x current scale by 2030; Kinsus NT$23.5B AI substrate capex through 2028
+
 ## Log
 
 ### 2026-06-18
@@ -231,3 +237,16 @@ The transition-year value concentrates in qualification-gated equipment layers 1
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-03
+- [[Research/2026-10-03 - 000660 - Samsung HBM4E Interposer Heat Cooling - news]]: Interposer scale 5.5×→40× EUV + HCB/HPB thermal paths — packaging-transition thermal constraint colour into HBM4E.
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap SiPh foundry — CPO value in SoIC bonding slots; merchant PIC scarcity through 2027 reframes packaging bottleneck location.
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang — NPO-first then CPO path remap; optical-test intensity rises with CPO after 2H 2029.
+
+### 2026-10-07
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]]: Goldman's wafer-based CoWoS path (~101% CAGR 2025–27, then ~+27% in 2028 [est.]) is the near-term capacity baseline any CoPoS transition is measured against; the source has no panel-level content.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Unimicron chairman forecasts substrate panel sizes reaching 14× current scale by 2030; Kinsus NT$23.5B ABF/glass-core capex through 2028 [1×: Digitimes via Semi Doped] — supports the panel-trajectory section directionally; no change to scenario timing.

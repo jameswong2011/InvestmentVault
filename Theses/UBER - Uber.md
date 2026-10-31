@@ -7,7 +7,8 @@ conviction: high
 sector: Mobility & Ridesharing
 ticker: UBER
 source: Multi-source synthesis (Claude, ChatGPT, Grok, web research)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5981
 ---
 
 # UBER — Uber Technologies
@@ -172,10 +173,10 @@ This orchestration position becomes more valuable, not less, in an AV future, be
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$75 | ~25% below Oct 2025 ATH ($100 close / $102 high); −7% YTD; −16% 52w; still under $77.60 200-day |
-| Market Cap | ~$153B | 2.04B shares outstanding |
-| Forward P/E | ~22x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x |
-| EV/Revenue | ~3.1x | TTM on $55.2B; ~2.8x on FY2026E $57.9B |
+| Stock Price | $64.88 | ~25% below Oct 2025 ATH ($100 close / $102 high); −7% YTD; −16% 52w; still under $77.60 200-day |
+| Market Cap | ~$133B | 2.04B shares outstanding |
+| Forward P/E | ~19.3x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x |
+| EV/Revenue | ~2.7x | TTM on $55.2B; ~2.8x on FY2026E $57.9B |
 | Adj. EBITDA Growth | +35% | FY2025 adj. EBITDA $8.7B |
 | Annual FCF | ~$10.1B | TTM; 6.5% yield; Q2 2026 $2.8B |
 | Q4 2025 Revenue | $14.4B | +20% YoY |
@@ -270,9 +271,32 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 - [[Research/2026-08-06 - UBER - Sentiment Valuation and Autonomous Vehicle Risk - deep-dive]]: Current sentiment, AV disintermediation, non-AV discount drivers, forward growth, valuation, and falsifiers
 - [[Research/2026-08-15 - UBER - Stress Test]]: Waymo falsifier fired; no triggers; /status followup
 - [[Research/2026-08-25 - NBIS - ClickHouse and Avride Private Stakes - synthesis]]: Avride status (supervised, NHTSA PE open), Uber SAFE + milestone-tranche structure, Waymo Dallas public driverless 4 Aug 2026
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang census: Waymo ≥500k paid rides/week in 15 US cities; Tesla paid robotaxi in parts of TX/FL [1×: Damnang]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~20.4x→~19.3x (Δ-5.4). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~20.7x→~20.4x (Δ-1.7). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $68.61→$69.53 (Δ1.3). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$141B→~$140B (Δ-0.9). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~2.8x→~2.7x (Δ-2.7). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20260930-003642)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$145B→~$141B (-2.7%). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~3.1x→~2.8x. Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~2.9x→~3.1x. Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20260902-221000)]]
 ### 2026-04-15
@@ -319,3 +343,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 
 ### 2026-08-26 (/sync all)
 - [[Research/2026-08-25 - NBIS - ClickHouse and Avride Private Stakes - synthesis]]: Avride (Uber's Dallas partner) is still supervised under an open NHTSA evaluation while Waymo went public-driverless in Dallas on 4 Aug; Uber's $100M SAFE + $75M milestone tranche is the cheap-option supplier structure the fragmentation insight describes — conviction unchanged (high): validates the fragmentation read, but the exclusive non-Waymo paid-fleet count still has no driverless contributor. Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-sync 2026-08-25-000009)]]
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: weak match — supports Insight 'Waymo disintermediation evidenced' (autonomy layer commercial and operator-owned) — conviction unchanged.

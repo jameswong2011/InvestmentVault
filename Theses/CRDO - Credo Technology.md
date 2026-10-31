@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: CRDO
 source: Credo Q4/FY2026 results (revenue $1.3B, +206%); company IR; [[Sectors/Custom Silicon & Networking Semiconductors]]; SemiAnalysis, Chipstrat, sell-side (Aug 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # CRDO - Credo Technology
@@ -46,6 +46,7 @@ Credo created the active electrical cable (AEC) category and owns 73–88% of it
 - Governance: what is the size and dilution of the recently granted CEO performance PSU award, and what is Lip-Bu Tan's current relationship to the board now that he is CEO of Intel (a potential conflict and the loss of a founding sponsor)?
 - Scale-up standard risk: Blue Heron supports UALink / ESUN / Ethernet, but if Nvidia's proprietary NVLink wins the intra-rack scale-up socket, how much of the retimer TAM shrinks?
 - What is the drawdown if AI capex growth decelerates in 2027? The stock is high-beta to AI-infrastructure sentiment independent of Credo's own execution.
+- If the ALC emitter is a merchant GaAs micro-VCSEL array (8-inch wafers, phone-scale supply chain) rather than Hyperlume microLED IP, where does ALC gross margin live — SerDes/gearbox, spare-lane management and "ZeroFlap" reliability, or does bought-in emitter cost pull optical GM toward the <64% → LOW clause? First read at the 2 Dec print (raised 2026-10-23, [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]).
 
 ## Business Model & Product Description
 Credo is a fabless connectivity semiconductor company. Its economic role is the 'nervous system' of the AI rack: it moves bits between compute, memory and switches at 224G per lane with acceptable power, cost and reliability, and it collects a toll on that data movement. Founded in 2008 with early backing and later chairmanship from Lip-Bu Tan's Walden International, the company's DNA is mixed-signal SerDes design, and every product is an expression of that one core competence applied to a different physical medium.
@@ -79,11 +80,11 @@ Structural forces reshaping the layer: the $660–690B 2026 hyperscaler capex wa
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$39B | ~$230/share (23 Aug 2026); off ATH $302.52 (22 Jun 2026) |
-| EV/Revenue | ~29x | Net cash ~$3.8B (debt-free), EV ~$39B; on $1.34B FY26A and ~$2.4B FY27E guide |
-| Revenue Growth | +2% | Q4 FY26 $437M (+157% YoY); Q1 FY27 guide $465–475M |
-| Gross Margin | ~67% | Guided to moderate toward 64–66% on optical/cable mix + competition |
-| FCF Yield | ~1% | Q4 FY26 FCF $177.5M on $4.8M capex (~$710M annualised run-rate); trailing yield <1% — growth-priced |
+| Market Cap | ~$31.8B | ~$230/share (23 Aug 2026); off ATH $302.52 (22 Jun 2026) |
+| EV/Revenue | ~21.9x | Net cash ~$3.8B (debt-free), EV ~$39B; on $1.34B FY26A and ~$2.4B FY27E guide |
+| Revenue Growth | +2.1% | Q4 FY26 $437M (+157% YoY); Q1 FY27 guide $465–475M |
+| Gross Margin | ~67.1% | Guided to moderate toward 64–66% on optical/cable mix + competition |
+| FCF Yield | ~1.4% | Q4 FY26 FCF $177.5M on $4.8M capex (~$710M annualised run-rate); trailing yield <1% — growth-priced |
 
 ## Management and culture
 Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (AEC/optical/PCIe-retimer/scale-up/silicon-photonics feed, widening via the DustPhotonics deal); Gate 2 fails, the ~29x EV/revenue multiple and sell-side's 'bear case is dead' framing already price the multi-leg pipeline in full; grade on other models. [MC-2] 12 May 2026 Form 4: CEO Brennan granted 1,437,000 PSUs (~0.8% of shares out), 0% time-vest, six tranches to FY2031 gated jointly on revenue ($2.5B→$7.5B) and share price ($244.70→$489.40), struck after the run to ~$230 and so ratifying the market's extrapolation more than predicting it; Brennan holds ~2.2M shares (~1.2%, incl. family trust), no open-market buys surfaced. [MC-7] ~807 employees (FY2026, +30% YoY), far below the ~5,000 matrix ceiling; org form undisclosed. Chairman Lip-Bu Tan (Walden International, appointed Jan 2022, not an operating co-founder) became Intel CEO in 2025, a full-time mandate that caps his board bandwidth exactly as the DustPhotonics integration and the Marvell optical fight peak. Swing: the FY2027 proxy's AIP design and say-on-pay result, and whether Tan's committee load shows visible drop-off.
@@ -92,6 +93,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (AEC/optic
 Credo is the category creator of AEC with 73–88% share, riding the largest infrastructure capex wave in computing history. FY27 is guided to >80% growth (>$2.4B revenue), with optical (>$600M target) becoming a genuine second leg, scale-up retimers (Blue Heron across UALink/ESUN/Ethernet) and PCIe (Toucan) opening new TAMs, and the DustPhotonics full stack positioning Credo to capture more optical value per port. The financial model is pristine for a hardware company: ~68% gross margin, ~48% operating margin, fabless with negligible capex, debt-free with ~$3.8B cash and free cash flow inflecting hard. Copper short-reach interconnect is structurally advantaged at 224G, and content per rack rises with every speed and radix increase. If AEC share holds, the optical and scale-up legs ramp, and concentration de-risks toward the 'no customer >35% by FY28' target, Credo re-rates from a single-product momentum name to a multi-product connectivity compounder, which is the case sell-side underwrites at $300+ targets.
 
 ## Bear Case
+**uLED 30 m physics challenge (IA, Sep 2026):** After Credo CEO claimed 30-meter uLED reach at Goldman Sachs TMT, Irrational Analysis argues chromatic and modal dispersion make 30 m non-viable (maybe ~10 m; "no amount of DSP" fixes 30 m) — pending OCP demo interrogation. Treat 30 m optical colour as unverified until a sustained demo survives scrutiny. [1×: Irrational Analysis] *(propagated 2026-09-17)*
+
 At ~29x trailing EV/revenue, ~30–40x sales and ~93x earnings, the stock prices multi-year flawless execution; sell-side's own bear scenarios sit near $196 (−16%), and the drawdown on any AI-capex wobble is far larger given the beta. The AEC moat is a reliability and design-in lead in a physically contestable copper category, and Astera, Marvell and Broadcom are attacking while hyperscalers actively seek a second source; SemiAnalysis argues demand is overstated and margins are thinner than the model implies. The optical leg is a late entry into Marvell's 80% stronghold precisely as LPO/CPO removes the retimed DSP, so the growth leg carries execution and margin risk (gross margin guided down to 64–66%), and DustPhotonics adds integration and goodwill risk. Copper is a bridge: the next architecture generation can route scale-up onto optics/CPO and reset the AEC asymptote. Above all, the top four customers are ~87% of revenue, so a single hyperscaler in-sourcing SerDes/connectivity IP, pausing orders, or shifting a socket delivers a revenue step-down and a multiple de-rate at the same time. In the world where this loses money, AI capex growth decelerates in 2027, one anchor diversifies away, and a ~30x revenue multiple compresses toward the sector.
 
 ## Catalysts
@@ -110,6 +113,7 @@ At ~29x trailing EV/revenue, ~30–40x sales and ~93x earnings, the stock prices
 - **Position risk — AI-capex cyclicality:** a 2027 capex deceleration de-rates the entire AI-interconnect complex regardless of Credo's execution.
 - **Position risk — multiple compression:** at ~30x revenue the stock is priced for perfection and is high-beta to AI sentiment; any growth wobble compresses the multiple violently.
 - **Governance risk:** large CEO performance PSU award (dilution/incentive alignment) and the changed role of founding sponsor Lip-Bu Tan.
+- **ALC emitter commoditisation (new 2026-10-23)**: Credo's first ALC ships on micro-VCSELs, not the ~$92M Hyperlume microLED IP, so the emitter is merchant GaAs; ALC differentiation then rests on the DSP/gearbox and system reliability, and Credo is pre-building the optical lane that compresses its own AEC TAM beyond ~7 m (Insight #4 mechanism). Ties to → LOW (optical GM <64% on mix). Counterpoint: microLED is retained for in-tray scale-in, so the acquisition is not cleanly written off ([[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]).
 
 ## Conviction Triggers
 - **→ HIGH if**: Credo holds >80% AEC share through the 224G transition with stable-to-rising ASPs, AND optical revenue tracks to the >$600M FY27 target with gross margin ≥66%, AND the top customer falls below 25% with top-four below 70% (multi-leg durability plus de-risked concentration both proven).
@@ -149,7 +153,36 @@ At ~29x trailing EV/revenue, ~30–40x sales and ~93x earnings, the stock prices
 - [[Research/2026-05-31 - CPO Scale-Up Inflection and Supply Chain - deep-dive]]
 - [[Macro & Technology/Sustainability of AI Capex]] — the swing macro variable for the whole position
 
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive]]: PhotonCap microLED dispersion — physics→cost handoff; OCP Oct / Dec 2 falsifiers
+
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]] — PhotonCap: Credo OCP microLED cable demo = watch item; no named SK/Sandisk memory-link win; HBF→optics call walked back (UCIe electrical)
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — Credo first ALC on micro-VCSEL (pluggable, ~50 m); microLED retreats to scale-in; reach-band map 5–50 m GaAs vs in-tray GaN; SRMO workstream at OCP
+
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$34.4B→~$31.8B (Δ-7.6). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$35.8B→~$34.4B (Δ-3.9). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$40.0B→~$35.8B (Δ-10.5). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$35B→~$40.0B (Δ14.4). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: EV/Revenue ~18.8x→~21.9x (Δ16.7). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$30B→~$36B (+20.7%). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: EV/Revenue ~29x→~18.8x. Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Revenue Growth +206% FY26A; >80% guided FY27E→+2%. Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20260902-221246)]]
 ### 2026-08-24
@@ -157,3 +190,18 @@ At ~29x trailing EV/revenue, ~30–40x sales and ~93x earnings, the stock prices
 
 ### 2026-08-27
 - Added Management and culture section, missing since creation because /thesis's section list was stale against the 2026-08-21 template update (now patched): Brennan's tenure and long-dated PSU structure read as genuine alignment, offset by Chairman Tan's bandwidth split with Intel; the lens's core edge doesn't fire because the multi-leg pipeline is already priced into the multiple. Conviction: unchanged — reinforces the existing low-conviction, priced-for-perfection read.
+
+### 2026-09-17
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: IA — Credo CEO 30 m uLED claim at GS TMT scored non-credible on chromatic/modal dispersion (maybe 10 m; OCP demo to interrogate); physics challenge to Goldman optical colour — conviction unchanged (weakens uLED upside leg).
+
+### 2026-09-18
+- [[Research/2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive]]: PhotonCap — dispersion physics → production-cost handoff; Brennan 30 m ALC + OCP Oct / FY2028 schedule held while CRDO >40% drawdown; MOSAIC/Avicena already contain reach; load-bearing items are fiber-bundle + DSP-free EQ — conviction unchanged (low).
+
+### 2026-10-11
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]]: microLED memory-link remains watch (OCP demo) not named-customer catalyst; author walks back HBF→optics pull — conviction unchanged (low).
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: micro-VCSEL capitulation moves the slow-and-wide option off microLED; 448G pessimism supports Insight #4; xAI 6 m 1.6T AEC failure across vendors is the first reach-ceiling hint; → LOW (dual-sourced 224G AEC socket) not fired — conviction unchanged (low).
+
+### 2026-10-23
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: first ALC on merchant GaAs micro-VCSEL → ALC moat must live in SerDes/gearbox/spare lanes/reliability, not emitter IP; Insight #4 gains a named mechanism (Credo pre-builds the optical lane beyond ~7 m copper); → LOW clause optical GM <64% evidence-touched, not fired (Risk + Outstanding Question added) — conviction unchanged (low).

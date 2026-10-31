@@ -285,18 +285,25 @@ Both likely coexist. The question is whether BTC captures additional monetary pr
 
 - **Tokenized gold is a leading indicator of RWA tokenization demand for industrial commodities**. PAXG/XAUT growing at $6B+ market cap despite physical gold price volatility demonstrates demand for 24/7 programmable commodity exposure. If this scales to silver, platinum, palladium, copper, uranium (as the CLARITY Act framework enables), physical-backing demand from token issuers becomes a new structural bid on miners and inventories.
 
+- **A metal can run a multi-year deficit and still fall 40%: PGMs show the deficit is a 2027 supply call, not a 2026 buy signal**. Platinum ran WPIC deficits of 1,096 koz (2024) and 1,440 koz (2025), yet fell 41% from its January 2026 high as investment swung from +1,152 koz of buying to −83 koz of selling and 10Y real yields rose to 2.73% [1×: TSCSW]. The real supply shock is South African output (Stats SA PGM index −22.5% YoY in August), which refiners are covering from work-in-progress, so it lands in 2027. Platinum loses ~10% per +50 bp of real yield versus ~7% for gold because it has no central-bank floor. The 2011–2015 Amplats record (deficits, rising revenue, net debt R3.7bn → R14.6bn, dividend gone) is the base rate any 'deficit = buy the miners' heuristic in this note, silver included, has to beat.
+
 ### What would change the view
 
 - **Gold bear**: Genuine Fed pivot to hiking (not just holding), US fiscal consolidation credibility, mBridge / BRICS coordination failure, US-China grand-bargain monetary pact, sustained dollar strength breaking DXY > 110 for >6 months
 - **Silver bear**: Widespread, successful PV thrifting breakthrough reducing silver loading by >50%, economic recession sharp enough to crash industrial demand >15%, sustained gold downtrend dragging silver, Chinese export licensing unwound
 - **Gold bull**: Fed pivot with inflation still above target (1970s analog), CLARITY Act extending to gold-backed tokens, sovereign default event, BRICS Unit launch with meaningful adoption, LBMA default-on-delivery event
 - **Silver bull**: GSR compression toward 45-50, high-efficiency PV share grows faster than thrifting, data-center buildout exceeds base case, China silver export embargo (full ban)
+- **PGM bull (supply-led) confirmation**: November Stats SA release shows SA output still falling AND a refiner reports lower production; two straight months of platinum ETF inflows; US 10Y real below ~2.4%. **PGM bear / kill**: 10Y real still >2.7% at end-March 2027, rhodium back near $4,300, Stats SA output back to flat by the January 2027 release, or SA producers approving expansions at today's prices [1×: TSCSW].
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
-- **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+- **Models applied**: [[Generalist - Overview]] (always; no Industry note covers metals). First populated 2026-10-19 by /sync (CHG-14 empty-scaffold rule).
+- **Triggers that fired**:
+	- Generalist [G-10] · base rates: the 2011–2015 PGM bust ran deficits (810 koz 2014, 355 koz 2015) with rising revenue, yet Amplats' net debt quadrupled and its dividend vanished; platinum fell 41% from its Jan 2026 high despite three deficit years. Hypothesis: every 'structural deficit' heuristic in this note (silver, PGMs) must beat that base rate before it becomes a buy signal. Per [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]].
+	- Generalist [G-13] · expectations / single mispriced variable: price embeds real yields and investor selling; the variable TSCSW argues is mispriced is 2027 South African refined supply once refiner WIP buffers run out (Stats SA PGM index −22.5% YoY in August) [1×: TSCSW].
+	- Generalist [G-3] · reflexive flows: investment swung from +1,152 koz (2025) to −83 koz (2026), turning a physical deficit into WPIC's 265 koz paper surplus; flows, not mine balance, set the 2026 tape.
+	- Generalist [G-9] · drawdown asymmetry: PGM miners run 57–64% annualised vol against the metal's 36–42%, which argues for staged entry on price or a confirmed supply signal rather than on narrative.
+- **Disconfirming check**: the models agree the PGM supply case is strong but early, which is the cue to hunt the bear case. The bull case leans on WPIC (miner-funded), and the London backwardation and lease-rate data are unverified. Falsifiers: Stats SA output back to flat by the January 2027 release; rhodium back near $4,300; SA expansion approvals at today's prices; US 10Y real still >2.7% at end-March 2027. For gold, the central-bank floor is the variable that separates it from PGMs under the same real-yield regime; a break in central-bank buying removes that distinction.
 
 ## Related Research
 
@@ -305,6 +312,7 @@ Both likely coexist. The question is whether BTC captures additional monetary pr
 - [[Research/2026-03-21 - Betting on Inflation Trades]]: TIPS/FRN/commodity ETF framework; precious metals as CPI hedge positioning (DBC, XLE, GLD); realized vs priced inflation distinction.
 - [[Research/2026-03-30 - Commodity Market Analysis 2026]]: Iran/Hormuz commodity ranking: gold's counterintuitive crash from $5,595 ATH, silver volatility, Trade 5 Long GDX rationale.
 - [[Research/2026-03-30 - Macro - Gemini Commodity Impact Canvas]]: Gemini source commodity revaluation analysis covering precious metals sensitivity to Iran crisis.
+- [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]]: TSCSW PGM framework: platinum deficit is investor selling + refiner WIP drawdown, SA output −22.5% YoY (Aug) lands in 2027; real yields set price until then; staged 'gate' entry for miners.
 
 ## Cross-Sector Links
 
@@ -327,3 +335,6 @@ Both likely coexist. The question is whether BTC captures additional monetary pr
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-19
+- [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]]: first PGM coverage — non-consensus bullet (deficit ≠ 2026 buy signal; 2027 supply call) and PGM confirm/kill entries added to 'What would change the view'; Mental Models scaffold first-populated (CHG-14); GLD LOW real-yield barrel touched (flag only).

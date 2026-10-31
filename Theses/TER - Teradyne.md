@@ -7,7 +7,8 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: TER
 source: Teradyne Q1 2026 earnings + Northland sell-side initiation (Apr 2026) + Quantifi Photonics partnership announcement (Jan 2026) + sector primary research at [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4630
 ---
 
 # TER — Teradyne
@@ -135,16 +136,16 @@ Demand drivers (2026-2028):
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$52B | TER ~$155 × ~166M shares |
-| EV/Revenue (TTM) | ~16.4x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
+| Market Cap | ~$47.9B | TER ~$155 × ~166M shares |
+| EV/Revenue (TTM) | ~13.8x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
 | EV/Revenue (NTM) | ~7.5x | On $3.4-3.6B 2026E revenue (consensus + upside on Compute SoC trajectory) |
-| Revenue Growth (TTM) | +13% | $2.62B 2024 → $2.94B TTM; accelerating on Compute SoC trajectory |
+| Revenue Growth (TTM) | +13.1% | $2.62B 2024 → $2.94B TTM; accelerating on Compute SoC trajectory |
 | Compute SoC Mix | ~50% of SoC test | Up from 10% in 2023; +90% YoY; key bull-case operating metric |
 | UltraFLEXplus Lead Time | 12-16 weeks | Stable through March 2026; >18 weeks signals continued shortage |
-| Gross Margin | ~59% | Industry-standard ATE GM; robotics segment ~50% pulls blended down ~150bp |
-| Operating Margin | ~31% | Lower than Advantest's ~25%+ due to robotics segment dilution |
-| FCF Yield | ~1.5% | ~$900M FCF on $26B market cap; modest given premium multiple |
-| Trailing P/E | ~46x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
+| Gross Margin | ~59.3% | Industry-standard ATE GM; robotics segment ~50% pulls blended down ~150bp |
+| Operating Margin | ~32.1% | Lower than Advantest's ~25%+ due to robotics segment dilution |
+| FCF Yield | ~2.1% | ~$900M FCF on $26B market cap; modest given premium multiple |
+| Trailing P/E | ~53.8x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
 | HBM Wafer Test Share | >50% | Magnum EPIC platform; sell-side conflates with HBM final test (Advantest 95%) |
 | Robotics Revenue | ~$375M | ~13% of total; Flex partnership scaling, not divesting |
 
@@ -239,8 +240,39 @@ The first merchant GPU win is AMD MI400 (not Nvidia), worth $100-150M and confin
 - [[Research/2026-05-31 - CPO Scale-Up Inflection and Supply Chain - deep-dive]]: SemiAnalysis CPO deep-dive: E/O photonic test = emerging un-standardized TAM with Teradyne named "very serious" (acquired a packaged-optical-test startup); corroborates the Quantifi CPO-test-capture Bull Case
 - [[Macro & Technology/Humanoid Robotics Supply Chain]]: humanoid component-stack tracker; UBTech Walker S2 on Foxconn/BYD electronics-assembly lines is the first humanoid landing on UR's cobot turf (see Risk #6)
 
-## Log
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]] — TBSTest DRAM CP entry inside China lands in the non-HBM DRAM wafer-test cell (Teradyne ~50% Magnum); ~30% server-memory test share sits in the less exposed tier
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]] — Titan HP enhanced burn-in: SLT + reliability stress on one platform; "every device at every insertion" (probe, package, SLT, reliability); deployed in production; ITC 11–16 Oct, SEMICON West 13–15 Oct
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]] — Aehr's lead hyperscaler re-selected Sonoma package-level burn-in for its next AI processor, a day after Titan HP launched
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest V93000 + FormFactor TRITON SiPh cell in 300 mm foundry volume
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang census: 603,307 industrial robot installs / $18.6B in 2025, >5M installed base; learned-model general-purpose robots still in field validation [1×: Damnang]
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
 
+## Log
+### 2026-10-29
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: FCF Yield ~1.5%→~2.1% (Δ0.64). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$56.7B→~$54.0B (Δ-4.7). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$63.9B→~$56.7B (Δ-11.2). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$62B→~$63.9B (Δ3.1). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Trailing P/E ~47.3x→~53.8x (Δ13.8). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$54B→~$60B (+11.8%). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 1 material. Largest Δ: EV/Revenue (TTM) ~16.4x→~12.1x. Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 3 material. Largest Δ: EV/Revenue (TTM) ~9.0x→~16.4x. Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20260902-220936)]]
 ### 2026-05-16
@@ -270,3 +302,28 @@ The first merchant GPU win is AMD MI400 (not Nvidia), worth $100-150M and confin
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; Gate 2 fails on ATE (priced vs Advantest) and holds only on UR. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-04
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang — ATE/optical-test adjacency; path-agnostic test toll across pluggable/NPO/CPO — soft colour only — conviction unchanged.
+
+### 2026-10-06
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]]: weak (not held) — challenges the memory sub-segment table's non-HBM DRAM wafer-test cell (Teradyne ~50% Magnum vs Advantest ~40%) as TBSTest CP enters inside China; the ~30% server-memory share (Xeon DRAM FT, SK hynix HBM-module SLT) sits in the less exposed tier — conviction unchanged (medium).
+
+### 2026-10-07
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]]: monitoring (not held) — supports the wafer-to-data-center insertion-coverage framing and gives Integrated Systems Test an AI reliability product; no customer/wattage/revenue disclosed; HIGH (Nvidia merchant-GPU + Compute SoC >55%) and CLOSE (Advantest wins both HBM5 wafer-test contracts) untouched — conviction unchanged (medium).
+
+### 2026-10-08
+- Cross-thesis signal via [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]]: the "Titan HP takes package/SLT burn-in" assumption is contradicted at the largest disclosed AI PLBI account — the incumbent was re-selected on the same per-zone thermal spec; test = a named hyperscaler-ASIC Titan HP burn-in customer at ITC / SEMICON West (11–16 Oct) or the 28 Oct print. Review §Risks/§Bear Case — conviction unchanged (medium).
+
+### 2026-10-16
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]: Advantest's SiPh production cell is in foundry volume on FormFactor probers; Teradyne's way into SiPh test runs through its new FormFactor equity/collab — watch for a TER-tester version of the same optical stack — conviction unchanged (medium).
+
+### 2026-10-23
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: weak match — Nvidia test capacity 2× CY26→27 vs Advantest's 5,000/yr (+67%) plan leaves room for a second ATE vendor, relevant to the HIGH 'first merchant GPU customer is Nvidia' leg (no name disclosed) — conviction unchanged.
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: low-signal for UR cobot leg — conventional automation market real, humanoid displacement not yet; Compute SoC / HBM5 triggers untouched — conviction unchanged.
+
+### 2026-10-29
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: Q3 $1.306B (+70% YoY), record Memory; Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B; H1-weighted fade did not occur) but a three-quarter ~$1.28–1.33B plateau with margin give-back; Robotics profitable ($96M, supports Insight #5). Trigger touch: HIGH (Nvidia named + SoC >55%) neither fired nor refuted — call transcript is the checkpoint. ⚠️ Reconcile: release implies FY26 ~$5.2B / non-GAAP EPS ~$9.26–9.56 vs §Mental Models 'FY26 guide $6B / EPS $9.50–11.00'; no vault source shows $6B as an FY26 guide (BofA '~$6B' may be a longer-dated framing) — not overwritten; verify Q1/Q2 call wording via /numbers TER. Conviction unchanged (medium), status monitoring.
+

@@ -7,7 +7,7 @@ conviction: medium
 sector: Live Entertainment & Ticketing
 ticker: LYV
 source: 'https://quartr.com/insights/edge/master-of-tickets-breaking-down-live-nation-entertainment + web research (DOJ settlement, state jury verdict, FY25/Q1-26 results, July 2026)'
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # LYV — Live Nation Entertainment
@@ -83,11 +83,11 @@ The choice of ticketer is rarely the organizer's; it is the venue's corporate af
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$41.2B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
-| EV/Revenue | ~1.7x | EV ~$44B on $25.2B FY25 rev: reads "commodity promoter"; misleading (3%-margin Concerts dominates revenue). Cash caveat: much of $7.1B cash is client/deferred-event cash ($6.6B deferred rev); true corporate net leverage ~2–2.5x AOI, higher than the ~$1.1B reported net debt implies |
-| Revenue Growth | +9% | AOI +10% FY25 to $2.4B; double-digit AOI growth reaffirmed for 2026; deferred revenue $6.6B (+22%) |
+| Market Cap | ~$39.4B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
+| EV/Revenue | ~1.6x | EV ~$44B on $25.2B FY25 rev: reads "commodity promoter"; misleading (3%-margin Concerts dominates revenue). Cash caveat: much of $7.1B cash is client/deferred-event cash ($6.6B deferred rev); true corporate net leverage ~2–2.5x AOI, higher than the ~$1.1B reported net debt implies |
+| Revenue Growth | +8.8% | AOI +10% FY25 to $2.4B; double-digit AOI growth reaffirmed for 2026; deferred revenue $6.6B (+22%) |
 | Gross Margin | 44.8% | No clean GAAP gross margin; segment AOI margins are the real story: Concerts 3.3% / Ticketing ~37% / Sponsorship ~64%. **EV/AOI ~18x** is the more meaningful multiple (~20x EV/EBITDA, 13% above 10Y median 17.7x) |
-| FCF Yield | ~3.3% | Reported FCF $333.6M (−69% YoY, depressed by $450M Q1-26 legal accrual + working capital); adjusted FCF ~$1.30B FY25. Capex >$1B (mostly Venue Nation) |
+| FCF Yield | ~3.5% | Reported FCF $333.6M (−69% YoY, depressed by $450M Q1-26 legal accrual + working capital); adjusted FCF ~$1.30B FY25. Capex >$1B (mostly Venue Nation) |
 
 Analyst consensus: Strong Buy (~20 Buy / 3 Hold / 1 Sell); targets median ~$165–185, recent raises to Wells Fargo $222 / Goldman $202 (early July 2026); bear DCFs value shares $93–124.
 
@@ -175,7 +175,29 @@ You are paying an all-time-high, full multiple (~18x EV/AOI, 20x EV/EBITDA vs 17
 - Experiential-spending adjacencies (weak): [[Theses/MTN - Vail Resorts]] (destination-leisure discretionary spend), [[Theses/NFLX - Netflix]] (entertainment wallet-share, live-events push)
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$40.8B→~$39.4B (Δ-3.4). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$39.4B→~$40.8B (Δ3.5). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~3.5%→~3.5% (Δ-0.01). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$39.8B→~$39.4B (Δ-1.0). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$39.5B→~$39.8B (Δ0.6). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$40.3B→~$39.5B (-1.9%). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~1.7x→~1.6x. Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Gross Margin n/m (blended AOI ~9.5%)→44.8%. Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20260902-221415)]]
 ### 2026-07-14

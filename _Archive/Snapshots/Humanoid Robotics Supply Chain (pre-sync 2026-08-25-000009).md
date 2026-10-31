@@ -3,7 +3,7 @@ snapshot_of: "[[Macro & Technology/Humanoid Robotics Supply Chain]]"
 snapshot_date: 2026-08-25
 snapshot_trigger: sync
 snapshot_batch: sync-2026-08-25-000009
-publish: true
+publish: false
 date: 2026-08-14
 tags: [macro, technology, robotics, humanoid, physical-AI, supply-chain, NVDA, TSM, TER]
 status: active

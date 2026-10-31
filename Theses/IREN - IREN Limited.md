@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: IREN
 source: "IREN Q3 FY26 business update (quarter ended 2026-03-31); $9.7B Microsoft AI cloud agreement (Nov 2025, https://iren.com/resources/blog/iren-signs97-billion-agreement-with-microsoft-to-deploy-ai-cloud-infrastructure); NVIDIA strategic partnership + $2.1B share-purchase right (2026-05-07, https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure); July 2026 $2.8B new-contract / >$4B ARR update; vault Mental Models + [[Sectors/Neoclouds & GPU-as-a-Service]]"
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # IREN - IREN Limited
@@ -94,11 +94,11 @@ IREN is the only operator that pairs the landlord's durable owned-power base wit
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$13B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
-| EV/Revenue | ~21.3x | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
-| Revenue Growth | +41% YoY | Total revenue lumpy (BTC wind-down offsets AI ramp): Q2 FY26 $184.7 M → Q3 FY26 $144.8 M |
-| Gross Margin | ~69% | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
-| FCF Yield | Deeply negative | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
+| Market Cap | ~$11.0B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
+| EV/Revenue | ~23.4x | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
+| Revenue Growth | +41.1% YoY | Total revenue lumpy (BTC wind-down offsets AI ramp): Q2 FY26 $184.7 M → Q3 FY26 $144.8 M |
+| Gross Margin | ~68.9% | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
+| FCF Yield | -18.2% | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
 | Balance sheet | $2.6 B cash / $3.7 B converts | Incl. $3.0 B 1.00% converts due 2033 (closed May 2026, ~$73 conversion, capped calls @ $110) |
 
 *(Metrics are Aug-2026 web-sourced estimates on a volatile name; refresh precisely via `/numbers IREN`.)*
@@ -181,8 +181,35 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 - [[Research/2026-08-29 - NBIS CRWV IREN - Neocloud Tape on Nvidia ACP Pause Report - news]]: >7% toward ~$38 on ACP headline plus prior-evening earnings miss
 - [[Research/2026-08-29 - IREN NBIS - IREN 4B Contracted ARR vs Earnings Miss - news]]: $4B contracted 2026 ARR vs ~$1B live; Q4 $137.2M miss + $450.4M mining impairment
 - [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: $4B contracted ARR restated (already live)
+- [[Research/2026-09-25 - NBIS NVDA - Cape Fear CoreWeave Second Contract Credit - deep-dive]]: Cape Fear — second-contract GPU credit mechanics (peer neocloud colour)
+- [[Research/2026-10-16 - NBIS CRWV - CoreWeave Bonds Turn Distressed Neocloud Cost of Capital - news]] — CoreWeave credit distress; neocloud/AI-capex cost-of-capital reprice (14–15 Oct)
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]] — Firmus (ex-bitcoin miner) pulled $30B IPO at 46 of 912 MW delivered; CRWV unsecured ~15%
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]] — Anthropic 10%+ first-loss chip debt; AI-credit read-across (weak match)
+- [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]] — Microsoft drops Nscale Loughton on a 2030s grid date; energised MW as the scarce asset (weak match)
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -18.7%→-18.2% (Δ0.54). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -17.7%→-18.7% (Δ-0.96). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF Yield -14.0%→-17.7% (Δ-3.71). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -13.6%→-14.0% (Δ-0.43). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~$17B→~$15B (Δ-14.1). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: Market Cap ~$16B→~$17B (+9.2%). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market Cap ~$13B→~$16B. Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Market Cap ~$13–14 B→~$13B. Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20260902-221353)]]
 ### 2026-08-04
@@ -210,3 +237,16 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 
 ### 2026-09-01
 - [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: Restates $4B contracted ARR for 2026 capacity + multi-year frontier-lab contract already live in [[Research/2026-08-29 - IREN NBIS - IREN 4B Contracted ARR vs Earnings Miss - news]] — conviction unchanged (medium, draft).
+
+### 2026-09-25
+- [[Research/2026-09-25 - NBIS NVDA - Cape Fear CoreWeave Second Contract Credit - deep-dive]]: Cape Fear CoreWeave second-contract credit frame — peer neocloud residual-value / refinancing colour only — conviction unchanged.
+
+### 2026-10-16
+- [[Research/2026-10-16 - NBIS CRWV - CoreWeave Bonds Turn Distressed Neocloud Cost of Capital - news]]: IREN −12% in the 14 Oct neocloud credit selloff (CRWV 2032s ~15%, CDS >1,000bp); same-mechanism read-through on the next dollar of neocloud funding, no IREN-specific datapoint — conviction unchanged (medium).
+
+### 2026-10-19
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]]: Firmus (ex-bitcoin miner) pulled a $30B IPO after delivering 46 of 912 MW → the "promised vs online MW" discount reads directly onto IREN's announced capacity; neocloud credit ~15% — LOW legs (>20% dilution, >30% re-rent compression) untouched — conviction unchanged (medium).
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]]: 10%+ first-loss pricing on AI chip debt — same credit read-across, IREN not named — conviction unchanged (medium).
+
+### 2026-10-20
+- [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]]: weak match — an operator with live power is the natural home if Microsoft re-places Loughton's 50–90 MW; UK connection queue 41→125 GW in under a year marks energised MW, which IREN owns, as the scarce input; no IREN figure — conviction unchanged (medium).

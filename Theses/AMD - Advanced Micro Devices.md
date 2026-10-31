@@ -7,7 +7,8 @@ conviction: medium
 sector: Compute & AI Compute Accelerators
 ticker: AMD
 source: AMD Q4 2025 earnings (Feb 2026), MLPerf Inference v6.0 (Apr 1 2026), OpenAI 6GW deal (Oct 2025), Meta 6GW deal (Feb/Mar 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4705
 ---
 
 # AMD - Advanced Micro Devices
@@ -36,9 +37,9 @@ AMD is the sole merchant full-stack alternative to Nvidia at a moment when every
 
 **3. How contractually firm are the OpenAI and Meta 6GW commitments: take-or-pay, best-efforts, or cancellable on hardware underperformance?** A 6GW nominal commitment that converts to 2GW actual deployment if MI450 underdelivers is worth one-third of the headline. Hyperscaler GPU orders historically contain performance-adjustment clauses tied to MLPerf or internal benchmarks. Meta specifically has a track record of canceling supplier commitments (see Broadcom's 25.6 Tbps switch cancellation, MTIA delays). If 6GW is <50% take-or-pay, the OpenAI warrant is structurally mispriced. Management has not disclosed the firmness breakdown.
 
-**4. Can AMD capture >15% CoWoS allocation for 2027, or is Nvidia's 60–65% share structurally defended via TSMC prepayments?** Nvidia has $45B+ in HBM prepayments with SK Hynix/Samsung plus multi-year CoWoS capacity reservations with TSMC. AMD's 11% 2026 allocation suggests continued subordinate positioning even with OpenAI/Meta demand. If AMD cannot grow CoWoS share to 20%+ by 2027, the $100B AI revenue framing is arithmetically impossible: at current wafer economics, AMD's AI TAM capture is capped by packaging capacity, not demand. Quarterly TSMC capacity disclosures (via earnings call color commentary) will be the leading indicator.
+**4. Can AMD capture >15% CoWoS allocation *and* enough 12-Hi HBM4 for 2027, or is Nvidia's 60–65% share structurally defended via TSMC and HBM prepayments?** Nvidia has $45B+ in HBM prepayments with SK Hynix/Samsung plus multi-year CoWoS capacity reservations with TSMC. AMD's 11% 2026 allocation suggests continued subordinate positioning even with OpenAI/Meta demand. If AMD cannot grow CoWoS share to 20%+ by 2027, the $100B AI revenue framing is arithmetically impossible: at current wafer economics, AMD's AI TAM capture is capped by packaging capacity, not demand. Quarterly TSMC capacity disclosures (via earnings call color commentary) are one leading indicator; HBM4 supplier commentary is now the other. Nvidia's Rubin pin-speed cut to ~9.4 Gbps lets it absorb the in-between ~9.4–10.7 Gbps HBM4 bins that previously defaulted to AMD's 7.6 Gbps spec, all three vendors' 2027 DRAM/HBM was reported sold out in August, and AMD may mix 8-Hi and 12-Hi stacks after asking Samsung for more 8-Hi samples [1×: Damnang industry colour] ([[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]]). So HBM allocation, not ROCm, is the first brake on the ~4% → ~8% GPU revenue-share path [est.: Damnang], and an up-to-20% CoWoS price rise [1×: TrendForce] makes the packaging allocation costlier to defend. 8-Hi MI455X SKUs (12 × 24 GB = 288 GB) would match Rubin's capacity and remove the agent-capacity edge behind Insight #5 for those parts.
 
-**5. Will ROCm reach training parity (not just inference) by end-2026, or does training remain a CUDA-locked workload through 2027?** MLPerf Inference 6.0 showed 93–111% of B200 performance on specific workloads, but AMD notably did not submit MLPerf Training v4.0 results in 2025. Training workloads require substantially more framework integration, distributed scaling, and mixed-precision optimization than inference. If training remains CUDA-locked through 2027, AMD's share gain caps at the inference segment, large but not transformational at AMD's current market cap embedding. Meta's ROCm-based production training of Llama 5 would be the proof point; absent that, training-parity claims should be discounted.
+**5. Will ROCm reach training parity (not just inference) by end-2026, or does training remain a CUDA-locked workload through 2027?** MLPerf Inference 6.0 showed 93–111% of B200 performance on specific workloads, but AMD notably did not submit MLPerf Training v4.0 results in 2025. Training workloads require substantially more framework integration, distributed scaling, and mixed-precision optimization than inference. If training remains CUDA-locked through 2027, AMD's share gain caps at the inference segment, large but not transformational at AMD's current market cap embedding. Meta's ROCm-based production training of Llama 5 would be the proof point; absent that, training-parity claims should be discounted. The Meta–AMD "Architecting for Hardware Diversity" paper (Oct 2026) is the strongest partial evidence so far: production recommendation (DLRM) models trained on tens of thousands of MI350X at 82–130% of B200 (mean 101.2%), with >60% of Meta's production model types AMD-compatible and AI kernel agents porting at ~1/10 the development time [1×: Meta–AMD arXiv via Damnang]. It does not answer the question: the B200 was power-capped at 750W, jobs ran at 8–128 GPUs, and the workloads are rec models, not a frontier LLM.
 
 **6. What is the steady-state gross margin impact of the OpenAI/Meta deals: cost-plus pricing, volume discount, or full margin?** Hyperscalers historically extract 10–20% gross-margin concessions on multi-year volume commitments. If AMD's 55% non-GAAP gross margin contracts to 45% on hyperscaler-weighted mix, EPS growth decelerates even with revenue scaling. Consensus models 57% gross margin expansion through 2027; the 6GW deal structure may preclude this.
 
@@ -97,12 +98,12 @@ AMD designs and licenses x86 CPUs, discrete GPUs, AI accelerators, DPUs, and FPG
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$749B | Implied ~$514/share ($839B ÷ ~1.63B diluted shares); live quote $514.39 confirms the Apr $278 / July $560 prints |
-| EV/Revenue | ~22x | TTM revenue ~$41B; FY2026 consensus ~$51B implies forward EV/Rev ~16x |
-| Revenue Growth | +34% YoY | Data Center +40%+ YoY; guided >60% CAGR 3–5 years |
-| Gross Margin | ~53% | 45–55% client/embedded, 55–60% data center, 15–25% gaming drag |
-| FCF Yield | ~1.1% | Elevated capex for TSMC/HBM prepayments; OpenAI warrant dilution adds shadow cost |
-| Forward P/E | 60x | Sector median ~31x; 68x is ~2.2× median (23% was leftover 38x/31x math); still embeds execution |
+| Market Cap | ~$921B | Implied ~$514/share ($839B ÷ ~1.63B diluted shares); live quote $514.39 confirms the Apr $278 / July $560 prints |
+| EV/Revenue | ~23.8x | TTM revenue ~$41B; FY2026 consensus ~$51B implies forward EV/Rev ~16x |
+| Revenue Growth | +34.3% YoY | Data Center +40%+ YoY; guided >60% CAGR 3–5 years |
+| Gross Margin | ~53.2% | 45–55% client/embedded, 55–60% data center, 15–25% gaming drag |
+| FCF Yield | ~0.9% | Elevated capex for TSMC/HBM prepayments; OpenAI warrant dilution adds shadow cost |
+| Forward P/E | 73.7x | Sector median ~31x; 68x is ~2.2× median (23% was leftover 38x/31x math); still embeds execution |
 | AI Revenue Guidance | "Tens of billions" FY2027; $100B cumulative with hyperscaler bucket | OpenAI management framing, not formal guidance |
 | Data Center share of revenue | >50% | First quarter in AMD history |
 | Server CPU market share | 41% Q2 2025 | Tracking to parity with Intel by 2026 (Mercury Research) |
@@ -171,6 +172,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 3. **ASIC substitution for inference outpaces merchant GPU**. 60–80% of 2028 AI compute is inference; if 40% of inference is ASIC-served, merchant GPU TAM compresses faster than AMD gains share.
 4. **OpenAI/Meta commitments convert to lower realized take**. 6GW nominal → 2–3GW actual if performance or cost terms renegotiate. Warrant dilution does not adjust.
 5. **CoWoS allocation ceiling**. AMD's 11% 2026 allocation caps AI revenue regardless of demand. If TSMC doesn't add capacity faster than Nvidia reserves it, AMD's share is bounded.
+
+5a. **Nvidia Vera as a merchant agentic CPU (new 2026-10-19).** Nvidia's Vera team now sells Vera as standalone "pure racks of just CPUs" for agent tool calls and RL sandboxes, arguing agentic loops are latency-bound sequential work where dense chiplet core counts are the wrong optimisation (claims 1.6x geomean / up to 2x vs the leading x86 part, Nvidia benchmarks) [1×: Nvidia via Wccftech]. This contests Bull Case #3's assignment of the agentic action-workload category to Venice Dense. Counterweights: vendor benchmark vs an unnamed part; x86 sandbox compatibility and installed base; sandbox hosting is cost-per-sandbox scale-out where thread density can still win. CLOSE leg (EPYC <35%) untouched ([[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]]).
 
 **Position risks (thesis is right but stock goes down anyway)**:
 
@@ -245,7 +248,40 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 - [[Research/2026-08-13 - NVDA TSM AVGO MRVL - Amazon 2026 Capex 220B - news]]
 
 - [[Research/2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive]]: ATOM can win AgentX bands; labs refuse ATOM; DCP/PCP + hipMemcpyBatchAsync gap — CLOSE CUDA-only de-prioritization evidence-touched, not fired
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce Radar 003 — Muse CPU wave / $1T colour
+
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — World Labs $8.2B + Schneider Helios adjacency
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — Lisa Su Taiwan trip: MI455 1H27 capacity; OpenAI 6GW from 2H26 (colour)
+
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]] — BEP Vera series: AMD Venice/Helios as Mar 31 2027 independent agentic throughput/MW falsifier vs Vera Rubin
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — Lisa Su: HBM4 shipments for MI455 underway; 3–5y HBM+packaging partnerships
+- [[Research/2026-10-13 - NVDA - Vera Rubin OCP MGX 1.2 and Vera CPU Racks Shipping - news]] — peer NVDA Vera Rubin OCP MGX 1.2 + Vera CPU racks shipping
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]] — Nvidia Vera team: standalone agentic CPU racks; monolithic single-thread-first vs chiplet density; 1.6x geomean vs x86 (vendor benchmark)
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]] — UBS (Aug model): AMD 7%→12% of 2027 accelerator HBM bits (~3.3× bits [est.])
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]] — AWS TorchNeuron; upstream de-CUDA PyTorch patches would help ROCm too (weak match)
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang names AMD in L1 training GPUs and L3 device compute; no share or design-win data
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]] — Damnang part 2: Rubin HBM4 cut (~9.4 Gbps, 19.2 TB/s) flips bandwidth lead to MI455X (+21%); Meta–AMD production training paper; HBM4 allocation becomes AMD's binding constraint
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
+
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$888B→~$921B (Δ3.7). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E 76.5x→71.2x (Δ-6.9). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$1043B→~$952B (Δ-8.7). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$982B→~$1043B (Δ6.2). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20261008-014025)]]
+
+
+### 2026-09-30
+- Numbers refresh: 6 metrics updated, 2 material. Largest Δ: Forward P/E 60x→79.0x (Δ31.6). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20260930-003638)]]
 
 ### 2026-09-02
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~20x→~22x. Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20260902-215602)]]
@@ -345,3 +381,42 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 
 ### 2026-08-27
 - [[Research/2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive]]: ROCm/ATOM velocity is real (4.8× / 8.1× in weeks) but customer-relevant AgentX ranking uses vLLM/SGLang where NVIDIA leads (Qwen3.5 >20×; GLM 5.3 5×; DCP/PCP unsupported) — ⚡ Trigger touch: → CLOSE if "ROCm is publicly de-prioritized… in favor of CUDA-only" — evidence-touched, not fired (no top-3 hyperscaler public de-prioritization) — conviction unchanged (medium).
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — Server CPU lead times 25–30W + Muse persistent-VM CPU bet; AMD crossed $1T amid CPU rally colour — not MLPerf/Meta Llama 5/ROCm/3rd-hyperscaler ≥2GW HIGH trigger — conviction unchanged (medium).
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — $8.2B all-stock World Labs (Li Fei-Fei → chief scientist) + Schneider Helios power/cooling — stack/talent option, not near-term GPU-share print — conviction unchanged.
+
+### 2026-10-08
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: colour, not an MLPerf or allocation print — HIGH/LOW/CLOSE untouched; the TSMC 15 Oct call is the first read on MI450/MI455 capacity and input-price pass-through — conviction unchanged (medium).
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]]: BEP Part 1 names AMD Venice/Helios ≥ Vera Rubin agentic throughput/MW by Mar 31 2027 as Vera falsifier — peer competitive watch, not ship print — conviction unchanged (medium).
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: TrendForce — Lisa Su confirms MI455 HBM4 shipments underway + 3–5y supply-chain partnerships — attach colour — conviction unchanged (medium).
+- [[Research/2026-10-13 - NVDA - Vera Rubin OCP MGX 1.2 and Vera CPU Racks Shipping - news]]: NVDA opens Vera Rubin MGX 1.2 to OCP + Vera CPU racks shipping — competitive standard-setting pressure vs Helios/Venice rack narrative; no AMD product delta — conviction unchanged (medium).
+
+### 2026-10-15
+- Cross-thesis signal via [[Research/2026-10-13 - 000660 NVDA DRAM - Damnang What Is Happening in HBM4 - deep-dive]]: Insight #5 (HBM capacity-per-package advantage; MI400/MI450 432GB) contradicted at the margin by 000660/HBM4 evidence: AMD reportedly dropped SK 12-Hi HBM4 for 8-Hi only and requested Samsung 8-Hi (Damnang est. AMD split Samsung 55% / SK 40%, SK = 8-Hi) [1×: Damnang field]; 8-Hi caps per-stack capacity (~⅔ of 12-Hi) unless Samsung 12-Hi fills the SKU. Review §Risks/§Bear Case.
+
+### 2026-10-19
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]]: Nvidia's standalone Vera "agentic CPU" racks contradict Bull Case #3 (Venice Dense takes the agentic action-workload category) on a single-thread / fabric-latency argument against chiplet density → Risk 5a added; vendor benchmarks only; HIGH/LOW/CLOSE untouched — conviction unchanged (medium).
+
+### 2026-10-20
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]]: UBS puts AMD at 12% of 2027 accelerator HBM bits from 7% (model unchanged since Aug) — volume support, no revenue-share figure — conviction unchanged (medium).
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]]: weak match — PyTorch already targets AMD GPUs by configuration; AWS's upstream de-CUDA patches help ROCm if merged — conviction unchanged (medium).
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — GPU Balanced with MI450/Helios ramping gradually from 4Q26; CPU Tight (25–30W), vendors cannot fully meet orders — conviction unchanged (medium).
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: neutral, named-only — MLPerf/GW/CoWoS triggers untouched — conviction unchanged.
+
+### 2026-10-28
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]]: 'Initial Helios racks installed and being tested' at Meta + custom Instinct planned + $1B equity check → first public operating milestone on the 6 GW deal (OQ #3); HIGH leg (production on ROCm) not met — flag only, conviction unchanged (medium).
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: CoWoS up to +20% makes the LOW leg (2027 CoWoS allocation <12%) costlier to defend — context-touched, not fired — conviction unchanged (medium).
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]]: Rubin pin cut flips bandwidth lead to MI455X (+21%); Meta production DLRM training on MI350X at 101.2% of a 750W-capped B200 → HIGH leg 2 adjacent not met (not Llama 5), HIGH leg 1 not met (23% is a model), HIGH leg 3 lapsed, LOW gap leg defused directionally; HBM4 allocation now binding → OQ #4/#5 updated; 3 Nov GM vs 56% guide is the falsifier — conviction unchanged (medium).
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: weak match — Venice density lead restated, not challenged; Vera enters a hyperscaler CPU menu; no server-share trigger touch — conviction unchanged.
+

@@ -192,6 +192,33 @@ Three portfolio-construction reads follow. The slot economy's rent has largely b
 - [[Macro & Technology/AI Datacenter Financing Mechanism Design]]: what a megawatt is worth to the buyer; queue prepays
 - [[Sectors/Data Center Power & Cooling]], [[Sectors/Natural Gas Fuel Cells]], [[Sectors/MLCC & Power Semiconductors]], [[Sectors/Modular Power Conversion Components]], [[Sectors/Uranium & Nuclear Fuel]], [[Sectors/Batteries & Energy Storage]], [[Sectors/@LNG & Natural Gas Infrastructure]], [[Sectors/Neoclouds & GPU-as-a-Service]]
 
+- [[Research/2026-10-02 - SPCX NBIS NVDA - TrendForce Data Center Tracker Google AWS GW - news]]
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — MS: customers unable to energise installed chips may delay deliveries; NVDA 2027 not at risk
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — Schneider order visibility into 2027–28; Venture Global gas plants with GE Vernova/Baker Hughes; Delta standalone microgrid; Lite-On $1.11B power/cooling loan
+- [[Research/2026-10-21 - SPCX NVDA - SpaceX 10GW 2027 Compute Target 440k Vera Rubin Cluster - news]] — SpaceX 2027 +10 GW compute target, 440k Vera Rubin cluster, in-house turbine blades
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia DSX Pods: energised MW, not integration, becomes the binding input
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]]: Memphis council 18-month data-centre moratorium fails 6–6 (one absent) on 20 Oct; mayoral 90-day regulation study; Southaven turbine Clean Air Act suit; sessions to 10 Nov [Yahoo News]
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]] — Bloom's first fuel-cell power block ready at Nebius Vineland ~5 months after signing (~250 MW guaranteed / ~328 MW installed, three 10-yr phases, up to $2.6B fees, $1.7B third-party project capital); Nebius hall not yet online; Bloom FY26 guide raised to $4.4–4.6B [Blockspace; Simply Wall St]
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]] — Measured AI: SpaceXSI ~2.7 GW GPU-implied YE26, 13 GW YE27 needs ~3.8M GPUs, $300–350B, power the binding gap; backlog ≈1.2 yrs of run-rate [est.]
+
 ## Log
 
 - 2026-08-30: Note created — grid-to-rack bottleneck map, US IT-GW ceiling 16–18 (2026) → 36–40 (2030) with binding-layer rotation (near-fence electricals → turbine slots → firm capacity/politics → castings), investable-layer scoring on FMP 30 Aug multiples, portfolio impacts (SPCX, NBIS, VICR, NVDA, memory, LNG, VRT, BE, CCJ). Primary prints fetched directly (GEV Q2, Siemens Energy Q3, MHI, Wärtsilä, Rolls-Royce, AEP/Southern/Exelon/PPL, PJM, EIA STEO Aug 2026, LBNL, BNEF/Ascend, 26 Aug grid-equipment order) after six web-research subagents were killed by the session search cap; Wood Mackenzie lead times still the Q2 2025 survey via the sector note, flagged for refresh.
+
+### 2026-10-04
+- [[Research/2026-10-02 - SPCX NBIS NVDA - TrendForce Data Center Tracker Google AWS GW - news]]: TrendForce DC Tracker — construction/fit-out velocity up (AWS ~15w→~3w); most sized 2030 GW already under construction — delay stack colour vs classic 18–24mo builds.
+
+### 2026-10-08
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: the energisation gap shows up first as delivery-deferral risk in memory (most inventory exposure) — a candidate observable (delivery-deferral commentary at memory prints).
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: Schneider's second 2026 raise (visibility into 2027–28), gas-fired generation deals for AI loads and Delta's microgrid pitch all fit the energisation-gap framing; no change to the bottleneck rotation.
+
+### 2026-10-24
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]]: Memphis moratorium failed 6–6; regulate-not-pause; on-site turbine emissions suit — social licence for behind-the-meter gas is the binding local variable.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]]: Bloom block energised ~5 months from signing at Vineland (on-site SOFC, LNG storage approved) — on-site generation sidesteps the grid queue for a 300 MW hyperscale campus.
+
+### 2026-10-27
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]]: 13 GW of compute needs well over 13 GW delivered power vs ~8.7 GW identified; turbine blades/vanes carry 12–18 months longer lead times; SpaceX casting them in-house.

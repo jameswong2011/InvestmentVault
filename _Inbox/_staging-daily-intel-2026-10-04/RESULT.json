@@ -1,0 +1,112 @@
+{
+  "date": "2026-10-04",
+  "job": "daily-intel-portfolio-triage",
+  "machine": "Alexs-iMac.local",
+  "machineId": "e53c24c3-b8aa-483f-a845-e9b678a43d79",
+  "status": "COMPLETE",
+  "conviction_status_changed": false,
+  "notes": [
+    {
+      "research_path": "Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news.md",
+      "body_words": 2021,
+      "source_words": 2861,
+      "verify_verdict": "PASS",
+      "verify_exit": 0,
+      "verify_notes": [
+        "VERDICT: PASS",
+        "note: Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news.md | mode: url | source_type: news | body_words: 2021 | source_words: 2861",
+        "all checks passed"
+      ]
+    },
+    {
+      "research_path": "Research/2026-10-04 - NVDA NBIS - Amazon GPU Rental Hike 8B Leaseback - news.md",
+      "body_words": 1965,
+      "source_words": 710,
+      "verify_verdict": "ADVISORY",
+      "verify_exit": 1,
+      "verify_notes": [
+        "VERDICT: ADVISORY",
+        "note: Research/2026-10-04 - NVDA NBIS - Amazon GPU Rental Hike 8B Leaseback - news.md | mode: url | source_type: news | body_words: 1965 | source_words: 710",
+        "ADVISORY-only flags (never block \u2014 review before /sync):",
+        "  - #13 title-URL overlap 5% < 50% (redirect/wrong-page risk \u2014 review; not auto-blocked)",
+        "ACTION: note kept (manually-curated local file); review flagged checks before /sync"
+      ]
+    },
+    {
+      "research_path": "Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news.md",
+      "body_words": 2282,
+      "source_words": 608,
+      "verify_verdict": "ADVISORY",
+      "verify_exit": 1,
+      "verify_notes": [
+        "VERDICT: ADVISORY",
+        "note: Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news.md | mode: url | source_type: news | body_words: 2282 | source_words: 608",
+        "ADVISORY-only flags (never block \u2014 review before /sync):",
+        "  - #13 title-URL overlap 0% < 50% (redirect/wrong-page risk \u2014 review; not auto-blocked)",
+        "ACTION: note kept (manually-curated local file); review flagged checks before /sync"
+      ]
+    },
+    {
+      "research_path": "Research/2026-10-04 - NBIS - Lambda 1B GPU Term Loan IG - news.md",
+      "body_words": 2369,
+      "source_words": 1434,
+      "verify_verdict": "PASS",
+      "verify_exit": 0,
+      "verify_notes": [
+        "VERDICT: PASS",
+        "note: Research/2026-10-04 - NBIS - Lambda 1B GPU Term Loan IG - news.md | mode: url | source_type: news | body_words: 2369 | source_words: 1434",
+        "all checks passed"
+      ]
+    }
+  ],
+  "sync": {
+    "id": "sync-2026-10-04-165721",
+    "mode": "default-explicit-file-list",
+    "tier": "B Log/RR",
+    "theses_updated": [
+      "SPCX",
+      "TSM",
+      "INTC",
+      "NVDA",
+      "NBIS",
+      "000660",
+      "MU",
+      "CRWV"
+    ],
+    "sectors_updated": [
+      "Neoclouds & GPU-as-a-Service",
+      "Compute & AI Compute Accelerators",
+      "DRAM & HBM Memory",
+      "Semiconductor Foundries"
+    ],
+    "macros_updated": [
+      "AI Datacenter Financing Mechanism Design",
+      "DRAM Memory Cycle - Duration, Peak Timing and Second-Order Effects"
+    ],
+    "manifest": "_Archive/Snapshots/_sync-manifest (sync-2026-10-04-165721).md",
+    "watermark": ".last_sync touched"
+  },
+  "graph": {
+    "mode": "last",
+    "status": "written",
+    "reason": "body-changed",
+    "theses": 110,
+    "sectors": 53,
+    "macro": 15,
+    "research": 668,
+    "edges": 2738,
+    "orphans": 90
+  },
+  "skipped_from_brief": [
+    "Samsung HBM4 $4.50 soft-dup of 10-03",
+    "Micron Taiwan soft-dup",
+    "NET gateway soft-dup",
+    "CRWV Rubin soft-dup",
+    "Helios soft-dup",
+    "Anthropic $84.5B soft-dup",
+    "PLTR NHS FT paywall/thin syndicate",
+    "AMAT/AVGO May EPIC recycle",
+    "AMAT Singapore deferred"
+  ],
+  "staging_cleanup": "DONE marker + drafts retained until DONE written"
+}

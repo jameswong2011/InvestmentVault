@@ -8,7 +8,8 @@ sector: Optical Networking & Photonics
 ticker: SIVE
 fmp_symbol: SIVE.ST
 source: Multi-source synthesis (Sivers press releases, semiconductor-today, Morningstar, Stockanalysis, Simply Wall Street, ad-hoc-news, semiconductor-today, GlobalEquityBriefing, semianalysis, web research May 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4747
 ---
 
 # SIVE — Sivers Semiconductors AB
@@ -121,11 +122,11 @@ The InP laser source stack stratifies into four tiers, each operating at differe
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | 6.8B | SEK 27.32 close 28 Aug 2026 × ~339.4m shares; 24% print-day drop from SEK 36.16. 52-week 2.85–110. [web: stockanalysis.com] |
-| EV/Revenue (TTM) | ~23x | SEK 9.27B mcap / SEK 270.9m TTM sales. FY25 restated in the Q2 report as SEK 302.8m (was 306.6m in the May thesis). Debt-free from August. [web: stockanalysis.com] [IR] |
-| Revenue Growth | 25% YoY | Q2 SEK 53.8m (61.4); H1 SEK 115.6m (144.3). Product/HW +13% (+18% FX). Photonics Q2 -8% / H1 -23%; Wireless Q2 -14% / H1 -19%. Pipeline $1.2bn July, +268% vs YE25, non-binding 2026-2030. [IR] |
-| Gross Margin | 42% | Gross profit SEK -19.7m on SEK 53.8m (COGS 73.4). Social-security remeasurement SEK 42.9m sits in opex, so this is not just an option-charge artefact. Adj. EBITDA SEK -35.5m (-20.9). [IR] |
-| FCF Yield | -2% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
+| Market Cap | $7.1B | SEK 27.32 close 28 Aug 2026 × ~339.4m shares; 24% print-day drop from SEK 36.16. 52-week 2.85–110. [web: stockanalysis.com] |
+| EV/Revenue (TTM) | ~35.9x | SEK 9.27B mcap / SEK 270.9m TTM sales. FY25 restated in the Q2 report as SEK 302.8m (was 306.6m in the May thesis). Debt-free from August. [web: stockanalysis.com] [IR] |
+| Revenue Growth | +24.7% YoY | Q2 SEK 53.8m (61.4); H1 SEK 115.6m (144.3). Product/HW +13% (+18% FX). Photonics Q2 -8% / H1 -23%; Wireless Q2 -14% / H1 -19%. Pipeline $1.2bn July, +268% vs YE25, non-binding 2026-2030. [IR] |
+| Gross Margin | 41.5% | Gross profit SEK -19.7m on SEK 53.8m (COGS 73.4). Social-security remeasurement SEK 42.9m sits in opex, so this is not just an option-charge artefact. Adj. EBITDA SEK -35.5m (-20.9). [IR] |
+| FCF Yield | -2.3% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
 
 ## Management and culture
 
@@ -244,8 +245,31 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited pu
 - [[Research/2026-08-13 - LITE COHR Optical Investing Round Two Names - deep-dive]]: Damnang L2 small-cap: ELS/DFB array; volume conversion still unconfirmed; trading sleeve
 - [[Research/2026-08-15 - SIVE - Stress Test]]: already LOW; three HIGH legs failing; do not promote
 - [[Research/2026-08-31 - SIVE - Q2 Print Catalysts Deep Dive]]: Q2 27 Aug print + X Intel conversion tape; CLOSE (e) fired; Jabil/foundry/six-pluggables are dated IR not hyperscaler POs
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $7.6B→$7.1B (Δ-6.6). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap $7.7B→$7.6B (Δ-1.9). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $10.2B→$7.7B (Δ-24.4). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $9.5B→$10.2B (Δ7.7). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue (TTM) ~32.6x→~35.9x (Δ10.1). Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $8.7B→$9.8B (+12.7%). Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 2 material. Largest Δ: EV/Revenue (TTM) ~23x→~32.6x. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 4 material. Largest Δ: Gross Margin Negative in Q2→42%. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20260902-220047)]]
 ### 2026-05-22
@@ -285,3 +309,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited pu
 
 ### 2026-08-31
 - Deepened Catalysts: Q2 27 Aug print (sales 53.8m -12%, Photonics -8% H1 -23%, product +18% FX, GM -19.7m, pipeline $1.2bn, Jabil H1/H2 2027, unnamed 2nd foundry, listing = H1 2027 option) plus X Intel conversion tape; CLOSE (e) fired; HIGH still 0/3; fact-sync Summary/Insights/OQ/Key Metrics/Risks/MM. Conviction unchanged (low). Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-deepen 2026-08-31-150700)]]
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: IA says Sivers cannot reach 23 dBm per wavelength; Ayar's laser supply squeeze weakens the ELS demand path — conviction unchanged (low).

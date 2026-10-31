@@ -1,6 +1,6 @@
 ---
 name: ingest
-description: Ingest content into the vault as structured research notes. Accepts a URL, a local file path, `--from-brief [date]` (pick stories from an n8n Daily Intel news brief), or no arguments (batch-processes _Inbox/). Use when user shares a URL, says "clip this", "ingest", "ingest from the brief", or "process inbox".
+description: Ingest content into the vault as structured research notes. Accepts a URL, a local file path, `--from-brief [date]` (pick stories from an n8n Daily Intel news brief), `--from-sweep [date]` (pick Event Sweep highlights), or no arguments (batch-processes _Inbox/). Use when user shares a URL, says "clip this", "ingest", "ingest from the brief", "ingest from the sweep", or "process inbox".
 model: opus
 effort: max
 allowed-tools: Read Grep Glob Edit Write WebFetch Bash(date * mv * mkdir * ls * find * defuddle * python3 *)
@@ -81,6 +81,7 @@ Design rationale (canonical-URL trade-off, two-check pattern): `.claude/skills/i
 Parse $ARGUMENTS to determine mode:
 - **URL** (starts with `http`): Fetch and process a single web page
 - **`--from-brief [YYYY-MM-DD]`**: Brief-driven ingest — pick stories from a Daily Intel news brief (Mode D; date optional, defaults to the latest brief)
+- **`--from-sweep [YYYY-MM-DD]`**: Event-sweep ingest — pick highlights from a Daily Intel Event Sweep (Mode E; date optional, defaults to the latest Event Sweep)
 - **File path** (ends with `.md`, `.pdf`, `.csv`, `.txt`, or contains `/`): Read and process a single local file
 - **No arguments / empty**: Batch-process all files in `_Inbox/`
 
@@ -88,8 +89,11 @@ Parse $ARGUMENTS to determine mode:
 
 ## Mode A: URL Ingest
 
-1. **Fetch and extract** the content from the URL. Use `defuddle` for web URLs when available, otherwise use WebFetch.
-2. Proceed to **Processing Pipeline** (Step 1) with the extracted content.
+1. **Fetch and extract** the content from the URL.
+   - **Quartr URL** (`web.quartr.com` or `quartr.com/insights` **except Edge editorials**): do **not** defuddle. Parse `companyId` / `eventId` / `documentId` / `documentType` from the URL. Transcripts → hand off to `/transcript TICKER --event ID` (this skill does not re-implement call analysis). Reports → `/filing TICKER --document ID`. Slides → `/slides TICKER --document ID`. If the user insisted on `/ingest` for a Quartr document URL, still use `read_transcript` / `read_document` via MCP (per `_shared/quartr.md`) rather than defuddle; set `source:` to the Quartr URL.
+   - **Quartr Edge** (`quartr.com/insights/edge/…`): refuse. Report `❌ Quartr Edge editorials are an inside-view engine (_followups.md 2026-07-15). Not ingested as thesis evidence.`
+   - **Other web URLs**: `defuddle` when available, otherwise WebFetch.
+2. Proceed to **Processing Pipeline** (Step 1) with the extracted content (skip this step when the URL was handed off to `/transcript` / `/filing` / `/slides`).
 3. **Post-write verification gate** (mandatory): after Processing Pipeline writes the research note, re-read it and apply the verification checks listed under `Post-write verification` below. URL ingest is HIGH-RISK for silent content corruption (paywalls, CAPTCHAs, anti-bot pages return non-error content that looks valid until you read it) — content-quality checks block on failure for this mode.
 
 ## Mode B: Local File Ingest
@@ -263,6 +267,21 @@ Closes the hand-off gap between the n8n Workflow 3 daily brief (a scanning surfa
 
 Lock scope: vault-wide, same as every `/ingest` mode. The brief file itself is NEVER modified — it is n8n output, not vault state.
 
+## Mode E: Event-Sweep Ingest (`--from-sweep [date]`) — 2026-09-09
+
+Closes the hand-off from `/event-sweep` (triage) to the research pipeline. Curation stays human — this mode never auto-selects.
+
+1. **Locate the sweep**: with a date, glob `Daily Intel/<date>*Event Sweep.md`; without, take the newest matching file. None found → report and stop (suggest `/event-sweep`).
+2. **Parse highlights**: the numbered `## Thesis-touching highlights` list. Each item already ends with `→ /transcript TICKER --event ID` (or `/filing` / `/slides`).
+3. **Present a numbered pick list** of highlights (plus optionally the `## By company` transcript-bearing events not already in the highlight list). Ask which to ingest (numbers, ranges, `all`).
+4. **Per picked highlight**: run the printed command — `/transcript TICKER --event ID` is the default path (produces the earnings research note + Log). Do not re-summarise the Event Sweep Q&A into a second research note. If the highlight is a document, `/filing` or `/slides` instead.
+5. **Dedup**: if `Research/` already has a note whose frontmatter `quartr_event_id:` matches, skip and report the existing note.
+6. **Report** per the batch pattern: one line per highlight — created note or skipped/failed.
+
+Lock scope: vault-wide. The Event Sweep file is NEVER modified.
+
+The Event Sweep Q&A extracts are **not** a source. The source is the Quartr transcript/document the printed command pulls.
+
 ## Processing Pipeline
 
 For each piece of content (regardless of input mode):
@@ -298,7 +317,7 @@ source_type: [earnings|analyst-report|news|deep-dive|data|web-clip|video-transcr
 - **Thesis Delta** (1-2 sentences: what this changes for the investment case. If no thesis exists, state the key question this raises. Do NOT re-describe the business — the thesis note already does that. **Non-consensus framing required** (the vault's stated edge): state it as a contrast — "consensus assumes/prices X → this source implies Y" — so the delta names *what the market has wrong*, not just what the source says. A delta that merely restates the source without a consensus contrast is a summarization, not a thesis delta. Naming the consensus is **mandatory**: absent the market assumption the source moves against, the delta is unfalsifiable — there is nothing to later confirm or break. This mirrors the thesis `## Key Non-consensus Insights` Consensus field (CHG-11) and is what `verify_note.py #15` advises on.)
 - **Summary** (prose capturing the source's actual argument, the mechanism it proposes, and the scope of its claims. NOT a business description — the thesis note owns that. **REQUIRED for all source_types.** Length proportional to source: 1–2 paragraphs for short-form sources (news, data, brief web-clip, <800 source words); 2–4 paragraphs for long-form (deep-dive, video-transcript, analyst-report, earnings). Rationale: every source has an argument/frame/context that data-point tables cannot preserve; this section gives that substrate a legitimate home before Evidence's data-point compression.)
 - **Framework / Mental Model** (**CONDITIONAL** — include ONLY when Step 1's framework detection fired. Capture three things: (1) framework name, (2) its components — axes, metrics, categories, tiers — with each component's definition, (3) methodology: how the framework is applied to instances. Distinct from Evidence — Evidence captures the *output* of applying the framework to specific cases; this section captures the framework itself so readers can re-apply it to new cases. Omit entirely when the source reports events/data without advancing a framework.)
-- **Evidence** (data points only. Tables preferred. No narrative. Lead with numbers, not context. **Provenance-tag every quantitative claim** — price, margin, yield, share, growth, count — with a terse inline tag per `.claude/skills/_shared/provenance-tags.md` (`[FMP]`, `[10-K]`, `[web: domain]`, `[N sources]`, `[1×: source]`, `[est.]`), placed after the figure or at the row's end. **Match precision to sourcing**: a figure whose only source is a single post or lone web snippet is tagged `[1×: source]` — or rounded to the precision that source actually supports — never presented as a bare high-precision fact (precision reads as authority and must be earned). `verify_note.py #16` advises (never blocks) when the Evidence section carries high-precision figures with no tag.)
+- **Evidence** (data points only. Tables preferred. No narrative. Lead with numbers, not context. **Provenance-tag every quantitative claim** — price, margin, yield, share, growth, count — with a terse inline tag per `.claude/skills/_shared/provenance-tags.md` (`[FMP]`, `[Quartr]`, `[10-K]`, `[web: domain]`, `[N sources]`, `[1×: source]`, `[est.]`), placed after the figure or at the row's end. **Match precision to sourcing**: a figure whose only source is a single post or lone web snippet is tagged `[1×: source]` — or rounded to the precision that source actually supports — never presented as a bare high-precision fact (precision reads as authority and must be earned). `verify_note.py #16` advises (never blocks) when the Evidence section carries high-precision figures with no tag.)
 - **Key Segments** (**REQUIRED** only when `source_words` >15,000. Structure: 3–8 sub-sections mirroring the source's major H2 headings where present, or major topics for unstructured transcripts. Each sub-section 2–5 sentences capturing that segment's specific contribution — the speaker's/author's claim, mechanism, or qualifier unique to that segment. Omit entirely when source ≤15,000 words.)
 - **Contradiction Check** (does this support or challenge existing conviction? **Name the specific thesis section or assumption affected** — cite the `[[Theses/TICKER ...]]` note and the §section / Conviction Trigger / Non-consensus Insight it bears on, not a generic "supports the thesis." "Supports existing conviction" with no named target is the failure mode — a source that only confirms priors and challenges nothing is a low-signal ingest; say so explicitly if that's the honest read.)
 - **Source Excerpts** (quotes containing specific numbers, framework components, or claims not captured above. Delete section if empty.)

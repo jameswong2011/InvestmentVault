@@ -146,7 +146,7 @@ Phase 2 framing: "Shared adjacency establishes the comparison baseline. Differen
 | FCF Yield | | | |
 | Net Cash / Net Debt | | | |
 
-Use data from vault Key Metrics tables, supplement with web where gaps exist.
+Use data from vault Key Metrics tables. When Quartr MCP is available, `get_financials` for period-matched P&L/FCF (cite `[Quartr]` + report URL); FMP/`$numbers` remains the source for price and multiples. Supplement with web where both gap.
 
 **Metrics-freshness check.** Read each compared thesis's `key_metrics_last_refreshed` frontmatter. Annotate each ticker column with its as-of date (`[TICKER A] (as of YYYY-MM-DD)`). Flag when the tickers' metrics are not comparably fresh — any two differ by >45 days OR any is >90d old:
 ```
@@ -170,7 +170,7 @@ Go beyond static snapshots:
 The verdict turns on the decisive axis surfaced in Phase 3 (market-share trajectory, pricing-power divergence, the platform-shift call). An internal-only verdict draws that axis from the same vault notes that built both theses — recent analyst actions, PT changes, and third-party market-share reads are the external check the vault does not carry. **If any web search / web fetch/open calls are issued, batch them in parallel** — one message, up to 25 invocations, mirroring `$stress-test` Phase 2.5 and `$thesis` Step 3. Do NOT serialize independent external lookups.
 
 **Conviction-gated requirement (2026-07-14):**
-- **Any compared ticker is `conviction: high`** → this phase is **mandatory**. Issue at least one parallel batch on the comparison's decisive axis: recent analyst downgrades / PT changes on each name, competitive / market-share datapoints, and a fresh third-party take (≤90 days) on which name is winning. The Phase 4 verdict MUST cite ≥1 datapoint the vault did not author. Rationale: both theses were likely written by the same analyst applying the same mental models, so the verdict inherits that shared prior — the winner the vault already favours — unless an outside datapoint breaks the tie (READING PROTOCOL: agreement across models is a disconfirm trigger, not a confirmation). The user may waive ONLY with an explicit "vault-only" instruction.
+- **Any compared ticker is `conviction: high`** → this phase is **mandatory**. Issue at least one parallel batch on the comparison's decisive axis: recent analyst downgrades / PT changes on each name, competitive / market-share datapoints, and a fresh third-party take (≤90 days) on which name is winning. When Quartr MCP is available: `list_events` latest earnings + CMD for each name, `search_documents` on the decisive axis (filter `speaker.role` for Q&A), and `list_related_companies` as the competitor seed when `SKILL_ARGS` was a single ticker. The Phase 4 verdict MUST cite ≥1 datapoint the vault did not author. Rationale: both theses were likely written by the same analyst applying the same mental models, so the verdict inherits that shared prior — the winner the vault already favours — unless an outside datapoint breaks the tie (READING PROTOCOL: agreement across models is a disconfirm trigger, not a confirmation). The user may waive ONLY with an explicit "vault-only" instruction.
 - **All compared theses `conviction: medium | low` or `status: draft`** → external evidence is optional; skip freely when the vault already carries sufficient competitive evidence. Its absence must then be stated in the Phase 4 verdict (`external evidence: none — vault-only comparison`).
 
 ## Phase 4: Investment Verdict

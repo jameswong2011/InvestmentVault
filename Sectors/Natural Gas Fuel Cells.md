@@ -157,6 +157,8 @@ Net effect on incumbent pricing power: **the 2026 window strengthens Bloom's vol
 - [[Sectors/LNG & Natural Gas Infrastructure]]: the molecule; thin HH bid from BTM
 - [[Macro & Technology/Sustainability of AI Capex]]: digestion timing that ends the speed premium
 - [[Macro & Technology/800VDC Adoption]]: hall-level pairing
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Bloom 800V DC AI-rack architecture (peer Generac–Amazon committed generation)
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]] — Bloom's first fuel-cell power block ready at Nebius Vineland ~5 months after signing (~250 MW guaranteed / ~328 MW installed, three 10-yr phases, up to $2.6B fees, $1.7B third-party project capital); Nebius hall not yet online; Bloom FY26 guide raised to $4.4–4.6B [Blockspace; Simply Wall St]
 
 ## Legacy Callouts
 
@@ -167,3 +169,9 @@ Net effect on incumbent pricing power: **the 2026 window strengthens Bloom's vol
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-20
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Bloom 800V DC AI DC power architecture launch + Generac–Amazon committed-generation pact as peer colour — architecture marketing until audited RPO; no thesis rewrite.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]]: Bloom's first fuel-cell block ready at Nebius Vineland (~250 MW guaranteed, up to $2.6B fees, third-party project capital); hall not yet online.

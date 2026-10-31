@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/MU - Micron Technology]]"
 snapshot_date: 2026-08-27
 snapshot_trigger: sync
 snapshot_batch: sync-2026-08-27-094232
-publish: true
+publish: false
 date: 2026-08-13
 tags: [thesis, DRAM, HBM, memory, MU]
 status: draft

@@ -1,0 +1,586 @@
+[
+  {
+    "score": 9,
+    "title": "Arm Stock Surges As Meta’s Muse Reportedly Fuels CPU Rally — Meta Is Lead Partner On AGI CPU",
+    "section": "thematic",
+    "blurb": "Arm stock surged on a report that Meta’s Muse effort makes Meta the lead partner on an AGI CPU, per TradingView. That is a demand-signal for ARM (custom CPU attach) and a Meta Compute/capex datapoint, implying Meta is willing to co-design CPU silicon rather than only buy Nvidia GPUs. The excerpt names no volumes, node, or timeline; a Meta capex print or ARM royalty disclosure naming Muse would confirm, while a walk-back of the lead-partner claim would refute. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX285MWc3V1ZrSUs5bGsyN0VwRk5pNkpNZnVTTEpIWnVldEpMZmk0cGVDNk1oYl9INnQxOWZvOF9WQ2tfQ3A2MGN1QXQ3bVNWeG1oaGpQWUZ1SlNWYkluT2dBNEVGdXAwVXplNXk5UWt4Y2tkSlkzVlEwR1RlVmxMVTFoRVRtYUVCUjZsUkNUQndrN1lVcm9mLTdVLTZFZG16QnNIa2h0OUxYcmxDVUQ3Z1pNMzVMOTZJYnF5dHp1T3Z2cnpVeDJ5MGRldGp6cmc5LTY2TktLMWxtT2NxMTBpX3JfcVdwUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUhkMHlxeHpkMGNPb3RCSEs2b2wyaVJNS2J1X1h3ZGdfbTBONHhtbGVrdjRxWHB0N0E1eUhLTlYxZ1ZnaUhSMldBb1dGRW11OVNDamxVZnY4RmptaWVhTzZJc3JiUG1BTmxYOXl1U3JjaktXMTg5ZDU1Q2EzcFFNYXdzVUNvVzNpU29pQ1gxV1Z6UQ?oc=5",
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdUlGemgzSnh2dWFNWXJHQ2ppVXpodGVZVm00UFplZG5DeGtRMnJiNllmMFhuZ3lqUG1BdTdCd0o4MWR1LVZPYTNGMXJXeTNnOXJUV2tsSmlYT0g2OWpQdkRnUE5vRmU4S2JNb05zVnJVODduV3hhLVA3TDhIY0otcjB4c1Y0WC1xR0xnd2d6b2I3aVFNOGJLSi1IZWNMZ2w0WVNkdlBqU1A4MmFIVGtMNk1UR0ZlTzFfV29LUjZWZU9lLTRKd3JkemltMVl6UlU?oc=5"
+    ]
+  },
+  {
+    "score": 9,
+    "title": "Cameco raises FY26 sales guidance to $2.398B-$2.580B range",
+    "section": "thematic",
+    "blurb": "Cameco raised FY26 sales guidance to a $2.398B–$2.580B range. The snippet gives no prior guide, consensus, or volume/price split, so the size of the raise is unknown; it is a CCJ demand/pricing print if the 10-K/MD&A confirms the range versus last year’s guide. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXZIUTdHUWo4QWJBdmYyR3FGZHd2MjhNYklMSkpxa3JiN0dUUkczZl9jZklMUnByM3Z5N2xoNDAwQ19yM1R4NUJXX2h6ZVhBLWhrMF9VQkVsdExDMFdzVjJiRnkxOHJPbzRETmExU1JaYkcwVE55Wi1zV28tdy1GRGZBcTZQLTNnTzdWOVVjcjRJTWFrSnJOWUV1RDdjaEl4alVxUEhSanNhRTdsN2d5ZFdIbDc?oc=5"
+    ]
+  },
+  {
+    "score": 9,
+    "title": "China’s CXMT Says It Has Reached Advanced DRAM Mass Production, Challenging Samsung, SK Hynix and Micron",
+    "section": "thematic",
+    "blurb": "China’s CXMT says it has reached advanced DRAM mass production, challenging Samsung, SK Hynix and Micron (Benzinga headline only). That is a wfe-china / commodity-DRAM signal, not an HBM4 or Rubin cube datapoint for 000660; node, yield and volume figures would be needed to test any share or pricing impact on SK Hynix or Micron. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY01OYTVkNEx6Z2w1ZE1jUDlIQy1RRWt1UDYwbnoyOGYwSW1ZLWZDUVUzUTNmYUpNUGVWT0NJOTZxaGNqWHdOaWRIczZROGI4WndKeGNHQjJDVnFYRVZ3RkVNRXZCaDR0RW93XzN5cGZBZVJ5UnpKa0M2RklVckJqbjFaS09XUWJoekhOcEpzMXZJQXhQdVRPYQ?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTJRQlh3YnFMM2FsUE9jYzEtblVjazBHZEgxSWtWSzB1VVB1TWY0ZEN2OVpLRVIzYllZbEFlcUI0aE8wb1VNX0xXMUNtZjlTcmUzajV1ZHlRVk5RZWxQZXlMZ0RWSUhEdGlRV3B4ZzhyVVAtZVQ3dnJQUHFLVDlfVU5WWjNUTmdHa2dVQVByc2dPM3ZVcmQ1c1ZQamdqemducVFXR2xSX0dEdTZXdVB1dFVhdE05UQ?oc=5",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOTVHRGdPSEtQSWI1UXNYTkRVcG1ybVZMbnF6NUgyRFp2TnpHb3MzdjlkR0o2QU52Z01JZEpDamdZZEI0TFBDa1V4N0Y5N0pIX0xQdkd4UERzeVJlQ0RHSjN5Z3A3ejdGQzNENGVyeWFIVmZNRmxQSXY4NkdzRDVndUN1ZHNqLTVGSnp2RUxuVFBSX3Y0elRwc1BJa0h4UHlVWm94YkY4NzBmT3M4SjFmQQ?oc=5"
+    ]
+  },
+  {
+    "score": 9,
+    "title": "Delivery Hero stock rises after Uber buyout deal and FY26 guidance raise",
+    "section": "thematic",
+    "blurb": "Delivery Hero shares rose after an Uber buyout deal and a FY26 guidance raise, per AD HOC NEWS. The headline does not state deal size, structure, or whether Uber is acquiring DH or a regional asset. If it is a full or controlling buyout it would be a named Delivery Hero datapoint on the uber-fleet watch and a capital-allocation signal for UBER; confirmation requires the actual consideration, close date, and any Avride/WeRide/Nuro overlap. Thin source. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1cyVVJGU00zTVVqOVpKd1AtR0xrbENIZG96WTJRSXhSd3FtQWFIMTE4dGxnYklINHltTEVMQnY1REp2WGJkTHFUQnNDRGF6MTFhTVFYWVNrY3NSMnBvbnJOamVVM2d3b2t3M2dVVkZjbk5TOS1MRkdpVDRPeExuYmV3ZDZmRUlfRERVMUFnUFFhTzA5RFFYbmRVeWNQTnM4TjJvWUV1VF8zZnh0cy1OUWVVNmlGUk12SUhPRW9jcWRKMTVQd0FpcklNNEFJeVlh?oc=5"
+    ]
+  },
+  {
+    "score": 9,
+    "title": "Licensing royalties put Vicor’s Q3 growth guidance above 20%",
+    "section": "Datacenter power & cooling",
+    "blurb": "On 21 Sep 2026 Vicor raised Q3 sequential revenue growth guidance from nearly 10% to more than 20%, attributing the extra 10pp to royalties from a newly announced non-exclusive VPD license. CEO Vinciarelli said four leading OEMs/hyperscalers now hold licenses; unlicensed hyperscalers approached after import bans on systems using infringing NBMs and after recognizing VPD systems could also be banned, with the first VPD patent only recently asserted. This is a vicr-vpd inflection: high-margin royalties, not module ASPs, are already moving the P&L, and the “early-stage / low royalty” window is the conversion path. Confirm with named licensees and whether Rubin/800VDC racks require VPD; refute if the beat is one-time catch-up rather than run-rate.",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmU2TWF5SGZyWmlhZ3dpdnJSajVSNUpBT09QNTlLQXF1bnZsNjM0QVpJQVkyMklQZ0xmdWJua0tONC12YUt2dXRKeGtNSHYtVk1VaTllaEVEWjhENlRldG5GYkZEdXRubi0yNkhzOFpYaG1tSXVQZnZZOXd5Nnowb0lPR0Y5WXFRa2lvSFJmQjNHUDZldTdnV3luY1JoRER4REZWclZDR0VaT3FjYVVWTHdHR002UEM0a28zbjVZOEZVem9YSjVPanF6d1VtSExL?oc=5",
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUVVZRFpKWm04TWlSUGhUVHJINUE0cHhKSkUzRFFhWDFjU1lldGhmOWpub0hTVFlhRmQtXzZNYlVxUFlzVWhPSElmU2tuek82Rkx4ZXFJZXNKOHVEM19Lc0dJTXNkNU9rSWpQcjFKUkVxSXVlQjNQTUJDOUtKdkhhVy1lSzVpdkJwMlpmT09qeXVIc0ZTQ3Y0bmJ1clBMWkdrWWNfU2gwanI3NHotMVNPbkNfc2dWa2M?oc=5",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcVFXOFhIZi1lS0ladTMtcmY1dFU2M2pUYWIybDZHUFdQZmdZbXRwQ052MEdXX29uOHpTNlFFRWE4UzVYMlRUVzdqeHVSOFRvcDFac195Vy1sY09lWFN5V1IxQmpiX1NwOEFxYlZjMkF0aTFKYUF3R091M2tvTEhEcVZEQ3NIeWhUMTN2UDVUaW1HSEU3VVd5a0U1aDBwY1RWWUZmUmU0QUV6TUhCZjFPNA?oc=5",
+      "https://stocktitan.net/news/VICR/vicor-corporation-raises-q3-2026-revenue-yk2virh0imov.html"
+    ]
+  },
+  {
+    "score": 9,
+    "title": "SpaceX (SPCX) launches Grok 4.7, twice as fast and half the price of comparable models; is priced at USD 2 per million input tokens and USD 6 per million output tokens",
+    "section": "thematic",
+    "blurb": "SpaceX/xAI launched Grok 4.7, described as twice as fast and half the price of comparable models, at USD 2 per million input tokens and USD 6 per million output tokens. For the high SPCX book this is an inference-pricing and GPU-utilisation datapoint, not CSA tenor vs GPU/turbine depreciation or YE26 nameplate. Implies aggressive token pricing to fill existing clusters; would confirm if later offtake or traffic commentary ties the model to Memphis/Southaven energisation. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMipAJBVV95cUxQT2dMNUZMRVVGd0lVODBmZkRRYXBVSm5tOHBxSjJhM3Bpbmh2bnlOdGtmZU11eXZVTmZPYm93eUlIQjlreHNLd2g4aDdUT2k5cndVSm1VeGs5T3F1Yzlhc3hoWUhGcWx3TWhoLUtpclRhcFR0QlczUTdBVU9jeU9JQzRHbV96QjJCMzZVOEkwaUh0eVhGRE1zd3p1YlRpTmdYeUpFYnkxWGFBY1pjSU9EV0lrVGphSVo4TFBIWDBYcVRnWm9Td0FKRDF0bFpPbFpFbjBLMFdOVUc1VFM3QlRnR2x5T29NanJyV0Z6Nzh1UFdQaE00T1QtdzZtTERVelhocjluZEJ2Y0NfQjF4c0NHbFh2c20wUmV4ZlhMdE5JdmRiSDQz?oc=5"
+    ]
+  },
+  {
+    "score": 9,
+    "title": "[News] China’s MLCC Market Splits: AI-Grade Orders Reportedly Stretch Into 2Q27 While Consumer Spot Prices Slide",
+    "section": "thematic",
+    "blurb": "TrendForce says China’s MLCC market has split: AI-grade orders are reportedly booked into 2Q27 while consumer spot prices are sliding. That is the mlcc-ai duration signal — AI-server MLCC demand stretching into 2H27 versus consumer destock — with no supplier names or ASP deltas here (item 4 carries the 15–35% high-end price move). Confirm via Yageo/SEMCO/Murata mix commentary; refute if AI-grade parts appear on the spot market before 2Q27. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUHRuMFhMSmtNZ3FIenNVTm5QLVFuZ1FORWhHWlFPdllvdHdEODRsT09CS1NwS1JfczZZUGNXZW9JYlU5NENIRmtOeUhiNkY0Z3ZCdGdVODNDcFRTSWxWMWdobmpHdUdTcjdTdWlTZDBfanowcjNNRnBzZUhTRzM5bGFmUlV2Zk1xVmZicGI4VjZ4TUpPQm5HbXRRejRlR2JzbF93UHp3UTZHRnFfWUVKeVB2MUZWaUp4SXNkZ1dPaGFIcENFdmhQV2MtZHkxWi1jX0NpQ0M4eFh5ZFRaSHFTV09INHVDbkE?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "A data partnership shifts from potential $84 million in two-year fees to $42 million in committed payments over three",
+    "section": "thematic",
+    "blurb": "A data partnership was recut from potential $84 million in two-year fees to $42 million in committed payments over three years, cutting implied annual run-rate from $42 million potential to $14 million committed. Treat as duration-for-certainty that lowers near-term cash versus the prior potential; would refute an upsized-demand read if $42 million is the full remaining economics. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUTdmV3JGRjE1SllTRExIWHk0MjlTMmljbjZ0Rl9PT04yaHBVNTltUVdMMF84YzcyOTRkdHVRZUNFdDY3cWJFajlRUkhWXzdoeTRFWHZ0OVltX2tsVVI5ajN1d3ZCS2VtLTJxa1hHNEpPNDFDVjJDNWotREhGU2dwYml0WkNCT3lkbDdacnlUbmJCeThJWG85dGNYWFZ5OXgtTkZPUU0yQ0ZqT1pJS2RDTVZtWWxzY1Bl?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "AI Compute Prices Are Soaring. Why Does CoreWeave Still Need $6 Billion?",
+    "section": "Neoclouds & AI infrastructure",
+    "blurb": "On 16 Sep 2026 CoreWeave said near-term GPU contracts are clearing at ~$40m per MW, with contracted power ~4.2 GW and backlog >$100bn; one day later it launched ~$6bn of outside capital, starting with a $3.0bn convertible and an ATM-style equity program. That pairing is the model, not a contradiction: triple-digit revenue growth with widening losses and serial capital raises. For CRWV (crwv-credit, gpu-rerent) it is a live falsifier of ‘sold-out monopoly cash engine’ — common equity is still behind converts, GPU-backed debt and dilution. For NBIS (full book; nbis-funding vs November Q3) it is the peer natural experiment: if Nebius funds the same MW with customer prepay rather than converts/ATM, the cash-rate and coverage print matters more than contracted GW; a disclosed Rubin cash rate or",
+    "urls": [
+      "https://longyield.substack.com/p/ai-compute-prices-are-soaring-why"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "AMD Rises 5% as Report Flags 10% Chip Price Increase; NVIDIA and Taiwan Semiconductor Tick Up",
+    "section": "thematic",
+    "blurb": "AMD rose 5% after a report flagged a 10% chip price increase, with Nvidia and TSMC ticking up. The excerpt does not specify GPU vs CPU, MI455X/Helios vs EPYC, or list vs contract ASP. If the increase sticks it is AMD pricing power and a TSMC foundry/CoWoS demand signal; confirmation is a named product and whether it is take-or-pay or spot, refutation if the 10% is only a channel rumor with no OEM follow-through. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHhmaHYxUHcySHdWVkYyeDRZcEowRlRuREVRX1ViSGRsRm0yLWEyckpyZHItOTBBelFnYlE0T19INEM3VDhQaTYyQmNTZ05Kd1J3dUdHUHRkMDhFekFLckFJOXFlaHpENWhmMFh0NHc4Q3d0Q1JLakpDYTRteDB4Y3hKR29YOXBoeHExQldWN1JuazBLeVNpaUtHc3paX2MxYTdjRTQzdktMYUxGUnZ1TzFsN2ZqVDZ2dk1oTVI2SkV1N3VDN2JzZzVYdkp5Qmc?oc=5",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzZ2V2F2WDYtVXV4NmZqVlhHS2p3dDNlZThMZHI4OW9BZGZsTmxfaTQxNkJKRkNSOG5YVjBrQW1udlhEZGE3cVVLdkphdW56R0ZidmtpamdBbjQ5b09vNVdnekhaYzdWcFZaajNIaHRhUml3Zm1saF90blZoaG9PRUpvTmlER0VlWnNYWlhrdlhOQVc4QVFqbmVRQURhdzRHMkgzQjczRUd1bThu?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "AOI leases entire 1.8M-SF industrial park for data center-related manufacturing",
+    "section": "thematic",
+    "blurb": "AOI leased an entire 1.8 million-square-foot industrial park for data-center-related manufacturing. No rent, term, product mix or customer names appear. For AAOI this is a capacity-expansion signal into AI optics/transceivers (CPO, 1.6T, InP); confirmation would be disclosed utilization, yield or offtake from hyperscalers versus the existing Greensboro/Cloud Light footprint. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXYzZjgxaS1QR2dIblQtSkJvY2d5NktadzV4d1FFY094SHdqQjg1WGpzZ1ljeUp6RF9Gd3NzcGRsaWwxRFhBUk5yTHU1M3B5TjdKVkw5ckdNRmQzZVJEZnJkMWxQejJYZ0lZRTE3Nm1qNnVfUHJESXFVNzBGQU1CTWpHbUVOX3gxZlFScVFPWmRCZEwxc0xaTWVaVDdEY3ZfTGNvS2lmNnJEdWM?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Announcing Petal, a First-of-its-Kind Transoceanic Subsea Cable",
+    "section": "thematic",
+    "blurb": "Meta announced Petal, described as a first-of-its-kind transoceanic subsea cable. That is a meta-capex/network-build signal with no cost, capacity, or in-service date in the snippet; it does not by itself move the late-October hyperscaler capex prints. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSm1HQkZFcmlMVTZPckd5bEJQU1NhWURHN1kxZ3h3dDhIUWNWcXFkQVJXMUliVnFIUW1INEFaakFnSUg3cUR5QkNVLVRYX2N6akRCZFhMQmFqVUEwaFVpX3RwVTJ2LVZ5bTk0NUVtNUlkcnpKVVhBeTZiM2h0ZllrdGRTZ0NRcUhtVDlN0gGQAUFVX3lxTE15YVdxS2pxMDFicUVxc084T3YtSURzcS1JZWpaSGlLdlVxUlFhUFJRSENRRUNuUnhCZ0tNTkE5OWY4OWVNOGNyZ0d6VWYwcGsxQ2JmV1c5SHZKcnQ1emhjd1k0ZlQwYkVocFVseE5NTllTOUtUSjUxQmFHNnVhVVFwYlRUeHp6WW14VjBKRTdlMQ?oc=5",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVEdsb2VIRWdTOE9GbVpPd1pvNzlabEV0cVhOcjZwZW9FbFlseHVhTTRvN2d6eVg3MjBZdFFPVUJTZGVwV1MtSlNOa2pCbWRZaVNTTDByLWRPamlCQ09NZ3Bxc1pEY1ZEVzVFZGNfdWc2MUpCOFZINloyRFV5bjhsUmRhbkhXMnNyNUlvWU0wcEQzUF9BMVE?oc=5",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnJzckZXLUI5YmJCNlNoMUZMNFhUQmNKNU9xVnd5X2NxbWNRT2k3N0dBR3VMVnhfbm5RN0g1TzZodjBFNUl5SUZISl81RWZkQWd2bnNUUG9YZmFTQ2VtUU9jNWotZjBOeXlwTTNKdHZFeE8xVkFPbTRaRjZSZjcwZGdaLTlGUFoyV1hybWlDRnlkZjBkNHI4?oc=5",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclotam11eFdMUlRIbHA1QVdNRDEzMU9ybU1nd08yem5FT0M2TmRNcWtvWDU3aWRnSXh6amlRV0p5bjFaY3J6VUV5MFhPRkpzTWphUnM0emVtSlo1US1sSW5ZZjQ2RE5rclZ2YS1CeU5idFZ2c2h3Yzg1VVNsYUprajlOMGNXb1ppcFJuMTB0RkdGRXBwVFlvWlpJU3c5U2k4QmZ6RlA4eEFIRHNfY1VTQXRVa1NKc2Q1?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Broadcom Stock Jumps. Anthropic Could Become Its Biggest Custom Chip Customer",
+    "section": "thematic",
+    "blurb": "Broadcom shares jumped on the claim that Anthropic could become its biggest custom-chip customer. No gigawatt volume, process node, versus-Google/TPU comparison or timeline is given. This directly hits the AVGO custom-silicon priority (Anthropic TPU GWs, Jalapeño, Tomahawk 6/Ultra) versus Nvidia; it would be confirmed by a named multi-year wafer or CoWoS allocation and whether it displaces or sits alongside Google TPU seats. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa0NrelpLeWlLYktvSTVfdmlJOTlxM0MwcDlFYWtNM0FGTDI5Ung2aTBpZFJVdGhJNUVYUVplTGNOWDJaSU56a25wamEyTlNaT29NWVVsS0E5aTVqZjg4alZ4N3BKX1VTeGlCTXpuVEctYU1tZ1ZWcm9iUUE0UUc0MUdXU2hpa2RvUEo3XzFGWlBjUm1iR3VyLVp2ZzNiRUZ6NGc?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Cameco may turn $2.1B into $24B with Westinghouse listing",
+    "section": "thematic",
+    "blurb": "Cameco may turn a $2.1 billion Westinghouse stake into $24 billion via a listing. The multiple is headline-only; no listing venue, timing or ownership percentage is given. For CCJ this is a potential valuation unlock on nuclear fuel/services that could indirectly support AI power demand, but it is outside the core HBM/WFE/neocloud book; confirmation would be an actual S-1 or valuation versus the $2.1 billion carrying value. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVczaWY1cVJyeGZ5LUc3YUxYRTlJalNGT2lNOHZGQ1NBZmtYR0RNNHZWX094WmxZQ2wzOHdnN2xZWjYyNFFHaWtFSUlEZHNReEo5bGlESzZaOTBZNGhvRWJ0aHNsRDNIZXJHZWI3WW9yLTBVaEw4UHZ5emFRYWprMUY0LUJmdw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Cigar Lake mine resumes production, 2026 outlook unchanged",
+    "section": "thematic",
+    "blurb": "Cigar Lake has resumed production and Cameco left the 2026 outlook unchanged. For CCJ that means the restart is a operational de-risk, not a volume-guidance lift, until a later update revises 2026 pounds or realized price. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU01KbU9Rb2RHcGRDNTgxOC1EQWJBSFhTbWIzWUtQdnFVQWJXSmxwZEpEaHVpNkRPZWt0R1RFSVdmdUJtSjc1emxNT2tXNkNob0c4amJqU1hUTkg5WVMydzZQdXFLbEVQeUZlc281N3Nlc3lScnlQSlp1UlduSGdZcTVrSWhMR0ZnVVY5bEpVTnd1SUxDVjYwZUFBRS1BVWZYZUtYT1daQnNnemJ6U1lDczZlRzA?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Circle Launches Arc With BlackRock And Visa A Day After The Senate Blocked CLARITY Act",
+    "section": "thematic",
+    "blurb": "Circle launched Arc with BlackRock and Visa one day after the Senate blocked the CLARITY Act. That is a CRCL partnership datapoint on the live crcl-coinbase watch (USDC, GENIUS/CLARITY, Arc): Arc is proceeding despite the legislative stall. What would confirm is named USDC/Arc volume or a Coinbase revenue-share term; a prolonged CLARITY freeze would refute a regulatory-tailwind read. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV3ExYXJscDdyb3hoSnA4aXBJY2diMFVTejk1QXZvZlNzQ2hMMjNqNXdPaEtONjdmelkyR3EzWXBWdllZNkNRR1FnZHVZOWZ0aUlhQmh0M3RBRF85OWlCOFVOVC15cmk4bEYzY3BLOWVrbERMRVhCUzdrbEtjUEtOck1SSDFJeWQ5ZkdVRVlxTHFKalY1T1p3UEstODhYeC1VOU12NVpPS0tRS2ZhUVNaY1dtVDRWMHNNNmE2VksxcXFuQmFjQURsVzJSUU9CVG54SXVDWDRPa093ay1WZk9xTVpYaGxCdw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Circle Opens Bitcoin-Backed USDC Borrowing To Mint Clients, Routed Through Morpho",
+    "section": "thematic",
+    "blurb": "Circle opened Bitcoin-backed USDC borrowing for mint clients, routed through Morpho; no volumes or revenue split are in the text. For CRCL this is a USDC utility/mint-side credit feature, not the Coinbase revenue-share, GENIUS/CLARITY, or Open USD items on the crcl-coinbase watch. Implies incremental USDC demand if BTC-collateral minting scales. Confirm via USDC mint/market-cap prints and whether Coinbase share economics change; refute if Morpho volumes stay niche. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUlBQQ3ZVWUoxdUVKTWxrWkw3cEh0OFhYVEJ6NURFWDBwbTZZMVlyemhuY3VoSUR3Z3VURjM1dmREZG9WZWp6cmM4QXlJX2NLRGVIc2l6dktRb2c0WllqbDJYY1dEbmtHTVEwMTVUdnFWaFJMZGJULUQ0QXV0QWh5cGRvd1B3OWZHOXVlLVo1UmstR01fSGxvVmxuNFE?oc=5",
+      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY1BseUQwbEhzOXdDQkRVbUpWanJvb2JDaEk0MkVLZzBRSnZDekZjcmUtNFdBWTl0U1ZiNjgxdnJkMWVQZDVzLThIQ0pHZVRpWlVNVV8xWmNQc1RaWU5ESmdnOS1xeGxfMERCRG9PaHhrUnM3T3JicmhEZVdDdVhHV0pRdkJ0ZmJoT2VReDZQaUlhQnZUZVZSaWx2UGl2VHN0b0pfZXF3WW9zNmhGRGlSMzB5LWZBZFJpSHAyOWVNRndwZElqZzRlS3JlVkJSUndq?oc=5",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV0hrbTNjZFY2MFFCSW1hQVUyLVNlNC1zMTkxRzFwOTZNWVh3TE80Z214QjYzRTRDandkRVhjUV9Dd3YwU05TT3A0QnVJeklWV3ZOSEhuZjNCNWd0aFRQOXZrSEl0dTA1dEJsbFlUUVVhd2pGM29MVm9GN0paM0NmUTRTMXJNUGRqaUF6RXh2RXpIR0REM2xoMmg2VlpiZU5PcHc?oc=5",
+      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdFdtX2sxS0I2Z3VFVFFCVFc2MnVNdGhUQ1JYQnEtVFR0TUE2M1JndnRsRS1Eb0RMNXZ5OExFSGY2S0NHY2ZLMUlEU1ByVmpHRThfMjBIVG9UU21mQnVBLVhZVTB5TlRuNDlLUHBnaWEwMU1DcmpQVTJUSHJBSFlSeFN2RjlNR3V4bmlZUEV2UnZQTmpTSmVoMW5JUm5pb25QQkNrNzFMdzNSUk94ck55MEp0eGJfUmlXX2hJNjI2TklNWndyOWlJMUFWV1lxU3JNT2wzSDFZZUtfY19XeU5lbFJB?oc=5",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmFvbG1BT0otNm9JZ1llU3ZJM3hvb3BPS1NZa0RDQ0hhX1FkcVVhbUhqOXBKcUtlMU00bXJaWTZaZkkwajZFWVBlbm9DZEpYNllPX0I2bDc4ZVFUTXcyUG4wbTBkMjVYQW5Id3I1OGZOMWo3ZmZKaDhOZEVSczh6bUsxclNPUXlibGFaX0tnZVhfNVFF?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Coherent launches PhotonLink platform to supply integrated optics for AI datacenters",
+    "section": "thematic",
+    "blurb": "Coherent launched PhotonLink, a platform to supply integrated optics for AI datacenters; no customers, 1.6T/CPO attach, or InP yield figures are given. For COHR (and LITE/AIXA/IQE via EML/InP) this is productization of integrated/CPO optics, not a booked GW of demand. A hyperscaler design-win or CPO-switch attach would confirm; a brochure launch would not. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX3MwMFBDZTczcGFfWWg2dTRQUmNnYXhlLWFaNmFTeEpraHhIWS15Nl84V1Q2MTBPbDU2UFp6TWpVTnMybzFyUE9fVjk1QjM1QlhIX29iM0pDY0ptRlFLRzdwMXZYN3kzT3BVV2Znc25tTjdfWDY4TlFCNGtQbWlCVDJBWDRvMXM0VGNIbnM3bzdtLUpFdDBaSmN6eTRCU2l3US1QUDdiSkEtWUJKLXJzTFRTMGwwLVEyVkpvS1RMQnJfU0hUbmlaMlZpUlZ0VmhUMXdDa2ROa0k5SllUUXFDZmo5M3VDZ9IB6wFBVV95cUxOTGpRdncyemJKSHMzQnF6aXVxS2MzemdZOVdTY1hZNXhqS2dxSGFMZ0FKU00wZ2VSRHJhdUdzT0lhaVVrN2FpSkFkZmxvWFBOUm5XZ2RPaFZVZWc0OEFGc01GTUQ4akFoZXpab3BNQjNUWjF3OUlTUGl6Wk9IMnBQMEQ1Tno0b0lKSkMxT2tWQTlua3UtNUIyc1ZRcUVBNnpmY2l3OXk1ZHFLUDdNMkxSbHBtNDJjd2RlV29UcVZQS0tmWUV2TXl5aXY5aC1xUjN3RmptQWVQRUczdTVGUC0yTkJIcXVtODVwU29j?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR20wV2hpNGZHSXhFZjF6cXFYYjFzREJoNzhCcUo0OVVrVWlXS0hzNEc2OEpiRG03bHNLNkwwdTNWeVlYeWMtR2piTnMybnlKTGxoQk9DZGR4YVRJNy1Gc2I1YkdSNkJPcVBEZkNUZ1RDVkdkS3ZXRURubWxITzZGUFRoWk5IaktLajZEc0dmWUZ6NXR3UHIwT0Y0QjlOMzFoZVJtY0JfQm9uSmFid1FSTGE1RmdNbGlaYV9PQm9MWFR6U0dsTmFmbEpYUE5IWEFud3R0OVJBLWdMdGdQczV6NA?oc=5",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTdDWTFsa1lqSjZWTGUzMzJYalRQQzJaVHBGeC1reGo0TnhQcjhQMEJ1RENGWmo4QVNYNU5zZjJkdmpTbHhlUE9MaWtHbkxDVDZnclFQNWhVYXBNSnBWOXRsQlZocGtMMzIxYk82NUtDQ2o2YWVwVEhONnNzS2JMQWZXUEw1MGRnWlZSTHY5Yko1OWEtanhVNHUwWlliN1p6X0w0S1UtdThsX052WEVF?oc=5",
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV0JueHJDbnVsOEwxME9zaEhfMUJublpkNDdMTFZRcEt5WjgyY3RCNHRlM3RDQVM0Y1FFUFN2M2lZWDB2V3Y4UThlZmU1dzl3anFyR3cxNW1EelFwQ2twYmJjQnRhRlg0ZkY2b3h0c2xtZVFZUXNteWRkMnRuM1NNUzItLW9MS1RNOXNrbm13ZkxXWS14X0dXN3RqVVN0azZ3cHJUTFl4OTQtM2U3WnZrZ1paRE9nM2QzcktmaEMwelpFVXRweWVmSlR1RlA4d2lBa2d1SW1pbndxZ0VoN3FPNDd3Yzk?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "CoreWeave Expands Convertible Notes Offering to $3.7 Billion",
+    "section": "thematic",
+    "blurb": "CoreWeave expanded its convertible-notes offering to $3.7 billion. No coupon, conversion premium, use of proceeds or prior size is stated. Combined with the 2026 raise this flags convert/dilution risk on the crwv-credit watch (Microsoft renewal, covenants, Moody’s/DBRS); it would be confirmed by whether the proceeds fund GPU purchases versus refinancing existing DDTL or GPU-backed facilities. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tOFZoY3h2bnRtdURRQTEyVlhTOWxlUE9ZdlJSVFRqQTVkTXpCYjlTVFVFLVhsWkZJX01melo5V3AtcEVwbV90VWl3UjFwcVFfV0JEdlZsZ0dtM01CTGRzMlRBaTVOSGJuTXFGUkVZM1NqUm5GYU9WbHJoRmxmQQ?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "CoreWeave raises 2026 forecast to $12.4B–$13.2B after $5.1B in 2025 revenue",
+    "section": "thematic",
+    "blurb": "CoreWeave raised its 2026 revenue forecast to $12.4–13.2 billion after reporting $5.1 billion of 2025 revenue. The text supplies no prior 2026 guide, backlog coverage or customer mix. This is an inflection-point demand print for CRWV and the neocloud-peers/gpu-rerent watches (Microsoft renewal, first Hopper re-rent); it would be confirmed or refuted by disclosed take-or-pay duration, Rubin cash rates and whether the raise is Microsoft-driven versus diversified offtake. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lZExZRzFLQjJNQnkxVkpPS181bUhiMUR1M0U3V2FpUl8xaGtuUHV1NTg4Nk1BS2psYUJHOGFTQ09XVTVHcUFlZkx6aGY5NEgxS2I3dk0zal82YjZ3bnlQREg2U19JcFBoaTNEaGpJaw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Elon Musk Warns SpaceX Could Pull Back Anthropic’s $45B AI Compute Deal If Capacity Gets ‘Super Tight’",
+    "section": "thematic",
+    "blurb": "Elon Musk warned SpaceX could pull back Anthropic’s $45B AI compute deal if capacity gets “super tight,” per Stocktwits. That is a direct spcx-csa datapoint for the high SPCX book: CSA duration and termination optionality versus GPU/turbine depreciation, and a named $45B Anthropic offtake that could be reclaimed for Colossus/xAI if Memphis/Southaven/Grimes nameplate is constrained. It implies SpaceX is treating the Anthropic cloud-service agreement as interruptible when internal demand binds. Confirmation would be a formal termination, shortened tenor, or YE26 nameplate miss versus the 1.4 GW definition; a lock-in or prepay that survives tightness would refute. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmdlSmFXcWdkbXRmTW52SmJzZEQyX2hjUVE0UWtXdWw3cW9URzc4X3JKQzR6SWxKQUdEd1k1cFZtVTNCc1pkaU9taXlBckJDZlRaTXZSbVh6MHBtWHR5RDREYTVFTF9JSS0zMmtVZFM3MzNadnNyb1ljM3o3Rm9GYW52YXp6eVVTTE5VV0hEVTdMODZ3SHZoVVFUejhrQ3JScldhcElvZUdJZVdFMXNEcmp6Q0IwN01fNE9JMmRzSXhhb1AwMnc?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Five UK police forces end Palantir project after two years",
+    "section": "thematic",
+    "blurb": "Five UK police forces have ended a Palantir project after two years (FT); the text does not give ACV, cause (cost vs sovereignty vs product), or whether Gotham remains elsewhere in UK policing. For PLTR (full book; pltr-sovereignty/pltr-defense) this is named public-sector churn in the UK, adjacent to the NHS break-clause watch, not a US-commercial or Army/NGC2 print. Confirm if UK MoD/NHS language spreads or if US commercial growth stays ≥100% with RDV up q/q; refute if this is a de minimis pilot. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVkE3SDI3N2ROT0xEVkJlcUI3MFJjTHFHZ1ZtcGN5M2dBNk1LNFptaHYxSnBpRGQzODhMM2lCLTQzVEdNRUFrZlZneE5IRVgyVHpTcFUwdlBCd2ZmTEktamp1U1hQSUNqVF91T2h1bmhLTUVBWTZiWGtPSkdZcUgzUGVqUHE?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "High-End MLCC Prices Surge 15%-35%: AI Divides the \"Electronic Rice\" Market into Two Segments",
+    "section": "thematic",
+    "blurb": "High-end MLCC prices have surged 15–35% as AI splits the market from consumer “electronic rice.” Together with item 3’s 2Q27 AI-order stretch, this is pricing power in AI-grade/small-case MLCCs (mlcc-ai, mlcc-008004) while consumer remains weak; the excerpt names neither vendors nor 008004/0201 case sizes. A 15–35% contract reset would be large versus typical MLCC cycles. Confirm on distributor lead times for AI parts; refute if it is only a China-spot anecdote. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Xang2SjBlMTNnb1M0bldVZmpOWkhHdllSeFBFdWRpdUpMS1dMbi1RVDAtelBLUXQzeEwzWkVja1Frcmx2ZzdTQWNFYzBxcDRwd2Fn?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Huawei shelves global AI chip rollout as China's own demand outstrips supply — 15,488-chip Atlas clusters leverage optical networking to counter Nvidia, scales to 120 EFLOPS",
+    "section": "Semis / hardware / datacenter",
+    "blurb": "The Tom’s Hardware page is membership/navigation chrome with no article body; the headline claim is that Huawei has shelved a global AI-chip rollout because China’s own demand already exceeds supply, while 15,488-chip Atlas clusters using optical networking are framed as an Nvidia counter that scales to 120 EFLOPS.",
+    "urls": [
+      "https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-shelves-global-ai-chip-rollout-as-chinas-own-demand-outstrips-supply-15-488-chip-atlas-clusters-leverage-optical-networking-to-counter-nvidia-scales-to-120-eflops"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "IREN Just Bought Mirantis For $625M — Here's Why Investors Are Paying Attention",
+    "section": "thematic",
+    "blurb": "IREN acquired Mirantis for $625M, per Stocktwits. Mirantis is a Kubernetes/cloud-infrastructure software vendor, so the deal is a vertical-integration spend rather than a MW or GPU offtake print. For covered IREN and the neocloud-peers watch it is a use-of-cash signal versus GPU-backed debt or ATM equity; $625M is material relative to a typical neocloud opex line but the excerpt gives no MW, contract, or Rubin link. Confirm if the print shows software attaching to energised capacity rather than diluting GPU spend. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2h6WmZlczIwMkhCMHR3RnhuSklfcEd3bFJvWmtNNGgxNzdObVRBU0locElDaEZ6MGZKajNsRThoZ0hGUGVfblRmNm5qV2hnazdrNnhpem5tVjQyd19Za19zdlgzVnUzeldXMWVkTEd5S1dkTW1OcVVxejhid3FyeGRXOFpGRHU3b3ppOHM2THFwdHFhc18xYzNUY3FtaUk?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Industry’s first MLPerf™ Inference benchmarking across multi-vendor accelerators",
+    "section": "thematic",
+    "blurb": "Cisco billed an industry-first MLPerf Inference run across multi-vendor accelerators, with no scores, vendors, or Rubin/TPU v7/MI455X/Trainium names in the text. Until those appear it is not an InferenceX datapoint. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWlhNYjZXd041S1VjVlkxdFBFdi1PSnFYbHZ2ZmdUZVFVdFlKNEl4ODdtaW5aRmcxSnd5Q012OWZzUUljNDNaSjRVZkx1b3RPXy1CbUY4R2NYWTRhbWlvYTAwUkRESjRLMElqQnZkUkRXVkxaZWo1Z0E0T3BEeXZ6V2xUQnNjWWdmT3dpM0xjT1FZb1ptWE9BUzV5NFE0LXFiNlA3RmVHdENLM3g1Q3I0ZVpqZw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Kioxia Tells Its Sales Force to Ease Off as $10 Billion US Listing Takes Shape",
+    "section": "thematic",
+    "blurb": "Kioxia told its sales force to ease off as the $10B US listing takes shape (AD HOC NEWS). Paired with the listing report, that suggests near-term volume discipline for IPO optics rather than a NAND dump; for kioxia-flow and nand-cycle, a PO or pricing print would confirm or refute. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQckdjSlNxa29lYmhpNEF4OERJSmVXT2dnYnZvZnN2MVFaNWJGTHllVGp6UG5ucXJUQlNSbHk4Y25FTHZKU3FvdTdkMHFRT0Z2TTdab2lYWG1vVXd0LV8yakh0aEhhZU5qRUpmb2FuYU5zX0Q3cEFVMThqZmprQTkzMmhHYldBbFZKQlRDeTFGakVNSldHbVNZZWlORjNLWjFkUnBkMXFQdzlOY3B4RFJNOU1FQWpVQnY4c1VDQWlCX2hhZWlzVGw2ckN5cWFYZW9XY084WnJHbkhWdXM?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Lumentum, Qualcomm, Corning partner on AI optical tech; shares rise (LITE:NASDAQ)",
+    "section": "thematic",
+    "blurb": "Lumentum, Qualcomm and Corning announced a partnership on AI optical technology, and LITE shares rose. The snippet does not name OCS, 1.6T, CPO, Cloud Light or economics, so it is only a LITE/lite-ocs headline until a SKU, customer, or margin contribution is disclosed. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVFJLX3UyMmFvR3VKTFVrQS1hQmV2NUtXRDEzSGVQM0kyb0RXQWtZNDBpOUtOZ1ZiOGRjNl9oUUxJVnpHaHpxM3h2bzlERDBZMjhyZHlKc1VfbEpmekdodTFxNHdjSENLWjc1OXlWMWZQck51MGp5ejR4akhhcUU2bGdaZ3VSdzgxZGJIRVNxTXNuODM2U1hSR0FKUXMzN3RsblVpLV9fQUVhOGRTakp2eFpIc2ZTV2dVeGsxY2VHUTlTUmtETVE?oc=5",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUdLU3NYMFM0eHNCdW5qZUZXb2RPZFJUZEpDdGsyZUVLREZBX3FzcDAzX1lzUmVpZEFVcU5oOG45VlJVNkNyOGFSMzZvZHoxLWhHLUh3Vmo2S1JTdmx2QXUxVnFHeUw3eGVnamc0cm1QRHJpWEZ0MGNMNU5lRlF3bWdjdHpzWXJxU29kdVpvcjVaelBqc2dJM0VWVlp6blYySUtlZw?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzR1dmNLRnRNMG5FemhUSXFvdXQybFVJbnEzaVAzb1g2SHgweE9CMlNjb2VvOWdzV0VCX2tuMFJDbk4xNWtfSTJRY3VpSl9aemZGWUVGSURjOXlLdzE1U0Y0ZDdpaVNoOXdGanF0d09Mc2lTYU1oeThUNlNuSTF2dldPTWNKdzZNU05BMncybWFUZFhFWWlsMVAyTDRtSjZlNGIxQW1ZYVpKMDdGTkFtcE9GLUZsQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSi0zTTd5cUMtX0tBUEdWbTVjQlpOWS0tbFp6NmhPZGR5dEJXZFZ2cmg0UHJOdy1SanFveEFqemRwLS1WUkRlZjh3c0xTYXdMVWgxUElIWFo4S2ZrZUVPOUJmYzdpU0ZxZzNUb0dqU0JKY0xoSEtZdDByZ3hwVnFRV0ppaW5UVTFieFU1MHp1V01seEh6OEZuUzZZZ3BOODVIQk50ckNhaWhXYkpRVVJrNjc5X3hockM1TlNySUxTZw?oc=5",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbm9HMFd0RDVza1VVZnAtNURpZ3Y4b1lWRFNLb1E5aGxUWUVjNzdfbzNZakdpLUFodmd1cDNReE4zclJDZjBQeWNJbjUzLTM4MDR3QzVVM0FWdS1JblQtZjNuajJQaGtxTERWOGtPMGJrRGU1RnNReTJDOWpUb1JYNE1BbDA4QkNaZ3RlM1ItTmVhS0VSS2xoY1VpQmtCRGI0?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVRNbnRkTWQ4cWRGMl94aVZ1SDBPTHNNYUNwUjFjOGQ4VEhTWkxiLThIODlkTVBWYUJCbTIyTkpZLXBIQmV5RHgxQy1nWlRBc1BfTnM3SmRNa1NEd3hVb2dyUXppVEVMTFVUYnRiZnRnYWF5YXoteTB6QlJsbHdrVnBrb2daNFRBQWNNLTZCMlFtS0J2bGw0a0RiUWRuTGxyZENyNThsaW5uUGZsYldPRTVmdm9yTzI0dGJZdEw0Z2tybzRVVGprVHhhd0RKaGxHNU5DLXhMYmk1a1F3Q0gycA?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Marvell Smashes the AI ‘Power Wall’ with Industry-First 2nm Optical Chips",
+    "section": "thematic",
+    "blurb": "Marvell is being reported as shipping or announcing industry-first 2nm optical chips aimed at the AI ‘power wall.’ That maps to covered MRVL (medium weight) on the CPO/Celestial/optical path, but the snippet names no customer, socket, or revenue year, so it is a product claim until a hyperscaler design-win or tape-out date appears. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1ZEdVU1STM0bE5DN3BzekFLQWtEcHo1MXZhQlBuVndXZWR4QTlNbG1SZkowUEs1dDNZX3VQYm9kemdQZFYyN3Ztb3NsTHBJQ1B0UlRhbTdPNjloRWNmZlJoWlNpTHpxQUVqUkVKRjdtcHZuQW94M0pEQTk5dzZhYVdKR0pkelB6SjJYQzJ6TFRYWUdvVVJtc0FORjdhd1VwcFpQR1V6OTRNMmVZTk5JWGNpWUxGdw?oc=5",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdTNHLUlSVnZhUXBJVGw3YWtNMU1peVNVTkVsdFQ5bEtqQlRTR2RrZ3BkMTlCWnJ2M1JDaTVqTlJuN2FDWkQ1YkZPLVRkYkpla1BuOG4zcFQzd3Jhem5EUlpUaDNjTUN6NFpLTlNSX2JfUTI1bl9zV2pJS1VrTW9vXzFzOVVEVDl0THFEQ2JOdy04c0lQWjhIUVIxeEtETTlCRi03UHVsV3YwNVE?oc=5",
+      "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMmNPRlc3QVVnS25XNGYyT29IS0ZwbkNIX3p1d3JOSEt1RDA2Um0zRlo3cTViYkR1OEtienJvOGswZGd4amNVUkFaSFFHWTk4OEdiOVZtTjdPS3ZRdlBpbWlxZEFDTmNzZXBiVF9WZjdWV1RsVElwTjd0eWJPM3MtM29UZWU5U1lGb2YzLWFYYmpMV2hQNTVGMnZjSnlSZ0lnUmpMNjdTU04xZVN4aWlpTGROckgtSFpQVFpiSkFkMnBMVmgzaW9jWmkwX3NmV05sTUt6Q1E1cDAwcDRma1FHMkY1T3VLRGVsT1pqN2drVWhkaHNVQXpxZ0NaYmRxZUF4aFV3RmQ3NmxjZw?oc=5",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMVdJWXBWY2tuVm1zWEpuM29RSlJsWkI1RzkzbVBkN3MwMThSLUxrSmtfUWJpZVNkbEgtTjd2RTBkSTFoVHBjbnlTVVExWUVSR01fSFJCV3RfMmdPaC1wVlY3dVZkdWQyRVpONU13V3R6X2FfZ0o5U2NXZHdMSmZXUEFMTUJjZ2pINDZZcGlTRENiMmFfYVNtbjByWVQ?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWlERV9RTG5qM0RKNE80dUFkaFdVUFNNTzFWSG41RVQweEhTN1E3X0N3aU9xLW1CZjdYMnpPZkZPWmNqYzE3ckFMdnF1WU5JcC12UE5ZVkE1MVhUN1pRRkFPT0FsRnFmanQ1anZYYkRhN0hwMGQ2TngzYXNQQm9pQjM3RTNZRFhaY2FsUTVmMnlNVlhIRGgzX0J1ZHRudjBVZDR5dE9yeUF4akVhdWxyX1JEU2dtUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWDR3dEFvS3RGcEcyQmk1bHBDZzJYV0QtcFBld3Y5bXRlOVZBTjJtRm1MUDdUQkVZaXRqZWxuQm5XUkdteU1RMDhFdUFBOGxVaDBzUFpHcTBkMlY2aXhyeEVCTVR5dUFuNlZlLWFIc0thYXltejJIS1FyaGJJbzh1Y1ItaExibWRXSENSa1RaVzR4VktuSi1fWlNVNzd0bG1aYXRBQzJ0eG5ieGJkN2E5aXNib1VrZWotbjdiZEd6VWM1MGNGZnhMa2wxQ0lMdzlSMGNwYVVGcjZyWnc3d1JURXZyN2xiTUY5?oc=5",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12czFId3ZfYWJyenN4dGQzQXRiNV9OcGR4aXFwa182YWVndkxDUktoSmRxT3czRzVBRk1YeVBqLWdXQldsYmtWNWQzOFk5Y3pCaVNxbXpYYTF6U0Rrak4xS2YzM3NkZFE?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Micron’s HBM Is Sold Out Through 2026 and Data Centre Revenue Grew 150% — Is MU a Buy at $914?",
+    "section": "thematic",
+    "blurb": "A TradingKey note says Micron’s HBM is sold out through 2026 and data-centre revenue grew 150%, with MU discussed at $914. Sold-out-through-2026 HBM is a MU tightness claim versus the Goldman oversupply path and the book’s HBM4/NVHBM watches, but the snippet does not source the 150% to a quarter or split HBM vs other DC DRAM; a company comment on 2027 HBM allocation would confirm, an unsold 2026 cube would refute. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTmtmTW4xSmZhZ0xhdkNlTWtVSm1laEp1ckUyT084X0hHY0M2MEJkanFUQWZUTW5jOWtCVGVYeXlEaFk0MkZVSUYta1pGTlB0VjZJY0JpSTZ0bnlFOUpUTjZhWWdtbzltTnB6dkx3R1FZWGVpenpYZkh1Rnc1VlpFM0FBMDFnV3pobGZGRGFYREM2Uk9rZjFyNmF5NHROUW1SOVpDT2NuRF82cHJYLWp1aTB5QkdoRmtKb19kSlU1dmJ6bjZycGlNWVQ4cTkwWnVZWm1qTXZpa0NLVWtacWxVYnRNdDlOdWVpWVQ4SUpoemxhNkFZeXdvbjZtZkhoUFdLUmNBVkZVN3Y?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Microsoft and Anthropic dominate Nscale's $103B IPO contract backlog",
+    "section": "thematic",
+    "blurb": "Microsoft and Anthropic dominate Nscale’s $103B IPO contract backlog, per Quartz. That is a named offtake concentration for the neocloud-peers set (Nscale vs CoreWeave/IREN/NBIS) and a hyperscaler/Anthropic demand signal that also touches avgo-demand if Anthropic TPU gigawatts sit behind the same spend. $103B of backlog versus Nscale’s still-private status is an inflection-scale figure if real; the companion Fortune item’s going-concern language would refute durability. Confirm with contract duration versus GPU lives and any Microsoft renewal language akin to CoreWeave. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fR2thNkZXcnY1V1dqVFVaTHpVNUszVmpURHJ2SWlUajVheWtWVkdnQXBKNWREVXh5b0RWeW12SHVoamgydEFWSkgzM1RTaHlyaUJNM2kxMjRLaWxKQUJPYmp6SVpDR2h6VW81ZjhWWEFpRVJJT1dDYg?oc=5",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDR1ZzBnN3IwblJpX2RXNWtCdVIxNi0xcm1NSklQcm93anRDd0p1cVlXME1Ua1QySExvYWExYWhHdzBTeFdMeENBZ1Fqb0U2NXIybDZxT1Qxc2R3WmpwYUFraktNV21CWnZPZ185cTNQTUFYbUJGcHhGYkdUc3pVODhrNDRpUHN6S0ZiMzY2eldkTWp0QzNpd2l6U0VhMlFTRWpjallBcHRWdTBBd3dxUUpySlg0RThY?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Money-losing Nscale’s $35 billion IPO includes a $3 billion deal with Nvidia and ‘going concern’ worries",
+    "section": "thematic",
+    "blurb": "Fortune reports money-losing Nscale is pursuing a $35B IPO that includes a $3B Nvidia deal and flags going-concern worries. That IPO valuation is a different metric from the $103B backlog in the prior item, so the two sources do not directly contradict on one number; together they imply a large contracted book sitting on a still-unprofitable, Nvidia-tied neocloud. For NVDA it is a $3B offtake; for NBIS/CRWV/IREN it is a peer funding and counterparty-risk analog (customer prepay vs converts/ATM). A successful IPO without going-concern qualification would confirm, a downsized deal or covenant stress would refute. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZFJtUTBBRDQwNFliSHUxVVdYNVhHOHRwMkFkTFVkcEtqbWlYc3RhOVZyYlo0TzdkN1RKX3Y4dE4tbFpLdmlWdjdvSFUyMVlyNm40OHZadk5KcUF0OUZNV3YxZWNaUmlmeEVDbEFMd01STjhiZFY1eF8xTTJGRDg?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "NASA Awards SpaceX Three Crew Flights To Space Station",
+    "section": "thematic",
+    "blurb": "NASA awarded SpaceX three Crew flights to the ISS, a Crew Dragon backlog add that does not speak to SPCX Cloud Service Agreement duration, YE26 nameplate on the 1.4 GW definition, Starlink ARPU/churn, or lock-up supply. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGVqS3hsMkJqaU1sTlFxOGNSMWx3MU05NWVwcElOdWhQMmQ2clhTU3hpQVY2aUxEeVlPYzNHcUZ0OGhJWU9ueHpZQjlDelQ0dS1Jd1pBNWxhRlBDVkg3R1o4N3JFajZMZUQ0eGR5bDh1N0RJTlFCdGluaHYwUFBrbVdyV0s3WnJEVU1veEZ6YUtScDdIdm42QnF4VQ?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "NASA Hands SpaceX Another $946 Million. Three More Astronaut Missions Will Fly Through 2030.",
+    "section": "thematic",
+    "blurb": "NASA awarded SpaceX another $946 million covering three additional astronaut missions that will fly through 2030. The headline supplies a multi-year NASA cash inflow but no comparison to prior Commercial Crew awards or per-mission pricing. For SPCX (high weight) this is incremental government revenue that does not speak to the CSA duration-versus-depreciation, YE26 1.4 GW nameplate, Starlink ARPU/churn or lock-up supply priorities; it would be confirmed by the actual task-order value and flight cadence versus existing Dragon/Starship manifests. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXd4ZGZoR3I4NFlKOVdHWXJYM3loMmNiOV84bVdGbGVsQWZKS3JZX3BfMlUyVWk5aDBObGp4a0VlYVl0NmRTSnBLcFpkZnd3cFVkMVBuLWtDOGxxSXJjNmNjRWg0TE5rUTEzRHRqNHBuNjB1TTBTRUptVjgyd05ENzQzclhxb1NiN0NTeUJtNW82M3hVT1pYVHA0LU1ST2NQdzZwOVpJWmNKUTlqNFlvOGI4ODFKYnBKUEtOaVV3?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "NBIS Stock Jumps Overnight As Nvidia Reveals Over 9% Stake, Analyst Sees More Upside",
+    "section": "thematic",
+    "blurb": "NBIS jumped overnight after Nvidia revealed a stake of over 9%, with an analyst arguing for more upside. For the full NBIS holding this is a strategic-holder print, not the November Q3 test of energised MW vs contracted GW or the funding mix (customer prepay vs converts, ATM, GPU-backed debt). Implies Nvidia now has a disclosed economic interest in Nebius utilisation; would confirm if a filing dates the stake as new capital rather than a leftover prior-round position. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMGJEaW5SMTYzdjdpbkF3cm5ZcDNIUDd4M2tqXzZtQjFzN1NRSDBweG5KZ1RTaTUySHVPSUFSTHFlb3pqZWJPWFZFVjRpRGt3cGctaDJORmNTWlEyMllYQWQ2aTRTb280STNCRC0xVkN5cEdwVUdxdm9saXk5dlB1amNQWlYyUjV2em53UXZ6R0pnN0JTdVAxMkRyX21naGtHb1d3Zkkzakl0RHM5TUJLMXg2bW1ZWUdKV2hfNTJob2o3Nl9raGdldVZ2V0RJdmVpZF9SNGp5R01MQWZoa3FZ?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Nebius: October 1 Price Hikes Confirm Short-Term Pricing Power (NASDAQ:NBIS)",
+    "section": "thematic",
+    "blurb": "Seeking Alpha reports Nebius implemented price hikes effective 1 October and frames them as confirmation of short-term pricing power. For the full NBIS book that is a cash-rate datapoint ahead of the November Q3 print, relevant to contracted-GW coverage versus energised MW and to whether Rubin or Hopper re-rent rates are holding. The excerpt gives no percentage, SKU, or duration; a disclosed take-or-pay or Rubin cash rate in the print would confirm, while a subsequent cut or idle MW would refute. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHhoOWZLdWRYaGRMcHpEdVBrWnNvaTk5Wk5XTmQtOTVhdnFzcE1uc1hrQTdwaTNMNlFiMDdaMGkwbGhQNllKRjNJa1NBZnRNQW5pUndOZHZTbkZGeGlmaTlhY2hfdmhGUUpZTUlsM2JjWVhKYUxmTHYyZk1sMVFqS0Z6ZmZRb1hEQi1feVhCQl96cjN2RmpieGdiWVhqS0J2XzJYTQ?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Nscale IPO filing reveals $1.02bn loss, 1,252% revenue surge - financial-news.co.uk",
+    "section": "thematic",
+    "blurb": "Nscale’s IPO filing shows a $1.02bn loss against a 1,252% revenue surge. That is a neocloud-peers growth-versus-burn print (Nscale vs CoreWeave/IREN/Lambda) with no GW, offtake, Rubin mix, or pricing in the snippet; compare burn and contract coverage to NBIS funding mix and CRWV Microsoft/renewal watches if the S-1 tables disclose them. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUtFanBqU1AzcEJuSXNsRmh5Nm5PSVl2UzlkRWhDWm5MUHBXYmo3NG5aREFWdlJrMkVVTDFFQ2pkMS1aaEREcTBpTldhekpNUGk0NnhlZzd3Q21tS3JNU2NOb2wtaGJVMm95Q1lQd2ZtdWVjZXAyWGQxdm5rWExIS1V5Q3VOVXltZnR4Y2dEdWNBbHBt?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Nscale, Rival Of CoreWeave And Nebius, Files For IPO",
+    "section": "ticker",
+    "blurb": "IBD says Nscale (CRWV/NBIS rival) filed Friday for a NYSE IPO aiming to raise up to $3bn at ~$30bn valuation — a neocloud in the same GPU/power/customer scramble. That $30bn / $3bn target is not in the TFN S-1 recap (item 1), which left terms undisclosed and anchored on the Mar-2026 $14.6bn Series C; treat the $30bn as unverified press until the filing range. Same transmission as item 1 for neocloud-peers and NBIS comps: a second public neocloud will mark contracted backlog vs current revenue and the equity/debt mix just as CoreWeave is issuing converts. Confirm on S-1 cover pricing; a large primary at a steep step-up from $14.6bn would re-rate NBIS/CRWV GW multiples, while a delayed/downsized deal or Anthropic/Microsoft offtake caveats would tighten the funding-gap read.",
+    "urls": [
+      "https://www.investors.com/news/technology/nscale-rival-of-coreweave-nebius-files-for-ipo/"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Nvidia-backed British AI unicorn Nscale files for Wall Street IPO after $14.6B valuation — TFN",
+    "section": "Neoclouds & AI infrastructure",
+    "blurb": "Nscale filed an S-1 (NYSE: NSCL; GS/JPM/MS) after a Mar-2026 $2bn Series C at $14.6bn. H1’26 revenue was $140.6m vs $10.4m a year earlier (+>1,250%) against a $1.02bn net loss (vs $368.9m); FY25 revenue was only $33m, and more than half of H1 revenue came from one unnamed customer. Contracted deals are $103.4bn (vs $38bn YE25), including a reported $45bn six-year Anthropic deal, versus just 25k active GPUs and 461k active-or-under-contract. For neocloud-peers (CRWV, NBIS, Lambda) this is an inflection-point filing: backlog-to-run-rate is extreme (~$100m+ quarterly revenue vs $103bn contracts), so the IPO will price contracted GW vs billable MW the same way NBIS’s energised-MW vs contracted-GW and funding mix will be judged in November. Confirm if the Anthropic $45bn is take-or-pay with nam",
+    "urls": [
+      "https://techfundingnews.com/nvidia-backed-british-ai-unicorn-nscale-files-for-wall-street-ipo-after-14-6b-valuation/"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "SK Hynix explores Japan JV for AI memory expansion",
+    "section": "thematic",
+    "blurb": "SK Hynix is exploring a Japan JV aimed at AI memory expansion; no partner, capex, HBM vs DRAM mix, or timeline is in the text. For 000660 this would be incremental HBM/packaging capacity outside Korea, relevant to HBM4 supply, CoWoS-adjacent assembly, and the SK Hynix moat versus Samsung/Micron. A named JV with packaging or substrate content (or Japan subsidy) would confirm; a non-binding MOU would not. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk8xRm9kRmlfUlBxMkwwYTVHN1pkSjRyLWszXzNvNTZKRkEtTkJIWTlyQUdxaGQ3anFYLVUyVE9nU2ZUczVtYTROaDlPTHFtQUV5NHRJdHdqVmlUTDJVMnBJM01Hay11YmhBQ09zUExNNHNwM0QzZ3JPS0p5VHV0T2JPSmVqaFVmOFktckdkY1lWY2wtbWY1V3FnaTdQS1VPWWRSekM3Qlc?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "SK Hynix: \"We Won't Use HBM Hybrid Bonding Unless It Achieves 90% Yield and 3-Year Lifespan\"",
+    "section": "thematic",
+    "blurb": "SK Hynix stated it will not adopt HBM hybrid bonding unless the process hits 90% yield and a 3-year lifespan. That keeps MR-MUF (versus TC-NCF or hybrid bonding) as the near-term path for shipping HBM4 cubes and is directly on the 000660 / hbm-process / hybrid-bonding questions. Meeting those two bars would be the falsifier; until then the Namics/MR-MUF moat read is unchanged. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qZHpJb0RqWXVmNnUyd3pad0F3VUFDUXNuVUZrWk9hX0dBVDZrTEFROE9iUzdVeDFYTmpva2QwRGx1MEdrTkZFVEJ1eUdWOVgzYnBsRHFUdi1YMUtFaGFmcTFPN21aTlBUbXI1MGdVRDBuWXAxNXc?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "SpaceX Nasdaq-100 Weight Jumps To 2.82%: ETFs Set For Billions In Buying - Invesco QQQ Trust, Series 1 (N",
+    "section": "thematic",
+    "blurb": "SpaceX’s Nasdaq-100 weight has jumped to 2.82 percent, with the headline stating ETFs are set for billions in buying. No prior weight, inclusion date or float/lock-up figures are given. For SPCX this is a passive-flow catalyst that could tighten or exacerbate lock-up supply depending on the free-float definition; confirmation would be actual QQQ/equivalent rebalance volumes versus any disclosed secondary or unlock calendar. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVZGNEZnlWaXFMM2E3eUNaWjAtYWM4dG9mN2VuNHpDaURmRElIMDNYMjIwT2VOZlRldUpjd0NaNGFuQk9VSTNsX3ZrcnVHN1Q2VktkYWVudmpraXFtbVpwTQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlBvQmg1WXU1OFhTYzhyd2RtV3NMMEQ5QTZpeWdHaWVab1VydDdGWFdGVUtlTThzVHhNeGRzT3RZa3ZKNGN0Ulh4M2QwZ2FwQlVQQldGeWxJSHY5R09NTUFramo3UG9LUzRXUjdYZXZQSTJoUkFxVXQyVU1nNmRpejlWeUNMcjZiRFRpSV8td1R2clBuN202Yk9INHNpeTlHWTB5WUwwcENna3lDdTlHSmxQMDFrR1g3?oc=5",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSTAxRXZOYVJCVDZWN2p4M1E0M3k5TkRISXRJVkRxVHVUM004cnlEYkNTZ21LZnMwN2pfZ1FHWkxvNlJfZERGUXdGdDVQSldxZXZLY3pWODdWeG1rUmRocEhuTERQeDhSbW1JR2xlT2RRMjZ5aDhwejZZRmZ2UGRqNzV5MXJqMVhTakdLRUhRWFRxVUQxZlA0Y0JJVzNtNnlSakFLdQ?oc=5",
+      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGphd2FnTmJWTUVRSGcwaEU5MEJSdEVvTnlkSGV1YmFsRlcwQkdhMVdCWHhoTmFIV3FvNWIxUDhwNm1KZlE0VndkaVQyQk1HalNkMktIRFVEdFAxMWpLa29jcGtfNVlMMlRmMWpuV2ltaEdpUXFLZDd3QzhNWXdEbDBsYVd0d3Z0bElyUnI4amppNEsweHFvVGFkUGVKaEV2dTFZTC04RXJ4aHBBMDZDSXM5STNSQnZ3N3JHaTd0aS1kRnEtUHpuclF0UFBWWE14Y1ZkcGtyQkpwbzhiZzFwUGZR?oc=5",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZzN6SHotRXNzcnZPaExvYjkwT095M0dSai1sSEtpSjFtX21uallzMWo1SmN1UV9Nd3EzU2RpWVE5R2xzbTFIb2VtbjN4TUw0WXVYR0FIWjZibHdOdnV2Y3hrN2FBUk1lTWVsNmY5MVdUUXhRTjc3VmhVME55MzhiUWRSbWE5eHpLV09QN0dabEtpTUNTNjdz?oc=5",
+      "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsZU40VE84TkhNc3NlcGlDcjZRTjJiNkJwcURhX3FIS1RUWVNBNVFueHlhcjJZUFZmbFZyZkprQ3loc2JPZEZ5VkJ0MHVDYzQ2bDZiQTRhWm9NSDdRUXgxVV9Xa9IBY0FVX3lxTFBsZU40VE84TkhNc3NlcGlDcjZRTjJiNkJwcURhX3FIS1RUWVNBNVFueHlhcjJZUFZmbFZyZkprQ3loc2JPZEZ5VkJ0MHVDYzQ2bDZiQTRhWm9NSDdRUXgxVV9Xaw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "SpaceX Sidesteps Data Center Moratorium In Texas - Amazon.com (NASDAQ:AMZN), Caterpillar (NYSE:CAT)",
+    "section": "thematic",
+    "blurb": "SpaceX is reported to have sidestepped a Texas data-center moratorium, with the same story tagging Amazon and Caterpillar. That maps to the SPCX nameplate watch (GW, turbines, Texas sites) only if the workaround keeps Colossus/xAI buildout inside the YE26 1.4 GW definition. The excerpt gives no MW, interconnect, or turbine figures; confirmation would be a permitted hookup that still counts toward nameplate, refutation a delay that slips the 1.4 GW clock. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGhiTS1WUnlmaEc4LW1GMW9WNDlRdnZ0TW5rRWozMmNHU2VyNmlLdzNKaGNvb3NQeVk1ODF2NERYdDVZMjRtT0hUY2dteExYNll3bEF6TjE0bHZ3a3FVYUZmaWUtaFU3aFRIOVBrdVRHRjFZb1ZLZTA5LTh1ZE9tcENTT1NjMUF1cXhldTVaRVpzWThaMUNlVzl4TlVzV1JKcks2Mw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Tempus and Recursion Extend Existing Data License Agreement and Enter New License Agreement for Recursion’s RNA Foundation Model",
+    "section": "thematic",
+    "blurb": "Tempus and Recursion extended their existing data license and added a new license for Recursion’s RNA foundation model. Read against the adjacent recut ($84 million potential over two years to $42 million committed over three), the structure looks like lower committed dollars stretched over a longer term, not an upsized TEM data-monetisation print. TEM is covered but not a book priority; confirmation is Tempus disclosing the RNA license as incremental ACV rather than a replacement of the old fee schedule. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaGhjWG8tRTFsenlDLVJjcTFrMGVtZnpXV21BandMdUFxSjJNc1pEYWJWNEc2QlF0NGhJVm44b09sLTlTc0RHNW5TSVVTSUJhRUNXTUNsRjJ2Tlh5MlhBVWtJMDhZZDhYNFp5Z1VoQ2otemVVVjhtbFRQNTkyWkMycmRDMEg4Vk9VQkdZTWJSNkVZSmt0SEdsdTlNUVlPT0xiVk1GaFl4eHdsV0xyNWFTT25SRnF1eWJ3RF85d2U4Y3lscXM1TXlCOUxIS1lXOGpPbkNQY1JIcHowUTlvZVlKRmdBSW1tZTg1ckxRdWxHYS1NcHNkWE1NZUhINEpsMUdULUhDV2NoVmg2RV9Bc2Y3ZXFB?oc=5",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHp2UXUtb0pVZ3dfUVlKT094YnRDNGd0M1g4Sm54Y2Z1UU02T1I4MjB3THdHU3JKaDhHTUNMQklhQW43d09yUG5nY1VjbS1kYnp6dXJPQ0ltU1dmMG9fWVh1Q0FtaE9waG05RlZsRnFOT2pXOURpQjR6WkVmSmsxNllwcGVEbV94V2Vwa2hFTFhCLVU?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Teradyne Introduces Iris 100: Production-Proven Test System for MicroLED Devices",
+    "section": "thematic",
+    "blurb": "Teradyne introduced Iris 100, a production-proven test system for MicroLED devices. That is a TER SKU add and does not address HBM4 test time per stack, the live Advantest/Teradyne signal. Incremental, not an HBM or AI-packaging inflection. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3NrZ2dsbVJlbE85ZGtQd1VuQ2JwSlBYTDhTSXJhOURxMEVlem5CTVI2OE91OWhvVmdncWpaSlljSVBzV09CWFo0MkY5MXp4STlOWGtKREFaY25QQU81aFg3enhTZXhyNERxX2tWN3V4cHBCTGVoanJTWC1FVmNZX09kTENRNndyaXF4RG0xOTc4dw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "The OCC Just Approved Three Digital-Asset Bank Charters in One Day. That’s the Real Story.",
+    "section": "thematic",
+    "blurb": "The OCC approved three digital-asset bank charters in a single day, per CryptoRank. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0pVanRhWUJfcnhzZW1jTzFlczU5OXpvNDZ6MGlRUEpMX1BUWG9HdENpR1I4ZUJldlR0c0FSaHpQQllRcGpkb1BDMG9sRk5QT3hvTnFaaS0tYWRJTnJMdmxiRG5fLUJDT3YwTnJManRlc1h1NEFUTXBpUnowVFhIemRSN1BIRXlvbGVUM1NMRENPaVJnOTdEQTh4TjBBbHNrbzN3djFQNEtFU1RDcTJwWkxUaGdjWlhMNXpyV29wdHZyNGM?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "VMware axes distributed firewalls for smartNICs citing low demand: report",
+    "section": "thematic",
+    "blurb": "VMware (Broadcom) is axing distributed firewalls for smartNICs, citing low demand, according to the report. No revenue impact, customer names or alternative product is supplied. This is a negative datapoint on the avgo-bear VMware watch (price increases, CISPE/antitrust, attach rates) and implies weaker-than-hoped networking attach after the acquisition; confirmation would be quantified NSX/smartNIC revenue decline in the next Broadcom print. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUUw4VjA4MUU3Zmd1NVpkRVphdURiYTU1anp3dlBNd0VGdko5czUxSkx1d0dScWh6UWtpWHQ3NG1EbFFxckRoeVpyckRIQXV6UFQ1ZWIyTzU4WDZ4aFVsejNGWWozOXZFQjh5MkNOeDJUWkFqWmlyS3c3ZGJjcWhnUWt4aVJJUm1saHJzY0FaOVgzbDMybU1WaFpMUERYQkpVV1dFRXJLSHY?oc=5",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdVFHbFpZUks3MjVKS2E3MWNRY3VTZExjUEx1dkhqMU1Ebm9TNEViUDh4N0F3OVBhMFJ6cEg5dFdRdTg5emZHalpoQVRlbjYwNlBvbU5TQVNXY3ViUU1HbE1CZG1jNUFtbTFMZWF3SkFTRHFEZXZLdVhqYm5WZU56enJwNG1RU2dwZi1OZVJMZzdpcG5zdEFDVGVGd2hNVDFrdFNNdlpvOFNTbFpoZXNGUkh4QjdFRl93eEM3SEU1bHNuQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU19obkxzNW1jeXhIU0hEWkg0ZDMyQWFZaFdRWW5veVI4OEN1eHZkcGwweWkyblNFZWo5aXc4YVBPaWNZZkFDSTZ0Snhod3lZaVBMbjZPVXdkZWwzSERGQnRXaHNaZTd4ZEU3V1JycDVxMm5KUWtuLTVwdENNbHpqSTJPYWZuMmdIZW9WU2xVS2dhY1BvTTc4Y3dpWS1PU0E?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "Watch Out SKHY, MU, SNDK: Japan’s Kioxia Reportedly Eyes $10B US Listing To Ride AI Memory Boom",
+    "section": "thematic",
+    "blurb": "Kioxia is reportedly targeting a roughly $10B US listing to ride the AI memory boom, with the Stocktwits framing aimed at SK Hynix, Micron and SanDisk. This is the kioxia-flow US-listing catalyst; an S-1, size, or SK Hynix stake/TOPIX detail would confirm. It does not itself move SanDisk’s $93.9B NBM LTA floor. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcFJ5NkpRcmlITGhNVHdmc1lYcDBXMWNMakp3MnNGYVo1cEdVTEE4d2lWYUFiSFpFNnpMY3VDN3pQTmE0ejBfR2dDSnRWeVJtTjZJdW44eVRERHYyakdka0dBVks4UHhpek13UHpURExlNTdtanpkVzE1OHB0UWNBSFBaVzV1dWMyb2stUVNRSUoxUmJ3R2I4SWZ6ci05aGZPeWVoZWxTNkFmZUw5OUFaYTRTelV1MDREZURyOXNtUXZfaEEwQ2ZxLVVpS2lOWS11TzZtNHhjdy1NSF9yblgxMHJBMDdsYzVONnM0aQ?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "[SMM Analysis] H200 Spot \"Cleared by the Hour\": Structural Tightness with a 7% Rise in Two Weeks and No Spot Orders Available",
+    "section": "thematic",
+    "blurb": "SMM reports H200 spot is “cleared by the hour,” prices up 7% in two weeks, with no spot orders available — structural tightness, not a one-day spike. That is a gpu-rerent/spot-price datapoint against a Hopper glut: rising H200 spot supports NVDA pricing power and neocloud (NBIS, CRWV) utilization rather than second-hand oversupply. Confirm if $/GPU-hr and H200 lead times stay elevated into the November prints; refute if the 7% move reverses on a reseller dump or idle hyperscaler/CoreWeave capacity. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSFVLQ2FVcVNOek1GcDZUUDdlNmRUSWo5ZFQzcGp2RFNaRlJWMkZ0a0M2UmYwQ2NmSmM2NFRaRGxlNTBzeDFqNEJFNGpUOXE4cHBVZElkaE1YRTFBRnpqMENEdHNKUFJzOElUXzN6TVE2RGtnNXQzX1hyd2JQNXJveDNNX3lmblE0MF9zNzVpclFyeFR5V01ibjMzZWRPb0RLcVo3cXE4ZEppMnhRNm9MYjd4NUpVZ0VvdWEtSHlncFMxZkt0M09kdERsYzl3TXlxNTQ5MGJEbGo4dXUySHpoYktqd1dtOHdFalZjdVZOMVFsaTJtNHU4NWZmdw?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "[SMM Computing Power Daily] H100 long-term contract at 87,000, 910C first quoted at 66,000 - Shanghai Metals Market (SMM)",
+    "section": "Neoclouds & AI infrastructure",
+    "blurb": "SMM (21 Sep): east-China H100 annual leases quoted at ¥87k/unit/month, first print above the ¥75–85k mainstream band and above the early-Sep ¥85k clear; a ¥100k three-month bid found no metal (first failed high-budget inquiry this cycle) while a ¥90k/3-month bid accepted 10× H200 substitutes (+26.8% vs 20 Jul). ~100 H100 servers cleared a HK bonded warehouse on inspect-and-pay-in-full terms; Huawei 910C first quoted at ¥66k (158-unit cluster), near H800’s ¥69k annual (still 9% below the Aug central-China long-term of ¥76k). Touches gpu-rerent (H100/H200 tightness is availability, not price) and huawei-ascend (910C already overlapping mid-tier imported H800). Implies China Hopper spot is not yet in a re-rent dump; a sustained H100 print back inside ¥75–85k or completed 910C volume at a wide",
+    "urls": [
+      "https://news.metal.com/newscontent/104126871-smm-computing-power-daily-h100-long-term-contract-at-87000-910c-first-quoted-at-66000"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "[SMM Computing Power Midday Review] H100 in the Yangtze River Delta breaks 87,000, short-term rental budget falls through - Shanghai Metals Market (SMM)",
+    "section": "Neoclouds & AI infrastructure",
+    "blurb": "SMM midday: only the H100 Yangtze-Delta index moved — high ¥87k (+2.35%), average ¥82.5k (+1.23%), high per-card-hour ¥15.1 — relaying the ¥87k long-term quote for four servers releasing on the 27th (nine more unconfirmed). Same demand split as the daily: ¥90k/3-month with H200 substitution vs a ¥100k miss on inventory; relocatable 910B4/B3 both ¥20k (33% over online, no term discount), 910B1 online ¥16k with zero spread vs B2/B3, 910C cluster ¥66k vs H800 ¥69k. Decision use is identical to item 2: gpu-rerent still an availability squeeze in CN H100, not a Western-style Hopper re-rent; domestic high-end is overlapping imported mid-end. Next date is the 27 Sep four-unit release; a clear below ¥85k or a filled ¥100k short-term would change the constraint from metal to price.",
+    "urls": [
+      "https://news.metal.com/newscontent/104126250-smm-computing-power-midday-review-h100-in-the-yangtze-river-delta-breaks-87000-short-term-rental-budget-falls-through"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 CXMT's fifth-gen DRAM platform enters mass production with 24Gb LPDDR5X",
+    "section": "China / Asia",
+    "blurb": "CXMT says its G5 DRAM platform is in mass production at 11.95 nm half-pitch via SAQP, delivering ≥50% more dies per wafer, with 24Gb LPDDR5X already shipping. That is a China density step on mobile/LPDDR, not an HBM4 claim. It touches wfe-china (CXMT expansion/tooling) and the memory cycle versus Samsung/Micron consumer mix; it does not, on this text, move 000660’s Rubin HBM4 share or NVHBM. Confirm if CXMT qualifies server DDR5 or HBM; refute if G5 stays confined to LPDDR5X shipments. *(headline only)*",
+    "urls": [
+      "https://pandaily.com/cxmt-g5-dram-platform-mass-production-24gb-lpddr5x",
+      "https://technode.com/2026/09/21/cxmt-announces-mass-production-of-fifth-generation-dram-platform/"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 Core Scientific signs AMD deal to supply 530 MW across five sites, option to 2.5 GW, over $14B revenue",
+    "section": "Custom silicon & compute",
+    "blurb": "Core Scientific signed AMD to supply 530 MW across five sites, with an option to 2.5 GW and more than $14B of contracted base revenue over 15 years; Wells Fargo initiated Overweight with a $28 PT on converting those MWs to operating capacity and near-term lease-up. That is an amd-commit / amd-parity GW offtake with take-or-pay-like duration, and a neo-cloud power add that competes for megawatts with NBIS/CRWV/IREN (neocloud-peers). Implies AMD is locking hosted MW, not only selling cards. Confirm which GPU (MI455X/Helios) and cash vs power-only terms; refute if the 2.5 GW option is not exercised or the 530 MW is not energized.",
+    "urls": [
+      "https://es.tradingview.com/news/tradingview:72f4fd1f5e20c:0"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 Huawei Ascend 960DT: DeepSeek orders 160K chips; launch moved to Q1 2027",
+    "section": "Custom silicon & compute",
+    "blurb": "At Huawei Connect on 17 Sep 2026 the Ascend 960DT launch was pulled to Q1 2027 from the prior Q3 2027 window; days earlier Moneycontrol reported DeepSeek planning at least 160,000 Huawei accelerators at an Inner Mongolia campus. The same roadmap update said Ascend 960PR FP4 throughput is now expected to double prior projections; Huawei has not published independently verified comparisons to Nvidia. This is the live huawei-ascend datapoint: China labs are pre-committing cluster scale that soaks Huawei supply and substitutes for export-restricted Nvidia SKUs, consistent with a domestic-first allocation. It does not by itself change the ex-China Rubin ramp (NVDA); confirmation is a firm 160k PO and 960DT vs Rubin/MI455X InferenceX numbers, refutation is a slip of the Q1’27 date or a paper clu",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nMF8zVzNPczRVTHZ1c2NySV9kSGJJSkpkS2w3RVpyLWJoUFVsTEc5Q2VZM3NTUV9RUlYxcEFPSk10SE95UC1wWmRKSEI4QkszVHpSRGpXYnVRZ3NDQ2pXRFFEZngzVWJMTkcwRG1yc2hWaklzeHJkWDln?oc=5",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZX1laVFBoc1A4VWMyWHFYcWxxdE1NN1cydlgyNGdRbmVVSW1vNWxxZEhXd3VsZHFweHU2am81X2NkMEJRVDNHREhLbmxjV1JTemRUenNQUUtybXRyTHJreG5yXzN2T0h5Nm9FWXZrbzAyZTcyQjZPaQ?oc=5",
+      "https://tech-insider.org/huawei-ascend-960dt-deepseek-160k-chips-2026",
+      "https://cxotoday.com/hardware/huawei-set-to-launch-its-premium-chip-in-q1-of-2027",
+      "https://transmedia.cl/blog/2026/09/20/nuevos-chips-ascend-960-ia-de-huawei-llegan-antes-de-lo-previsto-para-poder-competir-contra-nvidia"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 Intel (INTC) Q1 2026 Earnings Call Transcript",
+    "section": "thematic",
+    "blurb": "Fortune posted Q1 2026 earnings-call transcript pages for Intel and Meta with no figures in the provided text. Hyperscaler-guides and intel-18a still wait on the actual capex, 18A/foundry and Meta Compute comments. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yUDZ1UVdPM3d1SGlxcHl2MWUzU2pDc0hyRHdmeFpTOEF3SkZsaUpteEszQkxjUlQ2QnFJaDJSUXBUWWZuQl9FRVNmVDZDOWJiSVhWU1EwSHBWMmdxVGRrUA?oc=5",
+      "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfdWNPWHdMQnVxRGcwLVBnNVhkU3drbi1nZE5sOFA4aU9ENFEyNVFBNGJXM2VPVFB3NVdMZVh2UDVMX01iV3YxNEdyaGgtVUNzMVk4c29NUnJZRkVsejF1MDlJYlk?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 Intel reportedly in talks with AUO on advanced packaging",
+    "section": "thematic",
+    "blurb": "Intel is reportedly in talks with AUO on advanced packaging (Digitimes). That is intel-18a packaging optionality (and a possible CoPoS/glass adjacency given AUO’s display base) but talks-only; a POR, EMIB, or capacity figure would be required to change the foundry read. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVZaS2JfckI2TWxPNmVsTUVlZ083WFpRZlFyVGUxMk92em9lVi1RZHBGUk4teVJGX3MyMjFhOEJPeTNBWVVza3JtMmNaZGNpWXNxbjFTeXljSHZjWEVMWmxEN242TmU3Q0NuREdZd3R6eEtQS2locWEtZHVvMG1UNVJpZXZDYTlheEE?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 Meta's Iris AI chip enters production, rivaling Nvidia's grip",
+    "section": "thematic",
+    "blurb": "Meta’s Iris AI chip has entered production, framed as a rival to Nvidia’s accelerator grip; the excerpt gives no volumes, process node, train vs inference mix, or ship date. That is a Meta Compute in-housing datapoint (neocloud-inhousing, META/NVDA): if Iris is a production XPU rather than a lab part, it is a share-shift risk inside Meta capex away from NVDA GPUs and from AVGO/MRVL custom seats. The next Meta capex print and any named Iris/XPU disclosure would confirm material diversion; silence or prototype language would refute it. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGVaeFdhaV9Ba2UtdHhkWjgzVVBaODB3WEp1VFhrMXlBb1NNX0QybFZGMDV2Y1ZReEh0V3pveFRuT3RGaWVRUFFRY3QwY3JqbE5xc25RZjNsY2ZfR0lrcWNtSjRzRVRSaERhSEZOcGJVSVpqdS1OV1RhOGhoSkNQbzkxU00wQWxFSTl0S1llX0o?oc=5"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 OpenAI's Jalapeño chip: 10 GW deployment plan, 1.3 GW targeted for 2027 per Broadcom roadmap",
+    "section": "Custom silicon & compute",
+    "blurb": "OpenAI’s Jalapeño inference ASIC (announced 24 Jun 2026) was physically designed by Broadcom with Tomahawk fabric, built on TSMC N3P, integrated by Celestica; concept-to-silicon <20 months, code-to-tape-out 9 months, team <100. Published specs: 13.4 PFLOPS MXFP4, 216 GiB HBM4, 15.4 TB/s, 700 W TDP / <550 W sustained; 1.5–1.9x work/W vs GB200/GB300 and 1.7–3.6x lower InferenceX latency (2.1–4.1x at interactive), while SemiAnalysis called TCO/token vs Vera Rubin “practically a tie” (Rubin used multi-token prediction, Jalapeño single-token). The headline’s 10 GW deployment plan and 1.3 GW 2027 Broadcom-roadmap target are not in the article body. Touches openai-xpu, avgo-demand (Tomahawk), InferenceX, NVDA share, HBM4 (000660) and TSM N3P; it is inference-only, so CUDA train is unclaimed. Conf",
+    "urls": [
+      "https://ecosistemastartup.com/openai-disena-el-chip-jalapeno-en-20-meses-con-su-propia-ia"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 Roughly 71% of Broadcom's scheduled XPU shipments for FY2027-28 depend on Anthropic orders",
+    "section": "Custom silicon & compute",
+    "blurb": "Broadcom’s Q3 AI semiconductor revenue was $16.7B, +221% YoY; Hock Tan projects ~$115B of AI chip revenue in FY2027 with a potential double the following year. FT/Börse Express report ~$29B of off-balance-sheet residual-value guarantees for an Anthropic-linked SPV (set up alongside Google) covering processors for 1 GW, inside a sector-wide ~$300B guarantee stack (Meta Hyperion, Nvidia similar). Industry estimates cited say ~71% of scheduled XPU shipments in FY2027–28 depend on OpenAI and Anthropic — the item headline attributes that 71% to Anthropic alone; the figures disagree. JPMorgan is cited at 80–85% AVGO share of custom AI ASICs (with MRVL). For medium-weight AVGO this is simultaneous avgo-demand / openai-xpu (Anthropic GW, Tomahawk/XPU) and customer-concentration plus off-BS financi",
+    "urls": [
+      "https://archynewsy.com/broadcom-stock-the-hidden-risks-of-ai-financing-and-anthropic-guarantees"
+    ]
+  },
+  {
+    "score": 8,
+    "title": "🌐 TSMC's CoWoS-L dominating AI chip packaging through 2028",
+    "section": "thematic",
+    "blurb": "The item title claims TSMC CoWoS-L will dominate AI chip packaging through 2028, while the excerpt is AMD joining the $1T club on AI bets; the two are not the same story and no CoWoS capacity or AMD financials are given. CoWoS-L share through 2028 would matter for cowos/AVGO-MRVL packaging scarcity; the $1T print is AMD sentiment only. *(headline only)*",
+    "urls": [
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRWUtFLTRzNThlcmxxMlNpQ1JCTlB4ZUpFZ1p0Z3YzeEdQZnFERU9aaVM1U0cwUFN5SklqbEFValNKU3diWjgzRWlDdWY4RUIxT3l6TUpvNTVIUDJPb0VSUmxuRmN1R3NTdVRPcF95OEVkUTN0VVE?oc=5"
+    ]
+  }
+]

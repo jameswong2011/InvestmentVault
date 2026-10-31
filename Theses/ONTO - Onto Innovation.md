@@ -7,7 +7,7 @@ conviction: medium
 sector: Advanced Semi Metrology
 ticker: ONTO
 source: Onto Innovation Q1 2026 results (8-K + earnings call, May 5 2026) + FY2025/FY2024 results + vault synthesis ([[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]], [[Sectors/Advanced Semi Metrology]], [[Theses/KLA - KLA Corporation]]); web research 2026-06-22
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 > [!question] 2026-06-22 → Addressed 2026-06-22
 > **Prompt:** *What is the current share of CoPoS that ONTO has. Is its equipment uniquely qualified to do panel level process steps. How much could this business grow.*
@@ -109,15 +109,15 @@ Even the bull case (~3x today) is ~30-40% of current revenue: differentiated, no
 
 | Metric | Value | Notes |
 |:---|:---|:---|
-| Market Cap | ~$12.8B | ~$336/share (Jun 18 2026); +174% over 12 months |
+| Market Cap | ~$10.7B | ~$336/share (Jun 18 2026); +174% over 12 months |
 | Enterprise Value | ~$15.75B | Net cash ~$850M, $0 long-term debt |
-| EV/Revenue | ~12.9x | On >$1.3B 2026E / $1.005B FY2025 |
-| Forward P/E | ~32x | On ~$7.22 2026E non-GAAP EPS |
-| Trailing P/E | ~96x | P/E ~326% above 5-yr median; +174% 1-yr move |
+| EV/Revenue | ~13.5x | On >$1.3B 2026E / $1.005B FY2025 |
+| Forward P/E | ~27.0x | On ~$7.22 2026E non-GAAP EPS |
+| Trailing P/E | ~112.1x | P/E ~326% above 5-yr median; +174% 1-yr move |
 | Revenue Growth | +1.8% | $987M (FY24) → $1.005B (FY25, digestion) → >$1.3B (FY26E) |
 | Gross Margin | ~50.4% | Guided 56-56.5% Q2; GAAP down from 53.7% YoY |
 | Operating Margin | 12.5% | +50bp/qtr trajectory |
-| FCF Yield | ~2.0% | FY24 FCF $214M; rising with 2026 growth; low yield = premium multiple |
+| FCF Yield | ~2.4% | FY24 FCF $214M; rising with 2026 growth; low yield = premium multiple |
 | AP segment growth | >50% (2026E) | Dragonfly G5, Iris, 3Di, $240M+ HBM VPA through 2027 |
 | Panel-level franchise | ~$200M (JetStep + Firefly) | Qualified at 2 AI-packaging suppliers; 2027 ramp; CoPoS upside |
 | Process-control share | ~6-8% | vs KLA 56-63%; AP-inspection ~65% combined with Camtek |
@@ -225,9 +225,33 @@ The world where ONTO loses money: you buy the vault's "uncovered panel-litho gap
 - [[Theses/NVDA - Nvidia]]: downstream demand anchor; Rubin/Feynman CoPoS pull drives ONTO's AP/panel TAM
 - [[Theses/000660 - SK Hynix]]: HBM customer (~13%); the >$240M HBM VPA counterparty class; HBM-stack intensity multiplier
 - [[Mental Models/Industry - Semiconductors]]: #2 (qualification-gate monopolies: ONTO is partial, not full), #8 (architecture transitions remap bottlenecks: CoPoS panel litho), #13/#14 (classify before valuing: ONTO = semi-cyclical specialist with transition optionality, not compounder)
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: "growing need and opportunity for new metrology equipment" for internal 3D DRAM layers; vendor fit unproven [VB read]
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~27.7x→~27.0x (Δ-2.7). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$12.4B→~$11.0B (Δ-10.9). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$15.1B→~$12.4B (Δ-18.0). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~37.0x→~37.4x (Δ1.1). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Trailing P/E ~93.2x→~112.1x (Δ20.3). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$12.4B→~$14.1B (+13.4%). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~12.9x→~11.3x. Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 8 metrics updated, 3 material. Largest Δ: Trailing P/E ~65x→~96x. Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20260902-221621)]]
 ### 2026-06-22
@@ -243,3 +267,10 @@ The world where ONTO loses money: you buy the vault's "uncovered panel-litho gap
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 2 fails (CoPoS optionality already in the 46x / Strong-Buy narrative). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: draft — internal 3D-layer metrology is an open category (TEM-bound today); Onto fit unproven [VB read, est.] — conviction unchanged (medium).
+
+### 2026-10-29
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: Cross-thesis signal via [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: KLA says AP process-control systems (~$1.1B CY26, +>70%) grew ~2x the AP market — a management share claim against Onto's AP inspection/metrology share; unmeasured. Review §Risks — conviction unchanged.
+

@@ -94,11 +94,56 @@ def norm(s):
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s%$.]", " ", s.lower())).strip()
 
 
+def _paragraphs_to_content(data):
+    """Flatten Quartr paragraph arrays into FMP-like speaker-labelled text.
+
+    Accepts several payload shapes the MCP has returned: top-level `paragraphs`,
+    nested `transcript.paragraphs`, or `items`. Speaker may be a dict
+    `{name, role}` or a string. Empty → "".
+    """
+    paras = data.get("paragraphs")
+    if paras is None:
+        nested = data.get("transcript")
+        if isinstance(nested, dict):
+            paras = nested.get("paragraphs") or nested.get("items")
+        elif isinstance(nested, list):
+            paras = nested
+    if paras is None:
+        paras = data.get("items")
+    if not isinstance(paras, list) or not paras:
+        return ""
+    lines = []
+    for p in paras:
+        if not isinstance(p, dict):
+            continue
+        speaker = p.get("speaker") or {}
+        if isinstance(speaker, str):
+            name, role = speaker, ""
+        else:
+            name = speaker.get("name") or ""
+            role = speaker.get("role") or ""
+        text = p.get("text") or p.get("content") or p.get("paragraph") or ""
+        if not text:
+            continue
+        if name and role:
+            lines.append(f"{name} ({role}): {text}")
+        elif name:
+            lines.append(f"{name}: {text}")
+        elif role:
+            lines.append(f"{role}: {text}")
+        else:
+            lines.append(text)
+    return "\n".join(lines).strip()
+
+
 def load_content(path):
     data = json.loads(Path(path).read_text(encoding="utf-8", errors="replace"))
     if isinstance(data, list):
         data = data[0] if data else {}
-    return (data.get("content") or "").strip(), data
+    content = (data.get("content") or "").strip()
+    if content:
+        return content, data
+    return _paragraphs_to_content(data), data
 
 
 # forward-looking preambles that precede the boilerplate "…a Q&A session" mention

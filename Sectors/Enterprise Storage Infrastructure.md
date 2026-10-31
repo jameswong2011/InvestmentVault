@@ -323,9 +323,11 @@ Huawei's 12% ESS share concentrated in China / Asia / Africa / LatAm; Madrid Con
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
-- **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+- **Models applied** (first population, 2026-10-19 /sync): [[Generalist - Overview]] · [[Industry - Semiconductors]]
+- **Triggers that fired**: hypotheses to test, not verdicts:
+  - Industry Semiconductors #13 · classification: hypothesis: Bloomberg's $100–150B Solidigm range (~5.4–8.2× annualised sales [est.]) holds only if AI eSSD is capitalised as a structural franchise rather than cyclical NAND; the 2027 listing would be the first public test of that classification ([[Research/2026-10-18 - 000660 SNDK 285A - Solidigm IPO Leads Goldman MS Lobbying Dilution Debate - news]]).
+  - Generalist [G-8]/[G-5] · capital allocation and governance: hypothesis: a fifth listed tier leaks 7–15% of eSSD profits [est.] and deepens the holding discount, so value accrues to Solidigm's capacity build, not to parent cash returns.
+- **Disconfirming check**: models agree eSSD is re-rating; hunt the bear: a delayed or discounted print, or the Goldman NAND-oversupply path re-asserting cyclical multiples on eSSD.
 
 ## Related Research
 - [[Research/2026-01-15 - PSTG]]: Comprehensive 10-section analysis: DirectFlash architecture, platform strategy, AI infrastructure, hyperscale opportunity, competitive landscape, financial analysis, ESG
@@ -337,6 +339,10 @@ Huawei's 12% ESS share concentrated in China / Asia / Africa / LatAm; Madrid Con
 - [[Research/2026-04-23 - NVDA - CUDA Moat and Omniverse Upside - deep-dive]]: Context on NVIDIA validated-design ecosystem that gates AI storage qualification
 - [[AI Bubble Risk and Semiconductor Valuations]]: AI infrastructure valuation framework; storage peer-set implications
 - [[Macro & Technology/CXL Memory Disaggregation Framework]]: Memory-tier disaggregation, including the SSD layer the storage array connects to
+- [[Research/2026-10-18 - 000660 SNDK 285A - Solidigm IPO Leads Goldman MS Lobbying Dilution Debate - news]] — Solidigm (AI eSSD) heading to a 2027 Nasdaq IPO at Bloomberg's $100–150B; Goldman/Morgan Stanley leads
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-23 - 000660 SNDK 285A DRAM - SK Hynix Halts Solidigm US IPO and Pre-IPO Round on Dual Listing Pressure - news]]: SK hynix halts Solidigm pre-IPO round and US IPO review (23 Oct) under FSS/dual-listing pressure; SKHY ADR +~4% to $136.58 vs MU/SNDK +1–2% [24/7 Wall St; Korea Times]
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -352,3 +358,15 @@ Huawei's 12% ESS share concentrated in China / Asia / Africa / LatAm; Madrid Con
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-19
+- [[Research/2026-10-18 - 000660 SNDK 285A - Solidigm IPO Leads Goldman MS Lobbying Dilution Debate - news]]: Solidigm, the largest pure-play AI eSSD franchise, heads to a 2027 Nasdaq IPO at Bloomberg's $100–150B with Goldman/Morgan Stanley as leads → first public eSSD-franchise multiple; §Mental Models first-populated (Industry #13, [G-8]/[G-5]). Sector framing unchanged.
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: HDD lead times 50W vs 16W and a 2028 shortage keep flash displacement supply-forced (PSTG MM #1 inverted confirmed).
+
+### 2026-10-24
+- [[Research/2026-10-23 - 000660 SNDK 285A DRAM - SK Hynix Halts Solidigm US IPO and Pre-IPO Round on Dual Listing Pressure - news]]: weak match — Solidigm (~30% eSSD share) US IPO halted; US NAND build funding shifts to SK hynix internal cash.
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Azure qualifies Seagate HAMR-SMR with Broadcom HBAs, removing the last major hyperscale HAMR compatibility hurdle → denser HDD terabytes at ~constant power; cross-thesis signal logged on PSTG (flash-displacement TCO assumption).

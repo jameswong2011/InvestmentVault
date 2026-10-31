@@ -7,7 +7,8 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: FORM
 source: https://www.formfactor.com
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 10704
 ---
 
 # FORM - FormFactor
@@ -105,12 +106,12 @@ The probe-card market is ~$3B globally and consolidates around three pure-play v
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$7.4B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
-| EV/Revenue | ~9.4x | Premium to historical 2-3x; reflects HBM growth premium |
-| Revenue Growth | +3% | HBM4 ramp + foundry recovery driving |
-| Gross Margin | ~46% | HBM mix + scale leverage; 200bps short of historical peak |
-| FCF Yield | ~1.8% | Light by historical standards; capex cycle elevated for HBM4 capacity |
-| Trailing P/E | ~64x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
+| Market Cap | ~$8.4B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
+| EV/Revenue | ~12.6x | Premium to historical 2-3x; reflects HBM growth premium |
+| Revenue Growth | +2.8% | HBM4 ramp + foundry recovery driving |
+| Gross Margin | ~45.6% | HBM mix + scale leverage; 200bps short of historical peak |
+| FCF Yield | ~1.6% | Light by historical standards; capex cycle elevated for HBM4 capacity |
+| Trailing P/E | ~99.0x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
 | Net Cash | ~$300M | No debt; capacity for $400-500M tuck-in M&A |
 | Top Customer Concentration | ~22.9% (Samsung) | Top 3 (SK Hynix + Samsung + Micron) >50% |
 
@@ -183,6 +184,8 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 
 ## Related Research
 
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
 - [[Sectors/Photonic Metrology]]: Direct sub-cluster MOC; FORM is one of two Photonic Test Pure-Plays alongside AEHR; CPO yield-closure chokepoint framing, FORM-Advantest HBM partnership precedent for photonic equivalent, ATE-incumbent acquisition optionality
 - [[Sectors/Semiconductor Capital Equipment]]: Parent sector positioning; satellite allocation Tier 3 (5%) photonics picks-and-shovels framing; FORM listed as one of three photonics/test names alongside AIXA and AEHR
 - [[Theses/AEHR - Aehr Test Systems]]: Sister photonic-test pure-play; complementary positioning (FORM probe / AEHR burn-in), shared exposure to ATE-incumbent take-out optionality and 6-inch InP wafer transition
@@ -200,8 +203,37 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 - [[Research/2026-07-27 - FORM Advantest CPO HVM Testing Bottleneck - deep-dive]]: CPO HVM test bottleneck map; Advantest stages
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 5 test/probe adjacency; no FormFactor print
 
-## Log
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
 
+- [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]] — Damnang WSE: PE-granularity diagnosis / repair-retest load as probe-intensity adjacency if wafer-scale becomes production bottleneck
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest V93000 + FormFactor TRITON SiPh cell in 300 mm foundry volume
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
+
+## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$8.6B→~$8.4B (Δ-1.9). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$9.8B→~$8.6B (Δ-11.9). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$11.0B→~$9.8B (Δ-11.3). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$11.4B→~$11.0B (Δ-3.7). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: EV/Revenue ~9.0x→~12.6x (Δ39.6). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$8.2B→~$10.1B (+22.9%). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: Trailing P/E ~64x→~71.1x. Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 6 metrics updated, 4 material. Largest Δ: EV/Revenue ~5.0x LTM / ~3.6x FY27E→~9.4x. Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20260902-220458)]]
 ### 2026-04-29
@@ -233,3 +265,20 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 5 test/probe (100-second CPO bottleneck); no FORM print — conviction unchanged (medium).
+
+### 2026-09-12
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: Augmented — named in PhotonCap prior SiPh wafer-test pillars with AEHR/KEYS; quantum map does not score FORM — adjacency colour only — conviction unchanged.
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap SiPh foundry — packaging/optical-probe constraint beside merchant PIC scarcity; soft probe/test adjacency — conviction unchanged (medium).
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang CPO/NPO/Always-Tested — Insight #4 optical-test consolidation / PIC wafer probe stays live path-agnostic; NPO adds socketed OE + SerDes co-val from 2027 — conviction unchanged (medium).
+
+### 2026-10-11
+- [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]]: adjacency — wafer-scale PE-granularity repair/test cost could raise probe intensity vs die-sort alone; model-only, no FORM print — conviction unchanged (medium).
+
+### 2026-10-16
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]: FormFactor's optical/fiber-alignment prober IP sits inside the Advantest TRITON SiPh production cell now in foundry volume, so FORM gains on either tester path (Advantest today, Teradyne via the 13 Oct $300M collab) — conviction unchanged (medium).
+
+### 2026-10-29
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: weak match — Teradyne record Memory test quarter (no memory $ figure) is directional support for AI memory test intensity; no trigger — conviction unchanged.
+

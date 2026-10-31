@@ -7,7 +7,7 @@ conviction: low
 sector: Optical Networking & Photonics
 ticker: AAOI
 source: Vault synthesis 2026-05-24 (Semiconductor Portfolio Rebalancing) + AAOI Q1 2026 earnings (2026-05-07) + Culper Research short thesis + sector note positioning
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # AAOI — Applied Optoelectronics
@@ -85,13 +85,13 @@ AAOI is best understood as a vertically integrated optical components and module
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$8B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
-| Stock Price | ~$103 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
-| EV/Revenue | ~5-7x FY26E | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
+| Market Cap | ~$6.6B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
+| Stock Price | $78.20 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
+| EV/Revenue | ~12.8x | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
 | Revenue Growth (CFY) | +128.3% | FY25 $455.7M → FY26E $1.1B; +128% YoY |
 | Gross Margin (Q1 2026) | 29.2% non-GAAP | Flat YoY despite 51% revenue growth; margin not scaling |
 | Q2 2026 GM Guide | 29-30% non-GAAP | Persistent flat margin signal |
-| FCF Yield | -5% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
+| FCF Yield | -6.2% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
 | ROIC NTM | -22.1% | Highly negative; among worst in vault portfolio |
 | FY26 Revenue Guide | >$1.1B | Raised from prior; assumes Microsoft + Amazon + Oracle ramping |
 | FY26 Non-GAAP OI Guide | >$140M | Implies ~12.5% blended OM; below bull case 18-22% |
@@ -224,8 +224,33 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 - [[Research/2026-08-14 - COHR LITE - Irrational Analysis Coherent Q4 FY26 - deep-dive]]: contradictory 6-inch-yield read on the same COHR print
 - [[Research/2026-08-15 - LITE AAOI NVDA - CPO Delay Rumors Crushed - news]]: CPO on-schedule calendar (scale-out 2H26 / scale-up 2H27) challenges Bull #5 (CPO slips to 2028+); pulls pluggable-disintermediation clock forward
 
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA Coherent laser roast — peripheral optics-sleeve color only (no AAOI SKU/1.6T/CPO-share print)
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $77.97→$78.20 (Δ0.3). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield -5.6%→-6.2% (Δ-0.64). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield -4.2%→-5.6% (Δ-1.39). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield -5.3%→-4.2% (Δ1.06). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Stock Price ~$104.16→$97.81 (Δ-6.1). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$99→~$104.16 (+5.2%). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: Peripheral optics color from weaker Coherent co-packaged laser seat — conviction impact: unchanged (does not fire CPO-disintermediation LOW/CLOSE)
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: EV/Revenue ~5-7x FY26E→~12.9x. Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$10B→~$8B. Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20260902-220115)]]
 ### 2026-05-24
@@ -269,3 +294,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: optionality already in the multiple after the 915% re-rate); org-read Weak if gate reopened. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-17
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Korea optics blank — China-exposed module capacity still reshapeable by unsettled FCC transceiver draft; AAOI as module-adjacent colour — conviction unchanged.

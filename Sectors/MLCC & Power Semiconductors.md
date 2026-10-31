@@ -598,9 +598,12 @@ The 800V transition is structurally bullish for SiC (ST + Infineon + Wolfspeed p
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
-- **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+- **Models applied**: [[Generalist - Overview]] · [[Industry - Semiconductors]] (#1, #2, #3). First populated 2026-10-19 by /sync (CHG-14: existing body content plus this run's SEMCO datapoint activate these models).
+- **Triggers that fired**:
+	- Industry Semiconductors #2 · qualification gate by grade: premium high-capacitance, sub-mm MLCCs for AI servers are a Murata/Samsung grade tier that low-end Chinese share does not contest; hypothesis: headline share data understates premium-tier pricing power.
+	- Industry Semiconductors #1 · emerging bottleneck: AI-server passives are tight; SEMCO's Q3 operating profit roughly doubling on AI-server MLCC demand [1×: Money Today via Semi Doped] and its run of AI-server LTAs are the live evidence. Per [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]].
+	- Industry Semiconductors #3 · inventory-as-commodity cycle: MLCCs are hoardable and historically double-ordered in shortages; LTAs suggest a shift toward contracted supply, but the cycle template still applies to the commodity tiers.
+- **Disconfirming check**: the bottleneck and qualification reads agree, so test the cycle read against them. MLCC's base rate is that tightness ends in a double-ordering bust (2018 is the reference). Falsifier: distributor lead times and OEM inventory days rising while new AI-server LTAs stop being signed.
 
 ## Related Research
 
@@ -617,6 +620,13 @@ The 800V transition is structurally bullish for SiC (ST + Infineon + Wolfspeed p
 - [[Research/2026-07-11 - Murata vs MLCC Peers - Process and Yield Moat Comparison]]: Head-to-head process/cost/yield moat: Murata vs SEMCO / TDK / Taiyo Yuden / Yageo / Chinese cohort. Edge is a gradient that inverts by tier (huge/capped-open vs China at 008004; only 5-10pp vs SEMCO; narrowest ~45/40 in AI-server MLCC); attribution to the sole 100%-in-house sub-100nm BaTiO₃ + tacit sinter chemistry monetised via the yield/DPM/AEC-Q200 stack. Feeds §Product level analysis → "Murata vs Samsung Electro-Mechanics" and §Competitive dynamics
 - [[Research/2026-08-12 - 6981 VICR - MLCC AI Demand Price Hikes Premiums - news]]
 - [[Research/2026-08-04 - MPWR Vicor MLCC Power Delivery Bottleneck - deep-dive]]
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — SEMCO AI-server MLCC LTA ~₩290B (5th YTD)
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — SEMCO Q3 operating profit roughly doubling on AI-server MLCC demand [1×: Money Today]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
@@ -653,3 +663,21 @@ The 800V transition is structurally bullish for SiC (ST + Infineon + Wolfspeed p
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-17
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: MLCC Tight; Murata cuts consumer/auto low-end while Yageo/CCTC capture shifts.
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — SEMCO KRW 290B AI-server MLCC/inductor LTA (5th YTD; cum ~₩3.6T) — AI-server passives duration colour — conviction/status unchanged on active theses.
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: SEMCO Q3 OP roughly doubling on AI-server MLCC demand (single-sourced) — AI-server passives tightness colour; Mental Models scaffold first-populated (CHG-14).
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: MLCC Tight 35W vs 12W; high-C gap widening on AI servers, low-C prices falling; PMIC lead times now cap DRAM modules.
+
+### 2026-10-26
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: Substrate lead times 48–56 wks, MLCC 35 wks; Nvidia ~₩2tn into SEMCO; MS $14.3B HP-substrate capex tally (SEMCO ~35%), capacity after 2H28 — SEMCO share row flagged as contradicted.
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Infineon €1.1B Villach: Europe's first 300mm GaN line; 900V bidirectional GaN switch pushes into SiC territory (Enphase win; series qualification pending, 650V the only part in field).

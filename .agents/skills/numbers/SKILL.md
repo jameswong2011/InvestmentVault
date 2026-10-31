@@ -1,6 +1,6 @@
 ---
 name: numbers
-description: Refresh the Key Metrics table in a thesis with current data from Financial Modeling Prep, with a scoped web-search fallback (Step 4b) when FMP has no data or resolved the wrong company. Use when user says "numbers", "refresh metrics", "update key metrics", or "refresh [TICKER]" with no other action implied. Surgical edit only — does NOT create research notes or propagate via $sync. Also flags (never auto-edits) stale price/valuation framing in the thesis Summary — see Step 10b.
+description: Refresh the Key Metrics table in a thesis with current data from Financial Modeling Prep, with a scoped web-search fallback (Step 4b) when FMP has no data or resolved the wrong company, and Quartr filing financials (Step 4c) for P&L/FCF/capex gaps. Use when user says "numbers", "refresh metrics", "update key metrics", or "refresh [TICKER]" with no other action implied. Surgical edit only — does NOT create research notes or propagate via $sync. Also flags (never auto-edits) stale price/valuation framing in the thesis Summary — see Step 10b.
 ---
 
 **Codex execution:** Read `.agents/skills/_shared/codex-compat.md` first. Treat `SKILL_ARGS` as the arguments supplied with `$numbers`, or infer them from the user's request when this skill is invoked implicitly.
@@ -216,6 +216,22 @@ wait
 **Single-ticker mode: always pause for confirmation if any row was web-filled**, regardless of whether the resulting delta clears Step 5's materiality bar — extend Step 6's confirm gate with an OR condition (material delta present) OR (any Step 4b row present). Web-sourced values carry more extraction risk than FMP's structured response and earn a first-time human glance even when the number itself looks unremarkable. Batch modes: no per-ticker prompt (same as Step 6) — web-filled rows accumulate into the Step 12 aggregate report instead.
 
 **Scope discipline**: single web-search attempt per (ticker, field) — no retry loops burning time/tokens on what is meant to be a hygiene operation. Never attempted for a ticker with no fetch_gap and no name-mismatch — most tickers hit neither trigger and this step is a no-op for them.
+
+## Step 4c: Quartr filing financials (P&L / FCF / capex gaps — 2026-09-09)
+
+Per `.agents/skills/_shared/quartr.md`. Quartr `get_financials` is filing-sourced standardized statements. It has **no market cap, no price, no forward multiple** — never use it for the Step 4b allowlist (those stay FMP/web).
+
+**Trigger**: a mapped Key Metrics row is `fetch_gap` AND its label is one of: `Revenue Growth`, `Gross Margin`, `Operating Margin`, `Net Margin`, `FCF Yield`, `FCF Margin`, `FY[YYYY] Revenue`, `Net Debt / EBITDA`. Not triggered on price/multiple gaps (Step 4b owns those).
+
+**Execution**:
+1. Resolve `quartr_id:` per the contract. Missing and unresolvable → leave `fetch_gap`.
+2. `get_financials` with `companyId`, `periodType: yearly` (or `quarterly` if the thesis Notes cell is a quarterly print), `metrics` limited to the gapped labels (`totalRevenues`, `totalRevenuesChg`, `grossProfit`, `operatingIncome`, `netIncome`, `freeCashFlow.freeCashFlow`, `investingActivities.capitalExpenditure` as needed). Do not request the full statement.
+3. Render with the same format-preservation rules as Step 3/8. Provenance: Log entry names the row as `Quartr filing` and the report URL; do **not** write the URL into the Notes cell (constraint #1).
+4. Feed through Step 5 materiality like any other source. Tag the Source column `Quartr` when the Step 6 table is shown.
+
+**Do not widen Step 4b's web-search allowlist.** Quartr is the structured replacement for filing line items, not a new scrape.
+
+If Quartr MCP is unavailable this run, skip Step 4c silently (leave `fetch_gap`); do not abort the FMP refresh.
 
 ## Step 5: Compute deltas and classify materiality
 

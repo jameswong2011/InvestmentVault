@@ -390,6 +390,9 @@ Market pricing of this as temporary shock may prove correct on 12-month horizon 
 - [[Research/2026-04-15 - RELIANCE - Comprehensive Update April 2026 - deep-dive]]: Jamnagar refinery crack-spread tailwind validation
 - [[Research/2026-05-23 - Iran-US Peace Deal Polymarket Signal Deterioration - web-clip]]: Polymarket 27¢ YES (down from 40%) market-based confirmation of Scenario A persistence; new Hormuz tolling-system third state (UAE 50/50) beyond binary open/closed framing; uranium handover redline unchanged from April 12 Islamabad collapse; Maleki preemption + Trump DC positioning sustain VIX 35/50 relevance
 
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Issue 01: Hormuz observability asymmetry (PortWatch vs Kpler/Lloyd's); cargo premium as missing-oil price; Yanbu dark→Juaymah swing; diesel duty 'shall' vs licence revealed preference
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+
 ## Log
 
 ### 2026-05-23 (/sync all)
@@ -432,3 +435,9 @@ Market pricing of this as temporary shock may prove correct on 12-month horizon 
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-13
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01: Hormuz observability asymmetry (PortWatch vs Kpler/Lloyd's); cargo premium as missing-oil price; Yanbu dark→Juaymah swing; diesel duty 'shall' vs licence revealed preference
+
+### 2026-10-24
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: 22 Oct: Middle East escalation, oil ~$112, Fed-hike pricing drove global risk-off; AI-credit names hit hardest.

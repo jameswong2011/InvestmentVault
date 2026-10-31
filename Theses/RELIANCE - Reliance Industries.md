@@ -8,7 +8,8 @@ sector: Indian Digital Conglomerates
 ticker: RELIANCE
 fmp_symbol: RELIANCE.NS
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5631
 ---
 
 # RELIANCE — Reliance Industries
@@ -174,9 +175,9 @@ The advantage is cross-subsidization and integrated capital allocation: O2C cash
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ₹1,313 | Down ~19% from 52w high ₹1,608; 52w low ₹1,156 |
-| Market Cap | ~₹17.8T | S&P credit rating: A- |
-| EV/EBITDA | ~8x | vs T-Mobile ~14x, Broadcom ~25x |
+| Stock Price | ₹1,158.00 | Down ~19% from 52w high ₹1,608; 52w low ₹1,156 |
+| Market Cap | ~₹15.67T | S&P credit rating: A- |
+| EV/EBITDA | ~6.8x | vs T-Mobile ~14x, Broadcom ~25x |
 | Revenue (FY25) | ₹9.65 lakh crore | +7.3% YoY |
 | EBITDA (FY25) | ₹1.83 lakh crore | +2.9% YoY |
 | Net Profit (FY25) | ₹80,787 crore | +2.7% YoY |
@@ -268,7 +269,29 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (Jio di
 - [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: Scenario: full ground war stresses Jio IPO window; Jamnagar crack-spread partial offset insufficient against consumer + India macro drag
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ₹1,209.00→₹1,158.00 (Δ-4.2). Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ₹1,174.60→₹1,209.00 (Δ2.9). Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ₹1,207.70→₹1,174.60 (Δ-2.7). Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~₹16.06T→~₹16.34T (Δ1.8). Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/EBITDA ~7.2x→~6.8x (Δ-5.1). Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ₹1,240→₹1,248 (+0.6%). Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/EBITDA ~8x→~7.2x. Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: EV/EBITDA ~13x→~8x. Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20260902-220851)]]
 ### 2026-04-15

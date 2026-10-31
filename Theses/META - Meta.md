@@ -7,7 +7,8 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: META
 source: Consolidated from Claude, ChatGPT, Grok, Gemini conversation exports; supplemented with April 2026 web research
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4109
 ---
 
 # META — Meta Platforms
@@ -190,16 +191,16 @@ The value chain dynamics are important: Meta owns the software/AI layer, Essilor
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$579 | Down ~26% from ATH $796 (Aug 2025); −12% since the July $669 print |
-| Market Cap | ~$1.47T | 9th most valuable company globally |
-| Forward P/E | ~18x | Cheapest Magnificent 7 name; $589.85 / FY2026E EPS $32.00 |
-| P/E (TTM) | ~21.5x | EPS (TTM) $26.91 |
+| Stock Price | $614.71 | Down ~26% from ATH $796 (Aug 2025); −12% since the July $669 print |
+| Market Cap | ~$1.57T | 9th most valuable company globally |
+| Forward P/E | ~21.0x | Cheapest Magnificent 7 name; $589.85 / FY2026E EPS $32.00 |
+| P/E (TTM) | ~27.0x | EPS (TTM) $26.91 |
 | EV/Revenue (FY2025) | ~8.0x | EV ~$1.60T on $201B FY2025; TTM 7.0x on $228B |
-| FY2025 Revenue | $201.0B | +22.2% YoY; first year above $200B |
+| FY2025 Revenue | $201B | +22.2% YoY; first year above $200B |
 | Q4 2025 Revenue | $59.9B | +24% YoY; EPS $8.88 (beat by 8.4%) |
 | Q1 2026 Guidance | $53.5-56.5B | Printed $56.31B; Q3 2026 guide now $61-64B |
-| Gross Margin | ~82% | TTM 81.8%; Q2 cost of revenue $11.3B |
-| Operating Margin | 38.1% | TTM; Q2 31% (≈37% ex $3.6B legal + severance); FY2025 41.4% |
+| Gross Margin | ~81.0% | TTM 81.8%; Q2 cost of revenue $11.3B |
+| Operating Margin | 32.9% | TTM; Q2 31% (≈37% ex $3.6B legal + severance); FY2025 41.4% |
 | FCF | $41.0B | TTM (FMP); Q2 company FCF $784M; yield ~2.7% |
 | FY2025 Capex | $72.2B | AI infrastructure |
 | FY2026 Capex Guidance | $130-145B | Narrowed from $125-145B at Q2; floor +$5B |
@@ -290,8 +291,33 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 - [[Research/2026-08-07 - GOOGL Gemini Decline GCP Financialization - deep-dive]]
 - [[Research/2026-08-13 - NBIS NVDA - Nebius Q2 5GW Power Target - news]]
 - [[Research/2026-08-13 - NVDA NBIS - CoreWeave Q2 104B Backlog - news]]
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce Radar 003 — Muse / Server CPU panel
+- [[Research/2026-09-30 - NBIS - Meta Enterprise Platform Neocloud Bet - news]]
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]] — HB Capital: Big Four 2026–28 capex ~$1.8T vs ~$1.2T internal cash; debt share of hyperscaler capex 9%→32%; the 48% liabilities-to-assets comfort metric is a Q3 2025 stock figure
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]] — Meta adopts Nvidia Spectrum-6 + Multiplane for Vera Rubin builds (N-IceCube/IcePack, FBOSS on Spectrum)
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]] — Semi Doped editorial: Meta ships Muse Wonder (top-two) and releases Muse Spark Open weights (816B MoE, runs on two Mac Studios with Apple); OpenAI defends device program, IPO pushed out of 2026 [1×: Semi Doped]
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]] — Meta Q3: revenue $64.6B (+26%), OI −37% incl $9.89B legal charge; capex range narrowed to $135–145B → implied Q4 ~$49–59B [est.] vs Q3 $34.9B; FCF −$2.1B, LTD +$22B, new non-voting Class C for fundraising [Meta IR + CNBC]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]] — 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]] — Damnang part 2: Rubin HBM4 cut (~9.4 Gbps, 19.2 TB/s) flips bandwidth lead to MI455X (+21%); Meta–AMD production training paper; HBM4 allocation becomes AMD's binding constraint
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Operating Margin 38.1%→32.9% (Δ-5.24). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $745.40→$706.14 (Δ-5.3). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~23.2x→~24.0x (Δ3.4). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $726.47→$722.80 (Δ-0.5). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261008-014025)]]
+
+
+### 2026-09-30
+- Numbers refresh: 6 metrics updated, 4 material. Largest Δ: Forward P/E ~18x→~23.3x (Δ29.4). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20260930-003640)]]
 
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~$590→~$579. Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20260902-220649)]]
@@ -371,3 +397,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); founder-control lore is consensus and ~18x is a cash-conversion discount, not a ≤0 optionality price. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce Weekly Radar 003 — Muse out-download ChatGPT colour + Charm handheld; persistent-VM agentic load frame — not ad-engine/capex-ROI print — conviction unchanged (high).
+- [[Research/2026-09-30 - NBIS - Meta Enterprise Platform Neocloud Bet - news]]: Tech-Insider — Meta Enterprise Platform (Agents/APIs) + Meta Compute resale atop $130–145B 2026 capex reframes Meta as supplier/compute competitor vs pure offtake — conviction unchanged (medium).
+
+### 2026-10-08
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]]: weak match — the 48% liabilities-to-assets comfort metric predates the 2026 debt surge and excludes leases not yet commenced (Meta ~$279B at Q2 2026 per vault), so off-balance-sheet campus funding is the part of the stack the ratio omits [VB read]; no trigger section — conviction unchanged (high).
+
+### 2026-10-14
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]]: Meta standardises Vera Rubin scale-out on Spectrum-6 + Multiplane with its own FBOSS NOS; "operational playbook" for joint cloud partners — capex mix, not an ad-revenue driver — conviction unchanged (high).
+
+### 2026-10-21
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]]: ⚠️ Contradiction: Muse Wonder (top-two frontier) + Muse Spark Open weights (816B MoE, Apple, two Mac Studios) contradict the 2026-07-10 §Key Non-consensus Insights correction that open weights are 'paused' — flag for re-write (not deletion): open weights + under-priced closed API as two tiers; single-source editorial — conviction unchanged (high).
+
+### 2026-10-22
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]]: Q3 beat on revenue (+26%) but OI −37% with $9.89B legal charge; capex $135–145B implies big Q4 step-up; FCF −$2.1B, LTD +$22B, Class C stock for capital raising — conviction unchanged.
+
+### 2026-10-24
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: weak match — source cites Meta raising equity to fund AI amid widening AI credit spreads; no new capex/ad data — conviction unchanged (high).
+
+### 2026-10-28
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]]: Class C used within a week: up to ~$97.5B equity (~6% dilution if fully used [est.]; $60B ATM unagreed) with Nvidia $3B / AMD $1B cornerstone checks; per-share economics weaken under issuance; Nvidia/AMD dual-sourcing confirmed — conviction unchanged (high).
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Nvidia–Meta $3B Muse investment deal restates the 27 Oct raise note — no new number — conviction unchanged (high).
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]]: Meta–AMD paper: hundreds of thousands of AMD GPUs, >60% of production model types AMD-compatible, rec training at parity, warrant lowers effective Helios price → new capex-efficiency / negotiating lever vs Nvidia; plateau question unchanged — conviction unchanged (high).

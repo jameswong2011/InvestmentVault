@@ -21,7 +21,7 @@ Read `[[Mental Models/Generalist - Overview]]` + matching `Industry -`/`Lens -` 
 
 ## Method  (single source of truth — the `portfolio-supply-chain` workflow reads this section)
 1. **Read the thesis** + its Industry Context / Related Research + the sector note (from `sector:`). Read `_graph.md` once for peers already in the vault.
-2. **Locate the company on its chain**, naming real entities (not roles):
+2. **Locate the company on its chain**, naming real entities (not roles). When Quartr MCP is available, `list_related_companies` is a *candidate* peer list, not a supply chain — confirm named suppliers/customers in filings via `search_documents` ("supplier", "foundry", "long-term agreement", named customer) before treating them as chain nodes.
    - **Upstream** — critical suppliers / inputs / tool or IP providers it depends on.
    - **The company's own layer** — what it makes, and whether that layer is a chokepoint (sole/near-sole supplier) or commoditized.
    - **Downstream** — direct customers and the end-demand they serve.

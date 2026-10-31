@@ -1,0 +1,88 @@
+{
+  "run_date": "2026-09-28",
+  "run_time_ict": "13:03 ICT",
+  "machine": "Alexs-iMac.local",
+  "machineId": "e53c24c3-b8aa-483f-a845-e9b678a43d79",
+  "vault": "/Users/alexcohen/InvestmentVault",
+  "sync": {
+    "manifest_id": "sync-2026-09-28-160036",
+    "mode": "default",
+    "tier": "B",
+    "source_research": [
+      "Research/2026-09-27 - NET - Cloudflare 2026 Annual Founders Letter - news.md",
+      "Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news.md"
+    ],
+    "theses_log_rr": [
+      {
+        "ticker": "NET",
+        "path": "Theses/NET - Cloudflare.md",
+        "sections": [
+          "Log",
+          "Related Research"
+        ],
+        "conviction": "medium",
+        "status": "active"
+      },
+      {
+        "ticker": "NVDA",
+        "path": "Theses/NVDA - Nvidia.md",
+        "sections": [
+          "Log",
+          "Related Research"
+        ],
+        "conviction": "high",
+        "status": "active"
+      },
+      {
+        "ticker": "TSM",
+        "path": "Theses/TSM - Taiwan Semiconductor.md",
+        "sections": [
+          "Log",
+          "Related Research"
+        ],
+        "conviction": "high",
+        "status": "active",
+        "note": "tag-augmented from Chiayi note tags"
+      }
+    ],
+    "sectors_log_rr": [
+      "Sectors/Cybersecurity.md",
+      "Sectors/Compute & AI Compute Accelerators.md",
+      "Sectors/ABF Substrates & Advanced Packaging Supply Chain.md",
+      "Sectors/Semiconductor Foundries.md"
+    ],
+    "macros": [],
+    "soft_skips": [],
+    "missing_thesis_skips": [],
+    "conviction_status_unchanged": true,
+    "tier_a_snapshots": [],
+    "watermark": "touched (.last_sync)",
+    "propagated_to": {
+      "Research/2026-09-27 - NET - Cloudflare 2026 Annual Founders Letter - news.md": [
+        "NET"
+      ],
+      "Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news.md": [
+        "NVDA",
+        "TSM"
+      ]
+    },
+    "hot_md": "Latest Sync replaced; Sync Archive prepended prior; words\u22486687 (under soft cap)"
+  },
+  "graph": {
+    "mode": "last",
+    "status": "written",
+    "reason": "body-changed",
+    "theses": 110,
+    "sectors": 53,
+    "macro": 15,
+    "research": 619,
+    "edges": 2781,
+    "orphans": 55,
+    "clusters": 12,
+    "last_graph_write": "2026-09-28T06:03:12Z",
+    "last_graph_write_ict": "13:03 ICT",
+    "validation": "5 sections; ###/status/log_tail counts equal 110",
+    "markers_cleared": "none"
+  },
+  "errors": []
+}

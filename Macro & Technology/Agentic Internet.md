@@ -371,8 +371,12 @@ Existing NET / CRCL / SHOP are 3 high-conviction expressions; adding MSFT and a 
 
 ## Related Research
 
+- [[Research/2026-09-17 - NET - Cloudflare Search vs AI Training Crawl Controls - news]]: Search vs AI-training crawl controls (Disallow AI Training / Accountable)
 - [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Cloudflare Sep 15 defaults block AI training crawlers/agents — content-control / agent-access layer
 
+- [[Research/2026-09-30 - NVDA NBIS - BEP DevDay Cheaper AI Faster Agents - deep-dive]]: BEP DevDay — Dots always-on agents / cost-per-task measurement
+- [[Research/2026-10-05 - NET - Cloudflare Web Search API Agent Pricing - news]] — Cloudflare Web Search API: search grounding as new agent-demand surface; $0.005–$0.14 per 20-search task at list
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]] — Cloudflare AI Search billing from 1 Nov; undated roadmap to index websites already on Cloudflare for agents
 ## Log
 ### 2026-08-28 (/sync NET)
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]]: two opposing facts landed together. §Why now — layer-1 threshold CROSSED (>50% of Cloudflare network traffic non-human, Q2 2026, first time, ~1yr ahead of the SXSW 2027 call); layer-5 pool SIZED and small (~160.6M x402 transactions / **~$41.2M lifetime** / 7 chains / 18 facilitators / ~26c avg [1×: Agent Economy]) — the first dollar figure for the agent-payment rail, and a hard near-term bound that also constrains [[Theses/CRCL - Circle Internet Group]]'s layer-5 case. §Hurdles #5 now carries a date (Sept 15 mixed-use crawler default) and a self-harm mechanism (publishers, not Cloudflare, pay for enforcement in lost Googlebot access; Google-Extended does not help because AI Overviews draw on the Search index). §NET layer-5 rewritten: Wallets + cloudflare.pay shipped, NET Dollar still unshipped, AWS cloned the rail free in CloudFront — the defensible claim is wallet custody + merchant-of-record on top of enforcement, not the coin. Infrastructure-ahead-of-adoption pattern holds as specified; Phase-2 revenue reads as 2027-28, not 2026. Conviction unchanged.
@@ -403,3 +407,18 @@ Existing NET / CRCL / SHOP are 3 high-conviction expressions; adding MSFT and a 
 ### 2026-09-04
 - [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: NET Sep 15 Content Independence Day — default block on AI training crawlers/agents.
 
+
+### 2026-09-17
+- [[Research/2026-09-17 - NET - Cloudflare Search vs AI Training Crawl Controls - news]]: StockTitan/Business Wire + Cloudflare blog — Disallow AI Training + Accountable mixed-use path (search without training); strengthens Insight #5; $0 crawl GMV untouched — conviction unchanged.
+
+### 2026-09-30
+- [[Research/2026-09-30 - NVDA NBIS PLTR - SEMIVISION When Machines Can Do Everything - deep-dive]]: SEMIVISION/Hassabis — decade-compressed disruption + leverage dispersion as agentic-labor substrate; authenticity as long-dated preference layer — macro demand-quality colour, not ROIC falsifier.
+
+### 2026-10-02
+- [[Research/2026-09-30 - NVDA NBIS - BEP DevDay Cheaper AI Faster Agents - deep-dive]]: BEP DevDay — Dots always-on cloud-computer agent + cost-per-correct-task frame — Tier-3-shaped product surface inside paid plans; measurement agenda not ROIC falsifier — conviction unchanged on macro frame.
+
+### 2026-10-05
+- [[Research/2026-10-05 - NET - Cloudflare Web Search API Agent Pricing - news]]: search grounding becomes a priced agent-demand surface inside AI Gateway (layer 1 interception / layer 5 payments); per-task grounding spend tiny ($0.005–$0.14 per 20 searches at list) — materiality needs agent volume orders of magnitude higher; Cloudflare's residual is control-plane (credits/logs/supplier standards), not the index.
+
+### 2026-10-06
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]]: the undated roadmap item (indexes for websites already running on Cloudflare so AI agents can "discover, explore, and consume content") is a hypothesis-grade bridge from crawl controls / Pay Per Use to a Cloudflare-hosted publisher index; if metered, the retrieval rate card ($0.75/1k semantic queries) becomes an Act IV price list — undated, unsized, watch item.

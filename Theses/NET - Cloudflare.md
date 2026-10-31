@@ -7,7 +7,8 @@ conviction: medium
 sector: Cybersecurity
 ticker: NET
 source: Multi-source synthesis (Claude, ChatGPT, Gemini Canvas, Grok, web research)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4297
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
 > **Prompt:** *What is the latest view on NET's competitive position against Netskope, PANW and ZScaler in SASE. How far behind is their DLP and CASB solution. To what extent does this prevent meaningful share gains in this area and how hard is it to catch up. What is Cloudflare's pricing discount vs. incumbents. Does being behind on product make NET a mid-market vendor targetting price sensitive customers only. If so, what is their market share trajectory cap relative to total SASE market growth, from this estimate their maximum revenue potential in SASE.*
@@ -49,6 +50,7 @@ key_metrics_last_refreshed: 2026-09-02
 - **If AI inference re-centralizes around massive GPU clusters, does Cloudflare's edge GPU investment become stranded?** The current trend favours smaller, more efficient models deployed at the edge. But if frontier models continue to require centralized GPU clusters for meaningful inference (as context windows grow and multi-modal reasoning demands increase), the edge inference thesis weakens. What percentage of inference workloads are genuinely latency-sensitive enough to benefit from sub-50ms edge deployment vs being adequately served at 200-500ms from centralized clouds? SemiAnalysis (Aug 2026) is volume-positive for any token-serving path (Fireworks >40T tokens/day; Era 3 terminal/web-search benches) and simultaneously leans *centralized* for incremental MW: $100M/MW frontier API vs sub-$30M/MW open TaaS [1×: SemiAnalysis]. That is the re-centralization side of this question, not a resolution. NET has no `## Conviction Triggers`.
 
 - **The NET Dollar stablecoin and pay-per-crawl monetization are entirely novel revenue streams with zero historical precedent: what is the realistic TAM and timeline?** Content monetization, agent payments, and AI licensing are markets that don't yet have established pricing mechanisms. Is pay-per-crawl a $100M business in 3 years or a $1B+ platform in 5? What adoption rate from Cloudflare's publisher base is required to make this material to revenue? → **Partially bounded 2026-08 (not resolved)**: the entire x402 protocol — all chains, all facilitators, all merchants, not merely Cloudflare's share — has settled ~$41.2M lifetime at ~26c per transaction [1×: Agent Economy tracker]. That is a near-term ceiling on the settlement pool and it re-frames the question from "how big is the TAM" to "what per-answer price does pay-per-use need, and how fast must agent demand compound, for a fifth of the web's coverage to clear even $100M." Measured adoption says the timeline is long: agents scaling ≤10% per business function (McKinsey), single digits across nearly all functions (Stanford HAI 2026).
+- **Is Cloudflare's discovery-signal feed neutral across AI search engines, or OpenAI-only?** (added 2026-10-16) The July–October OpenAI pilot passed network metadata (URL discovery, redirect/duplicate/nonexistent filtering, change signals, page-level harmful flags) to OpenAI's search crawler from a ~1% network cohort and added "hundreds of millions" of pages to its index — free, Search-lane, no pay-per-crawl/x402/Monetization Gateway terms, metadata not training content. It supports the enforcement residual (signal ≠ permission, with AI Crawl Control as the control point) and the case for publishers keeping Search-allowed defaults, but a privileged feed for one lab weakens the "neutral settlement layer" pitch and moves Risk #11 (Google retaliation/antitrust) up at the margin. It also hints that search-lane crawling stays free, pushing pay-per-crawl into the training/agent lanes. *Answered by*: equal-terms offers to Anthropic/Perplexity/Microsoft/Google; any price on discovery signals; 5 Nov Q3 commentary ([[Research/2026-10-16 - NET - Cloudflare OpenAI AI Discovery Pilot - news]]).
 
 ## Business Model & Product Description
 
@@ -70,7 +72,7 @@ Cloudflare One, the SASE platform combining ZTNA (Access), SWG (Gateway), CASB, 
 The growth engine and strategic future. Products include:
 - **Workers**: V8 isolate-based serverless edge compute (~0ms cold start vs Lambda 150-1000ms). Per-request billing ($0.50/million requests). First 100K requests/day free. 128MB RAM, 30s CPU time. Deployed to every PoP in seconds via Wrangler CLI
 - **R2**: S3-compatible object storage with zero egress fees ($0.015/GB-month vs S3 $0.023). SOC 2 Type II, ISO 27001, GDPR compliant with EU jurisdictional restrictions
-- **Workers AI**: Serverless GPU inference across 210+ cities. Custom Infire engine (Rust-based, 80%+ GPU utilization vs typical cloud <10%). NVIDIA Hopper GPUs. 50,000+ models via Replicate integration, including OpenAI GPT-5.4 through unified API
+- **Workers AI**: Serverless GPU inference across 210+ cities. Custom Infire engine (Rust-based, 80%+ GPU utilization vs typical cloud <10%) for at least part of the catalogue; the frontier long-context tier (GLM-5.3 / GLM-5.2, 1M-token context) runs on open-source SGLang in disaggregated prefill/decode pools joined by Mooncake RDMA, with Cloudflare contributing patches upstream ([[Research/2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news]]), so in that tier the moat is distribution and bundling, not engine IP. NVIDIA Hopper GPUs. 50,000+ models via Replicate integration, including OpenAI GPT-5.4 through unified API
 - **Agent Cloud** (April 2026): Dynamic Workers (isolate-based sandboxed execution, 100x faster than containers, millions of concurrent executions), Think (persistence framework for long-running agents), Artifacts (Git-compatible agent storage), Sandboxes (persistent isolated Linux environments)
 - **Agent payments stack** (Jul-Aug 2026): Monetization Gateway (Jul 1 — sites charge agents per request in stablecoins over x402); Cloudflare Wallets (Aug 1 — Account Wallets funded and spend-capped by a human owner, Virtual Wallets issued per agent against an API key, caps enforced at the payment layer as a prompt-injection control); cloudflare.pay handles (human-readable agent identifiers, DNS-analogous). USDC settlement across Base, Ethereum, Polygon, Optimism, Arbitrum, Avalanche, Solana, Aptos, Stellar and Sui. Handle reservations open; funding, Virtual Wallet issuance and on-ramps "in the coming months"
 - **Cloudflare OS** (open-sourced Aug 5 2026, Apache 2.0): the internal agent workspace every employee has used since May, built on Workers — agents receive scoped capability objects from a "Gatekeeper Worker" and never a raw credential, OAuth token or database password. Management reported large-enterprise and SI adoption interest on the Q2 call. Two-sided: it converts an internal productivity asset into a distribution surface, and simultaneously open-sources the mechanism behind the opex leverage the raised operating model depends on
@@ -247,8 +249,8 @@ The enforcement leg of that position gets its first dated test on **September 15
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$285 | Aug 26 2026 close $284.65 [FMP]; peaked $330.83 Aug 13; 52wk $158.83-$332.22; ~$197 at 2025 year-end |
-| Market Cap | ~$101B | Down from ~$112B at the Aug 15 refresh; -14% from the Aug 13 peak on software-complex de-rating + convert dilution read-through |
+| Stock Price | $326.33 | Aug 26 2026 close $284.65 [FMP]; peaked $330.83 Aug 13; 52wk $158.83-$332.22; ~$197 at 2025 year-end |
+| Market Cap | ~$116B | Down from ~$112B at the Aug 15 refresh; -14% from the Aug 13 peak on software-complex de-rating + convert dilution read-through |
 | EV/Revenue (Forward) | ~35x | On the raised FY2026 guide of $2.87B; EV ~$102.9B [FMP] |
 | Trailing P/S | ~40x | 40.2x TTM [FMP] |
 | FY2025 Revenue | $2.17B | +30% YoY |
@@ -257,7 +259,7 @@ The enforcement leg of that position gets its first dated test on **September 15
 | RPO | $2.732B | +38% YoY at Q2 2026; cRPO +35% and 64% of total. The +48% was the Q4 2025 print — growth is decelerating toward revenue growth |
 | GAAP Gross Margin | 71.8% | Q2 2026; non-GAAP 73.1% (+30bps q/q, -320bps YoY). Down from 77.7% at Q4 2024; mgmt floor cut to 70% |
 | Non-GAAP Operating Margin | 13.8% | Q2 2026 ($96.1M). GAAP operating loss $205.7M on $151M restructuring; FY26 guide $443-445M non-GAAP |
-| FCF Margin | ~15% (TTM) | vs Datadog 27%; LT target raised to 30-35%+ at Jun-2026 Investor Day |
+| FCF Margin | ~11.9% | vs Datadog 27%; LT target raised to 30-35%+ at Jun-2026 Investor Day |
 | Rule of 40 | ~44-49 | passing; mgmt targets "Rule of 50" by 2027-28 (Jun-2026 Investor Day) |
 | Net Retention Rate | 120% | Q2 2026: +2pts q/q, +6pts YoY (114% at Q2 2025). Reverses the 118% July trough the stress test flagged |
 | Paying Customers | 332,000 (Q4 2025) | ⚠️ stale absolute. Q2 2026 added a record 80,000+ on +74% YoY growth; Q2 total not separately disclosed. Do not cite 332,000 as current |
@@ -303,7 +305,7 @@ Q2/Q3 2026 update (dated evidence, per the § 3 hierarchy). Headcount was **4,70
 
 ## Catalysts
 
-- **Earnings cadence: both 2026 prints beat and raised**: Q1 (May 7) $639.8M +34% vs the $620-621M guide; Q2 (Aug 6) $696.1M +36%, FY2026 guide raised to $2.864-2.870B (+32%), stock +17% on the print. Next: Q3 guided $736-737M (+31%), expected early November
+- **Earnings cadence: both 2026 prints beat and raised**: Q1 (May 7) $639.8M +34% vs the $620-621M guide; Q2 (Aug 6) $696.1M +36%, FY2026 guide raised to $2.864-2.870B (+32%), stock +17% on the print. Next: Q3 guided $736-737M (+31%), reporting Thu 5 Nov 2026 after the US close (company release 13 Oct; supersedes the 29 Oct placeholder in the vault catalyst calendar) — first print to test whether AI discovery/crawl partnerships (OpenAI pilot, [[Research/2026-10-16 - NET - Cloudflare OpenAI AI Discovery Pilot - news]]) carry any number
 - **R2 compliance certifications**: FedRAMP High landed August 12, 2026 (Cloudflare for Government, plus GovRAMP Moderate and stated DoD IL4 intent): an authorization milestone, not yet a bookings print. Each remaining milestone (HIPAA at storage level, PCI-DSS Level 1, IL4/5) is a step-function TAM expansion into regulated industries. Track management commentary quarterly
 - **Gartner Magic Quadrant SASE/SSE recognition**: Movement from "Visionary" to "Leader" would unlock enterprise security-led evaluations at scale. Expected 2027-2028 based on product gap closure timeline
 - **Pay-per-crawl / Content Signals adoption metrics**: still zero revenue disclosed through the Q2 2026 print (Aug 6); call commentary stayed at product-building stage (Monetization Gateway, Wallets, cloudflare.pay). First revenue disclosure from AI content monetization will validate or invalidate the "Act 4" thesis. Look for publisher adoption rates and per-crawl pricing benchmarks
@@ -327,6 +329,7 @@ Q2/Q3 2026 update (dated evidence, per the § 3 hierarchy). Headcount was **4,70
 9. **Key person risk**: Matthew Prince's strategic vision is central to the company's transformation. The agentic internet thesis is deeply associated with his leadership
 10. **Reliability / single point of failure**: three multi-hour global outages in five months plus 13 status-page incidents in eight days in August 2026. A fifth of the web behind one control plane makes each incident systemic, and a fourth multi-hour global outage is the stress test's explicit kill trigger. Incident frequency rose after the 20% headcount cut — a correlation to monitor, not yet a demonstrated cause
 11. **Google retaliation and antitrust tail**: the September 15 mixed-use crawler default can block Googlebot on ad-supported pages while Cloudflare simultaneously lobbies UK/EU regulators against Google's search-AI bundling. The mechanism that makes scarcity enforceable is the same one that can cost Cloudflare's publisher base its search traffic, or invite Google to deprioritise Cloudflare-fronted sites. Flagged absent by the July 2026 stress test; added 2026-08-28
+12. **AI-serving tenant isolation (new, 2026-10-28)**: a GLM-5.3 KV-cache fault returned fragments of one customer's prompts and generations to another (155 responses over 13 days, all on prompts above 681,280 tokens) after a launch-day pool/context mismatch that status-code-only tests missed; the read-time integrity check had been switched off in August and checksum/canary coverage still excluded GLM-5.3. Small blast radius and a well-handled disclosure, but a confidentiality failure in a security vendor's own AI product is a different category from the availability risk in #10, and it is a second datapoint (correlation, not cause) for the post-headcount-cut process-gap question. Watch Q3 (5 Nov) commentary and any repeat ([[Research/2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news]]).
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -351,6 +354,7 @@ Q2/Q3 2026 update (dated evidence, per the § 3 hierarchy). Headcount was **4,70
 - **Disconfirming check** (evidence-updated 2026-07-10): the Act IV leg remains a narrative trade: zero disclosed pay-per-crawl/x402 revenue, two beta buy-side partners, skeptic math ($0.001-0.025/crawl on ~20% coverage) says rounding error; toll-layer theses before monetization evidence have a poor base rate. Single falsifying datapoint: a Q2/Q3 print with NGR below ~115% or Act IV revenue still undisclosed by the 2027 guide while the multiple sits >25x P/S. → **Half-tested 2026-08-06**: the NGR leg was tested and did NOT fire — Q2 printed 120% (+6pts YoY), reversing the 118% slide, so the retention half of the falsifier is retired in the thesis's favour. The Act IV-revenue-disclosure leg remains live and is the sole surviving falsifier, now with a quantified floor under it (~$41.2M of lifetime x402 settlement protocol-wide) and a dated enforcement test (Sept 15). At ~40x trailing the >25x P/S condition still holds. [G-10] base rate: few companies hold >25% CAGR at $2.8B scale for the 5-7 years the reverse-DCF at ~$275 demands. Framework gap: conviction raised to HIGH 2026-05-22 with NO Conviction Triggers section; needs NGR floor, Act IV revenue-disclosure deadline, and outage-frequency threshold formalized. Management & Culture does not lift that bar: Gate 2 is already closed at ~45x sales, and a Strong-fit org claim would still have to beat [MC-6] entropy plus [G-10] new-venture capital destruction with dated calibration evidence the May 2026 cut has not produced.
 ## Related Research
 
+- [[Research/2026-09-17 - NET - Cloudflare Search vs AI Training Crawl Controls - news]]: Search vs AI-training crawl controls (Disallow AI Training / Accountable)
 - [[Research/2026-03-31 - NET - Gemini Edge Compute Canvas]]: Comprehensive edge compute competitive analysis (V8 isolates vs containers, Hyperdrive solving data gravity, R2 zero-egress economics, AI inference at the edge, neocloud structural disadvantages)
 - [[Research/2026-03-31 - Cloudflare Path to Competing with Hyperscalers]]: Hyperscaler pathway probability assessment, SASE competitive deep dive (Zscaler, PANW, Netskope), earnings call analysis, enterprise sales motion maturity
 - [[Research/2026-04-03 - Cloudflare Role in Telecom Edge Computing]]: Telecom hyperconverged edge thesis; Cloudflare as software/security layer atop telco infrastructure; Akamai competitive threat; agentic traffic multiplication
@@ -371,11 +375,46 @@ Q2/Q3 2026 update (dated evidence, per the § 3 hierarchy). Headcount was **4,70
 - [[Research/2026-08-15 - NET - 2.5B Convertible Notes 2031 - news]]: 8-K: $2.50B 0% converts due 2031; ~$496.94 / 60% premium to $310.59; $2,462.3m net; $259.5m capped calls to $854.12; $2.0B leverage cash-cap
 - [[Research/2026-08-16 - Macro PJM - SemiAnalysis 12B Modeling Mistake - deep-dive]]: second-order: a market that over-pays existing plants and locks 11–15y contracts does not accelerate interconnection for edge/compute campuses in PJM
 - [[Research/2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive]]: 40T tokens/day + $100M/MW auction is volume-positive and re-centralization-leaning for incremental MW; OQ on edge-GPU stranding stays open
+- [[Website/2026-09-28 - Cloudflare - The Network the ISPs Help Carry]] — structural essay: four acts on the ISP peering bargain, with the telco, Starlink, follow-the-sun, hosting-share, and engineering claims pressure-tested
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]] — published essay (Website pipeline, not a Research note). Carries primary-sourced material not yet held in any Research note: Q2 2026 call detail (>50% non-human traffic, DBNR 120%, opex-line split with G&A at 11%, headcount 4,700), the Jul-Aug agent-payments ship record (Monetization Gateway, Wallets, cloudflare.pay), Cloudflare OS open-sourcing (Aug 5), the x402 lifetime settlement figure, the Aug 7-14 incident cluster, the Sept 15 mixed-use crawler mechanism, and Aug Form 4 activity. **These primary sources warrant their own Research notes via `/ingest` — this essay is the current provenance of record until they exist**
 - [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Sep 15 AI crawler defaults block training/agents — Content Independence Day; retention/control lever
+- [[Research/2026-09-26 - NET SNDK - Akamai 11p6B Anthropic Cloud Deal - news]]: Akamai $11.6B 7y Anthropic CPU-cloud (path ~$20B); peer distributed-cloud wallet colour vs Act IV crawler frame
+- [[Research/2026-09-27 - NET - Cloudflare 2026 Annual Founders Letter - news]]: Founders letter — May 2026 agent>human traffic crossover; >7M developers; Birthday Week pay-when-agents-use + crawl-efficiency (no Act IV $)
+- [[Research/2026-09-30 - NET - Akamai 116B Anthropic CPU Inference - news]]
+
+- [[Research/2026-10-01 - NET - Cloudflare Monetization Gateway Closed Beta - news]]: Monetization Gateway closed beta + 4 production sellers
+- [[Research/2026-10-05 - NET - Cloudflare Web Search API Agent Pricing - news]] — Web Search API in AI Gateway (2 Oct): Ceramic/Exa/Linkup at list $0.25–$7/1k, no markup; suppliers must meet Verified-bot rules + source links
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]] — AI Search GA 1 Oct, billing from 1 Nov: $0.75/1M ingest tokens, $2.00/GB-month, $0.75/1k semantic queries; Cloudflare's own rate card (vs Web Search API pass-through); embedding/rerank moved off the Workers AI bill
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Cloudflare Clef — open-source (Apache 2.0) decision models + RL fine-tuning layer, Jev-API compatible, hosted on Workers AI, weeks after Typesafe's Jev System One opened the category
+
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]] — BEP agentic CPU / cost-per-accepted-task — soft edge/agent-infra adjacency
+- [[Research/2026-10-16 - NET - Cloudflare OpenAI AI Discovery Pilot - news]] — Cloudflare × OpenAI discovery pilot: network metadata to OpenAI search crawler; ~1% cohort; hundreds of millions of new pages; no commercial terms
+- [[Research/2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news]] — Cloudflare GLM-5.3 (1M-token) KV-cache cross-customer exposure on open-source SGLang disaggregated prefill/decode: 155 responses over 13 days on prompts >681K tokens; launch-day pool/context mismatch, read-time integrity check off since August; remediated with coordinated disclosure
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $307.57→$326.33 (Δ6.1). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $340.72→$307.57 (Δ-9.7). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$123B→~$121B (Δ-1.7). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $349.13→$346.06 (Δ-0.9). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$127B→~$124B (Δ-2.4). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$331→~$356.73 (+7.8%). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~$101B→~$118B. Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260902-215412)]]
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20260902-214915)]]
@@ -466,3 +505,37 @@ Q2/Q3 2026 update (dated evidence, per the § 3 hierarchy). Headcount was **4,70
 ### 2026-09-04
 - [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Cloudflare Content Independence Day — Sep 15 defaults block AI training crawlers/agents unless opted in; strengthens content-control / monetisation lever beside bot fight — conviction unchanged (medium).
 
+
+### 2026-09-17
+- [[Research/2026-09-17 - NET - Cloudflare Search vs AI Training Crawl Controls - news]]: StockTitan/Business Wire + Cloudflare blog — Disallow AI Training + Accountable mixed-use path (search without training); strengthens Insight #5; $0 crawl GMV untouched — conviction unchanged.
+
+### 2026-09-26
+- [[Research/2026-09-26 - NET SNDK - Akamai 11p6B Anthropic Cloud Deal - news]]: SiliconANGLE/Akamai 8-K — $11.6B seven-year Anthropic CPU cloud commitment (path ~$20B; ≤5% warrant @ $111.33); peer distributed-cloud offtake print vs crawler/x402 Act IV frame — conviction unchanged (medium).
+
+### 2026-09-28
+- [[Website/2026-09-28 - Cloudflare - The Network the ISPs Help Carry]]: structural essay on the four acts and the ISP peering bargain. Logic check: settlement-free exchange and free rack space at hundreds of ISPs hold (Cloudflare, Sep 2024); exclusive colo, free-network, antipodal interactive serving, and majority-of-sites-hosted do not. Conviction unchanged (medium).
+- [[Research/2026-09-27 - NET - Cloudflare 2026 Annual Founders Letter - news]]: Prince/Zatlyn 2026 founders letter — automated traffic passed human in May 2026 (was H2'27); >7M developers; Birthday Week creator-comp + crawl-waste (>50% unchanged fetches); $0 Act IV GMV — conviction unchanged (medium).
+
+### 2026-09-30
+- [[Research/2026-09-30 - NET - Akamai 116B Anthropic CPU Inference - news]]: TechTimes — Akamai SEC-backed $11.6B Anthropic CPU inference expansion (from $1.8B MSA); memory-bandwidth/CPU path vs GPU-only consensus — peer distributed-cloud offtake colour for NET edge frame — conviction unchanged (medium).
+
+### 2026-10-01
+- [[Research/2026-10-01 - NET - Cloudflare Monetization Gateway Closed Beta - news]]: Cloudflare blog — Monetization Gateway closed beta + 4 production sellers (x402/HTTP 402, USDC/Base); Act IV plan→shipped colour; $0 take-rate/GMV still undisclosed — conviction unchanged (medium).
+
+### 2026-10-05
+- [[Research/2026-10-05 - NET - Cloudflare Web Search API Agent Pricing - news]]: Web Search API in AI Gateway (2 Oct) — Ceramic.ai/Exa/Linkup at provider list $0.25–$7 per 1k with no Cloudflare markup; suppliers must meet Verified-bot rules + link sources — Insight #5 enforcement residual extended to the buy side; Act IV revenue still undisclosed (falsifier untouched); no Conviction Triggers section — conviction unchanged (medium).
+
+### 2026-10-06
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]]: first first-party AI retrieval SKU on Cloudflare's own rate card — indexed storage at $2.00/GB-month ≈ 133× R2 list [est.] shows pricing power in a bundled value layer, cutting at the margin against the Insight #1/#3 "wedge" framing; Workers AI embedding/rerank absorbed in a flat $0.75/1M rate and moved off the Workers AI bill (Risk #2 GM cuts both ways; OQ #1 revenue mix murkier); the early-Nov Q3 print has zero billed AI Search, Q4 two months; Act IV falsifier untouched; no Conviction Triggers section — conviction unchanged (medium).
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: supports the developer-platform fast-follow read and pushes against the OQ "if AI inference re-centralises, does edge GPU become stranded?" — decision models are small, inline, bounded-output inference suited to Workers AI; the open part is monetisation: Apache-licensed models commoditise the category, so revenue must come from hosting/inline usage (GM OQ on GPU-intensive mix) — no trigger — conviction unchanged (medium).
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]]: BEP Vera agentic-CPU economics — soft edge/agent-infra adjacency via cost-per-accepted-task lens; no NET product delta — conviction unchanged (medium).
+
+### 2026-10-16
+- [[Research/2026-10-16 - NET - Cloudflare OpenAI AI Discovery Pilot - news]]: first co-signed OpenAI work is free Search-lane discovery (metadata feed, ~1% cohort, hundreds of millions of pages), not a crawl toll; Act IV revenue falsifier untouched ($0 disclosed); neutrality question + Risk #11 margin noted; Q3 date corrected to 5 Nov — conviction unchanged (medium).
+
+### 2026-10-28
+- [[Research/2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news]]: GLM-5.3 KV-cache cross-customer exposure (155 responses / 13 days) on open-source SGLang → new Risk #12 (AI-serving tenant isolation) added and Business Model Infire line qualified (frontier long-context tier runs on SGLang); Risk #10 kill trigger (4th multi-hour outage) not fired; no Conviction Triggers section — conviction unchanged (medium).

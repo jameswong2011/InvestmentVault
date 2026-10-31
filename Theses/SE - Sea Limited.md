@@ -7,7 +7,7 @@ conviction: medium
 sector: E-commerce Infrastructure
 ticker: SE
 source: https://www.sea.com/investor/home
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # Sea Limited (SE)
@@ -185,13 +185,13 @@ Metrics use the 10 July 2026 close and trailing results through Q1 2026. Price-b
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$67.6B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
-| EV/Revenue | ~3.0x | ~$61.1B enterprise value / $25.19B trailing revenue |
-| Revenue Growth | 36.4% YoY | Q1 2026 revenue $7.10B; FY2025 growth was 36.4% |
+| Market Cap | ~$45.4B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
+| EV/Revenue | ~2.1x | ~$61.1B enterprise value / $25.19B trailing revenue |
+| Revenue Growth | +36.4% YoY | Q1 2026 revenue $7.10B; FY2025 growth was 36.4% |
 | Gross Margin | 44.3% | Q1 gross profit $3.15B; consistent with trailing margin |
-| FCF Yield | ~4.6% | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
+| FCF Yield | ~6.8% | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
 | Net Cash | ~$7.0B | About $10.54B cash and short-term investments less ~$3.58B debt-like obligations in market-data convention |
-| Forward P/E | ~30.9x | Consensus-based; sensitive to credit provisions and Garena bookings |
+| Forward P/E | ~20.1x | Consensus-based; sensitive to credit provisions and Garena bookings |
 | Share Count | 612.5M | Up about 2.9% YoY despite Q1 repurchase; dilution remains live |
 | Analyst Consensus | $140.26 average target | 29 analysts; $101–195 range; consensus was Strong Buy |
 
@@ -307,7 +307,29 @@ Under a bear framework, Shopee reaches only $165–180B of 2028 GMV with 0.3–0
 - [[Research/2026-08-14 - MELI - Capex Mercado Libre Dominance - deep-dive]]: MELI 2026 capex ~3× 2024, FCF-funded closed loop; raises Brazil spend-to-defend bar, not a Shopee share-loss print
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~6.5%→~6.8% (Δ0.34). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield ~5.4%→~6.5% (Δ1.07). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~5.5%→~5.4% (Δ-0.1). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~5.3%→~5.5% (Δ0.17). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~2.3x→~2.1x (Δ-6.9). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$62.5B→~$61.5B (-1.6%). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: EV/Revenue ~3.0x→~2.3x. Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 2 material. Largest Δ: EV/Revenue ~2.4x→~3.0x. Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20260902-221735)]]
 ### 2026-07-13

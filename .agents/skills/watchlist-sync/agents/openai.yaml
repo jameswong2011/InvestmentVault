@@ -1,0 +1,4 @@
+interface:
+  display_name: "Watchlist Sync"
+  short_description: "Sync vault theses to Quartr watchlists"
+  default_prompt: "Use $watchlist-sync to align Quartr watchlists with thesis status."

@@ -7,7 +7,8 @@ conviction: high
 sector: Video Streaming
 ticker: NFLX
 source: Multi-source synthesis (Claude, Gemini Canvas, web research April 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3477
 ---
 
 # NFLX — Netflix
@@ -177,9 +178,9 @@ Cumulative pricing increases of 30–35% over four years with negligible permane
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$81 | Post 10-for-1 split (Nov 2025) |
-| Market Cap | ~$336B |  |
-| Forward P/E | ~22x | vs Media industry median 13.7x |
+| Stock Price | $61.72 | Post 10-for-1 split (Nov 2025) |
+| Market Cap | ~$257B |  |
+| Forward P/E | ~17.2x | vs Media industry median 13.7x |
 | EV/Revenue (FY2026E) | ~8.7x | Based on $51.2B midpoint |
 | FY2025 Revenue | $45.2B | +16% YoY (+17% FX-neutral) |
 | FY2026 Revenue Guide | $50.7–51.7B | +12–14% YoY |
@@ -187,8 +188,8 @@ Cumulative pricing increases of 30–35% over four years with negligible permane
 | FY2025 Net Income | $11B | |
 | FY2025 FCF | ~$8B | FY2026 guide: ~$11B |
 | Revenue Growth (FY2026E) | 12–14% | Decelerating from 16% in FY2025 |
-| Gross Margin | ~49% | Content spend ~45% of revenue |
-| FCF Yield | ~3.3% | On ~$325B market cap |
+| Gross Margin | ~50.7% | Content spend ~45% of revenue |
+| FCF Yield | ~4.4% | On ~$325B market cap |
 | Subscribers | 325M+ | Milestone reporting only (no quarterly disclosure) |
 | Monthly Churn | ~1.8% | vs industry avg 5.5%; competitors 5–7% |
 | Ad Revenue | $1.5B (FY2025) | Targeting ~$3B in FY2026, $9B by 2030 |
@@ -258,6 +259,28 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, game
 - [[Theses/SPOT - Spotify]]: Parallel "entertainment utility" thesis; audio vs video churn dynamics, ad monetization gap comparison
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Stock Price $65.60→$61.72 (Δ-5.9). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Gross Margin ~49.1%→~50.7% (Δ1.58). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $68.71→$70.08 (Δ2.0). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~19.5x→~19.1x (Δ-2.1). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$299B→~$292B (Δ-2.5). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$323B→~$299B (-7.6%). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Stock Price ~$81→~$77. Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Stock Price ~$78→~$81. Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20260902-220737)]]
 ### 2026-04-15

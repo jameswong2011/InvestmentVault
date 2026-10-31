@@ -362,6 +362,11 @@ For an investor expressing the "OSAT advanced + test franchise is structurally m
 - [[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]]: round-wafer→panel format transition; the CoPoS acceleration (2028–29 HVM, NVIDIA Rubin anchor) that reverses the prior OSAT overflow-extension thesis (see Q3, Macro shift #4, Insight #2).
 - [[AI Bubble Risk and Semiconductor Valuations]]: AI capex cycle is the primary OSAT advanced + test demand driver.
 - [[Macro & Technology/800VDC Adoption]]: datacenter power architecture transition; indirectly affects OSAT thermal-handler capex via AI rack thermal density.
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]] — Aehr Sonoma: package-level burn-in stays the production insertion for a hyperscaler AI processor ramping in CY27
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]] — TPU v9 adopts Intel EMIB-T; substrate yield 45–50% gates volume and cost; shipments possibly 1Q28
+- [[Research/2026-10-26 - AMAT BESI LRCX 000660 - Applied Materials Raises Besi Stake to About 20pct Hybrid Bonding - news]] — Applied raises Besi stake ~9% → ~20% (HSR-conditional, capped, no board seat); TCB and die-on-panel in scope
+- [[Research/2026-10-27 - BESI AMAT 000660 - Besi Q3 2026 Orders EUR342.6M Up 96pct Hybrid Bonding Orders YTD Over 2x 2025 - earnings]] — Besi Q3 2026 orders €342.6M (+96% YoY, +17% QoQ); 9M hybrid-bonding orders >2x FY2025; cumulative demand >215 systems across 23 customers; logic / CPO / memory legs (named memory order is TC Next); Q4 revenue guide flat ±5%
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
 
 ## Legacy Callouts
 
@@ -383,3 +388,17 @@ For an investor expressing the "OSAT advanced + test franchise is structurally m
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 
+### 2026-10-08
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]]: low weight — burn-in for this device stays post-package (Sonoma), not pulled to wafer; no OSAT-specific content — no conviction/status change.
+
+### 2026-10-20
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]: Intel EMIB-T substrate yield (45–50%, root cause reportedly found) is now the gate on a Google TPU generation's volume and cost, an advanced-packaging bottleneck outside TSMC CoWoS. No peer contradicted.
+
+### 2026-10-27
+- [[Research/2026-10-26 - AMAT BESI LRCX 000660 - Applied Materials Raises Besi Stake to About 20pct Hybrid Bonding - news]]: weak match — Applied/Besi scope now includes TCB and die-on-panel, the bonder layers OSATs run today.
+
+### 2026-10-28
+- [[Research/2026-10-27 - BESI AMAT 000660 - Besi Q3 2026 Orders EUR342.6M Up 96pct Hybrid Bonding Orders YTD Over 2x 2025 - earnings]]: Besi hybrid-bonding orders >2x FY2025 YTD; bottleneck moving into the bond interface across logic, CPO and memory.
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: TSMC CoWoS up to +20% with EMIB-T yield as the only competitive cap (Vik); LB Semicon expands packaging capacity under a 10-year Qualcomm supply agreement.

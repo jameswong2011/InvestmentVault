@@ -8,7 +8,8 @@ sector: Online Gambling
 ticker: KAMBI
 fmp_symbol: KAMBI.ST
 source: Multi-source synthesis (ChatGPT, web research, Kambi IR)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3752
 ---
 
 # KAMBI — Kambi Group plc
@@ -95,14 +96,14 @@ Kambi is the "arms dealer" of the sports betting industry: a pure B2B technology
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€4.6B | Nasdaq First North Stockholm, 27M shares |
+| Market Cap | ~€4.1B | Nasdaq First North Stockholm, 27M shares |
 | Revenue (FY2025) | €162.0M | Down 8.2% YoY; down 1.2% ex-transition fees |
 | Revenue (FY2024) | €176.4M | Includes one-off transition fees |
 | Adj. EBITA (FY2025) | €17.6M (ex-FX); €15.5M reported | Down from €25.3M in FY2024 |
 | Operating Profit (FY2025) | €8.1M | Down from €18.8M in FY2024 |
 | Adj. EBITDA (FY2024) | ~€59.7M | Includes depreciation/amortization |
-| Gross Margin | ~98% | Software-like cost structure |
-| Operating Margin | ~11% | Heavily burdened by R&D + amortization |
+| Gross Margin | ~98.3% | Software-like cost structure |
+| Operating Margin | ~10.8% | Heavily burdened by R&D + amortization |
 | Cash Position | €32.9M (YE2025); >€40M post-Q1 receipts | Debt-free balance sheet |
 | Operator Turnover (FY2025) | Down 2.5% YoY | Key volume metric |
 | Operator Trading Margin | 10.8% (FY2025) | Up from 10.0% (FY2024); AI/Bet Builder driven |
@@ -169,7 +170,29 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (B2B sp
 - [[@Online Gambling]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Market Cap ~€4.1B→~€4.1B (Δ-1.0). Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.2B→~€4.1B (Δ-3.1). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.3B→~€4.2B (Δ-2.4). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.5B→~€4.3B (Δ-5.0). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.7B→~€4.5B (Δ-4.4). Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.8B→~€4.7B (-1.5%). Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~€4.6B→~€4.8B. Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~SEK 4.3B (~€320M / ~$352M)→~€4.6B. Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20260902-220636)]]
 ### 2026-04-15

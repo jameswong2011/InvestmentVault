@@ -1,0 +1,50 @@
+{
+  "smm": {
+    "research_path": "Research/2026-09-22 - NVDA NBIS - SMM H100 87k Lease Tightness - news.md",
+    "body_words": 1799,
+    "source_words": 1487,
+    "verdict": "ADVISORY"
+  },
+  "sync": {
+    "manifest_id": "sync-2026-09-22-160949",
+    "files_synced": [
+      "Research/2026-09-22 - DRAM 000660 - CXMT G5 Mass Production 24Gb LPDDR5X - news.md",
+      "Research/2026-09-22 - MRVL - ECOC 2nm Optical Demos 3.2T CPO - news.md",
+      "Research/2026-09-22 - SPCX - Grok 4.7 Launch Token Pricing - news.md",
+      "Research/2026-09-22 - PLTR - UK East Midlands Project Nectar Drop - news.md",
+      "Research/2026-09-22 - NVDA NBIS - SMM H100 87k Lease Tightness - news.md"
+    ],
+    "theses_touched": [
+      "000660",
+      "SNDK",
+      "285A",
+      "NVDA",
+      "MRVL",
+      "SPCX",
+      "PLTR",
+      "NBIS"
+    ],
+    "conviction_unchanged": true,
+    "mode": "Log/RR only (no Tier A body edits; no sector/macro)"
+  },
+  "graph": {
+    "theses": 110,
+    "research": 574,
+    "edges": 2668,
+    "sectors": 53,
+    "macro": 15,
+    "orphans": 49,
+    "last_graph_write": "2026-09-22T06:11:17Z",
+    "last_graph_write_ict": "2026-09-22 13:11:17 ICT",
+    "status": "written",
+    "mode": "last",
+    "reason": "body-changed"
+  },
+  "all_five_paths": [
+    "Research/2026-09-22 - DRAM 000660 - CXMT G5 Mass Production 24Gb LPDDR5X - news.md",
+    "Research/2026-09-22 - MRVL - ECOC 2nm Optical Demos 3.2T CPO - news.md",
+    "Research/2026-09-22 - SPCX - Grok 4.7 Launch Token Pricing - news.md",
+    "Research/2026-09-22 - PLTR - UK East Midlands Project Nectar Drop - news.md",
+    "Research/2026-09-22 - NVDA NBIS - SMM H100 87k Lease Tightness - news.md"
+  ]
+}

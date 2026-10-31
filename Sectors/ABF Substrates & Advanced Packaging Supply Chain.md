@@ -54,7 +54,7 @@ Candidate watchlist for future thesis work:
 - Does **Intel's EMIB-T at $120-180/package** (Bernstein cited price for 24-HBM-stack package, vs $900-1,000 CoWoS-L Rubin-class) reflect a genuine cost-arbitrage Intel franchise, or is the EMIB-T price a temporary loss-leader to win AWS / Microsoft / Google packaging volume, and does Intel's substrate cost converge to Unimicron CoWoS levels once volumes hit scale?
 - Is **Shinko's $5.4B privatization** (Japan Investment Corp + Mitsui + Dai Nippon Printing, closed mid-2024) a strategic move that unlocks $5-10B of capacity investment outside public-market scrutiny, reshaping the ABF substrate competitive matrix toward Japanese national champions (Ibiden + Shinko-post-private), and how does that affect Unimicron's Taiwan substrate moat?
 - Does **AT&S's Kulim Malaysia ramp** (~$2B capex, production 2025-2027) succeed in capturing the Intel + AMD AI-substrate share that Taiwan-concentration-averse customers want as a geopolitical hedge, or does AT&S's chronic operational underperformance (FY2024 loss, dividend cut) prevent execution at the scale Western customers require?
-- Will **Korean / Chinese substrate consolidation** (Samsung Electro-Mechanics IC substrate division, Simmtech, plus Chinese state-backed entrants like Shennan Circuits + Shenzhen Fastprint + Shennan Tianxia) take measurable Western customer share by 2028, or is the substrate manufacturing process IP + customer co-qualification cycle (18-36 months) structurally too sticky for new entrants to crack at the top end?
+- Will **Korean / Chinese substrate consolidation** (Samsung Electro-Mechanics IC substrate division, Simmtech, plus Chinese state-backed entrants like Shennan Circuits + Shenzhen Fastprint + Shennan Tianxia) take measurable Western customer share by 2028 (*2026-10-26: evidence now leans 'yes, with customer funding' — Nvidia/Tesla-funded SEMCO lines per [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]*), or is the substrate manufacturing process IP + customer co-qualification cycle (18-36 months) structurally too sticky for new entrants to crack at the top end?
 - Does **the BT resin core** layer (Mitsubishi Gas Chemical ~70-80% share) become the next supply-chain pinch point as substrate body sizes grow (larger cores require larger BT panels, requires MGC capacity expansion), and if so, does MGC's quasi-monopoly position translate into pricing power that ABF substrate manufacturers absorb rather than pass through?
 - How does **co-packaged optics (CPO)** at TSMC COUPE + Intel + Broadcom alter the ABF substrate spec from 2027 onward? CPO requires waveguide-compatible substrate + integrated optical-electrical interconnect; the ABF dielectric thickness + planarity tolerances are stricter than current AI substrate specs and may require a new generation of substrate manufacturing equipment.
 
@@ -144,7 +144,7 @@ The chemistry gap is only part of the structural barrier; the rest is the **mult
 | **AT&S** | Austria / ATS.VI | ~6-8% | Only meaningful European substrate maker; Intel-aligned; Kulim Malaysia ramp 2025-2027 ($2B+ capex) | Intel (~50% of revenue); AMD (~15%); other (~35%) | 80×100mm volume; 100×100mm in qualification at Kulim | Kulim Malaysia ramp 2025-2027 (~$2B); deepest valuation discount in cohort; cyclical losses 2023-2025 |
 | **Kinsus Interconnect** | Taiwan / 3189.TT | ~4-6% | Phison-affiliated; NAND controller + low-end logic substrate; Taoyuan plant | Phison NAND controller (~30%); secondary AI + memory (~30%); others (~40%) | 60×60mm volume; 80×80mm in qualification | Modest expansion; not a top-end AI substrate competitor |
 | **Simmtech** | Korea / 222800.KS | ~4-6% | Samsung + SK Hynix DRAM/NAND module substrate; HBM base-die substrate | Samsung memory (~40%); SK Hynix memory (~30%); HBM substrate (~20%); other (~10%) | 60×80mm volume (memory-format); not AI-accelerator substrate | Modest expansion; HBM base-die substrate is the AI-relevant segment |
-| **Samsung Electro-Mechanics** (IC substrate division) | Korea / 009150.KS | ~3-4% (substrate only) | Samsung-internal demand for Galaxy AP + Exynos; smaller external substrate business | Samsung internal (~70%); external (~30%) | 80×80mm; not at top AI body sizes | Modest |
+| **Samsung Electro-Mechanics** (IC substrate division) | Korea / 009150.KS | ~3-4% (substrate only) | Samsung-internal demand for Galaxy AP + Exynos; smaller external substrate business | Samsung internal (~70%); external (~30%) | 80×80mm; not at top AI body sizes | Modest ⚠️ *2026-10-26: contradicted by [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — SEMCO ~35% of Morgan Stanley's $14.3B HP-substrate capex tally, Nvidia AI/networking substrates from 2026, Tesla dedicated line to 2033; ~3-4% share and body-size cells need refresh (MLCC/substrate note vs this row unreconciled)* |
 | **Shennan Circuits + Shennan Tianxia + Fastprint + others** | China / various | ~3-5% combined | Chinese state-backed substrate entrants; Huawei + China DC substrate; locked out of TSMC + Western hyperscalers | Huawei (~40%); SMIC indirect (~20%); other Chinese (~40%) | 50×60mm volume; 80×80mm in qualification at top end | State-subsidized aggressive expansion |
 | **Kyocera** (ceramic substrate alternative) | Japan / 6971.T | n/a (ceramic alternative) | Ceramic substrate leader (LTCC + HTCC); RF + automotive + power-electronics niches | Automotive + RF + space + defense | Niche: not direct ABF substitute at AI spec | Niche |
 
@@ -166,7 +166,7 @@ The chemistry gap is only part of the structural barrier; the rest is the **mult
 **New-entrant threat mapping.** The credible new-entrant threats are concentrated at the bottom of the substrate stack, not the top end where AI accelerator substrate is concentrated:
 
 - **Chinese state-backed substrate consolidation**: Shennan Circuits + Shennan Tianxia + Shenzhen Fastprint + others have ~3-5% combined share rising toward ~8-12% by 2028 in commodity + Huawei + Chinese-domestic AI substrate. Structurally locked out of TSMC + Western hyperscaler RFPs by ITAR + Section 301 + customer trust constraints. No credible Chinese ABF substrate at 100×100mm 16-layer AI accelerator class through 2027.
-- **Korean Samsung Electro-Mechanics IC substrate division**: captive Samsung Galaxy AP + Exynos demand; limited external traction; not a credible Western-hyperscaler AI substrate threat.
+- **Korean Samsung Electro-Mechanics IC substrate division**: captive Samsung Galaxy AP + Exynos demand; limited external traction; not a credible Western-hyperscaler AI substrate threat. ⚠️ *2026-10-26: contradicted by [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] (Nvidia ~₩2tn funded Sejong line, MP Sep 2028; Nvidia supply from current Korean lines this year) — review.*
 - **Vertical integration by hyperscalers**: Meta + Microsoft + Apple have all explored internal substrate co-design but none has the manufacturing capability or willingness to capex into substrate; the partnership model with Ibiden + Unimicron is structurally stable.
 - **Vertical integration by foundries**: TSMC has a rumored CoWoS-internal substrate fab in Chunan (Taiwan); this is the most credible disintermediation threat for Unimicron's TSMC-CoWoS carrier business. If TSMC vertically integrates the carrier substrate by 2028, Unimicron's AI franchise compresses materially. Intel similarly could in theory vertically integrate substrate manufacturing (Intel does package assembly internally at Penang + Costa Rica + Vietnam), but has consistently sourced substrate externally.
 
@@ -470,9 +470,12 @@ Assuming a thesis cluster gets built around this sector with $1M sector-budget a
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
-- **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+- **Models applied**: [[Generalist - Overview]] · [[Industry - Semiconductors]] (#1, #2) · [[Lens - Value Layer Monopoly]]. First populated 2026-10-19 by /sync (CHG-14: existing body content activates these models).
+- **Triggers that fired**:
+	- Industry Semiconductors #2 · qualification-gate monopoly, flavor (ii): Ajinomoto's ABF dielectric film (~95% global share, single Kawasaki facility, per Active Theses above) is the case the Industry file itself names; hypothesis: substrate-maker share tables understate the film-layer monopoly, because every substrate is qualified on the film.
+	- Value Layer Monopoly §1 · interface / standard control: ABF is the de facto dielectric every CoWoS / EMIB / Foveros substrate is built and qualified on; a competing film (e.g. Thintronics, no qualification disclosed) has to re-qualify the whole substrate stack, not just win on spec.
+	- Industry Semiconductors #1 · bottleneck location: substrate and film capacity is one of the advanced-packaging layers that binds as AI package size grows; capacity events (Unimicron Yangmei construction halt, Oct 2026) test supply, not the film monopoly. Per [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]].
+- **Disconfirming check**: the models agree the film layer is a durable monopoly, which is the cue to disconfirm. Falsifier: a named substrate-vendor qualification of a non-ABF dielectric at a leading AI package, or an alternative substrate architecture reaching HVM that removes build-up film from the package. Single-site concentration (Kawasaki) is both moat evidence and the tail risk.
 
 ## Related Research
 
@@ -494,10 +497,35 @@ Assuming a thesis cluster gets built around this sector with $1M sector-budget a
 - [[Research/2026-07-14 - Intel Foveros Direct vs CoWoS Advanced Packaging - deep-dive]]: advanced-packaging competition synthesis: EMIB-vs-CoWoS structural trade-off, Foveros-Direct yield-parity framework, TSMC-profit-pool benchmark (adv pkg ~8%→low-teens % of revenue) + margin hierarchy; skeptical counterweight to §Investor heuristics Insight #4 (EMIB-T cost arbitrage)
 - [[Research/2026-08-12 - 2802 - Ajinomoto Raises Guidance on AI Electronic Materials ABF - news]]
 - [[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]]
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce CoWoS-L mainstream through 2028 vs EMIB-T overflow
+- [[Research/2026-09-23 - NVDA LRCX - ABF Substrate CPU GPU ASIC Bottleneck - news]]: AllWeather — CPU third demand curve into scarce high-end ABF; laminator LT→2031; Goldman shortage scenarios 14%→51%
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — CoWoS demand double + ASE capacity surprise; advanced-packaging capacity adjacency to ABF carriers
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: PhotonCap — Path 4 chiplets/2.5D (CoWoS-S vs L stress; EMIB test; Indiana R&D testbed); Path 1 HB 16L→20L+
+- [[Research/2026-09-24 - AMAT - Absolics Rights SKC Stake to 82pct - news]]: Absolics rights offering — SKC consolidates to ~82%; AMAT under-subscribes Georgia glass JV; two-track embedded/non-embedded commercialization
+- [[Research/2026-09-25 - NVDA 000660 AMAT - Nvidia Weighs Glass Substrates HBM - news]]: Nvidia glass-substrate HBM-density weigh-in; SCHMID TGV; SEMCO/Absolics
+- [[Research/2026-09-26 - MRVL - AT&S Kulim Marvell Substrate Expansion - news]]: AT&S Kulim expansion — Marvell + AMD as named IC-substrate customers; Plant 2 + cores fab
+- [[Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news]]: TSMC Chiayi +5→10 packaging plants; CoWoS hub / Taiwan packaging-anchor; Phase II→2031 adjacency to ABF carrier demand
+- [[Research/2026-09-30 - NVDA - SEMCO FC-BGA Customer Backed Buildout - news]]
+
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — SEMCO ~$5B AI substrate CapEx Korea+Vietnam
+- [[Research/2026-10-03 - 000660 - Samsung HBM4E Interposer Heat Cooling - news]]
+- [[Research/2026-10-09 - AMAT - Intel Joins TSMC as EPIC Center Partner - news]] — Intel/TSMC at AMAT EPIC; Foveros packaging co-dev named
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — Thintronics competing ABF film, no qualification disclosed
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — LG Innotek targets 2027 substrate growth as Big Tech supply talks near agreement; Unimicron halts Yangmei construction after fatal accident
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Kinsus NT$23.5B AI substrate capex (ABF + glass-core) through 2028; Unimicron chairman: substrate panels 14x current scale by 2030
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia GTC Berlin DSX Pods (Rubin NVL72 containerised)
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
+
 ## Legacy Callouts
 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION — TPCA AI×PCB×Advanced Packaging pavilion; localisation of packaging chain
 ## Log
 
 ### 2026-05-16
@@ -525,3 +553,58 @@ Assuming a thesis cluster gets built around this sector with $1M sector-budget a
 
 ### 2026-08-27
 - Status change: [[Theses/2802 - Ajinomoto]] monitoring → active — watchlist coverage-tier review; added to Active Theses (first entry in this section; prior framing treated the sector as a candidate-watchlist primer with no established thesis cluster). Candidate-list bullet annotated with a pointer to the new Active Theses entry.
+
+### 2026-09-17
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: ABF Very Tight (48–56W vs 12W; T-glass + high-layer yields) — direct sector scarcity print.
+
+### 2026-09-20
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce — CoWoS-L remains mainstream AI packaging through 2028 (maturity/yield vs EMIB-T); CoWoS-S 2 SoC+8 HBM ceiling drives L migration; EMIB-T overflow (Google 2027 / AWS testing).
+### 2026-09-23
+- [[Research/2026-09-23 - NVDA LRCX - ABF Substrate CPU GPU ASIC Bottleneck - news]]: AllWeather — CPU third demand curve into scarce high-end ABF; laminator LT→2031; Goldman shortage scenarios 14%→51% — conviction/status unchanged on active theses.
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — CoWoS demand double + ASE capacity surprise; advanced-packaging capacity adjacency to ABF carriers — conviction/status unchanged on active theses.
+
+### 2026-09-24
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: Advanced-packaging path map from SK Hynix (HB extension + 2.5D optionality + screen-before-bond toll)
+- [[Research/2026-09-24 - AMAT - Absolics Rights SKC Stake to 82pct - news]]: TheElec/Sedaily — Absolics rights; SKC 70.05%→82.37%; AMAT ~₩28bn of ~₩120bn pro-rata; pay pulled to 28 Sep; two-track glass commercialization — capital-structure colour on Georgia glass path, not ABF scarcity print — conviction/status unchanged on active theses.
+
+### 2026-09-25
+- [[Research/2026-09-25 - NVDA 000660 AMAT - Nvidia Weighs Glass Substrates HBM - news]]: Nvidia weighing glass substrates to stack more HBM (SCHMID TGV; SEMCO/Absolics) — glass-vs-ABF path race colour — conviction/status unchanged on active theses.
+
+### 2026-09-26
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION 24 Sep — TPCA Show Advanced Packaging Pavilion (AI×PCB×Advanced Packaging); localisation pressure on packaging/materials/equipment footprint beside tool performance — conviction/status unchanged on active theses.
+- [[Research/2026-09-26 - MRVL - AT&S Kulim Marvell Substrate Expansion - news]]: AT&S — Marvell confirmed second Kulim IC-substrate customer (AMD first); Plant 2 fit-out + new substrate-cores/advanced-packaging fab under LT commitments — ABF/substrate capacity lock-in colour — conviction/status unchanged on active theses.
+
+### 2026-09-28
+- [[Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news]]: RetailNews — TSMC Chiayi packaging hub to 10 plants; Phase II by 2031; CoWoS offtake NVDA/AMD/Apple — advanced-packaging capacity adjacency (not ABF substrate print) — conviction/status unchanged on active theses.
+
+### 2026-09-30
+- [[Research/2026-09-30 - NVDA - SEMCO FC-BGA Customer Backed Buildout - news]]: Korea Herald — SEMCO ₩6.78T Sejong+Vietnam FC-BGA/package-substrate program (customer-backed; Sejong mass-prod Sep target colour) — ABF/FC-BGA scarcity relief path for GPU/ASIC carriers — conviction unchanged (high).
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — SEMCO ~₩6.78T (~$5B) AI package-substrate CapEx Korea+Vietnam — FC-BGA/substrate buildout colour (pairs prior SEMCO FC-BGA note) — conviction/status unchanged on active theses.
+
+### 2026-10-03
+- [[Research/2026-10-03 - 000660 - Samsung HBM4E Interposer Heat Cooling - news]]: Chosun — interposer scale 5.5×→40× EUV field + HCB/package cooling — advanced packaging / thermal supply-chain colour — conviction/status unchanged on active theses.
+### 2026-10-09
+- [[Research/2026-10-09 - AMAT - Intel Joins TSMC as EPIC Center Partner - news]]: EPIC co-dev now includes Intel Foveros 3D packaging alongside TSMC — packaging co-dev adjacency at AMAT hub, not ABF substrate capacity print.
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: Thintronics targets ABF with a competing dielectric film, no substrate-vendor qualification disclosed — matches the 2802 'Low' threat row; no ABF capacity/price print.
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: LG Innotek 2027 substrate-growth target (Digitimes) and Unimicron's Yangmei construction halt are capacity signals, not film-layer signals; Mental Models scaffold first-populated (CHG-14).
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: ABF Very Tight 48–56W; Nittobo T-glass to 3x FY2025 'only meets expectations' → bottleneck stays at substrates.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Kinsus commits NT$23.5B to AI substrate capacity (ABF, glass-core) through 2028; Unimicron chairman forecasts substrate panel sizes reaching 14× current scale by 2030 [1×: Digitimes via Semi Doped]. Capacity additions by the #5–7 vendor are a supply-response datapoint for the substrate-bottleneck framing (Industry-Semis #3/#17 lag); [[Theses/2802 - Ajinomoto]] film demand validated (more ABF area), no contradiction.
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: IBIDEN Ono 3× (Q1'28), SEMCO significant portion by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: >$60B/GW, ~15% unsecured neocloud yields, financing needs hyperscaler/lab offtake; substrates #2 and optics #3 bottlenecks; 2026 WFE ~$155B.
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: Substrate lead times 48–56 wks, MLCC 35 wks; Nvidia ~₩2tn into SEMCO; MS $14.3B HP-substrate capex tally (SEMCO ~35%), capacity after 2H28 — SEMCO share row flagged as contradicted.
+
+### 2026-10-29
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: KLA AP process-control ~$1.1B CY26; hybrid bonding pushing inspection sensitivity toward ~100nm (front-end-like intensity moving into packaging).
+

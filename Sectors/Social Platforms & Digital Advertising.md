@@ -602,6 +602,9 @@ The following are explicit gaps in vault coverage given how heavily this sector 
 - **Privacy Sandbox retirement (Oct 2025): second-order effects on independent ad-tech:** sector flags as walled-garden tailwind; no dedicated research.
 - **CTV ad-spend $35B+ converging with social-video:** vector covered briefly; no standalone analysis of YouTube CTV vs Reels brand budgets vs Netflix ad-tier.
 - **Threads incrementality vs Instagram cannibalization:** Q2/Q3 2026 catalyst; would benefit from a pre-data thesis-framing note.
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]] — Semi Doped editorial: Meta ships Muse Wonder (top-two) and releases Muse Spark Open weights (816B MoE, runs on two Mac Studios with Apple); OpenAI defends device program, IPO pushed out of 2026 [1×: Semi Doped]
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]] — Meta Q3: revenue $64.6B (+26%), OI −37% incl $9.89B legal charge; capex range narrowed to $135–145B → implied Q4 ~$49–59B [est.] vs Q3 $34.9B; FCF −$2.1B, LTD +$22B, new non-voting Class C for fundraising [Meta IR + CNBC]
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
 
 ## Log
 ### 2026-04-22
@@ -635,3 +638,15 @@ The following are explicit gaps in vault coverage given how heavily this sector 
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — Meta Muse agent download momentum + Charm hardware extension — agent product-layer colour on META sleeve; not ad-ROI print — conviction/status unchanged on active theses.
+
+### 2026-10-21
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]]: Meta open weights back (Muse Spark Open, 816B MoE) as commoditize-the-complement; contradicts META thesis 2026-07-10 'paused' correction — flagged for re-write.
+
+### 2026-10-22
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]]: Meta Q3 revenue $64.6B, ad impressions +10%, price +14%; OI −37%.
+
+### 2026-10-28
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]]: Meta up to ~$97.5B equity raise to fund AI build; ~6% dilution if fully used [est.].

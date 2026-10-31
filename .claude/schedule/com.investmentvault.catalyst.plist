@@ -9,12 +9,13 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/alexcohen/InvestmentVault/.claude/schedule/run-vault-skill.sh</string>
+    <string>/Users/alexcohen/InvestmentVault/.claude/schedule/run-grok-skill.sh</string>
     <string>catalyst</string>
   </array>
 
-  <!-- Sunday 18:00 local time (Weekday 0 = Sunday). If the Mac is asleep at the
-       scheduled time, launchd runs the job once on the next wake. -->
+  <!-- Sunday 18:00 local time (Weekday 0 = Sunday). Quartr-backed: must run via
+       grok, not claude. If the Mac is asleep at the scheduled time, launchd
+       runs the job once on the next wake. -->
   <key>StartCalendarInterval</key>
   <dict>
     <key>Weekday</key><integer>0</integer>

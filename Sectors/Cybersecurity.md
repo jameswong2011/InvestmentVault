@@ -379,6 +379,7 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 - **Disconfirming check**: three models now point the same way — VLM §3 (infrastructure widens), Automation Lens B (execution path is defensible) and Citrini's enforcement/answer split all say *inline enforcement is the durable layer*. Per the READING PROTOCOL that agreement is the trigger to hunt the bear case, not to commit, and the shared evidence base (one Aug-2026 research note) means the agreement may be an echo rather than three independent reads. The bear cases to test: (a) hyperscaler-native enforcement (AWS/Azure/GCP) absorbing the inline path via bundling at zero marginal price, the same move that commoditised x402 for Cloudflare within two weeks; (b) a vibe-coded substitute reaching adequacy for mid-market enforcement, which would put *enforcement* on the dissolving side after all; (c) [G-10] base rate — category TAM expansion is the inside view, and share persistence through a demand boom is historically much rarer than the boom itself. Single falsifying datapoint: an enforcement/hardware vendor losing a competitive F500 renewal to a hyperscaler-native or AI-native substitute on capability rather than price.
 
 ## Related Research
+- [[Research/2026-09-17 - NET - Cloudflare Search vs AI Training Crawl Controls - news]]: Search vs AI-training crawl controls (Disallow AI Training / Accountable)
 - [[Research/2025-07-08 - PANW - AWS vs Palo Alto Cybersecurity Competitive Dynamics]]: PANW platformization, AWS native security as complementary not displacive, CrowdStrike/Zscaler competitive risks, NET SASE competitive map
 - [[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]: Product/technology-level comparison: CRWD single-agent + agentic AI lead vs PANW five-pillar cross-domain data lake; ~40% product overlap; complements-not-substitutes verdict for portfolio construction
 - [[Research/2026-06-09 - NET - Cloudflare 2026 Investor Day - deep-dive]]: NET Investor Day: "connect, protect, and build AI" positioning (Cloudflare One + Application Security + Workers AI / Agents SDK as the only single-vendor AI-security + AI-infrastructure stack on one network); attack-landscape datapoint (vuln-disclosure→exploitation collapsing toward ~24h by 2027); CIO IT-spend backdrop (budgets +2.8% but AI 72% / cyber 69% of investment priorities). Does not change NET's structural #4 SASE position (DLP/CASB gaps unaddressed by the deck)
@@ -387,6 +388,16 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 - [[Research/2026-08-07 - Citrini Protection Matters Cybersecurity Winners - deep-dive]]
 - [[Website/2026-08-27 - Cloudflare - The Fourth Act Is Already in the Price]] — published essay (Website pipeline, not a Research note); source of the >50% non-human-traffic crossing, the Sept 15 mixed-use crawler taxonomy, and NET's Q2 2026 opex/retention detail. Primary sources warrant their own Research notes via `/ingest`
 - [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: Cloudflare Sep 15 AI crawler defaults block training/agents
+- [[Research/2026-09-27 - NET - Cloudflare 2026 Annual Founders Letter - news]]: NET founders letter — May 2026 agent-majority traffic; Birthday Week creator-comp / crawl-efficiency frame
+
+- [[Research/2026-10-01 - NET - Cloudflare Monetization Gateway Closed Beta - news]]: Cloudflare Monetization Gateway closed beta
+- [[Research/2026-10-05 - NET - Cloudflare Web Search API Agent Pricing - news]] — Cloudflare Web Search API in AI Gateway; zero-markup pass-through; Verified-bot supplier rules
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]] — Cloudflare AI Search GA; billing from 1 Nov on Cloudflare's own rate card vs Web Search API zero markup
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Cloudflare Clef — Apache 2.0 decision models + RL fine-tuning on Workers AI
+
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]] — BEP agentic CPU / cost-per-accepted-task — soft NET edge adjacency
+- [[Research/2026-10-16 - NET - Cloudflare OpenAI AI Discovery Pilot - news]] — Cloudflare/OpenAI AI discovery pilot: metadata feed, no commercial terms
+- [[Research/2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news]] — Cloudflare GLM-5.3 (1M-token) KV-cache cross-customer exposure on open-source SGLang disaggregated prefill/decode: 155 responses over 13 days on prompts >681K tokens; launch-day pool/context mismatch, read-time integrity check off since August; remediated with coordinated disclosure
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -436,3 +447,30 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 ### 2026-09-04
 - [[Research/2026-09-04 - NET - AI Crawler Defaults Block Training Agents Sep15 - news]]: NET Content Independence Day — Sep 15 AI crawler/training defaults to block.
 
+
+### 2026-09-17
+- [[Research/2026-09-17 - NET - Cloudflare Search vs AI Training Crawl Controls - news]]: StockTitan/Business Wire + Cloudflare blog — Disallow AI Training + Accountable mixed-use path (search without training); strengthens Insight #5; $0 crawl GMV untouched — conviction unchanged.
+
+### 2026-09-28
+- [[Research/2026-09-27 - NET - Cloudflare 2026 Annual Founders Letter - news]]: Cloudflare founders letter — agent traffic > human since May 2026; pay-when-agents-use Birthday Week presents; no crawl GMV — sector SASE ranking unchanged.
+
+### 2026-10-01
+- [[Research/2026-10-01 - NET - Cloudflare Monetization Gateway Closed Beta - news]]: Cloudflare Monetization Gateway closed beta + 4 production sellers (x402/HTTP 402) — Act IV plan→shipped colour; take-rate/GMV still $0 disclosed — conviction/status unchanged on active theses.
+
+### 2026-10-05
+- [[Research/2026-10-05 - NET - Cloudflare Web Search API Agent Pricing - news]]: Cloudflare Web Search API (2 Oct) — zero-markup pass-through of three third-party indexes; Verified-bot + source-link supplier conditions make the bot-classifier standard a two-sided gate; no take-rate/volume disclosed — sector SASE ranking unchanged.
+
+### 2026-10-06
+- [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]]: Cloudflare takes margin where it owns the integrated retrieval pipeline (AI Search rate card) and goes to zero where it aggregates third parties (Web Search API); developer-platform revenue, not security; no usage disclosed — sector SASE ranking unchanged.
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: Cloudflare fast-follows a new inference category (decision models) on Workers AI within weeks; open-source licensing pushes monetisation to hosting/inline usage — no conviction/status change.
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]]: BEP agentic CPU / cost-per-accepted-task — soft NET edge adjacency
+
+### 2026-10-16
+- [[Research/2026-10-16 - NET - Cloudflare OpenAI AI Discovery Pilot - news]]: Cloudflare × OpenAI free Search-lane discovery pilot (network metadata, ~1% cohort, hundreds of millions of pages); enforcement residual co-signed by a lab, neutrality question opened; no monetization terms. Cross-thesis sweep: no other sector thesis touched.
+
+### 2026-10-28
+- [[Research/2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news]]: Cloudflare Workers AI cross-tenant KV-cache exposure: confidentiality failure in a security vendor's own AI serving stack.

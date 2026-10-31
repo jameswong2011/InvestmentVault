@@ -7,12 +7,18 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: MRVL
 source: vault synthesis — [[Research/2026-04-23 - Insight Surface Scan.md]] Opportunity 5
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5150
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
 > **Prompt:** *What is Marvell's upside from its earlier move in silicon photonics and adjacent areas. What advantage, if any, does Marvell have over Broadcom in this area. How much market share could Marvell achieve in broader photonics and especially CPO.*
 >
 > **Response:** Marvell's photonics upside is asymmetric and layer-specific — durable 80%+ share at long-reach DSP (Inphi 5-year analog lead), first-mover at 1.6T LPO (margin-destructive but share-retentive), structurally behind at switch-integrated CPO (Broadcom Bailly/COUPE 18+ months ahead with switch-SoC integration depth Marvell lacks), and only-merchant-bet at scale-up Photonic Fabric for memory-pool disaggregation (Celestial $3.25B). Marvell's genuine advantage over Broadcom is at the architectural-novelty layer (memory-fabric photonics), not at CPO. Expected FY30 share: <10% in switch-CPO (Broadcom-dominated), 80%+ in long-reach DSP, 60%+ in 1.6T LPO, 30–40% in scale-up memory-fabric (binary on 2027–2028 architectural validation). The "CPO" question is the wrong frame — MRVL is competing on a different layer (memory fabric), not catching AVGO at switch I/O. Full analysis in §Industry Context → Marvell silicon photonics scope vs Broadcom — DSP + LPO + Photonic Fabric + (no) CPO (4-layer comparison table + 3-scenario CPO market share modelling).
+
+> [!question] 2026-10-09 → Addressed 2026-10-09
+> **Prompt:** *How does Marvell's solutions compare to Broadcom and other competitors. Is Marvell's claim that it is leading in 1.6T credible.*
+>
+> **Response:** Layer by layer Marvell leads at 800G PAM4 DSP and, on its own account, at coherent ZR; it rents the custom-ASIC seat, trails by about a generation in merchant Ethernet switching, and is not in the switch-CPO volume book Broadcom and Nvidia occupy. The 1.6T 'lead' is credible only as first-to-silicon (Nova 2023, Ara 2024, versus Broadcom Taurus announced March 2026): Xi Wang's 6 Oct claim of high-volume shipments and a two-year lead is not a unit-share fact, and two October channels agree the ramp is impaired while disagreeing on whether the beneficiary is Broadcom (Samsung yield and power) or Credo (SNR/SerDes). Full comparison in §Industry Context → 1.6T leadership against Broadcom and the merchant field.
 
 # MRVL - Marvell Technology
 
@@ -44,7 +50,7 @@ At $222.02 (Aug 14 close, ~$194B cap) MRVL is -33% off its June 22 peak of $329.
   - **Falsifier:** 1.6T short-reach stays DSP-dominant (>65% unit share) through FY28, or blended non-GAAP GM holds ≥58% for four consecutive quarters while custom scales.
 - **5. Losing Trainium 3 primary to Alchip is a management-competence red flag consensus has priced as a one-off.**
   - **Consensus:** "AWS may allocate ~500K of ~2.5M T3 units to a Marvell-packaged version", a partial-recovery narrative; the loss was a blip on the way to the FY28 custom doubling.
-  - **Variant:** The loss was execution-driven (Trainium 2 RDL interposer defects Alchip had to fix): a design-services firm failing the advanced-packaging hand-off that defines the category. The 500K allocation is aspirational, contingent on Trainium 2.5 mass-production performance, and unconfirmed. Three validation events decide whether the credibility gap closes: Trainium 4 socket assignment, Google contract form (signed vs talks), Microsoft Maia re-engagement scope. The EAM-lacks-COUPE-PDK gate on Celestial is the same class of hand-off risk.
+  - **Variant:** The loss was execution-driven (Trainium 2 RDL interposer defects Alchip had to fix): a design-services firm failing the advanced-packaging hand-off that defines the category. The 500K allocation is aspirational, contingent on Trainium 2.5 mass-production performance, and unconfirmed. Three validation events decide whether the credibility gap closes: Trainium 4 socket assignment, Google contract form (signed vs talks), Microsoft Maia re-engagement scope. The EAM-lacks-COUPE-PDK gate on Celestial is the same class of hand-off risk. Post-Investor Day room read (Mugalli, 12 Oct): Marvell is "deep into design" on 2nm Trainium 4 and already designing 2nm Microsoft Maia 400 [1×: nicholasmugalli.substack.com — attendee inference, no management attribution; the 6 Oct transcript never named Trainium]. If it holds, two of the three validation events turn in Marvell's favour (Google is already signed) and both churn anchors reverse; until re:Invent it is an unverified single source, not a resolved event.
   - **First confirming observable [2026-11/12]:** AWS re:Invent: T4 design-partner disclosure and any T3 Marvell-packaged confirmation.
   - **Falsifier:** T4 co-lead awarded to Marvell + ≥400K-unit T3 allocation confirmed in production: execution credibility restored, insight retired.
 
@@ -59,13 +65,17 @@ At $222.02 (Aug 14 close, ~$194B cap) MRVL is -33% off its June 22 peak of $329.
 
 **3. Can Celestial AI execute the Photonic Fabric ramp now that the first tier-1 selected Gen 1?** The May 27 call confirmed a tier-1 hyperscaler selected the Gen-1 chiplet; the quantified ramp ($1B run-rate by end CY2028 into Trainium 4, $2.25B earn-out on $2.0B cumulative by Jan 2029) needs: end-2026 tape-out on schedule, EAM modulator foundry integration without COUPE PDK support, and a second customer to de-risk the anchor. Resolution signal: Q2–Q3 FY27 tapeout/PO commentary.
 
-**4. Does NVLink Fusion win vs UALink, and does the XConn/ESUN hedge actually pay?** UALink 1.0 is backed by AMD, Intel, Google, Meta, Microsoft, HPE; Broadcom pushes SUE/Tomahawk Ultra; ESUN emerged as the Ethernet-native scale-up path (T100 supports it). Marvell now holds positions in all three; the question has shifted from "stranded on the losing fabric" to "does hedged-everywhere mean sub-scale in each?" Resolution signal: OCP Summit Oct 2026 deployment commitments; first UALink 1.0 commercial racks.
+**4. Does NVLink Fusion win vs UALink, and does the XConn/ESUN hedge actually pay?** UALink 1.0 is backed by AMD, Intel, Google, Meta, Microsoft, HPE; Broadcom pushes SUE/Tomahawk Ultra; ESUN emerged as the Ethernet-native scale-up path (T100 supports it). Marvell now holds positions in all three; the question has shifted from "stranded on the losing fabric" to "does hedged-everywhere mean sub-scale in each?" Resolution signal: OCP Summit Oct 2026 deployment commitments; first UALink 1.0 commercial racks. Post-Investor Day, Mugalli names AWS and AMD as UALink's main customers [1×: nicholasmugalli.substack.com], more specific than the unnamed U115 hyperscaler in the primary note; no revenue attached.
 
 **5. How fast does LPO compress DSP ASP?** Nova (5nm) and Ara (3nm, -20% power) 1.6T DSPs carry ~65% GM; the 1.6T LPO chipset competes in the same reach class ~10pp lower. If LPO takes 30%+ of 1.6T short-reach by FY28, blended optical GM falls 500–1000bps. Q1 FY27's 58.9% is the first datapoint. Resolution signal: OFC 2027 LPO deployment share + quarterly GM prints.
 
 **6. What is the actual top-3 hyperscaler revenue concentration?** The FY26 10-K (filed April 2026) now carries >10%-customer disclosures: extract the figures. Program names imply AWS 20–25%+, with Microsoft/Meta/Google concentrated behind; a single-customer cut (T4 Alchip-only, Google Broadcom+MediaTek-only) impairs the FY28 guide. Resolution signal: 10-K customer note + Q2 FY27 mix commentary.
 
 **7. Is the Chinese silicon-photonics + DSP threat material to 2026–2028 optical revenue?** [[Research/2026-03-02 - Chinese Silicon Photonics Threat.md]] identified rapid Chinese DSP progression and an in-house optical supply chain. Export controls limit direct competition in Western hyperscalers; the China TAM was likely never addressable. Resolution signal: TSMC COUPE allocation to Chinese customers, Huawei optical roadmap disclosures through 2027.
+
+**8. Does the 800G DSP franchise transfer into 1.6T unit share?** Management's 6 Oct standard is high-volume shipments and a two-year lead. Two October channels say the ramp is impaired and disagree on the mechanism (Samsung 3nm yield and power, beneficiary Broadcom; or SNR/SerDes, beneficiary Credo, with a company hope of regaining share by Q2 2027). Resolution signal: Q3 FY27 interconnect commentary, then OFC March 2027 deployment share in the Innolight / Eoptolink / Coherent book. Full test in §Industry Context → 1.6T leadership against Broadcom and the merchant field.
+**9. How much of the ~$30B FY31 custom bucket is XPU attach rather than XPU seats, and how durable is ~$1,000 per socket?** Added 2026-10-12 from [[Research/2026-10-12 - MRVL - Mugalli Investor Day Take PT420 FY31 Model - analyst-report]]: management calls the FY31 custom mix "balanced" without a split; Mugalli's room read is 1–2 attach socket wins per XPU at ~$1,000 ASP (CXL offload, smartNICs, storage controllers; the Google TPU-attach deal is the template) [1×]. If "balanced" meant 50/50, ~$15B attach implies ~7.5–15M XPUs a year at 1–2 sockets [est.]. Attach content rides XPUs whoever designs them, so it is less exposed to T3-style seat loss (reframes Insight #1), but it scales with hyperscaler units, so a unit cut hits it directly (Risk #9), and it overlaps the ~$1,000/XPU content claim in [[Theses/ALAB - Astera Labs]] (Scorpio X / Leo). Resolution signal: any management XPU-vs-attach split (Q3 FY27 call), Google attach revenue disclosure, AWS re:Invent T4 partner disclosure.
+**10. Does the custom-ASIC seat at frontier-lab scale now require vendor balance-sheet support Marvell cannot write?** Added 2026-10-27 from [[Research/2026-10-26 - AVGO NVDA MRVL NBIS SPCX - BofA Blackstone Citi Morgan Stanley 63B Broadcom XPU SPV for Anthropic Residual Value Support - news]]: Broadcom writes residual value support on ~$63B of Anthropic XPU racks (72.5% of lease balance, ~$43B peak). At ~$194B cap (Aug reference) Marvell cannot match that on similar terms, so the 'alternate seat by elimination' variant may hold for self-funding hyperscalers (AWS, Google) but narrow for capital-light labs. Answered by: whether any Marvell-designed XPU program is financed with vendor credit support, or whether labs route second-source demand only via hyperscalers.
 
 ## Business Model & Product Description
 
@@ -88,7 +98,7 @@ Marvell is a fabless semiconductor company that operates as a **hyperscaler co-d
 
 **1–2. Custom compute + attach, the rented seat that compounds anyway.** The case for winning: anti-lock-in procurement guarantees a second seat in every hyperscaler RFP; Marvell attaches its full platform (SerDes, D2D, HBM integration, packaging orchestration, now an Intel EMIB-T second-source packaging path) to each socket; and the guide (custom >$10B FY29 from $1.5B FY26) was raised through the same quarters in which individual seats churned (T3→Alchip, Microsoft-Broadcom Maia talks, a new Tier-1 XPU program slipping FY28→FY29). The category compounds faster than the seats churn. What breaks it: the 60% GM ceiling is structural (procurement logic caps pricing); execution credibility is unrepaired since the RDL interposer miss; and Full-COT migration (Google holding its own EDA licences for Axion) is the quiet in-sourcing vector that thins the design-partner scope program by program. Verdict: durable revenue floor, capped margin; win the category, rent the seat.
 
-**3. Electro-optics, the owned layer and the real moat.** The case: Inphi's ~5-year analog lead at PAM4 DSP is the one franchise nobody has cracked: 80%+ share at 800G, first to 1.6T (Nova), first to 3nm 1.6T (Ara), and long-reach scale-out physically requires a DSP regardless of the LPO transition. Every Rubin-class GPU generation raises per-GPU optical content (1.6T scale-out per GPU pulls 200G/lane 3nm DSPs; the N3 shortage note flags this as the binding demand pull). The self-cannibalising LPO hedge retains the unit share at lower margin rather than ceding it. What breaks it: LPO adoption >35% at 1.6T compresses blended GM ~10pp with no offsetting share gain; Broadcom's switch-integrated CPO (Bailly/Davisson) makes the pluggable-DSP socket itself shrink at the switch face beyond 2028.
+**3. Electro-optics, the owned layer and the real moat.** The case: Inphi's ~5-year analog lead at PAM4 DSP is the one franchise nobody has cracked: 80%+ share at 800G, first to 1.6T (Nova), first to 3nm 1.6T (Ara), and long-reach scale-out physically requires a DSP regardless of the LPO transition. Every Rubin-class GPU generation raises per-GPU optical content (1.6T scale-out per GPU pulls 200G/lane 3nm DSPs; the N3 shortage note flags this as the binding demand pull). The self-cannibalising LPO hedge retains the unit share at lower margin rather than ceding it. What breaks it: 800G share fails to transfer into 1.6T units, which is the live test rather than a settled moat (see §Industry Context → 1.6T leadership); LPO adoption >35% at 1.6T compresses blended GM ~10pp with no offsetting share gain; Broadcom's switch-integrated CPO (Bailly/Davisson) makes the pluggable-DSP socket itself shrink at the switch face beyond 2028.
 
 **4. Coherent DCI, the quiet second optics franchise.** The case: power constraints are forcing AI training across multiple sites, converting DCI from telecom niche to AI infrastructure requirement; Marvell leads pluggable coherent (COLORZ 800ZR) and bought Polariton (Apr 22 2026) for plasmonic modulators that scale coherent to 3.2T, an ASP-per-port ladder with no LPO-equivalent threat at metro reach. ~$1B DCI revenue by FY28 (vault est.) at DSP-class margins. What breaks it: hyperscalers concentrate rather than distribute campuses (power solved locally), or coherent-lite standards commoditise the metro tier.
 
@@ -103,6 +113,11 @@ Marvell is a fabless semiconductor company that operates as a **hyperscaler co-d
 **Revenue concentration** (FY26 10-K now discloses >10% customers; see Outstanding Question #6): program names imply AWS 20–25%+, Microsoft + Meta + Google collectively 20–30%, remainder across ~15 smaller custom programs + Comms & Other.
 
 ## Industry Context
+
+
+**2026-10-15 copper scale-up SKU colour (synced).** Marvell sampling **Alaska E 3.2T protocol-aware retimer** (Ethernet / UALink / ESUN, 16×224G PAM4, >45dB) plus **3nm second-gen Alaska A 1.6T AEC DSP** claiming **>6 m** copper reach (2× gen-1). Defends electrical retimer + AEC DSP attach as UALink/ESUN compete with NVLink Fusion — LightCounting: AI scale-up networking **>$50B by 2030**. Sampling ≠ revenue; confirm with named hyperscaler design-wins. Soft support for connectivity-led FY28 path; CLOSE UALink ≥50% without XConn/ESUN convert still the falsifier. Per [[Research/2026-10-15 - MRVL - Alaska E 3.2T Protocol-Aware Retimer UALink ESUN Sampling - news]].
+
+**Korea sovereign optics blank (PhotonCap, Sep 2026):** Public Korean AI announcements name GPU + HBM and leave optical interconnect unspecified; US packet-switch / DCI / CPO silicon (incl. Marvell COLORZ/Orion/Teralynx seats) is where the unnamed bill can land — distinct from Celestial Photonic Fabric PO timing. [1×: PhotonCap] *(propagated 2026-09-17)*
 
 The custom silicon + networking semiconductors sector is in a **structural share-reallocation phase**: hyperscalers redirecting 25–35% of would-have-been merchant Nvidia GPU spend toward custom ASICs (custom ASIC TAM +45% CY26, ~$118B by 2033). See [[Sectors/Custom Silicon & Networking Semiconductors.md]] for the full competitive map.
 
@@ -126,7 +141,7 @@ Marvell has leverage over: (a) optical DSP customers (80%+ 800G share, duopoly w
 
 | Photonics layer | MRVL position | AVGO position | MRVL advantage? |
 |---|---|---|---|
-| Optical DSP (long-reach scale-out) | 80%+ share at 800G; Nova/Ara 1.6T DSP shipping; ~65% margin | Secondary share; competitive at 800G+ | Yes: durable IP from Inphi, ~5-year lead at PHY analog |
+| Optical DSP (long-reach scale-out) | 70–80%+ is still the 800G base; at 1.6T the company claims high volume and a two-year lead (6 Oct), which the channels do not confirm as unit share | Not secondary at 1.6T: the TSMC 3nm ramp is the one described as stable, and Meta's 1.6T sat with Broadcom on the Feb 2026 account split | 800G: yes. 1.6T unit share: unproven |
 | LPO (short-reach scale-up) | First-mover with 1.6T LPO chipset (200G/lane TIA + driver) shipping 2026 | Following; not first to LPO | Yes: first-mover share retention, but margin-destructive (cannibalises own DSP) |
 | CPO (co-packaged optics at switch I/O) | Limited: Perseus optical engine framing, no production CPO product at scale | Bailly + TSMC COUPE in volume; TH6-Davisson shipping April 2026; 50K+ CPO switches in 2025 | No: Broadcom 18+ months ahead, switch-SoC integration depth Marvell lacks |
 | Photonic Fabric (memory disaggregation) | Celestial AI $3.25B base (up to ~$5.5B with earn-outs) Feb 2026: 16 Tbps Gen 1 / 64 Tbps Gen 2 chiplet; tier-1 selection May 2026 | None: Nvidia retains in-house NVLink alternative | Yes: only merchant-silicon bet on memory-pool disaggregation |
@@ -138,7 +153,25 @@ The advantage Marvell genuinely has over Broadcom is at the architectural-novelt
 - **Bull case** (memory disaggregation validated by 2027 hyperscaler deployment): MRVL Photonic Fabric becomes the only merchant scale-up optical option outside Nvidia NVLink, captures 30–40% of the new memory-fabric TAM bucket; CPO-at-switch share remains <15%; total photonics revenue $2–4B by FY30
 - **Bear case** (Trainium 3 advanced-packaging miss extends to Celestial integration): MRVL Photonic Fabric slips 12–18 months; ramp delayed to FY29–FY30; effective ceiling $300M revenue; $3.25B Celestial purchase faces goodwill impairment
 
-The "broader photonics" upside is asymmetric: bounded ~$500M downside on the Celestial bet, multi-billion upside if memory disaggregation becomes the rack primitive. Expected market-share endpoint by FY30: <10% in switch-CPO (Broadcom-dominated), 80%+ in long-reach DSP (durable Inphi franchise), 60%+ in 1.6T LPO (first-mover advantage offset by 10pp blended margin compression), 30–40% in scale-up memory-fabric photonics (binary on architectural validation).
+The "broader photonics" upside is asymmetric: bounded ~$500M downside on the Celestial bet, multi-billion upside if memory disaggregation becomes the rack primitive. Expected market-share endpoint by FY30: <10% in switch-CPO (Broadcom-dominated), 70–80%+ carried over from 800G DSP only if the 1.6T generation does not reset the qualification gate (the test in the next subsection), 60%+ in 1.6T LPO (first-mover, and margin-destructive), 30–40% in scale-up memory-fabric photonics (binary on architectural validation).
+
+**1.6T leadership against Broadcom and the merchant field (tested 2026-10-09).** The comparison only works layer by layer, because a single 'Marvell versus Broadcom' verdict mixes a rented custom seat, an owned 800G DSP franchise, and a 1.6T generation where the company's own standard of proof (first to silicon) is being asked to stand in for unit share.
+
+| Layer | Marvell | Broadcom and the others | Who leads, on present evidence |
+|---|---|---|---|
+| Custom ASIC | Second seat, ~13–25%, gross-margin ceiling near 60%; Trainium 3 primary lost to Alchip; Google is a fourth seat behind Broadcom and MediaTek | Broadcom ~60–70% and ~65% ASIC margin; training TPU dependence renewed on a five-year term, with high-speed I/O royalties that can sit inside a MediaTek-designed Google chip [1×: Asia Tech Research] | Broadcom owns the layer. Marvell rents the procurement slot |
+| Merchant Ethernet switching | Teralynx 10 in volume, T100 102.4T sampling, about one generation behind in deployment | Tomahawk 6 in volume; Cisco G300 crowds the number-two slot | Broadcom |
+| 800G PAM4 DSP | 70–80%+ remains the sell-side base. Evercore's 28 Sep headline: share stays high and may go through 80% [1× headline: Longbridge / Evercore; note body not read] | The residual. A Feb 2026 Evercore check had the split near 70/30, Marvell/Broadcom [1×: Tiger recap of Evercore, 23 Feb 2026] | Marvell, at 800G. Do not export the number |
+| 1.6T PAM4 DSP | Xi Wang, 6 Oct Investor Day: 'shipping in high volume', 'leading our competitor by two years and counting', 'first to sample, first to 3nm, first to 3nm in volume shipments'; the deck marks Ara, Ara X, Ara T and Petra 'Shipping now' and Ara M 'Coming soon' [web: stockanalysis.com transcript; investor-day deck] | Broadcom Taurus (BCM83640), a 3nm 400G/lane 1.6T DSP, announced as available 12 Mar 2026 [web: futurumgroup.com]. Nvidia's own 1.6T DSP was framed in Feb as ~50% of Nvidia-internal demand, Broadcom the rest; Meta's 1.6T largely Broadcom; Google's 1.6T entirely Marvell [1×: Tiger / Evercore, 23 Feb 2026]. Credo has samples and is not in high volume on the Asia Tech channel; MaxLinear plus MACOM ~10% combined, mostly discrete driver-plus-DSP | See below. First-to-silicon is real. 2026 unit leadership is not shown |
+| 1.6T LPO (TIA + driver) | First merchant 200G/lane chipset; a deliberate trade of DSP margin for unit retention | Broadcom following; MACOM's discrete driver is the part that survives when the DSP is stripped out for LPO/NPO | Marvell on time-to-market. It is a hedge, not a second moat |
+| Coherent ZR / DCI | COLORZ and the 2nm Libra path; one 7 Oct expert has Marvell leading ZR module revenue at 40–50k modules a month and $2–3k ASP [1×: @pequityresearch] | Cisco (Acacia), Coherent and Lumentum at the module | Plausible Marvell lead, single expert, and a different socket from PAM4 DSP |
+| Switch CPO | 102.4T platform demonstrated at ECOC, not a production book | Bailly / Tomahawk 6 Davisson ahead by more than a year of integration; channel puts Broadcom at ~50k CPO switches in 2027 (Meta, possibly mixed with NPO) and Nvidia at a ~200k Rubin-bundled target [1×: Asia Tech Research] | Broadcom on merchant switch-CPO; Nvidia if the bundle ships. Not Marvell |
+| Scale-up photonic fabric | Celestial, the only merchant bet, with management's own line that scale-up optics has virtually no revenue today | Nvidia keeps NVLink in-house; Broadcom is not in this layer; Ayar Labs and Lightmatter are the other photonic attempts | Marvell owns the option. It is unproven, and it is not 1.6T pluggable share |
+| Scale-up switch | UALink U115 'being deployed at one of the industry's leading hyperscalers', plus XConn and T100 ESUN [1×: Investor Day transcript] | Tomahawk Ultra / SUE; Nvidia NVLink; Astera Scorpio on the CXL/retiming edge | Nobody owns it. Breadth is not depth |
+
+The 1.6T sentence Wang actually said is a calendar claim wearing a share claim. Nova was the first 5nm 200G/lane 1.6T DSP in 2023 and Ara the first 3nm 1.6T platform in 2024, Taurus arrived as a Broadcom announcement in March 2026, and 'two years' is a fair description of that gap; a March 2026 Marvell release was already calling base Ara a mass-volume product while Ara T, Ara X, Petra and Aquila M were still sampling, so by the October deck those derivatives had been upgraded to 'shipping now' without anyone publishing a unit census. What the phrase does not survive is a 2026 volume-share test. Asia Tech Research's 1 Oct channel Q&A has roughly two-thirds of Marvell's DSP at Samsung, Samsung behind TSMC on 3nm yield and capacity, actual power above the 25–30W band a module needs to stay air-coolable, small-batch shipments and process optimisation through Q3 2026, and volume mass production only in Q4 2026 or early 2027, against a Broadcom 1.6T ramp on TSMC 3nm whose shipments are 'fairly stable' while still itself in yield ramp [1×: [[Research/2026-10-03 - MRVL - 1.6T Optical DSP Yield Power Ramp - news]]]. Four days after Investor Day a separate expert channel said the failure mode was SNR and SerDes, that Credo was taking 1.6T DSP share, and that Marvell expected to regain it by Q2 2027 [1×: @pequityresearch, 7 Oct 2026]. Those two accounts agree only that the ramp is impaired. They name different physics and different winners, so averaging them into 'Broadcom has the socket' or 'Credo has the socket' would invent a precision neither source has, and Evercore's 28 Sep headline is the sell-side form of the same split: 800G share holds, 1.6T share is something that rises in 2027 rather than a position already banked.
+
+One figure in the Asia Tech note should not be used. Its ~50 million 2026 and ~60 million 2027 800G numbers are answers to a question about Broadcom's shipments, and it calls Luxshare's ~6 million units nearly 10% of Broadcom's 800G, which cannot sit beside a 70–80% Marvell share inside a separate 28 Sep check that puts total DSP volume near 60–70 million units in 2027 [1×: @pequityresearch]. The process comparison is the part that bears on the claim; the absolute Broadcom unit print does not. For the live book this is the owned layer, not the rented custom seat, and MRVL is held at low weight (under 3.5%): if 800G share does not arrive as 1.6T units, the multiple is paying for a franchise that reset at the generation. Conviction stays medium. No registered trigger is an OFC share print or a guide cut, and neither October channel is corroborated. The confirming print is Q3 FY27 interconnect commentary plus a second source (a module OEM, or OFC in March 2027) showing Ara still the majority 1.6T DSP in the Innolight, Eoptolink and Coherent book; the disconfirming print is either channel repeated, Ara still sub-scale into Q1 2027 while Broadcom's TSMC part or a Credo part is the qualified DSP in that book.
 
 **Memory disaggregation deep-dive: purpose, CXL relationship, end markets, TAM**.
 
@@ -201,12 +234,12 @@ Comparable scale references: Nvidia NVLink franchise generates ~$3–4B in fabri
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$184B | $188.30 Jul 16 2026 close; -8.7% on the day, -43% off $329.88 peak (Jun 22) |
-| EV/Revenue (TTM) | ~23x | EV $166B / TTM revenue $8.7B |
+| Market Cap | ~$217B | $188.30 Jul 16 2026 close; -8.7% on the day, -43% off $329.88 peak (Jun 22) |
+| EV/Revenue (TTM) | ~24.0x | EV $166B / TTM revenue $8.7B |
 | Revenue Growth | +42.09% | FY27 and FY28 outlooks raised on 27 Aug call; FY28 ~$18B (+$1.5B vs prior-quarter outlook); custom silicon >$10B FY29 still Investor Day |
 | Gross Margin | 51.4% | Custom-mix + LPO transition compressing; Insight #1 mix-drag now a dated Q3 observable |
-| FCF Yield | ~0.9% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
-| Forward P/E | 50.20x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
+| FCF Yield | ~0.8% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
+| Forward P/E | 58.77x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
 | Data Center Revenue | Q2 FY27 $2.172B (+46% YoY / +18% QoQ, 79% of sales); Q1 $1.83B (76%) | Communications and Other $567.8M (+10% YoY / −3% QoQ) |
 | Consensus FY28 Revenue | Street was ~$16.7B on the prior $16.5B company outlook; call now ~$18B | Second consecutive FY28 raise; Investor Day 6 Oct 2026 will reset the long-term model |
 
@@ -246,10 +279,13 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - **October 6 2026 Investor Day**: FY28 segment estimates — the event that can re-cut Custom vs Interconnect after the market has already priced the $16.5B company total [1×: Damnang].
 - **Hyperscaler Q3 CY26 capex prints, Oct–Nov 2026**: the decider on whether the July capex-reset scare is digestion or regime change; sets the multiple independent of MRVL execution.
 - **OCP Global Summit, Oct 2026**: UALink 1.0 vs NVLink Fusion vs ESUN deployment evidence; XConn silicon + T100 scale-up showings (Insight #3 observable).
-- **AWS re:Invent, Nov–Dec 2026**: Trainium 3 Marvell-packaged allocation confirmation; Trainium 4 design-partner disclosure (CLOSE leg 3 decider; the single most important event for the custom-seat thesis).
+- **AWS re:Invent, Nov–Dec 2026**: Trainium 3 Marvell-packaged allocation confirmation; Trainium 4 design-partner disclosure (CLOSE leg 3 decider; the single most important event for the custom-seat thesis). Mugalli's 12 Oct room read (Marvell deep in 2nm T4 design) is positive colour only [1×]; it does not resolve CLOSE #3.
 - **Q3 FY27 earnings, Nov–Dec 2026**: Celestial first-customer PO + H2-2026 tape-out milestone comes due; second tier-1 win watch.
 - **OFC, Mar 2027**: LPO 1.6T deployment share (LOW leg 3), Ara 3nm ramp visibility, Polariton 3.2T coherent roadmap.
 - **Q4 FY27 earnings, Mar 2027**: FY28 $16.5B reconfirmation; any walk-back is a multiple-compression event with consensus sitting exactly on the guide.
+
+- **Alaska E 3.2T / Alaska A 1.6T AEC sampling → design-win disclosure (UALink/ESUN)** — product path live; revenue confirmation pending named hyperscaler wins. Per [[Research/2026-10-15 - MRVL - Alaska E 3.2T Protocol-Aware Retimer UALink ESUN Sampling - news]].
+- **TPU v9 timing read at Q3 FY27 earnings** ([[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]): GF (13 Oct, re-run 19 Oct) has the MediaTek-involved TPU v9 slipping to tape-out Jan 2027, production tape-out 2Q27 and shipments possibly 1Q28 on 45–50% EMIB-T substrate yield, which sits on MediaTek's part rather than a Marvell die; if any Marvell memory-interface, NIC or near-memory-compute content is v9-specific it moves from late FY28 into FY29. Confirm if management restates FY28 custom >2× with Google content split out; refute on an FY28 custom-guide cut or Google revenue language tied to 'next-generation TPU'. The 19 Oct +6.4% was mostly ~2× semis beta (SOXX +3%) on a six-day-old note.
 
 ## Risks
 
@@ -304,9 +340,14 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 	- Management & Culture [MC-2] · incentive duration: professional-manager; AIP revenue/GM/OM not ROIC; LTI 70% relative-TSR PSU; clustered Sep-2025 open-market buys are the catalyst; say-on-pay 56% Jun 2026
 	- Management & Culture [MC-5] · talent gravity: Raghib Hussain → Altera CEO May 2025; analog T5 pay trails AVGO hardware median
 	- Management & Culture [MC-7] · org form: 7,480 past matrix ceiling; Jul-2025 DC-Group product overlay + FY25 Plan DC reallocation is the §4 event
+	- *Industry #2 (qualification gate resets at the generation) + #4 (tech-curve: first-to-announce is not the shipping curve) + VLM layer test, re-run 2026-10-09 on the 1.6T claim*: hypothesis, not a verdict. The 800G DSP gate (70–80%+) does not automatically re-qualify at 1.6T if module air-cool (25–30W) or SerDes/SNR fails while a TSMC-built Broadcom part or a Credo sample is the one the module book can build. Xi Wang's 'two years' measures Ara (2024) against Taurus (announced March 2026), which is a calendar lead, not evidence the gate held. Disconfirm the impairment read if Q3 FY27 commentary and a module OEM or OFC 2027 show Ara still the majority 1.6T DSP; confirm it if either October channel (Samsung yield/power, or SNR/SerDes) is corroborated and Ara is still sub-scale into Q1 2027. Agreement of the owned-layer story with the 800G history is the cue to disconfirm, not to carry the share number forward.
 - **Disconfirming check** (evidence-updated): the split verdict is precise: every dated falsifier REFUTED while both structural worries gained evidence; that combination (execution wobbles + raised guidance) is what a contested-but-growing second-source franchise looks like, and the market just repriced it from euphoria to consensus in five weeks. Single falsifiers, dated: Trainium 4 socket award (AWS re:Invent Nov 2026, CLOSE leg 3), Google contract signature vs talks (HIGH leg 1), Celestial H2-2026 tapeout milestone, OFC 2027 LPO share data. Bookkeeping: Summary still says "medium conviction" vs frontmatter high (stale text from the 05-22 upgrade); reconcile. 2026-07-17 update: the -43% drawdown completed the reflexivity round-trip and removed the froth leg of the bear; what remains is fundamental (seat churn, LPO margin math, capex-reset regime risk), none of it resolved by a lower price. Summary/frontmatter now both read medium (reconciled). 2026-08-15 update: the derate itself round-tripped, $163.40 (Jul 29, -50% off peak) → $222.02 (+36% in two weeks; FMS AI-memory launch Aug 4 +13%, Alphabet $205B / Amazon ~$220B capex raises), so the froth leg is partially rebuilt at 55x FY27E / 36x FY28E while the fundamental set (seat churn, LPO margin math, capex regime) is unchanged; the rally resolved none of it either. 2026-08-20 MC backfill: the Weak-fit claim must still beat [MC-6] bureaucratic-entropy and [G-10] new-venture-destruction base rates. TSR-primary professional-manager incentives plus the May 2025 originator exit (Hussain → Altera) are the evidence the org is not the outlier; a FY27 comp redesign toward ROIC/custom-program volume or a clustered open-market buy after the $163 trough would be the dated fighting mechanism.
 
 ## Related Research
+
+- [[Research/2026-10-15 - MRVL - Alaska E 3.2T Protocol-Aware Retimer UALink ESUN Sampling - news]]
+
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
 
 - [[Research/2026-08-28 - MRVL - Google Custom Silicon Warrant Deal Peel-Apart - news]]
 
@@ -372,11 +413,88 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — Marvell 64G bidi D2D named on Samsung HBM base-die real-PHY list (UCIe/NVLink D2D/Broadcom MAX/Elyian) — D2D/Photonic Fabric adjacency color, not Celestial win/loss
 - [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS end-2027 capacity →260k wpm; CPO Insertion-2 test bottleneck; CoPoS MP 2028
 
+- [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive]]: Mojo / Xi Wang microLED fiber-array bottleneck colour
+
+- [[Research/2026-09-17 - NVDA MRVL - d-Matrix NVLink Fusion MGX Raptor - news]]: d-Matrix Fusion attach — UALink containment colour
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — GF–Marvell optical connectivity deepen (soft)
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce CoWoS-L through 2028 — Trainium v3 / 2027 CoWoS-L ASIC colour (EMIB testing soft counterweight)
+- [[Research/2026-09-21 - MRVL - GF SiGe Burlington Optical Capacity Expand - news]]: GF Burlington SiGe capacity expand for pluggable/NPO/CPO — optics/fabric supply path ahead of 6 Oct Investor Day
+
+- [[Research/2026-09-22 - MRVL - ECOC 2nm Optical Demos 3.2T CPO - news]]: ECOC 2nm optical demos (400G/lane PAM4, 800G ZR+MACsec, 1.6T ZR, 102.4T CPO) toward 3.2T — roadmap/demo not shipping; distinct from Burlington SiGe capacity
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — ASIC share 30%→33% of CoWoS; Trainium/Maia/Jalapeño unit ramps; custom/ASIC packaging colour
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: SemiAnalysis — scale-out NIC/switch fabric on weak-link side of hierarchy (pipeline activations, KV torrents); expert A2A stays NVLink-class
+- [[Research/2026-09-25 - NVDA AMAT LRCX - TSMC Jan 2027 Wafer Out Price Floor - news]]: TSMC Jan 2027 wafer-out +3–6% floor — custom silicon cost colour
+- [[Research/2026-09-26 - MRVL - AT&S Kulim Marvell Substrate Expansion - news]]: AT&S names Marvell second Kulim customer (with AMD); Plant 2 + IC-substrate-cores fab under LT commitments
+- [[Research/2026-09-29 - NVDA MRVL - TPU v7 Inferact Beats GB200 56pct - news]]: TPU v7 Inferact megakernels vs GB200 — Google custom-silicon software unlock colour
+
+- [[Research/2026-10-01 - MRVL NVDA - Huawei Hi-ONE NPO Ascend 960 Open CPX - deep-dive]]: Huawei Hi-ONE NPO / Open CPX MSA — optics/custom-silicon colour
+- [[Research/2026-10-03 - MRVL NVDA - Vultr HPE Helios Open Ethernet UALoE - news]]
+- [[Research/2026-10-03 - MRVL - 1.6T Optical DSP Yield Power Ramp - news]]
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA demo-conditions caveat: 3nm 1.6T DSP DesignCon 2025 demo ran very aggressive cooling
+- [[Research/2026-10-07 - MRVL - Investor Day FY31 70-90B FY28 20B Raise - news]] — Investor Day 6 Oct: FY28 ~$20B (from $18B), first FY31 $70–90B (midpoint ~$37.5B interconnect / $10B switch-storage / $30B custom / $2.5B comms); custom FY29 >$12B ("more than triple" FY28); FY31 GM 56–59%, OpM 44–46%, EPS >$30; UALink U115; scale-up optics ~zero revenue today
+
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]] — PhotonCap: MRVL among vendors not in HBF consortium; Photonic Fabric revenue-timing remains Dec checklist watch
+- [[Research/2026-10-12 - MRVL - Mugalli Investor Day Take PT420 FY31 Model - analyst-report]] — Mugalli (attendee, Overweight, PT $420): room read Marvell deep in 2nm Trainium 4 + designing 2nm Maia 400 [1×]; XPU attach 1–2 sockets/XPU at ~$1,000 as custom engine; UALink main customers AWS + AMD [1×]; CY30 EPS path $35+ vs mgmt >$30 vs buyside ~$25
+- [[Research/2026-10-12 - NVDA 000660 DRAM AMAT LRCX - Meta Infra Chief Over 100bn Capex Nuclear 6.5GW - news]] — Meta infra chief (paid partnership): multi-chip portfolio, >1GW Broadcom custom by Q1 2026, separate ranking/LLM and inference/training chips — hyperscaler ASIC demand-category colour, no Marvell socket
+
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — OCP Global Summit week — Marvell named among hyperscaler/rack networking attendees
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]] — MS Tier-2 networking list excludes MRVL — weak match
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]] — Maia design partner not named — weak match
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]] — GF: TPU v9 slip to 1Q28 (MediaTek Core B/I-O, EMIB-T 45–50% yield) leaves Marvell's Google seat intact; FY28→FY29 timing caveat; Alchip Sept +496%
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]] — AWS TorchNeuron raises Trainium developer adoption (weak match: design-partner socket open)
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — Marvell + Mojo Vision named as a microLED program while Credo pivots its first ALC to micro-VCSEL
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]] — 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]] — PECC: Marvell/Celestial Photonic Fabric Memory Appliance pools 16–32 TB DDR5 behind ~1 TB HBM3e across up to 16 hosts; ~6× concurrent conversations is simulation-only, latency pre-silicon; 25–30 m practical reach [Converge Digest]
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]] — Google Cloud A5X bare-metal Vera Rubin NVL72 GA 'coming' November 2026: Virgo scale-out fabric, Managed Lustre with GPUDirect Storage, planned tiered KV-cache offload beyond HBM, sovereign EMEA regions, planned ceiling 960k Rubin GPUs, first customer Ineffable Intelligence [Converge Digest; Google Cloud blog]
+- [[Research/2026-10-26 - NVDA 000660 MRVL - Nvidia Quietly Lowers Vera Rubin HBM4 Bandwidth Up to 26pct NVLink Speeds Also Reduced - news]] — NVLink 6 headline cut 3.6→3.0 TB/s narrows the gap UALink/ESUN must close (colour for Insight #3)
+- [[Research/2026-10-26 - SPCX NVDA NBIS MRVL - Anthropic Files S-1 417B Compute Commitments - news]] — AWS ≥$110.0bn Anthropic commitment to Apr 2036 (up to 5 GW Trainium) — larger Trainium runway, design-partner split unaddressed
+- [[Research/2026-10-26 - AVGO NVDA MRVL NBIS SPCX - BofA Blackstone Citi Morgan Stanley 63B Broadcom XPU SPV for Anthropic Residual Value Support - news]] — Broadcom ~$43B-peak RVS on Anthropic XPU SPV adds a capital axis to the custom-ASIC seat
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]] — Oracle to offer Google TPUs in OCI from 2027 ('multi-year, multi-gigawatt', unsized) plus Cerebras CS-4 and SambaNova SN50 (GPU prefill / RDU decode); first non-Google hyperscale TPU channel
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]] — Alphabet Q3 2026: revenue $127.6B (+25%), Cloud backlog $561B, supply-constrained and renting third-party bridging compute from end-Q3; capex $51.4B vs ~$55.1B expected, 2027 capex to 'increase significantly'; TPU merchant-system channel (~100 customers, Oracle, Crux AI/Blackstone JV, customer DCs, TorchTPU with Meta); FCF −$9.1B; −$8.2B OI&E mostly SpaceX mark; GAAP EPS $2.12 vs adjusted $2.67 (LSEG) — sources disagree on basis [Investing.com transcript + CNBC]
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]] — Microsoft FQ1 FY27: Azure +48% cc, Q2 Azure guide 49–50%; capex incl. finance leases $45.2B vs $50.67B expected (delayed GPU-as-a-service deliveries pushed to H2), ~75% short-lived GPU/CPU; commercial bookings −12% y/y, commercial RPO flat at $677B; FCF −27%; CNBC forward-capex figures internally inconsistent [CNBC + ZeroHedge]
+
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI call — HBM/memory fab ops context only; no Marvell custom-silicon content
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E 57.91x→58.77x (Δ1.5). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$226B→~$214B (Δ-5.5). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$248B→~$226B (Δ-9.1). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261015-012702)]]
+- [[Research/2026-10-15 - MRVL - Alaska E 3.2T Protocol-Aware Retimer UALink ESUN Sampling - news]]: Alaska E 3.2T protocol-aware retimer (Ethernet/UALink/ESUN) + Alaska A 1.6T AEC DSP >6m sampling — conviction unchanged (medium): copper scale-up SKU stack, sampling≠revenue; CLOSE UALink path unchanged.
+
+### 2026-10-09
+- Addressed user callouts: 1.6T 'lead' is first-to-silicon (Nova/Ara vs Taurus), not shown 2026 unit share; Samsung-yield and SNR/SerDes channels agree only that the ramp is impaired — conviction unchanged (medium), no trigger fired.
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$225B→~$248B (Δ10.1). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue (TTM) ~21.5x→~24.0x (Δ11.5). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$201B→~$227B (+13.0%). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: Scale-out fabric placed on amortized/weak-link side of MoE hierarchy (KV + pipeline) while expert A2A stays scale-up — conviction impact: unchanged (secondary networking color)
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$184B→~$201B. Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20260917-005936).md]]
 ### 2026-04-23
 - Initial thesis created. Conviction: medium — structural hyperscaler second-source positioning real but execution credibility (Trainium 3 loss) + priced-in bull case (stock +168% TTM, forward P/E 36x) offsetting. Origin: [[Research/2026-04-23 - Insight Surface Scan.md]] Opportunity 5.
 
@@ -502,3 +620,103 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 ### 2026-09-08
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: Named on Samsung HBM base-die D2D PHY list — supportive adjacency, not a design-win print — conviction unchanged (medium).
 - [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS 260k + CPO Insertion-2/3 test bottleneck — optics/custom attach timing constraint; tool lead times ~2y — conviction unchanged (medium).
+
+### 2026-09-12
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: Augmented — named only in PhotonCap prior NVIDIA photonics-bets series, not scored on quantum map card — conviction unchanged.
+
+### 2026-09-17
+- [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]: Same InferenceX best-vs-best frame questions custom-accelerator open-inference share vs NVIDIA rack tokens/$ — conviction unchanged (Celestial/PO triggers untouched).
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Korea optics blank — COLORZ 800 / Orion / Teralynx as DCI and packet-switch seats, not Photonic Fabric POs — evidence-touch only — conviction unchanged.
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: IA market memo Alphawave/SerDes colour soft adjacency for custom silicon networking — conviction unchanged.
+- Cross-thesis signal via [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]: custom open-inference share assumption pressured by NVL72 best-vs-best tokens/$ — Review §Industry Context / §Bear Case.
+
+### 2026-09-18
+- [[Research/2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive]]: PhotonCap — Mojo Vision largest-investor / Xi Wang fiber-array bottleneck colour on microLED ALC economics; not near-term P&L — conviction unchanged (medium).
+- [[Research/2026-09-17 - NVDA MRVL - d-Matrix NVLink Fusion MGX Raptor - news]]: d-Matrix Raptor into NVLink Fusion/MGX — Fusion containment set widens again (post-MediaTek); Insight #3 restated; UALink/XConn/ESUN hedge remains the watch — conviction unchanged (medium).
+
+### 2026-09-20
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — GF–Marvell next-gen optical connectivity collab = soft optics/connectivity backdrop only; no silicon-photonics ASP print — conviction unchanged.
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce — AWS Trainium v3 from 2H26 + expected CoWoS-L ASIC adoption 2027; AWS also testing EMIB (overflow/dual-source) — Trainium/custom-silicon packaging colour only — conviction unchanged (medium).
+
+### 2026-09-21
+- [[Research/2026-09-21 - MRVL - GF SiGe Burlington Optical Capacity Expand - news]]: GF–Marvell multi-year Burlington SiGe capacity expand for next-gen pluggables + NPO/CPO (200G/lane; roadmap toward higher); no $/wafer volumes — corroborates owned electro-optics / fabric leg; not a PO or guide raise — conviction unchanged (medium).
+
+### 2026-09-22
+- [[Research/2026-09-22 - MRVL - ECOC 2nm Optical Demos 3.2T CPO - news]]: ECOC industry-first 2nm optical demos (400G/lane PAM4, live 800G ZR+MACsec, 1.6T ZR, 102.4T CPO @200G/lane) toward 3.2T — roadmap/demo not shipping/PO; distinct from Burlington capacity — conviction unchanged (medium).
+### 2026-09-23
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — CoWoS mix shifts to ASIC/CPU (ASIC 30%→33%); Trainium/Maia/Jalapeño unit colour — custom/ASIC packaging adjacency, not optics-share print — conviction unchanged (medium).
+
+### 2026-09-25
+- [[Research/2026-09-25 - NVDA AMAT LRCX - TSMC Jan 2027 Wafer Out Price Floor - news]]: TSMC Jan 2027 wafer-out +3–6% floor — custom/ASIC silicon cost pass-through colour (not optics print) — conviction unchanged (medium).
+
+### 2026-09-26
+- [[Research/2026-09-26 - MRVL - AT&S Kulim Marvell Substrate Expansion - news]]: AT&S — Marvell named previously unnamed second Kulim customer alongside AMD; Plant 2 fit-out + new IC-substrate-cores/advanced-packaging fab under long-term commitments — substrate lock-in colour (ramp timing open) — conviction unchanged (medium).
+
+### 2026-09-29
+- [[Research/2026-09-29 - NVDA MRVL - TPU v7 Inferact Beats GB200 56pct - news]]: Inferact open megakernels unlock TPU v7 ~56% vs stock-vLLM GB200 on Kimi K3 — Google custom-silicon software-path colour (no MRVL socket/$ disclosure) — conviction unchanged (medium).
+
+### 2026-10-01
+- [[Research/2026-10-01 - MRVL NVDA - Huawei Hi-ONE NPO Ascend 960 Open CPX - deep-dive]]: LeiPhone — Huawei Hi-ONE NPO 7.2T + Ascend 960 SuperPoD + Open CPX MSA standards politics — custom-silicon/optics interconnect competitive colour (no MRVL socket disclosure) — conviction unchanged (medium).
+
+### 2026-10-03
+- [[Research/2026-10-03 - MRVL NVDA - Vultr HPE Helios Open Ethernet UALoE - news]]: HyperFRAME — Vultr/HPE Helios UALoE + Tomahawk 6 scale-up Ethernet; HPE AI networking >$1B/2yr, tray orders >$200M — open Ethernet scale-up TAM colour for merchant switch/DSP adjacency — conviction unchanged (medium).
+- [[Research/2026-10-03 - MRVL - 1.6T Optical DSP Yield Power Ramp - news]]: Asia Tech Research — 1.6T optical DSP small-batch through ≥Q3; Samsung foundry (~2/3 MRVL DSP) yield/power lag vs AVGO 100% TSMC; volume MP Q4'26/early'27 — owned electro-optics ramp risk colour — conviction unchanged (medium).
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap — DSP/switch engines packaging-and-test constrained vs undifferentiated optics supercycle — conviction unchanged.
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang — NPO/CPO path remap; optical-test toll persists across architectures — conviction unchanged.
+
+### 2026-10-06
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA demo-conditions caveat — the 3nm 1.6T optical DSP DesignCon 2025 demo used very aggressive cooling; discount demo specs against production thermals into Investor Day (6 Oct). No thesis element contradicted — conviction unchanged (medium).
+
+### 2026-10-07
+- [[Research/2026-10-07 - MRVL - Investor Day FY31 70-90B FY28 20B Raise - news]]: both FY28 raises (Aug, Oct) are connectivity-led and ~60% of the FY31 midpoint is interconnect + switching/storage — challenges §Summary / Insight #1 weighting (risk migrates from custom-seat churn to connectivity-ramp execution; largest unproven leg is scale-up optics = Insight #2 Celestial binary); the 56–59% GM range straddles the Insight #4 ≥58% falsifier (mgmt: connectivity mix pushes GM up, custom dilutive); UALink U115 at a hyperscaler supports Insight #3 / OQ#4; HIGH #2 / CLOSE #3 (Trainium) untouched — not named; HIGH #3 Celestial colour only, no PO; CLOSE #1 not breached but implied FY28 custom ~<$4B [est.] leaves a thin margin vs the $3.6B line; Bull Case valuation bands (built on FY28 $16.5B) sit below the $282 tape — refresh flagged, no trigger fired — conviction unchanged (medium).
+
+### 2026-10-10
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]]: no direct Marvell content — memory-fab PI/labor context only; skip substantive — conviction unchanged (medium).
+
+### 2026-10-11
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]]: HBF consortium absence + Photonic Fabric timing watch; no merchant-GPU HBF support signal — conviction unchanged (medium).
+
+### 2026-10-12
+- [[Research/2026-10-12 - MRVL - Mugalli Investor Day Take PT420 FY31 Model - analyst-report]]: Mugalli room read puts Marvell in 2nm Trainium 4 and Maia 400 design [1×, no mgmt attribution] — positive colour on Insight #5 / CLOSE #3 (unresolved until re:Invent); XPU attach (1–2 sockets × ~$1,000) reframes Insight #1 custom risk toward unit-driven attach (new OQ#9); AWS + AMD named UALink customers supports Insight #3 / OQ#4; $420 PT ≈12–14× CY30 EPS [est.] repeats the stale Bull-band flag — conviction unchanged (medium).
+- [[Research/2026-10-12 - NVDA 000660 DRAM AMAT LRCX - Meta Infra Chief Over 100bn Capex Nuclear 6.5GW - news]]: Meta infra chief (paid interview) — custom silicon runs alongside merchant (Nvidia/AMD/Arm; Broadcom >1GW custom), separate ranking/LLM and inference/training chips — confirms the hyperscaler ASIC category is large and parallel, no Marvell socket/ASP — conviction unchanged (medium).
+
+### 2026-10-13
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: TrendForce Radar 005 Week Ahead — OCP Global Summit (12–15 Oct) lists Marvell with hyperscalers/NVIDIA/AMD/Broadcom — calendar colour only — conviction unchanged (medium).
+
+### 2026-10-18
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: weak match — MRVL absent from MS Tier-1/Tier-2 lists; no HIGH/LOW/CLOSE leg touched — conviction unchanged (medium).
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]]: weak match — Maia design partner not named — conviction unchanged (medium).
+
+### 2026-10-20
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]: GF says the TPU v9 slip (1Q28) leaves Marvell's Google seat intact → supports Bull Case driver #1 (Google MPU + inference TPU) on share, adds an FY28→FY29 timing caveat → Catalysts bullet; Alchip Sept +496% hints Trainium volume may flow via Alchip [est.]; HIGH leg 1 (signed Google contract) not touched — conviction unchanged (medium).
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]]: weak match — easier PyTorch adoption lifts Trainium utilisation for whichever design partner holds the socket; no Marvell volume figure — conviction unchanged (medium).
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: Marvell 400G SerDes demo on a Keysight DCA-X gave no measurable TDECQ even with averaging; 448G PAM4/PAM6 undecided; slow-and-wide eats short reach → challenges Bull Case #5 (1.6T DSP share through Ara) and sharpens Insight #1 ('no merit win'); single-observer signal, LOW #3 not fired; Insight #3 OCP observable still open — conviction unchanged (medium).
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — USFP (NVIDIA + Cisco, 400G/lane) shows pluggables keep a roadmap alongside CPO; mild support for the optics adjacency — conviction unchanged (medium).
+
+### 2026-10-23
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: weak match — Marvell's Mojo Vision microLED path now has a short-reach peer (Credo) pivoting to micro-VCSEL; colour for the Mojo / fibre-array notes, no change to DSP/LPO insights — conviction unchanged (medium).
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: Nvidia-directed SPIL CPO engine ramp 15× by mid-2027 (then ~2× again by end-2028) removes DSP retimers on Nvidia scale-out ports — mix-shift risk to the switch-side optics-DSP pool, adjacent to the LOW 'DSP→LPO >35% share loss' leg (not fired); base for 15× undisclosed; custom-silicon and Celestial legs unaffected — conviction unchanged.
+
+### 2026-10-24
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: weak match — 22 Oct cost-of-capital sell-off; no MRVL datapoint — conviction unchanged.
+- [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]: PFMA (16–32 TB DDR5 behind ~1 TB HBM3e, up to 16 hosts, CXL card path) supports Insight #2 on product definition only; ~6× result simulation-only, latency pre-silicon; ⚡ HIGH leg 3 (PO or on-schedule end-2026 tape-out) evidence-touched, not fired; LOW leg 4 not touched; press for working silicon at Q3 FY27 print — conviction unchanged (medium).
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: Patel ranks optics the #3 bottleneck (lasers/fibre short beyond a ~2028 CPO ramp) → supports Insight #2; Marvell named among design houses whose margins hyperscalers want to strip → fits Insight #1 — conviction unchanged (medium).
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]]: weak match — A5X runs on Google's Virgo fabric (Falcon mention single-source); no MRVL content — conviction unchanged.
+
+### 2026-10-27
+- [[Research/2026-10-26 - AVGO NVDA MRVL NBIS SPCX - BofA Blackstone Citi Morgan Stanley 63B Broadcom XPU SPV for Anthropic Residual Value Support - news]]: Broadcom's RVS-backed XPU SPV challenges the 'alternate seat by elimination' variant on a new capital axis → new Outstanding Question #10; no Conviction Trigger fires — conviction unchanged (medium).
+- [[Research/2026-10-26 - NVDA 000660 MRVL - Nvidia Quietly Lowers Vera Rubin HBM4 Bandwidth Up to 26pct NVLink Speeds Also Reduced - news]] + [[Research/2026-10-26 - SPCX NVDA NBIS MRVL - Anthropic Files S-1 417B Compute Commitments - news]]: NVLink 6 −17% headline marginally helps the XConn/ESUN hedge (CLOSE #4 framing); AWS 10-yr Trainium commitment grows the prize while Marvell's share stays unaddressed (CLOSE #3 / HIGH #2 untouched) — conviction unchanged (medium).
+
+### 2026-10-28
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]]: low signal — external TPU volume flows to Google's compute-die partners (Broadcom 8t, MediaTek 8i per vault), not Marvell; LOW #2 untouched — conviction unchanged (medium).
+
+### 2026-10-29
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]]: Low signal, mildly challenging by omission: Broadcom named (Anthropic 'directly and via Broadcom'), Marvell not; HIGH leg #1 not advanced, LOW leg #2 not fired; 2027 TPU-system ramp enlarges the pool for the second-source seat — conviction unchanged.
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]]: Low signal — no Maia/custom ASIC/optics disclosure; volume-only read for DSP/optics attach — conviction unchanged.
+

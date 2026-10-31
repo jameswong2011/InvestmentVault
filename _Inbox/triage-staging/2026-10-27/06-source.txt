@@ -1,0 +1,26 @@
+=== PRIMARY: GlobeNewswire, Applied Materials press release, 26 Oct 2026 16:30 ET ===
+Applied Materials to Increase its Strategic Investment in BE Semiconductor Industries
+Applied enters into agreement to increase its investment to approximately 20 percent of outstanding shares, reinforcing the companies' long-term strategic partnership in advanced packaging
+
+SANTA CLARA, Calif., Oct. 26, 2026 (GLOBE NEWSWIRE) -- Applied Materials, Inc. (Nasdaq: AMAT) today announced it is increasing its investment in BE Semiconductor Industries N.V. (Besi) (Euronext Amsterdam: BESI), a leading manufacturer of assembly equipment for the semiconductor industry, to approximately 20 percent of Besi's outstanding shares. The share purchase would add to Applied Materials' current investment in Besi, which Applied initially made in April 2025.
+
+The companies have a longstanding strategic collaboration, which began in 2020 and was recently expanded with Besi joining Applied Materials' EPIC Center as an Innovation Partner. The expanded partnership extends the companies' co-innovation beyond hybrid bonding into new interconnect architectures and applications supporting the semiconductor industry's AI-driven scaling roadmap. Areas of collaboration include next-generation 3D IC scaling, logic and memory integration, scaling of thermo-compression bonding and new die-on-wafer, die-on-die and die-on-panel integration platforms.
+
+"Applied Materials is adding to its investment in Besi as hybrid bonding technology and next-generation interconnect architectures become increasingly critical enablers of energy-efficient AI compute performance," said Dr. Prabu Raja, President of the Semiconductor Products Group at Applied Materials. "We also look forward to furthering our strategic collaboration with Besi and delivering the innovative products and technologies our customers need to scale AI systems."
+
+Applied Materials has entered into an accelerated share purchase agreement for the Besi shares, and the delivery of the shares is subject to the expiration or termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended (the HSR Act).
+
+Applied Materials views its investment in Besi as long term. Applied currently has no intention to increase its investment in Besi beyond approximately 20 percent, and Applied does not intend to seek board representation at Besi.
+
+Forward-Looking Statements This press release contains forward-looking statements regarding the purchase of Besi shares by Applied Materials. These statements and their underlying assumptions are subject to risks and uncertainties. Factors that could cause actual results to differ materially from those expressed or implied by such statements include the expiration or termination of the applicable waiting period under the HSR Act and the risks and uncertainties described in our filings with the Securities and Exchange Commission, including our most recent Forms 10-K, 10-Q and 8-K.
+=== SECONDARY 1: CNA (Reuters), 26 Oct 2026 — https://www.channelnewsasia.com/business/applied-materials-raise-besi-stake-about-20-6494426 ===
+Applied Materials to raise BESI stake to about 20%
+Applied Materials said on Monday it plans to raise its stake in Dutch company BE Semiconductor Industries (BESI) to about 20 per cent from 9 per cent, deepening a partnership focused on advanced chip-packaging technologies used in AI applications.
+Applied Materials, BESI's largest shareholder since buying a 9 per cent stake in April 2025, said it entered into an accelerated share purchase agreement for the semiconductor equipment maker's additional shares, subject to US antitrust review.
+The expanded partnership will focus on new chip-connection and packaging technologies aimed at supporting next-generation AI semiconductors.
+Applied Materials said it does not plan to raise its stake beyond about 20 per cent or seek board representation at BESI.
+The companies have collaborated since 2020 on hybrid bonding technology, a key advanced packaging technique used in high-performance chips.
+
+=== SECONDARY 2: StockTitan, AMAT 8-K Item 8.01 (filed 26 Oct 2026) — https://www.stocktitan.net/sec-filings/AMAT/8-k-applied-materials-inc-de-reports-material-event-8c31e2035f44.html ===
+On October 26, 2026, Applied Materials, Inc. ("Applied") entered into an accelerated share purchase agreement (the "Agreement") to acquire shares of common stock of BE Semiconductor Industries N.V. ("Besi"), a Dutch public limited company. When combined with Applied's existing ownership of Besi shares, Applied would own approximately 20% of the outstanding shares of the common stock of Besi following the purchase under the Agreement. The delivery of Besi shares pursuant to the Agreement is subject to the expiration or termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended (the "HSR Act").
+StockTitan historical context: EPIC Center launch Oct 12, AMAT 24h move -6.7%.

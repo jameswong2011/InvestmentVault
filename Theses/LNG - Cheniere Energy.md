@@ -7,7 +7,7 @@ conviction: medium
 sector: LNG & Natural Gas Infrastructure
 ticker: LNG
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # LNG — Cheniere Energy
@@ -141,8 +141,8 @@ Asian demand provides the structural growth driver. Japan and South Korea (combi
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$294 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
-| Market Cap | ~$62B | ~210M diluted shares |
+| Stock Price | $299.77 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
+| Market Cap | ~$61.9B | ~210M diluted shares |
 | Enterprise Value | ~$83B | Including ~$26.5B debt |
 | Trailing EV/EBITDA | 10.0x | In line with 5-year avg ~9.8x |
 | FY2025 Revenue | $19.6B | +26% YoY |
@@ -228,7 +228,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 - [[Research/2026-08-13 - BE VRT - US Grid Constraints 40GW BTM Datacenter 2028 - deep-dive]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $283.36→$299.77 (Δ5.8). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$59.6B→~$58.5B (Δ-1.8). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $271.90→$284.21 (Δ4.5). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$56B→~$57.0B (Δ1.7). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$59B→~$56B (Δ-4.8). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$56B→~$59B (+5.0%). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$62B→~$56B. Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$272→~$294. Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20260902-220132)]]
 ### 2026-04-15 (Major restructure)

@@ -1,0 +1,61 @@
+01-nebius-price-hike.md
+Research/2026-09-17 - NBIS - Nebius Oct1 On-Demand GPU Price Hike - news.md
+rc=0
+VERDICT: PASS
+VERDICT: PASS
+note: Research/2026-09-17 - NBIS - Nebius Oct1 On-Demand GPU Price Hike - news.md | mode: url | source_type: news | body_words: 2121 | source_words: 1292
+all checks passed
+
+
+02-huawei-ascend.md
+Research/2026-09-17 - NVDA 000660 - Huawei Ascend 960 SuperPoD NPO Roadmap - news.md
+rc=0
+VERDICT: PASS
+VERDICT: PASS
+note: Research/2026-09-17 - NVDA 000660 - Huawei Ascend 960 SuperPoD NPO Roadmap - news.md | mode: url | source_type: news | body_words: 1905 | source_words: 3005
+all checks passed
+
+
+03-samsung-memory.md
+Research/2026-09-16 - 000660 SNDK - Samsung Memory Boom 100T OP HBM4 Share - news.md
+rc=0
+VERDICT: PASS
+VERDICT: PASS
+note: Research/2026-09-16 - 000660 SNDK - Samsung Memory Boom 100T OP HBM4 Share - news.md | mode: url | source_type: news | body_words: 2023 | source_words: 855
+all checks passed
+
+
+04-coreweave-40mmw.md
+Research/2026-09-17 - NBIS - CoreWeave 40M per MW Short Contracts Pricing - news.md
+rc=0
+VERDICT: PASS
+VERDICT: PASS
+note: Research/2026-09-17 - NBIS - CoreWeave 40M per MW Short Contracts Pricing - news.md | mode: url | source_type: news | body_words: 1810 | source_words: 767
+all checks passed
+
+
+05-dmatrix-fusion.md
+Research/2026-09-17 - NVDA MRVL - d-Matrix NVLink Fusion MGX Raptor - news.md
+rc=0
+VERDICT: PASS
+VERDICT: PASS
+note: Research/2026-09-17 - NVDA MRVL - d-Matrix NVLink Fusion MGX Raptor - news.md | mode: url | source_type: news | body_words: 1847 | source_words: 735
+all checks passed
+
+
+06-asml-highna.md
+Research/2026-09-17 - LRCX AMAT KLAC 000660 - ASML High-NA Industry Adoption - news.md
+rc=0
+VERDICT: PASS
+VERDICT: PASS
+note: Research/2026-09-17 - LRCX AMAT KLAC 000660 - ASML High-NA Industry Adoption - news.md | mode: url | source_type: news | body_words: 1897 | source_words: 643
+all checks passed
+
+
+07-amat-india.md
+Research/2026-09-17 - AMAT - Applied Materials 5B India Vision 2035 - news.md
+rc=0
+VERDICT: PASS
+VERDICT: PASS
+note: Research/2026-09-17 - AMAT - Applied Materials 5B India Vision 2035 - news.md | mode: url | source_type: news | body_words: 1987 | source_words: 661
+all checks passed

@@ -7,7 +7,8 @@ conviction: low
 sector: Consumer Telehealth
 ticker: HIMS
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, web research)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3941
 ---
 
 # HIMS — Hims & Hers Health
@@ -122,7 +123,7 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$28.44 | Apr 14, 2026; down ~37% from Jan 2026 |
+| Stock Price | $27.93 | Apr 14, 2026; down ~37% from Jan 2026 |
 | Market Cap | ~$6.3B | Estimated |
 | FY2025 Revenue | $2.35B | +59% YoY |
 | Q4 2025 Revenue | $617.8M | +28.4% YoY; in-line with estimates |
@@ -131,7 +132,7 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 | FY2025 FCF | $57M | Collapsed from $198M (FY2024); $243M capex |
 | Subscribers | 2.5M | +13% YoY |
 | Monthly ARPU | $83 | +19% YoY |
-| Gross Margin | 65% | -5pp from mix shift and international |
+| Gross Margin | 64.7% | -5pp from mix shift and international |
 | Subscription Revenue | >90% | Recurring |
 | Cohort Retention | 85% | Long-lived |
 | Personalized Plans | 58% | Of subscribers |
@@ -146,7 +147,7 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 | 2030 Revenue Target | $6.5B | Management guidance |
 | 2030 EBITDA Target | $1.3B | Management guidance |
 | P/S (TTM) | ~1.5x | Compressed from ~2.2x (Jan 2026) |
-| P/E | ~-47x | Compressed from ~42x (Jan 2026) |
+| P/E | ~-49.8x | Compressed from ~42x (Jan 2026) |
 | Analyst Consensus | Hold (69%) | 23% Strong Buy, 8% Buy; avg. PT ~$29-30 |
 
 ## Management and culture
@@ -230,7 +231,29 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (GLP-1-
 - [FDA 30 Warning Letters (Mar 2026)](https://natlawreview.com/article/fda-tightens-belt-glp-1-compounding-escalating-threat-enforcement)
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.6B→~$6.3B (Δ-4.8). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.4B→~$6.6B (Δ2.7). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.6B→~$6.4B (Δ-2.6). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.8B→~$6.6B (Δ-3.6). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: P/E ~-46.0x→~-49.8x (Δ-8.2). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$28.05→~$29.45 (+5.0%). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: P/E ~-47x→~-46.0x. Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: P/E ~32x→~-47x. Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20260902-220527)]]
 ### 2026-04-15

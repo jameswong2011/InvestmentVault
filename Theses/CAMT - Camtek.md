@@ -7,7 +7,7 @@ conviction: medium
 sector: Advanced Semi Metrology
 ticker: CAMT
 source: Camtek Q1 2026 results (May 12 2026 earnings + PR) + FY2025 record results (Feb 2026) + Q1 2026 order announcements (OSAT >$90M, >$260M HBM VPA, late-June >$105M) + vault synthesis ([[Sectors/Advanced Semi Metrology]], [[Theses/ONTO - Onto Innovation]], [[Theses/KLA - KLA Corporation]]); web research 2026-07-11
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # Camtek
@@ -70,6 +70,9 @@ Founded **1987 in Migdal HaEmek, Israel**, beginning in printed-circuit-board au
 
 ## Industry Context
 
+
+**2026-10-15 company print (synced).** Pre-announce 14 Oct 2026: **Q3’26 revenue $160–161M** (+27% YoY, slightly above guide), **Q4’26 ~$180M** (+40% YoY), **FY2026 ~$595M**; **YTD orders >$800M** with deliveries through 2026 into 2027; initial **2027 revenue outlook >$800M** (~+35%). CEO ties record intake to **AI advanced-packaging** demand and next-gen **Hawk / Eagle G5**. Validates the AP-inspection growth sleeve of the draft thesis; still a specialist adjacency vs KLA’s front-end qualification-gate monopoly. Per [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]].
+
 Camtek sits in **advanced-packaging process control**, the inspection + 3D-metrology sub-stratum of the back-end, and the fastest-growing pocket of a fast-growing category (process control is rising from ~9% of WFE at 28nm toward 16-19% at 2nm/HBM4 because every architectural transition adds inspection passes without removing any; full treatment in [[Sectors/Advanced Semi Metrology]]). The defining structural fact of the sub-sector: **process control is not one market.** It is a leading-edge inspection monopoly (KLA, 56-63% process-control share, defect-library + Klarity/RAPID software moat) bolted to a contestable metrology field (Nova, ONTO) and an emerging advanced-packaging battleground (Camtek, ONTO) that KLA is now invading from the top.
 
 **Where Camtek sits and who has leverage:**
@@ -90,11 +93,11 @@ Camtek sits in **advanced-packaging process control**, the inspection + 3D-metro
 |:---|:---|:---|
 | Market Cap | ~$6.0B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
 | Enterprise Value | ~$6.26B | Net cash ~$362M (~$670M cash − ~$488M convertibles) |
-| EV/Revenue | ~12.6x | On ~$499M TTM revenue |
-| Forward P/E | ~35x | NTM; on rising 2027 estimates (consensus $663M, MS $716M) |
-| Trailing P/E | ~160x | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
-| EV/EBITDA | ~210x | ~$130-140M EBITDA TTM |
-| Revenue Growth | +16% | $429M (FY24) → $496.1M (FY25) → ~$560-570M (FY26E implied by H2 >25% vs H1) |
+| EV/Revenue | ~14.6x | On ~$499M TTM revenue |
+| Forward P/E | ~35.5x | NTM; on rising 2027 estimates (consensus $663M, MS $716M) |
+| Trailing P/E | ~192x | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
+| EV/EBITDA | ~249x | ~$130-140M EBITDA TTM |
+| Revenue Growth | +15.6% | $429M (FY24) → $496.1M (FY25) → ~$560-570M (FY26E implied by H2 >25% vs H1) |
 | Gross Margin | ~50.0% | Q1'26 51%; structurally below KLA (~62%) and ONTO/Nova |
 | Operating Margin | ~23.2% | Non-GAAP; the Q1 dip is the cyclical-beta tell |
 | FCF Yield | ~0.0% | FY25 FCF ~$112M on ~$6.6B cap; low yield = premium multiple |
@@ -151,6 +154,8 @@ The world where CAMT loses money: you buy a "de-rated" ~37x specialist, the HBM 
 | **2027** | Hybrid-bonding volume ramp; HBM5 metrology tool-of-record decisions | Two-way | The structural intensity-step payoff (or share loss) — Insight #5 |
 | **Ongoing** | BIS China SME rule changes; Skyverse/domestic OSAT wins | Negative bias | The China double-cut; the single biggest structural bear vector |
 
+- **Early-Nov Q3 full print + SEMICON West longer-term model** — confirm order mix (AP vs other) and whether >$800M 2027 outlook holds with Hawk/Eagle G5 ramp. Per [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]].
+
 ## Risks
 
 **Thesis risks** (the investment case is wrong):
@@ -197,6 +202,8 @@ The world where CAMT loses money: you buy a "de-rated" ~37x specialist, the HBM 
 
 ## Related Research
 
+- [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]]
+
 - [[Sectors/Advanced Semi Metrology]]: sector home; the KLA-vs-trio (Nova/Camtek/ONTO) framing, per-company deep dives, "AP collision resolves on resolution not price," China-substitution-asymmetry insight; the prior house view that Camtek is over-valued near KLA (partly corrected by the de-rate here)
 - [[Theses/ONTO - Onto Innovation]]: the direct AP-inspection competitor and mirror-image trade (ONTO re-rated up, Camtek de-rated down); the China-asymmetry insight (ONTO export-blocked from China AP where Camtek ships); ONTO has panel litho, Camtek does not
 - [[Theses/KLA - KLA Corporation]]: the process-control benchmark + the high-end-AP competitor invading Camtek's niche from the top; the ~$4B service annuity Camtek lacks; the compounder-vs-specialist contrast
@@ -211,9 +218,34 @@ The world where CAMT loses money: you buy a "de-rated" ~37x specialist, the HBM 
 - [[AI Bubble Risk and Semiconductor Valuations]]: the AI-capex-deflation scenario that is Camtek's dominant position risk (multiple compression on a high-beta specialist)
 - [[Mental Models/Industry - Semiconductors]]: #2 (qualification-gate: Camtek partial, HBM-metrology near-gate), #10 (anchor-customer survival test), #13/#14 (classify: semi-cyclical specialist), #16 (China bifurcation barbell)
 - [[Mental Models/Lens - Value Layer Monopoly]]: layer = HBM/AP 3D metrology; STRONG in-niche, disqualified on falling-switching-costs (China) + political ceiling (export controls)
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: new metrology need for internal 3D DRAM layers; vendor fit unproven [VB read]
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.1B→~$6.0B (Δ-1.6). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.2B→~$6.1B (Δ-1.7). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$7.0B→~$6.2B (Δ-12.1). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20261015-012702)]]
+- [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]]: Camtek pre-announce — Q3 $160–161M / Q4 ~$180M / FY26 ~$595M; YTD orders >$800M; 2027 outlook >$800M on AI AP — conviction unchanged (medium, draft): company print validates AP growth sleeve.
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$7.2B→~$7.0B (Δ-3.2). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Trailing P/E ~170x→~192x (Δ13.1). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.3B→~$6.9B (+9.1%). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: Forward P/E ~35x→~37.6x. Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 8 metrics updated, 2 material. Largest Δ: EV/EBITDA ~45x→~210x. Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20260902-221159)]]
 ### 2026-07-11
@@ -228,3 +260,10 @@ The world where CAMT loses money: you buy a "de-rated" ~37x specialist, the HBM 
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); AP optionality already in the multiple. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: draft — internal 3D-layer metrology is an open category (TEM-bound today); Camtek fit unproven [VB read, est.] — conviction unchanged (medium).
+
+### 2026-10-29
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: Cross-thesis signal via [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: KLA says AP process-control systems (~$1.1B CY26, +>70%) grew ~2x the AP market — a management share claim against Camtek's AP inspection share; unmeasured. Review §Risks — conviction unchanged.
+

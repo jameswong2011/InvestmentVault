@@ -9,11 +9,12 @@
   <key>ProgramArguments</key>
   <array>
     <string>/bin/bash</string>
-    <string>/Users/alexcohen/InvestmentVault/.claude/schedule/run-vault-skill.sh</string>
+    <string>/Users/alexcohen/InvestmentVault/.claude/schedule/run-grok-skill.sh</string>
     <string>lint</string>
   </array>
 
-  <!-- Sunday 20:00 local time — 2h after /catalyst so the two never overlap. -->
+  <!-- Sunday 20:00 local time — 2h after /catalyst so the two never overlap.
+       Same grok runner as the other weekly jobs. -->
   <key>StartCalendarInterval</key>
   <dict>
     <key>Weekday</key><integer>0</integer>

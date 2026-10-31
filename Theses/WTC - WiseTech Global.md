@@ -8,7 +8,8 @@ sector: Logistics & Supply Chain Software
 ticker: WTC
 fmp_symbol: WTC.AX
 source: Multi-source synthesis (ChatGPT deep research, Grok analysis, WiseTech investor presentations, web research April 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5832
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
 > **Prompt:** *What is the product and revenue synergies opportunity available from combining E2Open and CargoWise.*
@@ -325,9 +326,9 @@ Last-Mile / Delivery → Consignee
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $37.65 | As of April 13, 2026; down ~60% from 2024 highs |
+| Stock Price | $41.05 | As of April 13, 2026; down ~60% from 2024 highs |
 | Shares Outstanding | 336.1M | |
-| Market Cap | $12.7B | Governance-driven discount; was ~A$33B pre-scandal |
+| Market Cap | $13.7B | Governance-driven discount; was ~A$33B pre-scandal |
 | Net Debt | ~A$3.2B | E2open acquisition entirely debt-funded |
 | Enterprise Value | ~A$16.5B (~US$10.7B) | |
 | EV/Revenue (FY2026E) | ~7.5x | On guided US$1.39-1.44B; historically traded 20-30x |
@@ -470,7 +471,29 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 - [[Research/2026-08-15 - WTC - Stress Test]]: HIGH monitoring; no triggers; ASIC/governance; /status followup
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $39.77→$41.05 (Δ3.2). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $33.55→$39.77 (Δ18.5). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $32.09→$33.55 (Δ4.5). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $32.46→$32.09 (Δ-1.1). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $32.34→$32.46 (Δ0.4). Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20260930-003642)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $32.27→$32.34 (+0.2%). Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $12.7B→$10.9B. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: FY2026 Revenue Guidance US$1.39-1.44B→$2.06B. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20260902-221042)]]
 - **2026-04-14**: Initial thesis created from ChatGPT deep research on CargoWise freight forwarding monopoly — conviction unchanged, Bloomberg Terminal-like lock-in thesis established.

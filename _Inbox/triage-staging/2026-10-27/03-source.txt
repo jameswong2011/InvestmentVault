@@ -1,0 +1,59 @@
+=== PRIMARY: Wccftech — NVIDIA Quietly Lowers Vera Rubin HBM4 Bandwidth By Up To 26%, NVLink Speeds Also Reduced (Sebastian Castellanos, Oct 26, 2026 08:49 EDT) ===
+
+NVIDIA has quietly revised the specifications of its next-generation Vera Rubin AI computing platform, reducing HBM4 memory bandwidth and sixth-generation NVLink bandwidth across multiple configurations while increasing scale-out networking capabilities. Interestingly, the changes appear to have been made over a month ago, rather than being introduced recently.
+
+The revisions, highlighted by Guru3D and ITHome, are confirmed by comparing NVIDIA's current Vera Rubin NVL72 specifications against archived versions of the same webpage.
+
+Specifically, Wayback Machine snapshots from September 1 and September 11, 2026, reveal that NVIDIA revised the published specifications sometime between those dates, without making a public announcement.
+
+NVIDIA Vera Rubin specs on an archived version of the official specs site, on September 1. (Table: Vera Rubin NVL72 20.7 TB HBM4 at 1,580 TB/s; Vera Rubin Superchip 576 GB HBM4 at 44 TB/s; Rubin GPU 288 GB HBM4 at 22 TB/s.)
+
+NVIDIA Vera Rubin specs on an archived version of the official specs site, on September 11. Notice the lower memory bandwidth figures. (NVL72: 72 Rubin GPUs and 36 Vera CPUs, 3,600 PFLOPS NVFP4 inference.)
+
+As we previously reported following NVIDIA's GTC 2026 presentation, each Rubin GPU was originally advertised with 288 GB of HBM4 memory delivering 22 TB/s of bandwidth, alongside 3.6 TB/s of NVLink 6 bandwidth. Those figures have since been reduced to 19.2 TB/s and 3 TB/s, thus representing decreases of approximately 13% and 17%, respectively.
+
+The changes extend to the massive Vera Rubin NVL72 configuration, which combines 72 Rubin GPUs and 36 Vera CPUs, as well as NVIDIA's smaller HGX Rubin NVL8 systems.
+
+NVIDIA Vera Rubin Specifications: Previous vs. Revised
+Rubin GPU: HBM4 capacity 288 GB -> 288 GB unchanged; HBM4 bandwidth 22 TB/s -> 19.2 TB/s (-12.7%); NVLink 6 bandwidth 3.6 TB/s -> 3 TB/s (-16.7%)
+Vera Rubin Superchip: HBM4 bandwidth 44 TB/s -> 38.5 TB/s (-12.5%); NVLink bandwidth 7.2 TB/s -> 6 TB/s (-16.7%); Networking bandwidth 0.8 TB/s -> 0.9 TB/s (+12.5%)
+Vera Rubin NVL72: HBM4 capacity 20.7 TB unchanged; HBM4 bandwidth 1,580 TB/s -> 1,400 TB/s (-11.4%); NVLink bandwidth 260 TB/s -> 216 TB/s (-16.9%); Networking bandwidth 28.8 TB/s -> 32.4 TB/s (+12.5%)
+HGX Rubin NVL8: HBM4 capacity 2.3 TB -> 2 TB (-13.0%); HBM4 bandwidth 176 TB/s -> 130 TB/s (-26.1%); NVLink Switch bandwidth 28.8 TB/s -> 24 TB/s (-16.7%); Networking bandwidth 1.6 TB/s -> 1.8 TB/s (+12.5%); NVFP4 training 280 PFLOPS -> 270 PFLOPS (-3.6%); FP8/FP6 training 140 PFLOPS -> 130 PFLOPS (-7.1%)
+
+The most substantial reduction concerns the HGX Rubin NVL8's aggregate HBM4 bandwidth, which has dropped by approximately 26%, accompanied by a reduction in its total memory capacity. However, NVIDIA has increased networking bandwidth across the configurations, potentially benefiting communication between separate systems.
+
+Interestingly, NVIDIA's documentation remains inconsistent. Its HGX product page lists the revised system-level specifications while still advertising the original 22 TB/s HBM4 and 3.6 TB/s NVLink figures for individual Rubin GPUs. Some regional NVIDIA pages also continue displaying older specifications.
+
+The previous Vera Rubin NVL72 specs vs the previous-generation Blackwell NVL72 rack. Image credit: NVIDIA. (3.6 EFLOPS NVFP4 inference, 5x Blackwell.)
+
+As for the reason behind the reductions, NVIDIA hasn't provided an official explanation. However, earlier industry reporting based on SemiAnalysis research suggested that HBM4 suppliers were struggling to meet NVIDIA's original bandwidth targets. Relaxing those requirements could improve manufacturing yields and help secure sufficient memory supplies.
+
+More importantly, the changes concern NVIDIA's published performance specifications rather than measured benchmark results. The flagship Rubin GPU's advertised 50 PFLOPS of sparse NVFP4 inference performance also remains unchanged, meaning the real-world impact will depend heavily on individual workloads and their sensitivity to memory and interconnect bandwidth.
+
+News Source: ITHOME, via Guru3D
+
+=== SECONDARY: Hardware Busters — Nvidia Quietly Lowers Vera Rubin HBM4 Bandwidth, and the HGX NVL8 Loses a Quarter of It (crmaris, October 26, 2026) ===
+
+Nvidia has revised its Vera Rubin spec sheets without an announcement, cutting HBM4 bandwidth by about 13% per GPU and NVLink by about 17%. The eight-GPU HGX system fares worst, losing roughly a quarter of its aggregate memory bandwidth.
+
+Nvidia has lowered its Vera Rubin HBM4 bandwidth targets, and it did so the quiet way: by editing the product pages. Nobody issued a press release. Spec watchers noticed when the current Vera Rubin NVL72 page stopped matching archived copies, and TechPowerUp, Guru3D and Wccftech lined the old and new numbers up side by side.
+
+The headline change is per GPU. Each Rubin GPU was pitched with 22 TB/s of HBM4 bandwidth, and the revised sheet says 19.2 TB/s. Capacity stays at 288 GB. NVLink 6 drops from 3.6 TB/s to 3 TB/s per GPU (bidirectional), so the scale-up fabric loses about a sixth of its headline speed.
+
+What changed, rack by rack
+
+Multiply those cuts out and the flagship NVL72 rack goes from 1,580 TB/s of aggregate HBM4 bandwidth to 1,400 TB/s, while its NVLink total falls from 260 TB/s to 216 TB/s. The Vera Rubin Superchip, which pairs two GPUs with one Vera CPU, slides from 44 TB/s to 38.5 TB/s of memory bandwidth and from 7.2 TB/s to 6 TB/s of NVLink.
+
+The HGX Rubin NVL8, the eight-GPU board most cloud providers and enterprises will actually rack, takes the biggest hit. Its aggregate HBM4 bandwidth falls from 176 TB/s to 130 TB/s, a 26% reduction, and total HBM4 capacity is now listed at 2 TB instead of 2.3 TB. Its NVLink Switch bandwidth goes from 28.8 TB/s to 24 TB/s, and the dense training figures slip slightly as well: 270 PFLOPS of NVFP4 instead of 280, and 130 PFLOPS of FP8/FP6 instead of 140.
+
+Those NVL8 numbers don't line up with the per-GPU figures. Eight GPUs at 19.2 TB/s would come to about 154 TB/s, not 130 TB/s, which suggests the HGX parts are configured differently from the NVL72 parts. Nvidia hasn't explained the difference, and according to Wccftech its HGX page still shows the original 22 TB/s and 3.6 TB/s per-GPU figures next to the new system totals.
+
+One line went up rather than down. Scale-out networking rises by 12.5% across the board: from 0.8 TB/s to 0.9 TB/s per Superchip, and from 28.8 TB/s to 32.4 TB/s per NVL72 rack.
+
+Signal integrity, or memory supply?
+
+Nvidia hasn't given a reason for the change, so the explanations come from outside. TechPowerUp says the HBM4 data rate fell from 11.7 Gbps to 9.6 Gbps per pin, and it puts the problem on Nvidia's side of the interface rather than the memory makers'. On NVLink, it reports that the Nyquist frequency target dropped from 56 GHz to 47 GHz. That eases the load on the SerDes, cables and board materials, and should help yields. Wccftech cites SemiAnalysis-based reporting that points the other way, at HBM4 suppliers struggling to hit the original speed bins. Both could be partly true, since running memory and links slower is the usual fix whichever side is short of margin.
+
+Timing is another open question. Wccftech's comparison against Wayback Machine snapshots places the edit between September 1 and September 11, so the cut may have been live for more than a month before anyone noticed. Peak inference compute isn't affected either way: each Rubin GPU is still rated at 50 PFLOPS of sparse NVFP4.
+
+That matters less than it sounds. Large-model inference is bound by memory bandwidth far more often than by compute, so a 13% cut in HBM4 throughput shows up in tokens per second sooner than any FLOPS figure would. Customers who signed for NVL72 racks on the June numbers will want to know which sheet their contracts reference.

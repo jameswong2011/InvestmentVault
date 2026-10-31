@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: SOI
 fmp_symbol: SOI.PA
 source: FY26 full-year results (May 27, 2026) + Q3'26 release (Feb 3, 2026) + Skyworks/POI agreement (Mar 4, 2026) + NSIG/Simgui 10-year extension (Mar 13, 2026) + CEO transition announcements (Oct 2025 / Jan 2026) + sell-side coverage + sector context
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # SOI — Soitec SA
@@ -142,7 +142,7 @@ See [[Sectors/Semiconductor Capital Equipment]] for parent-sector context and [[
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€3.94B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
+| Market Cap | ~€4.37B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
 | EV | ~€6.8B | Net debt minimal; net debt/EBITDA 0.4x |
 | EV/Revenue (FY26) | ~11.5x | On €592M trailing revenue; expensive vs photonics picks-and-shovels basket |
 | EV/EBITDA (FY26) | ~45x | On €151M FY26 EBITDA |
@@ -305,7 +305,29 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.49B→~€4.37B (Δ-2.6). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€5.11B→~€4.49B (Δ-12.1). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€5.73B→~€5.11B (Δ-10.9). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€5.58B→~€5.73B (Δ2.7). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€5.32B→~€5.58B (Δ4.8). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€5.06B→~€5.32B (+5.2%). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 1 metrics updated, 1 material. Largest Δ: Market Cap ~€3.94B→~€5.06B. Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 2 metrics updated, 1 material. Largest Δ: Market Cap ~€3.50B / ~$7.3B→~€3.94B. Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20260902-221759)]]
 ### 2026-06-08

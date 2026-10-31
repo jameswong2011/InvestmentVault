@@ -636,6 +636,7 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 - [[Research/2026-03-29 - Cross-Procedure Capability in Surgical Robotics]]: Cross-procedure compounding moat; Hugo/Ottava regulatory positioning; architectural boundaries
 - [[Research/2026-04-23 - ISRG - Industrial Robotics Convergence Risk - deep-dive]]: Industrial-robotics + humanoid long-tail convergence (7–15yr horizon): KUKA/Midea 100% Chinese ownership + LBR Med medical-certified since 2015; Stryker Mako RPS "AccuStop reduces soft tissue damage" Feb 2026 as first soft-tissue-aware ortho messaging; GTC 2026 Physical AI coalition lumps ABB/FANUC/KUKA/Yaskawa industrial alongside ISRG/CMR/J&J/Medtronic surgical on same Isaac/GR00T/Cosmos/Omniverse stack; probability framework 7yr ~15-25% vs stock-implied ~5-10%; qualifies Investor Heuristic #1
 - [[Research/2026-07-14 - ISRG - Intuitive Surgical Business Breakdown - deep-dive]]: Quartr business-model profile (May 2025): only vault record of the 2013 ACOG/FDA backlash and the leasing response (>50% of the da Vinci base, ~40% of Ion); primary unit economics ($1,860 I&A/procedure, ~271 procedures/system/yr, >$500K/system/yr); management's own line-of-sight TAM (8M procedures vs 2.7M in 2024, 22M long-term; Ion 0.7M→1.5M), which sits below this note's §Global Market Sizing 2040 build of 35-55M. Pre-dates Hugo clearance and Ottava filing (stale on competition); silent on China VBP and remanufacturing
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang: surgeon-controlled systems dominate commercial market; da Vinci base 12,094 end-Sep 2026; autonomous surgery ex-vivo research only [1×: Damnang]
 
 ## Log
 
@@ -656,3 +657,6 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: installed-base/consumables model is the Physical AI L8 exemplar; autonomy threat remains distant — confirms sector heuristics.

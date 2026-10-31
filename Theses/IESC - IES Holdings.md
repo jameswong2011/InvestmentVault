@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: IESC
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-08-31
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # IESC - IES Holdings
@@ -99,14 +99,14 @@ The vault's power-chain note already scored this layer on 30 August 2026: Quanta
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market cap | $12.35B | 28 Aug 2026 close $309.80 × ~39.85M shares post 2-for-1 split announced with Q3; 52-week $166.63–$408.26 |
+| Market cap | $9.04B | 28 Aug 2026 close $309.80 × ~39.85M shares post 2-for-1 split announced with Q3; 52-week $166.63–$408.26 |
 | Enterprise value | $12.03B | Net cash: $77M cash + $311M marketable securities − $0 debt − $77M operating leases as reported; stockanalysis EV $12.03B |
 | EV / TTM revenue | 3.02× | TTM revenue $3.99B (stockanalysis, period to 30 Jun 2026) |
 | EV / TTM EBITDA | 21.8× | TTM EBITDA $551M |
-| Trailing P/E | 27.5× | TTM EPS $11.26 split-adjusted; forward P/E 24.7×. Nine-month GAAP earnings include $80.4M securities gains |
-| Revenue growth | +39.6% Q3 / +24.8% 9M / +22.7% TTM | Q3 $1,243M vs $890M; 9M $3,088M vs $2,474M; FY25 $3.371B +16.9%. Consensus FY26 sales $4.24B / FY27 $6.28B (Koyfin 28 Aug; FY27 likely includes DBM) |
-| Gross margin | 27.4% Q3 / 26.4% 9M / 26.3% TTM | Q3 mix: Comm 26.2%, Res 22.2%, Infra 34.0%, C&I 30.5%. FY25 25.5%, FY23 18.7% |
-| Operating margin | 14.4% Q3 / 12.6% 9M / 12.4% TTM | Segment Q3: Comm 18.5%, Res 5.0%, Infra 23.8%, C&I 22.5%; corporate cost $29M. FY25 operating income $385M |
+| Trailing P/E | 27.9x | TTM EPS $11.26 split-adjusted; forward P/E 24.7×. Nine-month GAAP earnings include $80.4M securities gains |
+| Revenue growth | +16.9% | Q3 $1,243M vs $890M; 9M $3,088M vs $2,474M; FY25 $3.371B +16.9%. Consensus FY26 sales $4.24B / FY27 $6.28B (Koyfin 28 Aug; FY27 likely includes DBM) |
+| Gross margin | 25.9% | Q3 mix: Comm 26.2%, Res 22.2%, Infra 34.0%, C&I 30.5%. FY25 25.5%, FY23 18.7% |
+| Operating margin | 12.4% | Segment Q3: Comm 18.5%, Res 5.0%, Infra 23.8%, C&I 22.5%; corporate cost $29M. FY25 operating income $385M |
 | FCF / FCF yield | $228M TTM / 1.85% | FCF margin 5.7%; EV/FCF 52.7×. 9M OCF $239M − capex $123M ≈ $116M. WC: AR $723M, billings-in-excess $358M |
 | Backlog / RPO | $4.53B / $2.80B | Backlog +91% vs 30 Sep 2025; $1.72B (38%) unenforceable. Comm $1.61B, C&I $1.40B, Infra $1.13B, Res $0.38B |
 | Employees / Tontine | ~11,000 / ~52% | 10,283 at FY25; <30 on CBAs. Controlling holder Tontine (Gendell Executive Chairman) |
@@ -179,6 +179,24 @@ The bear case is the base rate. Electrical contractors do not own layers; they r
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $9.62B→$9.04B (Δ-6.0). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $10.80B→$9.62B (Δ-10.9). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $12.25B→$10.80B (Δ-11.8). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $12.71B→$12.25B (Δ-3.6). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market cap $12.92B→$12.71B (Δ-1.6). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20260930-003640)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Revenue growth +39.6% Q3 / +24.8% 9M / +22.7% TTM→+16.9%. Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — wiring bottleneck is real, IESC is a labour-hour contractor whose mix-shift and Q3 C&I print are already in 3.0× sales / 27.5× earnings, 38% of backlog is unenforceable, and prefab plus bid competition are designed to keep scarcity rents off this income statement.

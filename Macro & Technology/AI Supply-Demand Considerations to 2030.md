@@ -268,6 +268,11 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 
 - [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]]: Samsung 70%/2031 memory LTAs; HBM4 layer-count chokes non-HBM DRAM
 
+- [[Research/2026-10-02 - SPCX NBIS NVDA - TrendForce Data Center Tracker Google AWS GW - news]]
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — CTS: China lithography-bounded AI-chip ceilings 434M (imports continue) / 153M (cut from 2027) H100-eq by 2035; Huawei 2026 62k–160k vs US 6.89M B300-eq
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]] — SemiAnalysis: subscription compute ~41.7% of Anthropic inference; plan limits are a lab policy lever (OpenAI Pro 200 tokens −48% 29 Sep; silent A/B cuts)
+- [[Research/2026-10-08 - 000660 NVDA DRAM - Samsung 12-Hi HBM4E Reportedly Passes Nvidia Qual - news]] — Samsung 12-Hi HBM4E reportedly qualified at Nvidia end-Sep (unconfirmed; no volumes)
+
 ## Log
 
 - 2026-08-25: Note created — synthesis of session on HBM/power supply gates, token demand balance line (~3x/yr), price-formation cascade/convexity, and GPU-hr/token price decoupling to 2030. Verified via three web sweeps (HBM/CoWoS supply, token demand/pricing, power capacity) + vault power complex.
@@ -283,3 +288,13 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 
 ### 2026-09-01
 - [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]]: Contracted HBM/DRAM visibility through 2031 (Samsung 70%) plus HBM4 reverse-scaling (more layers → less commodity DRAM) is supply-side structure, not a 2026 glut print.
+
+### 2026-10-04
+- [[Research/2026-10-02 - SPCX NBIS NVDA - TrendForce Data Center Tracker Google AWS GW - news]]: TrendForce DC Tracker — supply-side construction velocity industrializing; demand/attach substrate colour for NVDA/neocloud adjacency without GPU cancel.
+
+### 2026-10-05
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: supply-side China ceiling — existing 343-tool DUV fleet bounds up to 153M H100-eq/yr by 2035 even with imports cut (434M if ~90 NXT:1980i/yr continue), conditional on indigenizing the rest of the toolset; 2026 gap ~50× — long-dated tail, not a 2026–27 Western supply variable.
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]]: demand side — subscription limits make part of inference demand elastic to lab profitability, not end-users: if a cut is capacity rationing it confirms scarcity; if margin repair, the subsidised tranche shrinks first; watch whether Anthropic follows with Opus limit cuts.
+- [[Research/2026-10-08 - 000660 NVDA DRAM - Samsung 12-Hi HBM4E Reportedly Passes Nvidia Qual - news]]: supply side — a second qualified HBM4E source would raise 2027–28 HBM supply elasticity at the qualification gate (volume still unprinted); hold as reported.

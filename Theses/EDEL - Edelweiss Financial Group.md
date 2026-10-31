@@ -8,7 +8,8 @@ sector: Indian Financial Services
 ticker: EDEL
 fmp_symbol: EDELWEISS.NS
 source: Consolidated from Claude, ChatGPT, Gemini conversation exports; ICRA Dec 2025 note; Edelweiss investor presentations; SEBI filings; web research April 2026
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4533
 ---
 
 # EDEL — Edelweiss Financial Group
@@ -101,12 +102,12 @@ Gross premium ₹514 crore (+15% YoY). Individual and group life insurance produ
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~₹120 | April 2026; 52-wk range ₹73.50 – ₹130.70 |
-| Market Cap | ~₹11,372 crore | ~$1.2B |
+| Stock Price | ₹126.60 | April 2026; 52-wk range ₹73.50 – ₹130.70 |
+| Market Cap | ~₹120B | ~$1.2B |
 | Q3 FY26 Net Profit | ₹270 crore | +74% YoY, +105% QoQ; record quarter |
 | 9M FY26 Net Profit | ₹548.50 crore | +45% YoY |
 | ROE | 9.62% | Up from 5-yr avg 5.94%; peers 15%+ |
-| Operating Margin | 7.7% | Compressed from 35.5% in Q1 FY26 |
+| Operating Margin | 7.3% | Compressed from 35.5% in Q1 FY26 |
 | Customer Assets | ₹2.4 trillion | +8% YoY |
 | EAAA AUM | ₹68,175 crore | India's largest private credit manager |
 | EAAA Fee-Paying AUM | ₹41,920 crore | +33% YoY |
@@ -188,7 +189,25 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (India 
 - [[@Indian Financial Services]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ₹124.39→₹126.60 (Δ1.8). Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~₹127B→~₹118B (Δ-7.3). Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price ₹133.80→₹133.71 (Δ-0.1). Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ₹142.73→₹133.80 (Δ-6.3). Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~₹120B→~₹135B (Δ12.6). Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20260930-003639)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~₹11,372 crore→~₹120B. Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20260917-005936).md]]
 ### 2026-04-15
 - [Template restructure]: Repositioned Business Model section per updated template — conviction unchanged.
 

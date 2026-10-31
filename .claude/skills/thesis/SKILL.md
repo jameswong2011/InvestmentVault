@@ -175,8 +175,8 @@ User's accepted set feeds Step 4's `## Related Research` section (thesis-to-thes
 ## Step 3: Web Research
 
 Research topics:
-- Recent earnings, analyst consensus, key financials
-- Competitive dynamics, market share data, industry trends
+- Recent earnings, analyst consensus, key financials — when Quartr MCP is available, `search_companies` → `list_events` latest earnings + CMD + last 2 transcripts and `get_financials` for filing prints **before** web search for those items. Web search remains for Street consensus / PT (Quartr has no estimates). Write `quartr_id:` into the new thesis frontmatter once resolved.
+- Competitive dynamics, market share data, industry trends — `list_related_companies` is a candidate peer list, not a supply chain
 - Bear cases and risks — actively look for reasons NOT to invest
 - Sell-side consensus — identify where a non-consensus view could exist
 
@@ -281,6 +281,7 @@ status: draft
 conviction: [high|medium|low — assess honestly]
 sector: [primary sector]
 ticker: TICKER
+quartr_id: [integer from search_companies if resolved in Step 3; omit the key entirely if unresolved — never write an empty quartr_id:]
 source: [primary source URL or description]
 ---
 ```

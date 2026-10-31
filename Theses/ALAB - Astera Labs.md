@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: ALAB
 source: vault synthesis — [[Research/2026-08-06 - ALAB Astera Labs Switch Company Scorpio X - deep-dive]] + Astera Labs Q2 FY2026 results (reported 2026-08-04) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # ALAB — Astera Labs
@@ -156,12 +156,12 @@ Astera's stated strategy against Broadcom is to ship smaller, fewer-port switche
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$48B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
-| EV/Revenue | ~56.1x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
+| Market Cap | ~$50.9B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
+| EV/Revenue | ~50.1x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
 | Revenue Growth | +115.1% YoY | Q3 guide $540–560M (+40% seq mid) |
-| Gross Margin | ~75% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
-| FCF Yield | ~0.6% | LTM FCF ~$246M / ~$56B market cap: growth-stage, not a cash-return story |
-| Forward P/E | ~70x | Non-GAAP FY26E EPS ~$3.08; ~185M diluted shares; sector median ~32x |
+| Gross Margin | ~75.1% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
+| FCF Yield | ~0.5% | LTM FCF ~$246M / ~$56B market cap: growth-stage, not a cash-return story |
+| Forward P/E | ~73.4x | Non-GAAP FY26E EPS ~$3.08; ~185M diluted shares; sector median ~32x |
 | Q2 FY26 non-GAAP EPS | $0.80 | Beat $0.69; 8th consecutive beat |
 | Customer concentration | One customer >70% of 2025 revenue | Amazon $6.5B warrant (Feb 2026); several >10% customers in 2026 |
 
@@ -248,7 +248,33 @@ The world where this loses money is a great business bought at a price that alre
 - [[Sectors/Custom Silicon & Networking Semiconductors]]: sector MOC and competitive map
 - [[Macro & Technology/CXL Memory Disaggregation Framework]]: SAN-for-DRAM analog, QLogic/Emulex framing, Leo CXL positioning
 
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — Micro-VCSEL NPO shown at the Astera Labs booth (OCP 2026)
+
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~71.1x→~73.4x (Δ3.3). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~78.6x→~71.1x (Δ-9.5). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$63.3B→~$53.8B (Δ-15.0). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$60B→~$63.3B (Δ5.5). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: EV/Revenue ~38.1x→~50.1x (Δ31.4). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 2 material. Largest Δ: Forward P/E ~67.0x→~89.5x (+33.7%). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: EV/Revenue ~56.1x→~38.1x. Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 6 metrics updated, 4 material. Largest Δ: Revenue Growth Q2 FY26 +104% YoY / +27% seq; FY26E ~+125% ($830M→~$1.9B)→+115.1% YoY. Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20260902-221121)]]
 ### 2026-08-16
@@ -259,3 +285,12 @@ The world where this loses money is a great business bought at a price that alre
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: post-IPO multiple prices the pipeline); founder ownership 4.5%/4.3% and 756 headcount recorded. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-17
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: Soft adjacency to IA networking/SerDes memo (CRDO/CBRS-primary) — conviction unchanged.
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: IA's 'de-facto Amazon subsidiary' is qualitative support for the → LOW condition (top customer >70% through FY2026) and against the → HIGH non-AWS socket; no number attached — conviction unchanged (low).
+
+### 2026-10-23
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: weak match — micro-VCSEL NPO at the Astera booth shows Astera following the same emitter as Credo, so NPO does not differentiate either vendor (Insight #3 colour); Scorpio/qual/concentration triggers untouched — conviction unchanged (low).

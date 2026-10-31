@@ -215,6 +215,8 @@ The reset case dominates current sell-side bull targets by 50-100%. SK Hynix mov
 
 ## Competitive Dynamics
 
+**4-hi vs taller-stack (SemiAnalysis, Sep 2026):** If inference is bandwidth-constrained past a capacity threshold, identical BW per cube at 4-/8-/12-hi with cost scaling in bits makes 4-hi the tokens-per-scarce-wafer winner — Micron as sole current tester for ≥2 clients vs Samsung/SK Hynix resistance. Softens near-term MR-MUF taller-stack moat timing without retiring HBM4 qualification races. TrendForce Very Tight DRAM corroborates scarcity over GPU-lead-time. *(propagated 2026-09-17)*
+
 ### Market Position Snapshot (Q1 2026)
 
 | Vendor | DRAM Revenue Share | HBM Revenue Share | HBM4 Rubin Allocation | DRAM Capex 2026 | Strategic Position |
@@ -222,7 +224,7 @@ The reset case dominates current sell-side bull targets by 50-100%. SK Hynix mov
 | **SK Hynix** | ~36% (overtook Samsung Q1 2025; ceded back Q4 2025) | **57%** (Q1 2026; down from 62% Q2 2025) | **~70%** initial Rubin | $13B-$29B (range; lower-end memory-focused) | Incumbent with MR-MUF process moat through HBM4/4E; hybrid-bonding insurance via BESI Kinex |
 | **Samsung** | ~33% (Q4 2025 reclaim) | ~30% (rising from 17% trough Q2 2025) | ~30% Rubin | $20B+ (+11% YoY; 50% HBM capacity expansion) | Leap-frog hybrid-bonding bet; turnkey foundry+memory+AVP integration; 1c DRAM yield rising from 50% pilot toward 70% target |
 | **Micron** | ~21% | ~13-25% (varies by source: 25% per Q3 2025 SK Hynix analyses; 11-13% per Counterpoint) | **0% Rubin initial** (excluded, significant) | $13.5B (+23% YoY) | Sole-source LPDDR5X for Nvidia GB300; HBM3E 12-Hi ramping; HBM4 redesign reportedly delayed parts to 2027 |
-| **CXMT** (China) | ~5-6% (Q4 2025 estimate; 9-10% by 2026E) | **0% global** (HBM3 mass production targeted end-2026, slipping to H2 2026, ~50% yield) | — | $4.2B IPO + state subsidy ($142B PRC fund) | Domestic-only; 1gamma node = 3 nodes behind leaders; G4 16-nm HBM3 platform; Huawei lead customer |
+| **CXMT** (China) | ~5-6% (Q4 2025 estimate; 9-10% by 2026E) | **0% global** (HBM3E samples to domestic designers; limited production within ~2 months of 28 Oct 2026 at 20–30% yield vs SK hynix ~70%; HBM3-class performance, costlier than imported HBM [1×: Reuters via TrendForce]; supersedes the earlier HBM3 / ~50% yield framing) | — | $4.2B IPO + state subsidy ($142B PRC fund) | Domestic-only; 1gamma node = 3 nodes behind leaders; G4 16-nm HBM3 platform; Huawei lead customer |
 
 **SK Hynix dethroned Samsung in DRAM revenue for the first time in Q1 2025** (36% vs 34%), the first time since SK Hynix's 1983 Hyundai-Electronics founding. Samsung reclaimed #1 in Q4 2025 on commodity-DRAM allocation and DDR5 pricing strength. The seesaw reflects which segment is the cycle leader: when HBM is the marginal-margin product (2024-Q3 2025), SK Hynix wins; when conventional DDR5 commands premium pricing (Q4 2025-2026), Samsung's scale dominates.
 
@@ -235,7 +237,7 @@ Three vendor philosophies define the 2026-2030 share trajectory:
 | **SK Hynix** | MR-MUF (Mass Reflow Molded Underfill): liquid epoxy fills gaps; thermal-conductivity advantage | MR-MUF extended to 16-Hi; yield stability | Advanced MR-MUF + parallel hybrid-bonding development (BESI Kinex pilot) | Hybrid bonding (Cu-Cu direct, no microbumps) | Process incumbent moat through HBM4/4E; insurance for HBM5 transition |
 | **Samsung** | TC-NCF (Thermal Compression Non-Conductive Film) → Hybrid Bonding | Hybrid bonding on HBM4 if yields hit thresholds; TC-NCF backup | Hybrid bonding standard | Hybrid bonding 20-Hi | Leap-frog technology to retake leadership at HBM5; hybrid bonding decision targeted May-June 2026 per BESI |
 | **Micron** | TC-NCF pragmatic | TC-NCF HBM4 12-Hi | TC-NCF + selective hybrid bonding | Hybrid bonding HBM5 | Power-efficiency leadership (1-beta then 1-gamma node); custom base die TSMC 3nm for HBM4E |
-| **CXMT** | MR-MUF (copying SK Hynix) | HBM3 only (G4 16-nm DRAM); ~50% yield | Speculative | Speculative | Domestic-only; YMTC hybrid-bonding patent pool potential domestic shortcut |
+| **CXMT** | MR-MUF (copying SK Hynix) | HBM3E samples (HBM3-class performance, G4 16-nm DRAM); 20–30% yield, limited production ~end-2026 [1×: Reuters via TrendForce, 2026-10-28] | Speculative | Speculative | Domestic-only; YMTC hybrid-bonding patent pool potential domestic shortcut |
 
 **Hybrid bonding is the "great filter" for HBM5+ 24-Hi (revised 2026-05-11; see Macro Shift §8 for full reframe).** Under JEDEC's relaxed 900µm HBM4 height spec, MR-MUF underfill physics extend through HBM5 first-gen 20-Hi (2028-2029); hybrid bonding becomes architecturally mandatory at HBM5+ 24-Hi (2029-2030). Samsung's hybrid-bonding gamble (BESI Kinex tool + AMAT Kinex platform, ~$10.7M per system) is timed to hit yield maturity at the 24-Hi inflection. If Samsung clears 70% hybrid-bonding yield at 20-Hi by H2 2028, the 2024-2028 share trajectory inverts at HBM5+ (not HBM5 first-gen). **SK Hynix's March 2026 BESI Kinex order is logic-line/2nm primary with dual-use HBM5 hybrid-bonding qualification path**, not a direct HBM5 production order. MR-MUF is now a 2024-2029 process moat (extended by Namics EMC exclusivity per Macro Shift §8), not a 2-year cushion. **Hot Chips 2026 (do not silently merge):** Viks restates MR-MUF for 16-Hi @ 775 µm and says hybrid bonding erases the chemistry edge (competition → execution). Jason's Chips claims SK Hynix already ships HBM4 on **TC-NCF**. Hold both until a second source. Parallel competitive axis now live even at 8-/12-Hi: **custom logic base die** (Samsung 1c + 4nm in-house + HPB; SKH ICE; MU circuit-design only) — stack-height ambition is no longer the only axis. Per [[Research/2026-08-27 - MU 000660 - Hot Chips 2026 Tuning into Memory Vibes - deep-dive]] and [[Research/2026-08-24 - 000660 MU SNDK - Hot Chips Day 1 Precious Memories - deep-dive]].
 
@@ -303,7 +305,7 @@ The historical generational progression (HBM1 → HBM3) is in §Industry History
 |---|---|---|---|---|
 | DDR5 server RDIMM (64GB/128GB) | Samsung scale leader; SK Hynix 1c-node leader | 1b/1c (Samsung 1c yield ~50% pilot, 70% target end-2026) | Hyperscaler general-purpose servers | **2x YoY by late 2026**; tier-1 hyperscalers receiving 40-60% of ask |
 | DDR5 client UDIMM | Samsung volume leader | 1a/1b | PC, workstation | +40-50% Q1 2026 QoQ |
-| DDR4 (legacy) | Samsung exits; Micron exits; CXMT, Nanya, Winbond expanding | Mature | Industrial, telecom, embedded | Spot prices doubled 2025; allocation tight through 2027 |
+| DDR4 (legacy) | Samsung exits; Micron exits; CXMT, Nanya, Winbond expanding (Nanya Fab 5A: 35.9k wspm phase 1, first wafers 4Q27, up to 50k by 2030) | Mature | Industrial, telecom, embedded | Spot prices doubled 2025; allocation tight through 2027 |
 | LPDDR5X (mobile + data center) | **Micron sole-supplier to Nvidia GB300** | 1b | Smartphones, Nvidia data-center superchips | Premium (Nvidia GB200/GB300 LPDDR doubled with rack volume) |
 | GDDR7 graphics DRAM | SK Hynix leader; Samsung, Micron parity | 1b | Nvidia GeForce, AMD Radeon, AI training secondary tier | Premium; AI demand consumption rising |
 
@@ -423,7 +425,7 @@ The DRAM/HBM market is bifurcating along US-aligned vs PRC-aligned supply chains
 | Pool | Vendors | Equipment Access | Customer Base | HBM Capability |
 |---|---|---|---|---|
 | US-aligned (95%+ of merchant supply) | SK Hynix, Samsung, Micron | ASML EUV, AMAT, LRCX, TEL, KLA full access | Nvidia, AMD, Broadcom, AWS, Google, Meta, Microsoft + global enterprise | HBM3E, HBM4 production; HBM5 development |
-| PRC-domestic | CXMT, Huawei (HiBL) | DUV multi-patterning + domestic AMEC, Naura, Maxwell tools; export-controlled from EUV | Huawei Ascend, Cambricon, Biren, Alibaba, Tencent, ByteDance, domestic enterprise | HBM3 only (CXMT 2026); HiBL/HiZQ vertically integrated for Ascend |
+| PRC-domestic | CXMT, Huawei (HiBL) | DUV multi-patterning + domestic AMEC, Naura, Maxwell tools; export-controlled from EUV | Huawei Ascend, Cambricon, Biren, Alibaba, Tencent, ByteDance, domestic enterprise | HBM3E samples / limited production at 20–30% yield (CXMT late 2026; HBM3-class performance); HiBL/HiZQ vertically integrated for Ascend |
 
 The US Department of Commerce updated its export-control framework in January 2026, maintaining HBM as a "choke point" technology with case-by-case review for some chips. The bifurcation is now de facto permanent through at least 2028 absent major policy change.
 
@@ -494,7 +496,7 @@ This pushes the Samsung leap-frog window from 2027-2028 to 2029-2030. SK Hynix's
 
 **2. The packaging hierarchy inverts at HBM5.** MR-MUF is a process moat, not an architectural one. At 20-Hi (HBM5, 2028-2029), MR-MUF physics break down; hybrid bonding becomes mandatory. SK Hynix's March 2026 BESI Kinex order = explicit acknowledgment that the company is buying insurance, not extending dominance. Samsung's hybrid-bonding lead at 2-3 years could leap-frog SK Hynix at HBM5. The market reads MR-MUF as a permanent advantage rather than a temporary cushion. See [[Theses/000660 - SK Hynix]] §Non-consensus #2. **2026-08-27 addendum:** custom base die on leading-edge logic is a *second* inversion that does not wait for 20-Hi — Viks: even at lower stacks the B-die is the differentiator. Jason's unconfirmed "TC-NCF in HBM4 now" would pull the first inversion forward by a generation if a second source confirms.
 
-**3. CXMT is the wrong-timing bear case.** Consensus bears treat CXMT 2027-2028 ramp as the threat. Reality: CXMT is 3 nodes behind on DRAM and has no HBM product through end-2026 with 50% yield. The genuine threat is **commodity-DRAM commoditization 2028-2029**, which compresses SK Hynix's $40B commodity-DRAM segment from 30-35% gross margin to 15-20%. HBM (60%+ gross margin, the earnings engine) is insulated through at least 2028 by 1c-node gap. The bear case that matters in 2026 is Samsung Rubin allocation expansion, not CXMT. Consensus conflates these and mis-prices the nearer threat.
+**3. CXMT is the wrong-timing bear case.** Consensus bears treat CXMT 2027-2028 ramp as the threat. Reality: CXMT is 3 nodes behind on DRAM and its only HBM product is a captive HBM3E part entering limited production at 20–30% yield in late 2026 with HBM3-class performance ([[Research/2026-10-29 - 000660 DRAM - CXMT Ships HBM3E Samples Eyes Limited Production Within 2 Months Despite 20-30pct Yields - news]]). The genuine threat is **commodity-DRAM commoditization 2028-2029**, which compresses SK Hynix's $40B commodity-DRAM segment from 30-35% gross margin to 15-20%. HBM (60%+ gross margin, the earnings engine) is insulated through at least 2028 by 1c-node gap. The bear case that matters in 2026 is Samsung Rubin allocation expansion, not CXMT. Consensus conflates these and mis-prices the nearer threat.
 
 **4. The DDR5/HBM profitability inversion.** Q1 2026: DDR5 profitability surpasses HBM3e for the first time in two years (TrendForce). Server DDR5 64GB RDIMM doubles YoY by late 2026 while HBM3e ASPs decline 5-15% on three-supplier competition. Samsung's commodity-DRAM scale becomes the cyclical winner, not the cyclical laggard. Sell-side models the inverse, assigning premium multiples to HBM-pure exposure when the cyclical leader is moving toward Samsung's commodity strength.
 
@@ -507,6 +509,8 @@ This pushes the Samsung leap-frog window from 2027-2028 to 2029-2030. SK Hynix's
 **8. The TurboQuant/algorithmic-compression risk is currently mispriced as bullish.** Consensus: Jevons Paradox absorbs efficiency gains, total HBM demand rises. Counter: if compression algorithms compound (TurboQuant 2-bit weights, MLA, KV-cache offload to CXL), 2027-2028 HBM demand growth could decelerate from +30-40% YoY to +10-15%. The market absorbed the March 24, 2026 TurboQuant shock (-6.23% SK Hynix) within a week and re-anchored on Jevons; a follow-on breakthrough has unmodeled tail risk for the supercycle thesis.
 
 **9. The Korean equity multiple re-rating is a real but partial path to upside: a material slice of the discount is a rational price for the SK Group control-ownership wedge, not pure mispricing.** SK Hynix at ~6-8x forward vs Micron at 11-14x on equivalent 2026 earnings is the largest single-stock discount in global semis, and multiple expansion (not earnings revision) is the asymmetric driver consensus prices as fixed (precedent: 2016-2017 KOSPI re-rate). The 2026-08-14 governance deep-dive ([[Research/2026-08-14 - 000660 - SK Group Governance and Minority Cashflow Risk - deep-dive]]) sharpens the non-consensus call: SK Hynix is the cash engine at the base of a Chey → SK Inc. → SK Square → Hynix control pyramid where the family holds ~1% of Hynix economics but commands the board, the control-ownership wedge that makes minority-cash diversion (golden-dividend pipeline upstream to SK Square/SK Inc., the $500B SK Group-Nvidia co-investment, SK On as a standing cash call) a structural incentive. A rational component of the discount therefore prices that wedge and will not fully close until the structure simplifies on minority-fair terms; an SK Inc./SK Square merger at a contested ratio is the forward risk (2015 SK C&C/SK Holdings merger, NPS-opposed, is the precedent). The spring-loaded, mispriced slice is the discount above the rational wedge price, bounded and improving at the margin by Korea's July-2025 Commercial Act §382-3 (director fiduciary duty extended to shareholders), the ring-fenced SK On rescue, ~54% foreign ownership + SEC-reporting ADR, and the ₩100T / 50%-of-FCF pro-rata return program (the strongest disconfirming datapoint that the controller is distributing broadly, not diverting). See [[Theses/000660 - SK Hynix]] §Risks #12-13.
+
+**10. Commodity DRAM is currently the best-margin business in memory, and it is pulling capital.** Consensus treats commodity DRAM as a residual that HBM starves of wafers. Counter: pure-commodity Nanya printed 85.7% GM / 80% OM in 3Q26 [1×: investing.com] and is turning those rents into a TWD 346.6B, 35.9k→50k wspm fab underwritten by AI LTAs, landing 4Q27 on top of CXMT's ramp. The ASP +>60% QoQ was a one-time July LTA re-strike (bits −MSD; shipments flat until 4Q27), not a re-acceleration of the contract index (+58–63% → +13–18% → +10–15%). Read: near-term earnings support, but record margins + record capex is the late-phase tell (#3/#7), and the 2028 commodity-margin bear for 000660/MU/the DRAM sleeve starts from ~80%, not 30–35% ([[Research/2026-10-14 - DRAM 000660 - Nanya Q3 85.7pct GM ASP Plus 60pct LTA Pricing - earnings]]).
 
 ---
 
@@ -550,7 +554,7 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 
 - **Samsung Electronics (005930.KS)**: DRAM #1 (Q4 2025 reclaim); HBM #2 with 30% Rubin allocation; 2026 capex $73B (foundry + memory + AVP). 1c DRAM yield trajectory (50% pilot → 70% target end-2026) is the central operational catalyst. Hybrid-bonding decision May-June 2026 per BESI. **No vault thesis yet**; consider opening if Samsung HBM4 ramp delivers >35% Rubin allocation in H2 2026 (Bear case for SK Hynix; Bull case for Samsung).
 - **Micron Technology (MU)**: DRAM #3 (~21%); HBM ~13-25% (varies by source); excluded from initial Rubin allocation per VideoCardz/TweakTown but Samsung/Micron mass-production confirmed for Vera Rubin per other sources (conflicting reporting). FY2026 op margin 74.9% non-GAAP; LPDDR5X sole-supplier to Nvidia GB300; Q2 FY2026 revenue $23.86B (+196% YoY). $13.5B 2026 capex (+23% YoY). **No vault thesis yet**; consider opening as the second-derivative HBM exposure with cleaner US public-market access than SK Hynix (KRX-listed).
-- **CXMT (private, planned 2026 STAR Market IPO)**: $4.2B raise; HBM3 mass production targeted end-2026; 300K WSPM total wafer capacity. Pre-IPO valuation $42B (Cryptopolitan). Monitor IPO timing, HBM3 yield disclosures (50% pilot), Huawei Ascend allocation.
+- **CXMT (private, planned 2026 STAR Market IPO)**: $4.2B raise; HBM3E limited production targeted within ~2 months of 28 Oct 2026 (20–30% yield) [1×: Reuters via TrendForce]; 300K WSPM total wafer capacity. Pre-IPO valuation $42B (Cryptopolitan). Monitor IPO timing, HBM3E yield disclosures (20–30% per Reuters Oct 2026; earlier 50% HBM3 pilot claim superseded), Huawei Ascend allocation.
 - **Huawei (private)**: HiBL 1.0 + HiZQ 2.0 in-house HBM; Ascend 950PR (Q1 2026) + 950DT (Q4 2026); 1.6M die volume FY2026 target. The single largest competitive risk to global HBM pricing power outside the triopoly.
 - **BESI (BESI.AS)**: Hybrid-bonding tool monopolist (~67% D2W hybrid-bonding share). Joint Kinex platform with AMAT. SK Hynix March 2026 Kinex order is the leading indicator for HBM5 hybrid-bonding adoption timing. See [[Theses/BESI - BE Semiconductor Industries]].
 - **ASML (ASML)**: EUV scanner monopolist; First commercial High-NA EUV at SK Hynix Icheon (Sept 2025); $7.9B SK Hynix order (2025). Equipment-layer pricing power passes through to HBM cost structure.
@@ -567,9 +571,21 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
   - Generalist [G-3] mean-reversion vs trend. Hypothesis: memory-supercycle rent persists only while dual-source quals lag demand; dual-source success is the mean-reversion trigger on HBM margins.
 - **Disconfirming check**: Models agree memory is the residual scarce layer; hunt the bear: Samsung quals fail at volume, or LPDDR/HBM content mix shifts down on architecture change. Single falsifier: NVDA dual-sources HBM4 at scale with visible ASP compression into 2H26 while CoWoS stays balanced.
   - Industry Semiconductors #8 · zHBM vs HBF seats. Hypothesis: Samsung zHBM is a placement of HBM (above the accelerator; wall = heat), not a fourth stacking process and not a 2026 cube; HBF beside the processor is zero-sum with an HBM seat (per [[Research/2026-08-16 - SNDK MU 000660 - PhotonCap HBF vs Optics - deep-dive]]).
+  - Industry Semiconductors #2 · qualification gate standardised [added 2026-10-19]. Hypothesis: NVHBM's Nvidia-designed TSMC N3 base die for all three vendors converts base-die co-design from a vendor qualification gate into a buyer spec, shifting logic value to NVDA/TSM and leaving memory makers to compete on core-die yield, stacking and capacity. Disconfirm if SK hynix/Micron decline or Nvidia keeps vendor base dies beyond Feynman ([[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]]).
+
 ## Related Research
 
+- [[Research/2026-10-17 - 000660 AMAT LRCX KLAC - SK Hynix US Factory Dalian Equipment Export Approval - news]]: SK Hynix US fab ↔ Dalian Mod B tool-export approval
 
+
+
+**2026-10-15 sync delta.** HBM4 contract path projected **+121% YoY into 2027** with reported SK ~60–70% / Samsung ~25–30% Rubin HBM4 mix ([1×: Korea Economic Daily]); backend-tool slip colour for SK HBM4 into 2027 keeps MR-MUF vs TC-NCF / capital-allocation as an open schedule variable (no yield failure shown). CXMT **4F² server DDR5 end-2026** + ~10% DRAM share claim pulls China commodity-server timing forward without an HBM qual — peer pressure on the non-HBM DRAM sleeve across SK/Samsung/Micron. Per [[Research/2026-10-15 - 000660 NVDA - HBM4 Contract Prices Plus 121pct AMD Seoul Supply Scramble - news]] / [[Research/2026-10-15 - 000660 - HBM4 Backend Equipment Orders Slip to 2027 MR-MUF Spec - news]] / [[Research/2026-10-15 - 000660 SNDK DRAM - CXMT 4F2 Server DDR5 End-2026 Stock Rout - news]].
+
+- [[Research/2026-09-17 - 000660 - Solidigm Pre-IPO Fund TechBridge Noh - news]]: Solidigm pre-IPO fund (TechBridge / Noh)
+- [[Research/2026-09-17 - 000660 - SK Hynix Intel US Memory Ohio JV Talks - news]]: SK hynix–Intel Ohio US memory JV / lease talks
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]
 
 - [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
 - [[Research/2026-09-09 - 000660 - Samsung P5 Cleanroom Piping Phase One Active - news]]
@@ -655,6 +671,146 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-09-08 - 000660 NVDA - Samsung SF4 Half Capacity HBM4 Base Dies - news]]: Samsung SF4 50–60% on HBM4 base dies (~15k wpm); Q3 HBM4 rev >3× Q2; captive base-die vs SKH→TSMC
 - [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: KB Securities — Samsung/SKH finished memory inventory <10 days; HBM4 ~3× wafer vs DDR; 2027 bit gap >10pp
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B / ≥14.8GW decade compute lock; Amazon+Google 11GW majority ASIC; SpaceX ≤$45B; AVGO TPU seat
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — XL1 CXL flash-for-DRAM long-dated server-DRAM displacement framing
+
+- [[Research/2026-09-10 - 000660 - CXMT HBM3E Yield Stuck Near 25pct - news]]: CXMT HBM3E ~25% yield (TSV); planar ~90% — HBM catch-up delayed; commodity DRAM share separate
+- [[Research/2026-09-10 - 000660 - OpenAI Samsung Next-Gen Chip Joint Production - news]]: OpenAI–Samsung next-gen chip joint production (logic path); memory LOIs already in Stargate frame
+- [[Research/2026-09-11 - 000660 - China Ascend HBM Shortage Price Hike - news]]: China Ascend/Cambricon ASP +20–50% on grey-market HBM several× — scarcity premium, not domestic HBM flood
+- [[Research/2026-09-11 - 000660 - SKH HBF San Jose R&D Team - news]]: SKH San Jose HBF R&D founding team — HBM+HBF+3D DRAM full-stack productization adjacent to HBM4 book
+
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: Memory-only excess-profit note — OM >76% cohort; DRAM OM →81%; LTAs/prepay; no peak catalyst 2026–27
+
+- [[Research/2026-09-12 - 000660 - Samsung HBM Share Toward 40pct Q4 - news]]: KB path Samsung HBM ~40% Q4 on HBM4 mix velocity; keep revenue-share vs Rubin-allocation series separate
+
+- [[Research/2026-09-13 - 000660 SNDK 285A - DeepSeek V4.1 Flash KV Cache HBM Cut - news]]: DeepSeek V4.1 Flash KV 1/4 HBM — Asia memory selloff; per-token cache≠total HBM demand; Lim sentiment-dampener framing
+- [[Research/2026-09-13 - 000660 NVDA - Positron 875M LPDDR vs HBM Inference - news]]: Positron $875M LPDDR5X inference ASIC (H2'27) — conditional HBM-attach intensity debate; SKH/Samsung/Micron named LPDDR suppliers
+
+- [[Research/2026-09-13 - MU 000660 NVDA - SemiAnalysis Long Live Short King 4hi HBM - deep-dive]]
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]
+- [[Research/2026-09-15 - TSM NVDA AMAT ASML AVGO - Semi Doped Daily Update September 15 - news]]: Semi Doped — SKH–TSMC 3D DRAM logic partnership
+
+- [[Research/2026-09-16 - 000660 SNDK - Samsung Memory Boom 100T OP HBM4 Share - news]]: Samsung memory boom / HBM4 share chase (000660 / SNDK)
+- [[Research/2026-09-19 - 000660 SNDK - Apple Accepts Samsung 2027 Memory ASP Hikes - news.md]]: Apple accepts Samsung 2027 LPDDR/NAND ASP hikes — OEM ASP floor
+- [[Research/2026-09-19 - 000660 SNDK - Solidigm US NAND Fab Study New York - news.md]]: Solidigm US NAND fab study (NY) — onshore capacity colour
+- [[Research/2026-09-17 - AMAT 000660 - PhotonCap Hybrid Bonding 22 Company Map - deep-dive]]: PhotonCap HB map — SK MR-MUF→HBM4E / HB@20-high clock; NVDA lower-stack eval
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — SKH HBM4/CXL summit vs OpenAI CXL dismissal; CXMT China DRAM/HBM plans
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce CoWoS-L through 2028 — HBM stacks/package attach (000660)
+- [[Research/2026-09-21 - 000660 - Samsung HBM4 80pct Yield Double Output - news]]: Samsung HBM4 ~80% yield + glass-carrier 2.5× / ≥2× HBM4-family output + wafer +40% — volume follow-through on Q2 share recovery
+
+- [[Research/2026-09-20 - NVDA MU 000660 - IA Calm Before Anthropic IPO Storm - news]]: IA Calm — Sanjay/Lee HBM wafer-start discipline analogy; memory-supply politics colour
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — CoWoS wafer-eq ~2× 2027 — absolute HBM-cube attach positive on packaging expansion
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: SemiAnalysis — HBM as hot working tier; bandwidth-over-capacity under MoE serving
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: PhotonCap — four post-HBM packaging paths; cross-path test/inspection toll; 16L/HB gates
+- [[Research/2026-09-24 - AMAT LRCX - UBS Silicon Wafer 40pct Hike Capacity Incentive - analyst-report]]: UBS — DRAM capacity expansion + 2029 wafer-util cliff without greenfield
+- [[Research/2026-09-24 - AMAT LRCX KLAC - ASML Exploring 110 EUV Tools 2028 - news]]: ASML >110 EUV 2028 scenario — HBM/advanced-memory scanner-capacity colour
+- [[Research/2026-09-25 - 000660 DRAM - 1b DRAM Cost Above N2 Samsung D0a B1b - news]]: 1b DRAM cost > N2 $/mm²; Samsung B1b hybrid bonding → official D0a
+- [[Research/2026-09-27 - NVDA 000660 - Bernstein Huawei Ascend 50pct China Share - news]]: Huawei HiBL 1.0 in Ascend 950PR — domestic HBM-substitute signal if HiBL scales beyond captive stack
+- [[Research/2026-09-27 - 000660 SNDK DRAM - Micron HBM Sold Out 22B Backlog Preview - news]]: MU preview — entire CY2026 HBM sold out; ~$22B take-or-pay; firm DRAM ASPs (Citi) / cycle-duration debate (Wells)
+- [[Research/2026-09-25 - NVDA 000660 MU - Semi Doped Daily Update September 25 - news]]: Semi Doped 25 Sep — SK hynix HBM CEO + YMTC/MU memory friction
+- [[Research/2026-09-29 - 000660 - SK Hynix HBM5 TSMC Verification - news]]: SK hynix HBM5 CoWoS TSMC verification; Rubin 12Hi HBM4/SOCAMM2
+- [[Research/2026-09-29 - DRAM 000660 SNDK - JPM HBM Shortage Through 2028 - analyst-report]]: JPM HBM shortage through 2028; TAM $160B/$282B
+- [[Research/2026-09-30 - 000660 DRAM - Samsung HBM 30pct Wafer Capacity 2027 - news]]
+
+- [[Research/2026-10-01 - MU SNDK 000660 285A - Micron Q4 FY26 Earnings Memory Shortage - earnings]]: Micron Q4 FY26 — scarcity duration / Q1 FY27 GM floor
+
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Samsung HBM~30% DRAM capacity 2027 + CXMT $5.2B
+
+- [[Research/2026-10-02 - 000660 DRAM - HBM ASP Double TrendForce 121pct - news]]: TrendForce — blended HBM ASP +121% YoY; 12-Hi HBM4 stack ~2×
+- [[Research/2026-10-02 - 000660 - Samsung HBM4 Base Die Foundry Loss Narrow - news]]: Samsung HBM4 base-die foundry loss narrow — captive engine / dual-source colour
+- [[Research/2026-10-03 - 000660 DRAM - Samsung HBM4 3x Bit Price Ask - news]]
+- [[Research/2026-10-03 - 000660 - Samsung HBM4E Interposer Heat Cooling - news]]
+- [[Research/2026-10-03 - 000660 DRAM - Micron Taiwan Fab11E Houli HBM Expand - news]]
+- [[Research/2026-10-01 - Semis - P Equity WF6 Tungsten Lifecycle Chip Gas - deep-dive]]
+- [[Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news]]
+- [[Research/2026-10-05 - 000660 DRAM - SK Hynix MSFT Google LTA Deposits Presale Mode - news]] — SKH LTA deposits 10–30% + DDR5 floors (MSFT/Google, press-reported); ~10 LTAs w/ deposits; three price lists
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]] — commodity DRAM GM > HBM (Micron ~90% vs 83%); 6.1x FY27 peak-discount; 2H28 supply cluster → 2029
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — CXMT NXT:1980i access post-2024; CXMT HBM3 ~25% yield; DUVi ban push
+- [[Research/2026-10-06 - 000660 SNDK 285A - Solidigm Nasdaq Listing Minority Shareholder Block - news]] — SK hynix governance: minority bloc ties the Solidigm listing to the ₩375 Q2 dividend and the Q3 return add
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]] — CXMT CNY 34.9B capex (93% of R&D budget = tools); ~300–320k wspm now, ~420k 2027E; capacity ~Micron, revenue ~1/5 (yield-gated); 9.5% DRAM share Q2
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]] — TrendForce Big Three calendar: majors cluster 2H28–2029; Samsung P5 tools May–Jun 2027, ops 2028, Yongin 2029; Micron mid-2027 to 2H28 gap
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call (SK hynix engineer, 19 Sep, personal view): SK hynix late on cell/peripheral separation and HB HBM samples vs Samsung; Micron to skip VG for 3D DRAM; VG 4F² ~1–2 nodes; 3D DRAM ~2033 unconfirmed; YMTC/CXMT patent-heavy on 3D
+- [[Research/2026-10-08 - 000660 NVDA DRAM - Samsung 12-Hi HBM4E Reportedly Passes Nvidia Qual - news]] — Samsung 12-Hi HBM4E reportedly qualified at Nvidia + hyperscalers end-Sep (unconfirmed; no volumes)
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — 4Q26 standard DRAM contract +10–15% QoQ (3Q +13–18%); Nanya +612% YoY price-led; MS: the power gap may delay deliveries and memory carries most inventory exposure
+- [[Research/2026-10-09 - 000660 NVDA - AMD Lisa Su Samsung HBM4 Ask Foundry Leverage - news]] — AMD/Samsung HBM4 deepen; foundry leverage ask
+- [[Research/2026-10-09 - 000660 SNDK - Solidigm Taiwan DC SSD ODM Site Dec Shipments - news]] — Solidigm Taiwan DC SSD ODM Dec 2026
+- [[Research/2026-10-09 - 000660 DRAM SNDK 285A - Micron Taoyuan Union Strike Authorization - news]] — Micron Taoyuan strike authorization; Taichung mediation 22 Oct
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI: HBM Cu/TSV on-wafer process-window collision; Taiwan capacity reallocation; labor benchmark → Taoyuan strike-auth
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]] — Semi Doped 8 Oct: Samsung Q3 OP record memory-led 107.4T won; AMD first discloses SKH in AI systems (HBM4 dual-source); SKH NAND IPO banks
+
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]] — PhotonCap SK Forum: HBF lukewarm packaging; SoC-edge land; box-side ~2030; NVHBM peer response
+
+- [[Research/2026-10-08 - NVDA Macro - SemiAnalysis Beijing Speed-First AI Safety - deep-dive]] — SemiAnalysis China speed-first compute as soft HBM-demand adjacency
+
+- [[Research/2026-10-11 - 000660 DRAM NVDA - Samsung 2027 Memory LTAs 75-80pct HBM Incl - news]] — Samsung ~75–80% 2027 memory LTAs (HBM incl.); NVDA/Google/MSFT named; SKH/Micron race to lock — contracted-markets / demand-floor colour
+- [[Research/2026-10-11 - NVDA 000660 DRAM - vLLM Vera Rubin NVL72 7.8x Throughput vs GB200 - news]] — soft: Rubin HBM4 ≈2.4× BW intensity vs GB200 supports HBM content/attach narrative
+- [[Research/2026-10-12 - 000660 DRAM - SK Hynix Q3 OP Consensus 77T Meritz 80T - news]] — SK hynix Q3e OP ₩77.2T / 78.3% (WiseReport) vs Meritz ₩80.1T / ~80% (DRAM OM 84%); Micron FQ4 80.7% OM; Kioxia 75%; Samsung Q3 prelim ₩107.4T; Nanya Q3 +612%; KRW strength the won-P&L haircut
+
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — Broadcom capital-not-memory counter-narrative; Penguin AI memory outlook; CXMT 4F²
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]] — soft HBM attach via agentic CPU stack intensity
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — DRAM Very Tight 20w; PC→server bit reallocation; Samsung ₩107.4T / HBM4
+- [[Research/2026-10-13 - 000660 DRAM NVDA - Microsoft Maia GM HBM Scarce Five Year Supply - news]] — MSFT Maia GM: HBM scarce; 5y supply lock ask; all-vendors for Maia 300+
+- [[Research/2026-10-13 - DRAM 000660 - Barclays DDR4 Contract Plus 24pct Three Month Shortage - news]] — Barclays DDR4 +24% 3mo; LTA market-pricing; shortage thru CY28–29
+- [[Research/2026-10-14 - DRAM 000660 - Nanya Q3 85.7pct GM ASP Plus 60pct LTA Pricing - earnings]] — Nanya 3Q26 85.7% GM / 80% OM; ASP +>60% QoQ on one-time LTA re-strike, bits −MSD; Fab 5A TWD 346.6B 35.9k→50k wspm from 4Q27
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]] — SK hynix + Micron + Samsung founding EPIC seats (HBM/DRAM/NAND scope) — parity infrastructure
+- [[Research/2026-10-13 - 000660 NVDA DRAM - Damnang What Is Happening in HBM4 - deep-dive]]: Damnang — SK 12-Hi HBM4 NVIDIA SiP defects (field); despec = qualifying-supply signal, not NPO; NVIDIA HBM4 share 65%→~38% model; Samsung 1c + SF4 base-die headroom; 2027 price round favours the multi-customer supplier [1×: Damnang est.]
+- [[Research/2026-10-13 - AMAT LRCX KLAC - Nutty 10 Semiconductor Equipment Stories 2026 - deep-dive]]: Nutty — ASML +10% DUV/EUV parts to Samsung/SKH (Jan 2027; ~0.5% of process cost illustrative); 8-Hi = die-rationing with more base dies / stack tests
+- [[Research/2026-10-16 - 000660 - SEDEX 2026 Samsung SK Hynix HBM4E 16Gbps HBF zHBM Base Die - news]] — SEDEX 2026 HBM4E parity; base die + packaging axis; HBF/zHBM concept-stage
+- [[Research/2026-10-16 - DRAM 000660 - Micron Taiwan Plant Sold Out for 2027 Workers Want 15pct of Profits - news]] — Micron AATT2 sold out for 2027; Taichung labour tail
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — Samsung 4F² development complete; CXMT 4F² ≈ Korea 6F²; SEMI DRAM capacity +41% by 2030; Anthropic/NTT 500MW Osaka
+- [[Research/2026-10-17 - 000660 DRAM - SK Hynix Confirms 4F2 DRAM as Citi Dates CXMT Mass Output 2028 - news]] — Citi: CXMT 4F² ≥2028, four generations behind; SK hynix + Samsung 4F² ~2028
+- [[Research/2026-10-17 - 000660 DRAM AMAT LRCX KLAC - CXMT Q3 Guide 115-120B Yuan Capex 80.5B Korea Competition - news]] — CXMT Q3 ~46% net margin self-funds ¥80.5B 2026 capex (+62%)
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]] — MS: memory at cycle peak; capex increment peaks 2027; LTA ≈ COVID analog LTAs; DRAM capex 2027 Samsung +67% / MU +55% / CXMT +60% / SKH +40%
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]] — Maia 300 288GB HBM4 = Rubin parity
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — HBM-grade hybrid bonding still slow/expensive at high stacks; SK hynix 3D FeNAND A-CiM at OCP; CXMT DDR5 RDIMM end-2026
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]] — NVHBM: TSMC 3nm base die (memory controller absorbed, PHY −60%) + 1c core die for Samsung/SK hynix/Micron; UBS 2027 HBM 61.5B Gb (+91%) vs 54.6B Gb supply
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]] — standalone Vera CPU racks: LPDDR5X/SOCAMM bits with no HBM; CPU:GPU ratio "shifting towards CPUs" (no number)
+- [[Research/2026-10-19 - 000660 DRAM NVDA SNDK 285A - KeyBanc HBM Prices to Double in Q1 2027 on LTA Renewals - news]] — KeyBanc: HBM +80–100% QoQ in Q1 2027 on LTA renewals; LTA share ~50% SK hynix vs 60–70% Samsung; DRAM +15–20% Q4 2026; LTAs to 2031–2035, 20–25% prepay
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]] — UBS (headline figures date to 7 Aug): 2027 accelerator HBM 61.5bn Gb (+91%); Nvidia 58%→41%, Google 18%→31%; CoWoS finished-stack inventory risk
+- [[Research/2026-10-19 - 000660 DRAM LRCX AMAT KLAC - CXMT 320k to 600k wpm Capacity Path Apple Pricing Beijing Fab - news]] — CXMT 320k→420k (2027)→500–600k wpm (end-2028); prices at or above incumbents; mostly domestic absorption; ~75% LPDDR5/DDR5
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]] — Semi Doped editorial: Meta ships Muse Wonder (top-two) and releases Muse Spark Open weights (816B MoE, runs on two Mac Studios with Apple); OpenAI defends device program, IPO pushed out of 2026 [1×: Semi Doped]
+- [[Research/2026-10-20 - 000660 DRAM SNDK 285A - KB Securities Estimates Samsung Has Booked 80pct of 2027 Memory Output - news]] — KB Securities: ~80% of Samsung 2027 memory output booked (100% HBM), HBM ASP +100–150% 2027, HBM4 to 80% of HBM revenue, 2027 OP ₩555T [EconoTimes/Korea Herald]
+- [[Research/2026-10-20 - 000660 DRAM NVDA - TrendForce DRAM Contract Plus 20pct QoQ 4Q26 Slower Gains LTA Caps - news]] — TrendForce: DRAM contract +20% QoQ 4Q26 after ~+80%/+40% in 2Q/3Q, slowing partly on LTA price caps; 8-Hi HBM 10–20% costlier per Gb than 12-Hi in 2027 [1×: TrendForce]
+- [[Research/2026-10-20 - DRAM 000660 MU - Tape Out Strike One Micron Taoyuan One-Day Strike Taichung Swing - news]] — Tape Out: Micron Taoyuan (~3k staff) one-day strike Thu 22 Oct; Taichung (~12.3k) mediates same day; DDR5 16Gb spot $60.70 (+0.11%) [1×: Tape Out]
+- [[Research/2026-10-20 - 000660 SNDK 285A - SK Hynix Drops 30pct Solidigm IPO Doubts FSS Dual Listing NPS Trim - news]] — SK Hynix −30% in a month: FSS says Solidigm US listing breaches dual-listing rules, Governance Forum demands halt, NPS trims to 7.32% [Benzinga/Edaily]
+- [[Research/2026-10-21 - 000660 DRAM NVDA - Samsung Narrows SK Hynix HBM Lead as HBM4 Delays Cut Q3 Consensus - news]] — SK hynix Q3 OP consensus cut 5.6% in 3 months to ₩76.96T; Counterpoint HBM share 58%→50% vs Samsung 21%→33% Q1→Q2; UBS Samsung ahead on 2027 HBM bits 41% vs 39%; LS cuts 2027 HBM OPM ~80%→~60% [1×: CHOSUNBIZ]
+- [[Research/2026-10-21 - 000660 DRAM - SK Hynix iHBM Mass Production Supply Chain Talks 30pct Thermal Resistance HBM5 - news]] — SK hynix opens mass-production talks with suppliers on iHBM (base-die integrated cooling, ≥30% lower thermal resistance) aimed at HBM5 ~2029; testing HBM5 on TSMC CoWoS [Wccftech; ETNews]
+- [[Research/2026-10-21 - 000660 DRAM SNDK 285A LRCX AMAT KLAC MU - Micron CTO 4F2 Density Edge a Myth 3D DRAM 1-Delta G11 Vertical HBM 2027 - news]] — Micron CTO DeBoer: 4F² density edge 'a bit of a myth', 3D DRAM after 1-zeta; 2H27 roadmap 1-delta DRAM, 400+ layer G11 NAND, vertical HBM; supply tight ≥2 years [Stocktwits; vlsi.kr]
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]] — Meta Q3: revenue $64.6B (+26%), OI −37% incl $9.89B legal charge; capex range narrowed to $135–145B → implied Q4 ~$49–59B [est.] vs Q3 $34.9B; FCF −$2.1B, LTD +$22B, new non-voting Class C for fundraising [Meta IR + CNBC]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Samsung 4nm → HBM base dies (Vik: in-house logic is the base-die edge vs SKH TSMC 12nm); SKH foreign net selling 18 sessions; SKH Q3 call 28 Oct; Micron–Indium investment
+- [[Research/2026-10-21 - LRCX AMAT KLAC SNDK 285A 000660 - Lam Research Q1 FY27 Results Dec Guide 8p6B 2027 WFE Over 200B - earnings]] — Lam Q1 FY27: Dec guide $8.6B, 2027 WFE >$200B DRAM-led
+- [[Research/2026-10-20 - NVDA - ByteDance Alibaba Tencent Order 35B RTX PRO 5500 Against 3M Global Cap - news]] — ByteDance/Alibaba/Tencent $35B RTX PRO 5500 orders against a 3M global cap
+- [[Research/2026-10-22 - 000660 DRAM NVDA - Bernstein Says Samsung Overtook SK Hynix in 3Q26 HBM Revenue - news]] — Bernstein export-data regression: 3Q26 HBM revenue Samsung ~$8.7B (+33% QoQ, 10% below its forecast) vs SK hynix ~$7.6B (+11%, in line); SKH value-per-weight proxy flat since 3Q25 vs ~3× Samsung, ~5× conventional DRAM; broker model, not reported revenue [Investing.com; BigGo]
+- [[Research/2026-10-21 - 000660 DRAM NVDA MU - Damnang NVHBM Will Increase Downward Pressure on HBM Prices - news]] — Damnang (via ABMedia): Nvidia-spec NVHBM base die (reportedly TSMC 3nm) makes HBM vendors substitutable, so the premium is contestable even in shortage and cost gains pass through; AWS Annapurna already on NVHBM; analyst opinion, not a price print [ABMedia; X thread]
+- [[Research/2026-10-23 - 000660 SNDK 285A DRAM - SK Hynix Halts Solidigm US IPO and Pre-IPO Round on Dual Listing Pressure - news]]: SK hynix halts Solidigm pre-IPO round and US IPO review (23 Oct) under FSS/dual-listing pressure; SKHY ADR +~4% to $136.58 vs MU/SNDK +1–2% [24/7 Wall St; Korea Times]
+- [[Research/2026-10-24 - 000660 DRAM SNDK 285A NVDA - Jensen Huang No Memory Glut Through 2029 Goldman CXMT 130 Yuan Target - news]]: Huang (GTC Berlin): memory glut unlikely through 2029; Goldman raises CXMT target to ¥130 — Q3 rev ¥115–120B at ~46% net margin, +100k wpm within a year, 500–600k wpm by 2028, 2026 GM cut ~2.8pt [BigGo Finance, 1×]
+- [[Research/2026-10-23 - SPCX 000660 SNDK - SpaceX Talks for 80000 US Cell Sites Fourth National Carrier Crown Castle - news]]: SpaceX in talks for ~80,000 US cell sites (Crown Castle et al.) toward a fourth national carrier; big three down, towers up; OpenAI round cut $1.4T→$1.25T line [BigGo Finance, 1× wrap]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]: PECC: Marvell/Celestial Photonic Fabric Memory Appliance pools 16–32 TB DDR5 behind ~1 TB HBM3e across up to 16 hosts; ~6× concurrent conversations is simulation-only, latency pre-silicon; 25–30 m practical reach [Converge Digest]
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang: L1 needs HBM; L3 on-device memory spend = devices × capacity/device × mix × price; Micron/Samsung/SK hynix cross-platform
+- [[Research/2026-10-23 - NVDA NBIS 000660 DRAM SNDK 285A AMZN - Jassy Says AWS Sold Out 2026 Largely 2027 and a Chunk of 2028 Ahead of Q3 Print - news]] — Jassy (23 Oct): AWS sold out 2026, 'largely' 2027, 'a good chunk' of 2028 on ~$220B 2026 capex and still leaving demand on the table; constraint is power/shells/memory, memory shortage seen beyond 2027; Trainium pitched as Graviton-style 30–40% price-performance; Q3 print 29 Oct [TokenPost; BigGo; Dealroom]
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+- [[Research/2026-10-23 - 000660 DRAM SNDK 285A - Counterpoint Global PC Shipments Minus 21pct Q3 Minus 27pct Q4 on Memory Prices - news]] — Counterpoint preliminary: Q3 2026 global PC shipments 57M, −21% YoY / −13.8% QoQ; Q4 forecast −27% YoY, 2027 flat; memory prices named as the cause; despec and DDR4 revival [BigGo; Counterpoint; The Verge]
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]] — Google Cloud A5X bare-metal Vera Rubin NVL72 GA 'coming' November 2026: Virgo scale-out fabric, Managed Lustre with GPUDirect Storage, planned tiered KV-cache offload beyond HBM, sovereign EMEA regions, planned ceiling 960k Rubin GPUs, first customer Ineffable Intelligence [Converge Digest; Google Cloud blog]
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-10-25 - 000660 DRAM NVDA MU - Samsung HBM Reportedly Priced Up to 25pct Above SK hynix Unverified Expert Interview - news]] — Unverified expert-interview quote: Samsung HBM ~$4.50 vs Micron ~$4.00 vs SK hynix $3.60–3.80 (Samsung up to 25% premium on 'supply reliability'); generation, unit and contract basis unstated — low signal [Wccftech, 1×]
+- [[Research/2026-10-26 - NVDA 000660 MRVL - Nvidia Quietly Lowers Vera Rubin HBM4 Bandwidth Up to 26pct NVLink Speeds Also Reduced - news]] — Nvidia quietly cut Rubin HBM4 22→19.2 TB/s/GPU, NVLink 6 3.6→3.0 TB/s, HGX NVL8 HBM4 −26%; pin rate reportedly 11.7→9.6 Gbps
+- [[Research/2026-10-25 - 000660 285A - SK Hynix Reportedly Weighs 16T Won Special Dividend From Kioxia Gains - news]] — SK Hynix reportedly weighs ₩16T special dividend from Kioxia gain (~₩3.2T to SK Square); Kioxia −3.7%
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]] — Measured AI: SpaceXSI ~2.7 GW GPU-implied YE26, 13 GW YE27 needs ~3.8M GPUs, $300–350B, power the binding gap; backlog ≈1.2 yrs of run-rate [est.]
+- [[Research/2026-10-28 - 000660 285A DRAM SNDK - SK hynix 3Q26 Business Results Record 104.6T Won Revenue 80pct Margin LTAs Over Half of 2027-28 Capacity - earnings]] — SK hynix 3Q26: revenue ₩104.6T, OP ₩83.3T (80% OM) vs ₩77.2–80.1T pre-print; DRAM ASP +high-20% QoQ, NAND ASP +mid-20%; 14 customers on ~5-yr LTAs covering >50% of 2027–28 capacity; 2027 HBM volume/price finalised; ₩10,000/sh Kioxia special inside ₩20,000 Q3 dividend; ₩22.9T investment valuation loss [IR + transcript]
+- [[Research/2026-10-28 - 000660 NVDA DRAM - Nvidia Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4 Samsung SK hynix 2Q27 Separate Qualification - news]] — ZDNet Korea / TrendForce: Nvidia in talks since 3Q26 to move Rubin Ultra from 12-Hi HBM4E to an 8-Hi HBM4/HBM4E mix; Samsung and SK hynix target 8-Hi mass shipments 2Q27 under a separate Nvidia qualification
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
+- [[Research/2026-10-27 - ASMI AMAT LRCX KLAC 000660 - ASM Reports Third Quarter 2026 Record 1p16B Revenue 2027 Above 5p7B First 1p4nm Sales - earnings]] — ASM Q3 2026: record ~€1.16B revenue; 2027 revenue guided above €5.7B; first solid 1.4nm sales; 1.4nm SAM up 'solid double-digit' vs 2nm with 'higher market share'; supply chains, not orders, the constraint
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]] — Damnang part 2: Rubin HBM4 cut (~9.4 Gbps, 19.2 TB/s) flips bandwidth lead to MI455X (+21%); Meta–AMD production training paper; HBM4 allocation becomes AMD's binding constraint
+- [[Research/2026-10-29 - 000660 DRAM - CXMT Ships HBM3E Samples Eyes Limited Production Within 2 Months Despite 20-30pct Yields - news]] — CXMT ships HBM3E samples (two versions) to domestic chip designers; limited production within ~2 months at 20–30% yield vs SK hynix ~70%; performance closer to SK hynix HBM3, costlier than imported HBM [1×: Reuters via TrendForce]
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]] — Advantest Q2 FY2026: record quarter; FY guide raised (OP ¥967B, 51.9% margin, net profit ¥741.5B ≈ ¥1,020/sh [est.]); CY26 SoC tester market at top of range (~$11.5B), memory held at midpoint of $2.5–3.0B; >5,000 SoC systems/yr capacity in place, 10,000 'well ahead' of plan [Investing.com summary + prepared remarks]
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]] — Microsoft FQ1 FY27: Azure +48% cc, Q2 Azure guide 49–50%; capex incl. finance leases $45.2B vs $50.67B expected (delayed GPU-as-a-service deliveries pushed to H2), ~75% short-lived GPU/CPU; commercial bookings −12% y/y, commercial RPO flat at $677B; FCF −27%; CNBC forward-capex figures internally inconsistent [CNBC + ZeroHedge]
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
 
 ## Related Sectors and Macro
 
@@ -677,8 +833,15 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-09-06 - 000660 - SK Hynix Wafer Purchases Jump 104pct QoQ HBM4 Stockpile - news]]: SKH wafer spend +104% QoQ HBM4 stockpile vs Samsung conservative; HBM share 58%; >70% initial Rubin HBM4 colour; tool 3–4% hike window
 - [[Research/2026-09-06 - 000660 - Samsung SK Hynix AMEC China Tools After VEU Ends - news]]: Korean China fabs post-VEU on annual BIS licenses; AMEC etch/dep evaluation reported (denied) — tool-access hedge, not live supply cut
 
+- [[Research/2026-09-23 - TSM CRWV NVDA - Semi Doped Daily Update September 23 - news]]: Semi Doped 23 Sep — CXMT AI DRAM factory tripling colour
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION — Yongin mega-cluster KR memory self-sufficiency vs Taiwan ecosystem
+- [[Research/2026-10-10 - NVDA 000660 AMAT LRCX KLAC - GF TSMC 2B CoWoS Interposer Malta 1H28 - news]]
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]
 ## Log
 
+
+### 2026-09-28
+- [[Research/2026-09-25 - NVDA 000660 MU - Semi Doped Daily Update September 25 - news]]: Semi Doped 25 Sep — SK hynix HBM CEO colour + YMTC/MU patent friction as HBM/server-DRAM scarcity sleeve adjacency.
 ### 2026-04-23
 - Sector note created by /thesis 000660 — first thesis in this sector. Scaffold-only; analytical content to be added via /deepen or /surface. DRAM/HBM sector split from prior NAND-inclusive memory coverage; now symmetric with [[Sectors/NAND Memory & Storage]].
 - **Full population from vault synthesis + deep web research.** Replaced placeholder content across all 8 sections (Active Theses, Key industry questions, Industry history, Competitive dynamics, Product level analysis, Acquisitions and new entrants, Macro shifts, Investor heuristics). Sources: SK Hynix Q1 2026 earnings (record 72% op margin, 57% HBM share), TrendForce/UBS/BofA/Goldman/Morgan Stanley/Macquarie consensus aggregation, vault research notes (5 HBM-specific deep dives), web research (CXMT IPO + HBM3 timeline slip, Samsung HBM4 Nvidia qualification + 30% Rubin allocation, Micron Rubin exclusion, BESI Kinex hybrid-bonding qualification timing, TSMC CoWoS quadrupling to 130K WSPM, Huawei HiBL/HiZQ in-house HBM). Status changed draft → active. Key non-consensus calls: (1) Incumbent Erosion (62%→45%) is structural, not cyclical; (2) MR-MUF lead inverts at HBM5; (3) CXMT is wrong-timing bear case (commodity DRAM 2028-2029, not HBM); (4) DDR5 profitability surpasses HBM3e Q1 2026; (5) HBF $5-10B option unpriced; (6) custom HBM vendor lock-in makes 2026 share allocations sticky for 3+ year roadmaps; (7) Korean equity discount = clean multiple-expansion path. Reminder to run `/graph last` after this edit per CLAUDE.md metadata-ownership rule.
@@ -803,3 +966,233 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 ### 2026-09-09
 - [[Research/2026-09-09 - 000660 - Samsung P5 Cleanroom Piping Phase One Active - news]]: Samsung P5 Phase 1 piping contract active (₩148bn); 2027 RFE → late-2028 HBM hub volume — competitive capacity calendar colour for SKH book
 - [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% global DRAM Q2; SKH 26% share / +214% DRAM rev YoY mix-shift; small-batch HBM3E test path — China commodity + longer-dated HBM risk colour
+
+### 2026-09-10
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — XL1 three-tier CXL beneath DRAM = long-dated capacity-tier displacement framing (not near-term HBM share/pricing) — no conviction/status change.
+- [[Research/2026-09-10 - 000660 - CXMT HBM3E Yield Stuck Near 25pct - news]]: CXMT HBM3E science-project yields (~25%) — China HBM risk deferred; do not merge with 10% DRAM share print — 000660 conviction unchanged.
+- [[Research/2026-09-10 - 000660 - OpenAI Samsung Next-Gen Chip Joint Production - news]]: Samsung foundry credibility colour via OpenAI next-gen joint production — adjacent to HBM competitive frame — conviction unchanged.
+
+### 2026-09-11
+- [[Research/2026-09-11 - 000660 - China Ascend HBM Shortage Price Hike - news]]: China AI accelerators reprice on grey HBM several× outside-China cost; Huawei HiBL/HiZQ claims lack fab trail — near-term HBM scarcity colour for SKH–Samsung–Micron book.
+- [[Research/2026-09-11 - 000660 - SKH HBF San Jose R&D Team - news]]: SKH Americas stands up San Jose HBF org (Founding Technical Lead + AI Workload Intelligence) one month after OCP HBF first spec w/ SanDisk — post-HBM option productization, not 2026 HBM ASP.
+
+### 2026-09-12
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]: Samsung High-NA DRAM HVM target ~2028 (industry first) as process colour vs SK Hynix HBM/AI-memory growth; CXMT 10% DRAM share / HBM3 yield lag in sector watch.
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: PhotonCap Quantum Map does not score DRAM/HBM sleeve — no quantum revenue print for 000660/memory complex.
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: Nomura — shortages intensify / prepaid LTAs extend past 2028; Amazon capex partially price not volume — cycle-duration colour for DRAM/HBM sleeve.
+- [[Research/2026-09-12 - 000660 - Samsung HBM Share Toward 40pct Q4 - news]]: Sell-side forward share path (33%→~40%) vs Counterpoint ex-post Q2 — competitive HBM revenue-mix colour; allocation still unprinted.
+
+### 2026-09-13
+- [[Research/2026-09-13 - 000660 SNDK 285A - DeepSeek V4.1 Flash KV Cache HBM Cut - news]]: DeepSeek Flash KV HBM 1/4 claim — SKH/Samsung ID selloff; unit-error framing (cache slice vs weights/activations) — no conviction/status change.
+- [[Research/2026-09-13 - 000660 NVDA - Positron 875M LPDDR vs HBM Inference - news]]: Positron $875M/$5B LPDDR inference path vs HBM+CoWoS — attach-intensity colour for HBM sleeve; Asimov pre-tapeout — no conviction/status change.
+
+### 2026-09-17
+- [[Research/2026-09-13 - MU 000660 NVDA - SemiAnalysis Long Live Short King 4hi HBM - deep-dive]]: 4-hi HBM as best $/bandwidth for inference; MU testing vs Korean resistance — mix-shift challenge to taller-stack bit-maximization.
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: DRAM Very Tight / inventories depleted; GPU only Balanced.
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Korea sovereign AI names HBM4 domestic layer; optics blank is US-optics story.
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]: Positron LPDDR inference funding pulse as adjacent colour.
+- [[Research/2026-09-17 - 000660 - SK Hynix Intel US Memory Ohio JV Talks - news]]: Tom's Hardware — SK hynix discussing US front-end memory with Intel (Ohio lease or hyperscaler JV) beyond Indiana packaging — conviction unchanged.
+- [[Research/2026-09-17 - 000660 - Solidigm Pre-IPO Fund TechBridge Noh - news]]: GlobalNewsTop — ex-SK hynix president marketing Solidigm pre-IPO fund (TechBridge/Noh) ahead of rumored 2027 path — conviction unchanged (Insight #5 / Q6 colour).
+
+### 2026-09-18
+- [[Research/2026-09-15 - TSM NVDA AMAT ASML AVGO - Semi Doped Daily Update September 15 - news]]: Semi Doped 15 Sep — SK Hynix deepening TSMC logic partnership for 3D DRAM; same advanced foundry/CoWoS contest as AWS/MTK/Google TPU — memory-side claimant colour.
+- [[Research/2026-09-16 - 000660 SNDK - Samsung Memory Boom 100T OP HBM4 Share - news]]: SEDaily memory boom — server DDR5 $1,500 fixed / spot $3,100; Samsung HBM rev-share 21%→33% vs SKH 58%→50%; UBS 2027 bit-share Samsung 41% vs SKH 39% — pricing-power + HBM4 share-chase sector colour.
+
+### 2026-09-19
+- [[Research/2026-09-19 - 000660 SNDK - Apple Accepts Samsung 2027 Memory ASP Hikes - news]]: Apple reportedly accepts Samsung LPDDR5X (~+33%) and NAND (~+27%) into Q1 2027 — OEM ASP-floor / buyer-capitulation for commodity memory complex (not HBM4 allocation).
+- [[Research/2026-09-19 - 000660 SNDK - Solidigm US NAND Fab Study New York - news]]: Solidigm/SKH US NAND fab study (New York) — onshore NAND optionality adjacent to DRAM/HBM sleeve capacity planning.
+
+### 2026-09-20
+- [[Research/2026-09-17 - AMAT 000660 - PhotonCap Hybrid Bonding 22 Company Map - deep-dive]]: PhotonCap HB map — memory HB clock slips ~3y (SK Hot Chips); logic HB already shipping; buyer lower-stack eval pushes 16-high/HB further out — sector packaging-path colour.
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — HBM4 allocation scramble through 2027 intact; CXL attach narrative takes operator-side hit (Morris); CXMT China smartphone DRAM share + HBM entry plans = competitive-pressure colour.
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: CoWoS-L vs CoWoS-S (2 SoC+8 HBM ceiling) → higher HBM modules/package on mainstream AI packaging through 2028; EMIB-T overflow not displacement — 000660 attach colour.
+
+### 2026-09-21
+- [[Research/2026-09-21 - 000660 - Samsung HBM4 80pct Yield Double Output - news]]: Samsung HBM4 ~80% yield; glass-carrier cleaning 20k→50k → ≥2× HBM4-family output; wafer input +40%; mix ~40%→80%; Counterpoint Q2 SKH 50%/Samsung 33% restated — competitive volume/ASP colour for HBM sleeve; commodity DRAM squeeze second-order.
+
+
+### 2026-09-23
+- [[Research/2026-09-20 - NVDA MU 000660 - IA Calm Before Anthropic IPO Storm - news]]: Frontier-lab rivalry mapped onto HBM supply politics (Micron beg vs SKH rational cuts) — sector supply-discipline colour only; not HBM4 allocation ladder.
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — CoWoS wafer-eq ~2× 2027 — absolute HBM-cube attach positive on packaging expansion — conviction/status unchanged on active theses.
+
+### 2026-09-24
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: HBM sleeve reframed as bandwidth/working-set economics, not max-capacity race
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: Fight after HBM migrates to packaging platforms; electrical-test toll collecting now
+- [[Research/2026-09-24 - AMAT LRCX - UBS Silicon Wafer 40pct Hike Capacity Incentive - analyst-report]]: UBS — 12″ DRAM-linked util path + 40–50% ASP gate — start-constraint colour for HBM cubes — conviction/status unchanged on active theses.
+- [[Research/2026-09-24 - AMAT LRCX KLAC - ASML Exploring 110 EUV Tools 2028 - news]]: SemiWiki — ASML exploring >110 EUV in 2028; memory chipmakers among supported set — HBM/advanced-memory colour — conviction/status unchanged on active theses.
+
+### 2026-09-25
+- [[Research/2026-09-25 - 000660 DRAM - 1b DRAM Cost Above N2 Samsung D0a B1b - news]]: 1b DRAM $/mm² ~54% above TSMC N2; Samsung moves B1b HB into official D0a — cost/scarcity + HBM bonding roadmap — conviction/status unchanged on active theses.
+
+### 2026-09-26
+- [[Research/2026-09-23 - TSM CRWV NVDA - Semi Doped Daily Update September 23 - news]]: Semi Doped 23 Sep — CXMT tripling factory commitments into AI DRAM — China DRAM competitive-pressure colour — conviction/status unchanged on active theses.
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION 24 Sep — Korea Yongin mega-cluster aims to replicate Taiwan dense network (fabs+materials+equipment); short-term WFE pull / long-term import substitution for memory ecosystem — conviction/status unchanged on active theses.
+
+### 2026-09-27
+- [[Research/2026-09-27 - NVDA 000660 - Bernstein Huawei Ascend 50pct China Share - news]]: Bernstein — Huawei HiBL 1.0 shipping in Ascend 950PR; HBM supply named as Huawei scale bind — China domestic-memory substitute colour for HBM sleeve — conviction/status unchanged on active theses.
+- [[Research/2026-09-27 - 000660 SNDK DRAM - Micron HBM Sold Out 22B Backlog Preview - news]]: ad-hoc-news MU FQ4 preview — CY2026 HBM sold out + ~$22B take-or-pay across 16 agreements; firm DRAM ASPs vs Wells cycle-duration trim; Nvidia ramp-delay as conversion-timing falsifier — sector scarcity/ASP colour — conviction/status unchanged on active theses.
+
+### 2026-09-29
+- [[Research/2026-09-29 - 000660 - SK Hynix HBM5 TSMC Verification - news]]: SK hynix early CoWoS HBM5 validation with TSMC (OIP Partner) + Rubin 12Hi HBM4/SOCAMM2 — HBM next-node sector colour — conviction/status unchanged on active theses.
+- [[Research/2026-09-29 - DRAM 000660 SNDK - JPM HBM Shortage Through 2028 - analyst-report]]: JPM — HBM shortages 20/19/16% through 2026–28; TAM $160B/$282B 2027/28 — multi-year scarcity/pricing-power sector floor into MU Sep 30 — conviction/status unchanged on active theses.
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — Micron FQ4 as first post-surge DRAM ASP read + HBM4 catch-up framed as harder test — sector cycle/HBM colour into 30 Sep print — conviction/status unchanged on active theses.
+- [[Research/2026-09-30 - 000660 DRAM - Samsung HBM 30pct Wafer Capacity 2027 - news]]: AllWeather/TrendForce — Samsung EVP: HBM ~30% of DRAM wafer capacity next year; commodity DRAM supply may tighten further — structural wafer-share regime colour for HBM/legacy split — conviction unchanged (medium).
+
+### 2026-10-01
+- [[Research/2026-10-01 - MU SNDK 000660 285A - Micron Q4 FY26 Earnings Memory Shortage - earnings]]: Micron Q4 FY26 industry print — Q1 FY27 guide + Mehrotra no LOS supply catch-up; HBM/DRAM scarcity duration colour — conviction/status unchanged on active theses.
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Samsung HBM ≈30% industry DRAM capacity 2027 + CXMT $5.2B domestic-tool expansion + Teradyne Magnum E2 / Netlist–Micron ITC — sector mix/self-sufficiency colour — conviction/status unchanged on active theses.
+- [[Research/2026-10-02 - 000660 DRAM - HBM ASP Double TrendForce 121pct - news]]: Sedaily/TrendForce — HBM ASP +121% / stack ~2×; 8-Hi carries 10–20% per-Gb premium; Samsung HBM share recovery keeps oligopoly contest live — conviction/status unchanged on active theses.
+- [[Research/2026-10-02 - 000660 - Samsung HBM4 Base Die Foundry Loss Narrow - news]]: Samsung HBM4 base-die foundry losses narrow; recovery narrative shifts to HBM+foundry share vs commodity DRAM ASP — sleeve competitive colour — conviction/status unchanged on active theses.
+
+### 2026-10-03
+- [[Research/2026-10-03 - 000660 DRAM - Samsung HBM4 3x Bit Price Ask - news]]: Maeil — Samsung 2027 HBM4 ask mid-high ~$4/Gb (~3× HBM3E); Oct price-wrap window — named supplier bit-price floor colour — conviction/status unchanged on active theses.
+- [[Research/2026-10-03 - 000660 - Samsung HBM4E Interposer Heat Cooling - news]]: Chosun — Samsung HBM4E HCB/HPB + package cooling as interposers scale toward 40× EUV; thermal differentiator colour vs MR-MUF cushion — conviction/status unchanged on active theses.
+- [[Research/2026-10-03 - 000660 DRAM - Micron Taiwan Fab11E Houli HBM Expand - news]]: Taipei Times — Micron Taiwan Fab11E EUV + 2nd Houli HBM packaging mid-Nov 2026 + Miaoli 2H27 — capacity geography / tightness-duration colour — conviction/status unchanged on active theses.
+
+### 2026-10-04
+- [[Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news]]: Micron NVHBM/HBM4E base die to TSMC foundry (vs HBM4 in-house); customization lifts ASP/margin path — custom-HBM / logic-base-die competitive colour — no conviction/status change.
+
+### 2026-10-05
+- [[Research/2026-10-05 - 000660 DRAM - SK Hynix MSFT Google LTA Deposits Presale Mode - news]]: SK Hynix deposits + DDR5 floors (MSFT/Google press-reported; ~10 LTAs w/ deposits on Q2 call) — deposits/floors are now industry structure (MU SCA, Samsung 70%/2031), not an SKH edge; KEPCO prepay refusal = suppliers hedging duration — no conviction/status change.
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]]: Brodog — margin leadership migrated from HBM to commodity DRAM (Micron CDBU/MCBU ~90% vs CMBU 83%); 6.1x FY27 back-solves to normalized EPS ≈ FY26 (market prices peak); FQ1 implied blended ASP decel — cross-thesis: 000660 Risk #6 sizing challenged, MU HIGH leg 2 contradicted; Industry #8/#7/#13 — no conviction/status change.
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: CTS — CXMT kept NXT:1980i after 2024 licence rule (HBM2/2e-capable nodes); HBM3 yield ~25% — CXMT HBM path physically open absent ban; 000660 CLOSE not fired — no conviction/status change.
+
+### 2026-10-06
+- [[Research/2026-10-06 - 000660 SNDK 285A - Solidigm Nasdaq Listing Minority Shareholder Block - news]]: governance-only for the DRAM complex — the SK hynix minority bloc bundles the Solidigm listing with payout (₩375 Q2 dividend; "additional shareholder returns" at Q3 earnings), so the note expects a larger Q3 return package as the price of acquiescence; no DRAM pricing or supply content — no conviction/status change.
+
+### 2026-10-07
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]]: CXMT at ~300–320k wspm (~420k 2027E) is Micron-scale in wafers but ~1/5 in revenue — the China supply leg is yield-gated, funded from IPO cash and partly localised in tools and test; TrendForce still sees the gap widening into 2027 — a 2028+ supply response, not a near-term price break — no conviction/status change.
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]]: cross-maker calendar — beyond a few mid-2027 starts (ID1, Tongluo, Y1; plus Miaoli, Fab 11E, M15X already in vault) the Big Three's major adds cluster 2H28–2029, so a 2027 price roll needs demand or CXMT, not greenfield; Samsung is the maker pulling in hardest (P5 tools May–Jun 2027, Yongin 2029, 10 of 17 Korean fabs) — no conviction/status change.
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: technology-by-technology lens — leadership is earned per structure: SK hynix leads conventional TSV/MR-MUF HBM (rung four) but by one insider's view is late on POC and on HB HBM samples (Samsung sampled; performance reservations), Micron reportedly goes straight to 3D DRAM, China sits on the patent rung; VG 4F² buys ~1–2 nodes — a 2028+ structure race (MM #4 / #8), not a 2026–27 pricing input. Cross-thesis: contradicts 000660 "lead transfers to HB" reading (logged on 000660), validates MU roadmap optionality — no conviction/status change.
+- [[Research/2026-10-08 - 000660 NVDA DRAM - Samsung 12-Hi HBM4E Reportedly Passes Nvidia Qual - news]]: challenges §Technology Roadmap Race / §Yield Deltas — a completed Samsung HBM4E Nvidia qual 9–12 months before the 2H27 ramp reads as parity one generation early, so the 1.3–1.5× sole-source premium may never form for HBM4E; also cuts against "customer co-engineering is non-fungible"; single-outlet, unconfirmed (base rate: the 2024 HBM3E miss). Cross-thesis: 000660 HIGH leg 2 touched dir=LOW (logged on 000660); MU neutral — no conviction/status change.
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: the second derivative keeps falling (+58–63% → +13–18% → +10–15%) while YoY looks euphoric — the commodity price clock is later than the headlines; adds a demand-side channel (power-gap delivery delays → memory inventory, Industry #9 in reverse) that the hyperscaler-capex kill-switch framing does not carry — no conviction/status change.
+### 2026-10-09
+- [[Research/2026-10-09 - 000660 NVDA - AMD Lisa Su Samsung HBM4 Ask Foundry Leverage - news]]: AMD MI455X HBM4 already Samsung-led; Su Seocho visit + foundry quid aspirational — SKH HBM lock not customer-universal; Nvidia Rubin share kill still the held-book trigger.
+- [[Research/2026-10-09 - 000660 SNDK - Solidigm Taiwan DC SSD ODM Site Dec Shipments - news]]: Solidigm Taiwan ODM DC SSD site (Dec 2026) — backend co-location with AI-server ODMs; eSSD bit tightness colour into 4Q26 (NAND leg of memory complex).
+- [[Research/2026-10-09 - 000660 DRAM SNDK 285A - Micron Taoyuan Union Strike Authorization - news]]: Micron Taoyuan strike auth = unpriced supply-shock option under HBM/DRAM tightness; ASP transmission to sellers if bits lost; Taichung mediation 22 Oct; base case settle not stoppage.
+
+### 2026-10-10
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]]: Micron Taiwan PI — HBM complexity starts pre-stack (Cu/TSV vs array process windows); Taiwan volume base reallocated to current/next-gen; SKH packages as labor benchmark behind MU strike-auth — sector continuity/tightness colour.
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]]: Samsung record OP reinforces extreme HBM/DRAM pricing power; AMD–SKH second-source disclosure supports dual-source allocation map; NAND IPO banks = flash capital-markets adjacency.
+
+- [[Research/2026-10-10 - NVDA 000660 AMAT LRCX KLAC - GF TSMC 2B CoWoS Interposer Malta 1H28 - news]]: CoWoS interposer capacity add at Malta 1H28 — delayed HBM-attach transmission only; no 2026–27 unlock.
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]: Counterpoint Oct — Rubin 12-Hi HBM4 not 8; HBM wafer divert persists; DRAM tightness path supported vs capacity-release scare.
+
+### 2026-10-11
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]]: HBF timing/adjacency reset (box/board ~2030; SoC-edge blocked by HBM4 PHY land); NVHBM = Micron/NVIDIA land-grab on same beachfront — no conviction/status change.
+- [[Research/2026-10-08 - NVDA Macro - SemiAnalysis Beijing Speed-First AI Safety - deep-dive]]: soft demand adjacency — unconstrained China frontier path supports domestic compute/HBM narrative vs pacing hopes — no conviction/status change.
+
+- [[Research/2026-10-11 - 000660 DRAM NVDA - Samsung 2027 Memory LTAs 75-80pct HBM Incl - news]]: reported Samsung 75–80% 2027 memory LTA cover (HBM incl.) + oligopoly locking race flips spot-to-contract framing; terms/pricing/mix undisclosed — volume-floor colour vs oversupply clearing narrative.
+- [[Research/2026-10-11 - NVDA 000660 DRAM - vLLM Vera Rubin NVL72 7.8x Throughput vs GB200 - news]]: soft — Vera Rubin HBM4 ≈2.4× BW vs GB200 raises per-GPU memory-bandwidth intensity; orthogonal to 12-Hi stack debate.
+
+### 2026-10-12
+- [[Research/2026-10-12 - 000660 DRAM - SK Hynix Q3 OP Consensus 77T Meritz 80T - news]]: peer margin convergence near 80% (SKH Q3e 78–80%, Micron 80.7%) with DRAM 18 / NAND 21 consecutive months of contract increases; Meritz frames the B2B/AGI cycle as price-inelastic with 2027 shortage "clear" — validates MU (USD reporter, no KRW haircut) and the contracted-markets read; cross-thesis contradictions: none — no conviction/status change.
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: Broadcom capital-not-memory counter-narrative; Penguin AI memory outlook; CXMT 4F²
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]]: soft HBM attach via agentic CPU stack intensity
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: DRAM Very Tight 20w; PC→server bit reallocation; Samsung ₩107.4T / HBM4
+- [[Research/2026-10-13 - 000660 DRAM NVDA - Microsoft Maia GM HBM Scarce Five Year Supply - news]]: MSFT Maia GM Wall — HBM "very constrained"; planning horizon → 5y supply trust; Maia 200 used SKH; Maia 300+ shopping all memory cos + AMD Korea parallel — contracted-markets / scarcity horizon colour.
+- [[Research/2026-10-13 - DRAM 000660 - Barclays DDR4 Contract Plus 24pct Three Month Shortage - news]]: Barclays DDR4 contract +24% / DDR5 +20% 3mo; LTAs shift floor/ceiling → market pricing; MU shortage colour thru CY28–29; Citi deficit into 2028 — conventional leading HBM cycle tape.
+
+### 2026-10-14
+- [[Research/2026-10-14 - DRAM 000660 - Nanya Q3 85.7pct GM ASP Plus 60pct LTA Pricing - earnings]]: Nanya 3Q26 85.7% GM on one-time LTA re-strike (bits −MSD, flat until 4Q27) + Fab 5A 35.9k→50k wspm; DDR4 row + Investor heuristic #10 added. Cross-thesis sweep: 000660 commodity-margin baseline (30-35%) contradicted — enlarges 2028 bear leg (thesis updated); MU (draft) same exposure; L1 contracted-markets supported (Nanya capacity planned on LTAs) while #15 supply response fires.
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]]: all three non-China DRAM/HBM majors hold identical founding EPIC seats — no relative share signal.
+
+### 2026-10-15
+- [[Research/2026-10-13 - 000660 NVDA DRAM - Damnang What Is Happening in HBM4 - deep-dive]]: HBM4 mix/share-shock reconstruction — Samsung's 2024 1c + SF4 base-die bet vs SK's 1b + TSMC 12nm + MR-MUF reuse under NVIDIA's >11 Gbps raise; "largest HBM share gets the lowest 2027 price" inverts the HBM3E-era pricing-power map [1×: Damnang est.]. Reconciles with [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]] if the Rubin 12-Hi is mostly Samsung's. Cross-thesis sweep: 000660 Bull #2 / HIGH leg 1 contradicted (flagged in thesis, not merged); MU neutral (Samsung, not Micron, gains). Existing Mental Models #14 dual-source trigger strengthened (no new line; idempotent).
+- [[Research/2026-10-13 - AMAT LRCX KLAC - Nutty 10 Semiconductor Equipment Stories 2026 - deep-dive]]: ASML parts repricing = installed-base opex, not CapEx-scale; 8-Hi raises stack count from a fixed die pool — no sector-body delta beyond Related Research.
+- [[Research/2026-10-15 - 000660 NVDA - HBM4 Contract Prices Plus 121pct AMD Seoul Supply Scramble - news]]: HBM4 contract +121% YoY 2027 + SK 60–70% Rubin share colour — sector pricing/allocation franchise read.
+- [[Research/2026-10-15 - 000660 - HBM4 Backend Equipment Orders Slip to 2027 MR-MUF Spec - news]]: SK HBM4 backend equipment may slip to 2027 — schedule variable (DRAM-first vs MR-MUF drag).
+- [[Research/2026-10-15 - 000660 SNDK DRAM - CXMT 4F2 Server DDR5 End-2026 Stock Rout - news]]: CXMT 4F² server DDR5 end-2026 + ~10% DRAM share — commodity-server timing pulled forward; not HBM.
+
+### 2026-10-16
+- [[Research/2026-10-16 - 000660 - SEDEX 2026 Samsung SK Hynix HBM4E 16Gbps HBF zHBM Base Die - news]]: SEDEX HBM4E spec parity (Samsung + SKH both 16 Gbps, 12-Hi; Samsung sampled first; SKH >20% efficiency); competition moving to custom base die + packaging (Samsung 4nm in-house + Cube) → Industry #8 remap / #2 qualification gate; HBF ~10× HBM capacity, undated. Cross-thesis sweep: 000660 HIGH leg 2 (sole-source HBM4E) contradicted (source thesis, logged); MU unaffected; NVDA procurement leverage mild positive.
+- [[Research/2026-10-16 - DRAM 000660 - Micron Taiwan Plant Sold Out for 2027 Workers Want 15pct of Profits - news]]: Micron AATT2 Taichung sold out for 2027, Micron-wide "most" 2027 HBM booked → cube A&T stays the 2027 bottleneck; leans against Goldman oversupply (no price print); Taichung mediation 22 Oct. Cross-thesis sweep: validates 000660 Bear #2 rebuttal and MU volume; a Micron stoppage would shift ASP to SKH/Samsung.
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: 4F² is now a two-vendor public commitment (Samsung development complete; CXMT unveil YE26, mass production post-2027, cell ≈ Korea's 6F² = parity, not leapfrog); SEMI +41% global DRAM capacity by 2030 is the dated capital-cycle supply response (Industry #15/#17) for the non-HBM sleeve; Anthropic/NTT ~500MW Osaka = HBM demand node. Cross-thesis sweep: 000660 Insight #4 validated (timing, not leapfrog); MU no named assumption touched (Damnang 'skip VG for 3D DRAM' fork already logged).
+- [[Research/2026-10-17 - 000660 AMAT LRCX KLAC - SK Hynix US Factory Dalian Equipment Export Approval - news]]: SK Hynix/Solidigm seeking Commerce licence to fill Dalian Mod B with AMAT/LRCX/KLA tools as bargain for US NAND fab — China-tool-for-US-fab dipole; Softigm/000660 adjacency.
+
+### 2026-10-18
+- [[Research/2026-10-17 - 000660 DRAM - SK Hynix Confirms 4F2 DRAM as Citi Dates CXMT Mass Output 2028 - news]]: 4F² is now an industry-wide 2028 density step (SK hynix confirmed, Samsung ~2028, CXMT ≥2028 per Citi) — 2028 commodity supply risk is not CXMT-only.
+- [[Research/2026-10-17 - 000660 DRAM AMAT LRCX KLAC - CXMT Q3 Guide 115-120B Yuan Capex 80.5B Korea Competition - news]]: shortage pricing finances the competitor: the 2028 wave scales with shortage duration (Industry #3/#17); CXMT a price-follower near term.
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: sell-side 'cycle lengthens, not collapses' base case; revision breadth rolling over while magnitude extreme (late-cycle signature); SKH least aggressive spender.
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]]: GPU→ASIC inference shift is HBM-neutral.
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: HB-for-HBM timing still slipping (Vik) while ASML's D2W entrant targets logic; CXMT DDR5 RDIMM by end-2026 restates the commodity-DRAM timing already logged.
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]]: NVHBM base die standardised on TSMC N3 across Samsung/SK hynix/Micron → base-die differentiation leaves the vendor layer for Feynman-era custom HBM; UBS 2027 demand 61.5B Gb (+91%) vs 54.6B Gb supply (~10% short) supports tightness through 2027. Cross-thesis sweep: 000660 share-defence contradicted (Risk 11c), MU validated (easier qual), Samsung qual friction reduced; who books the N3 wafer is open. Mental Models #2 line added.
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]]: standalone Vera CPU racks add LPDDR5X/SOCAMM datacenter bits with no HBM [est.]; no capacity per socket — low signal.
+
+### 2026-10-20
+- [[Research/2026-10-19 - 000660 DRAM NVDA SNDK 285A - KeyBanc HBM Prices to Double in Q1 2027 on LTA Renewals - news]]: KeyBanc puts the 2027 HBM step in one quarter (Q1 2027, +80–100% QoQ) because LTAs reprice at renewal; take-or-pay, prepaid LTAs to 2031–2035 pre-commit supply to the data centre, leaning against the 2027–28 oversupply path (Industry #17); LTA-share split (SK hynix ~50% vs Samsung 60–70%) is a new asymmetry.
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]]: UBS held its 2027 HBM model through the August–October drawdown (a hold, not a raise); three-buyer market healthier for industry pricing, but the fastest-growing pool (TPU/ASIC) is where SK hynix's lead is least proven; CoWoS binding would show up as finished-stack inventory.
+- [[Research/2026-10-19 - 000660 DRAM LRCX AMAT KLAC - CXMT 320k to 600k wpm Capacity Path Apple Pricing Beijing Fab - news]]: CXMT is a commodity-DRAM floor-setter through 2027 and a quantified 2028 supply leg (+56–88% vs 2026), converging with the 4F² step and Gartner's late-2027/early-2028 price call. Cross-thesis sweep: 000660 share leg challenged by the UBS buyer-mix (logged on 000660 Risk 11d); MU validated (KeyBanc top LTA beneficiary); no Tier B peer contradiction appended.
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: HBM bit supply +27% in 2027, no new fab before 2028 → memory is the binding 2027 input; despec (4-Hi, 192 GB Rubin Ultra) is the customer escape route.
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: binding constraint moved to module silicon (PMIC/RCD/CKD/EPD) capping 32/64GB RDIMM; CXMT 4F² DDR5 'year-end', yield undisclosed.
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]]: ~1TB-unified-memory frontier model = hypothesis-grade edge LPDDR pull.
+- [[Research/2026-10-20 - 000660 DRAM SNDK 285A - KB Securities Estimates Samsung Has Booked 80pct of 2027 Memory Output - news]]: KB: Samsung ~80% of 2027 output / 100% of HBM booked, HBM ASP +100–150% 2027.
+- [[Research/2026-10-20 - 000660 DRAM NVDA - TrendForce DRAM Contract Plus 20pct QoQ 4Q26 Slower Gains LTA Caps - news]]: contract DRAM +20% QoQ 4Q26 after ~+80%/+40%; slowing partly on LTA price caps; 8-Hi HBM costlier per Gb than 12-Hi in 2027.
+- [[Research/2026-10-20 - DRAM 000660 MU - Tape Out Strike One Micron Taoyuan One-Day Strike Taichung Swing - news]]: Micron Taoyuan one-day strike 22 Oct; Taichung mediation is the swing.
+- [[Research/2026-10-20 - 000660 SNDK 285A - SK Hynix Drops 30pct Solidigm IPO Doubts FSS Dual Listing NPS Trim - news]]: FSS: Solidigm US listing breaches dual-listing rules; NPS trims SK Hynix to 7.32%.
+
+### 2026-10-22
+- [[Research/2026-10-21 - 000660 DRAM NVDA - Samsung Narrows SK Hynix HBM Lead as HBM4 Delays Cut Q3 Consensus - news]]: HBM share: SK hynix 58%→50%, Samsung 21%→33% (Q1→Q2); UBS Samsung ahead on 2027 bits; LS 2027 SKH HBM OPM ~60%.
+- [[Research/2026-10-21 - 000660 DRAM - SK Hynix iHBM Mass Production Supply Chain Talks 30pct Thermal Resistance HBM5 - news]]: SK hynix iHBM mass-production supplier talks, HBM5 ~2029.
+- [[Research/2026-10-21 - 000660 DRAM SNDK 285A LRCX AMAT KLAC MU - Micron CTO 4F2 Density Edge a Myth 3D DRAM 1-Delta G11 Vertical HBM 2027 - news]]: Micron: 4F² edge 'a bit of a myth'; 3D DRAM after 1-zeta; supply tight ≥2 years.
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]]: Meta implied Q4 capex ~$49–59B [est.].
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Samsung reorganising 4nm foundry capacity onto HBM base dies gives the Samsung share-recapture story a capacity mechanism, not just a qualification headline (Industry-Semis #8 base die moves to logic foundry; #2 qualification gate) [1×]. Cross-thesis sweep: [[Theses/000660 - SK Hynix]] HBM4 share/LOW leg — evidence-touched (contradicts the lead-preservation assumption at the base-die layer); [[Theses/MU - Micron Technology]] — no read. AI-server demand read not sized (Super Micro ranges inconsistent in source). SKH Q3 call 28 Oct.
+- [[Research/2026-10-22 - 000660 DRAM NVDA - Bernstein Says Samsung Overtook SK Hynix in 3Q26 HBM Revenue - news]]: Bernstein 3Q26 HBM revenue Samsung ~$8.7B vs SK hynix ~$7.6B (export regression); SKH value-per-weight flat since 3Q25.
+- [[Research/2026-10-21 - 000660 DRAM NVDA MU - Damnang NVHBM Will Increase Downward Pressure on HBM Prices - news]]: Damnang: NVHBM base-die standardisation makes HBM premium contestable even in shortage.
+
+### 2026-10-24
+- [[Research/2026-10-23 - 000660 SNDK 285A DRAM - SK Hynix Halts Solidigm US IPO and Pre-IPO Round on Dual Listing Pressure - news]]: SK hynix halts Solidigm US IPO/pre-IPO round; ADR +~4% — listing was priced as a discount.
+- [[Research/2026-10-24 - 000660 DRAM SNDK 285A NVDA - Jensen Huang No Memory Glut Through 2029 Goldman CXMT 130 Yuan Target - news]]: Huang 'no glut through 2029' vs Goldman CXMT 500–600k wpm by 2028 — buyer-vouched duration financing a 2028–29 supply wave; customer dual-sourcing erodes the oligopoly assumption (Risks #1).
+- [[Research/2026-10-23 - SPCX 000660 SNDK - SpaceX Talks for 80000 US Cell Sites Fourth National Carrier Crown Castle - news]]: weak match — one-session memory rebound after SOX −6.7%.
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: Kospi/memory drawdown on oil/Fed, not a memory datapoint.
+- [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]: Marvell PFMA pools DDR5 behind HBM3e for the KV-cache tier — DRAM (not NAND) content if it wins [inference].
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: edge memory content-per-device as a long-dated demand vector, unquantified — no change to 2026–27 HBM4 share read.
+
+### 2026-10-25
+- [[Research/2026-10-23 - NVDA NBIS 000660 DRAM SNDK 285A AMZN - Jassy Says AWS Sold Out 2026 Largely 2027 and a Chunk of 2028 Ahead of Q3 Print - news]]: Jassy: memory shortage lasts beyond 2027; AWS rationing HBM vs DRAM.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: >$60B/GW, ~15% unsecured neocloud yields, financing needs hyperscaler/lab offtake; substrates #2 and optics #3 bottlenecks; 2026 WFE ~$155B.
+- [[Research/2026-10-23 - 000660 DRAM SNDK 285A - Counterpoint Global PC Shipments Minus 21pct Q3 Minus 27pct Q4 on Memory Prices - news]]: Counterpoint: PC shipments −21% Q3 / −27% Q4E, flat 2027, memory prices the cause — units down, prices up (rationed-shortage clearing, not demand collapse).
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]]: Google Cloud A5X Vera Rubin NVL72 GA in November; planned tiered KV-cache offload beyond HBM.
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: Substrate lead times 48–56 wks, MLCC 35 wks; Nvidia ~₩2tn into SEMCO; MS $14.3B HP-substrate capex tally (SEMCO ~35%), capacity after 2H28 — SEMCO share row flagged as contradicted.
+- [[Research/2026-10-25 - 000660 DRAM NVDA MU - Samsung HBM Reportedly Priced Up to 25pct Above SK hynix Unverified Expert Interview - news]]: Unverified Samsung-over-SKH HBM price ladder (up to 25%) — low signal.
+
+### 2026-10-27
+- [[Research/2026-10-26 - NVDA 000660 MRVL - Nvidia Quietly Lowers Vera Rubin HBM4 Bandwidth Up to 26pct NVLink Speeds Also Reduced - news]]: lowered Rubin HBM4 bin (reportedly 9.6 Gbps) sits below SK hynix's 10 Gbps design point → weakens the Samsung speed-premium leg; per-GPU capacity (288 GB) unchanged so bits are not cut on NVL72.
+- [[Research/2026-10-25 - 000660 285A - SK Hynix Reportedly Weighs 16T Won Special Dividend From Kioxia Gains - news]]: SK Hynix ₩16T special-dividend report is governance/capital-allocation colour (SK Square pipeline), not an HBM-franchise input.
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]]: weak match — HBM and advanced packaging named as gating inputs on SpaceXSI's 3.8M-GPU 2027 path (no volumes).
+
+### 2026-10-28
+- [[Research/2026-10-28 - 000660 285A DRAM SNDK - SK hynix 3Q26 Business Results Record 104.6T Won Revenue 80pct Margin LTAs Over Half of 2027-28 Capacity - earnings]]: SK hynix 3Q26: price-led beat, LTAs >50% of 2027–28 capacity, HBM-vs-conventional margin gap to narrow, 2027 capex up significantly → shortage-quadrant read with a first-party 2028 supply response to watch.
+- [[Research/2026-10-28 - 000660 NVDA DRAM - Nvidia Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4 Samsung SK hynix 2Q27 Separate Qualification - news]]: Rubin Ultra 8-Hi (2Q27, separate qual) → 2027 HBM share set by yield and delivery at 8-Hi, not stack height; serves more GPUs per bit under a sold-out market rather than freeing wafers.
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]]: Meta 2027 HBM pull now partly equity-funded; Nvidia/AMD dual-sourcing ~neutral for HBM bits.
+- [[Research/2026-10-27 - ASMI AMAT LRCX KLAC 000660 - ASM Reports Third Quarter 2026 Record 1p16B Revenue 2027 Above 5p7B First 1p4nm Sales - earnings]]: ASM: strong HBM-related DRAM tool demand into 2027 = more HBM-capable capacity (supply side).
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Vik: HBM stacks back at 12-Hi and Nvidia slowing pin speeds push hybrid-bonding timing out (AMAT still buys Besi to ~20%); CXMT declines discounted DRAM to Apple (pricing discipline); Rambus record Q3 $218.3M.
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]]: Rubin ~9.4 Gbps HBM4 floor opens the in-between ~9.4–10.7 Gbps bins to Nvidia → AMD's 2027 HBM4 tighter, SK's speed gate removed, Samsung's headroom premium eroded; AMD may mix 8-Hi/12-Hi (extra Samsung 8-Hi samples) [1×: Damnang].
+- [[Research/2026-10-29 - 000660 DRAM - CXMT Ships HBM3E Samples Eyes Limited Production Within 2 Months Despite 20-30pct Yields - news]]: CXMT rows corrected: HBM3E (not HBM3) samples, limited production within ~2 months at 20–30% (not ~50%) yield, HBM3-class performance, costlier than imports → strengthens Heuristic #7 (China pool separates earlier; TAM subtraction, not price competition).
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: KLA: some DRAM products need logic-class process-control intensity; memory ~60% of KLA's 2027 = DRAM greenfield datapoint.
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]]: Advantest: memory chips its main component-cost headwind; memory-tester market held at midpoint ($2.5–3.0B).
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]]: Microsoft builds higher memory/storage costs into H2 capex; devices −22% on memory-driven PC price increases.
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: Teradyne record Memory test quarter (no $ figure, no HBM qual disclosed).
+

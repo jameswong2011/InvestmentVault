@@ -1,0 +1,32 @@
+{
+  "proposed_path": "Research/2026-09-15 - TSM NVDA AMAT ASML AVGO - Semi Doped Daily Update September 15 - news.md",
+  "title": "Daily Update - September 15th, 2026",
+  "url": "https://daily.semidoped.com/p/daily-update-september-15th-2026",
+  "source_type": "news",
+  "source_words": 1773,
+  "body_words": 1975,
+  "retention_floor": 1028,
+  "ok": true,
+  "tickers": [
+    "TSM",
+    "NVDA",
+    "AMAT",
+    "LRCX",
+    "KLAC",
+    "ASML",
+    "AVGO",
+    "MU",
+    "000660",
+    "QCOM",
+    "CRDO",
+    "ALAB",
+    "MRVL",
+    "SNDK"
+  ],
+  "publication": "Semi Doped",
+  "post_date": "2026-09-15",
+  "draft_path": "/workspace/substack-ingest-2026-09-18/drafts/sd-sep15.md",
+  "primary_ticker": "TSM",
+  "verify_verdict": "PASS",
+  "blockers": []
+}

@@ -7,7 +7,8 @@ conviction: high
 sector: Accounting & ERP Software
 ticker: INTU
 source: Q2 FY2026 earnings (Feb 2026), Anthropic partnership announcement (Feb 2026), IRS Direct File shutdown announcement (Apr 2026), IES launch tracking
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4652
 ---
 
 # INTU - Intuit
@@ -76,12 +77,12 @@ The Accounting & ERP Software category, at the SMB / consumer-tax tier, sits at 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$94B | ~$346/share (16 Aug 2026) |
-| EV/Revenue | ~4.6x | TTM EV/S; TTM rev ~$20.9B (FY26 cons. $21.4B) |
+| Market Cap | ~$88.9B | ~$346/share (16 Aug 2026) |
+| EV/Revenue | ~3.7x | TTM EV/S; TTM rev ~$20.9B (FY26 cons. $21.4B) |
 | Revenue Growth | +13.9% | Q2 FY2026 +17%, Credit Karma +27% |
-| Gross Margin | ~81% | Stable; AI compute costs not yet materially impacting |
-| FCF Yield | ~9% | Yield down on $75B→$95B rebound, not FCF; TTM FCF margin ~36%; AI spend in opex |
-| Forward P/E | ~14.3x | Compressed from ~30x peak (2024); sell-side mean target ~$451 (Buy consensus) |
+| Gross Margin | ~80.9% | Stable; AI compute costs not yet materially impacting |
+| FCF Yield | ~9.7% | Yield down on $75B→$95B rebound, not FCF; TTM FCF margin ~36%; AI spend in opex |
+| Forward P/E | ~14.5x | Compressed from ~30x peak (2024); sell-side mean target ~$451 (Buy consensus) |
 | Net Retention (QBO Online) | ~115%+ | Best-in-class SaaS net retention |
 | QuickBooks U.S. SMB Share | ~62% | Dominant; long tail of competitors |
 | Credit Karma MAU | ~130M+ | ~50% of U.S. adult population |
@@ -215,7 +216,29 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 - [[Research/2026-08-15 - INTU - Stress Test]]: portfolio sweep reconfirm of 07-13; HIGH unearned; 5/6 🔴; Aug 25 print; /status followup
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$89.2B→~$88.9B (Δ-0.4). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~10.3%→~9.7% (Δ-0.63). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~10.8%→~10.3% (Δ-0.51). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~11.4%→~10.8% (Δ-0.61). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~4.3x→~3.7x (Δ-14.4). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Market Cap ~$88B→~$79B (-10.2%). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: EV/Revenue ~4.6x→~4.3x. Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Forward P/E ~12.6x→~14.3x. Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20260902-220550)]]
 ### 2026-05-01

@@ -7,7 +7,7 @@ conviction: medium
 sector: Athletic Footwear & Apparel
 ticker: ONON
 source: '[[Research/2026-07-14 - ONON - On Holding Business Breakdown - deep-dive.md]] + On Q4/FY2025 (2026-03-03) and Q1 2026 (2026-05-12) results'
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # ONON - On Holding
@@ -88,11 +88,11 @@ On sits in the design/brand layer of a ~$19-20B global running-shoe market growi
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$9.2B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
-| EV/Revenue | ~2.4x | Net cash ~CHF 1.0B (~$1.2B), debt-free → EV ~$11.3B; FY26E rev ≥CHF 3.44B |
-| Revenue Growth | +24.2% | Reported held back by strong CHF / weak USD |
+| Market Cap | ~$10.8B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
+| EV/Revenue | ~2.3x | Net cash ~CHF 1.0B (~$1.2B), debt-free → EV ~$11.3B; FY26E rev ≥CHF 3.44B |
+| Revenue Growth | +30.0% | Reported held back by strong CHF / weak USD |
 | Gross Margin | 64.8% | After absorbing a 20% Vietnam→US tariff ($70M in Q1) |
-| FCF Yield | ~5.6% | Adj EBITDA margin 21.0% Q1 (18.8% FY2025); fwd P/E ~21-25x; EV/EBITDA ~16x |
+| FCF Yield | ~4.8% | Adj EBITDA margin 21.0% Q1 (18.8% FY2025); fwd P/E ~21-25x; EV/EBITDA ~16x |
 
 ## Management and culture
 
@@ -155,6 +155,28 @@ On sustains 23-28% constant-currency growth through 2028 on four independent run
 - _No sector note exists yet for Athletic Footwear & Apparel; no cross-thesis peers in the vault (On is the first consumer-brand name of its kind here)._
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$11.5B→~$10.8B (Δ-6.5). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~4.3%→~4.5% (Δ0.17). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~4.7%→~4.3% (Δ-0.39). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.2%→~4.7% (Δ-0.54). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~2.1x→~2.3x (Δ11.2). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$9.1B→~$10.1B (+11.3%). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~2.4x→~2.1x. Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 2 material. Largest Δ: Market Cap ~$12.5B→~$9.2B. Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20260902-221542)]]
 ### 2026-07-15

@@ -6,7 +6,8 @@ status: active
 conviction: medium
 sector: Blockchain & Stablecoins
 ticker: CRCL
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 20576
 ---
 
 # Circle Internet Group (CRCL): The Regulated Dollar Protocol Mispriced as a Money Market Fund
@@ -260,8 +261,8 @@ Cross-border correspondent banking: 3-5 day settlement, $25-50 per retail transf
 
 | Metric | Value | Notes |
 |---|---|---|
-| **Stock Price** | ~$89.48 | April 14, 2026; IPO at $31 (June 5, 2025) |
-| **Market Cap** | ~$24B |  |
+| **Stock Price** | $79.76 | April 14, 2026; IPO at $31 (June 5, 2025) |
+| **Market Cap** | ~$20.2B |  |
 | **EV/Revenue (FY25)** | ~7.8x | On $2.7B revenue |
 | **P/S (TTM)** | ~11.2x | vs peer average 10.3x |
 | **FY2025 Revenue** | $2.7B | +64% YoY |
@@ -372,7 +373,29 @@ Circle remains a leveraged bet on interest rates with a permanently value-destru
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$22.4B→~$20.2B (Δ-9.6). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Stock Price** $79.93→$88.12 (Δ10.2). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$21.3B→~$21.4B (Δ0.3). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Stock Price** $83.10→$79.74 (Δ-4.0). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$25B→~$22B (Δ-11.2). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Stock Price** ~$80.58→~$93.13 (+15.6%). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$24B→~$22B. Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20260917-005936).md]]
 - **2026-04-15**: Thesis created at ~$108 ($21B market cap). Five non-consensus catalysts: Coinbase renegotiation, GENIUS Act yield prohibition, x402/AI agents, CPN as SWIFT replacement, EURC MiCA monopoly — conviction medium, upgrade on Coinbase renegotiation success + CPN volume.
 
 ### 2026-04-22

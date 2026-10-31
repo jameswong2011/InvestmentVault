@@ -7,7 +7,8 @@ conviction: medium
 sector: Enterprise Storage Infrastructure
 ticker: PSTG
 source: Consolidated — Gemini Canvas, ChatGPT deep-dive, Claude, web research April 2026
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5636
 ---
 
 # PSTG — Pure Storage (Everpure)
@@ -179,7 +180,7 @@ Pure's strategic insight was recognizing that the commodity SSD layer is a **val
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$28.49B | 330M shares at ~$60.75 (April 2026) |
-| EV/Revenue (TTM) | 7.61x | Forward (FY2027): 4.74x |
+| EV/Revenue (TTM) | 7.11x | Forward (FY2027): 4.74x |
 | Revenue Growth | +15.6% YoY | Q4 FY26 accelerated to +20% |
 | Gross Margin | 70.2% | Product: 68.4%, Subscription: 76.6% |
 | FCF Yield | ~0.6% | $616M FCF / $21.15B market cap; 16.8% FCF margin |
@@ -265,8 +266,31 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 - [[Theses/AVGO - Broadcom]]: AI infrastructure ecosystem; hyperscaler relationships
 - [[Theses/SNDK - SanDisk]]: NAND supply chain dynamics; flash memory ecosystem
 - [[Theses/285A - Kioxia]]: NAND supply dynamics; Flash Ventures JV impacts input costs
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: no value cells changed. Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 0 metrics updated, 0 material. No cell changes (values already current).. Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue (TTM) 7.61x→7.11x. Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 1 material. Largest Δ: EV/Revenue (TTM) 5.41x→7.61x. Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20260902-220838)]]
 ### 2026-04-16 (NAND sector research sync)
@@ -301,3 +325,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 2 fail — AI-storage feed exists but pipeline already in the multiple. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: HDD shortage extended to 2028 with LTAs already signed → confirms the MM '#1 bottleneck inverted' supply-forced flash-displacement entry; confirmatory, not new; no Conviction Triggers section — conviction unchanged (medium), status monitoring.
+
+### 2026-10-29
+- Cross-thesis signal via [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Bear-case/§Risks assumption 'flash-HDD TCO crossover accelerates nearline displacement' contradicted at the margin by SNDK/285A-adjacent storage evidence — Azure qualified Seagate HAMR-SMR with Broadcom HBAs, removing the last major hyperscale HAMR compatibility hurdle (denser terabytes at ~constant power). Review §Risks/§Bear Case.

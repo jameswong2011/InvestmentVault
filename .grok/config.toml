@@ -1,0 +1,4 @@
+[mcp_servers.quartr]
+url = "https://mcp.quartr.com/mcp"
+enabled = true
+oauth_scopes = ["mcp:tools"]

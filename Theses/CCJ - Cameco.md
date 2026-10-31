@@ -7,7 +7,8 @@ conviction: medium
 sector: Uranium & Nuclear Fuel
 ticker: CCJ
 source: Vault research synthesis + web search (Sprott, WNA, Motley Fool, Nasdaq, Cameco IR, DOE, TrendForce, Zacks)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3720
 ---
 
 # CCJ — Cameco
@@ -137,11 +138,11 @@ Uranium is ranked #1 most positively impacted commodity by the Iran conflict in 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$41.9B | +169% in 1 year |
-| Share Price | ~$96.26 | April 13, 2026; 52-wk range $38.98–$135.24 |
+| Market Cap | ~$36.1B | +169% in 1 year |
+| Share Price | $82.97 | April 13, 2026; 52-wk range $38.98–$135.24 |
 | Uranium Spot Price | ~$78–84/lb | April 2026; peaked ~$101.50 in late Jan; LT contract at $90/lb |
 | 12-Month Price Outlook | $100–150/lb | Citi: $100–125; Sprott survey: $100–120 base, $135 upside |
-| FY2025 Revenue | ~3.5B | Uranium + Fuel Services + Westinghouse |
+| FY2025 Revenue | ~$3.5B | Uranium + Fuel Services + Westinghouse |
 | FY2026E Revenue Guidance | CAD 3.13–3.37B | Midpoint ~7% decline from FY2025 |
 | FY2026E Uranium Deliveries | 29–32M lbs | vs. 33M lbs in FY2025 |
 | Avg Realized Price Guidance | CAD 85–89/lb | FY2026 |
@@ -237,7 +238,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 - [[Research/2026-08-13 - BE VRT - US Grid Constraints 40GW BTM Datacenter 2028 - deep-dive]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$35.9B→~$36.1B (Δ0.7). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price $83.39→$82.41 (Δ-1.2). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price $90.50→$83.39 (Δ-7.9). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price $88.53→$90.50 (Δ2.2). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$40.4B→~$38.6B (Δ-4.6). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$40.3B→~$40.4B (+0.3%). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price ~$96.26→~$92.62. Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FY2025 Revenue ~CAD 3.5B→~3.5B. Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20260902-220240)]]
 ### 2026-04-15

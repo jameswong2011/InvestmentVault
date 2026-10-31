@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="720" height="390" rx="10" fill="#ffffff" stroke="#e2e2e7"/>
+<text x="16" y="22" font-size="14" font-weight="600" fill="#1f2430">Holdings — Return 1M</text>
+<text x="166" y="46" font-size="11.5" text-anchor="end" fill="#1f2430">Palantir</text>
+<rect x="176" y="34" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="34" width="224.00" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="34" x2="400.00" y2="50" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="46" font-size="11.5" fill="#5b6270">+26.0%</text>
+<text x="166" y="66" font-size="11.5" text-anchor="end" fill="#1f2430">Advantest</text>
+<rect x="176" y="54" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="54" width="224.00" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="54" x2="400.00" y2="70" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="66" font-size="11.5" fill="#5b6270">+22.7%</text>
+<text x="166" y="86" font-size="11.5" text-anchor="end" fill="#1f2430">Marvell</text>
+<rect x="176" y="74" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="74" width="210.19" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="74" x2="400.00" y2="90" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="86" font-size="11.5" fill="#5b6270">+21.3%</text>
+<text x="166" y="106" font-size="11.5" text-anchor="end" fill="#1f2430">Cloudflare</text>
+<rect x="176" y="94" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="94" width="157.89" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="94" x2="400.00" y2="110" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="106" font-size="11.5" fill="#5b6270">+16.0%</text>
+<text x="166" y="126" font-size="11.5" text-anchor="end" fill="#1f2430">Applied Materials</text>
+<rect x="176" y="114" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="114" width="115.45" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="114" x2="400.00" y2="130" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="126" font-size="11.5" fill="#5b6270">+11.7%</text>
+<text x="166" y="146" font-size="11.5" text-anchor="end" fill="#1f2430">KLA Corp</text>
+<rect x="176" y="134" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="134" width="102.63" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="134" x2="400.00" y2="150" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="146" font-size="11.5" fill="#5b6270">+10.4%</text>
+<text x="166" y="166" font-size="11.5" text-anchor="end" fill="#1f2430">SpaceX</text>
+<rect x="176" y="154" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="154" width="95.72" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="154" x2="400.00" y2="170" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="166" font-size="11.5" fill="#5b6270">+9.7%</text>
+<text x="166" y="186" font-size="11.5" text-anchor="end" fill="#1f2430">Lam Research</text>
+<rect x="176" y="174" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="174" width="69.07" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="174" x2="400.00" y2="190" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="186" font-size="11.5" fill="#5b6270">+7.0%</text>
+<text x="166" y="206" font-size="11.5" text-anchor="end" fill="#1f2430">Nvidia</text>
+<rect x="176" y="194" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="400.00" y="194" width="49.34" height="16" fill="#3aa675"/>
+<line x1="400.00" y1="194" x2="400.00" y2="210" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="206" font-size="11.5" fill="#5b6270">+5.0%</text>
+<text x="166" y="226" font-size="11.5" text-anchor="end" fill="#1f2430">Roundhill Memory ETF</text>
+<rect x="176" y="214" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="377.30" y="214" width="22.70" height="16" fill="#c0504d"/>
+<line x1="400.00" y1="214" x2="400.00" y2="230" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="226" font-size="11.5" fill="#5b6270">-2.3%</text>
+<text x="166" y="246" font-size="11.5" text-anchor="end" fill="#1f2430">Nebius</text>
+<rect x="176" y="234" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="369.41" y="234" width="30.59" height="16" fill="#c0504d"/>
+<line x1="400.00" y1="234" x2="400.00" y2="250" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="246" font-size="11.5" fill="#5b6270">-3.1%</text>
+<text x="166" y="266" font-size="11.5" text-anchor="end" fill="#1f2430">Sandisk</text>
+<rect x="176" y="254" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="335.86" y="254" width="64.14" height="16" fill="#c0504d"/>
+<line x1="400.00" y1="254" x2="400.00" y2="270" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="266" font-size="11.5" fill="#5b6270">-6.5%</text>
+<text x="166" y="286" font-size="11.5" text-anchor="end" fill="#1f2430">SK Hynix</text>
+<rect x="176" y="274" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="308.23" y="274" width="91.77" height="16" fill="#c0504d"/>
+<line x1="400.00" y1="274" x2="400.00" y2="290" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="286" font-size="11.5" fill="#5b6270">-9.3%</text>
+<text x="166" y="306" font-size="11.5" text-anchor="end" fill="#1f2430">Kioxia</text>
+<rect x="176" y="294" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="305.27" y="294" width="94.73" height="16" fill="#c0504d"/>
+<line x1="400.00" y1="294" x2="400.00" y2="310" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="306" font-size="11.5" fill="#5b6270">-9.6%</text>
+<text x="166" y="326" font-size="11.5" text-anchor="end" fill="#1f2430">Aehr Test Systems</text>
+<rect x="176" y="314" width="448" height="16" rx="3" fill="#eceef2"/>
+<rect x="303.30" y="314" width="96.70" height="16" fill="#c0504d"/>
+<line x1="400.00" y1="314" x2="400.00" y2="330" stroke="#b8bcc4" stroke-width="1"/>
+<text x="634" y="326" font-size="11.5" fill="#5b6270">-9.8%</text>
+<text x="16" y="354" font-size="10.5" fill="#8a8f98">Return 1M · 15 holdings · bars scaled to +22.7%; outliers max out, labels show true values · diverging from a zero center line</text>
+</svg>

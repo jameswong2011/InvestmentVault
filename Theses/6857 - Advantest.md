@@ -7,7 +7,8 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: 6857.T
 source: Q4 FY2025 results (8 May 2026), sell-side reports, vault sector note [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 15570
 ---
 
 # Advantest (6857.T)
@@ -53,6 +54,7 @@ Advantest is the pure-play winner of an under-modelled capacity step-function in
 **Does TSMC begin internalising HBM final test as part of CoWoS-L value-chain capture?** TSMC's CoWoS-L architecture for HBM4/5 pulls more of the integration value chain into the foundry (logic die, HBM stack, interposer all tested as integrated assembly). Historically HBM final test is done by memory vendors (SK Hynix, Samsung) before shipment to TSMC. There is a credible bear case where TSMC pushes for "ship-and-integrate" model where final test happens post-CoWoS-L, and TSMC procures its own ATE fleet directly, bypassing memory vendor relationships. This would not eliminate Advantest demand (they would supply TSMC instead) but would reset pricing power, since TSMC has scale-buyer leverage that SK Hynix lacks. Watch TSMC technology symposium April 2026 and JEDEC HBM4 spec updates for value-chain disclosures.
 
 **Are V93000 EXA Scale multiples sustainable at 45.5x forward P/E given the SEMICAP comp group trades 28-35x?** Advantest trades at 45.5x FY2026e (FMP EPS ¥810, 18 analysts) / 58x LTM: the May ¥420-480 EPS book is obsolete after FY25 printed ¥515. ASML at 28x, AMAT at 22x, LRCX at 24x, KLAC at 28x. The premium now sits on a raised earnings base, so compression is a multiple event, not a missed May-consensus print. If any one of services mix, HBM step-function, or custom-ASIC TAM underperforms, the multiple compresses ~25-30%. The position is asymmetric: the operating thesis can be right and the stock can still underperform.
+**Is the SiPh production cell Advantest's socket or FormFactor's?** (added 2026-10-16) The V93000 + FormFactor/TEL TRITON electro-optical cell is installed at 300 mm SiPh foundries and in volume, and turnkey optical racks are selling out ("couldn't keep up with demand"), so SiPh test is now a small shipping line, not only press-release optionality. But the cell runs on FormFactor's optical/fiber-alignment prober IP, and Teradyne took $300M of FormFactor equity under a collab that names SiPh (13 Oct). If FormFactor offers the same stack under Teradyne testers, Advantest's first-mover cell becomes a contested socket — a SiPh version of the Teradyne-share question, and a challenge to Insight #5's tester-ecosystem framing. *Answered by*: TRITON exclusivity terms; any Advantest steer of SiPh probing to Tokyo Seimitsu; V93000 count per SiPh cell; SiPh sizing on the 28 Oct Q2 FY2027 call. No unit, order or revenue data yet; OpenLight remains unshipped ([[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]).
 
 ## Business Model & Product Description
 
@@ -135,7 +137,7 @@ Hyperscalers who actively multi-source ASIC test (Google maintaining both V93000
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥23.6T | At ¥36,870/share, 724M shares outstanding |
+| Market Cap | ¥25.22T | At ¥36,870/share, 724M shares outstanding |
 | Enterprise Value | ¥26.4T (~$170B USD) | Net cash position ~¥305B |
 | EV/Revenue (FY2026e) | 16.3x | Consensus FY2026e revenue ¥1.62T (FMP, 18 analysts); TTM EV/Sales 21.4x |
 | EV/EBITDA (FY2026e) | 34x | FY2026e on ¥1.62T × FY25 48% EBITDA margin; TTM 43x |
@@ -237,6 +239,7 @@ HBM4 test-time is compressed back to 10-12 hours through SK Hynix parallel-test 
 
 ## Related Research
 
+- [[Research/2026-10-15 - 6857 - Stress Test]] — portfolio monthly stress (2026-10-15)
 - [[Sectors/Semiconductor Test Equipment]]: parent sector note; central HBM test-time scaling thesis
 - [[Theses/000660 - SK Hynix]]: HBM4 lead customer (Vera Rubin ~70% allocation)
 - [[Theses/BESI - BE Semiconductor Industries]]: hybrid bonding peer; HBM5 D2W ecosystem
@@ -253,8 +256,59 @@ HBM4 test-time is compressed back to 10-12 hours through SK Hynix parallel-test 
 - [[Research/2026-07-27 - FORM Advantest CPO HVM Testing Bottleneck - deep-dive]]: CPO HVM test stages; Advantest positioning
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 5 test-time adjacency; no HBM4 test-time print
 
-## Log
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: Nomura medium-term Buy on Advantest — rising ASIC/CPU tester demand alongside GPU; sentiment/mix colour only
 
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Teradyne Magnum E2 HBM/AI-DRAM test launch (watch)
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — China DUVi ban push; no ATE content (BIS update-cycle colour)
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: wafer-level ATE named as standard flow; Cerebras' bottleneck is system-level test ATE does not solve
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]] — China memory ATE >80% imported; Advantest >50% global memory test (61% of $2.1B 2025, own est.); TBSTest DRAM CP+FT volume since 2024, ~15% China memory ATE 2026E; SEICHITECH DDR RDBI validated; no Chinese HBM FT adoption
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]] — CXMT CNY 10.8B phase-two in-house DRAM test + module-assembly plant (Feixi, 37-month build); ATE vendor undisclosed
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]] — Teradyne Titan HP enhanced burn-in (6 Oct): kW-class per-device power, per-site junction-temperature control, async slots; SLT + reliability on one tool; Atlas program portability; no customer/wattage/revenue disclosed
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: SK hynix validates 8-high HBM stacks in groups of four layers, so a stack with one bad group sells as 4-high
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]] — Aehr Sonoma follow-on: reliability stress stays a per-device insertion outside the ATE final-test socket frame
+
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI: HBM die-value / W2W pushes inspection & yield-management intensity up — soft positive test-intensity framing
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]
+
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Geopolitics Monthly #01 — Japan semi test geo/policy adjacency
+- [[Research/2026-10-13 - 6857 - FormFactor Teradyne 300M Strategic HBM Test Collab - news]] — FORM–TER HBM/test collab + $300M TER equity into FORM; no named customer
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]] — Advantest named EPIC innovation partner (front-end ↔ back-end test convergence for 3D/heterogeneous integration); Teradyne/FormFactor not on roster
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest SiPh: V93000 + FormFactor/TEL TRITON cell in foundry volume; ~40→80→100+ fibers; racks sold out; no orders/revenue disclosed
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia GTC Berlin DSX Pods: seven Vera Rubin NVL72 racks per factory-built container (~25 EFLOPS), partner-built from early 2027, arrival-to-tokens ~4–5 months→~1; Huang: ~$10B/quarter cost of delay on a $50B 1 GW campus [NextPlatform; ServeTheHome]
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]] — 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-28 - NVDA 000660 AMAT LRCX KLAC - TSMC Weighs 20pct CoWoS Price Increase Equipment Lead Times Eight Months - news]] — Report, unconfirmed by TSMC: another 10–20% CoWoS price increase under consideration, tool discounts forgone, equipment lead times 6–8 months, Rubin test time up to ~7x Hopper; 2027 wafer increase 3–6% vs 5–10% unsettled
+- [[Research/2026-10-28 - 000660 NVDA DRAM - Nvidia Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4 Samsung SK hynix 2Q27 Separate Qualification - news]] — ZDNet Korea / TrendForce: Nvidia in talks since 3Q26 to move Rubin Ultra from 12-Hi HBM4E to an 8-Hi HBM4/HBM4E mix; Samsung and SK hynix target 8-Hi mass shipments 2Q27 under a separate Nvidia qualification
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]] — Advantest Q2 FY2026: record quarter; FY guide raised (OP ¥967B, 51.9% margin, net profit ¥741.5B ≈ ¥1,020/sh [est.]); CY26 SoC tester market at top of range (~$11.5B), memory held at midpoint of $2.5–3.0B; >5,000 SoC systems/yr capacity in place, 10,000 'well ahead' of plan [Investing.com summary + prepared remarks]
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
+
+## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥24.93T→¥25.22T (Δ1.2). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥29.23T→¥24.93T (Δ-14.7). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- [[2026-10-15]] | Stress test: confirmed sev 3 — Risk #1 misses HBM4 volume deferral from backend slip; FORM–TER collab live. [[Research/2026-10-15 - 6857 - Stress Test]] / [[Research/2026-10-15 - Portfolio - Monthly Stress Test]]. Conviction/status untouched.
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥29.89T→¥29.23T (Δ-2.2). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥24.80T→¥29.89T (Δ20.5). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥23.2T→¥24.80T (Δ6.9). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥22.2T→¥23.2T (+4.5%). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥23.6T→¥22.2T. Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260917-005712).md]]
 ### 2026-09-02
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260902-215550)]]
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20260902-215034)]]
@@ -302,3 +356,60 @@ HBM4 test-time is compressed back to 10-12 hours through SK Hynix parallel-test 
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer-5 adjacency (100-second / 4-stage CPO test stack); does not print HBM4 production test-time >14h or Teradyne HBM5 qual — HIGH/LOW/CLOSE no-touch — conviction unchanged (medium).
+
+### 2026-09-12
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: Nomura Buy + ASIC/CPU tester mix colour — no HBM4 test-time or backlog unit print — conviction unchanged (medium).
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Teradyne Magnum E2 launches for next-gen HBM/AI-DRAM test — product-roadmap watch vs Outstanding Q / CLOSE trigger; not a disclosed HBM5 qual win — conviction unchanged (medium).
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap — optical probe / packaging-test constraint beside SiPh foundry scarcity — soft ATE adjacency — conviction unchanged.
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang — path-agnostic optical/ATE test toll; CPO ramp multiplies full-wafer/double-sided probe intensity — conviction unchanged.
+
+### 2026-10-05
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: no ATE content — export-control colour for the 2026-10 BIS update-cycle catalyst only — conviction unchanged (medium).
+
+### 2026-10-06
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA names wafer-level ATE (Teradyne/Advantest) as standard flow, but the Cerebras bottleneck is system-level test of an assembled wafer that ATE does not solve — no incremental test-intensity read — conviction unchanged (medium).
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]]: weakens, does not break, Risk #7 — domestic DRAM CP/FT substitution (TBSTest TM8000 in volume since 2024, 300+ systems, ~15% China memory ATE 2026E) is a second, gradual, non-BIS channel into the China sleeve (unsized); HBM final-test share not contradicted (no Chinese HBM FT adoption evidenced); Insight #1 mechanism supported but no per-stack hours, so HIGH leg 1 not touched and "HBM4 test-time UNCORROBORATED" stands; MM #2 periphery now has Chinese counterparties; LOW leg 3 (BIS) untouched — conviction unchanged (medium).
+
+### 2026-10-07
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]]: mixed for the China OQ (~12–15% exposure) / Risk #7 — a larger captive test floor at China's largest DRAM maker supports test-intensity volume, but CXMT is plausibly the unnamed TBSTest CP+FT user in the 10-06 note [inference], so commodity-memory test localises at Advantest's expense; HBM test untouched; LOW leg 3 (BIS) untouched — conviction unchanged (medium).
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]]: widens the AI-ASIC share OQ — Teradyne adds a reliability-stress insertion per AI device outside the ATE final-test socket where the ~80% share is measured, a per-device test-spend pool the thesis does not model; whether Advantest has an AI-logic SLT/burn-in answer is open (sources silent); MM #2 periphery read extended; no HIGH/LOW/CLOSE leg touched — conviction unchanged (medium).
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: low weight — layer-group partial-good binning implies more test insertions per HBM stack [VB read, low confidence]; no vendor named — conviction unchanged (medium).
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]]: low weight — same read as 10-07: burn-in is a per-device insertion outside V93000 final test; no registered trigger touched — conviction unchanged (medium).
+
+### 2026-10-10
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]]: soft positive for HBM test-intensity framing — PI expects inspection/metrology to matter more as die value rises; no Advantest order content — conviction unchanged (medium).
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]: Counterpoint — 16-Hi remains prep-not-volume for Rubin (12-Hi stays primary); do not treat Rubin as near-term demand catalyst for broad 16-Hi/hybrid-bonding ATE ramp — conviction unchanged (medium).
+
+### 2026-10-13
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01 — Hormuz/geo monthly; Japan semi-test equipment geo-risk adjacency only — conviction unchanged (medium).
+- [[Research/2026-10-13 - 6857 - FormFactor Teradyne 300M Strategic HBM Test Collab - news]]: FORM–TER broad HBM/advanced-pkg/SiPh test collab + TER $300M FORM equity; no end-customer/SKU; FORM already largest V93000 HBM consumable — peer ecosystem deepen, not Advantest displacement print — conviction unchanged (medium).
+
+### 2026-10-14
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]]: Advantest joins AMAT EPIC innovation tier (Lefever: joining front-end process data with back-end test for 3D/heterogeneous integration, yield and ramp); Teradyne/FormFactor absent from roster — option value on test intensity, mildly supportive of incumbency; no HBM4 test-time/V93000/Teradyne trigger touch — conviction unchanged (medium).
+
+### 2026-10-16
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]: SiPh test moves from option to small shipping line (TRITON cell in foundry volume at five-foundry 300 mm SiPh base; racks sold out) but depends on FormFactor prober IP now partly Teradyne-aligned → Insight #5 challenged, new OQ added; no HBM/V93000-unit/BIS trigger touched; still unsized — conviction unchanged (medium).
+
+### 2026-10-22
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]]: weak match — Nvidia supply-chain test capacity doubling cited with DSX/Rubin ramp [inference] — conviction unchanged.
+
+### 2026-10-23
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: Nvidia expects total test capacity 2× CY26→CY27 (KYEC $1.1B US advance, HVM Apr 2027; Singapore Feb 2027) — cleanest third-party SoC-tester volume signal this cycle and relevant to the LOW '<700 units/yr V93000 guidance' leg (moves away) ahead of the 28 Oct print; but 5,000/yr Advantest plan (+67%) < 2×, so either test time per device rises or another vendor (TER/SLT) takes share — watch 28 Oct; HIGH legs (HBM4 test time, >900 CY27 bookings) untouched — conviction unchanged.
+
+### 2026-10-24
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: weak match — test names caught in the 22 Oct macro sell-off; no structural input — conviction unchanged.
+
+### 2026-10-28
+- [[Research/2026-10-28 - NVDA 000660 AMAT LRCX KLAC - TSMC Weighs 20pct CoWoS Price Increase Equipment Lead Times Eight Months - news]]: Rubin final-test time up to ~7x Hopper (no vendor or units named) → colour for the test-intensity insight, not a trigger touch — conviction unchanged (medium).
+- [[Research/2026-10-28 - 000660 NVDA DRAM - Nvidia Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4 Samsung SK hynix 2Q27 Separate Qualification - news]]: weak match — more, shorter 8-Hi stacks per bit imply more HBM test inserts (analysis) — conviction unchanged.
+
+### 2026-10-29
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]]: Record Q2; FY guide raised (OP ¥967B, 51.9%; net ¥741.5B ≈ ¥1,020/sh [est.] vs FMP ¥810 → ~34x, not ~45x, guided EPS; Risk #5 / 45.5x question overstated); upside from SoC (top of range ~$11.5B) while memory held at midpoint → #18 'right stock, wrong mechanism' confirmed a third quarter; >5,000 SoC systems/yr already in place (Insight #2 pulled forward ~5 months). ⚠️ Conviction Triggers unit basis looks mis-scaled (>900 V93000 bookings HIGH / <700 units/yr LOW vs >5,000/yr capacity) — re-anchor via /deepen Conviction Triggers; no trigger fired — conviction unchanged (medium).
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: Peer read: Teradyne record Memory test quarter is not a disclosed HBM final-test/HBM5 qualification → HIGH leg (no Teradyne HBM qual through Q4 2027) and CLOSE leg untouched; peer-demand confirmation, not share loss — conviction unchanged.
+

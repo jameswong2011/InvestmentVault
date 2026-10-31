@@ -7,7 +7,8 @@ ticker: PLTR
 conviction: high
 sector: Enterprise Workflow AI & Automation
 source: Consolidated from Gemini Canvas (2), ChatGPT (2), Claude (4), Grok (1) research conversations + web research April 2026
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3538
 ---
 
 # PLTR — Palantir Technologies
@@ -22,7 +23,7 @@ Q4 2025: $1.41B revenue (+70% YoY), U.S. commercial +137%, Rule of 40 at 127%. Q
 
 ## Key Non-consensus Insights
 
-- **The Ontology is an operational control plane with write-back capability, not a data analytics tool, and the market still partially prices Palantir as a data analytics company.** An Ontology Action atomically updates objects, writes back to source ERPs (SAP, Oracle), and logs the full decision chain with ACID guarantees and cascading updates. Databricks and Snowflake are architected for OLAP reads and bulk writes, fundamentally different workloads. Databricks' Neon acquisition (Lakebase) reveals it understands this gap but solves at the infrastructure layer rather than the semantic layer, representing a 2-3 year product development gap. Building down from the application layer (Palantir's approach) is architecturally easier than building up from the data platform.
+- **The Ontology is an operational control plane with write-back capability, not a data analytics tool, and the market still partially prices Palantir as a data analytics company.** An Ontology Action atomically updates objects, writes back to source ERPs (SAP, Oracle), and logs the full decision chain with ACID guarantees and cascading updates. Databricks and Snowflake are architected for OLAP reads and bulk writes, fundamentally different workloads. Databricks' Neon acquisition (Lakebase) reveals it understands this gap but solves at the infrastructure layer rather than the semantic layer, representing a 2-3 year product development gap. Building down from the application layer (Palantir's approach) is architecturally easier than building up from the data platform. **Scope caveat (2026-10-17):** in federated civilian health data the write-back edge is not showing up as incremental value. Guardian/Medact FOIs show 16 NHS trusts and boards not using FDP, several calling it no better than existing systems, and Greater Manchester calling it "duplicative" [1×: Guardian, campaigner-gathered sample]. The insight holds for consolidated, mission-critical buyers (Army EA, Maven); do not generalise it to fragmented public-sector estates where incumbents are "good enough" ([[Research/2026-10-17 - PLTR - NHS FDP 16 Trusts Reject FOIs Product Fit - news]]).
 
 - **The "Context Gap", not model selection, is the real bottleneck for enterprise AI adoption, and Palantir's Ontology-Augmented Generation (OAG) is architecturally LLM-native in a way no competitor's data model is.** OAG goes beyond RAG by giving LLMs access to deterministic logic tools, structured queries over interconnected business objects, and governed write-back actions, all under the same security policies governing human users. Semantic object types with typed properties and named links map naturally to how language models reason, unlike ServiceNow's procedural GlideRecord patterns that require additional abstraction layers. AI outputs grounded in structured, relationship-aware enterprise data substantially reduce hallucination risk vs flat document retrieval.
 
@@ -49,6 +50,7 @@ Q4 2025: $1.41B revenue (+70% YoY), U.S. commercial +137%, Rule of 40 at 127%. Q
 - **What does the persistent insider selling pace (~$6M/day in early 2026) signal about management's private assessment of valuation?** Almost all sales occur under pre-scheduled Rule 10b5-1 plans, which structurally reduces the information content of each transaction. But the aggregate pace, $6M daily despite record revenue and earnings, creates persistent technical supply pressure. Institutional accumulation is partly offsetting this (JP Morgan +183%, Vanguard +4%, BlackRock +5%), but the insider/institutional divergence warrants monitoring. The question is whether this represents rational diversification by founders with concentrated positions or a subtle signal about growth sustainability at current multiples.
 
 - **How severe is the customer concentration risk from the top-20 customers generating $124M average TTM revenue each (Q2 2026 10-Q, +67% YoY)?** At ~$6.2B TTM revenue, the top-20 contribute roughly $2.5B or ~40% of total revenue. A single customer loss at this tier would represent a ~$124M revenue hit (~2% of total), but the guidance revision and market reaction would be disproportionate. The bootcamp-driven expansion of the customer base (1,049 total, +24% YoY) is the structural remedy, and the ratio of top-20 revenue to total revenue is the metric to watch: the tail is growing faster than the head for the first time (top-20 TTM +67% vs company +93%), early evidence of diversification but not yet a trend.
+- **Does NGC2's modular, multi-prime design cap Palantir's Army C2 economics at foundation-tenant level?** (added 2026-10-16) The Army split NGC2 by layer: data-layer lead Anduril (10-yr $20B ELA ceiling; $162.8M base task up to $1.8B/5y), AI layer Striveworks ($200M/5y), nine apps to nine non-Palantir vendors (~$93.6M year one), with an ongoing CSO on-ramp. Palantir is one of four "common data baseline" builders the apps are hosted on, but has no newly disclosed NGC2 dollar line, and Rune (sustainment), AIR/Govini (decision analytics) and Onebrief/Stilman (COA planning) sit beside Maven and the ammunition-management franchise. Hosting third-party apps can raise switching cost on the layer underneath (the Ontology-as-control-plane claim) or commoditise it. *Answered by*: a Palantir NGC2 dollar figure; CSO award mix; Army EA / Maven ceiling changes ([[Research/2026-10-16 - PLTR - Army NGC2 Nine App Vendors 93.6M Palantir Platform Not Apps - news]]).
 
 ## Business Model & Product Description
 
@@ -206,11 +208,11 @@ The governance dimension is becoming increasingly decisive. As AI regulation fra
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$413B | Mid-April 2026; volatile (tariff/DOGE sell-off from $207 ATH) |
-| Share Price | $179.92 | Closed $148.46 Apr 3; declined since; highly volatile |
+| Market Cap | ~$449B | Mid-April 2026; volatile (tariff/DOGE sell-off from $207 ATH) |
+| Share Price | $194.98 | Closed $148.46 Apr 3; declined since; highly volatile |
 | EV/Revenue (trailing) | ~64.6x | On FY2025 $4.48B; depends on recent price |
 | EV/Revenue (forward) | ~49x | On FY2026 guide $7.19B |
-| Revenue Growth | +56% YoY | Q2 2026 actual +93% YoY to $1.935B; FY26 guide raised to $8.150–$8.158B (+82%) |
+| Revenue Growth | +56.2% YoY | Q2 2026 actual +93% YoY to $1.935B; FY26 guide raised to $8.150–$8.158B (+82%) |
 | Gross Margin | ~84.8% | Q2 2026 (gross profit $1.639B / rev $1.935B) |
 | GAAP Operating Margin | 47% | Q2 2026 ($912M income from ops) |
 | Adj. Operating Margin | 62% | Q2 2026 ($1.194B adj income from ops) |
@@ -278,6 +280,7 @@ Hypothesis: inert on [[Lens - Management and Culture]]: Gate 1 passes (enterpris
 3. **Customer concentration**: Top-20 customers at $124M average TTM each (~40% of TTM revenue, Q2 2026 10-Q); a single loss materially impacts guidance and narrative
 4. **LLM commoditization / "good enough" threat**: Databricks' Lakebase + Agent Bricks, Microsoft Fabric IQ, and open-source agent frameworks could commoditize the simpler commercial end of Palantir's market within 2-3 years
 5. **Geopolitical/reputational risk**: IDF contracts and NHS controversy create brand liability in European commercial markets; "defense-adjacent" positioning limits TAM in ESG-sensitive sectors
+    - *2026-10-20 sovereignty friction is partly specification, not only brand* ([[Research/2026-10-19 - PLTR - Swiss Army Rejected Palantir Five Times Data Sovereignty - news]]): the Republik/WAV investigation (15 Oct, relayed by swissinfo on 19 Oct) found the Swiss army and Armasuisse considered Palantir five times between 2020 and 2026 and rejected it each time, with data control at least part of the reason in three cases; the 2022 army test was cancelled because the offer could not run solely on army-owned servers, a dated customer-side caveat to the Apollo/Rubix 'any environment, air-gapped' claim in §Product Architecture (it may reflect the 2022 configuration or licence package, and Palantir disputes it), while army insiders named closed source code and on-site FDE access to critical data as the two 'no-gos', so the FDE model credited for bootcamp conversion (Insight #4) doubles as a sovereignty-acceptance cost in European government. A Greens' 'Lex Palantir' initiative (up to five years' prison for buying foreign closed-source AI profiling software) goes to the National Council Legal Affairs Committee, opposition-sponsored with unknown odds. Switzerland was never a customer, so no ACV is lost, and the €1.44bn FTM European total is multi-year contract value (≈$1.6bn [est.]), not annual revenue. The Denmark 'no further military-software talks' line is relayed second-hand (Republik citing Altinget) and is unconfirmed; it does not count as a second allied rejection for MEDIUM (d) until a primary source confirms it.
 6. **SBC dilution**: $1.57B in FY2025 (~35% of revenue) but ~14% of TTM revenue as growth outran grants; GAAP operating margin of 47% vs adjusted 62% (Q2 2026) reflects the remaining economic dilution
 7. **International commercial stagnation**: -10% YoY growth suggests structural friction, not temporary headwinds
 8. **DOGE/federal budget risk**: Despite structural benefits, near-term Pentagon program cuts could create revenue gaps before defense budget growth materializes in 2027-2028
@@ -353,8 +356,56 @@ Hypothesis: inert on [[Lens - Management and Culture]]: Gate 1 passes (enterpris
 - [[Research/2026-08-30 - PLTR - Judge Blocks Pentagon Anthropic Ban Maven POR - news]]: Judge Lin permanently blocks Pentagon Anthropic supply-chain designation; Maven-Claude rewrite tail into Sep POR shrinks, not a ceiling raise
 
 - [[Research/2026-09-03 - PLTR - Army TITAN 192m Production Orders - news]]: Army TITAN production — Palantir USG $127M software/production prime + Anduril $65M hardware; 8 systems / 18 months; FY27 follow-on anticipated
-## Log
 
+- [[Research/2026-09-10 - PLTR - NESO 21M Foundry Direct Award Lock-In - news]]: NESO £21.2m VAT-inc direct Foundry award (Connections/Skip Rates) via Procurement Act s41 technical lock-in; competitive SEMC procurement Jul 2027–32
+- [[Research/2026-09-10 - PLTR - Maven Pentagon Everything App Expansion - news]]: CDAO Stanley — Maven expanding beyond intel-ops into logistics/readiness/supply/budgeting ("everything app" / golden thread); GenAI.mil adds OpenAI+xAI
+- [[Research/2026-09-11 - PLTR NVDA NBIS - Oracle Q1 FY27 Cloud AI Ontology - earnings]]: Oracle AI Data Platform claims full automation of Enterprise Ontologies — names Palantir as pioneer (pltr-rivals)
+
+- [[Research/2026-09-12 - PLTR - DOD Classified AI Off Anthropic Maven - news]]: USD(R&E) Michael — Maven/Palantir work off Anthropic months ago; ~90% classified migration; ChatGPT/Grok preference colour; D.C. Circuit overhang remains
+
+- [[Research/2026-09-22 - PLTR - UK East Midlands Project Nectar Drop - news]]: Five East Midlands forces drop Home Office–funded Project Nectar pilot — UK public-sector pilot churn, not disclosed ACV or NHS FDP termination
+- [[Research/2026-09-23 - PLTR - UK NHS FDP Break Clause Burnham Pressure - news]]: WIRED — Burnham/Labour pressure to use Feb 2027 £330m NHS FDP break clause; Autumn decision window; UK ~£670m public book colour
+- [[Research/2026-09-25 - PLTR - Army 48p1M Ammo Management Award - news]]: Army Times — $48.1M ammo-management award; nine legacy systems → one enterprise view
+
+- [[Research/2026-09-23 - NBIS NVDA SPCX - SemiAnalysis ClusterMAX 3.0 GPU Cloud Rating - deep-dive]]: ClusterMAX 3.0 — Nebius named smaller Palantir offtake (adjacency colour)
+- [[Research/2026-09-26 - PLTR - Maven 100k Defense Users Epic Fury - news]]: DefenseScoop — Maven >100k users post Epic Fury; 13k targets/38 days; POR path FYE under >$1B ceiling
+- [[Research/2026-09-29 - PLTR - Jana Fiserv Cost Cuts Tap Palantir - news]]: Jana/Fiserv — accelerate cost cuts; explicitly tap Palantir for tech transformation
+- [[Research/2026-09-30 - NVDA NBIS PLTR - SEMIVISION When Machines Can Do Everything - deep-dive]]: SEMIVISION — institution lag + authenticity / Ontology adjacency
+- [[Research/2026-10-05 - PLTR - UK NHS FDP December Decision Day of Action - news]] — AFP: NHS FDP decision by December; UK ~10% of 2025 revenue; Greater Manchester in-house substitute; Berlin testing ChapsVision; 1 Oct Day of Action
+- [[Research/2026-10-06 - PLTR - Pentagon Ceases Anthropic Claude Use Maven DC Circuit - news]] — DoD "has ceased the use of Anthropic products" (5 Oct, BBC); Claude incl. Mythos still used via Maven until ~last week; ~7-month swap "not just plug and play"; D.C. Circuit 2-1 upheld designation (25 Sep); Google/xAI/OpenAI contracted; no PoR/ceiling/$ disclosed
+
+- [[Research/2026-10-11 - PLTR - Anduril NGC2 I Corps 2027 Up to 1.8B Data Layer - news]] — Anduril up to $1.8B / 5y NGC2 common data layer (base $162.8M); I Corps by end-2027; Army.mil still names Palantir with Anduril/Raft/Striveworks on data layer + core AI
+- [[Research/2026-10-16 - PLTR - Army NGC2 Nine App Vendors 93.6M Palantir Platform Not Apps - news]] — NGC2: nine app vendors $93.6M (no Palantir); Striveworks AI layer $200M; Palantir one of four common-data-baseline builders
+- [[Research/2026-10-17 - PLTR - NHS FDP 16 Trusts Reject FOIs Product Fit - news]] — Guardian/Medact FOIs: 16 trusts/boards not using FDP; data guardian letter, 44k+ objections; product-fit not just politics
+- [[Research/2026-10-19 - PLTR - Swiss Army Rejected Palantir Five Times Data Sovereignty - news]] — Swiss army/Armasuisse rejected Palantir 5× 2020–26 (3 on data control); on-prem, FDE-access and closed-source objections; Lex Palantir initiative; FTM 19-outlet €1.44bn Europe total
+- [[Research/2026-10-21 - PLTR - Marine Corps Maven Service-Wide Unlimited Enterprise License - news]] — Marine Corps MARADMIN 505/26: unlimited Maven Smart System licence for all commands incl. Reserve, all applicable networks (source: unclass/secret/TS), effective 1 Oct; ~5,500 monthly users pre-Aug; no dollar value; DoD Maven ceiling ~$1.3B through 2029 [Military Times; DefenseScoop; MARADMIN]
+- [[Research/2026-10-23 - PLTR SPCX - Palantir Rules Out Maven Kill Switch as Starshield Stokes European Tech Fears - news]] — Palantir says NATO Maven (customer-run, FOC) has no kill switch after SpaceX Starshield Ukraine restriction; Germany/France declined Maven; data-access objection stands [SOFX, Reuters/Bloomberg-sourced]
+- [[Research/2026-10-24 - PLTR - UK MoD Need for Speed Procurement Review Led by Palantir 240M Sole-Source - news]] — Democracy for Sale: Palantir UK led the MoD 'Need for Speed' procurement review (scale proven contracts without new competitions; 34 of 35 recs adopted) while the £240m follow-on was awarded non-competed; Kistruck revolving door, NAO review call; Palantir says joint five-firm product [Democracy for Sale]
+
+## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$454B→~$449B (Δ-1.2). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price $207.96→$197.32 (Δ-5.1). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price $190.59→$207.96 (Δ9.1). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price $189.31→$190.59 (Δ0.7). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$441B→~$435B (Δ-1.4). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$393B→~$441B (+12.1%). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Share Price $179.92→$171.35. Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260902-215303)]]
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20260902-214745)]]
@@ -461,3 +512,58 @@ Hypothesis: inert on [[Lens - Management and Culture]]: Gate 1 passes (enterpris
 
 ### 2026-09-09
 - [[Research/2026-09-09 - PLTR NBIS - Palantir Nebius Sovereign AI Preferred Partner - news]]: Palantir named Nebius preferred sovereign AI infra partner inside perimeter; $0 disclosed/no MW — stack-architecture colour only — conviction unchanged
+
+### 2026-09-10
+- [[Research/2026-09-10 - PLTR - NESO 21M Foundry Direct Award Lock-In - news]]: Customer-authored Foundry lock-in (£21.2m direct award; migrate = rebuild+ATO+retrain) — UK commercial stickiness evidence; SEMC competitive path 2027+ — conviction unchanged (high).
+- [[Research/2026-09-10 - PLTR - Maven Pentagon Everything App Expansion - news]]: Pentagon CDAO frames Maven horizontal expansion (readiness/supply/budget) + commercial-first SaaS posture; reinforces PoR stickiness, not a new $ ceiling — conviction unchanged (high).
+
+### 2026-09-11
+- [[Research/2026-09-11 - PLTR NVDA NBIS - Oracle Q1 FY27 Cloud AI Ontology - earnings]]: ORCL Q1 FY27 PR — AI Data Platform “fully automates” Enterprise Ontologies vs Palantir craft; Fabric-IQ/Genie class competitive signal, no logo flips — conviction unchanged (high).
+
+### 2026-09-12
+- [[Research/2026-09-12 - PLTR - DOD Classified AI Off Anthropic Maven - news]]: Classified model-swap execution — Maven already transitioned; multi-model preference confirms AIP/MSS agnosticism; no PoR/$ ceiling print; CLOSE unfired — conviction unchanged (high).
+
+### 2026-09-22
+- [[Research/2026-09-22 - PLTR - UK East Midlands Project Nectar Drop - news]]: Five named East Midlands forces end Home Office Project Nectar pilot after EMSOU assessment — UK public-sector pilot churn, not ACV loss / NHS FDP break / US Maven print — conviction unchanged (high).
+### 2026-09-23
+- [[Research/2026-09-23 - PLTR - UK NHS FDP Break Clause Burnham Pressure - news]]: WIRED — organised Labour pressure for Feb 2027 NHS FDP £330m break clause; Whitehall Autumn decision clock; sovereignty/political risk on UK core (distinct from Project Nectar pilot churn) — conviction unchanged (high).
+
+### 2026-09-25
+- [[Research/2026-09-25 - PLTR - Army 48p1M Ammo Management Award - news]]: Army Times — $48.1M ammo-management award consolidating nine legacy systems — USG ACV print, not NHS/UK colour — conviction unchanged (high).
+
+### 2026-09-26
+- [[Research/2026-09-23 - NBIS NVDA SPCX - SemiAnalysis ClusterMAX 3.0 GPU Cloud Rating - deep-dive]]: SemiAnalysis ClusterMAX 3.0 — Nebius named among smaller Palantir offtake beside multi-hundred-MW Meta/Microsoft deals — offtake-adjacency colour only, not ACV print — conviction unchanged (high).
+- [[Research/2026-09-26 - PLTR - Maven 100k Defense Users Epic Fury - news]]: DefenseScoop DefenseTalks — Maven Smart System >100k users after Epic Fury (~50k Jan); 13k targets/38 days; pull across commands/NGB; POR path FYE under >$1B ceiling — combat-driven adoption velocity, not commercial ACV — conviction unchanged (high).
+
+### 2026-09-29
+- [[Research/2026-09-29 - PLTR - Jana Fiserv Cost Cuts Tap Palantir - news]]: Jana activist letter urges Fiserv to >2× Project Elevate savings to $1.25B by 2029 and explicitly leverage Palantir for tech transformation — commercial logo/pressure colour — conviction unchanged (high).
+
+### 2026-09-30
+- [[Research/2026-09-30 - NVDA NBIS PLTR - SEMIVISION When Machines Can Do Everything - deep-dive]]: SEMIVISION/Hassabis — knowledge-work evolves ~5y while institutions lag + authenticity of human decision chains — supports Ontology/control-plane (not chatbot-seat) reading; no commercial growth falsifier — conviction unchanged (high).
+
+### 2026-10-05
+- [[Research/2026-10-05 - PLTR - UK NHS FDP December Decision Day of Action - news]]: AFP 30 Sep/1 Oct — ministers expected to decide on £330m/7y NHS FDP (≈£47m/yr [est.]) by December; UK ~10% of 2025 revenue (~$450M [est.]); NHS Greater Manchester runs a working in-house substitute; Berlin reportedly testing ChapsVision — ⚡ MEDIUM (d) evidence-touched (NHS leg now dated; Germany first candidate second leg), neither leg fired; §Business Model "structural floor" switching-cost claim does not carry to civilian health data — conviction unchanged (high).
+
+### 2026-10-06
+- [[Research/2026-10-06 - PLTR - Pentagon Ceases Anthropic Claude Use Maven DC Circuit - news]]: BBC 5 Oct — DoD states Anthropic cessation only now; Claude (incl. Mythos) ran inside Palantir-operated Maven until ~late Sep, ~7 months vs a six-month deadline, "not just plug and play" — contradicts the 2026-09-12 Log "Maven already transitioned" and weakens model-agnosticism as a cost-free operational property; supports Insight #2 (context gap, not model) — model swapped, platform kept through Iran ops; D.C. Circuit 2-1 (25 Sep) removes the court-ordered Claude-return tail; CLOSE unfired (no PoR/ceiling cut), MEDIUM (b) untouched — conviction unchanged (high).
+
+### 2026-10-11
+- [[Research/2026-10-11 - PLTR - Anduril NGC2 I Corps 2027 Up to 1.8B Data Layer - news]]: Anduril lead scales NGC2 data layer to I Corps (≤$1.8B/5y; base $162.8M; YE27 fielding); Army.mil still names Palantir on data layer/core AI + June Lattice–Foundry partnership colour — hierarchy/share-of-stack monitor, not EA/Maven ejection; CLOSE unfired — conviction unchanged (high).
+
+### 2026-10-16
+- [[Research/2026-10-16 - PLTR - Army NGC2 Nine App Vendors 93.6M Palantir Platform Not Apps - news]]: Palantir not among the nine NGC2 app vendors ($93.6M) and not the data (Anduril) or AI (Striveworks) prime; named foundation co-builder hosting the apps → defense C2 upside is shared-stack economics, challenging the DOGE-consolidation bull leg; CLOSE leg (EA/Maven cut) unfired; OQ added — conviction unchanged (high).
+
+### 2026-10-18
+- [[Research/2026-10-17 - PLTR - NHS FDP 16 Trusts Reject FOIs Product Fit - news]]: 16-trust FOI non-use + data guardian letter move NHS risk from politics to product fit → MEDIUM (d) NHS leg more likely but NOT fired (no decision; no second allied rejection); Insight #1 scoped to consolidated buyers — conviction unchanged (high).
+
+### 2026-10-20
+- [[Research/2026-10-19 - PLTR - Swiss Army Rejected Palantir Five Times Data Sovereignty - news]]: Swiss army/Armasuisse rejected Palantir 5× (3 on data control; on-prem and FDE-access objections) → Risk 5 sub-bullet (Apollo on-prem caveat, FDE as sovereignty cost); MEDIUM (d) evidence-touched as context only, NOT fired (historical, neutral non-NATO, no contract lost; Denmark item second-hand and unconfirmed) — conviction unchanged (high).
+
+### 2026-10-23
+- [[Research/2026-10-21 - PLTR - Marine Corps Maven Service-Wide Unlimited Enterprise License - news]]: Marine Corps unlimited service-wide Maven licence (all commands incl. Reserve, all networks, effective 1 Oct) deepens embedding and moves away from the CLOSE leg (Maven ceiling cut) but is not a bookings event: seat growth decouples from Corps spend, so the 09-26 '100k users' read should not be modelled as linear USG revenue; HOLD HIGH/MEDIUM commercial legs untouched; reconcile Maven figures ($1.275B/~$1.3B ceiling vs 08-28 note's $2.3B FY27 request) — conviction unchanged.
+
+### 2026-10-24
+- [[Research/2026-10-23 - PLTR SPCX - Palantir Rules Out Maven Kill Switch as Starshield Stokes European Tech Fears - news]]: Palantir says NATO Maven (customer-run, FOC) has no kill switch after the Starshield Ukraine throttle → narrows sovereignty risk to data access (Germany's actual objection); ⚡ MEDIUM (d) touched as context, not fired (no new allied rejection; Germany/France already logged); Risks 5 partly challenged, Summary 'European sovereignty rejections remain live' supported — conviction unchanged (high).
+
+### 2026-10-25
+- [[Research/2026-10-24 - PLTR - UK MoD Need for Speed Procurement Review Led by Palantir 240M Sole-Source - news]]: Palantir-led 'Need for Speed' review embeds scale-without-competition in MoD procurement (renewal-positive for the £240.6m sole-source floor) but opens a conflict-of-interest front (NAO call) that raises NHS FDP renewal political cost; MEDIUM leg (d) not touched; single advocacy outlet, Palantir disputes framing — conviction unchanged.

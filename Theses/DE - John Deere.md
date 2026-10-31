@@ -7,7 +7,8 @@ conviction: medium
 ticker: DE
 sector: Agriculture & Industrial Equipment
 source: Consolidated from Claude, ChatGPT, Gemini, Grok exports + web research
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5855
 ---
 
 # DE — John Deere
@@ -98,10 +99,10 @@ Equipment financing, operating leases, revolving credit, and crop insurance for 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$676 | Down from ATH $674.19 (Feb 19 intraday) |
-| Market Cap | ~$182B |  |
+| Stock Price | $641.47 | Down from ATH $674.19 (Feb 19 intraday) |
+| Market Cap | ~$173B |  |
 | 52-Week Range | $433 - $674.19 | |
-| Trailing P/E | ~37x | At trough earnings |
+| Trailing P/E | ~37.8x | At trough earnings |
 | Forward P/E (FY2026) | ~28-33x | On $4.5-5.0B net income guidance |
 | Q1 FY2026 EPS | $2.42 actual | vs $2.02 consensus (18% beat) |
 | Q1 FY2026 Revenue | $9.611B actual | vs $7.59B consensus (27% beat) |
@@ -185,46 +186,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 - [[Research/2025-12-11 - DE - Gemini Tech Advantage Canvas]]: Technology moat assessment in agriculture and industrial sectors
 - [[Research/2025-11-28 - DE - Gemini Equity Research Canvas]]: Foundational equity research on Deere & Company
 - [[Research/2026-04-15 - DE - Investment Evaluation]]: Comprehensive evaluation: $45.7B FY2025 (-17.8%), trough margins 450bps above 2016, autonomous tillage commercial 2026, ~9% base case return
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang: See & Spray >5M acres 2025 season, ~50% herbicide cut (company claim); Komatsu 1,000th autonomous haul truck Apr 2026 [1×: Damnang]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $628.70→$641.47 (Δ2.0). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261029-013328)]]
 
-### 2026-09-02
-- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Trailing P/E ~32x→~37x. Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20260902-220427)]]
-### 2026-04-15
-- [Template restructure]: Renamed and repositioned Business Model & Product Description section per template — conviction unchanged.
-- [Research sync]: Linked [[Research/2026-04-15 - DE - Investment Evaluation]] — FY2025 $45.7B (-17.8%), valuation scenarios (base $655/bull $850+/low $520) — conviction unchanged.
-- [Cross-thesis sync]: Samsara IoT platform ($1.9B ARR, 2M+ devices) validates Operations Center thesis; C&F overlap and competitive dynamics to monitor — conviction unchanged.
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$175B→~$170B (Δ-3.1). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261022-012552)]]
 
-### 2026-04-14
-- [Major restructure]: Consolidated from 5 research notes + 4 LLM exports; added Summary, Outstanding Questions, Industry Context, Catalysts — conviction upgraded low to medium (Q1 beat + pullback improve risk/reward).
-- [New data]: $99M right-to-repair settlement (Apr 7) with 10-year software access; Q1 FY2026 EPS $2.42 (18% beat), Rev $9.6B (27% beat); PPA margins 4.4%; $1.2B tariff headwind — conviction medium (not high due to tariff/right-to-repair/no order inflection).
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $670.31→$646.89 (Δ-3.5). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261015-012702)]]
 
-### 2026-04-14 (earlier)
-- [ChatGPT research integration]: Added farm ERP framing, tech lead narrowing (ag) / absent (construction), FTC right-to-repair threat, $44.3B govt payment pull-forward risk — conviction unchanged.
-- [Gemini Canvas ingestion]: Linked 3 DE research canvases (Nov 2025-Feb 2026) — conviction unchanged.
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $681.74→$670.31 (Δ-1.7). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261008-014025)]]
 
-### 2026-02-12
-- Distilled from 2 source segments across 1 conversations. Filtered for non-consensus views and differentiated analysis.
 
-### 2026-04-22
-- Sector re-scoped: Agriculture & Industrial Equipment → Agricultural Equipment & Precision Ag (vault-wide subsector taxonomy reorganization).
-- Sector revert: Agricultural Equipment & Precision Ag → Agriculture & Industrial Equipment (user reverted subsector split).
 
-### 2026-05-22 (manual)
-- Status change: portfolio-wide realignment — not in current Live Portfolio holdings; status active→monitoring.
 
-### 2026-07-10
-- Mental models pass: batch-10 evidence sweep populated ## Mental Models — Automation lens: Lens B STRONG capped by §5 anti-signal (zero recurring-revenue $ disclosed 4 yrs into 2030 target), Lens C contested (FTC settlement Jul 8 mandates 10-yr open access); C&F guide claim refuted (+20% actual vs "flat to +5%"), See & Spray 76% overstated (~50% actual) — conviction unchanged (medium); MY27 early-order results at Q3 print (mid-Aug) is the falsifier.
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$193B→~$184B (Δ-4.6). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20260930-003639)]]
 
-### 2026-07-12
-- Numbers refresh: 2 metrics updated, 0 material. Gross margin 32.6%→35.4% (largest delta, +2.8pp, non-material vs 3pp threshold); stock price ~$602→~$587 (-2.5%). Trailing P/E fetch_gap (no FMP data). All remaining rows (52-wk range, forward P/E, Q1 EPS/Revenue, FY26 guide, PPA margin, tariff headwind, connected machines, engaged acres, See & Spray acres, automation attach rate, R&D spend, consensus PT) are custom metrics — left unedited. Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20260712-173930)]]
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$182B→~$193B (+5.8%). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20260924-012312)]]
 
-### 2026-07-12 (/numbers)
-- Numbers refresh: 0 metrics changed (second same-day pass, ~1hr after prior refresh) — Stock Price, Market Cap, Gross Margin all identical to prior refresh after rounding. Trailing P/E still fetch_gap. Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20260712-183935)]]
-
-### 2026-08-20
-- Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); 35x trough already prices the platform pipeline. Conviction unchanged.
-- Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
-
-### 2026-08-27
-- Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium).
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: See & Spray supports precision-ag premium; Komatsu 1,000 vs thesis '700+' widens the construction-autonomy gap (Insight #4 / Bear 'construction autonomy gap ignored') — stale figure flagged, not edited — conviction unchanged.

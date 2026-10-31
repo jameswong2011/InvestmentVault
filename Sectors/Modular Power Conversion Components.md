@@ -237,6 +237,7 @@ Vinciarelli on Q1 2026 call: "frankly ill-conceived" referring to 800V→6V; "Vi
 - [[Sectors/Optical Networking & Photonics]]: CPO context; Quantum-X / Spectrum-X Photonics deployments are the primary thermal-coupling forcing function for VPD adoption per §Macro shifts #2
 - [[Research/2026-05-29 - Earnings Transcripts vs Thesis - 6 Holdings - synthesis]]: earnings-transcript review; Vicor licensing corrected to ~$60M annualised with new deals paused until the 2027 ITC determination ($300M is the order backlog, not a licensing pipeline); Q1 2026 numbers confirmed; "Rubin" said 0× across 4 calls (design-wins are generic-hyperscaler/ASIC-led, NVIDIA framed as multi-sourcing)
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 12 (VICR / MPS high-density power) flagged as thin PhotonCap archive coverage, not a Vicor socket print
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Vicor Q3 2026 $197.1M (+78.5%), ~68% blended GM, backlog up sharply; throughput now the binding constraint
 
 ## Log
 
@@ -257,3 +258,6 @@ Vinciarelli on Q1 2026 call: "frankly ill-conceived" referring to 800V→6V; "Vi
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 12 (VICR / MPS, P=I²R last 1.5mm) is thin archive coverage (2 articles, not 3), not a Vicor number — no conviction/status change.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Vicor Q3 2026 revenue $197.1M (+78.5% YoY), EPS $1.33, ~68% blended GM (no product/licensing split) [1×] — 48V vertical power delivery in AI racks moves the binding constraint from demand to Vicor's own throughput; Austin ties vertical power delivery to advanced-packaging pull. No peer theses in sector to sweep.

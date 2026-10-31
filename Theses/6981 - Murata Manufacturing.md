@@ -8,7 +8,8 @@ sector: MLCC & Power Semiconductors
 ticker: 6981
 fmp_symbol: 6981.T
 source: Murata IR FY2026 results + multi-source web research 2026-05-15
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 15060
 ---
 
 # 6981 - Murata Manufacturing
@@ -238,13 +239,13 @@ Because the capex super-cycle brings capacity online ~18-24 months after the FY2
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥12.60T | TSE: 6981; ~1.82B shares × ¥8,235 |
-| EV/Revenue | 6.6x | EV ~¥14.49T; FY2026 revenue ¥1.83T |
-| Revenue Growth | +5% YoY | MLCC segment +12.6%; modules +5%; functional devices -2% |
+| Market Cap | ¥12.20T | TSE: 6981; ~1.82B shares × ¥8,235 |
+| EV/Revenue | 7.2x | EV ~¥14.49T; FY2026 revenue ¥1.83T |
+| Revenue Growth | +5.0% YoY | MLCC segment +12.6%; modules +5%; functional devices -2% |
 | Gross Margin | 43.4% | TTM; up from ~28% three years prior on mix shift (FY2026 42.3%) |
 | Operating Margin | 18.6% | TTM; above FY2026 17.4%; mix still lifting through mid-cycle |
-| FCF Yield | 1.4% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
-| P/E | ~48x | On ¥234B FY26 net income; still a steep premium to TDK (~18x), Taiyo Yuden (~16x); 77x→64x is price/cap compression rather than an earnings reset; the AI-MLCC re-rating remains in the price |
+| FCF Yield | 1.5% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
+| P/E | ~54.0x | On ¥234B FY26 net income; still a steep premium to TDK (~18x), Taiyo Yuden (~16x); 77x→64x is price/cap compression rather than an earnings reset; the AI-MLCC re-rating remains in the price |
 | ROE | ~10% | Capital-intensive but improving on mix shift |
 | Net Cash | ¥800B | Strong balance sheet enables capex flexibility |
 | Capex / Revenue | ~14% | Persistently high; the cost of the moat |
@@ -270,7 +271,7 @@ By FY35 AI-MLCC is **~43% of revenue but ~62% of operating profit**; OP share ru
 
 | Multiple | FY26 | FY28E | FY30E | FY32E | FY35E |
 |---|---|---|---|---|---|
-| EV/Sales | 6.61x | 1.90x |
+| EV/Sales | 7.19x | 1.90x |
 | EV/EBIT | 17.1x | 10.6x | 7.5x | 5.8x | 4.3x |
 
 The shortage hump pulls forward EV/EBIT down to ~10.6x as early as FY28 (vs ~12.8x in the smooth cut); FY27-29 is the window where the multiple visibly breaks from a smartphone-cycle rating. Mirror view: holding Murata's current ~17x EV/EBIT on FY30 OP implies EV ~¥9.9T (+126% vs ¥4.4T); on FY35 OP at a conservative 15x, ~¥15.2T (+245%). The §Bull Case re-rating (28-30x P/E, ¥10,500-11,500 target) is the near-term expression; the shortage is the catalyst that triggers it.
@@ -351,10 +352,35 @@ Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year hori
 - [[Research/2026-07-11 - Murata vs MLCC Peers - Process and Yield Moat Comparison]]: Head-to-head process/cost/yield moat vs SEMCO / TDK / Taiyo Yuden / Yageo / Chinese cohort: edge is a gradient (huge vs China at 008004, only 5-10pp vs SEMCO, narrowest ~45/40 in AI-server MLCC), ascribed to sole 100%-in-house sub-100nm BaTiO₃ powder + tacit sinter chemistry; moat is a lead not a monopoly in the growth segment. Conviction unchanged (high)
 - [[Research/2026-08-12 - 6981 VICR - MLCC AI Demand Price Hikes Premiums - news]]: MLCC AI price hikes/LTAs; Rubin/Feynman MLCC counts
 - [[Research/2026-08-04 - MPWR Vicor MLCC Power Delivery Bottleneck - deep-dive]]: Power delivery + local capacitance bottleneck map
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥12.30T→¥12.20T (Δ-0.8). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥13.65T→¥12.30T (Δ-9.9). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥15.81T→¥13.65T (Δ-13.6). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥14.29T→¥15.81T (Δ10.6). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: EV/Sales 6.99x→7.19x (Δ2.9). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥13.89T→¥14.13T (+1.7%). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market Cap ¥12.60T→¥13.89T. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 2 material. Largest Δ: EV/Sales 2.40x→6.61x. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20260902-215917)]]
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ¥14.99T (~$97B USD)→¥12.60T. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20260902-214306)]]
@@ -420,3 +446,12 @@ Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year hori
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); product-org archetype matched, family residual not control. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-17
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: MLCC Tight; Murata cuts consumer/low-end auto while Yageo/CCTC capture shifts — mix tell — conviction unchanged.
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — MLCC Tight (35W vs 12W); high-C gap widening on AI servers while low-C prices fall — conviction unchanged (medium).
+
+### 2026-10-26
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: MLCC lead times 35 wks and SEMCO MLCC ASP +13.9% → LOW-trigger 'lead times <10 weeks' leg moves away from firing (flag only); long lead times are the precondition for 2018-style double-ordering — watch LTAs vs distributor inventory — conviction unchanged (medium).

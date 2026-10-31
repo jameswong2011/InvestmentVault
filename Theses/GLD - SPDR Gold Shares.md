@@ -7,7 +7,7 @@ conviction: medium
 sector: Precious Metals
 ticker: GLD
 source: Vault synthesis — central-bank reserve rotation + debasement trade + Iran-era stagflation retrace
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-09-24
 ---
 
 # GLD — SPDR Gold Shares (Physical Gold Thesis)
@@ -242,6 +242,7 @@ Path: $4,708 → $4,200 (Warsh confirmation) → $3,800 (real yields break 2.5%)
 	- [G-13] expectations / transmission mechanism: REFUTED on the live test: gold caught ZERO safe-haven bid in either the ~$1.3T semis purge (broke below $4,100 during the liquidation, Jun 23) or the resumed US–Iran shooting war (Jul 7–9: muted bounce to ~$4,143 while oil +6%). "Real yields have replaced fear": the metal trades as a rates asset under a hiking Fed. Structural legs stay CONFIRMED (PBoC 20th straight month, +14.93t in June, the largest since 2023; Q1 CB demand 244t with six first-ever buyer nations; H1 ETF flows still net +$8B).
 	- Factual: the Basel III Tier-1-HQLA insight (one of five Key Non-consensus Insights) is FACTUALLY VOID: LBMA explicitly corrected this meme; gold has never held HQLA status and the "Jul–Sep 2026 implementation" catalyst tracks a non-existent event. Also 2025 CB demand ~863t (WGC-consistent), not 1,237t.
 	- Management & Culture [MC-1] · optionality-feed gate: Gate 1 fails: grantor trust tracking bullion has no high-frequency mispriced-optionality feed for an organisation to convert; lens inert.
+- Generalist [G-13] · real-yield transmission, LOW scorecard update [added 2026-10-19]: real-yield barrel now MET (10Y real 2.73%, 2.94% peak on 5 Oct [1×: TSCSW]); Brent barrel moving away (<$70 required, ~$105 now [1×: TSCSW]); DXY >108 barrel still unreachable → the trigger cannot fire on its oil/dollar legs even though the rates leg it was built to catch has crossed; recalibration question stands. Cross-metal check: platinum falls ~10% per +50 bp vs gold ~7% and has no central-bank floor, independent support for Insight #1's floor framing. Per [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]].
 - **Disconfirming check** (evidence-updated 2026-07-10): the models' structural agreement (CB bid + fiscal arithmetic + de-dollarization all confirmed) is exactly what must not wash out the transmission failure: the position is -13% vs entry with the thesis's own real-yield stop 20bp away and rising. Single falsifying datapoint: a hot Jun CPI (Jul 14) pushing the first Warsh hike and 10Y real >2.5% sustained = the pre-registered LOW/stop condition, regardless of how good the de-dollarization story still sounds. [MC-6] entropy and [G-10] new-venture-destruction base rates are not in play: there is no operating organisation claiming outlier conversion capacity against them.
 
 ## Related Research
@@ -253,8 +254,13 @@ Path: $4,708 → $4,200 (Warsh confirmation) → $3,800 (real yields break 2.5%)
 - [[Research/2026-03-30 - Commodity Market Analysis 2026]]: gold ranked "mild short near term" during Iran regime
 - [[Research/2026-01-12 - Macro - Gemini Iran Investment Strategy Canvas]]: "Gold: The Imperfect Hedge": gold works best as pre-conflict hedge
 - [[Theses/BTC-CRYPTO - Bitcoin & Digital Assets]]: digital-gold analog; cross-thesis consideration for monetary-alternative allocation
+- [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]] — TSCSW: platinum −41% from Jan high as investors sold and 10Y real rose to 2.73%; gold has a CB floor, platinum none (~10% vs ~7% off per +50 bp)
 
 ## Log
+
+
+### 2026-09-24
+- Numbers refresh: 0 metrics updated, 0 material. No cell changes (values already current).. Snapshot: [[_Archive/Snapshots/GLD - SPDR Gold Shares (pre-numbers 20260924-011202)]]
 
 ### 2026-09-02
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/GLD - SPDR Gold Shares (pre-numbers 20260902-220512)]]
@@ -280,3 +286,6 @@ Path: $4,708 → $4,200 (Warsh confirmation) → $3,800 (real yields break 2.5%)
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 1 fails (grantor-trust gold ETF, no optionality feed). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-19
+- [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]]: Trigger touch: LOW barrel '10Y real yield breaches 2.5%' met (2.73%, peak 2.94% [1×: TSCSW]) but Brent <$70 (~$105) and DXY >108 barrels unmet → not fired; gold-has-a-CB-floor read supports Insight #1 and [G-13]; Sept Fed hike contradicts Insight #5 (<1.5% real-yield cap) — conviction unchanged (medium).

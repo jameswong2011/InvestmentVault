@@ -73,6 +73,16 @@ SKILL_UI = {
         "Map the external variables a thesis depends on",
         "Use $dependency-map to map what NVDA's bull case depends on.",
     ),
+    "event-sweep": (
+        "Event Sweep",
+        "Sweep Quartr events into Daily Intel",
+        "Use $event-sweep to triage this week's Quartr events.",
+    ),
+    "filing": (
+        "Company Filing",
+        "Ingest a 10-K, 10-Q or 8-K from Quartr",
+        "Use $filing to pull NVDA's latest 10-K from Quartr.",
+    ),
     "graph": (
         "Vault Graph",
         "Rebuild the vault dependency graph",
@@ -128,6 +138,11 @@ SKILL_UI = {
         "Model macro scenarios across the portfolio",
         "Use $scenario to model an oil-price spike across the portfolio.",
     ),
+    "slides": (
+        "Investor Slides",
+        "Ingest investor decks from Quartr",
+        "Use $slides to pull NVDA's latest earnings deck from Quartr.",
+    ),
     "status": (
         "Thesis Status",
         "Change thesis conviction or lifecycle status",
@@ -162,6 +177,11 @@ SKILL_UI = {
         "Value Chain Map",
         "Map a thesis's position in its value chain",
         "Use $value-chain to map NVDA's position in its value chain.",
+    ),
+    "watchlist-sync": (
+        "Watchlist Sync",
+        "Sync vault theses to Quartr watchlists",
+        "Use $watchlist-sync to align Quartr watchlists with thesis status.",
     ),
 }
 

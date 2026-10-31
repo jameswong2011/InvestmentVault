@@ -7,6 +7,7 @@ conviction: medium
 sector: CPaaS & Customer Engagement
 ticker: TWLO
 source: https://investors.twilio.com/node/14891/pdf (Q2 2026 results, 6 Aug 2026); SIGNAL 2026; [[Macro & Technology/Agentic Internet]]
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # TWLO — Twilio
@@ -81,15 +82,15 @@ Contact-centre software (Genesys, Five9, NICE, Talkdesk) is an adjacent war Twil
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $36.5B | $237.78 close 28 Aug 2026 × 153.58M shares outstanding |
+| Market Cap | $39.2B | $237.78 close 28 Aug 2026 × 153.58M shares outstanding |
 | Enterprise Value | $34.9B | Net cash ~$1.59B (cash + STI $2.66B − total debt $1.07B) |
-| EV / Revenue | 6.3× TTM / ~5.8× FY26 | TTM sales $5.57B; FY26 guide ~$5.98–6.00B at 18–18.5% on FY25 $5.07B |
-| Revenue Growth | Q2 +22% reported / +17% organic; FY26 guide 18–18.5% / 13–13.5% organic | Q3 guide $1.505–1.515B, 16–16.5% reported, 11–12% organic |
-| Gross Margin | GAAP 48% / non-GAAP 49% (Q2) | Structurally capped by carrier COGS; 90 bps YoY OM headwind from fees |
-| FCF Yield | ~3.1% on market cap / ~3.3% on EV | Q2 FCF $353M (24% of sales); FY26 FCF = non-GAAP OI = $1.135–1.155B |
+| EV / Revenue | 8.03 | TTM sales $5.57B; FY26 guide ~$5.98–6.00B at 18–18.5% on FY25 $5.07B |
+| Revenue Growth | +13.7% | Q3 guide $1.505–1.515B, 16–16.5% reported, 11–12% organic |
+| Gross Margin | 48.5% | Structurally capped by carrier COGS; 90 bps YoY OM headwind from fees |
+| FCF Yield | ~2.8% | Q2 FCF $353M (24% of sales); FY26 FCF = non-GAAP OI = $1.135–1.155B |
 | Non-GAAP operating margin | 19% (Q2); FY26 OI $1.135–1.155B (~19% on ~$6.0B) | Fifth consecutive quarter of accelerating gross-profit growth |
 | Dollar-based net expansion | 116% (Q2), of which ~5 pts carrier fees | 108% in Q2 2025; ~111% ex-fees is the volume NRR |
-| Forward P/E (non-GAAP) | ~39–41× | FY26 Street EPS ~$5.90–6.10; GAAP EPS $6.68 in Q2 is a $5.91/sh deferred-tax-valuation-allowance release, ignore it |
+| Forward P/E (non-GAAP) | ~43.0x | FY26 Street EPS ~$5.90–6.10; GAAP EPS $6.68 in Q2 is a $5.91/sh deferred-tax-valuation-allowance release, ignore it |
 | Capital return | $1.2B of $2.0B buyback done; $826M remaining to Dec 2027 | Q2 only $66M (0.5M shares) after $253M in Q1; SBC <10% of revenue, first time since IPO |
 | Street | Buy, 31 analysts, $252 PT (~6% upside) | Stifel $260, MS $261, Oppenheimer $275, UBS $285; 52-week $98.44–$258.35 |
 
@@ -161,6 +162,24 @@ Position risks (the thesis can be right and the stock still falls):
 - [[Sectors/Cybersecurity]] — NET's home sector; identity-at-the-edge rhyme with Twilio Verify / branded calling, not a sector match
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E (non-GAAP) ~45.4x→~43.0x (Δ-5.2). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E (non-GAAP) ~47.9x→~45.4x (Δ-5.2). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E (non-GAAP) ~46.2x→~47.9x (Δ3.6). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E (non-GAAP) ~49.6x→~46.2x (Δ-6.9). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap $36.6B→$44.6B (Δ21.9). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20260930-003642)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 1 material. Largest Δ: Revenue Growth Q2 +22% reported / +17% organic; FY26 guide 18–18.5% / 13–13.5% organic→+13.7%. Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20260917-005936).md]]
 ### 2026-08-29
 - Initial thesis created. Conviction: medium — Q2 17% organic / 24% FCF margin and the agent-to-human last-mile layer are real, but the 25% gap-up to ~5.8× FY26 sales has paid for 2026 and Q3's 11–12% organic guide is the first duration test the $252 Street target does not contain.

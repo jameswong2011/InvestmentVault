@@ -8,7 +8,8 @@ sector: ABF Substrates & Advanced Packaging Supply Chain
 ticker: 2802
 fmp_symbol: 2802.T
 source: https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2026_05_07_03E.pdf (Ajinomoto Consolidated Financial Results FY2025) + [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]] vault sector primer
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 15806
 ---
 > [!question] 2026-05-16 → Addressed 2026-05-16
 > **Prompt:** *What is the projected share of the ABF business as a % of total revenues and EBIT by 2030 if the volume of advanced packaging doubles as finished product from 2026 baseline - using substrate-AREA × layer-count × yield-adjusted-throughput logic to estimate total ABF demand given doubling chip level deliveries.*
@@ -231,16 +232,16 @@ This directionally insulates Ajinomoto's ABF franchise from the 2030+ glass-subs
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~¥4.99T | May 15, 2026; stock ¥5,269; ~957M shares outstanding |
-| EV/Revenue | ~3.4x | ¥5.04T MC + ~¥150B net debt against ¥1,584B FY2025 sales |
+| Market Cap | ~¥4.90T | May 15, 2026; stock ¥5,269; ~957M shares outstanding |
+| EV/Revenue | ~3.2x | ¥5.04T MC + ~¥150B net debt against ¥1,584B FY2025 sales |
 | Revenue Growth (FY2025) | +3% consolidated / +31% Electronic Materials | Electronic Materials segment is the growth engine; food + amino acid grew low single digits |
-| Gross Margin | ~38% | Electronic Materials segment >65% gross margin (implied from >50% operating margin); food + amino acid ~30-32% |
+| Gross Margin | ~38.2% | Electronic Materials segment >65% gross margin (implied from >50% operating margin); food + amino acid ~30-32% |
 | Operating Margin | ~11.4% | Segment-level Electronic Materials margin is the structural driver |
 | Business Profit (FY2025) | ¥181.1B (+13% YoY) | Of which Electronic Materials ¥54.6B (+35% YoY) ≈ 30% of total |
 | FCF Yield | ~2.6% | Capex elevated 2024-2030 (Gunma + Kawasaki ¥25B + Gifu plant from 2028); FCF compressed during capex cycle |
-| Forward P/E | ~36x | EPS guided ~¥140; stock ¥5,269 |
+| Forward P/E | ~35.3x | EPS guided ~¥140; stock ¥5,269 |
 | Forward EV/Adj. EBITDA | ~16-18× | Conglomerate multiple; Electronic Materials alone at standalone semi-materials multiples would imply 25-30× |
-| Dividend yield | ~0.9% | ¥80/share annual; payout ratio ~55-60% |
+| Dividend yield | ~1.0% | ¥80/share annual; payout ratio ~55-60% |
 | Net cash position | ~¥150B net debt | Modest leverage; ample capacity for ABF capex commitments |
 | Sell-side consensus 12M PT | ¥4,288-4,939 avg (Buy bias; 10 buys / 3 holds / 0 sells across 13 analysts) | Stock trades above most consensus PTs; Morningstar fair value ¥8,178 |
 | ABF segment standalone implied value (SOTP) | ¥1.5-2.5T at 25-30× run-rate EBIT | Consolidated MC ¥5.04T less ¥3-3.5T implied for food + amino + pharma at peer multiples = ¥1.5-2T residual for Electronic Materials franchise |
@@ -460,8 +461,33 @@ A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry
 - [[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]]
 - [[Research/2026-08-13 - INTC TSM MRVL - ECTC 2026 EMIB-T Packaging Cooling Photonics - deep-dive]]
 
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — Thintronics targets ABF with a competing film; no qualification disclosed (matches Insight #3 'Low' threat row)
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
 ## Log
+### 2026-10-29
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Dividend yield ~0.9%→~1.0% (Δ0.06). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~37.5x→~36.3x (Δ-3.1). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~¥5.10T→~¥5.19T (Δ1.8). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~¥4.88T→~¥5.10T (Δ4.6). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~33.5x→~35.2x (Δ5.0). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~33.4x→~33.5x (+0.3%). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: EV/Revenue ~3.4x→~3.1x. Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~3.2× consolidated→~3.4x. Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260902-215650)]]
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20260902-214044)]]
@@ -503,3 +529,12 @@ A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry
 
 ### 2026-08-27
 - Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium). Added to [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]] Active Theses.
+
+### 2026-09-17
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: ABF Very Tight (48–56W vs 12W; T-glass + high-layer yields) — direct scarcity corroboration for Ajinomoto Build-up Film — conviction unchanged.
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: Thintronics targets ABF with a competing dielectric film, no substrate-vendor qualification disclosed — consistent with Insight #3's 'Low' threat row; low signal — conviction unchanged (medium).
+
+### 2026-10-26
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: More FC-BGA lines at SEMCO/LG Innotek = more ABF film demand → supports the volume leg; triggers (segment margins, Hanwha, glass) untouched — conviction unchanged (medium).

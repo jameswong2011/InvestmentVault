@@ -1,0 +1,56 @@
+TSMC to Build Five More Packaging Plants at Chiayi Science Park
+By Patricia Reyes | Taiwan | RetailNews Asia
+Publication date: Sep 28, 2026
+
+Why it matters
+- TSMC's five new plants at Chiayi create the world's largest packaging hub, addressing critical component shortages for global clients.
+- The accelerated buildout directly pressures competitors like Intel and Samsung, denying them unmet advanced packaging demand.
+- Watch how this capacity impacts Nvidia, AMD, and Apple's device delivery schedules, easing two years of bottlenecks.
+
+Taiwan Semiconductor Manufacturing Co plans to build five additional advanced packaging plants at Chiayi Science Park in southwestern Taiwan, following the start of mass production at Phase I in June.
+
+The project will bring TSMC's total advanced packaging facilities at the Chiayi site to 10, creating the world's largest packaging hub for high-performance semiconductor components.
+
+Taiwan's National Science and Technology Council has opened a one-month public consultation for Phase II expansion at the park in Taibao City, which local industries view as the launchpad for Phase III development. The planned Phase III zone covers 198.65 hectares, primarily leased from Taiwan Sugar Corp, to support technologies related to artificial intelligence, heterogeneous packaging, silicon photonics, high-speed broadband networks, quantum technology and net zero emissions.
+
+Scaling Up Advanced Packaging Capacity
+
+TSMC already operates two advanced packaging lines in Phase I of the Chiayi park, where mass production began in June. Equipment installation is now underway in Phase II. The company intends to complete three packaging facilities in Phase II by 2031, while preliminary site preparation for Phase III has begun.
+
+Building out Chiayi links the location to existing science parks in Tainan, Kaohsiung and Pingtung County to the south, as well as hubs in Taichung and Hsinchu to the north. Together, the interconnected parks form an integrated manufacturing corridor across western Taiwan designed to keep advanced fabrication close to domestic engineering teams.
+
+CoWoS Demand From Global Chip Buyers
+
+Surging orders for chip-on-wafer-on-substrate packaging from Nvidia, Advanced Micro Devices and Apple serve as the primary commercial engine behind the Chiayi project. Advanced packaging binds multiple silicon dies onto a single substrate, giving AI accelerators and mobile processors the memory bandwidth required for high-density computing workloads without relying solely on smaller nanometer lithography.
+
+For hardware manufacturers and consumer electronics brands, packaging bottlenecks have dictated device delivery schedules for more than two years. Concentrating 10 packaging plants in Chiayi addresses that supply constraint directly, giving key enterprise and consumer hardware clients guaranteed assembly allocations through the end of the decade. The concentration of advanced packaging on the island also raises the operational stakes for global electronics supply chains, which remain heavily dependent on Taiwan's local power grid, water supplies and regional transport networks.
+
+Taiwan Infrastructure and Regional Competition
+
+While TSMC expands fabrication operations overseas in the United States, Japan and Germany, its most advanced packaging processes remain anchored in Taiwan. Packaging clusters require tight proximity to the leading-edge wafer fabs that produce raw silicon slices, making domestic expansion far more cost-effective than duplicating complex multi-die assembly networks abroad.
+
+Competitors such as Intel and Samsung continue to build out proprietary advanced packaging services to win third-party foundry clients. TSMC's accelerated buildout in Chiayi prevents rivals from capturing unmet packaging demand from top-tier chip designers who cannot secure sufficient domestic capacity elsewhere.
+
+What Comes Next in the Planning Process
+
+Capital spending supports the speed of the expansion. In July, TSMC lifted its full-year capital expenditure forecast to a band between US$60 billion and US$64 billion, up from an earlier estimate of US$52 billion to US$56 billion announced in April. The Ministry of Economic Affairs reports that TSMC operates 19 advanced wafer fabs and packaging plants across Taiwan, with 13 additional facilities under construction in Hsinchu, Taichung, Chiayi, Tainan and Kaohsiung.
+
+Following the conclusion of the public comment window for the Chiayi expansion, the National Science and Technology Council will complete a formal feasibility study for submission to the Executive Yuan. Once the central government approves the plan, the project will advance to statutory urban planning reviews and environmental impact assessments before Phase III construction contracts are awarded.
+
+What this means
+
+This aggressive expansion in Chiayi, consolidating 10 advanced packaging facilities, is a strategic imperative for TSMC. By creating the world's largest such hub, the company cements its dominance in high-performance semiconductor components, directly addressing surging demand from key clients like Nvidia, AMD, and Apple. This move solidifies its onshore operations, keeping advanced fabrication close to domestic engineering teams, unlike its overseas fabrication expansions. It puts significant pressure on rivals such as Intel and Samsung, who also build proprietary packaging services, by capturing a large share of the critical packaging market. The primary risk remains Taiwan's infrastructure vulnerability, notably its power grid and water supplies. We now await the Executive Yuan's approval of the Phase III expansion plan.
+
+Questions & Answers
+
+Q. What is the primary commercial reason for TSMC's expansion of advanced packaging facilities at Chiayi?
+A. Surging orders for chip-on-wafer-on-substrate packaging from major global chip buyers like Nvidia, Advanced Micro Devices, and Apple are driving the Chiayi project. This addresses packaging bottlenecks that have affected device delivery schedules.
+
+Q. Which specific technologies will the planned Phase III zone at Chiayi Science Park support?
+A. The Phase III zone is planned to support technologies related to artificial intelligence, heterogeneous packaging, silicon photonics, high-speed broadband networks, quantum technology, and net zero emissions.
+
+Q. How does concentrating advanced packaging in Taiwan benefit TSMC compared to building abroad?
+A. Building in Taiwan keeps packaging clusters in tight proximity to leading-edge wafer fabs that produce raw silicon. This makes domestic expansion more cost-effective than duplicating complex multi-die assembly networks overseas.
+
+Q. What is the estimated capital expenditure range TSMC has announced for the full year?
+A. TSMC lifted its full-year capital expenditure forecast to a range between US$60 billion and US$64 billion in July. This is an increase from an earlier estimate of US$52 billion to US$56 billion announced in April.

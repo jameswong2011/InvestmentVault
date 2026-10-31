@@ -7,7 +7,8 @@ conviction: medium
 sector: Consumer Edtech
 ticker: DUOL
 source: Consolidated from Claude, ChatGPT, Gemini conversation exports; Quartr article; web research April 2026
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 6477
 ---
 
 # DUOL — Duolingo
@@ -91,18 +92,18 @@ DAU/MAU ratio of 37.3%, extraordinary for a consumer app, reflecting genuine dai
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$159 | Down 77% from ATH of $540 (May 2025); up 34% from the ~$93 prior level |
-| Market Cap | ~$7.4B |  |
-| P/E (TTM) | 17.8x | Based on $414M net income in FY2025 |
+| Stock Price | $139.64 | Down 77% from ATH of $540 (May 2025); up 34% from the ~$93 prior level |
+| Market Cap | ~$6.5B |  |
+| P/E (TTM) | 16.1x | Based on $414M net income in FY2025 |
 | P/E (Fwd NTM) | 32.1x | Reflects expected margin compression in 2026 |
 | EPS (TTM) | $8.48 | |
 | FY2025 Revenue | $1.04B | +39% YoY |
 | Q4 2025 Revenue | $282.9M | Beat consensus of $275.7M |
 | 2026 Revenue Guidance | +15-18% YoY | Deliberate deceleration from 39% |
 | 2026 Bookings Guidance | +10-12% YoY | Down from 33% bookings growth in 2025 |
-| Gross Margin | ~72% | Among highest in edtech |
+| Gross Margin | ~72.3% | Among highest in edtech |
 | Adj. EBITDA Margin (2025) | 29.5% | Guided to ~25% for 2026 |
-| FCF Margin | ~37% | Expanded from 6% at IPO |
+| FCF Margin | ~35.0% | Expanded from 6% at IPO |
 | DAU (Q4 2025) | 52.7M | +30% YoY |
 | MAU (Q4 2025) | 133.1M | +14% YoY |
 | Paid Subscribers | 12.2M | +28% YoY |
@@ -176,7 +177,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI tutors
 - [[Sectors/Consumer Edtech]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $139.73→$139.64 (Δ-0.1). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.4B→~$6.5B (Δ1.7). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $148.72→$138.28 (Δ-7.0). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $142.88→$148.72 (Δ4.1). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: P/E (TTM) 16.6x→16.1x (Δ-3.3). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$148→~$145.84 (-1.5%). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Stock Price ~$159→~$148. Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 3 material. Largest Δ: P/E (TTM) 10.5x→17.8x. Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20260902-220443)]]
 ### 2026-04-15

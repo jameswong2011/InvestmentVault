@@ -364,3 +364,6 @@ Cross-references:
 
 ### 2026-08-27
 - [[Research/2026-08-23 - MU 000660 - PhotonCap Samsung SK Hynix Went Optical - deep-dive]]: copper CXL still ships; optical memory-link latency+coherence remains the document to watch and is still open. Does not flip Contradiction Check items.
+
+### 2026-10-24
+- [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]: Vendor now states 25–30 m practical reach (50 m qualified) and ~230–300 ns at 1 m + ~10 ns/m → ~480–590 ns at 25–30 m [arithmetic]; at/above the top of the framework's 250–500 ns, 1–10 m 'Photonic Fabric works' band — table numbers refresh pending (not edited this run).

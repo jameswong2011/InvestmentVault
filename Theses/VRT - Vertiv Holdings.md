@@ -7,7 +7,8 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VRT
 source: https://investors.vertiv.com/news/news-details/2025/Vertiv-Reports-Strong-Third-Quarter-Results-including-Organic-Orders-60-Diluted-EPS-122-Adjusted-EPS-63-Raises-2025-Guidance/default.aspx
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 10744
 ---
 
 # VRT — Vertiv Holdings
@@ -116,14 +117,14 @@ Vertiv sells capital goods that sit between the utility grid and the data center
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$98.5B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
+| Market Cap | ~$91.6B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
 | Stock Performance | +336% TTM, +59.7% YTD | Down 17% from ATH of $312.46 (Apr 14, 2026) |
 | EV/Revenue (2026E) | ~8.7x | On $13.5B midpoint 2026 guide |
 | P/E (2026E) | ~43x | On $6.02 midpoint adj EPS guide |
 | Revenue Growth (2026 guide) | 27-29% organic | Total ~22-24% (FX drag); 2025 was ~19% |
-| Gross Margin | ~38% | Stable; liquid cooling mix-accretive |
+| Gross Margin | ~38.1% | Stable; liquid cooling mix-accretive |
 | Operating Margin (2026 guide) | 22.0-23.0% | Up from ~20% in 2025, ~17% in 2024 |
-| FCF Yield | ~3.0% | ~$2.1B FCF on $117.6B cap; working capital drag from backlog |
+| FCF Yield | ~3.4% | ~$2.1B FCF on $117.6B cap; working capital drag from backlog |
 | Backlog | $15.0B | +109% YoY; book-to-bill ~2.9x Q4 |
 | Organic Order Growth (Q4 2025) | +252% YoY | Largest single quarter in company history |
 | Adjusted EPS (2026 guide) | $5.97-$6.07 | +42-45% YoY |
@@ -210,9 +211,36 @@ AI capex peaks 2H 2026 as hyperscaler ROI concerns surface (training returns dim
 - [[Research/2026-08-08 - META Shanaka Clocks on One Building DC Finance - deep-dive]]
 - [[Research/2026-08-10 - SPCX PhotonCap First Earnings 10GW Hardware Chain - deep-dive]]
 - [[Research/2026-08-18 - SPCX - 10GW Datacenter Pipeline Feasibility - deep-dive]]: orbital compute (radiative-cooled, solar) is a long-dated structural bypass of Vertiv's thermal/power TAM, but launch-gated to 2029+; terrestrial 4–6GW base case still needs conventional attach
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Schneider Electric to buy PTC for $22.6B (power hardware + PLM/IIoT software for AI data centres); Schneider shares fell
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — Schneider raises 2026 targets a second time; order visibility into 2027–28; record DC backlog; shares −1.53%
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]] — Memphis council 18-month data-centre moratorium fails 6–6 (one absent) on 20 Oct; mayoral 90-day regulation study; Southaven turbine Clean Air Act suit; sessions to 10 Nov [Yahoo News]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$82.2B→~$91.6B (Δ11.4). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~3.3%→~3.6% (Δ0.26). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$92.5B→~$87.7B (Δ-5.2). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$93.9B→~$92.5B (Δ-1.5). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$97.8B→~$93.9B (Δ-4.0). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20260930-003642)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$93.3B→~$97.8B (+4.9%). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$98.5B→~$93.3B. Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~$122.5B→~$98.5B. Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20260902-221027)]]
 ### 2026-04-21
@@ -268,3 +296,16 @@ AI capex peaks 2H 2026 as hyperscaler ROI concerns surface (training returns dim
 
 ### 2026-08-27
 - Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium).
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: peer read — Schneider buying PTC bundles power distribution with management software for AI data centres, a software-attach move Siemens and Rockwell lack an obvious answer to; no direct Vertiv content — conviction unchanged (medium).
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: peer read — Schneider raised 2026 targets a second time with order visibility into 2027–28 and a record DC backlog, shares −1.53% (priced near highs); power/cooling as the binding capacity constraint supports demand duration; no Vertiv-specific content — conviction unchanged (medium).
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: Trigger touch: forecast slowdown in new datacenter and power orders from late 2027 is the precondition for → LOW (two consecutive quarters of negative organic orders) — approached, not fired (not held) — conviction unchanged (medium).
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: Nvidia's OCP 800V DC talk ('nothing locked down') challenges the H2 2026 800 VDC timing read; Google already runs ±400V on Ironwood — conviction unchanged (medium).
+
+### 2026-10-24
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]]: weak match — Memphis moratorium failed 6–6; regulate-not-pause path keeps hyperscale build demand intact — conviction unchanged.

@@ -1,0 +1,75 @@
+---
+date: 2026-10-19
+tags: [research, Semiconductors, DRAM & HBM Memory, 000660, DRAM, LRCX, AMAT, KLAC, CXMT]
+sector: Semiconductors — DRAM & HBM Memory
+ticker: 000660
+source: 'https://wccftech.com/cxmt-is-expected-to-add-over-100000-dram-wafers-per-month-within-a-year-aiming-at-consumer-electronics-squeezed-by-the-memory-shortage/'
+source_type: news
+propagated_to: ['000660', LRCX, AMAT, KLA, MU]
+---
+
+<!-- vault_filename: 2026-10-19 - 000660 DRAM LRCX AMAT KLAC - CXMT 320k to 600k wpm Capacity Path Apple Pricing Beijing Fab - news.md -->
+
+# CXMT Is Expected To Add Over 100,000 DRAM Wafers Per Month Within A Year, Aiming At Consumer Electronics Squeezed By The Memory Shortage
+
+## Thesis Delta
+
+After the 13 October rout, consensus treats CXMT's capacity as a commodity-DRAM price-breaker that could arrive in 2026–27 and drag SK hynix's non-HBM margins with it. This source and its corroborating coverage point the other way for the next 12–18 months: the headline 320k→420k wafers-per-month path is a Counterpoint forecast first published in July and re-circulated via an X post, CXMT is quoting at or above Samsung/SK hynix prices rather than undercutting them, and the added output is expected to be absorbed mostly inside China. So CXMT acts as a commodity-DRAM price *floor-setter* through 2027, not a price-breaker. The real exposure for [[Theses/000660 - SK Hynix]] is 2028, when a 500–600k wpm CXMT lands in the same year as the incumbents' 4F² density step and Gartner's late-2027/early-2028 price-decline call. That is consistent with Key Non-consensus Insight #4 ('CXMT is the right bear case, but the wrong timing bear case'), and it puts a number on the size of the 2028 leg: CXMT capacity up 56–88% vs 2026. For [[Theses/LRCX - Lam Research]], [[Theses/AMAT - Applied Materials]] and [[Theses/KLA - KLA Corporation]], the market reads CXMT as a China-WFE digestion risk, but a 180–280k wpm add over two years plus a planned Beijing fab is one of the largest single-company DRAM tool-ups on the horizon. How much of it US vendors can ship into is the open question, and the sources say nothing about export controls. Conviction-trigger touch: none (no HBM price print, no Rubin allocation print, no CXMT HBM qualification); flag only, conviction and status unchanged.
+
+## Summary
+
+Wccftech (Ramish Zafar, 19 October 2026, 23:34 AEDT) reports that, per Counterpoint Research and TrendForce, CXMT could roughly double its DRAM capacity by the end of 2028. CXMT runs about 320,000 DRAM wafers per month today. It is expected to reach 420,000, adding more than 100,000 wpm 'in just a year' (+31% in 2027), and then 600,000 wpm by end-2028, which the article frames as an 87.5% jump. The mechanism it proposes is a division of labour. Samsung, SK hynix and Micron are steering wafers and engineering effort to HBM, which needs stacked dies and complex bonding. CXMT concentrates on standalone, easier-to-make general-purpose DRAM, and that market mainly serves consumer electronics, the segment hit hardest by the shortage. The article names a planned new Beijing plant as central to the push and recalls an August report that CXMT was seeking government support for it. It then turns to Apple. Apple is widely believed to want CXMT memory for its China products, but CXMT reportedly refused Apple's request for a discount and quoted prices similar to or higher than Samsung's. The article gives no CXMT yields, node mix, customer volumes or HBM content, and it does not say which research house produced which number.
+
+The corroborating coverage narrows the claim in three ways. First, timing and range. TechRadar (19 October) and Digital Today (20 October) report the same Counterpoint/TrendForce figures, but give 2028 as a range of 500,000–600,000 wpm. Only the top of that range produces Wccftech's 87.5%; the bottom implies about +56%. TechRadar traces the story's resurfacing to a P Equity Research post on X. Xenospectrum (20 October) goes back to the source and shows that the 320k→420k forecast comes from a Counterpoint note published in July 2026. That note puts the expansion in new fabs in Shanghai and Beijing plus the Hefei base, gives no month for reaching 420k, and so does not support reading it as a deadline 'within a year' of October. Second, destination. TechRadar and Digital Today both argue the extra output will mostly serve China's domestic market, with Beijing likely to put local demand ahead of exports. CXMT parts reach Western PC makers only in limited volume and are 'much the same' price as Samsung's, so relief outside Asia should be minimal. Dell CEO Michael Dell told the WSJ the memory shortage could last up to four years, to 2030, and get worse next year. Third, mix. Xenospectrum notes that Counterpoint expects LPDDR5 and DDR5 to approach about 75% of CXMT's output, covering both PC and server uses. The 'big three make HBM, CXMT makes consumer DRAM' split is therefore too clean: server DDR5 is contested ground. It also notes that TrendForce (7 September) found inventories at historic lows and incremental supply being directed to servers, and that big-three bit growth in 2026–27 comes mainly from node migration with only modest wafer additions.
+
+The Apple and Beijing-fab elements are August stories carried forward, not new facts. The 5 August Wccftech write-up of Korea's Digital Daily said Huawei, Xiaomi and others had locked in CXMT output in advance on high-priced, Korean-style long-term contracts, which gave CXMT the leverage to refuse Apple. That ended the old procurement tactic of quoting cheap Chinese inputs to pressure Korean suppliers. An industry official told Digital Daily that CXMT is 'effectively controlling the price floor of the commodity DRAM market'. On the Beijing fab, the 3 August Wccftech write-up of Reuters described early-stage talks that predated the IPO, with support sought from the Beijing Economic-Technological Development Area. The genuinely new element in this week's cycle is the 2028 leg (500–600k wpm) packaged with the July 2027 figure, plus the Korean-press framing of oversupply risk around 2028. A SquawkNews digest of Korea Herald and eToday coverage pairs this with CXMT's DRAM revenue share rising to 9.5% in Q2 from 7.6% in Q1, Gartner expecting DRAM prices to fall from late 2027 or early 2028, and Micron expecting tighter supply in 2028.
+
+## Evidence
+
+| Item | Figure | Provenance |
+|---|---|---|
+| CXMT current DRAM capacity | ~**320,000** wafers/month (2026) | [3 sources: wccftech.com, techradar.com, digitaltoday.co.kr; all citing Counterpoint/TrendForce] |
+| CXMT 2027 capacity | ~**420,000** wpm (+100k, +31%) | [3 sources; originates in Counterpoint July 2026 note per xenospectrum.com] |
+| 420k timing | Counterpoint gives 'by 2027', no month; Wccftech's 'within a year' is its own framing | [web: xenospectrum.com] |
+| CXMT end-2028 capacity | **600,000** wpm (+87.5%) per Wccftech; **500,000–600,000** per TechRadar/Digital Today | [1×: wccftech.com for 600k point; 2 sources for range] |
+| Implied 2028 growth vs 2026 | +56% (500k) to +88% (600k) | [est.: 500/320, 600/320] |
+| Incremental wpm 2026→2028 | +180k to +280k | [est.] |
+| Fab footprint | New fabs Shanghai and Beijing plus Hefei base | [2 sources: xenospectrum.com citing Counterpoint; squawknews.com citing Korea Herald/eToday] |
+| Beijing fab status | Early-stage talks, pre-IPO origin; support sought from Beijing E-Town | [1×: Reuters via wccftech.com, 3 Aug 2026] |
+| Product mix outlook | LPDDR5 + DDR5 approaching ~**75%** of CXMT output (PC and server) | [1×: xenospectrum.com citing Counterpoint] |
+| CXMT pricing vs incumbents | At or above Samsung/SK hynix; Apple discount request refused | [2 sources: wccftech.com citing Digital Daily (Aug); techradar.com] |
+| Domestic lock-ins | Huawei, Xiaomi and others pre-contracted CXMT output at high prices | [1×: Digital Daily via wccftech.com, 5 Aug 2026] |
+| CXMT global DRAM revenue share | **9.5%** Q2 2026 vs 7.6% Q1 | [1×: squawknews.com citing Korean media] |
+| G5 platform (context) | Dies per wafer +50% vs G4, normalised to 8Gb (total, not good dies) | [web: xenospectrum.com citing CXMT 20 Sep release] |
+| Gartner DRAM price view | Decline from late 2027 / early 2028 | [1×: squawknews.com] |
+| Micron supply view | Tighter supply in 2028 | [1×: squawknews.com] |
+| Dell CEO (WSJ) | Memory shortage up to 4 years, to ~2030; worse next year | [2 sources: techradar.com, digitaltoday.co.kr] |
+| TrendForce 7 Sep survey | Supplier inventory historically low; incremental supply to servers | [1×: xenospectrum.com citing TrendForce] |
+| Vault baseline (CXMT) | Q3 revenue guide 115–120B yuan; capex 80.5B yuan | [vault: Research 2026-10-17 CXMT Q3 Guide note] |
+| Vault baseline (CXMT 4F²) | Citi: CXMT 4F² mass output no earlier than 2028 | [vault: Research 2026-10-17 SK Hynix 4F² note; 1× Citi] |
+
+Vault links: [[Theses/000660 - SK Hynix]] (primary), [[Sectors/DRAM & HBM Memory]] (the DRAM ETF sleeve transmits here), [[Theses/LRCX - Lam Research]], [[Theses/AMAT - Applied Materials]], [[Theses/KLA - KLA Corporation]], [[Sectors/Semiconductor Capital Equipment]]. Prior CXMT notes: [[Research/2026-10-15 - 000660 SNDK DRAM - CXMT 4F2 Server DDR5 End-2026 Stock Rout - news]], [[Research/2026-10-17 - 000660 DRAM - SK Hynix Confirms 4F2 DRAM as Citi Dates CXMT Mass Output 2028 - news]], [[Research/2026-10-17 - 000660 DRAM AMAT LRCX KLAC - CXMT Q3 Guide 115-120B Yuan Capex 80.5B Korea Competition - news]]. [[Theses/MU - Micron Technology]] is named in the corroborating coverage only and is left as a weak sector match.
+
+## Contradiction Check
+
+**Supports [[Theses/000660 - SK Hynix]] Key Non-consensus Insight #4 on timing, and sizes the 2028 leg.** The 15 October note logged the market pulling the commodity-DRAM bear forward to 2026–27, and the 17 October Citi read (4F² mass output no earlier than 2028) pushed it back. This source adds the capacity side. The 2027 step is +100k wpm on a July-vintage forecast; it is being priced at Samsung parity, absorbed domestically, and sold into a market where TrendForce sees historically thin inventories and Dell sees shortage to 2030. Under Mental Model #17 (new supply does not arrive at tight prices), a supplier with pre-sold, high-priced domestic contracts has no reason to break price while it is still ramping. The 2027 commodity-DRAM margin path in the thesis therefore looks safer than the 13 October tape implied. The challenge is 2028. A 500–600k wpm CXMT, the incumbents' 4F² transition (Samsung around 2028; SK hynix confirmed in development) and Gartner's late-2027/early-2028 price-decline call all converge on the same window. Insight #4 should carry the CXMT capacity range (+56–88% vs 2026) as the quantified bear leg rather than a qualitative 'three nodes behind' framing. Mental Model #18 (conflating cycle and structural shifts) applies: the 2028 risk is cyclical supply, not structural HBM share loss.
+
+**Challenges the clean 'CXMT = consumer, incumbents = HBM' framing that the bull case leans on.** Counterpoint's ~75% LPDDR5/DDR5 mix includes server DDR5, and the 15 October note records CXMT targeting a DDR5 server RDIMM by end-2026. SK hynix's conventional server DRAM, not only its PC/mobile DRAM, is therefore in CXMT's path from 2027–28. That is the segment the thesis expects to stay tight while HBM absorbs wafers. This is an inference from mix, not a source claim, and depends on CXMT server qualification, which no source evidences. LOW trigger (HBM price leg): untouched, with no HBM price print. CLOSE trigger (CXMT qualified HBM at a hyperscaler by end-2028): untouched, with no HBM content in any source.
+
+**DRAM ETF ([[Sectors/DRAM & HBM Memory]]):** neutral to mildly supportive near term. A state-backed fourth supplier pricing at incumbent levels underwrites the commodity-DRAM floor through 2027. The sleeve's main medium-term risk is the same 2028 convergence, and that should be the window watched for ASP inflection.
+
+**Semicap ([[Theses/LRCX - Lam Research]], [[Theses/AMAT - Applied Materials]], [[Theses/KLA - KLA Corporation]]):** a 180–280k wpm add across Shanghai, Beijing and Hefei, funded by the 80.5B yuan capex in the 17 October note and the IPO proceeds, contradicts any China-WFE 'digestion' assumption for DRAM in 2027–28. It confirms a large addressable tool-up. The open variable the sources do not address is how much of it US vendors can ship into under export controls versus domestic tool substitution. This touches each thesis's China revenue-mix assumption, so it should be treated as a question for the LRCX 21 October and KLAC 28 October prints, not as evidence either way. Caveats: the 600k point is single-sourced and is the top of a range; the Apple refusal and Beijing fab are August reports; no figure in this cycle is a CXMT disclosure. Action for `$sync`: Log on 000660 with an Insight #4 sizing note; Recent Research on DRAM & HBM Memory and Semiconductor Capital Equipment; LRCX/AMAT/KLAC Log as a China-DRAM WFE watch item; no conviction or status change.
+
+## Source Excerpts
+
+> "According to the details, CXMT is currently capable of manufacturing 320,000 DRAM wafers per month. From this, the firm is expected to produce 420,000 wafers adding more than 100,000 wafers to its factories in just a year. By 2028, the output is expected to further increase to 600,000 wafers per month to mark an 87.5% jump." (Wccftech)
+
+> "Reportedly, while Apple had asked for a discount, CXMT had refused the demand and instead quoted prices that are either similar to or higher than those charged by memory giants like Samsung." (Wccftech)
+
+> "That translates to a growth of just over 30% in a year, and the further prediction is that in 2028, production capacity might hit 500,000 to 600,000, so given that most optimistic scenario, it would nearly double compared to this year." (TechRadar, 19 October)
+
+> "Counterpoint's July forecast of 320,000 to 420,000 wafers a month implies a difference of 100,000 wafers, or an increase of 31.25%." (Xenospectrum, 20 October)
+
+> "According to an industry official quoted by the publication, CXMT is effectively controlling the price floor of the commodity DRAM market." (Wccftech, 5 August, citing Digital Daily)
+
+Also reported by: https://www.techradar.com/computing/memory/analysts-forecast-chinese-ram-surge-through-2028-but-its-not-likely-to-help-the-average-consumer-as-dell-ceo-warns-the-memory-crisis-could-last-until-2030, https://www.digitaltoday.co.kr/en/view/116690/china-cxmt-to-double-dram-output-but-easing-memory-shortage-seen-unlikely, https://xenospectrum.com/en/cxmt-dram-capacity-consumer-supply-g5/, https://squawknews.com/news/515405-cxmt-capacity-could-rise-88-by-late-2028-raising-oversupply-concerns. Background (August): https://wccftech.com/cxmt-says-no-thank-you-to-apples-demand-for-a-price-cut-as-huawei-and-xiaomi-hand-it-rare-leverage-report/, https://wccftech.com/cxmt-eyes-second-beijing-memory-fab-after-record-ipo-circling-the-gap-samsung-and-micron-left-behind/.

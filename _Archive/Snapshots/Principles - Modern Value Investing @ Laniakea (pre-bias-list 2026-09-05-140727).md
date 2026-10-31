@@ -356,7 +356,7 @@ A single forecast is a meaningless anchor against changing conditions. The work 
 
 Most of this machinery lives inside the investor's mental model rather than in Excel. The spreadsheet is the communication layer and the mental model is the decision layer, and confusing the two produces the typical institutional failure of a beautifully specified model built on a variable nobody has thought about.
 
-![[fig-32-4-1-expectations-investing.png]]
+![[fig-32-4-1-expectations-investing 1.png]]
 
 ### 4.2 Growth duration classification
 

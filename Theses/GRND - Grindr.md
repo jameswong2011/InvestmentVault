@@ -7,7 +7,7 @@ conviction: low
 sector: Social Platforms & Digital Advertising
 ticker: GRND
 source: _Inbox WSB DD "The best setup in the market right now is a gay dating app" (2026-08-03) + multi-source web research (earnings, NINGI Research short report, FTC settlement, take-private filings)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # GRND — Grindr
@@ -184,12 +184,12 @@ Three reads: (1) the bull's "double penetration toward Tinder's ~19%" is arithme
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$2.8B | ~$17.34 (Jul 31 2026) × ~185M sh; 52-wk high $18.69; ATH $36.50 (Nov 2022) |
-| EV/Revenue | ~7x | EV ~$3.4B (incl. ~$250M net debt) / $535M FY26E revenue; ~7.7x on FY25 $440M |
-| EV/EBITDA | ~23x | On $227M adj. EBITDA guide; screens ~in line with Match (~11x) despite ~2x growth |
-| Revenue Growth | +28% | FY26 guide ≥$535M implies ~+22% |
-| Gross Margin | ~75% | App-store take + hosting + payments; 44% adj. EBITDA margin, 30% FCF margin |
-| FCF Yield | ~5% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
+| Market Cap | ~$2.3B | ~$17.34 (Jul 31 2026) × ~185M sh; 52-wk high $18.69; ATH $36.50 (Nov 2022) |
+| EV/Revenue | ~6.3x | EV ~$3.4B (incl. ~$250M net debt) / $535M FY26E revenue; ~7.7x on FY25 $440M |
+| EV/EBITDA | ~23.2x | On $227M adj. EBITDA guide; screens ~in line with Match (~11x) despite ~2x growth |
+| Revenue Growth | +27.6% | FY26 guide ≥$535M implies ~+22% |
+| Gross Margin | ~74.7% | App-store take + hosting + payments; 44% adj. EBITDA margin, 30% FCF margin |
+| FCF Yield | ~6.6% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
 | Paying Users | ~1.3M avg (FY25) | ~8–9% of 15.0M MAU; APU +19% Q1'26: **the metric NINGI alleges is under SEC review** |
 | ARPPU | $25.63 (Q1'26, +12%) | Price-led growth component |
 | Net Debt / Leverage | ~$250M / ~1.1x | $400M term loan, revolver undrawn, maturity Jan 2031 |
@@ -277,7 +277,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 - [[Research/2026-08-13 - GRND - Grindr Short Squeeze Retail Setup WSB - web-clip]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~6.1%→~6.6% (Δ0.46). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.4%→~6.1% (Δ0.74). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~6.0%→~5.4% (Δ-0.56). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.2%→~6.0% (Δ0.79). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$2.7B→~$2.8B (Δ5.4). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$2.8B→~$2.7B (-1.8%). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: EV/Revenue ~7x→~6.2x. Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 6 metrics updated, 2 material. Largest Δ: EV/EBITDA ~15x FY26E→~23x. Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20260902-221333)]]
 ### 2026-08-04

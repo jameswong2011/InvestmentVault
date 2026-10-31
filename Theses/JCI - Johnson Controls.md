@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: JCI
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-08-31
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # JCI - Johnson Controls
@@ -116,13 +116,13 @@ Live-book implication: we do not own VRT, so this is not a substitution question
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price / 52-week | $139.59 / $103.82–$157.06 | Close 28 Aug 2026 (IR / Morningstar) |
-| Market cap | ~$84.6bn | 605.7M shares |
+| Market cap | ~$95.5B | 605.7M shares |
 | Enterprise value | ~$93.4bn | Net debt $8.83bn at 30 Jun 2026 (10-Q: debt $9.48bn, cash $0.64bn) |
 | EV / FY26E sales | ~3.7x | ~$25.5bn FY26E (8% organic guide; MarketScreener $25.5bn) |
 | EV / FY26E EBITDA | ~19.7x | Trane ~21.1x, Carrier ~12.6x (MarketScreener 30 Jul 2026) |
 | P/E on FY26E adj. EPS | ~27.6x | $139.59 / $5.05 guide; GAAP TTM P/E ~40x on $3.55 |
 | Organic sales growth | Q3 +10%; FY26 guide ~8% (from ~6%) | Q4 guide 9–10% |
-| Gross margin | 37.4% Q3 (+30 bp YoY) | Products ~34.5%, services ~43.9% (10-Q) |
+| Gross margin | 37.1% YoY | Products ~34.5%, services ~43.9% (10-Q) |
 | Adj. EBIT / EBITA | 16.9–17% EBIT; 20% segment EBITA | +260 bp / +220 bp YoY |
 | FCF | Q3 $1.19bn; 9M $2.33bn | FY guide ~100% conversion of ~$3.1bn adj. NI; yield ~3.6% on $84.6bn |
 | Backlog / orders | $21.0bn +32% organic; orders +27% | Americas backlog $15.9bn +40%; systems orders +40% |
@@ -210,6 +210,24 @@ The X-post is how a frenzy tags the last remaining industrial with a cooling log
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market cap ~$91.1B→~$95.5B (Δ4.9). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$93.5B→~$91.1B (Δ-2.5). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$93.7B→~$93.5B (Δ-0.2). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$91.1B→~$93.7B (Δ2.9). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$85.4B→~$91.1B (Δ6.7). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20260930-003640)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market cap ~$84.6bn→~$85.4B. Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Elon named '(massive) chillers' and the X-post tagged JCI, but facility heat rejection is a dual-sourced HVAC layer the power-chain note already scores as not GW-binding, the high-teens-to-one-third mix and NVIDIA CDU cert are now the consensus call, and the stock already trades as Trane (~20x EV/EBITDA) not Vertiv; the bear case is the thesis.

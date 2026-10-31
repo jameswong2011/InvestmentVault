@@ -7,6 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: 2454
 source: MediaTek Q2 2026 earnings (2026-07-31) + web research (TrendForce, SemiAnalysis, Digitimes, companiesmarketcap); internal synthesis with [[Macro & Technology/Sustainability of AI Capex]]
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # 2454 - MediaTek
@@ -92,10 +93,10 @@ MediaTek (founded 1997, spun out of UMC; Hsinchu, Taiwan) is a fabless SoC desig
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~US$190B (NT$5.85T), Aug 2026 | Up from US$69.5B end-2024 (~2.7x); ~world's 100th-largest company. Shares out ~1.59B |
-| EV/Revenue | ~9x | EV ~US$181B (net-cash balance sheet) / ~US$19.5B TTM revenue |
-| Revenue Growth | FY25 +~12% YoY (NT$596B record); FY26E high-single-digit (USD) | Q2'26 +1.2% YoY; data-center ASIC is the FY27+ swing factor |
-| Gross Margin | 46.2% (Q2'26), −2.9pp YoY | Memory-BOM inflation + mix; ASIC-mix dilution the forward risk |
+| Market Cap | ~$6764B | Up from US$69.5B end-2024 (~2.7x); ~world's 100th-largest company. Shares out ~1.59B |
+| EV/Revenue | ~13.0x | EV ~US$181B (net-cash balance sheet) / ~US$19.5B TTM revenue |
+| Revenue Growth | +12.3% YoY | Q2'26 +1.2% YoY; data-center ASIC is the FY27+ swing factor |
+| Gross Margin | 44.2% YoY | Memory-BOM inflation + mix; ASIC-mix dilution the forward risk |
 | FCF Yield | ~1.3% | FY25 operating cash flow NT$98.3B; low yield = growth premium; dividend yield ~2.5% |
 | P/E (trailing) | ~55x | vs ~15-20x historical; entire re-rate is multiple expansion (FY25 net income NT$106.1B, −1% YoY; EPS ~NT$66) |
 
@@ -121,6 +122,7 @@ The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross marg
 - **Q2-Q4 2026:** China smartphone demand post-subsidy + memory-cost trajectory, direct read on mobile margin. (−)
 - **Late 2027:** TPU v8i "Zebrafish" mass production on TSMC N2; v9 "Triggerfish" progress. (+)
 - **Q2 2026 onward:** Xiaomi XRing O2 (N3P) socket displacement at a major MediaTek customer. (−)
+- **Q4 2026 → 2027 (unconfirmed):** ByteDance AI data-centre chip supply agreement reported near (Bloomberg; terms, node, volume undisclosed) — a second DC anchor beyond Google would touch the HIGH leg; TSMC's ≤7nm China AI shipment halt caps value per unit. (+) [1×: Bloomberg via Semi Doped] *(propagated 2026-10-17)*
 
 ## Risks
 
@@ -172,8 +174,35 @@ The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross marg
 - [[Research/2026-09-01 - NVDA MRVL AVGO - Nvidia MediaTek NVLink Fusion Custom XPU - news]]: Nvidia $3.5B MediaTek convertible + Fusion/MGX custom-XPU channel; no named DC customer; OQ#2/#3 unanswered
 
 - [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Alchip reportedly Google TPU ASIC partner (CTEE/TechSoda); unconfirmed; supplier-spread watch vs AVGO/MRVL
-## Log
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — ByteDance near an AI DC chip supply deal (Bloomberg; terms/node/volume undisclosed); TSMC ≤7nm China AI shipment halt caps the node
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]] — GF: TPU v9 Core A redesign forces MediaTek Core B/I-O changes; shipments possibly 1Q28 on EMIB-T 45–50% yield; 'unfavourable for MediaTek' near term (cross-thesis signal)
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — Microsoft + MediaTek (Mosaic) named as a microLED program
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
 
+## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$6612B→~$6764B (Δ2.3). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$7143B→~$6612B (Δ-7.4). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$7717B→~$7143B (Δ-7.4). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$7853B→~$7717B (Δ-1.7). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: EV/Revenue ~11.9x→~13.0x (Δ9.1). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$7230.36B→~$8276B (+14.5%). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 3 material. Largest Δ: Market Cap ~US$190B (NT$5.85T), Aug 2026→~$7230.36B. Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20260917-005936).md]]
 ### 2026-08-04
 - Initial thesis created. Conviction: medium — Google TPU v8i→v9 scope escalation + cost-down mandate is a credible multi-$B convex option funded by a cash-generative mobile base, but the ~2.7x re-rate to ~55x already prices ASIC success while ASIC margin/mix is unproven and likely dilutive, revenue is single-customer-concentrated on Google, and the mobile funding base is eroding (Xiaomi XRing + memory squeeze) — does not clear the high bar.
 
@@ -186,3 +215,15 @@ The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross marg
 
 ### 2026-09-02
 - [[Research/2026-09-02 - AVGO MRVL - Alchip Reportedly Google TPU ASIC Partner - news]]: Google TPU supplier-set reportedly adds Alchip beside MediaTek/Marvell/Broadcom — second-seat competition colour, not a MediaTek award change — conviction unchanged (medium).
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: ByteDance reportedly near an AI DC chip supply deal (Bloomberg; terms/node/volume undisclosed) — touches HIGH leg 2 (second anchor beyond Google) but does not fire it: TSMC's ≤7nm China AI halt implies older-node or offshore parts at lower value per unit, so it diversifies the Semi #10 single-anchor read more than it supports ~55x; Catalyst added — conviction unchanged (medium, draft).
+
+### 2026-10-20
+- Cross-thesis signal via [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]: Bull Case 'TPU scope escalates v8i → v9' contradicted by MRVL-sourced evidence — GF has the v9 Core A redesign forcing changes to MediaTek's Core B and I/O, tape-out Jan 2027 and shipments possibly 1Q28 on 45–50% EMIB-T substrate yield, near-term unfavourable for MediaTek. Review §Risks/§Bear Case.
+
+### 2026-10-23
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: weak match — Microsoft–MediaTek Mosaic sits on the microLED side the market just marked down; interconnect optionality read-through only, no trigger touched — conviction unchanged (medium).
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: MediaTek roadmap pushed into AI infrastructure compute (Jon Peddie) — directionally consistent; no margin/revenue figure against HIGH/LOW legs; low signal — conviction unchanged (medium).

@@ -537,6 +537,7 @@ Manifest retained. `$clean` handles aging via 90-day threshold (§8 — no regre
 
 ## Step 8: Report
 
+- **Quartr watchlist**: if this was `status: active→monitoring`, `monitoring→active`, `draft→active`, or any closure — print `→ $watchlist-sync` (this skill does not call Quartr; Claude sessions may lack the MCP server). No reminder on conviction-only changes.
 - **Change applied**: [TICKER] [field] [old] → [new]
 - **Rationale**: [from SKILL_ARGS]
 - **Thesis snapshot**: `[[_Archive/Snapshots/TICKER - Company Name (pre-status YYYY-MM-DD-HHMMSS)]]` | `skipped (draft→active)`

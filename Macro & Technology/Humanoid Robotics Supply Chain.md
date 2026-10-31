@@ -261,6 +261,8 @@ Scenario spine for 2030 global units: bear ~200–300k (China-only absorption, a
 - [[Research/2026-08-13 - Superposition Seeing Stack Map US JP KR EU - deep-dive]]: the maturity-ladder discipline (capability ≠ program linkage ≠ control ≠ profit pool) applied here to robot deployments
 - [[Research/2026-04-23 - ISRG - Industrial Robotics Convergence Risk - deep-dive]]: the surgical-robotics convergence horizon this note's cost curves feed
 - [[Research/2026-04-23 - NVDA - CUDA Moat and Omniverse Upside - deep-dive]]: the simulation/training layer where NVDA's durable robotics seat sits
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia GTC Berlin (DSX Pods; physical-AI references)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang Physical AI explainer: humanoid ~17k 2025 / ~19.1k 1H26 (CCID; same figure as SAG here), >70% of Unitree's 5,215 units for research/education; Amazon home-humanoid target ≤3y launch (hearsay)
 
 ## Log
 
@@ -275,3 +277,6 @@ Scenario spine for 2030 global units: bear ~200–300k (China-only absorption, a
 
 ### 2026-08-26 (/sync all)
 - [[Research/2026-08-25 - NBIS - ClickHouse and Avride Private Stakes - synthesis]]: Avride robots >600K deliveries / 1,200 a day at Ohio State / Chartwells MSA, with Starship exiting US campuses (Jun 2026) and Serve cutting its 2026 guide $26M→$9–10M on weak Uber Eats volumes — wheeled delivery absorbs the use case at small revenue; §Affected vault theses NBIS row updated; framework and watchlist unchanged. Snapshot: [[_Archive/Snapshots/Humanoid Robotics Supply Chain (pre-sync 2026-08-25-000009)]]
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: supports 'demand quantity real, quality not' and 'no bottleneck'; new forward observable = Amazon home humanoid (single-source hearsay) and Tesla Optimus real-environment demo pre-YE2026 (rumor).

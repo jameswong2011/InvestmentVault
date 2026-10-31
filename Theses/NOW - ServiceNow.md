@@ -7,7 +7,8 @@ conviction: high
 sector: Enterprise Workflow AI & Automation
 ticker: NOW
 source: Consolidated from ChatGPT, Gemini Canvas, Claude deep-dive, web research
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5954
 ---
 
 # NOW — ServiceNow
@@ -115,14 +116,14 @@ The dominant industry narrative in 2026 is whether AI productivity gains for cus
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$148B | Post 5-for-1 split (Dec 18, 2025); stock at ~$124, down ~36% from July 2025 ~$195 peak |
-| EV/Revenue | ~11.6x | TTM; ~8.6x on FY2026 guided ~$15.5B sub rev; multiple re-expanded as $106→$124 outran TTM sales |
+| Market Cap | ~$158B | Post 5-for-1 split (Dec 18, 2025); stock at ~$124, down ~36% from July 2025 ~$195 peak |
+| EV/Revenue | ~9.8x | TTM; ~8.6x on FY2026 guided ~$15.5B sub rev; multiple re-expanded as $106→$124 outran TTM sales |
 | Revenue (FY2025) | $13.28B (+21% YoY) | $3.466B Q4 subscription revenue (+19.5% YoY) |
 | Revenue Guide (FY2026) | $15.53-15.57B sub rev | 19.5-20% CC growth; includes ~1pt from Moveworks |
 | Gross Margin | 74.8% | FY2025 GAAP was −1.6pp YoY; TTM has compressed further on mix; hyperscaler shift still a headwind, expected to improve at scale |
 | Non-GAAP Op Margin | 31% (FY2025) | Guiding 32% FY2026 (+100bps); "Rule of 55" consistently met |
 | FCF | $4.6B / 35% margin | +34% YoY; Q4 peaked at 57%; guiding 36% margin FY2026 |
-| P/E | ~88.8x | Trailing GAAP; re-expanded toward the 80x historical zone as TTM EPS (~$1.61) lagged the $124 bounce; no longer the ~50x trough |
+| P/E | ~83.2x | Trailing GAAP; re-expanded toward the 80x historical zone as TTM EPS (~$1.61) lagged the $124 bounce; no longer the ~50x trough |
 | RPO | $24.3B | +24% YoY; cRPO $11.35B (+21% YoY) |
 | Renewal Rate | 98% | Dollar-based net retention >120% |
 | Now Assist ACV | $600M+ | Targeting $1B+ by end 2026; fastest product launch in company history |
@@ -214,7 +215,29 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (workfl
 - [[Research/2026-07-12 - Enterprise AI Adoption - Gating Factors Critique, 2030 Trajectory, Winners-Losers - synthesis]]: Macro synthesis (adversarial-verified Gemini critique): the binding gate on enterprise AI adoption is workforce/process redesign (organizational, decade-scale), not model capability; NOW's governance/orchestration layer is the beneficiary. Gartner $234B agentic-arbitrage (2026-07-01) reframed as "metamorphosis not apocalypse" (spend redirects to orchestration); ranks NOW a Tier-3 consumption-converted winner (~50% of new ACV non-seat, CFO Apr 2026)
 - [[Research/2026-08-12 - NVDA AVGO MRVL NOW - Damodaran Situational Awareness Blow-up - news]]: Conviction/leverage blow-up framework; positioning hygiene
 ## Log
+### 2026-10-29
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Gross Margin 74.8%→74.8% (Δ-0.03). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$145B→~$158B (Δ8.7). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$142B→~$145B (Δ1.8). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$138B→~$142B (Δ3.2). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~10.3x→~9.8x (Δ-4.8). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$145B→~$144B (-0.8%). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~11.6x→~10.3x. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 2 metrics updated, 1 material. Largest Δ: EV/Revenue ~9.1x→~11.6x. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20260902-215843)]]
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$128B→~$148B. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20260902-214242)]]

@@ -8,7 +8,8 @@ sector: Optical Networking & Photonics
 ticker: IQE
 fmp_symbol: IQE.L
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok conversations; web research April 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 12530
 ---
 
 # IQE — IQE plc
@@ -38,6 +39,7 @@ World's largest independent compound semiconductor epitaxial wafer manufacturer:
 5. What is the real impact of China's gallium (98% of global primary production) and indium (59%) export controls on IQE's input cost structure?
 6. Has any named bidder emerged in the Takeover Code process, or are the non-binding offers from financial sponsors without strategic synergy?
 7. How does the Porotech microLED partnership scale commercially, and is AR/VR display volume realistic before 2028?
+8. Does the 5–50 m micro-VCSEL ALC/NPO band (Credo ALC, Astera NPO) pull datacom GaAs VCSEL epi volume to IQE, or do Lumentum/Coherent captive epi capture it? Same source implies the datacom microLED partnership loses its nearest-term AI application to VCSELs and survives only in scale-in (raised 2026-10-23, [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]).
 
 ## Business Model & Product Description
 
@@ -135,10 +137,10 @@ Silicon photonics is on the cusp of a significant growth surge as data centers s
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~45.0 | Up >1,000% from Nov 2025 low of 4.7p; ~16% through analyst consensus (40p) |
-| Market Cap | ~£599M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
-| EV/Revenue | ~6.9x | Through peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p |
-| FY2025 Revenue | ~£97M | Upper end of £90-100M guidance; five consecutive years of decline from FY2020 peak |
+| Stock Price | $37.55 | Up >1,000% from Nov 2025 low of 4.7p; ~16% through analyst consensus (40p) |
+| Market Cap | ~£495.7M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
+| EV/Revenue | ~5.6x | Through peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p |
+| FY2025 Revenue | ~£97.3M | Upper end of £90-100M guidance; five consecutive years of decline from FY2020 peak |
 | Adj. EBITDA | ~£2.0M | Returned to positive after H1 2025 was -£0.4M; vs Win Semi ~33% margin |
 | Net Debt | ~£70M | Quarterly HSBC covenant waivers required; CLNs maturing 2026 |
 | Cash | £15.6M | As of 31 December 2025 |
@@ -224,8 +226,32 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 - [[Research/2026-08-13 - LITE COHR Optical Investing Round Two Names - deep-dive]]: Damnang L1 pick is AXT (substrate + LITE/COHR reservations), not IQE epi
 - [[Research/2026-08-15 - LITE AAOI NVDA - CPO Delay Rumors Crushed - news]]: CPO calendar on-track (not delayed) → supports InP-epi pull-through timing; UHP CPO laser demand "gaining momentum"; IQE not named
 - [[Research/2026-08-15 - IQE - Stress Test]]: M&A premise dead Apr 27; rewrite to MACOM/InP foundry
-## Log
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — AI scale-up micro-VCSEL band is a new demand vector for GaAs VCSEL epi; datacom microLED retreats to in-tray scale-in
 
+## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $39.70→$37.55 (Δ-5.4). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~£585.7M→~£524.0M (Δ-10.5). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $55.10→$44.00 (Δ-20.1). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $48.20→$55.10 (Δ14.3). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~4.8x→~5.6x (Δ16.8). Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~41.0→~46.20 (+12.7%). Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: EV/Revenue ~6.9x→~4.8x. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~46.6p→~45.0. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20260902-220100)]]
 ### 2026-04-15
@@ -283,3 +309,6 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Anti-fit; serial CEO/raise resets plus 0% CEO ownership vs 200% guideline. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-23
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: supports §Business Model short-reach DC VCSEL epi line with an AI scale-up (5–50 m) demand vector; challenges the datacom microLED partnership (nearest AI application goes to VCSELs). No trigger registered — flag only; Outstanding Question added — conviction unchanged (medium).

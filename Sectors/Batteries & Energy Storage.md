@@ -95,6 +95,8 @@ sector: Batteries & Energy Storage
 - [[Sectors/Data Center Power & Cooling]]: adjacent sector MOC; BESS increasingly sits inside its demand stack.
 - [[Theses/RELIANCE - Reliance Industries]]: India giga-scale battery ambitions; prospective licensee/competitor and EM-localization datapoint.
 - [[Research/2026-08-08 - CATL - Stress Test]]
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]] — Measured AI: SpaceXSI ~2.7 GW GPU-implied YE26, 13 GW YE27 needs ~3.8M GPUs, $300–350B, power the binding gap; backlog ≈1.2 yrs of run-rate [est.]
+
 ## Log
 ### 2026-08-08
 - Sector note created (user request, following `/thesis CATL`) — CATL added as first Active Thesis; all analytical sections populated from the 2026-08-08 CATL thesis research base + supplementary sector research (Korean makers, Northvolt/Lyten, ESS forecasts, solid-state timelines, lithium cycle, EU policy).
@@ -104,3 +106,6 @@ sector: Batteries & Energy Storage
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-27
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]]: ~1,200 Megapacks (4.7 GWh) at Colossus smooth 10–20 MW training swings, ~1,380 more implied — datacenter BESS as a compute dependency.

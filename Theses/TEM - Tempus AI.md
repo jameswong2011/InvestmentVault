@@ -7,6 +7,7 @@ conviction: low
 sector: Precision Oncology & Molecular Diagnostics
 ticker: TEM
 source: "Q2 2026 results and 10-Q (30 Jun 2026), Q1 2026 and FY2025 releases, Personalis merger announcement (20 Jul 2026), CMS ADLT and PAMA schedules, Spruce Point short report (28 May 2025), competitor disclosures (GH, NTRA, CAI); compiled 2026-09-07"
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # TEM - Tempus AI
@@ -97,10 +98,10 @@ The consolidation logic running through the sector is that one-shot profiling is
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$12.2B | $64.62 close (4 Sep 2026) against ~179M Class A shares; all-time high $103.25 (8 Oct 2025), so roughly 37% below peak |
-| EV/Revenue | ~8.8x LTM · ~7.9x FY26E | EV ≈ $12.6B (market cap + $1.21B convertible face − $820.7M cash and marketable securities at 30 Jun 2026); LTM revenue $1.43B, FY26 guide $1.595–1.605B |
-| Revenue Growth | +22% (Q2 2026) · +25% (FY26 guide) | Decelerating from +83% in FY2025, which included Ambry from Feb 2025; Q4 2025 organic growth was 33.5%. Diagnostics +20%, Data and Applications +28% in Q2 2026 |
-| Gross Margin | 64.4% (Q2 2026) | Gross profit $246.5M, +26% year on year, so margin is expanding modestly; laboratory economics, not software economics, and mix is drifting toward the lower-margin Diagnostics half in absolute dollars |
+| Market Cap | ~$13.5B | $64.62 close (4 Sep 2026) against ~179M Class A shares; all-time high $103.25 (8 Oct 2025), so roughly 37% below peak |
+| EV/Revenue | ~10.8x | EV ≈ $12.6B (market cap + $1.21B convertible face − $820.7M cash and marketable securities at 30 Jun 2026); LTM revenue $1.43B, FY26 guide $1.595–1.605B |
+| Revenue Growth | +83.4% | Decelerating from +83% in FY2025, which included Ambry from Feb 2025; Q4 2025 organic growth was 33.5%. Diagnostics +20%, Data and Applications +28% in Q2 2026 |
+| Gross Margin | 64.0% | Gross profit $246.5M, +26% year on year, so margin is expanding modestly; laboratory economics, not software economics, and mix is drifting toward the lower-margin Diagnostics half in absolute dollars |
 | FCF Yield | ~-2.0% | LTM operating cash flow −$218.1M and capex −$21.1M give free cash flow of −$239.1M; first GAAP profit of $5.6M was recorded in Q2 2026 and adjusted EBITDA reached $8.0M, with FY26 adjusted EBITDA guided to roughly $65M |
 
 ## Management and culture
@@ -180,7 +181,25 @@ The structural version is worse and slower. Illumina's platform approval moves c
 - [[Mental Models/Lens - Management and Culture]] — [MC-2] is the basis for treating the founder's selling pattern as evidence rather than noise.
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$11.8B→~$13.5B (Δ14.7). Snapshot: [[_Archive/Snapshots/TEM - Tempus AI (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$12.3B→~$11.8B (Δ-3.9). Snapshot: [[_Archive/Snapshots/TEM - Tempus AI (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$12.5B→~$12.3B (Δ-1.5). Snapshot: [[_Archive/Snapshots/TEM - Tempus AI (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$14.6B→~$12.5B (Δ-14.3). Snapshot: [[_Archive/Snapshots/TEM - Tempus AI (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$12.3B→~$14.6B (Δ18.9). Snapshot: [[_Archive/Snapshots/TEM - Tempus AI (pre-numbers 20260930-003641)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Revenue Growth +22% (Q2 2026) · +25% (FY26 guide)→+83.4%. Snapshot: [[_Archive/Snapshots/TEM - Tempus AI (pre-numbers 20260917-005936).md]]
 ### 2026-09-07
 - Initial thesis created. Conviction: low — the Value Layer Monopoly disqualifiers both bite (Illumina sets COGS, CMS sets price, and TSO 500 platform approval lets hospitals in-source the assay that feeds the corpus), and the guided profitability inflection is a reimbursement-price event whose 2027 PAMA offset on the Ambry hereditary book is undisclosed; the surviving bull leg, a mechanical ~$500 ASP migration on a compounding oncology volume base plus a genuine Epic ordering-interface position, is real but does not clear the [G-10] base rate for administered-pricing laboratory businesses at ~7.9x forward revenue with -$239M LTM free cash flow.
 - Sector update skipped per user confirmation at Step 5 — no Sectors/*.md matches "Precision Oncology & Molecular Diagnostics"; sector note can be created manually later and reconciled with /graph last.

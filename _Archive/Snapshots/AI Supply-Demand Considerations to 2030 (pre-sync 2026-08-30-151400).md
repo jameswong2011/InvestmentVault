@@ -3,7 +3,7 @@ snapshot_of: "[[Macro & Technology/AI Supply-Demand Considerations to 2030]]"
 snapshot_date: 2026-08-30
 snapshot_trigger: sync
 snapshot_batch: sync-2026-08-30-151400
-publish: true
+publish: false
 date: 2026-08-25
 tags: [macro, technology, ai-compute, token-economics, HBM, power-grid, neoclouds, semiconductors]
 status: active

@@ -7,7 +7,7 @@ conviction: low
 sector: Semiconductor Foundries
 ticker: TSEM
 source: https://towersemi.com/2026/05/13/05132026/
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # TSEM — Tower Semiconductor
@@ -154,11 +154,11 @@ Pricing power is strongest during qualification and capacity scarcity. Tower's 1
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$22.5B | $229.68 per share on 2026-07-14 market-data snapshot |
-| EV/Revenue | ~14.6x | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
-| Revenue Growth | +9% YoY | FY2025 revenue was $1.566B, +9% YoY; Q2 midpoint is a record $455M |
+| Market Cap | ~$21.4B | $229.68 per share on 2026-07-14 market-data snapshot |
+| EV/Revenue | ~15.3x | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
+| Revenue Growth | +9.1% YoY | FY2025 revenue was $1.566B, +9% YoY; Q2 midpoint is a record $455M |
 | Gross Margin | 26.9% | 23.2% FY2025; management's 2028 model targets 40% with 59% incremental gross margin |
-| FCF Yield | 1.3% | FY2025 OCF $395.5M less net capex $436.5M; Q1 excludes the increase in customer advances before subtracting $156M capex |
+| FCF Yield | 1.4% | FY2025 OCF $395.5M less net capex $436.5M; Q1 excludes the increase in customer advances before subtracting $156M capex |
 
 ## Management and culture
 
@@ -255,6 +255,8 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 
 ## Related Research
 
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
 ### Sector and macro context
 - [[Sectors/Semiconductor Foundries]]: Primary sector MOC and specialty-foundry competitive history
 - [[Sectors/Optical Networking & Photonics]]: Optical architecture, component, foundry and pricing-power map
@@ -285,8 +287,32 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 - [[Research/2026-08-09 - CBRS WOLF HBF AAOI TSEM IA Weekly Mashup - deep-dive]]: Weekly mashup SiPh/foundry notes
 
 - [[Research/2026-08-13 - LITE COHR Optical Investing Round Two Names - deep-dive]]: Damnang L5 pick: SiPh >$680M ARR / $1B Q4 target; $1.3B 2027 + $290M prepay restated; already-in-price
-## Log
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest V93000 + FormFactor TRITON SiPh cell in 300 mm foundry volume
 
+## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$21.0B→~$21.4B (Δ2.0). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$24.5B→~$21.0B (Δ-14.2). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$27.7B→~$24.5B (Δ-11.5). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$25.7B→~$27.7B (Δ7.9). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: EV/Revenue ~13.6x→~15.3x (Δ12.8). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20260930-003642)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$23.1B→~$26.3B (+14.0%). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~14.6x→~13.6x. Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Market Cap ~$25.5B→~$22.5B. Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20260902-221856)]]
 ### 2026-07-14
@@ -305,3 +331,8 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Inert (Gate 2 fail); SiPho pipeline already priced at ~34x 2028 NI. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 
+### 2026-09-12
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: Augmented — GVM Convergence 4 on PhotonCap Quantum Map; component sleeve leader (+329% in cited window) via foundry/optics adjacency — conviction unchanged.
+
+### 2026-10-16
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]: Tower named among five 300 mm SiPh foundries where the Advantest/FormFactor test cell runs volume production — signals SiPh volume, no Tower-specific figures — conviction unchanged (low).

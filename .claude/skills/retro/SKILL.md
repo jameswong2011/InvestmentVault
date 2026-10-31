@@ -226,15 +226,17 @@ Issue the three queries per **non-cached** ticker **in the same parallel tool-ca
 
 If the non-cached set is small (≤5 tickers) — including every scoped-mode run — all queries fit in one message.
 
-### 3.3: Targeted fetches (earnings transcripts only)
+### 3.3: Targeted fetches (earnings transcripts — Quartr first)
 
-If the Earnings WebSearch surfaces a canonical transcript URL (e.g., Seeking Alpha transcript page, company IR page, Motley Fool coverage), capture the URL but do NOT auto-fetch. Fetch selectively only when:
+When Quartr MCP is available: for each ticker in `TICKER_UNIVERSE` with an event in-window, `list_events` then `read_transcript section: qna` (cache per `_shared/quartr.md`). Cap **8** Q&A pulls per retro run, ranked by preliminary gap magnitude.
+
+If Quartr MCP is unavailable, keep the prior path: If the Earnings WebSearch surfaces a canonical transcript URL (e.g., Seeking Alpha transcript page, company IR page, Motley Fool coverage), capture the URL but do NOT auto-fetch. Fetch selectively only when:
 
 - An earnings event landed inside the window, AND
 - The ticker already appears likely to rank in Top 5 by preliminary narrative-price gap (rough pre-screen on WebSearch snippets), AND
 - The vault thesis has an active Log entry or addressed callout from the window (i.e., we care what the earnings said relative to our thinking)
 
-For each qualifying URL, issue `defuddle [URL]` via Bash (preferred for transcript pages — strips navigation and comment noise) or `WebFetch` (fallback). Cap at **5 transcript fetches per retro run** — earnings transcripts are long (~8-15K tokens each); unbounded fetches would blow the context budget. If >5 tickers qualify, fetch the top 5 by preliminary gap magnitude.
+For each qualifying URL, issue `defuddle [URL]` via Bash (preferred for transcript pages — strips navigation and comment noise) or `WebFetch` (fallback). Cap at **5** transcript fetches per retro run. If >5 tickers qualify, fetch the top 5 by preliminary gap magnitude.
 
 ### 3.4: Extraction schema per ticker
 

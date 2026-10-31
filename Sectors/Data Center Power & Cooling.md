@@ -260,6 +260,8 @@ The "AI/NVIDIA-linked vs. traditional enterprise" split for Vertiv FY26E maps to
 - **Disconfirming check**: the models and the source agree too cleanly that "power is the next AI bottleneck," so the bear deserves priority: announced demand may be short-duration, interruptible, geographically mismatched, or unable to finance the supply it implies. The single falsifying datapoint for that bear: creditworthy 10–20-year contracted load converting into *active nodal MW* at delivered prices that cover generation, transmission, fuel, and financing without special subsidy or repeated delay. Until that series exists, "gigawatts secured" is a hypothesis, not a valuation input, and equipment scarcity (real) must be separated from any specific vendor's realized pricing power / backlog conversion.
 
 ## Related Research
+
+- [[Research/2026-10-17 - NBIS SPCX - Datacenter Buildout Forecast Census Jefferies Aterio - news]]: Datacenter buildout forecast (Census/Jefferies/Aterio)
 - [[Research/2025-04-28 - VRT - Vertiv Role in Data Center Infrastructure]]: 322-line deep dive covering Vertiv business history (Liebert 1946 → Emerson 1987 → Platinum/Vertiv rebrand 2016 → IPO 2020), competitive moat, AI-era positioning
 - [[Research/2025-04-29 - META VRT - Open Compute Project and Vertiv Collaboration]]: OCP DC Power Shelf v3, OAI System Liquid Cooling Guidelines, committee participation and co-authorship with Meta
 - [[Research/2025-07-15 - Data Center Liquid Cooling]]: Industry-wide liquid cooling transition; Vertiv/NVIDIA deployments showing 10-15% PUE improvement; immersion POC at Stellium Newcastle; Microsoft Maia retrofit; ORC waste heat recovery
@@ -281,6 +283,32 @@ The "AI/NVIDIA-linked vs. traditional enterprise" split for Vertiv FY26E maps to
 - [[Research/2026-08-29 - NVDA NBIS - AI Rack Density Power Cooling Limits - news]]: AI rack density capped by power delivery and failure risk
 - [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]]: grid-to-rack bottleneck map and US IT-GW energisation ceiling (16–18 GW 2026 → 36–40 GW 2030); binding layer rotates near-fence electricals → heavy-duty turbine slots (big-3 backlog 220 GW vs ~50 GW output) → firm capacity and the political ceiling (Texas pause, PJM backstop, 26 Aug grid-equipment order) → airfoil castings; investable-layer scoring on 30 Aug 2026 multiples
 - [[Research/2026-09-04 - 000660 - KEPCO 25T Won Power Bill Prepay Ask - news]]: KEPCO ~25T won prepay ask to Korean memory fabs — grid funding via customer prepay
+
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]
+- [[Research/2026-09-11 - NVDA CRWV NBIS AVGO - SemiAnalysis Nvidia Backstop Universe - deep-dive]]
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Generac–Amazon $2.4B generators + Bloom 800V DC + AI Energy Alliance
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Schneider–PTC $22.6B; Vicor Q3 FY26 guide reportedly >$186M (unverified); Infineon AI revenue doubled to $1.6B
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — MS: customers unable to energise installed chips may delay deliveries; NVDA 2027 not at risk
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]] — HB Capital: power and interconnection, not capital, remain the binding constraint; "power-secured" lender tier
+
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — VICR ITC 337 ~20 respondents; Infineon 27 kW 800 VDC PSU reference
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — OCP week: 800 VDC open standard (NVDA/Google/MSFT); CPO/NPO optics
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — AEP–Bloom–Google 702MW fuel-cell PPA; Lite-On $348M 800 VDC; Delta SST; Flex–EPC Power
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — Schneider raises 2026 targets again, visibility into 2027–28; Lite-On $1.11B power/cooling loan; Venture Global gas with GE Vernova/Baker Hughes; Delta microgrid
+- [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]] — UK transmission is the bottleneck (UKPN); Ofgem queue 41→125 GW in under a year, ≥80 GW data centres; Microsoft drops Nscale Loughton
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-20 - NVDA NBIS - AWS Early Rack Receipt Buys GB300 Racks Then Waits for Power - news]] — AWS 'Early Rack Receipt': takes ownership of ~$5B GB300 racks pre-install, ~$3B/month projected, some sit dark awaiting power [1×: Business Insider]
+- [[Research/2026-10-20 - SPCX NVDA NBIS - SpaceX Q3 2026 Earnings AI Overtakes Starlink Q1 Guide 33-37B - earnings]] — SpaceX Q3: revenue $14.58B vs $12.72B LSEG (+161% y/y), AI $7.56B (>Starlink $5.25B) with $431M OI, capex $19.6B (>$16.4B AI), Q1'27 guide $33–37B vs $22.2B Street [1×: CNBC]
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia GTC Berlin DSX Pods: seven Vera Rubin NVL72 racks per factory-built container (~25 EFLOPS), partner-built from early 2027, arrival-to-tokens ~4–5 months→~1; Huang: ~$10B/quarter cost of delay on a $50B 1 GW campus [NextPlatform; ServeTheHome]
+- [[Research/2026-10-21 - SPCX NVDA - SpaceX 10GW 2027 Compute Target 440k Vera Rubin Cluster - news]] — SpaceX call: 'highly confident' +10 GW compute in 2027 (≥13 GW total YE27), 440k Vera Rubin training cluster by end-Q2'27, power/cooling the constraint, payback <1 yr, Google contract cancellable on 90 days after 31 Dec [Blockspace + TSN/Fool transcript]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Vicor Q3 +78.5% on 48V AI-rack power; Nextdc cuts FY guidance by a third after power backlash; Vinatech >₩200B DC supercapacitor orders
+- [[Research/2026-10-21 - NBIS NVDA - HUMAIN DataVolt Nebius Preliminary 50MW NEOM Oxagon Framework - news]] — HUMAIN/DataVolt–Nebius preliminary 50MW NEOM Oxagon framework
+- [[Research/2026-10-21 - 000660 DRAM - SK Hynix iHBM Mass Production Supply Chain Talks 30pct Thermal Resistance HBM5 - news]] — SK Hynix iHBM: ~30% lower thermal resistance, HBM5 path
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]]: Memphis council 18-month data-centre moratorium fails 6–6 (one absent) on 20 Oct; mayoral 90-day regulation study; Southaven turbine Clean Air Act suit; sessions to 10 Nov [Yahoo News]
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]] — Bloom's first fuel-cell power block ready at Nebius Vineland ~5 months after signing (~250 MW guaranteed / ~328 MW installed, three 10-yr phases, up to $2.6B fees, $1.7B third-party project capital); Nebius hall not yet online; Bloom FY26 guide raised to $4.4–4.6B [Blockspace; Simply Wall St]
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]] — Measured AI: SpaceXSI ~2.7 GW GPU-implied YE26, 13 GW YE27 needs ~3.8M GPUs, $300–350B, power the binding gap; backlog ≈1.2 yrs of run-rate [est.]
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
 
 ## Log
 ### 2026-04-22
@@ -335,3 +363,53 @@ The "AI/NVIDIA-linked vs. traditional enterprise" split for Vertiv FY26E maps to
 ### 2026-09-04
 - [[Research/2026-09-04 - 000660 - KEPCO 25T Won Power Bill Prepay Ask - news]]: KEPCO power-bill prepay ask (~25T won) to Samsung/SK Hynix — utility shifting grid cost onto chipmakers.
 
+### 2026-09-17
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]: MSFT 38 GW/2032 + DoD Fluidstack loan talks as power/BTM demand colour.
+- [[Research/2026-09-11 - NVDA CRWV NBIS AVGO - SemiAnalysis Nvidia Backstop Universe - deep-dive]]: SB Energy PORTS-Pike / OpenAI LPS campus as power+shell guarantee adjacency.
+
+### 2026-09-20
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Generac–Amazon $2.4B (vs Bloomberg $8B unresolved) long-term generator pact + Bloom 800V DC AI-rack architecture + Google/Nvidia/Emerald AI Energy Alliance = power-bottleneck / BTM corroboration.
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: Schneider buying PTC is a power-hardware + software bundle aimed at AI data centres; Vicor's reported Q3 guide >$186M is single-source and inconsistent with the vault's $570M FY26 base — hold until the 20 Oct print — no conviction/status change.
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: the energisation gap shows up as a delivery-timing channel (memory carries most inventory exposure); MS keeps NVDA 2027 intact — no conviction/status change.
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]]: lender-side confirmation that power/interconnect binds before capital; "power-secured" projects get a better tier — no conviction/status change.
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: VICR ITC 337 ~20 respondents; Infineon 27 kW 800 VDC PSU reference
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: OCP week: 800 VDC open standard (NVDA/Google/MSFT); CPO/NPO optics
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: AEP–Bloom–Google 20-yr 702MW fuel-cell PPA (AEP $4B, largest fuel-cell power deal on record) puts a hyperscaler behind BTM primary power; Lite-On $348M 800 VDC power + liquid-cooling, Delta 13.8kV SST trial, Flex–EPC Power — the 800 VDC / solid-state build is broadening. Cross-thesis sweep: [[Theses/VRT - Vertiv Holdings]] — Lite-On/Delta winning 800 VDC power and liquid-cooling work is competitive colour, no Vertiv share print (not logged as a contradiction); BE LOW leg touched in the opposite direction; VICR no socket.
+- [[Research/2026-10-17 - NBIS SPCX - Datacenter Buildout Forecast Census Jefferies Aterio - news]]: Census DC construction +64.5% YoY vs power utilities +4.1%; buildout gated by generation/labor lead times — power-chain demand confirm.
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: Schneider's second 2026 raise with order visibility into 2027–28 and a record DC backlog (shares −1.53%, priced near highs) confirms power/cooling as the binding capacity constraint; no hyperscaler counterparties named.
+
+### 2026-10-20
+- [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]]: UK transmission, not distribution, is the binding constraint (UKPN); connection queue 41→125 GW in under a year with ≥80 GW data centres and some developers switching to on-site gas → the first case of hyperscaler paper cancelled on interconnect alone raises the value of behind-the-meter and owned power. No peer thesis contradicted.
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: power generation 'broadly solved' (new OEMs, refurbished turbines) and a late-2027 slowdown in new DC/power orders → BE and VRT → LOW preconditions approached (not held, not fired); shell layer, not silicon, is the one at risk of 2028 over-supply (Industry #17 inverted).
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: Nvidia OCP 800V DC 'nothing locked down'; Google ±400V on Ironwood → 800 VDC timing pushes right.
+- [[Research/2026-10-20 - NVDA NBIS - AWS Early Rack Receipt Buys GB300 Racks Then Waits for Power - news]]: AWS GB300 racks sit dark because sites have floor space but not power.
+- [[Research/2026-10-20 - SPCX NVDA NBIS - SpaceX Q3 2026 Earnings AI Overtakes Starlink Q1 Guide 33-37B - earnings]]: SpaceX AI capex >$16.4B in a quarter.
+
+### 2026-10-22
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]]: DSX Pods: dry cooling, 800V DC, site power still the gate.
+- [[Research/2026-10-21 - SPCX NVDA - SpaceX 10GW 2027 Compute Target 440k Vera Rubin Cluster - news]]: SpaceX power/cooling the 2027 constraint; in-house turbine blades.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: power-delivery throughput (Vicor Q3 +78.5%, backlog up) and siting friction (Nextdc cut FY earnings guidance by one-third and halted development after public backlash delayed power to an Australian site) [1×]; Vinatech >₩200B H2 2026 DC supercapacitor orders. Cross-thesis sweep: [[Theses/VRT - Vertiv Holdings]] — siting/power-delay friction validates the "energised MW, not GPUs, bind" assumption; no contradiction.
+
+### 2026-10-24
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]]: Memphis moratorium failed 6–6; mayoral 90-day study and Southaven turbine suit keep on-site generation's social licence as the binding variable.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]]: Bloom's first fuel-cell block ready at Nebius Vineland (~250 MW guaranteed, up to $2.6B fees, third-party project capital); hall not yet online.
+
+### 2026-10-27
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]]: SpaceXSI builds ahead of the grid — ~8.7 GW potential power (Doosan 6.78 GW through 2029), ~1.2 GW temp turbines retire Mar–Jul 2027, ~1,200 Megapacks; generation, not buildings, binds 13 GW.
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: 900V GaN bidirectional switch collapses two devices into one → fewer solid-state-transformer stages (not yet series-qualified); Bloom Q3 revenue +138% on DC fuel cells; Spain eases DC energy rules.

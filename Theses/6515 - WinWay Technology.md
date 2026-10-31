@@ -8,7 +8,7 @@ sector: Semiconductor Test Equipment
 ticker: 6515
 fmp_symbol: 6515.TW
 source: Web research June 2026 — WinWay investor materials (winwayglobal.com), Digitimes, Taipei Times, CommonWealth, stockanalysis.com (TPE:6515), Simply Wall St, Goldman Sachs note (via Investing.com). Disambiguated from MA-tek / 3587.
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # 6515 - WinWay Technology
@@ -81,11 +81,11 @@ The market is fragmented (50+ socket suppliers), which is the bear's anchor, but
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$254.1B | TWSE:6515, early-June 2026; ~36.0M shares; +680% over 12 mo; ~25% below NT$11,490 April-2026 high. Trailing P/E ~171x / forward P/E ~76x |
-| EV/Revenue | ~32x | EV ~NT$298.6B; net cash ~NT$3.4B; EV/EBITDA ~126x: rich on any horizon |
+| Market Cap | ~NT$178.4B | TWSE:6515, early-June 2026; ~36.0M shares; +680% over 12 mo; ~25% below NT$11,490 April-2026 high. Trailing P/E ~171x / forward P/E ~76x |
+| EV/Revenue | ~20.1x | EV ~NT$298.6B; net cash ~NT$3.4B; EV/EBITDA ~126x: rich on any horizon |
 | Revenue Growth | +35.5% | TTM ~NT$8.54B; Q1'26 ~NT$2.98B; FY24 was +57%. 2026/27E per Goldman |
 | Gross Margin | ~40.9% | Operating margin ~24.8%; net margin ~20.6%; EBITDA margin ~30%; EPS (TTM) ~NT$48.9 |
-| FCF Yield | ~0.2% | FCF ~NT$596M (OCF ~NT$1.12B) vs ~NT$302B cap: suppressed by capacity-expansion capex. Quality offsets: ROIC ~49.7%, ROE ~29.8%; div NT$25 (~0.3% yield) |
+| FCF Yield | ~0.3% | FCF ~NT$596M (OCF ~NT$1.12B) vs ~NT$302B cap: suppressed by capacity-expansion capex. Quality offsets: ROIC ~49.7%, ROE ~29.8%; div NT$25 (~0.3% yield) |
 
 ## Management and culture
 
@@ -149,7 +149,29 @@ The valuation prices multi-year flawless execution and offers no margin of safet
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections. Do NOT hand-edit. To exempt a callout from sweeping, add [[pinned]] to its header in-place. -->
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$179.7B→~NT$178.4B (Δ-0.7). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$202.4B→~NT$179.7B (Δ-11.2). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$198.9B→~NT$202.4B (Δ1.7). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$213.7B→~NT$198.9B (Δ-6.9). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: EV/Revenue ~21.1x→~20.1x (Δ-4.5). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~NT$223.8B→~NT$216.0B (-3.5%). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: EV/Revenue ~32x→~21.1x. Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~NT$279.8B (~US$10.2B)→~NT$254.1B. Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20260902-221940)]]
 ### 2026-06-08

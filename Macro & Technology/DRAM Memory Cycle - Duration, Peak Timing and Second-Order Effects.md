@@ -110,6 +110,31 @@ Coverage gap: no Micron thesis exists despite MU being load-bearing across every
 
 - [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]]: Samsung 70% memory LTAs through 2031; HBM spot ~5× contract — duration/structure vs 2026 glut
 
+- [[Research/2026-10-01 - MU SNDK 000660 285A - Micron Q4 FY26 Earnings Memory Shortage - earnings]]: Micron Q4 FY26 — scarcity duration / no LOS supply catch-up
+- [[Research/2026-10-05 - 000660 DRAM - SK Hynix MSFT Google LTA Deposits Presale Mode - news]]: SK Hynix LTA deposits 10–30% + DDR5 floors; three price lists (LTA → contract → spot) and three turn signals
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]]: Brodog — 6.1x FY27 = peak priced; FQ1 implied ASP decel; 2H28 Micron supply cluster → 2029 inversion
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]] — CXMT CNY 34.9B capex (93% tools), ~300–320k wspm now / ~420k 2027E, yield-gated; TrendForce gap widening into 2027
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]] — TrendForce Big Three calendar: major adds cluster 2H28–2029; Samsung P5 tools May–Jun 2027, ops 2028; Micron mid-2027 to 2H28 gap
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: VG 4F² ~1–2 nodes; POC possibly "more important next year than 1d"; 3D DRAM ~2033 (unconfirmed); SK hynix weighing node steps vs etch/EUV cost
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — TrendForce 4Q26 standard DRAM contract +10–15% QoQ (3Q +13–18%, 2Q +58–63%); Nanya +612% YoY price-led on flat volume; Winbond "2027 tighter than 2026"
+- [[Research/2026-10-09 - 000660 DRAM SNDK 285A - Micron Taoyuan Union Strike Authorization - news]] — Micron Taoyuan strike auth; Taichung mediation 22 Oct; supply-shock optionality under cycle tightness
+- [[Research/2026-10-12 - NVDA 000660 DRAM AMAT LRCX - Meta Infra Chief Over 100bn Capex Nuclear 6.5GW - news]] — Meta $130–145B 2026 capex guide (paid-interview "well over $100bn"), Alphabet $195–205B, GW training campuses; Q2 FCF $784M vs $8.55B YoY + $24.91B LT debt issuance
+- [[Research/2026-10-14 - DRAM 000660 - Nanya Q3 85.7pct GM ASP Plus 60pct LTA Pricing - earnings]] — Nanya 3Q26 85.7% GM; ASP +>60% QoQ is a lagged LTA re-strike (not the contract index); shipments flat until Fab 5A 4Q27; Fab 5A 35.9k→50k wspm
+- [[Research/2026-10-16 - DRAM 000660 - Micron Taiwan Plant Sold Out for 2027 Workers Want 15pct of Profits - news]] — Micron AATT2 sold out for 2027; Taichung union 15%-of-OI ask; Singapore 2027 / Hiroshima 2028 back-end adds
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — SEMI global DRAM capacity +41% by 2030; Samsung/CXMT 4F²; Korean makers absorbed ~10% ASML parts hike
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]] — MS: memory at peak, cycle lengthens not collapses; LTAs ≈ COVID analog LTAs
+- [[Research/2026-10-17 - 000660 DRAM AMAT LRCX KLAC - CXMT Q3 Guide 115-120B Yuan Capex 80.5B Korea Competition - news]] — CXMT self-funded ¥80.5B capex (+62%) off ~46% net margin
+- [[Research/2026-10-17 - 000660 DRAM - SK Hynix Confirms 4F2 DRAM as Citi Dates CXMT Mass Output 2028 - news]] — industry 4F² density step ~2028 (Citi: CXMT ≥2028)
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-20 - 000660 DRAM NVDA - TrendForce DRAM Contract Plus 20pct QoQ 4Q26 Slower Gains LTA Caps - news]] — TrendForce: DRAM contract +20% QoQ 4Q26 after ~+80%/+40% in 2Q/3Q, slowing partly on LTA price caps; 8-Hi HBM 10–20% costlier per Gb than 12-Hi in 2027 [1×: TrendForce]
+- [[Research/2026-10-20 - 000660 DRAM SNDK 285A - KB Securities Estimates Samsung Has Booked 80pct of 2027 Memory Output - news]] — KB Securities: ~80% of Samsung 2027 memory output booked (100% HBM), HBM ASP +100–150% 2027, HBM4 to 80% of HBM revenue, 2027 OP ₩555T [EconoTimes/Korea Herald]
+- [[Research/2026-10-21 - 000660 DRAM SNDK 285A LRCX AMAT KLAC MU - Micron CTO 4F2 Density Edge a Myth 3D DRAM 1-Delta G11 Vertical HBM 2027 - news]] — Micron CTO DeBoer: 4F² density edge 'a bit of a myth', 3D DRAM after 1-zeta; 2H27 roadmap 1-delta DRAM, 400+ layer G11 NAND, vertical HBM; supply tight ≥2 years [Stocktwits; vlsi.kr]
+- [[Research/2026-10-21 - 000660 DRAM NVDA - Samsung Narrows SK Hynix HBM Lead as HBM4 Delays Cut Q3 Consensus - news]] — SK hynix Q3 OP consensus cut 5.6% in 3 months to ₩76.96T; Counterpoint HBM share 58%→50% vs Samsung 21%→33% Q1→Q2; UBS Samsung ahead on 2027 HBM bits 41% vs 39%; LS cuts 2027 HBM OPM ~80%→~60% [1×: CHOSUNBIZ]
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]] — Meta Q3 capex implies Q4 ~$49–59B [est.] → 2027 memory demand support
+- [[Research/2026-10-22 - 000660 DRAM NVDA - Bernstein Says Samsung Overtook SK Hynix in 3Q26 HBM Revenue - news]] — Bernstein export-data regression: 3Q26 HBM revenue Samsung ~$8.7B (+33% QoQ, 10% below its forecast) vs SK hynix ~$7.6B (+11%, in line); SKH value-per-weight proxy flat since 3Q25 vs ~3× Samsung, ~5× conventional DRAM; broker model, not reported revenue [Investing.com; BigGo]
+- [[Research/2026-10-21 - 000660 DRAM NVDA MU - Damnang NVHBM Will Increase Downward Pressure on HBM Prices - news]] — Damnang (via ABMedia): Nvidia-spec NVHBM base die (reportedly TSMC 3nm) makes HBM vendors substitutable, so the premium is contestable even in shortage and cost gains pass through; AWS Annapurna already on NVHBM; analyst opinion, not a price print [ABMedia; X thread]
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+
 ## Log
 - 2026-07-09: Note created. Call: commodity price peak Q2–Q3 2027, equity peak Q4 2026–Q1 2027 at ~$1.3–1.5T caps (55%), with 20% weight that mid-June 2026 was the top. Reconciles sector-note bull framing with unactioned 2026-05-24 rebalancing rec: both right — equities lead prices by ~2 quarters.
 
@@ -129,3 +154,73 @@ Coverage gap: no Micron thesis exists despite MU being load-bearing across every
 
 ### 2026-09-01
 - [[Research/2026-09-01 - 000660 SNDK NVDA - Samsung 70pct Memory Capacity LTA Through 2031 - news]]: 70% Samsung memory capacity locked as far as 2031 with a 5× spot/LTA gap is a duration print against a 2026 dump; does not retire a 2026 contracted-ASP decline. S5 conversion is considering, not a 2026 bit add.
+
+### 2026-09-30
+- [[Research/2026-09-30 - 000660 DRAM - Samsung HBM 30pct Wafer Capacity 2027 - news]]: AllWeather/TrendForce — Samsung EVP: HBM ~30% of DRAM wafer capacity next year; commodity DRAM supply may tighten further — structural wafer-share regime colour for HBM/legacy split — conviction unchanged (medium).
+
+### 2026-10-01
+- [[Research/2026-10-01 - MU SNDK 000660 285A - Micron Q4 FY26 Earnings Memory Shortage - earnings]]: Micron Q4 FY26 — Mehrotra no LOS to supply catching demand; Q1 FY27 GM floor ~86% — duration colour vs equity-peak call; does not retire peak-timing framework — conviction unchanged on macro frame.
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Samsung HBM ≈30% industry DRAM capacity by 2027 + CXMT $5.2B domestic-tool path — structural mix / self-sufficiency colour; does not retire equity-peak framework — conviction unchanged on macro frame.
+
+### 2026-10-03
+- [[Research/2026-10-03 - 000660 DRAM - Samsung HBM4 3x Bit Price Ask - news]]: Samsung 2027 HBM4 ~$4/Gb ask (~3× HBM3E) — named reservation-price print into Oct annual round — cycle ASP duration colour.
+- [[Research/2026-10-03 - 000660 - Samsung HBM4E Interposer Heat Cooling - news]]: Samsung HBM4E thermal/packaging push as interposers scale — packaging CapEx adjacency to memory cycle, not commodity ASP.
+- [[Research/2026-10-03 - 000660 DRAM - Micron Taiwan Fab11E Houli HBM Expand - news]]: Micron Taiwan Fab11E/Houli/Miaoli dated capacity map — geography of incremental bits/packs into 2027–28 tightness window.
+
+### 2026-10-04
+- [[Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news]]: Micron NVHBM/HBM4E foundry base-die path (TSMC) + ASP-premium customization colour — custom-HBM margin layer vs commodity cycle; does not retire peak-timing framework — conviction unchanged on macro frame.
+
+### 2026-10-05
+- [[Research/2026-10-05 - 000660 DRAM - SK Hynix MSFT Google LTA Deposits Presale Mode - news]]: deposits/floors raise the trough on the contracted slice but not the peak; SMZDM turn signals (LTA behaviour flips, new-capacity hard evidence, enterprise eSSD/server DRAM roll first) map onto the dashboard — supports duration, mgmt KEPCO refusal = suppliers hedging permanence.
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]]: dashboard row "QoQ DRAM contract increments fall to single digits" APPROACHING, not fired — FQ1 guide implies blended realized ASP single/low-double-digit QoQ (author inference, not a contract print; test = Dec FQ1 print + FQ2 guide); 6.1x FY27 supports "equity peak at 5–6x peak-forward"; timing challenge: author puts inversion 2029 (Micron 2H28 cluster) vs base-case H2 2027 roll.
+
+### 2026-10-07
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]]: the 2028+ China supply response is already funded (IPO over-raise), tooled (CNY 22.4B) and partly localised — supports tightness through 2027 and sharpens the 2028–29 inversion leg; CXMT is a more plausible supply-side driver of an H2 2027 roll than Big Three greenfield.
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]]: challenges the §The Call H2 2027 roll on supply — beyond a few mid-2027 starts, Big Three adds cluster 2H28–2029 and Micron has a mid-2027 to 2H28 gap, so the base case leans on CXMT and demand destruction; flag §Monitoring dashboard: a 2027 price roll with no matching Big Three wafer adds = demand signal, not supply.
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: structural, not cycle — bit growth beyond 1d looks set to come from structure (POC, VG, 3D) rather than shrink, and SK hynix is weighing node steps against tool cost; nothing on 2026–27 pricing, so §The Call is untouched; second-order: 2028+ DRAM WFE mixes toward bonding/clean/metrology.
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: §Monitoring dashboard row "QoQ DRAM contract increments fall to single digits" APPROACHING, not fired — the 4Q26 low end (+10%) is one point above the threshold and the step has narrowed every quarter; test = TrendForce 1Q27 guide (~late Dec); §The Call (contract peak Q2–Q3 2027, equity peak Q4 2026–Q1 2027) supported on timing; Winbond "2027 tighter" is duration, not acceleration; Nanya/Winbond torque peaking in YoY terms (§Winners: trade, never own).
+### 2026-10-09
+- [[Research/2026-10-09 - 000660 DRAM SNDK 285A - Micron Taoyuan Union Strike Authorization - news]]: Micron Taoyuan (~majority of MU 2025 DRAM) strike authorization + Taichung mediation 22 Oct = unpriced supply-shock option into a market management says tightens further in 27–28 vs 26; base case Samsung-style settle — monitor whether authorization converts to idle wafers.
+
+### 2026-10-11
+- [[Research/2026-10-11 - 000660 DRAM NVDA - Samsung 2027 Memory LTAs 75-80pct HBM Incl - news]]: Samsung ~75–80% 2027 memory LTAs (HBM incl.) + SKH/Micron locking race = contracted-markets / demand-floor colour under the cycle peak call; pricing and HBM-vs-NAND mix inside the cover undisclosed — challenges volume-clearing half of oversupply paths, not ASP arithmetic alone.
+
+### 2026-10-12
+- [[Research/2026-10-12 - NVDA 000660 DRAM AMAT LRCX - Meta Infra Chief Over 100bn Capex Nuclear 6.5GW - news]]: demand-side support for the price-cycle-into-2027 call (GW co-located training campuses keep HBM/DRAM intensity high), but Meta Q2 FCF $784M and +$24.91B debt are the funding-strain variable the equity-peak section should watch; no 2027 capex outlook ("highly dynamic") — no conviction/status change.
+
+### 2026-10-14
+- [[Research/2026-10-14 - DRAM 000660 - Nanya Q3 85.7pct GM ASP Plus 60pct LTA Pricing - earnings]]: dashboard row "QoQ DRAM contract increments fall to single digits" NOT fired — Nanya's ASP +>60% is a one-time July LTA re-strike, not the contract index, and does not reverse the logged narrowing (+58–63% → +13–18% → +10–15%); do not cite it as second-derivative re-acceleration. New dated supply marker: Nanya Fab 5A tool move-in 1Q27 → first wafers 4Q27 (30k wspm end-2028), stacking on CXMT into the 2028 window. Base case (contract price peak 2Q–3Q 2027) unchanged.
+
+### 2026-10-16
+- [[Research/2026-10-16 - DRAM 000660 - Micron Taiwan Plant Sold Out for 2027 Workers Want 15pct of Profits - news]]: Micron AATT2 (Taichung HBM A&T) sold out for 2027 on opening day, Micron "most" 2027 HBM booked, Singapore HBM packaging 2027 / Hiroshima 1γ 2028 → incremental #3-vendor back-end supply is pre-committed, supporting the price-cycle-into-2027 call; dashboard row "2027 HBM LTA pricing 'multiples higher'" not fired (no price). Taichung strike tail (mediation 22 Oct) is a supply-shock upside under tightness.
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: SEMI projects +41% global DRAM capacity by 2030 [1×: The Elec via Semi Doped] and Samsung/CXMT 4F² (CXMT mass production post-2027) — a dated supply response consistent with 'price cycle into 2027 but not beyond'; no dashboard row fired (no contract-price print). Base case (contract price peak 2Q–3Q 2027) unchanged.
+
+### 2026-10-18
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: MS 'good news is bad news' regime (YoY peaked, inventory weeks up, DDR5/SSD softening) and LTA-renegotiation precedent support 'price cycle into 2027, equity peak earlier'; 2027 DRAM capex Samsung +67%/MU +55%/CXMT +60%/SKH +40% is the dated supply response.
+- [[Research/2026-10-17 - 000660 DRAM AMAT LRCX KLAC - CXMT Q3 Guide 115-120B Yuan Capex 80.5B Korea Competition - news]]: CXMT Q3 ~46% net margin covers ~two-thirds of 2026 capex — supply response is reflexive to shortage duration.
+- [[Research/2026-10-17 - 000660 DRAM - SK Hynix Confirms 4F2 DRAM as Citi Dates CXMT Mass Output 2028 - news]]: 4F² across SK hynix/Samsung (~2028) and CXMT (≥2028 per Citi) stacks a density step on the 2028 supply wave.
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: module silicon (PMIC/RCD) now caps DRAM output — supports price duration; CXMT 4F² DDR5 'year-end' vs Citi 2028 adds to the 2028 supply-wave debate.
+- [[Research/2026-10-20 - 000660 DRAM NVDA - TrendForce DRAM Contract Plus 20pct QoQ 4Q26 Slower Gains LTA Caps - news]]: contract gains slowing (+80%→+40%→+20%) partly on LTA caps, not supply.
+- [[Research/2026-10-20 - 000660 DRAM SNDK 285A - KB Securities Estimates Samsung Has Booked 80pct of 2027 Memory Output - news]]: Samsung 2027 ~80% booked pushes the bear case toward 2028.
+
+### 2026-10-22
+- [[Research/2026-10-21 - 000660 DRAM SNDK 285A LRCX AMAT KLAC MU - Micron CTO 4F2 Density Edge a Myth 3D DRAM 1-Delta G11 Vertical HBM 2027 - news]]: Micron: supply tight ≥2 years, 4F² edge overstated.
+- [[Research/2026-10-21 - 000660 DRAM NVDA - Samsung Narrows SK Hynix HBM Lead as HBM4 Delays Cut Q3 Consensus - news]]: HBM share shifting to Samsung; LS 2027 HBM margin cut.
+
+### 2026-10-23
+- [[Research/2026-10-22 - 000660 DRAM NVDA - Bernstein Says Samsung Overtook SK Hynix in 3Q26 HBM Revenue - news]]: Bernstein: SKH HBM pricing proxy flat since 3Q25 vs ~5× conventional DRAM — reset ahead.
+- [[Research/2026-10-21 - 000660 DRAM NVDA MU - Damnang NVHBM Will Increase Downward Pressure on HBM Prices - news]]: NVHBM shifts HBM price-setting toward Nvidia over HBM4E/HBM5 cycles.
+
+### 2026-10-24
+- [[Research/2026-10-24 - 000660 DRAM SNDK 285A NVDA - Jensen Huang No Memory Glut Through 2029 Goldman CXMT 130 Yuan Target - news]]: Huang: no memory glut through 2029 (duration) vs CXMT 500–600k wpm by 2028 (capacity-led end) — long cycle financing its own supply response.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: HBM 3–4× wafers per bit vs DDR5; new cleanrooms 2027, more 2028–29; single-digit memory P/Es price a post-2028 supply release (duration support, timing caveat).

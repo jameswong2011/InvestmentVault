@@ -6,7 +6,8 @@ status: monitoring
 conviction: high
 sector: Real Estate Data & SaaS
 ticker: CSGP
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3755
 ---
 
 # CSGP — CoStar Group
@@ -91,8 +92,8 @@ The February 2026 launch of Homes AI (powered by Azure OpenAI, integrated with M
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$32 | Down 62% from 52-week high $97; near 52-week low $34.75 |
-| Market Cap | ~$13B |  |
+| Stock Price | $27.93 | Down 62% from 52-week high $97; near 52-week low $34.75 |
+| Market Cap | ~$11.3B |  |
 | Trailing P/S | ~4.7x | vs 5-year avg ~14x |
 | Forward EV/EBITDA | ~20x | On 2026E adj. EBITDA $770M midpoint |
 | PEG Ratio | ~0.69 | |
@@ -184,7 +185,29 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 - [[Research/2026-08-15 - CSGP - Stress Test]]: Zonda $800M inverted capital-discipline pillar; /status followup
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$13.4B→~$11.3B (Δ-15.6). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $29.59→$32.96 (Δ11.4). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $27.41→$29.59 (Δ8.0). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$11B→~$11.1B (Δ1.0). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price ~$28.20→$27.26 (Δ-3.3). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$13B→~$11B (-12.1%). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price ~$32→~$31. Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$28→~$32. Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20260902-220358)]]
 ### 2026-04-14

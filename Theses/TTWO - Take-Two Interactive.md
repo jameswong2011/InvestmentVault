@@ -11,7 +11,8 @@ conviction: medium
 sector: Video Game Publishing
 ticker: TTWO
 source: Multi-source synthesis (Claude conversation export, RockstarINTEL, web research, earnings transcripts)
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4254
 ---
 
 # TTWO — Take-Two Interactive
@@ -92,9 +93,9 @@ Take-Two Interactive operates as a holding company for three distinct publisher 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$247 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
-| Market Cap | ~$46.2B | ~187M shares |
-| EV/Revenue (TTM) | ~7.1x | FMP km evToSales 7.14x (EV ~$47.8B / TTM GAAP ~$6.69B); stockanalysis 7.07x. Pre-GTA-VI: event multiple rather than finished-publisher |
+| Stock Price | $199.77 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
+| Market Cap | ~$37.4B | ~187M shares |
+| EV/Revenue (TTM) | ~6.0x | FMP km evToSales 7.14x (EV ~$47.8B / TTM GAAP ~$6.69B); stockanalysis 7.07x. Pre-GTA-VI: event multiple rather than finished-publisher |
 | FY2026 Net Bookings | $6.72B | FY2026 actual (+19%); beat $6.65-6.7B guide |
 | FY2026 Q3 Net Bookings | $1.76B | +28% YoY; beat guidance |
 | Recurrent Consumer Spending | 78% FY26 / 84% Q1 | FY26 +17% YoY; Q1 −1% YoY on bookings |
@@ -221,56 +222,24 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (live-serv
 - [[Research/2026-04-24 - GTA 6 Creator Economy and FiveM Monetization - web-clip]]: Cfx Marketplace live Jan 12, 2026 ($389.99 bundles); Tebex creators average €5K+/mo within 90 days; Claude-Lua removes scripting barrier (AI-assisted creator TAM expansion)
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $205.36→$199.77 (Δ-2.7). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261029-013328)]]
 
-### 2026-04-15
-- [Full restructure + web research]: Aligned to Thesis Template, updated Q3 FY2026 actuals, added EA $55B take-private, Rockstar labor controversy, UGC creator economy data ($2.2B payouts in 2025), console installed base (PS5 91M + Xbox 34.4M) — conviction unchanged at medium.
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $202.74→$205.36 (Δ1.3). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261022-012552)]]
 
-### 2026-04-14
-- [ChatGPT review]: No new insights from TTWO Business and Culture conversation — conviction unchanged.
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$38.1B→~$37.9B (Δ-0.5). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261015-012702)]]
 
-### 2026-04-11
-- [Claude conversation export]: Initial thesis distilled — GTA VI binary outcome, UGC platform transition, online monetization risk.
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $207.50→$203.52 (Δ-1.9). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261008-014025)]]
 
-### 2026-04-22
-- Sector re-scoped: Consumer & Digital → Video Game Publishing (vault-wide subsector taxonomy reorganization).
-- Wikilink cleanup: Replaced stale [[Sectors/Consumer & Digital]] pointer in Related Research with [[Sectors/Video Game Publishing]] after sector note populated.
 
-### 2026-04-23
-- Scenario [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: negative via consumer discretionary destruction at GTA VI launch window (Nov 2026) — conviction weakened: $70-80 pricing sensitivity realized in worst possible macro environment; binary launch thesis directly exposed to recessionary consumer spending compression.
 
-### 2026-04-24 (/sync)
-- [[Research/2026-04-24 - GTA 6 Creator Economy and FiveM Monetization - web-clip]]: Rewrote Non-consensus Insight #1 to integrate Cfx Marketplace live Jan 12 2026 ($389.99 bundles, €5K+/mo creator revenue on Tebex) + Claude-Lua creator-TAM expansion; updated Outstanding Question #1 with supply-side partial resolution (creators CAN monetize on Rockstar infra — demand-side Q#2 remains binding). Conviction strengthened — platform-transition bull case now backed by 2026 transaction evidence, not forward bet. Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-sync 2026-04-24-101646)]]
 
-### 2026-05-01
-- Addressed user callouts: TTWO #1 (forecast × P/E sensitivity through FY2030) — added 3-scenario EPS path (Bear $4–8, Base $8–15, Bull $22–30 by FY2030) cross-tabulated against cyclical (15–20x), growth (20–25x), and platform (30–45x) multiples in §Key Metrics → Forecast & P/E Sensitivity; current ~$206 maps to Base × Cyclical-low. Conviction unchanged.
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue (TTM) ~6.2x→~6.0x (Δ-2.4). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20260930-003642)]]
 
-### 2026-05-01 (/sync)
-- [[Research/2026-04-22 - Marc Andreessen on Internet Media Fragmentation and Outrage Cycles - video-transcript]]: Andreessen's media-fragmentation thesis frames GTA VI launch into Nov 2026 as anti-fragmentation event (one of few mass-audience cultural moments left); also adds AI-policy/outrage-cycle regulatory tail risk to game-content moderation. Conviction unchanged — qualitative wash.
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$214→~$207.93 (-2.8%). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20260924-012312)]]
 
-### 2026-05-22 (manual)
-- Status change: portfolio-wide alignment — confirmed as current Live Portfolio holding; conviction medium→high.
-
-### 2026-05-24 (/sync all)
-- [[Research/2026-05-23 - Iran-US Peace Deal Polymarket Signal Deterioration - web-clip]]: Marginal negative — extended Scenario A keeps gasoline >$4/gal through GTA VI Nov 2026 launch wallet-share window, sharpening $70-80 pricing-sensitivity tail. Launch-window binary intact; FY27 GTA VI revenue contribution dominates macro discretionary noise. Conviction unchanged (high).
-
-### 2026-07-10
-- Mental models pass: batch-8 evidence sweep populated ## Mental Models — launch leg confirmed (~$1B first-hour pre-orders, $80/$100 pricing, date locked) but GTA Online VI decoupled/undated slips the core monetization test right, and at ~$246 ATH the Base case is fully priced — conviction unchanged (high); UK Rockstar trial Sept 10-Oct 15 is a dated unpriced headline risk; formalize triggers pre-launch.
-
-### 2026-07-11
-- Status change: conviction high → medium — vault-wide multi-agent valuation scoreboard: $244 maps to the thesis's own fully-priced Base case (~17x FY28E $14 EPS) with GTA Online VI's monetization test — the actual thesis-determining variable — undated and untestable until 2027; the $206 asymmetry is consumed. Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-status 2026-07-11-063211)]]
-
-### 2026-07-12
-- Numbers refresh: 2 metrics updated, 0 material. Market Cap ~$36.5B→~$45.2B (+23.7%, largest delta, not material); Stock Price ~$206→~$243 (+18.1%, not material). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20260712-173653)]]
-
-### 2026-07-12 (/numbers)
-- Numbers refresh (2nd same-day pass): 0 metrics changed — Stock Price and Market Cap render identical to prior refresh after rounding; data confirmed stable intraday. Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20260712-184120)]]
-
-### 2026-07-12 (/deepen --sync-metrics)
-- Metrics synced: price/cap $206/$36.5B→$243/$45.2B across Summary, OQ, Risks; bull asymmetry trimmed to ~+145-275% (sub-threshold, comprehensive sweep). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-deepen-metrics-sync 2026-07-12-203456)]]
-
-### 2026-08-16
-- Metrics synced: 34 figures across 7 sections. EV/S 5.5x→7.1x (July cap wasn't in the multiple) + FY27 bookings $9.23B→$8.0-8.2B guide; GTA VI still the load-bearing event, not a finished-publisher P/E. Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-metrics-pass 2026-08-16-000858)]]
-
-### 2026-08-20
-- Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: GTA VI priced); [MC-6] entropy live at Rockstar/Zynga. Conviction unchanged.
-- Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged

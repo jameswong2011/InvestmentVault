@@ -46,6 +46,11 @@ Parallel to Nvidia's acceleration, two counterforces emerged: (i) **hyperscaler 
 
 ## Competitive dynamics
 
+
+**2026-10-15 sync delta.** HBM4 contract pricing projected **+121% YoY into 2027** and AMD’s multi-trip Seoul supply scramble confirm memory BOM / allocation as a binding constraint on accelerator ramps (Rubin + MI455), not a soft line item. Cross-thesis: supports NVDA BoM-absorption risk and 000660 pricing-franchise colour simultaneously. Per [[Research/2026-10-15 - 000660 NVDA - HBM4 Contract Prices Plus 121pct AMD Seoul Supply Scramble - news]].
+
+**Sep 2026 sync:** (1) Nvidia manufacturing alternative IG-like credit anchors (AICP/LPS/leases) so Neoclouds raise without Gigascaler offtake — financing is now a first-order competitive variable alongside silicon. (2) BEP's InferenceX re-read puts shipped NVL72 far ahead of peeled TPU configs on tokens/$ — pressures the measured cost-win narrative for external TPUs without settling where Claude/Gemini tokens actually run. (3) TrendForce scores GPU Balanced while DRAM/ABF/HDD print Very Tight — scarcity migrating into memory and packaging. *(propagated 2026-09-17)*
+
 The sector has an asymmetric structure: one dominant incumbent (Nvidia) with compound lock-in across seven distinct moats, surrounded by merchant alternatives competing on single dimensions, encircled by hyperscaler customers now acting as both demand source and competitive counterparty via custom-ASIC programs. The key structural observation of 2026: hyperscaler diversification has moved from aspiration to contractual commitment (OpenAI 6 GW, Meta 6 GW, Anthropic rack-scale TPU-Broadcom, Microsoft Maia 2 production), yet Nvidia absolute revenue growth has accelerated, not decelerated, because the accelerator TAM expanded faster than share transferred.
 
 | Vendor                                                        | 2026 AI accelerator share                             | Architecture                                                                                                                                  | Primary customers                                                                                                              | Pricing-power direction                                                                                                             |
@@ -229,6 +234,16 @@ With tool processing at 50–90% of agentic latency, the host-CPU stack is now p
   - Generalist [G-14] · Jevons / [G-3] cyclic vs secular [added 2026-08-22]: Fireworks >40T tokens/day is volume; next-era gap failing to re-widen (or open TaaS ROI → $100M/MW) is the joint falsifier (per [[Research/2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive]]).
 ## Related Research
 
+- [[Research/2026-10-17 - NVDA NBIS - OpenAI Revenue Cut 20B Anthropic Q3 16.8B - news]]: OpenAI rev cut ~$20B / Anthropic Q3 $16.8B
+- [[Research/2026-10-15 - 000660 NVDA - HBM4 Contract Prices Plus 121pct AMD Seoul Supply Scramble - news]]
+
+- [[Research/2026-09-17 - NVDA - Apple NVLink Fusion M8 Baltra Servers - news]]: Apple NVLink Fusion / M8 Baltra servers
+- [[Research/2026-09-17 - NVDA - NVIDIA DSX MaxLPS Tokens Per MW - news]]: DSX MaxLPS tokens-per-MW framing
+- [[Research/2026-09-17 - NVDA NBIS - MLPerf Vera Rubin First Peer Review - news]]: MLPerf Inference v6.1 — Vera Rubin first peer-reviewed numbers
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]
+
 - [[Research/2026-08-30 - Token Efficiency Workload Hurdle - synthesis]]: 6–9× job hurdle; mix-shift is inference serving of last-year-frontier
 - [[Research/2026-08-28 - NVDA NBIS MRVL 000660 - AWS 2M GPUs NVHBM Vera Expansion - news]]
 - [[Research/2026-08-28 - AVGO NVDA - OpenAI Jalapeno InferenceX First Results - news]]
@@ -329,9 +344,137 @@ With tool processing at 50–90% of agentic latency, the host-CPU stack is now p
 - [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: SemiAnalysis InferenceX — Ironwood vs Blackwell FP8; up to ~50% better perf/$ @ matched interactivity; TorchTPU software path
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic $517B / ≥14.8GW decade compute lock; Amazon+Google 11GW majority ASIC; SpaceX ≤$45B; AVGO TPU seat
 - [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS CoWoS end-2027 capacity →260k wpm; CPO Insertion-2 test bottleneck; CoPoS MP 2028
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — Halo Station; Foxconn AI-server record; Anthropic IPO calendar
+- [[Research/2026-09-11 - NVDA - Australia 2GW Sovereign AI Partners - news]]: Nvidia Australia sovereign AI ≤2GW/2027 on DSX (8 partners) — program aggregation; power/AEMO binds
+- [[Research/2026-09-11 - 000660 - China Ascend HBM Shortage Price Hike - news]]: China Ascend ASP hikes — domestic sub cost crisis vs cheap-China-Nvidia-substitute narrative
+- [[Research/2026-09-11 - PLTR NVDA NBIS - Oracle Q1 FY27 Cloud AI Ontology - earnings]]: Oracle Q1 FY27 — 300k+ GPUs delivered, 850MW, RPO $664B / >$30B AI contracts — hyperscaler-cloud offtake
+
+- [[Research/2026-09-13 - 000660 NVDA - Positron 875M LPDDR vs HBM Inference - news]]: Positron $875M/$5B LPDDR inference ASIC — utilization thesis vs HBM peak-BW; Atlas@OCI; peer LPDDR inference field (Intel/Qualcomm/Samsung)
+- [[Research/2026-09-13 - SPCX NBIS NVDA - Oracle GPU Renewals 20pct Premium - news]]: Oracle Magouyrk +20% GPU renewal premium on majority-4y+ GPUs — older-gen re-rent / installed-base duration colour for accelerator book
+
+- [[Research/2026-09-11 - NVDA CRWV NBIS AVGO - SemiAnalysis Nvidia Backstop Universe - deep-dive]]
+- [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]
+- [[Research/2026-09-14 - NVDA CRWV NBIS - Viks AI Buildout Will Continue - news]]
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+- [[Research/2026-09-15 - SPCX NBIS NVDA - SemiAnalysis Datacenter Moratoriums Mapped - deep-dive]]: SemiAnalysis datacenter moratoriums mapped — ~2.3 GW delayed
+- [[Research/2026-09-15 - TSM NVDA AMAT ASML AVGO - Semi Doped Daily Update September 15 - news]]: Semi Doped — node/CoWoS tightness + offtake targets held
+- [[Research/2026-09-19 - NVDA NBIS - NVIDIA B200 Residual Value 158pct - news.md]]: NVIDIA B200 residual ~158% — installed-base scarcity
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Ascend 960DT Q1’27 + NPO Hi-ONE; CRWV Rubin live; CXL topology colour
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce CoWoS-L through 2028 — NVDA already on CoWoS-L; ~30% high-end units 2026
+
+
+- [[Research/2026-09-20 - NVDA MU 000660 - IA Calm Before Anthropic IPO Storm - news]]: IA Calm — coding as load-bearing AI TAM; Astra share shift → FLOPs burn colour for GPU stack
+- [[Research/2026-09-23 - NVDA NBIS - Vera Rubin AgentX 30x per MW Claim - news]]: RCR — Nvidia Vera Rubin AgentX up to 30×/MW claim vs GB300 (vendor; confirm pending); July production
+- [[Research/2026-09-23 - NVDA - Alibaba Zhenwu V900 Q1 2027 Mass Production - news]]: ZeroHedge — Alibaba Zhenwu V900 Q1’27 MP pull-in; China substitute roadmap colour (benches unpublished)
+- [[Research/2026-09-23 - NBIS SPCX - Texas TCEQ Data Center Permit Halt - news]]: Texas Tribune — TCEQ DC permit freeze; Texas delivery-substrate timing colour for AI compute MW
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — 2027 CoWoS demand ~2×; NVDA still largest buyer at 49% share
+- [[Research/2026-09-23 - NVDA LRCX - ABF Substrate CPU GPU ASIC Bottleneck - news]]: AllWeather — ABF high-end bottleneck as CPUs join GPU/ASIC demand; Rubin board ASP step-up colour
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: SemiAnalysis — four-regime MoE inference; NVL72 sync + HBM bandwidth-over-capacity reframes accelerator scarcity
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA — Cerebras on-wafer optical I/O roast (thermal bias + waveguide loss)
+- [[Research/2026-09-22 - SPCX NBIS NVDA - TrendForce US Data Center Power Gap - news]]: TrendForce — AI-server power share 33.4%→53.7% by 2030; US 2028 energization turn
+- [[Research/2026-09-24 - NBIS NVDA - Nscale ByteDance Spring 73pct Norway B200 - news]]: Overseas-rental channel colour for Blackwell to China-linked offtakers; rental-loophole under policy pressure
+
+- [[Research/2026-09-23 - NBIS NVDA SPCX - SemiAnalysis ClusterMAX 3.0 GPU Cloud Rating - deep-dive]]: ClusterMAX 3.0 — NVDA Balance Sheet as Moat; GB/VR ops deltas
+- [[Research/2026-09-23 - TSM CRWV NVDA - Semi Doped Daily Update September 23 - news]]: Semi Doped 23 Sep — Supermicro shipping Vera Rubin NVL72
+- [[Research/2026-09-27 - NVDA 000660 - Bernstein Huawei Ascend 50pct China Share - news]]: Bernstein — Huawei Ascend ~50% China AI-accelerator share; 1.6M dies 2026; China captive-stack colour
+- [[Research/2026-09-27 - NVDA SPCX - Musk Colossus 2 1p21M Nvidia GPUs YE - news]]: Colossus 2 → 1.21M Nvidia GB200/GB300 YE26 — single-site Blackwell demand concentration
+- [[Research/2026-09-25 - NVDA 000660 MU - Semi Doped Daily Update September 25 - news]]: Semi Doped 25 Sep — Jupiter / Ascend / Colossus 2 compute colour
+- [[Research/2026-09-25 - NVDA - SemiAnalysis Chinese AI Infrastructure Boom - deep-dive]]: SemiAnalysis — China Datacenter Model ~24GW; Ascend onshore vs Nvidia offshore
+- [[Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news]]: TSMC Chiayi packaging hub scale-up (+5→10); CoWoS offtake NVDA/AMD/Apple; Phase II→2031 long fuse
+- [[Research/2026-09-29 - NBIS NVDA - Anthropic Cloud Neocloud Contracts 180B - news]]: Anthropic >$180B Nvidia-stack contracts; Rubin ~$40B/GW opportunity colour
+- [[Research/2026-09-29 - NVDA MRVL - TPU v7 Inferact Beats GB200 56pct - news]]: Inferact TPU v7 ~56% vs stock-vLLM GB200 on Kimi K3
+- [[Research/2026-09-30 - SPCX NBIS NVDA - Anthropic IPO 518B Compute SpaceX 845B - news]]
+- [[Research/2026-09-30 - NVDA - Record 150B Share Buyback Authorization - news]]
+- [[Research/2026-09-30 - NVDA - RTX PRO 5500 China Export Prospects - news]]
+
+- [[Research/2026-10-01 - NVDA NBIS - CoreWeave Vera Rubin Cognition Production - news]]: CoreWeave Vera Rubin NVL72 production with Cognition
+- [[Research/2026-10-01 - MRVL NVDA - Huawei Hi-ONE NPO Ascend 960 Open CPX - deep-dive]]: Huawei Hi-ONE NPO / Ascend 960 SuperPoD — China competitive colour
+
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — World Labs / Open Agent Safety / Gimlet×Cerebras
+
+- [[Research/2026-09-30 - NVDA NBIS - BEP DevDay Cheaper AI Faster Agents - deep-dive]]: BEP DevDay — cheaper Sol / Dots agents / accelerator demand ledger
+
+- [[Research/2026-10-02 - NVDA - Tencent Oracle 100k GPUs SE Asia Lease - news]]: Tencent–Oracle ~100k GPU SE Asia lease (FT-sourced, unconfirmed)
+- [[Research/2026-10-02 - NBIS - GPU Cloud Sept 2026 Rates Glut Falsified - deep-dive]]: DataStorage Sept 2026 — GPU-cloud glut falsified; rental indices rising
+- [[Research/2026-10-02 - 000660 - Samsung HBM4 Base Die Foundry Loss Narrow - news]]: Samsung HBM4 base-die foundry recovery — Rubin dual-source supplier colour
+- [[Research/2026-10-03 - NVDA NBIS 000660 - Vera Rubin AgentX Serving Band - news]]
+- [[Research/2026-10-03 - MRVL NVDA - Vultr HPE Helios Open Ethernet UALoE - news]]
+- [[Research/2026-10-02 - SPCX NBIS NVDA - TrendForce Data Center Tracker Google AWS GW - news]]
+- [[Research/2026-10-04 - NVDA NBIS - Amazon GPU Rental Hike 8B Leaseback - news]]
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA parametric-yield framework (catastrophic vs parametric yield; discard / down-bin / tune levers); wafer-scale scores worst — CBRS hardware supply/GM yield-gated, H1 2027 inflection; Jalapeño 25% A0→B0 read as red flag
+- [[Research/2026-10-06 - NVDA NBIS - AM Intelligence 20B Capex 20k Rubin GPUs India Malaysia - news]] — first Indian private Rubin buyer: ~20k Vera Rubin NVL72 GPUs, Q2 2027; ~29k / ~100 MW cumulative; ~$200K/GPU [1×: Livemint]
+- [[Research/2026-10-06 - NVDA NBIS - Cognition Vera Rubin 4.8x GB200 V100 Useful Life - news]] — Vera Rubin NVL72 limited availability at CoreWeave; Cognition 4.8× per-GPU vs GB200 = mid-curve point; Vera 128 CPUs / 11,264 cores per rack
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]] — SemiAnalysis: subscriptions pull ~1.5× the MW per lab revenue dollar that API math implies, but are a discretionary subsidy tranche
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: ex-Groq engineers sue over Nvidia's $20B license-and-hire; General Compute multi-year Cerebras deployment; Foxconn Q3 AI-server beat
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — Foxconn first NT$1tn month (Sep NT$1.16tn; 3Q NT$3.03tn) with Vera Rubin racks in volume; AMD Su trip: MI455 1H27
+
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]] — Semi Doped 8 Oct: AMD dual-source HBM push vs Nvidia first-call; Samsung OP scale contrast; RTX Spark AI PC
+- [[Research/2026-10-10 - NVDA 000660 AMAT LRCX KLAC - GF TSMC 2B CoWoS Interposer Malta 1H28 - news]]
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]
+- [[Research/2026-10-10 - NBIS NVDA - SMM China H100 H200 Rents Still Rising - news]]
+
+- [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]] — Damnang WSE yield reframing (post-repair pass + test cost vs 164× marketing); CBRS manufacturing risk colour
+
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]] — PhotonCap: NVHBM frees XPU edge for compute first; HBF SoC-adjacent deferred
+
+- [[Research/2026-10-08 - NVDA Macro - SemiAnalysis Beijing Speed-First AI Safety - deep-dive]] — SemiAnalysis: Beijing speed-first AI safety; Western pacing unmatched; open-weight competitive pressure
+
+- [[Research/2026-10-11 - NVDA 000660 DRAM - vLLM Vera Rubin NVL72 7.8x Throughput vs GB200 - news]] — vLLM day-0 Vera Rubin NVL72; AgentX ≤7.84× vs GB200; HBM4 ≈2.4× BW; MLPerf VLM ≤3.7× vs GB300
+
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — Semi Doped Oct 12: NVDA Reflection/d-Matrix; TSMC cost pass-through; Broadcom capital-not-memory
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]] — BEP Vera CPU Part 1: agentic execution economics / cost per accepted task
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — TrendForce Radar 005: DRAM Very Tight + OCP week + Samsung HBM4/Vera
+- [[Research/2026-10-13 - NVDA - Vera Rubin OCP MGX 1.2 and Vera CPU Racks Shipping - news]] — Vera Rubin → OCP MGX 1.2; Vera CPU racks shipping
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]] — NVDA networking breadth: Meta Spectrum-6 for Vera Rubin; Google Falcon on ConnectX-10; transport-agnostic Spectrum-X
+- [[Research/2026-10-13 - 000660 NVDA DRAM - Damnang What Is Happening in HBM4 - deep-dive]] — Damnang HBM4: early Rubin likely SK 8-Hi + Samsung 12-Hi; NVIDIA >11 Gbps raise (MI450 competition); AMD SK 8-Hi only + Samsung 8-Hi request [1×: Damnang est.]
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]] — Maia 300 primary MSFT first-party inference from 2027; Evercore ~10% by Q1'27
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]] — MS Tier-1 compute; 2028 capex +12%; memory ~26% of VR200 rack BOM
+- [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]] — CoWoS 9x/14x; VIS joins GF on interposers
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]] — Vera as standalone "agentic CPU" racks; monolithic single-thread-first vs chiplet density; 1.6x geomean vs leading x86 (Nvidia benchmark)
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]] — Anthropic $60B North Star: ~1.5 GW Google TPUs as a leased, financeable asset; Broadcom-guaranteed senior
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]] — CoreWeave ~15% unsecured yield: credit prices the marginal GPU-cloud megawatt
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]] — NVHBM base die absorbs the memory controller, freeing GPU die area; TSMC N3 concentration
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]] — UBS (Aug model): Nvidia 58%→41% of 2027 HBM bits as Google rises to 31% and AMD to 12%
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]] — GF: TPU v9 slip to 1Q28 on EMIB-T 45–50% substrate yield; Google compute-short after TPU v7 went external
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]] — AWS TorchNeuron: Trainium as native PyTorch device; upstream de-CUDA patches; ~22K tests still skipped
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-20 - NVDA - ByteDance Alibaba Tencent Order 35B RTX PRO 5500 Against 3M Global Cap - news]] — ByteDance/Alibaba/Tencent order >3M RTX PRO 5500 (>$35B) vs ~3M 2027 global cap; partners told 5–10% fill; samples Dec, volume Q1'27 [Reuters via Tom's Hardware]
+- [[Research/2026-10-20 - NBIS NVDA AVGO - Anthropic Updated S-1 80p7B Half-Year Loss 750B Compute Tab - news]] — Anthropic updated S-1 (WSJ via ZeroHedge): 1H26 revenue ~$16.3B vs $80.7B GAAP loss (~$72B convert reval), >$600B contracted compute heading to ~$750B, two customers 20% of revenue [1×: ZeroHedge]
+- [[Research/2026-10-20 - NVDA NBIS - AWS Early Rack Receipt Buys GB300 Racks Then Waits for Power - news]] — AWS 'Early Rack Receipt': takes ownership of ~$5B GB300 racks pre-install, ~$3B/month projected, some sit dark awaiting power [1×: Business Insider]
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia GTC Berlin DSX Pods: seven Vera Rubin NVL72 racks per factory-built container (~25 EFLOPS), partner-built from early 2027, arrival-to-tokens ~4–5 months→~1; Huang: ~$10B/quarter cost of delay on a $50B 1 GW campus [NextPlatform; ServeTheHome]
+- [[Research/2026-10-21 - SPCX NVDA - SpaceX 10GW 2027 Compute Target 440k Vera Rubin Cluster - news]] — SpaceX call: 'highly confident' +10 GW compute in 2027 (≥13 GW total YE27), 440k Vera Rubin training cluster by end-Q2'27, power/cooling the constraint, payback <1 yr, Google contract cancellable on 90 days after 31 Dec [Blockspace + TSN/Fool transcript]
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]] — Meta Q3 2026: capex guide implies Q4 step-up; Class C stock
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-22 - NBIS NVDA CRWV - Jensen Huang Neocloud Demand Off the Charts but Capital Is Scarce - news]] — Huang at GTC Berlin: neocloud demand 'off the charts' but 'scarcity of capital' is the gap; Nvidia working to make its GPUs a 'financeable asset' (residual value), ties to Aug $500B financing platforms; Nebius/Mistral named for European power priority; 'no market is closed forever' on CXMT [CNBC; Stocktwits/Yahoo]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang eight-layer Physical AI stack (L1 training GPUs+HBM, L3 device compute: NVIDIA/AMD/Intel/Qualcomm); three revenue clocks; dev-vendor ≠ production-vendor; size-dilution of rerating
+- [[Research/2026-10-23 - NVDA NBIS 000660 DRAM SNDK 285A AMZN - Jassy Says AWS Sold Out 2026 Largely 2027 and a Chunk of 2028 Ahead of Q3 Print - news]] — Jassy (23 Oct): AWS sold out 2026, 'largely' 2027, 'a good chunk' of 2028 on ~$220B 2026 capex and still leaving demand on the table; constraint is power/shells/memory, memory shortage seen beyond 2027; Trainium pitched as Graviton-style 30–40% price-performance; Q3 print 29 Oct [TokenPost; BigGo; Dealroom]
+- [[Research/2026-10-22 - SPCX NVDA TSM - Taiwan Semiconductor Wants In on SpaceX Terafab Only If It Runs the Fab - news]] — 24/7 Wall St. recap of TSMC–SpaceX Terafab operator standoff ('must be run by TSMC' vs Musk 'we will build and run'); adds Musk Q2 line that SpaceX gets 'a very small percentage' of Nvidia GPUs next year, TSM Q3 66.4% GM / HPC 68%, 22 Oct SPCX −3.61% TSM −3.05% [24/7 Wall St.]
+- [[Research/2026-10-24 - NVDA NBIS CRWV - Nvidia AI Guarantees 108.5B Gross Exposure SB Energy OpenAI Backstop - news]] — Nvidia contingent stack: up to $108.5B gross guarantees (~97% a $105B SB Energy/OpenAI PORTS-Pike lease guarantee, live from FY2029), $36B AI-cloud service commitments, $6.3B CoreWeave unsold-capacity backstop to Apr 2032; ~1.9× $56.6B cash [est.] [TokenPost; Nvidia CFO commentary]
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]] — Google Cloud A5X bare-metal Vera Rubin NVL72 GA 'coming' November 2026: Virgo scale-out fabric, Managed Lustre with GPUDirect Storage, planned tiered KV-cache offload beyond HBM, sovereign EMEA regions, planned ceiling 960k Rubin GPUs, first customer Ineffable Intelligence [Converge Digest; Google Cloud blog]
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-10-26 - NVDA 000660 MRVL - Nvidia Quietly Lowers Vera Rubin HBM4 Bandwidth Up to 26pct NVLink Speeds Also Reduced - news]] — Nvidia quietly cut Rubin HBM4 22→19.2 TB/s/GPU, NVLink 6 3.6→3.0 TB/s, HGX NVL8 HBM4 −26%; pin rate reportedly 11.7→9.6 Gbps
+- [[Research/2026-10-26 - SPCX NVDA NBIS - SpaceX Locks In 40B GPU Financing Deal With Apollo - news]] — SpaceX $40B Apollo deal is a ~5–5.25-yr sale-to-lessor GPU lease (SpaceX lessee); Musk 'guppy-level death' for 200+ neoclouds
+- [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]] — Measured AI: SpaceXSI ~2.7 GW GPU-implied YE26, 13 GW YE27 needs ~3.8M GPUs, $300–350B, power the binding gap; backlog ≈1.2 yrs of run-rate [est.]
+- [[Research/2026-10-25 - NBIS NVDA CRWV - H100 Rental Prices Spiking Even as Wall Street Worries About an AI Bubble - news]] — Silicon Data H100 index $2.00 → $2.88 (+44%) while CoreWeave CDS ~1,200bp: scarcity and solvency are separate variables
+- [[Research/2026-10-26 - SPCX NVDA NBIS MRVL - Anthropic Files S-1 417B Compute Commitments - news]] — Anthropic S-1: ~$265.6bn fixed/min compute commitments, ~$417bn lease/commercial minimums; SpaceXAI cancellable from 2027, Nscale/Lambda to 2033–34
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]] — Oracle to offer Google TPUs in OCI from 2027 ('multi-year, multi-gigawatt', unsized) plus Cerebras CS-4 and SambaNova SN50 (GPU prefill / RDU decode); first non-Google hyperscale TPU channel
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]] — Damnang part 2: Rubin HBM4 cut (~9.4 Gbps, 19.2 TB/s) flips bandwidth lead to MI455X (+21%); Meta–AMD production training paper; HBM4 allocation becomes AMD's binding constraint
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]] — Alphabet Q3 2026: revenue $127.6B (+25%), Cloud backlog $561B, supply-constrained and renting third-party bridging compute from end-Q3; capex $51.4B vs ~$55.1B expected, 2027 capex to 'increase significantly'; TPU merchant-system channel (~100 customers, Oracle, Crux AI/Blackstone JV, customer DCs, TorchTPU with Meta); FCF −$9.1B; −$8.2B OI&E mostly SpaceX mark; GAAP EPS $2.12 vs adjusted $2.67 (LSEG) — sources disagree on basis [Investing.com transcript + CNBC]
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]] — Microsoft FQ1 FY27: Azure +48% cc, Q2 Azure guide 49–50%; capex incl. finance leases $45.2B vs $50.67B expected (delayed GPU-as-a-service deliveries pushed to H2), ~75% short-lived GPU/CPU; commercial bookings −12% y/y, commercial RPO flat at $677B; FCF −27%; CNBC forward-capex figures internally inconsistent [CNBC + ZeroHedge]
 
 ## Log
 
+
+### 2026-09-28
+- [[Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news]]: TSMC Chiayi +5 packaging plants → 10-plant hub; Phase II complete by 2031; named CoWoS offtakers NVDA/AMD/Apple — multi-year packaging-anchor colour, not 2026–27 bottleneck unlock — conviction/status unchanged on active theses.
+- [[Research/2026-09-25 - NVDA - SemiAnalysis Chinese AI Infrastructure Boom - deep-dive]]: SemiAnalysis China Datacenter Model — ~24GW dual-market AI infra boom; onshore Ascend vs offshore Nvidia fleet split; ByteDance wholesale anchor.
+- [[Research/2026-09-25 - NVDA 000660 MU - Semi Doped Daily Update September 25 - news]]: Semi Doped 25 Sep — Jupiter CapEx friction + China Ascend residual + Colossus 2 GPU pool adjacency.
 ### 2026-04-22
 - Initial sector note created via subsector split from [[_Archive/Sectors/Semiconductors]] — pending prompt-fill of sector analysis sections.
 - Sector fill (web-primary research, vault-secondary): all seven analytical sections populated (Key industry questions, Industry history, Competitive dynamics, Product level analysis, Acquisitions and new entrants, Macro shifts, Investor heuristics). Active Theses = NVDA + AMD (both medium conviction). Related Research populated from vault with 30+ cross-references plus 6 adjacent sector MOCs. Web research sources: Nvidia Vera Rubin CES 2026 launch (Yahoo Finance, Nvidia IR, Nebius, DCD), AMD MLPerf Inference 6.0 (AMD.com, Spheron, HPCwire, Tom's Hardware), Google TPU v7 Ironwood (Google Cloud, SemiAnalysis, Register, TrendForce), AWS Trainium 3 (SemiAnalysis, HPCwire, TechCrunch), Broadcom custom ASIC 2026 (Tech Insider, Mizuho via Alphastreet, Counterpoint), Huawei Ascend 950PR (Tom's Hardware, Reuters via BNN Bloomberg, TrendForce, Technetbook), Groq LPU / Nvidia $20B licensing (Groq PR, Tom's Hardware, Spheron, Fortune via Windows Report), hyperscaler 2026 capex $600B+ (Futurum, IEEE ComSoc, CreditSights, CNBC), sovereign AI Europe (Nvidia newsroom, Deutsche Telekom, NVIDIA France blog), CUDA vs ROCm 2026 parity (Spheron, Thundercompute, Fordel Studios, aimultiple), HBM4 2026 supply (Astute Group, TrendForce, Digitimes, TweakTown), CoWoS 2026 (Digitimes, WCCFtech, FinancialContent, Astute Group), UEC / UALink / NVLink Fusion (UEC press, SemiAnalysis, HPCwire, Synopsys), Intel Gaudi / Falcon Shores status (Tom's Hardware, Fortune, IEEE Spectrum, TweakTown), NVDA valuation April 2026 ($4.86T market cap, 24x fwd P/E — Morningstar, Capital.com, Motley Fool). Status flipped from draft → active (7 sections filled, well above ≥5 threshold).
@@ -457,3 +600,193 @@ With tool processing at 50–90% of agentic latency, the host-CPU stack is now p
 - [[Research/2026-09-08 - NVDA AVGO - SemiAnalysis InferenceX TPU Ironwood vs Blackwell - deep-dive]]: First third-party InferenceX Ironwood vs Blackwell — CUDA software-moat under $/tok pressure; disagg/FP4 still incomplete on TPU — no conviction/status change.
 - [[Research/2026-09-08 - AVGO 000660 SPCX - Anthropic 517B 14.8GW Compute Lock - news]]: Anthropic decade lock $517B/≥14.8GW; majority GW on hyperscaler custom silicon — no conviction/status change.
 - [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]]: UBS raises CoWoS end-2027 to 260k wpm; CPO MP limited by optical-engine test — no conviction/status change.
+
+### 2026-09-10
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — AMD Halo Station vs DGX Station workstation form-factor; Foxconn $29.14B Nvidia AI-server print; Anthropic $517B / mid-Oct IPO calendar — no conviction/status change.
+
+### 2026-09-11
+- [[Research/2026-09-11 - NVDA - Australia 2GW Sovereign AI Partners - news]]: AU named coordinated sovereign program on DSX/CUDA; “up to” 2GW aggregates prior Sharon/IREN/CDC work; AEMO 66.9GW requests / 2–5yr queues — platform perimeter, not fresh GPU order.
+- [[Research/2026-09-11 - 000660 - China Ascend HBM Shortage Price Hike - news]]: Ascend 950DT >¥250k / Cambricon +20–30% on grey HBM — China silicon substitute getting more expensive into Q4’26.
+- [[Research/2026-09-11 - PLTR NVDA NBIS - Oracle Q1 FY27 Cloud AI Ontology - earnings]]: ORCL Cloud IaaS +121%; >300k GPUs (~3× Q4); 850MW adds; >$30B AI mostly prepay/BYOH — demand/silicon-pull colour for accelerator book.
+
+### 2026-09-12
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]: Semi Doped 9 Sep — ASML High-NA TSMC/Samsung commitments; CRWV $5B Blackwell Ultra Exemplar/MLPerf; OpenAI–Samsung custom silicon / Luna vs DeepSeek pricing.
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: PhotonCap Quantum Map — NVDA #2 decode/NVQLink/CUDA-Q axis (24.5); quantum investability in component/decode not pure-play QPU; no live-book conviction change.
+### 2026-09-13
+- [[Research/2026-09-13 - 000660 NVDA - Positron 875M LPDDR vs HBM Inference - news]]: Positron LPDDR inference raise — architecture remap (peak BW→utilization); Register still favours Rubin peak; Asimov unverified — no conviction/status change.
+- [[Research/2026-09-13 - SPCX NBIS NVDA - Oracle GPU Renewals 20pct Premium - news]]: ORCL +20% aged-GPU re-rent @ 97.9% util — residual-value / duration colour for GPU installed base — no conviction/status change.
+
+### 2026-09-17
+- [[Research/2026-09-11 - NVDA CRWV NBIS AVGO - SemiAnalysis Nvidia Backstop Universe - deep-dive]]: Nvidia OBS/AICP/LPS credit-anchor stack reframes Neocloud financing vs Cisco-PTSD — sector financing layer update.
+- [[Research/2026-09-11 - NVDA AVGO MRVL - BEP Free Isnt Cheap Enough TPU vs NVL72 - deep-dive]]: InferenceX best-vs-best (~9.7–11.9× NVL72 tokens/$) challenges peeled TPU perf/$ headlines — competitive dynamics for custom vs CUDA systems.
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: GPU Balanced while memory/ABF Very Tight — bottleneck migrating off GPU lead-time.
+- [[Research/2026-09-14 - NVDA CRWV NBIS - Viks AI Buildout Will Continue - news]]: Frontier-pacing safety talk ≠ medium-term accelerator/capex short.
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: Cerebras I/O topology confidence up; QCOM/AMZN colour peripheral.
+- [[Research/2026-09-17 - NVDA NBIS - MLPerf Vera Rubin First Peer Review - news]]: StorageReview MLPerf v6.1 — Vera Rubin first peer-reviewed inference tables (vs company-framed 10x) — conviction unchanged.
+- [[Research/2026-09-17 - NVDA - NVIDIA DSX MaxLPS Tokens Per MW - news]]: Wccftech — DSX MaxLPS as tokens/MW lever vs hard MW ceiling — conviction unchanged (marketing until operator fixed-budget print).
+- [[Research/2026-09-17 - NVDA - Apple NVLink Fusion M8 Baltra Servers - news]]: Wccftech — Apple eyes NVLink Fusion for M8 Baltra enterprise servers (not pure ASIC share-erosion) — conviction unchanged.
+
+### 2026-09-18
+- [[Research/2026-09-15 - SPCX NBIS NVDA - SemiAnalysis Datacenter Moratoriums Mapped - deep-dive]]: SemiAnalysis — 300+ local moratoriums map to ~2.3 GW genuine delay vs +38 GW 2027 US IT capacity; election-year EO playbook; compositional BtM reallocation not near-term GPU offtake cancel.
+- [[Research/2026-09-15 - TSM NVDA AMAT ASML AVGO - Semi Doped Daily Update September 15 - news]]: Semi Doped 15 Sep — advanced-node/CoWoS no-slack through 2027; MediaTek first volume 2nm; AVGO/NVDA offtake targets held through Anthropic pacing.
+
+### 2026-09-19
+- [[Research/2026-09-19 - NVDA NBIS - NVIDIA B200 Residual Value 158pct - news]]: B200 residual value ~158% — installed-base scarcity / residual-value colour for AI compute financing; not a new offtake.
+
+### 2026-09-20
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Huawei Ascend 960DT pull-in + UnifiedBus/NPO claims = China substitute colour; CoreWeave Vera Rubin clusters live; OpenAI CXL dismissal soft for platform memory topology — no CUDA/Western offtake break.
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: CoWoS-L mainstream through 2028; NVDA already on CoWoS-L with ~30% high-end GPU unit growth 2026; EMIB-T as overflow (Google 2027) not replacement.
+
+
+### 2026-09-23
+- [[Research/2026-09-20 - NVDA MU 000660 - IA Calm Before Anthropic IPO Storm - news]]: Anthropic IPO delay + Astra coding obliteration frame — second-order GPU demand colour for compute accelerators; not a hyperscaler capex print.
+- [[Research/2026-09-23 - NVDA NBIS - Vera Rubin AgentX 30x per MW Claim - news]]: RCR — Nvidia Vera Rubin AgentX up to 30×/MW claim vs GB300 (vendor; confirm pending); July production — conviction/status unchanged on active theses.
+- [[Research/2026-09-23 - NVDA - Alibaba Zhenwu V900 Q1 2027 Mass Production - news]]: ZeroHedge — Alibaba Zhenwu V900 Q1’27 MP pull-in; China substitute roadmap colour (benches unpublished) — conviction/status unchanged on active theses.
+- [[Research/2026-09-23 - NBIS SPCX - Texas TCEQ Data Center Permit Halt - news]]: Texas Tribune — TCEQ DC permit freeze; Texas delivery-substrate timing colour for AI compute MW — conviction/status unchanged on active theses.
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — 2027 CoWoS demand ~2×; NVDA still largest buyer at 49% share — conviction/status unchanged on active theses.
+- [[Research/2026-09-23 - NVDA LRCX - ABF Substrate CPU GPU ASIC Bottleneck - news]]: AllWeather — ABF high-end bottleneck as CPUs join GPU/ASIC demand; Rubin board ASP step-up colour — conviction/status unchanged on active theses.
+
+### 2026-09-24
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: MoE four-regime map relocates inference bottleneck to scale-up sync + memory bandwidth (NVDA/CBRS-relevant)
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: CBRS wafer-scale optical path challenged as link-budget fantasy (IA [1×])
+- [[Research/2026-09-22 - SPCX NBIS NVDA - TrendForce US Data Center Power Gap - news]]: Power-capacity colour for accelerator demand durability through 2027; 2028 US grid cross
+- [[Research/2026-09-24 - NBIS NVDA - Nscale ByteDance Spring 73pct Norway B200 - news]]: FT/TNW — Nscale Norway B200→ByteDance Spring; overseas-rental channel colour for advanced GPUs — not unit/ASP print — conviction/status unchanged on active theses.
+
+### 2026-09-26
+- [[Research/2026-09-23 - NBIS NVDA SPCX - SemiAnalysis ClusterMAX 3.0 GPU Cloud Rating - deep-dive]]: SemiAnalysis ClusterMAX 3.0 — NVDA Balance-Sheet-as-a-Service moat into Platinum neoclouds; Hopper→GB ops cliff; Vera Rubin migration easier — accelerator financing/ops colour — conviction/status unchanged on active theses.
+- [[Research/2026-09-23 - TSM CRWV NVDA - Semi Doped Daily Update September 23 - news]]: Semi Doped 23 Sep — Supermicro begins shipping Nvidia Vera Rubin NVL72 racks — next-gen Rubin production delivery colour — conviction/status unchanged on active theses.
+
+### 2026-09-27
+- [[Research/2026-09-27 - NVDA 000660 - Bernstein Huawei Ascend 50pct China Share - news]]: Bernstein — Huawei Ascend ~50% vs Nvidia ~8% China AI-accelerator share; 1.6M Ascend dies 2026 via SMIC — China captive domestic-champion colour for accelerator sleeve — conviction/status unchanged on active theses.
+- [[Research/2026-09-27 - NVDA SPCX - Musk Colossus 2 1p21M Nvidia GPUs YE - news]]: Musk — Colossus 2 550k→1.21M Nvidia GPUs YE26; fiber-switch / power as binds vs chip supply — concentrated frontier demand colour — conviction/status unchanged on active theses.
+
+### 2026-09-29
+- [[Research/2026-09-29 - NBIS NVDA - Anthropic Cloud Neocloud Contracts 180B - news]]: Anthropic >$180B contracted cloud/neocloud value on Nvidia stack + Rubin ~$40B/GW colour — accelerator offtake — conviction/status unchanged on active theses.
+- [[Research/2026-09-29 - NVDA MRVL - TPU v7 Inferact Beats GB200 56pct - news]]: Inferact TPU v7 megakernels ~56% better low-batch decode vs stock-vLLM GB200 on Kimi K3 — custom vs Nvidia inference software-unlock colour — conviction/status unchanged on active theses.
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 adds Server CPUs to Radar at 25–30W vs 16–20; Muse persistent-VM CPU-vs-GPU fork — host-CPU mix colour for accelerator sleeve — conviction/status unchanged on active theses.
+- [[Research/2026-09-30 - NVDA NBIS PLTR - SEMIVISION When Machines Can Do Everything - deep-dive]]: SEMIVISION/Hassabis — world-simulation + leverage-dispersion demand-intensity frame above FLOPs race — accelerator demand-quality colour — conviction/status unchanged on active theses.
+- [[Research/2026-09-30 - SPCX NBIS NVDA - Anthropic IPO 518B Compute SpaceX 845B - news]]: InvestmentNews/Reuters — Anthropic confidential IPO: $518B compute bill + SpaceX Colossus offtake mostly 90-day cancellable (~$84.5B Nvidia-based through 2029 colour) — duration/cancel risk vs covered campus narrative — conviction unchanged.
+- [[Research/2026-09-30 - NVDA - Record 150B Share Buyback Authorization - news]]: TechRepublic — board adds record +$150B repurchase (remaining auth ~$235B through ~FY2028) — FCF/capital-return confidence colour, not growth-reinvestment exhaustion — conviction unchanged (high).
+- [[Research/2026-09-30 - NVDA - RTX PRO 5500 China Export Prospects - news]]: Asia Times/The Information — post Trump–Xi summit, MIIT surveying ByteDance/Alibaba/Tencent on RTX PRO 5500 purchases; narrow China reopen path vs guided-zero DC compute — conviction unchanged (high).
+
+### 2026-10-01
+- [[Research/2026-10-01 - NVDA NBIS - CoreWeave Vera Rubin Cognition Production - news]]: CoreWeave Vera Rubin NVL72 + Cognition production — Rubin platform commercial ramp colour — conviction/status unchanged on active theses.
+- [[Research/2026-10-01 - MRVL NVDA - Huawei Hi-ONE NPO Ascend 960 Open CPX - deep-dive]]: LeiPhone — Huawei Ascend 960 SuperPoD + Hi-ONE NPO — China accelerator/optics competitive colour vs NVDA stack — conviction/status unchanged on active theses.
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — AMD World Labs $8.2B + Nvidia Open Agent Safety/OpenShell + Cerebras×Gimlet — stack/agent/competitive colour — conviction/status unchanged on active theses.
+- [[Research/2026-09-30 - NVDA NBIS - BEP DevDay Cheaper AI Faster Agents - deep-dive]]: BEP DevDay — Sol cost-per-task framing + Dots always-on agents; Expansion vs Efficiency NVIDIA demand ledger still open — conviction/status unchanged on active theses.
+- [[Research/2026-10-02 - NVDA - Tencent Oracle 100k GPUs SE Asia Lease - news]]: DCD/FT — Tencent ~100k GPUs via Oracle SE Asia 5yr/~$7bn (unconfirmed) — offshore export-control workaround demand colour — conviction/status unchanged on active theses.
+- [[Research/2026-10-02 - NBIS - GPU Cloud Sept 2026 Rates Glut Falsified - deep-dive]]: DataStorage Sept 2026 — cloud GPU rental still rising; hyperscaler/neocloud absorb NVDA DC slice; glut falsified — conviction/status unchanged on active theses.
+- [[Research/2026-10-02 - 000660 - Samsung HBM4 Base Die Foundry Loss Narrow - news]]: Samsung HBM4 captive base-die loss-narrowing — supplier dual-source colour into Vera Rubin HBM — conviction/status unchanged on active theses.
+
+### 2026-10-03
+- [[Research/2026-10-03 - NVDA NBIS 000660 - Vera Rubin AgentX Serving Band - news]]: FourWeekMBA/SemiAnalysis — AgentX serving-band 1.4×–3× at 60–100 TPS vs 30–67× peak; mid-teens–low-40s factory step — accelerator TCO curve-point colour — conviction/status unchanged on active theses.
+- [[Research/2026-10-03 - MRVL NVDA - Vultr HPE Helios Open Ethernet UALoE - news]]: HyperFRAME — Vultr $1.2B HPE Helios open-Ethernet/UALoE 2027–28 vs installed Rubin base — open-fabric competitive colour — conviction/status unchanged on active theses.
+
+### 2026-10-04
+- [[Research/2026-10-02 - SPCX NBIS NVDA - TrendForce Data Center Tracker Google AWS GW - news]]: TrendForce DC Tracker — most 2030 hyperscaler GW already U/C; AWS shell/fit-out industrialization — construction-velocity colour for DC attach — no conviction/status change.
+- [[Research/2026-10-04 - NVDA NBIS - Amazon GPU Rental Hike 8B Leaseback - news]]: AWS Capacity Blocks Nvidia reserved hike ~15%+ + ~$8B GB SPV leaseback talks — hyperscaler WTP + off-BS GPU funding colour for accelerator attach — no conviction/status change.
+
+### 2026-10-06
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA parametric-yield framework — clock/power/yield as economic choices; reticle-sized accelerators keep discard/down-bin/pre-assembly-test levers that wafer-scale lacks, so CBRS hardware supply/GM is yield-gated (H1 2027 inflection, IA timing). Cross-thesis: AVGO "Jalapeño design velocity" read contradicted (weak, single-source) by IA's catastrophic read of the 25% A0→B0 perf/watt delta; mildly NVDA-positive — no conviction/status change.
+- [[Research/2026-10-06 - NVDA NBIS - AM Intelligence 20B Capex 20k Rubin GPUs India Malaysia - news]]: a third Rubin buyer class (private energy-owner-as-compute-developer) outside hyperscaler capex and state budgets; ~$200K/GPU [1×: Livemint] sits above the ~$183K/GPU Foxconn all-in — no sign of Rubin system price easing for non-hyperscale buyers; financing undisclosed — no conviction/status change.
+- [[Research/2026-10-06 - NVDA NBIS - Cognition Vera Rubin 4.8x GB200 V100 Useful Life - news]]: Cognition 4.8× is a per-GPU matched-interactivity mid-point on a ~3.2×→~7.2× curve vs GB200 (RL ~3.1×→~6.8×) with the operating TPS undisclosed — record TPS/engine/metric before propagating any "N×" (AgentX rule); the 45× rollout-cost claim is unanchored; Vera CPU-side figures (>3× sandbox startup, 1.7× Terminal-Bench) name no baseline — no conviction/status change.
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]]: inference demand contains a subsidy-policy tranche (~42% of Anthropic inference compute for ~10% of revenue) — more MW per lab dollar than API math, but the first slice repriced when compute or margins tighten (MM Industry-Semis #18) — no conviction/status change.
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: the Groq suit adds legal tail to the acqui-license template (equity claims, not antitrust) that incumbents use to absorb rival inference architectures; CBRS General Compute deal is incremental — no conviction/status change.
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: rack ramp on time, with BoM inflation across every sub-GPU input (DRAM, CCL, glass cloth, wafers, power chips) — who absorbs it is the open question (NVDA Bear Case); AMD colour only — no conviction/status change.
+
+### 2026-10-10
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]]: AMD–SKH second-source ask contests Nvidia allocation privilege at the margin; Samsung OP scale contrast; small AI-PC colour.
+- [[Research/2026-10-10 - NVDA 000660 AMAT LRCX KLAC - GF TSMC 2B CoWoS Interposer Malta 1H28 - news]]: GF–TSMC Malta interposer into CoWoS — U.S. component redundancy with 1H28 ramp; near-term packaging bottleneck narrative unchanged through 2027.
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]: Counterpoint — Vera Rubin mostly stays 12-Hi HBM4; HBM intensity per GPU holds vs 8-Hi rumor.
+- [[Research/2026-10-10 - NBIS NVDA - SMM China H100 H200 Rents Still Rising - news]]: SMM China prior-gen (A100/H100/H200) rents still rising in ¥ pocket — utilisation/secondary-market colour, not Western $/GPU-hr.
+
+### 2026-10-11
+- [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]]: wafer-scale binding constraints = post-repair bin pass + repair/test cost, not spare-PE util — CBRS risk colour; GPU floorsweep comparative only — no conviction/status change.
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]]: NVHBM beachfront → compute/cache first; HBF-on-edge waits chiplet/UCIe — accelerator package land contest colour — no conviction/status change.
+- [[Research/2026-10-08 - NVDA Macro - SemiAnalysis Beijing Speed-First AI Safety - deep-dive]]: China leaves frontier open while tightening content/agents — pacing won't be matched; demand/open-weight pressure colour — no conviction/status change.
+
+- [[Research/2026-10-11 - NVDA 000660 DRAM - vLLM Vera Rubin NVL72 7.8x Throughput vs GB200 - news]]: day-0 open serving stack on Rubin NVL72 (vLLM/CUDA 13.4) + early AgentX/MLPerf deltas reinforce software-with-silicon velocity for accelerator inference economics — early collab, not shipment mix.
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: Semi Doped Oct 12: NVDA Reflection/d-Matrix; TSMC cost pass-through; Broadcom capital-not-memory
+- [[Research/2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive]]: BEP Vera CPU Part 1: agentic execution economics / cost per accepted task
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: TrendForce Radar 005: DRAM Very Tight + OCP week + Samsung HBM4/Vera
+- [[Research/2026-10-13 - NVDA - Vera Rubin OCP MGX 1.2 and Vera CPU Racks Shipping - news]]: NVDA contributes Vera Rubin rack/tray to OCP MGX 1.2 (≤250kW); Vera CPU racks shipping now — open-rack standard-setting + ship confirm vs closed Blackwell-era path.
+
+### 2026-10-14
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]]: networking attach inside a GPU win (Meta Vera Rubin) plus NIC interoperability in a TPU-native operator (Google Falcon on future ConnectX-10) — partial hedge to custom-ASIC share erosion, untested until Spectrum-X/ConnectX is named in a non-Nvidia accelerator cluster.
+
+### 2026-10-15
+- [[Research/2026-10-13 - 000660 NVDA DRAM - Damnang What Is Happening in HBM4 - deep-dive]]: HBM4 supply-mix (not demand) constraint on Rubin — qualifying 12-Hi stacks from the preferred supplier; SK top bin 2Q27 base / 2H27 redesign [1×: Damnang est.]. Cross-thesis sweep: NVDA supply-mix risk validated; AMD Insight #5 (HBM capacity-per-package) contradicted at the margin by SK 8-Hi-only sourcing — Tier B Log on AMD.
+- [[Research/2026-10-15 - 000660 NVDA - HBM4 Contract Prices Plus 121pct AMD Seoul Supply Scramble - news]]: HBM4 +121% contract path + AMD Seoul scramble — accelerator BOM/allocation binding into 2027.
+
+### 2026-10-17
+- [[Research/2026-10-17 - NVDA NBIS - OpenAI Revenue Cut 20B Anthropic Q3 16.8B - news]]: Anthropic Q3 $16.8B (+45% QoQ) vs OpenAI ~$20B 2026 rev cut / IPO delay — frontier lab mix/timing; soft accelerator demand adjacency.
+
+### 2026-10-18
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]]: custom silicon shifts who collects margin, not how much is spent (margin-transfer framing).
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: memory share of rack is a direct tax on GPU units per capex dollar in a slow-growth 2028.
+- [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]]: packaging governor loosening at the margin.
+
+### 2026-10-19
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]]: Vera repositioned as standalone "agentic CPU" racks (monolithic, single-thread-first) → the agentic CPU contest moves from core density to GPU idle time per agent step. Cross-thesis sweep: AMD Bull #3 contradicted (Risk 5a), ARM mixed (ISA share up, AGI CPU rival), INTC host slot separate.
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]]: TPU becomes a financeable leased asset outside Google Cloud (~1.5 GW, Broadcom-guaranteed senior) → custom-silicon share ceiling lifts beyond Google capex; NVDA Risk 2 sub-bullet; incrementality vs the $125.2B lease commitment unresolved.
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]]: neocloud credit (~15% CoreWeave unsecured, ~6.3x leverage) becomes the marginal-capacity pricer — financing-cycle warning for GPU demand at the margin, no order effect.
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]]: Nvidia-designed NVHBM base die absorbs the memory controller → GPU die area freed for compute; base die, GPU and CoWoS all on TSMC.
+
+### 2026-10-20
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]]: the most concrete third-party sizing of ASIC share gain this month (Nvidia 58%→41% of HBM bits) arrives with Nvidia's absolute HBM and unit lines raised → share-of-wallet, not volume. AMD validated (7%→12%).
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]: custom-silicon supply (EMIB-T yield, TPU v7 allocated external) rather than demand binds into 2027, slowing the TPU-displaces-Rubin path by about a quarter.
+- [[Research/2026-10-19 - NVDA NBIS MRVL - AWS TorchNeuron Native PyTorch Backend Takes Aim at CUDA Default - news]]: the software-moat attack moves into PyTorch's device plumbing (PrivateUse1 + upstream patches), a switching-cost attack that bites first on price-sensitive start-up inference. Cross-thesis sweep: NVDA software-moat leg contradicted mildly (logged on NVDA Risk 2); AMD/AVGO validated weakly.
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: 2027 GPU output capped by HBM (+27% bits) and N3, not datacenter readiness; pre-secured HBM is the edge vs ASIC peers.
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: GPU Balanced, Rubin / MI450 ramp gradually from 4Q26.
+- [[Research/2026-10-20 - NVDA - ByteDance Alibaba Tencent Order 35B RTX PRO 5500 Against 3M Global Cap - news]]: China RTX PRO 5500 orders ~2x Nvidia's 2027 output; 5–10% fill.
+- [[Research/2026-10-20 - NBIS NVDA AVGO - Anthropic Updated S-1 80p7B Half-Year Loss 750B Compute Tab - news]]: Anthropic tab skewed to TPU/Broadcom and hyperscaler clouds; explicit Nvidia rental ≤~14%.
+- [[Research/2026-10-20 - NVDA NBIS - AWS Early Rack Receipt Buys GB300 Racks Then Waits for Power - news]]: AWS Early Rack Receipt ~$5B GB300 + ~$3B/month.
+
+### 2026-10-22
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]]: DSX Pods: seven Rubin NVL72 racks per container, ~1 month arrival-to-tokens.
+- [[Research/2026-10-21 - SPCX NVDA - SpaceX 10GW 2027 Compute Target 440k Vera Rubin Cluster - news]]: SpaceX 440k Vera Rubin cluster by end-Q2'27.
+
+### 2026-10-23
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: Nvidia six-supplier prepays: substrates 2.5×, Amkor interposer >300%, test 2×, CPO engines 15×; $279B commitments.
+- [[Research/2026-10-22 - NBIS NVDA CRWV - Jensen Huang Neocloud Demand Off the Charts but Capital Is Scarce - news]]: Huang: GPU residual value as financeable asset class.
+
+### 2026-10-24
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: MS $1.6T 2027 AI capex intact, NVDA top beneficiary; Tesla ~$5B cut ≈0.3% [est.].
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: Physical AI revenue runs on three clocks (dev compute / per-unit content / installed-base usage); large-cap semis rerate on growth duration not EPS; no bottleneck layer named — sector read unchanged.
+
+### 2026-10-25
+- [[Research/2026-10-23 - NVDA NBIS 000660 DRAM SNDK 285A AMZN - Jassy Says AWS Sold Out 2026 Largely 2027 and a Chunk of 2028 Ahead of Q3 Print - news]]: Trainium pitched as Graviton repeat at AWS.
+- [[Research/2026-10-22 - SPCX NVDA TSM - Taiwan Semiconductor Wants In on SpaceX Terafab Only If It Runs the Fab - news]]: Musk: SpaceX gets 'very small percentage' of Nvidia 2027 GPUs.
+- [[Research/2026-10-24 - NVDA NBIS CRWV - Nvidia AI Guarantees 108.5B Gross Exposure SB Energy OpenAI Backstop - news]]: Nvidia contingent guarantee stack $108.5B.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: >$60B/GW, ~15% unsecured neocloud yields, financing needs hyperscaler/lab offtake; substrates #2 and optics #3 bottlenecks; 2026 WFE ~$155B.
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]]: Google Cloud A5X Vera Rubin NVL72 GA in November; planned tiered KV-cache offload beyond HBM.
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: Substrate lead times 48–56 wks, MLCC 35 wks; Nvidia ~₩2tn into SEMCO; MS $14.3B HP-substrate capex tally (SEMCO ~35%), capacity after 2H28 — SEMCO share row flagged as contradicted.
+
+### 2026-10-27
+- [[Research/2026-10-26 - NVDA 000660 MRVL - Nvidia Quietly Lowers Vera Rubin HBM4 Bandwidth Up to 26pct NVLink Speeds Also Reduced - news]]: Nvidia's quiet Rubin despec (HBM4 −13%, NVLink 6 −17%, NVL8 −26%) is memory/SerDes physics pacing the ramp, not demand; 50 PF NVFP4 unchanged.
+- [[Research/2026-10-26 - SPCX NVDA NBIS - SpaceX Locks In 40B GPU Financing Deal With Apollo - news]] + [[Research/2026-10-26 - SPCX NVDA NBIS - Measured AI SpaceXSI Compute Ramp Highly Confident 13 GW YE2027 - deep-dive]] + [[Research/2026-10-26 - SPCX NVDA NBIS MRVL - Anthropic Files S-1 417B Compute Commitments - news]] + [[Research/2026-10-25 - NBIS NVDA CRWV - H100 Rental Prices Spiking Even as Wall Street Worries About an AI Bubble - news]]: Rubin demand is funded but increasingly lease/credit-financed; Anthropic Nvidia-based capacity ~$206bn (~⅓) vs ~61% custom/hyperscaler silicon; H100 rents rising.
+
+### 2026-10-28
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]]: Meta dual-sources Nvidia (Vera Rubin full stack, $3B check) and AMD (Helios in test, $1B check) — vendor equity as allocation price.
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]]: Google TPU enters OCI from 2027 plus Cerebras and SambaNova → first non-Google hyperscale TPU channel; decode slot contestable inside Nvidia's customer base.
+
+### 2026-10-29
+- [[Research/2026-10-27 - AMD NVDA 000660 MU META - Damnang Can AMD Beat NVIDIA Part 2 Rubin HBM4 Downgrade - deep-dive]]: Rubin HBM4 cut flips per-GPU bandwidth (+21%) and scale-up (+20%) leads to MI455X; Meta–AMD paper = first hyperscaler production training on AMD plus AI-agent kernel porting at ~1/10 the time → software moat erodes at the porting layer, not at rack-scale collectives; HBM4 allocation becomes AMD's binding constraint on the ~4%→~8% share path [est.: Damnang].
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: Oracle: multi-GW Vera Rubin + GA standalone Vera CPU instances; Acceleron replaces some Nvidia networking; HGX NVL8 on Xeon 6 hosts (volume up, Nvidia attach per GW down).
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]]: Alphabet: TPU becoming a merchant system (Oracle, Crux AI, customer DCs, TorchTPU) funded via inventory/OCF — capex-share trackers undercount TPU; GOOGL supply-constrained, renting third-party compute.
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]]: Microsoft: ~75% short-lived GPU/CPU capex, H2 acceleration; bookings −12%, RPO flat $677B (2027–28 durability question).
+

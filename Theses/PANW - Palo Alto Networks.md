@@ -6,7 +6,8 @@ status: active
 conviction: medium
 sector: Cybersecurity
 ticker: PANW
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5040
 ---
 > [!question] 2026-05-31 → Addressed 2026-05-31
 > **Prompt:** *What is the driver of the stock price increase in the last 3months*
@@ -328,11 +329,11 @@ PANW's platform play aims to own the full value chain, from threat intelligence 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$295B | $313B market cap (~$384/sh), up ~170% from the $116B / ~$163 thesis-creation anchor and +41% from the July-12 $222B refresh. Per-share price isn't a tracked row here |
-| EV/Revenue | ~25.7x | On $11.42B FY2026 guided revenue (FQ3 raise); EV $313B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone). TTM EV/S 29.5x |
-| Revenue Growth | 24% | ~15% organic ex-acquisitions (FQ3 raised headline FY26 to +24% / $11.42B); watch for reacceleration to 20%+ |
-| Gross Margin | ~70% | Down from ~77%; "platformization tax" + acquisition integration costs |
-| FCF Yield | ~1.4% | ~$4.3B TTM FCF / $313B market cap (~1.4% yield): yield compressed on the $222B→$313B re-rate, not an FCF miss |
+| Market Cap | ~$326B | $313B market cap (~$384/sh), up ~170% from the $116B / ~$163 thesis-creation anchor and +41% from the July-12 $222B refresh. Per-share price isn't a tracked row here |
+| EV/Revenue | ~28.3x | On $11.42B FY2026 guided revenue (FQ3 raise); EV $313B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone). TTM EV/S 29.5x |
+| Revenue Growth | +24.5% | ~15% organic ex-acquisitions (FQ3 raised headline FY26 to +24% / $11.42B); watch for reacceleration to 20%+ |
+| Gross Margin | ~70.4% | Down from ~77%; "platformization tax" + acquisition integration costs |
+| FCF Yield | ~1.3% | ~$4.3B TTM FCF / $313B market cap (~1.4% yield): yield compressed on the $222B→$313B re-rate, not an FCF miss |
 | NGS ARR | $6.3B (+33% YoY) | 28% organic; FY2026 guide $8.52-8.62B (+53-54%); target $20B by FY2030 |
 | RPO | $16.0B (+23% YoY) | Forward contracted revenue backlog; key leading indicator |
 | Operating Margin | 6.0% | Value is FMP GAAP TTM (9.65%), not non-GAAP: cell left as labeled; FQ3 FY26 non-GAAP op-margin guide is 28.9-29.2%. Do not read 9.7% as a 21pp collapse |
@@ -429,7 +430,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (cybersecu
 - [[Research/2026-08-07 - Citrini Protection Matters Cybersecurity Winners - deep-dive]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$288B→~$326B (Δ13.3). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$312B→~$288B (Δ-7.8). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$332B→~$312B (Δ-6.1). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$325B→~$332B (Δ2.2). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: EV/Revenue ~26.9x→~28.3x (Δ5.2). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$309B→~$314B (+1.6%). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$295B→~$309B. Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~27.4x forward→~25.7x. Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20260902-215830)]]
 - Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Revenue Growth 15% FY2026 guided→24%. Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20260902-214219)]]

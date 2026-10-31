@@ -7,7 +7,8 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: CBRS
 source: Cerebras Systems S-1 / IPO prospectus (Apr–May 2026); Q1 2026 results (23 Jun 2026); web research 2026-07-09
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 22515
 ---
 
 # CBRS - Cerebras Systems
@@ -127,6 +128,8 @@ The cost test adds duplicated model-weight residency, network/EFA capacity, orch
 
 ## Industry Context
 
+**I/O topology confidence (IA, Sep 2026):** Post–Hot Chips, IA raises confidence that Cerebras I/O is a parallel NoC extension on the same doubled clock domain (est. ~200→~400 MHz on CS-3), but shoreline I/O density (~0.0056 Tbps/mm vs ≥1 Tbps/mm SerDes) still requires remediation via SkyeChip custom interface IP — architecture clarity up, packaging/serialize path still open. [1×: Irrational Analysis] *(propagated 2026-09-17)*
+
 Cerebras sits at the **merchant AI-accelerator layer**, one rung above TSMC (fabrication: it rents wafer-scale 5nm with no LTA and no fallback foundry) and against Nvidia (~75% share), AMD (5–8%), hyperscaler ASICs (Google TPU v7, AWS Trainium 3, Meta MTIA, Microsoft Maia), and inference specialists (Groq (now Nvidia), SambaNova, d-Matrix, Etched). Per the vault sector note, Cerebras + all sub-scale specialists together are **<1% of merchant accelerator revenue**, "structurally capped by CUDA ecosystem + hyperscaler ASIC preference."
 
 **The chosen battleground is fast inference / decode**, precisely the sector's open question #4: *does SRAM-first inference silicon fragment the inference market faster than Nvidia's segmentation framing assumes?* The pivotal 2026 datapoint is Nvidia's ~$20B Groq licensing/acquihire (Dec 2025), which both validated wafer-scale-style SRAM-first decode and installed a Nvidia-owned occupant in the niche.
@@ -165,11 +168,11 @@ The fixed-cost penalty is (F/N) per request. Using the earlier **$0.003405** WSE
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$39.1B | Down ~54% from 14 May 2026 ATH $386 / ~$95B first-day peak; IPO raised ~$6B (largest semiconductor IPO on record) |
-| EV/Revenue | ~95–100x trailing (FY25 rev $510M); ~63x on Q1-26 annualized (~$770M run-rate) | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
-| Revenue Growth | +76% YoY | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
-| Gross Margin | 35% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
-| FCF Yield | -2.3% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
+| Market Cap | ~$26.4B | Down ~54% from 14 May 2026 ATH $386 / ~$95B first-day peak; IPO raised ~$6B (largest semiconductor IPO on record) |
+| EV/Revenue | ~54.8x | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
+| Revenue Growth | +75.7% YoY | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
+| Gross Margin | 34.8% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
+| FCF Yield | -2.9% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
 
 Supplemental: RPO $24.6B (≈48x FY25 revenue; 15% ≤24mo / 43% mo25–48 / 42% post-2029). Cash $701.7M (YE25). Analyst avg 12-mo PT ~$291 (range $209–$340), 10 buy / 0 sell.
 
@@ -200,6 +203,7 @@ At ~100x trailing sales into a mid-November 2026 lockup that releases 60M+ (up t
 - **OpenAI capacity/datacenter milestones (2026–2030)**: recognition cadence vs. the 15%/24-month schedule (both directions).
 - **TSMC long-term-agreement announcement (positive)** or delivery slippage (negative).
 - **U.S. export-policy action toward Gulf sovereign AI**: negative tail risk on >80% of revenue.
+- **H1 2027 hardware revenue / GM inflection as CS-4 reaches volume (IA's falsifiable timing)**: an inflection supports the yield-relief read; no inflection pushes margin recovery out to WSE-4 sub-wafer voltage/clock domains (both directions) [1×: IA].
 
 ## Risks
 
@@ -209,6 +213,7 @@ At ~100x trailing sales into a mid-November 2026 lockup that releases 60M+ (up t
 - **No durable moat**: Nvidia/AWS/Google replicate fast decode; 75x R&D disadvantage; the speed edge commoditizes to a price-competitive tier.
 - **Margins never inflect**: pass-through revenue inflates the top line without economics; cloud GM fails to stabilize; profitability stays out of reach.
 - **TSMC single-source, no LTA**: allocation squeeze behind Apple/Nvidia in the N3/N2 queue directly misses backlog milestones.
+- **Parametric yield gates hardware supply and GM, not demand**: every WSE wafer must pass at all 84 reticles with no discard or down-bin lever and no cheap pre-assembly system test, so shippable CS systems and hardware GM are set by product-level yield; CS-4's enclosure (power delivery, cooling) is the first relief valve, while finer voltage/clock domains (DVFS, decoupled clocks, PVT-tolerant cells) can only arrive with WSE-4. IA puts the hardware revenue/GM inflection at H1 2027 [1×: IA, partly the author's guesses] ([[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]).
 
 *Position risks (thesis right, stock still falls):*
 - **Lockup supply cliff (Nov 2026)** into a stock already −54% from peak; ~100x sales leaves no margin for a miss.
@@ -253,6 +258,7 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 - **[[Industry - Semiconductors]] #8: Architecture transition remaps the bottleneck:** FIRES at the decode boundary. Hypothesis to test: WSE earns its cost as a low-batch, high-utilization decode tier while cheaper parallel silicon handles prefill and batch; AWS’s Trainium3/CS-3 split is the commercial proof. It fails if GPU batching, KV compression or another SRAM accelerator closes the latency gap without the 7.8× token premium.
 - **[[Generalist - Overview]] [G-14]: Jevons / latent demand:** FIRES conditionally on latency elasticity, not token elasticity. Sub-$0.01 requests can justify a premium when they remove human waiting and enable more reasoning loops; unattended workloads do not. Track whether faster inference raises useful completed tasks per user rather than merely token volume.
 - **Evidence update (2026-07-09 batch-3 pass, same-day web sweep):** two corrections and a scoreboard. (1) Insight #1 ("field just cleared / last independent") is REFUTED at the margin: SambaNova first-closed a $1B Series F at $11B valuation on **Jul 8** (5 months after its Series E; Intel acquisition talks died); a second funded independent inference pure-play exists. (2) The binding constraint moved off the thesis map. Management: "demand is not the constraint, supply is not the constraint, **the constraint is data centers**"; Q2 GM guided down to 36–38% (from 46.5%) on 10–15pp of third-party-DC rental drag; a failure mode (buildout execution Q3'26–Q4'27) the thesis doesn't enumerate, while partially defusing the TSMC-allocation risk (#6). Also: OpenAI's Jalapeño (Jun 24, Broadcom-built, end-2026 deployment) converts the in-house-silicon risk from speculation to shipping hardware. Scoreboard: HIGH 0/3 (UAE mix 86%→74% improving; cloud GM 53% = one of two quarters; OpenAI rev $16.9M of $300M bar), LOW 0/3 (Rubin+Groq 35x/MW claim is the closest, resolves 2H26), CLOSE 0/3 (RPO grew to $25.0B). Cash-fragility bear leg weakened (~$8B+ post-IPO liquidity vs thesis's $701.7M figure; update Key Metrics); reflexivity line: July low $160.81 sits ~7% above the thesis's <$150 lockup-inversion marker, with 60M+ shares unlocking around the ~Sep Q2 print, earlier than the mid-Nov framing.
+- **[[Industry - Semiconductors]] #8 · bottleneck remap, supply side (2026-10-06):** FIRES. Hypothesis to test: wafer-scale removes the chip-to-chip interconnect bottleneck but relocates the binding constraint to whole-wafer parametric yield and system-level test (84 reticles, none of the discard / down-bin / pre-assembly-test levers), so hardware GM and unit supply are yield-gated rather than demand-gated. This sits in tension with the 2026-07-09 management line "supply is not the constraint" recorded above. Falsifier: hardware GM inflects in H1 2027 once CS-4 is in volume. Single-source (IA), partly speculative (per [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]).
 
 ## Related Research
 
@@ -272,8 +278,41 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 - [[Research/2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news]]: parametric-yield / shmoo print; 20% compound-yield model not updated; Vicor current-multiplier colour
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: CS-6 hybrid-bonded DRAM on SRAM wafer as capacity fix for SRAM-only decode
 
-## Log
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA bonus roast — on-wafer integrated laser + thermally biased modulators + Si/SiN waveguide loss as link-budget fantasy
 
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Gimlet 100 MW Cerebras inference + CS-4 launch partner
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA parametric-yield framework; 84-reticle pass with no binning lever; CS-4 clock-double read as enclosure moving WSE-3 up the V/F curve; H1 2027 HW GM inflection timing
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct (DCD): General Compute multi-year Cerebras deployment agreement; value undisclosed
+
+- [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]] — Damnang: marketing 164×/spare-PE util ≠ shipment yield; binding metrics = post-repair wafer pass at target bin + repair/test cost/good wafer; cluster/parametric/Turbo tighten timing
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]] — Oracle to offer Google TPUs in OCI from 2027 ('multi-year, multi-gigawatt', unsized) plus Cerebras CS-4 and SambaNova SN50 (GPU prefill / RDU decode); first non-Google hyperscale TPU channel
+
+## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$26.8B→~$26.4B (Δ-1.5). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$33.8B→~$26.8B (Δ-20.7). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$41.3B→~$33.8B (Δ-18.2). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -2.1%→-1.8% (Δ0.28). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$49.3B→~$43.3B (Δ-12.3). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$42.4B→~$49.3B (+16.2%). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA — wafer-scale optical I/O roast (thermal bias + waveguide loss) adjacent to interconnect questions, not WSE/SRAM print — conviction impact: unchanged
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 1 material. Largest Δ: EV/Revenue ~95–100x trailing (FY25 rev $510M); ~63x on Q1-26 annualized (~$770M run-rate)→~53.5x. Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Market Cap ~$48.7B (7 Jul 2026; ~$176/sh)→~$39.1B. Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20260902-220252)]]
 ### 2026-07-09
@@ -319,3 +358,21 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 
 ### 2026-08-29
 - [[Research/2026-08-26 - NVDA AVGO 000660 SNDK - Jasons Chips Hot Chips Day 3 Jalapeno - deep-dive]]: CS-6 hybrid-bonded DRAM on the SRAM wafer is framed as the capacity fix for SRAM-only decode (Insight #3 direction); CS-4 ignored — conviction unchanged (low).
+
+### 2026-09-17
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: IA — Cerebras I/O confidence pre–Hot Chips 70% → post 100% on parallel NoC extension / shared clock domain; shoreline density still far below SerDes; SkyeChip custom interface IP as remediation — conviction unchanged.
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Gimlet Cloud × Cerebras 100 MW wafer-scale inference + CS-4 launch-partner into 2027 — Western multisilicon deployment colour vs UAE concentration — conviction unchanged.
+
+### 2026-10-06
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA — parametric (product-level) yield across 84 reticles, with no discard/down-bin lever and no cheap pre-assembly test, is the binding hardware-supply/GM constraint; CS-4 enclosure = first relief, WSE-4 voltage/clock domains = structural fix; H1 2027 HW GM inflection is IA's timing. No Conviction Trigger keyed to HW GM (no touch) — conviction unchanged (low).
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: incremental customer diversification (value undisclosed) — no trigger — conviction unchanged (low).
+
+### 2026-10-11
+- [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]]: Damnang model (not fab yield) — core-count repair ≈ GPU floorsweep at blog D0; cluster bypass + spatial Fmax + Turbo can fail timing after PE count clears; watch post-repair pass + test cost — conviction unchanged (low).
+
+### 2026-10-28
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]]: named 2027 hyperscale channel (OCI CS-4) but no customer or volume → consistent with 'conversion unproven' — conviction unchanged (low).

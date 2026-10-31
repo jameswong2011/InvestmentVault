@@ -1,0 +1,4 @@
+interface:
+  display_name: "Event Sweep"
+  short_description: "Sweep Quartr events into Daily Intel"
+  default_prompt: "Use $event-sweep to triage this week's Quartr events."

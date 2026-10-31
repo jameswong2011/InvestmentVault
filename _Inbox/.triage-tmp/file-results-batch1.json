@@ -1,0 +1,70 @@
+{
+  "batch": 1,
+  "filed_at": "2026-09-22T16:05+07",
+  "machine": "Alexs-iMac.local",
+  "machineId": "e53c24c3-b8aa-483f-a845-e9b678a43d79",
+  "vault": "/Users/alexcohen/InvestmentVault",
+  "sync_graph": "deferred_to_parent_after_SMM",
+  "conviction_status_changed": false,
+  "notes": [
+    {
+      "draft": "_Inbox/.triage-tmp/cxmt-g5-dram-mass-production.md",
+      "research_path": "Research/2026-09-22 - DRAM 000660 - CXMT G5 Mass Production 24Gb LPDDR5X - news.md",
+      "source": "https://www.reuters.com/world/asia-pacific/chinas-cxmt-says-new-memory-chip-platform-enters-mass-production-2026-09-20/",
+      "source_type": "news",
+      "dedup": "NO_MATCH",
+      "body_words": 2154,
+      "source_words": 990,
+      "verdict": "ADVISORY",
+      "advisory_flags": ["#13 title-URL overlap 19% < 50%"],
+      "floor_ok": true,
+      "kept": true
+    },
+    {
+      "draft": "_Inbox/.triage-tmp/mrvl-2nm-optical-ecoc-demos.md",
+      "research_path": "Research/2026-09-22 - MRVL - ECOC 2nm Optical Demos 3.2T CPO - news.md",
+      "source": "https://biztechweekly.com/at-ecoc-2026-marvells-2nm-optical-demos-point-toward-3-2t-ai-networks-not-yet-deployments/",
+      "source_type": "news",
+      "dedup": "NO_MATCH",
+      "body_words": 1638,
+      "source_words": 983,
+      "verdict": "PASS",
+      "advisory_flags": [],
+      "floor_ok": true,
+      "kept": true
+    },
+    {
+      "draft": "_Inbox/.triage-tmp/spcx-grok-4-7-launch.md",
+      "research_path": "Research/2026-09-22 - SPCX - Grok 4.7 Launch Token Pricing - news.md",
+      "source": "https://x.ai/news/grok-4-7",
+      "source_type": "news",
+      "dedup": "NO_MATCH",
+      "body_words": 1212,
+      "source_words": 788,
+      "verdict": "PASS",
+      "advisory_flags": [],
+      "floor_ok": true,
+      "kept": true
+    },
+    {
+      "draft": "_Inbox/.triage-tmp/pltr-uk-police-nectar-drop.md",
+      "research_path": "Research/2026-09-22 - PLTR - UK East Midlands Project Nectar Drop - news.md",
+      "source": "https://democracyforsale.substack.com/p/revealed-five-police-forces-to-drop-db0",
+      "source_type": "news",
+      "dedup": "NO_MATCH",
+      "body_words": 1110,
+      "source_words": 685,
+      "verdict": "ADVISORY",
+      "advisory_flags": ["#13 title-URL overlap 10% < 50%"],
+      "floor_ok": true,
+      "kept": true
+    }
+  ],
+  "summary": {
+    "filed": 4,
+    "skipped_dedup": 0,
+    "blocked": 0,
+    "pass": 2,
+    "advisory_floor_ok": 2
+  }
+}

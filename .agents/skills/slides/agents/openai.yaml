@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investor Slides"
+  short_description: "Ingest investor decks from Quartr"
+  default_prompt: "Use $slides to pull NVDA's latest earnings deck from Quartr."

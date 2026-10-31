@@ -7,7 +7,7 @@ conviction: medium
 sector: Optical Networking & Photonics
 ticker: COHR
 source: FQ4'26 earnings (2026-08-12) + [[Research/2026-08-08 - LITE COHR Laser Market Repriced by Scale-Up CPO - deep-dive]] + PhotonCap/Irrational Analysis Q4 FY26 recaps + web research
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # COHR — Coherent Corp
@@ -63,7 +63,7 @@ Coherent is the vertically integrated #2 of the AI-optics supercycle, the only c
 
 - **If NVIDIA is the swing buyer across a LITE+COHR dual-source, what share of COHR datacenter revenue is NVIDIA-attributed, and what happens when Lumentum's Greensboro 6-inch lands mid-2028?** Customer concentration is undisclosed. Answered by a 10-K/10-Q concentration line and by the Greensboro ramp cadence, the moment NVIDIA can rebalance toward the higher-yield vendor.
 
-- **Does VCSEL-based CPO/NPO (PhotonLink) ship at a workable datarate, or is management chasing 200G-PAM4-on-VCSEL that fails GR-468 reliability?** The optimal VCSEL CPO/NPO rate is 32G/64G NRZ; 200G PAM4 on a VCSEL is an engineering dead-end. Answered by the PhotonLink product spec and reliability qualification.
+- **Does VCSEL-based CPO/NPO (PhotonLink) ship at a workable datarate, or is management chasing 200G-PAM4-on-VCSEL that fails GR-468 reliability?** The optimal VCSEL CPO/NPO rate is 32G/64G NRZ; 200G PAM4 on a VCSEL is an engineering dead-end. Answered by the PhotonLink product spec and reliability qualification. → *Partially answered 2026-10-23: industry micro-VCSEL demos run at ~25–26G, deliberately below the ~50G capability, consistent with the 32G/64G NRZ optimum and against 200G PAM4-on-VCSEL ([[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]); PhotonLink's own spec and GR-468 qualification remain open.*
 
 - **Is COHR's yield ceiling upstream and outside its control: merchant/Sumitomo 6-inch InP substrate with poor uniformity, given AXT 6-inch is still R&D?** If the binding constraint is wafer uniformity rather than COHR's process, the margin gap does not close until AXT ships uniform 6-inch. Answered by AXT 6-inch shipment timing and COHR substrate-sourcing disclosure.
 
@@ -114,12 +114,12 @@ Coherent spans **five of the six optical strata**: III-V epitaxy/substrate, EML/
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$53.2B | At ~$326 (2026-08-14); ~24% below $426.89 ATH (2026-06-02); +214% 52-wk |
-| EV/Revenue | ~7.8x | EV ~$64.4B (net debt ~$0.6B); FY26 rev $7.12B; FY27E ~$9.5–10B |
+| Market Cap | ~$46.0B | At ~$326 (2026-08-14); ~24% below $426.89 ATH (2026-06-02); +214% 52-wk |
+| EV/Revenue | ~8.1x | EV ~$64.4B (net debt ~$0.6B); FY26 rev $7.12B; FY27E ~$9.5–10B |
 | Revenue Growth | +22.5% YoY | DC&Comms +58.6% YoY (79% of mix); FQ1'27 guide $2.2–2.4B; >$3B/qtr target by end-FY27 |
 | Gross Margin | 37.5% | vs LITE 50.4%; FQ1'27 guide 39.5–41.5%; >42% investor-day target |
-| FCF Yield | -1.9% | FY26 FCF −$1.02B (OCF $79.5M − capex $1.1B); inventory $1.44B→$2.58B |
-| Forward P/E | ~28.8x | vs LITE ~50x; trailing P/E ~139x |
+| FCF Yield | -2.2% | FY26 FCF −$1.02B (OCF $79.5M − capex $1.1B); inventory $1.44B→$2.58B |
+| Forward P/E | ~24.8x | vs LITE ~50x; trailing P/E ~139x |
 | Net Debt / Leverage | ~$0.6B / 0.7x | Cash $2.59B, debt ~$3.22B; deleveraged from 2.0x (NVIDIA $2B + $513M FY26 repay) |
 | NVIDIA stake | $2B / ~4% | 7.79M common @ $256.80 (Mar 2026); non-convertible; multi-year purchase commitment |
 | Order book | FY27 "booked out" | Calendar-2028 POs in hand; take-or-pay LTAs to end of decade |
@@ -130,6 +130,8 @@ Coherent spans **five of the six optical strata**: III-V epitaxy/substrate, EML/
 Hypothesis: Weak fit on [[Lens - Management and Culture]]; Gate 1 passes (InP/CPO/NPO/OCS/scale-across is a high-frequency architecture-optionality feed), Gate 2 fails because the pipeline is already in the ~44x forward multiple, the NVIDIA $2B stake, and the sell-side vertical-integration narrative; grade conversion on [G-7]/6-inch GM, not an unpriced org premium. [MC-2] 2-Oct-2025 DEF 14A: PSUs remain 100% rTSR vs S&P 1500 Electronic Equipment (FY23 vintage paid 108% at 53rd percentile); GRIP cash is 50/50 Revenue/Adj. EBITDA with no ROIC or product-volume metric; CEO ownership guideline is 3× salary; Anderson held 166,438 shares as of 3-Jun-2026 Form 4 (RSU tax-withhold, not a sale) plus four 500-share open-market buys Sep–Dec 2024 (~$175k), token rather than a clustered catalyst. [MC-7]/§4: II-VI+Coherent (1-Jul-2022) ran Networking/Lasers/Materials fiefdoms for three years; Anderson (CEO 3-Jun-2024) collapsed reporting to two product-market segments on 1-Jul-2025, sold A&D to Advent ($400M, closed 2-Sep-2025) and materials-processing tools to Bystronic (closed Jan-2026). Headcount 26,157 (FY24) → 30,216 (FY25) → 51,478 (30-Jun-2026 10-K), 89% manufacturing / 6% R&D, 44,582 APAC vs 3,719 Americas: product/functional at 10× the ~5,000 matrix ceiling. China revenue $813M / 11% of FY26 vs NA $4.63B / 65%. [MC-6]/[G-10] entropy base rate is not beaten: 6-inch has not converted to margin, and a 51k two-culture merger is the ossification reference class. Swing variable: whether two-segment collapse kills leftover fiefdoms or buries them in Industrial (21% of mix, −16% YoY).
 
 ## Bull Case
+
+**Korea optics blank (PhotonCap, Sep 2026):** Sovereign AI build names accelerators and HBM, not optical interconnect — bill for light sources/modules/CPO/OCS can accrue to US photonics names (incl. Coherent) subject to NVIDIA/OEM allocation and FCC transceiver-draft risk on China-exposed module capacity. [1×: PhotonCap] *(propagated 2026-09-17)*
 
 - **Widest copper→optics capture:** owns InP → lasers → SiPh → module → OCS → transport. As scale-out gives way to scale-up and scale-across, content per link rises across form factors and COHR captures the stack rather than a slice. PhotonLink content-parity means it wins whether CPO or NPO standardizes.
 - **6-inch cost lead converts to margin:** 4× devices, ~60% lower cost/laser, 2+ years ahead of Lumentum's Greensboro. If parametric yield converges, GM climbs toward the 42%+ target and COHR out-earns on volume, which is the entire re-rate mechanism.
@@ -202,6 +204,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]; Gate 1 passes (InP/CP
 
 ## Related Research
 
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
 - [[Research/2026-08-08 - LITE COHR Laser Market Repriced by Scale-Up CPO - deep-dive]]: source note; scale-up laser-die CAGR up to 61%, CPO/pluggable coexistence, Coherent scored slightly ahead of Lumentum on vertical integration (6.4T socketed CPO + own ELS + 6-inch)
 - [[Research/2026-08-14 - COHR LITE AAOI - PhotonCap Coherent FQ4 InP CPO - deep-dive]]: FQ4'26 call: InP as the named bind; 6-inch already > 3-inch yields; CPO/NPO content-parity; FY27 booked; $4B OCS
 - [[Research/2026-08-14 - COHR LITE - Irrational Analysis Coherent Q4 FY26 - deep-dive]]: the yield-is-bad bear; four-plot CPO-laser characterization; 6-inch ≠ parametric yield; 80% LITE vs 30–40% COHR margin
@@ -228,8 +232,40 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]; Gate 1 passes (InP/CP
 
 - [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — COHR Mispriced (thickest substance of three; ~23× 2027E); 6" InP + CPO CW Texas ramp (Dec-qtr rev claim); open gate = FCF conversion ($1.1B capex / $79.5M OCF / ~−$1.02B FCF)
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — AMS 850 nm packaging path vs COHR/LITE 1060 nm characterization latency on NPO/CPO <30 m; VI/InP seats from prior maps intact
-## Log
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA ECOC birds — Coherent CPO/NPO UHP phase-noise chart alleged intrinsic-vs-effective mislabel; claims fail 1 MHz effective / OCI MSA gate
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]] — Multiplane fewer-tier fabrics at Meta vs USFP 400G/lane multi-source pluggables
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — Micro-VCSEL demos at ~25–26G (vs ~50G capability) support the 32G/64G NRZ optimum; GaAs VCSELs take part of the 5–50 m scale-up band from InP
 
+## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$46.3B→~$46.0B (Δ-0.6). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~29.4x→~24.9x (Δ-15.2). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$62.8B→~$54.2B (Δ-13.7). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$55.4B→~$62.8B (Δ13.3). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$59.6B→~$55.4B (Δ-7.0). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~30.5x→~32.2x (+5.7%). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA — public phase-noise plot read as intrinsic (not effective) linewidth; alleged catastrophic fail of 1 MHz / OCI MSA gate vs LITE — conviction impact: unchanged (challenges CPO laser qual narrative; no named trigger; [1×: IA])
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$53.2B→~$56.4B. Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 6 metrics updated, 2 material. Largest Δ: Forward P/E ~44.6x→~28.8x. Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20260902-221219)]]
 ### 2026-08-16
@@ -252,3 +288,24 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]; Gate 1 passes (InP/CP
 
 ### 2026-09-08
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: 1060 nm fiber/GR-468 schedule tax flagged vs AMS 850 nm packaging; no FCF/VI print — conviction unchanged (medium, draft).
+
+### 2026-09-12
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: Augmented — component/metrology sleeve vs pure-play QPU; Convergence scored 3 after evidence-ladder cut (5→3); AI optics dominate returns — conviction unchanged.
+
+### 2026-09-17
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Same Korea optics blank — US lasers/modules/CPO as the unnamed third procurement layer behind GPU+HBM — conviction unchanged.
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap SiPh foundry map — COHR laser rationer beside merchant PIC/SoIC scarce layer; not foundry-economics rewrite — conviction unchanged (medium).
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang — laser content form-factor-agnostic; NPO-first then CPO path does not retire discrete laser print — conviction unchanged (medium).
+
+### 2026-10-14
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]]: Multiplane production adoption at Meta is an optics-count headwind; USFP 400G/lane multi-source form factor supports pluggable transceiver vendors — two-sided weak match — conviction unchanged (medium).
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: IA repeats the UHP linewidth failure (<1 MHz OCI-MSA spec); → LOW (hyperscaler qualifies a competitor's CPO laser) still needs a disclosed qualification, not fired — conviction unchanged (medium).
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — USFP pluggables coexist with CPO — conviction unchanged (medium).
+
+### 2026-10-23
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: VCSEL datarate Outstanding Question partially answered (industry demos ~25–26G, against 200G PAM4-on-VCSEL) — conviction unchanged (medium).
+- Cross-thesis signal via [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: InP-scarcity insight contradicted at the margin by CRDO evidence — part of the 5–50 m scale-up band shifts to GaAs micro-VCSELs; COHR hedged via high-speed VCSELs / PhotonLink multimode CPO, so the question is mix, not direction. Review §Risks/§Bear Case.

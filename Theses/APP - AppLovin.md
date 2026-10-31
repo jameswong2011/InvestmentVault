@@ -6,7 +6,8 @@ status: active
 conviction: medium
 sector: Mobile Advertising Technology
 ticker: APP
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 10403
 ---
 > [!tip] 2026-04-28 → Addressed 2026-04-28
 > **Prompt:** *Summarise the short case as compiled from short seller reports.*
@@ -124,9 +125,9 @@ Short sellers will continue publishing. The thesis-determining variable is wheth
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$312 | Down ~32% from ATH $745 (Sep 2025); 52wk range $222–$746 |
-| Market Cap | ~$105B |  |
-| Forward P/E | ~20x | On FY2026E EPS ~$14–15 |
+| Stock Price | $258.32 | Down ~32% from ATH $745 (Sep 2025); 52wk range $222–$746 |
+| Market Cap | ~$86.8B |  |
+| Forward P/E | ~16.4x | On FY2026E EPS ~$14–15 |
 | PEG Ratio | ~0.51 | Undervalued relative to growth rate |
 | FY2025 Revenue | $5.48B | +70% YoY |
 | FY2025 Net Income | $3.33B | +111% YoY |
@@ -210,7 +211,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 - [[Research/2026-05-26 - FTC Cox Media Active-Listening Ad Fraud Settlement - news]]: FTC action on deceptive ad-tech data-practice claims; adjacent to (legally distinct from) APP's open SEC data-practice probe: fabricated-capability deception vs improperly-sourced real targeting
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $267.89→$258.32 (Δ-3.6). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~16.8x→~17.0x (Δ1.3). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $274.17→$265.16 (Δ-3.3). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$101B→~$92.1B (Δ-8.8). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$104B→~$101B (Δ-3.2). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~$334→~$309.02 (-7.5%). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~$312→~$334. Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 3 material. Largest Δ: Stock Price ~$507→~$312. Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20260902-220227)]]
 ### 2026-04-28

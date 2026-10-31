@@ -57,6 +57,9 @@ The template's discipline (trace every incumbent to its origin and track how pri
 
 ## Competitive dynamics
 
+
+**2026-10-15 sync delta.** Camtek pre-announce: **YTD orders >$800M**, **2027 outlook >$800M** (~+35%) on AI advanced-packaging (Hawk/Eagle G5) — multi-year visibility print for the AP-inspection adjacency; reinforces the sector’s collision-zone framing (Camtek/Onto growth sleeve vs KLA front-end monopoly) without inventing share displacement. Per [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]].
+
 The defining fact: **these are not four companies splitting one pie. KLA is a qualification-gate monopoly at the leading-edge front end; the trio are specialists in adjacencies that are individually smaller but faster-growing, and advanced packaging is the battleground where their territories now overlap.**
 
 ### The four players
@@ -224,6 +227,8 @@ The market pays a premium-compounder multiple for KLA (30-36x forward) and near-
 
 ## Related Research
 
+- [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]]
+
 - [[Theses/KLA - KLA Corporation]]: anchor thesis; process-control intensity growth algorithm, competitive set, 5 non-consensus insights
 - [[Research/2026-03-20 - Lam Research and Applied Materials Evaluation]]: KLA process-control share, GM/OM/ROIC profile, "highest-quality compounder" framing
 - [[Research/2026-03-20 - Semis - Gemini WFE Equipment Canvas]]: KLA PC share trajectory; 8 Series / Surfscan detail; AP $950M (+70% YoY)
@@ -232,6 +237,10 @@ The market pays a premium-compounder multiple for KLA (30-36x forward) and near-
 - [[Sectors/Semiconductor Capital Equipment]]: parent WFE hub (Top-5 oligopoly, PC share, AP scaling)
 - [[Sectors/Photonic Metrology]]: sister sub-cluster (AEHR/FORM optical wafer test)
 - [[Sectors/Semiconductor Test Equipment]]: back-end ATE adjacency
+- [[Research/2026-09-17 - AMAT 000660 - PhotonCap Hybrid Bonding 22 Company Map - deep-dive]]: PhotonCap HB map — KLA SoIC defect ~10× / AP PC intensity; Onto/Camtek bump-metrology misclassification
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: internal 3D-structure metrology "not yet" broadly available; destructive TEM cross-sectioning bottlenecks the 3D DRAM learning loop; KLA named as a candidate
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]] — Terafab research fab trains a first-time operator team on a transferred node from 2028: metrology/inspection-heavy ramp [est.]
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -244,3 +253,19 @@ The market pays a premium-compounder multiple for KLA (30-36x forward) and near-
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-20
+- [[Research/2026-09-17 - AMAT 000660 - PhotonCap Hybrid Bonding 22 Company Map - deep-dive]]: PhotonCap HB map — metrology as delay-window winner (SoIC defect specs tighten ~10×; bump inspection protected while bumps persist; Onto/Camtek sold as HB when bump-revenue) — KLA sleeve colour; no conviction/status change.
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: evaluation-method readiness is a development-speed limit for 3D DRAM — today TEM/FIB (failure analysis) carries it; inline internal-layer metrology is an open category where KLA is named and ONTO/CAMT fit is unproven [VB read] — no conviction/status change.
+
+### 2026-10-15
+- [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]]: Camtek YTD orders >$800M + 2027 outlook >$800M on AI AP — AP-inspection intensity confirmation for metrology sleeve.
+
+### 2026-10-20
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]]: a first-time fab operator learning a transferred Intel 14A node in a research fab is a metrology- and inspection-heavy ramp from 2028 [est.]; unsized, no vendors named beyond ASML. No peer contradicted.
+
+### 2026-10-29
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: KLA: AP process-control ~$1.1B CY26 (+>70%, claimed ~2x AP market), hybrid-bonding sensitivity toward ~100nm drives laser-scanning/Gen4 mix; DRAM needs logic-class process-control intensity; memory ~60% of 2027.
+

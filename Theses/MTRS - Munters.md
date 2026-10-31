@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: MTRS
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-08-31
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # MTRS - Munters
@@ -100,13 +100,13 @@ Listing currency SEK (Nasdaq Stockholm: MTRS). USD figures use MarketScreener's 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share price | SEK 169.55 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
-| Market cap | SEK 30.95B (~USD 3.23B) | 182.54M shares outstanding; 184.46M registered, 1.92M treasury at YE2025 |
+| Share price | $142.15 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
+| Market cap | $25.95B | 182.54M shares outstanding; 184.46M registered, 1.92M treasury at YE2025 |
 | Enterprise value | SEK 37.35B | Net debt MSEK 6,684 at Q2; leverage 3.2x adj. EBITDA vs 1.5–2.5 ambition |
-| EV/Revenue | 2.53x TTM / 2.13x 2026E | TTM sales MSEK 14,777; 2026E consensus ~MSEK 17.2B |
-| P/E | 61x TTM / 30.9x 2026E / 16.9x 2027E | Street prices a 2027 earnings doubling (EPS ~5.5 → ~10); TTM EPS SEK 2.77–2.78 |
-| Revenue growth | Q2 +6% (+8% org.); TTM +1.9%; 2026E ~+17% | DCT Q2 sales −11% (−8% org.) against orders +246%; FX −2% on Q2 sales, −7% on orders |
-| Gross margin | 29.6% TTM / 29.4% Q2 | Down from 32.7% Q2-25 and 35.3% FY2024; mix + ramp + tariff |
+| EV/Revenue | 2.08x | TTM sales MSEK 14,777; 2026E consensus ~MSEK 17.2B |
+| P/E | 47.5x | Street prices a 2027 earnings doubling (EPS ~5.5 → ~10); TTM EPS SEK 2.77–2.78 |
+| Revenue growth | -4.8% | DCT Q2 sales −11% (−8% org.) against orders +246%; FX −2% on Q2 sales, −7% on orders |
+| Gross margin | 28.7% | Down from 32.7% Q2-25 and 35.3% FY2024; mix + ramp + tariff |
 | Adj. EBITA margin | 11.0% Q2 / 11.3% LTM | DCT 11.3% Q2 vs 21.0% prior; AirTech improved; FY2025 group 12.7% |
 | FCF / FCF yield | TTM FCF MSEK 1,328 (~4.3% on mkt cap) | OCF TTM MSEK 1,938; capex MSEK 610. Q2 OCF boosted by DCT advances. 2026E FCF consensus lower (Virginia capex) |
 | Backlog / book-to-bill | MSEK 24,542 / 2.3x group; DCT 3.6x | DCT external backlog MSEK 19,185; deliveries cited through 2027 and into 2028 |
@@ -195,6 +195,24 @@ The Q2 pattern is the 2026–27 pattern: orders stay optically huge because colo
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Gross margin 29.6%→28.7% (Δ-0.94). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $131.30→$132.70 (Δ1.1). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $129.25→$131.30 (Δ1.6). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $132.95→$129.25 (Δ-2.8). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Share price 136.15→$132.95 (Δ-2.4). Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20260930-003640)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: P/E 61x TTM / 30.9x 2026E / 16.9x 2027E→48.7x. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Geoclima/CDU orders confirm the sector-note confinement to facility chillers and secondary-loop iron rather than retiring the 800VDC stripped-out read, and 30.9x 2026E / 16.9x 2027E prices a DCT conversion Q2 just missed on margin and throughput.

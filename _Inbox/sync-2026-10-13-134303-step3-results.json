@@ -1,0 +1,133 @@
+{
+  "tier_b_theses": [
+    "Theses/NVDA - Nvidia.md",
+    "Theses/NBIS - Nebius Group.md",
+    "Theses/TSM - Taiwan Semiconductor.md",
+    "Theses/VICR - Vicor Corporation.md",
+    "Theses/000660 - SK Hynix.md",
+    "Theses/LRCX - Lam Research.md",
+    "Theses/AMAT - Applied Materials.md",
+    "Theses/KLA - KLA Corporation.md",
+    "Theses/BESI - BE Semiconductor Industries.md",
+    "Theses/SNDK - SanDisk.md",
+    "Theses/285A - Kioxia.md",
+    "Theses/AMD - Advanced Micro Devices.md",
+    "Theses/NET - Cloudflare.md",
+    "Theses/CRWV - CoreWeave.md",
+    "Theses/SPCX - SpaceX.md",
+    "Theses/MRVL - Marvell Technology.md",
+    "Theses/6857 - Advantest.md",
+    "Theses/STNG - Scorpio Tankers.md"
+  ],
+  "tier_b_sectors": [
+    "Sectors/Compute & AI Compute Accelerators.md",
+    "Sectors/Neoclouds & GPU-as-a-Service.md",
+    "Sectors/Semiconductor Foundries.md",
+    "Sectors/Data Center Power & Cooling.md",
+    "Sectors/DRAM & HBM Memory.md",
+    "Sectors/Semiconductor Capital Equipment.md",
+    "Sectors/NAND Memory & Storage.md",
+    "Sectors/Custom Silicon & Networking Semiconductors.md",
+    "Sectors/Cybersecurity.md",
+    "Sectors/Semiconductor Test Equipment.md",
+    "Sectors/@Product Tankers & Maritime Shipping.md"
+  ],
+  "tier_b_macros": [
+    "Macro & Technology/Iran War Trading Playbook.md",
+    "Macro & Technology/Sustainability of AI Capex.md"
+  ],
+  "errors": [],
+  "propagated_to_updates": {
+    "2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news": [
+      "NVDA",
+      "NBIS",
+      "TSM",
+      "VICR",
+      "000660",
+      "LRCX",
+      "AMAT",
+      "KLAC",
+      "BESI",
+      "SNDK",
+      "285A"
+    ],
+    "2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive": [
+      "NVDA",
+      "NBIS",
+      "000660",
+      "AMD",
+      "NET",
+      "CRWV"
+    ],
+    "2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news": [
+      "NVDA",
+      "TSM",
+      "000660",
+      "LRCX",
+      "AMAT",
+      "KLAC",
+      "SNDK",
+      "285A",
+      "AMD",
+      "SPCX",
+      "MRVL"
+    ],
+    "2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive": [
+      "LRCX",
+      "AMAT",
+      "KLAC",
+      "285A",
+      "6857",
+      "STNG"
+    ]
+  },
+  "flags": [
+    "UNRESOLVED_THESIS|DRAM|wikilinked from Semi Doped + TrendForce but Theses/DRAM* missing",
+    "SEMI_DOPED_PROPAGATED_TO_OVERRIDE|producer stamped propagated_to pre-sync with zero Log evidence \u2014 treated as needs-propagation",
+    "SECTOR_FM|Semiconductors|no unique Sectors/ match (substring hits Custom Silicon / MLCC Power only) \u2014 used thesis-derived sectors"
+  ],
+  "propagated_to_final": {
+    "2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news": [
+      "000660",
+      "285A",
+      "AMAT",
+      "BESI",
+      "KLAC",
+      "LRCX",
+      "NBIS",
+      "NVDA",
+      "SNDK",
+      "TSM",
+      "VICR"
+    ],
+    "2026-10-12 - NVDA - BEP Vera CPU Agentic Execution Economics - deep-dive": [
+      "000660",
+      "AMD",
+      "CRWV",
+      "NBIS",
+      "NET",
+      "NVDA"
+    ],
+    "2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news": [
+      "000660",
+      "285A",
+      "AMAT",
+      "AMD",
+      "KLAC",
+      "LRCX",
+      "MRVL",
+      "NVDA",
+      "SNDK",
+      "SPCX",
+      "TSM"
+    ],
+    "2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive": [
+      "285A",
+      "6857",
+      "AMAT",
+      "KLAC",
+      "LRCX",
+      "STNG"
+    ]
+  }
+}

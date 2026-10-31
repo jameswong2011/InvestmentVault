@@ -7,7 +7,7 @@ conviction: low
 sector: MLCC & Power Semiconductors
 ticker: VSH
 source: Vishay Q2 2026 results (record adj. rev $919M, +20.5%); company IR + Q2 2026 call; [[Sectors/MLCC & Power Semiconductors]]; sell-side + trade press (Aug 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # VSH - Vishay Intertechnology
@@ -70,10 +70,10 @@ The 2026 setup is a genuine industry-wide upcycle: pricing is firming across the
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$4.2B | ~$36/share (Aug 2026); ~+124% off the cyclical low; ~153M shares (incl. Class B) |
-| EV/Revenue | ~1.3x | EV ~$5.0B; net cash ~$0.2-0.35B after $830M raise, $950.9M total debt incl. $750M convert |
+| EV/Revenue | ~1.0x | EV ~$5.0B; net cash ~$0.2-0.35B after $830M raise, $950.9M total debt incl. $750M convert |
 | Revenue Growth | +4.5% YoY | 2028 target ~$4B (9-11% CAGR off 2023 base $3.4B) |
 | Gross Margin | 20.9% | Trough ~19%; target 31-33% by 2028 |
-| FCF Yield | -0% | $400-440M capex in 2026; $2.6B through 2028; FCF positive only as capex normalises post-2027 |
+| FCF Yield | -0.2% | $400-440M capex in 2026; $2.6B through 2028; FCF positive only as capex normalises post-2027 |
 
 ## Management and culture
 Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 fails: broad-line passives/discretes is a mature, capacity-cyclical, low-differentiation industry, not the high-frequency-optionality environment (SpaceX, Stripe, Cloudflare) the lens calibrates against, and Vishay 3.0 is a capacity/margin reset within the existing business, not a new-optionality pipeline; grade on other models, chiefly [G-7]/[G-8] (ROIIC on the $2.6B capex, already this thesis's central question). [MC-2] 13 May 2025 Form 4s: CEO Smejkal and newly-named COO-Semiconductors Roy Shoshani each bought 10,000 shares on the open market at $14.70-14.95, dated evidence predating the ~124% run to ~$36 and clean of the halo guard. Founder-family control is durable and dated: Class B carries 10 votes/share (~45% of voting power), held via a Zandman family trust (Marc Zandman, Ruta Zandman, Ziv Shoshani co-trustees) since founder Felix Zandman's death, Marc Zandman Executive Chairman since 2011. Smejkal is a 33-year internal veteran (joined 1990; CEO since Jan 2023), so this is a textbook internal-promotion turnaround, not a prodigal-founder-return; two 2024-2025 C-suite hires (O'Sullivan, Shoshani) accompany the plan, but three years in is early to score against the calibration test (blocking stakeholders removed, high performers promoted, processes re-examined). Swing: whether German-fab and Newport ROIIC (2027-2028) shows capital allocated by a management team that has actually changed decision quality, not just balance-sheet capacity.
@@ -133,6 +133,28 @@ Vishay has no moat: broad-line commodity passives and discretes with pricing pow
 - [[Theses/VRT - Vertiv Holdings]] — AI-power systems demand driver above the component layer
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$4.1B→~$4.2B (Δ2.0). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$4.4B→~$4.1B (Δ-6.8). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$5.1B→~$4.4B (Δ-14.6). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$4.6B→~$5.1B (Δ11.7). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: no value cells changed. Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20260930-003642)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$4.5B→~$4.6B (+2.6%). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~1.3x→~1.0x. Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 1 material. Largest Δ: FCF Yield negative (FY2026)→-0%. Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20260902-221919)]]
 ### 2026-08-24

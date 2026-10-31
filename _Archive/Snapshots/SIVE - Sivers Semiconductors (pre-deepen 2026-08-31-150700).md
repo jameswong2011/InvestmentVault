@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/SIVE - Sivers Semiconductors]]"
 snapshot_date: 2026-08-31
 snapshot_trigger: deepen
 snapshot_batch: deepen-SIVE-2026-08-31-150700
-publish: true
+publish: false
 date: 2026-05-22
 tags: [thesis, semiconductors, photonics, InP, CPO, mmWave, small-cap, SIVE]
 status: monitoring

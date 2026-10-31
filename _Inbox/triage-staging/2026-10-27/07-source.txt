@@ -1,0 +1,25 @@
+H100 rental prices are spiking even as Wall Street worries about an AI bubble
+Startup Fortune — Dave Barr — published 2026-10-25T08:41:08+05:30
+URL: https://startupfortune.com/h100-rental-prices-are-spiking-even-as-wall-street-worries-about-an-ai-bubble/
+
+GPU rental rates just climbed as much as 44% since December, even as bond markets panic over AI debt. Both things are true at once, and that tension is the real story.
+
+Nebius raised its on-demand H100 rate from $3.85 to $4.50 per GPU-hour on October 1, 2026, a roughly 17% jump. Runpod's Secure Cloud H100 SXM rate climbed from $3.29 in early September to $3.99 by mid-October. Across the market, Silicon Data's H100 Rental Index, launched in May 2025 as the first daily benchmark of its kind for GPU rental pricing, rose from $2 per GPU-hour on December 9, 2025, to $2.88 on October 24, 2026, a 44% increase.
+
+That reverses a trend that had been running the other way for most of 2025, when falling H100 prices were treated as early evidence that the chip shortage was easing and the AI boom might be cooling off. It isn't cooling off. Demand for compute is outrunning supply again, badly enough that Nvidia's older H100, now superseded by both Blackwell and the shipping Vera Rubin generation, is getting more expensive to rent rather than cheaper.
+
+Normally an older chip gets discounted as buyers migrate to newer silicon. That isn't happening here because demand is still outrunning available capacity. Nvidia has disclosed supply constraints affecting its current and future data-center systems, while Amazon CEO Andy Jassy said on October 23 that AWS capacity was largely sold out through 2027, with significant commitments extending into 2028. Demand therefore continues to spill onto H100 clusters that are already racked and running.
+
+OpenAI discontinued the Sora app in March as it narrowed its focus and redirected resources. Anthropic, meanwhile, announced a compute partnership with SpaceX in May that allowed it to raise Claude Code and API usage limits. These aren't hypothetical pressures. They show how access to compute continues to shape product availability even as newer accelerator generations enter service.
+
+Here's the part that should unsettle anyone calling this an obvious bubble: a bubble is supposed to show up as too much supply chasing too little real demand, with prices falling as the market works off the excess. That's not what the GPU-hour chart shows. Prices are rising because buyers can't get enough capacity, not because they're stuck holding unwanted inventory.
+
+The bond market tells a different, equally real story
+
+At the same time, credit markets are pricing a different risk entirely, and it's just as real. CoreWeave, the neocloud provider carrying about $50 billion in debt according to LSEG data reported by Reuters, saw yields on some of its bonds rise to roughly 15% to 16% in mid-October. The cost of insuring its debt climbed to about 1,200 basis points, a level that can imply a five-year default probability above 60% under commonly used recovery assumptions. On October 14, CoreWeave shares closed down 15.46%, while Nebius fell 10.08% and Oracle dropped 8.83% as financing concerns spread across AI infrastructure stocks.
+
+CoreWeave's own numbers explain why lenders are nervous. The company posted $2.575 billion in second-quarter revenue, up 112% year over year, but still lost $626 million in the quarter and spent $6.422 billion on property and equipment against just $679 million in operating cash flow. That's a company growing fast and burning cash faster, funded by debt, in an industry Gartner has forecast will see 80% of neocloud providers cease independent operations by 2030 through acquisitions, partnerships or failures.
+
+So the AI bubble story and the GPU shortage story are both correct, and they're not actually in conflict. The equipment itself is scarce and getting more expensive to rent by the week. The financing behind the companies racking that equipment is what's shaky. A founder budgeting against a $4.50-an-hour H100 rate isn't pricing in hype, they're pricing in a chip that's genuinely hard to get. The CFO reading CoreWeave's bond yields is pricing in something else: whether the company renting them that chip can service its debt long enough to stay in business.
+
+Those two charts, one climbing because demand is real, one climbing because debt is real, are going to keep moving in the same direction for a while. They're measuring different things.

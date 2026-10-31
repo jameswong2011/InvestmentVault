@@ -187,6 +187,7 @@ Skip vault-wide checks that require full portfolio coverage (Attention Allocatio
 - What upcoming events could move multiple positions?
 - Are there clustered earnings dates that create portfolio risk?
 - Any regulatory, geopolitical, or technology milestones approaching?
+- When Quartr MCP is available (unscoped / `all` modes): `list_conferences` for the next 30d intersecting the book, and `search_documents` across watchlist 30182 for phrases that appear in ≥3 theses' Outstanding Questions / Conviction Triggers and *not* in any Log in 90d (the unscored-print detector). Hits are opportunity seeds, not evidence — point at `$transcript --event` / `$conviction-audit`.
 
 **Contrarian Signal Detection** — *delegated to `$retro` (2026-07-08 de-overlap).*
 - The vault-vs-market gap (where vault conviction diverges from market pricing) is `$retro`'s flagship: it computes the narrative-price delta rigorously against *actual* price moves + newsflow polarity, not an ad-hoc web guess. `$surface` no longer re-derives it (doing so duplicated ~per-ticker web queries with no shared query plan and produced a weaker, price-blind version of the same signal).

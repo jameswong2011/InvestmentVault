@@ -7,7 +7,8 @@ conviction: high
 ticker: LITE
 sector: Optical Networking & Photonics
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 6193
 ---
 
 # LITE - Lumentum Holdings
@@ -124,9 +125,9 @@ For CPO assembly, the equipment chain compresses to four chokepoints, all alread
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$68B | At ~$926 per share |
-| Stock Price | ~$869 | +733% from 52w low ($111); ~15% below $1,086 ATH |
-| Forward P/E | ~40x | Street FY27 EPS $18.58; premium for physics-gated monopoly |
+| Market Cap | ~$80.1B | At ~$926 per share |
+| Stock Price | $883.99 | +733% from 52w low ($111); ~15% below $1,086 ATH |
+| Forward P/E | ~40.6x | Street FY27 EPS $18.58; premium for physics-gated monopoly |
 | PEG Ratio | ~0.40 | ~50x / +126% Street FY27 EPS vs FY26 $8.23: growth still not fully captured |
 | FY2025 Revenue | $1.65B | FY2026 $3.01B (+83%); Street FY2027E $5.67B |
 | Q2 FY2026 Revenue | $665.5M | +65.5% YoY, +24.7% QoQ (then-record; FQ4 $1,006M) |
@@ -146,6 +147,8 @@ For CPO assembly, the equipment chain compresses to four chokepoints, all alread
 Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / pluggable / OCS feed), Gate 2 fails at ~$926 / ~50× Street FY27 where OFC-model plus CPO/ELS/OCS is already in the multiple. Grade conversion on VLM / Semis / [G-7] existing EML mine, not this lens. [MC-2] Hurlston is a professional serial CEO (Finisar → Synaptics → LITE, 7 Feb 2025), not a founder; 7 Oct 2025 DEF 14A: FY25 AIP 60% adj. organic OI / 40% organic revenue; FY25 PSUs reset Aug 2025 to 67% revenue / 33% rTSR; FY26 PSUs 50% 3-year rTSR / 50% FY26 EPS (3-year cliff): EPS is new, no ROIC. CEO guideline 5× salary (unvested RSUs count). Hurlston 0 shares at 29 Aug 2025; 118,979 after 15 Aug 2026 tax-withhold (~0.13% of 89.7M); no clustered open-market buys (Quiver: 39 insider sales in 6 months). Also sits Flex and Astera Labs boards. [MC-7] manufacturing-heavy product org at 13,757 (27 Jun 2026 10-K vs 10,562; R&D 1,132→1,085). [MC-6] Cloud Light founder Dennis Tong (Mar 2024 Group VP/GM) is off the 2026 leadership page; Dec 2025 $27.5M escrow + $9.8M warranty settlement is a fiefdom-friction print; Glassdoor 3.3 / −4% YoY / 16% CEO approval against a +733% tape. [MC-6]/[G-10] 13.8k JDSU-spin roll-up (Oclaro / NeoPhotonics / Cloud Light / Qorvo Greensboro) has no founder entropy-fighter. Swing: 2026 proxy adding ROIC or product-volume, or Cloud Light originators on P&L.
 
 ## Bull Case
+
+**Korea optics procurement blank (PhotonCap, Sep 2026):** Every major Korean sovereign AI announcement names GPU + HBM and leaves optical interconnect unspecified; public Korean optics supply chain cannot yet carry certification/capacity/core-parts at AI-factory scale — directing light-source/module/CPO spend toward US names already on NVIDIA capacity locks. Evidence-touch on the $2B NVIDIA lock mechanism (allocation vs residual), not a new PO print. [1×: PhotonCap] *(propagated 2026-09-17)*
 
 - **Physics-gated monopoly**: Sole volume supplier of 200G EML lasers with 50-60% market share. Failure rates scale with 4th power of bandwidth, creating a 12-18 month lead that widens at each speed generation. No capital expenditure shortcuts butt-joint regrowth mastery.
 - **"Arms dealer" asymmetry**: Wins regardless of which module maker captures downstream share. Chinese transceiver giants (Innolight, Eoptolink) are structurally dependent on Lumentum's components while competing with its modules.
@@ -263,8 +266,45 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 - [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Light sources/InP tight past 2027 (to 2031 contracts); upstream lasers not module TAM; CPO content risk
 - [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — LITE moved to Worth-paying-up (confirmed/expensive upper-right); ELS/OCS/high-power CW scarcity intact; kill if CPO laser seat weakens quickly; OCS $100M+ fiscal Q1 guide
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — AMS OSRAM 850 nm + OM3 packaging edge vs LITE/COHR 1060 nm fiber/GR-468 (~5k h HTOL, 6–12 mo) schedule tax on slow-and-wide <30 m NPO/CPO; high-power ELS/OCS seats intact
-## Log
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA — Lumentum UHP parametric winner (IA-measured effective 0.5–1.2 MHz / intrinsic 10–50 kHz); cleaner phase-noise vs Coherent
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: OFC 2026 UHP laser demo ran at 30°C vs ≥40°C production die temp
 
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]] — PhotonCap: LITE–COHR optics adjacency only; board/rack optics settle before package-edge HBF; no named SK memory-link
+- [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]] — Multiplane fewer-tier fabrics in production at Meta (optics-count headwind) vs USFP 400G/lane pluggables (4× density)
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — 5–50 m pluggable scale-up band can be served by 8-inch GaAs micro-VCSELs rather than scarce InP; LITE hedged via 1060 nm VCSELs
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+
+## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $851.74→$883.99 (Δ3.8). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $952.88→$851.74 (Δ-10.6). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$85.8B→~$74.1B (Δ-13.6). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$73B→~$85.8B (Δ17.6). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~44.4x→~43.7x (Δ-1.7). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~$898→~$956.82 (+6.6%). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA — LITE UHP effective 0.5–1.2 MHz clears gate Coherent allegedly fails — conviction impact: unchanged (relative parametric color only; no CPO volume/ASP/NVIDIA lock print)
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~40x→~41.7x. Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260902-215714)]]
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20260902-214055)]]
@@ -366,3 +406,28 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 
 ### 2026-09-08
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: AMS 850 nm packaging vs 1060 nm GR-468/OM-fiber tax is schedule/process challenge, not ELS/OCS seat loss — conviction unchanged (high).
+
+### 2026-09-17
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Korea sovereign AI third blank layer (optics unnamed) — demand bill for lasers/modules/CPO can land on US names; evidence-touch on NVIDIA $2B capacity locks (whether Korean projects stand behind NVDA/OEM allocation vs residual volume) — conviction unchanged (no trigger fire).
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: Soft adjacency (Credo uLED physics challenge is CRDO-primary) — conviction unchanged.
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap SiPh foundry map — scarce asset through 2027 is merchant PIC wafer starts + Photonics-SOI; LITE remains laser rationer beside (not inside) foundry/SoIC layer — conviction unchanged (high).
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang CPO/NPO/test — optical-test path-agnostic toll; laser content form-factor-agnostic across pluggable/NPO/CPO; CPO-delay≠duration-break — conviction unchanged (high).
+
+### 2026-10-06
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: IA demo-conditions caveat — Lumentum's OFC 2026 UHP laser demo ran at 30°C vs a ≥40°C production die-temp norm; no thesis element contradicted — conviction unchanged (high).
+
+### 2026-10-11
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]]: optics-adjacency colour — HBF-in-box + board/rack optics earlier than SoC-adjacent HBF; no LITE named win — conviction unchanged (high).
+
+### 2026-10-14
+- Cross-thesis signal via [[Research/2026-10-14 - NVDA - Meta Spectrum-6 Google Falcon ConnectX-10 OCP Networking - news]]: optics-intensity assumption challenged by NVDA evidence — Spectrum-X Multiplane (~1.7× fewer switches, fewer tiers) moves into production at Meta's Vera Rubin builds; offset: Cisco-led USFP keeps 400G/lane pluggables viable at 4× density, weakening a CPO-or-nothing read. Two-sided; review §Risks/§Bear Case. Conviction unchanged (high).
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: Lumentum reportedly cut off small laser customers (Ayar Labs) → supports Insight #2 (arms-dealer rent) and #4 (capacity lock-out) as live allocation behaviour; IA's integrated-laser NPO bearishness keeps economics on ELS — conviction unchanged (high).
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — USFP pluggables coexist with CPO — conviction unchanged (high).
+
+### 2026-10-23
+- Cross-thesis signal via [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: InP-scarcity insight (incremental scale-up optics = InP lasers) contradicted at the margin by CRDO evidence — the 5–50 m pluggable band can be served by 8-inch GaAs micro-VCSELs; LITE is hedged via 1060 nm VCSELs, so the question is mix, not direction. Review §Risks/§Bear Case. Conviction unchanged (high).
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: weak match — CPO engine ramp 15× still needs external laser sources, supporting the laser-content leg; engine packaging value goes to SPIL/ASE — conviction unchanged.

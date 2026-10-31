@@ -8,7 +8,8 @@ sector: Hobby & Tabletop Gaming
 ticker: GAW
 fmp_symbol: GAW.L
 source: Vault research synthesis + web search (investor.games-workshop.com, License Global, Spikey Bits, Collider, Stockopedia, Bell of Lost Souls)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 12473
 ---
 
 # GAW — Games Workshop
@@ -133,8 +134,8 @@ The UK manufacturing base also provides a structural tariff advantage: GW's prod
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share Price | ~£191 | ~19% off 52-wk high (£235); 52-wk return +36% |
-| Market Cap | £6.0B | FTSE 100 constituent |
+| Share Price | £16,190.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
+| Market Cap | £5.4B | FTSE 100 constituent |
 | FY2024/25 Revenue | £617.5M | +17.5% YoY |
 | H1 FY2025/26 Revenue | £332.1M | +34% YoY (record half-year) |
 | Core Operating Margin | 37.5% | FY2024/25; +220bps YoY |
@@ -144,7 +145,7 @@ The UK manufacturing base also provides a structural tariff advantage: GW's prod
 | ROCE | 73.7% | Among highest of any public company |
 | ROE | 67.9% | |
 | Operating Cash Flow / Net Income | ~126% | Exceptional earnings quality |
-| Trailing P/E | 29.2x | Near top of 5yr range 18.5–32.2x (avg 25.8x) |
+| Trailing P/E | 28.8x | Near top of 5yr range 18.5–32.2x (avg 25.8x) |
 | Stores | 570 | Net +22 in FY2024/25; ~35 net new p.a. |
 | Trade Partners | 8,100 | +900 new accounts |
 | My Warhammer Users | 735K | Up 30% from 565K |
@@ -222,7 +223,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: hobby mini
 ---
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap £5.6B→£5.4B (Δ-4.5). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap £5.5B→£5.6B (Δ1.7). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap £5.4B→£5.5B (Δ2.5). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price £17,920.00→£16,460.00 (Δ-8.1). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Trailing P/E 28.3x→28.8x (Δ1.6). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap £5.8B→£5.9B (+1.5%). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Share Price ~£191→~£17,660. Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: restored Share Price from snapshot — FMP GBp-scale vs thesis GBP.
 - Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Share Price ~£191→~£18210. Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20260902-220008)]]

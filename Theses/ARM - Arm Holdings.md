@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: ARM
 source: FY2026 full-year + Q4 FYE26 results (May 2026) + AGI CPU "Phoenix" launch (Mar 24, 2026) + FTC antitrust investigation opened (May 15, 2026) + Qualcomm/Nuvia litigation final judgment (2025) + sell-side coverage + vault sector/research context
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # ARM — Arm Holdings plc
@@ -100,12 +100,12 @@ See [[Sectors/Compute & AI Compute Accelerators]] for the full CPU-layer competi
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$251B | At ~$412/share (early Jun 2026); 52-wk high $427.99 (Jun 2); +277% YTD. companiesmarketcap cited ~$373.5B at an earlier-June price |
-| EV/Revenue | ~80x (range ~76–88x) | On FY26 $4.92B; minimal net debt (~$3B net cash): extreme vs any semi peer |
+| Market Cap | ~$249B | At ~$412/share (early Jun 2026); 52-wk high $427.99 (Jun 2); +277% YTD. companiesmarketcap cited ~$373.5B at an earlier-June price |
+| EV/Revenue | ~58.7x | On FY26 $4.92B; minimal net debt (~$3B net cash): extreme vs any semi peer |
 | Revenue Growth | +22.8% | Third straight year >20%; Q1 FY27 guide $1.26B ±$50M |
 | Gross Margin | 95.3% | Pure-IP economics; AGI CPU silicon will dilute blended GM toward 40–50% on that revenue |
 | FCF Yield | ~0.6% | $882M non-GAAP FCF on ~$410B+ cap |
-| Fwd P/E | ~105x | Trailing P/E ~480x; priced for perfection + a successful pivot |
+| Fwd P/E | ~105.7x | Trailing P/E ~480x; priced for perfection + a successful pivot |
 | Royalty / Licensing | $2.61B (+21%) / $2.31B (+25%) | Datacenter royalty >2x YoY |
 | Operating Margin | 17.3% | Declining: 33% opex growth (R&D hiring for AGI CPU) |
 | Mean Analyst PT | ~$245 (range $120–$500) | ~38% below the ~$412 price; 28 buy / 10 hold / 2 sell (~40 analysts); Mizuho high $360→$500 |
@@ -195,11 +195,32 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 - [[Research/2026-03-14 - CXL Technology Adoption]]: datacenter memory-architecture context for ARM head-node CPUs
 - [[AI Bubble Risk and Semiconductor Valuations]]: ARM's ~200x forward multiple is a focal point of the AI-valuation question
 - [[Research/2026-08-06 - AIP Arteris Chiplet NoC Interconnect Thesis - deep-dive]]
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce Radar 003 — CSP custom CPU / Muse VM load
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Arm FQ2 FY27 results 4 Nov 2026 after close; Qualcomm–Arm trial returns Q4 2026
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]] — Nvidia Vera (Armv9.2 custom cores) sold standalone as "the agentic CPU"; competes with Arm's AGI CPU for the orchestration socket
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
+
 ## Legacy Callouts
 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Fwd P/E ~99.8x→~105.7x (Δ5.9). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Fwd P/E ~109.4x→~99.8x (Δ-8.7). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$317B→~$260B (Δ-17.9). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Fwd P/E ~128x→~133.2x (Δ4.1). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261008-014025)]]
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: EV/Revenue ~80x (range ~76–88x)→~58.7x (Δ-26.7). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20260930-003639)]]
 
 ### 2026-09-02
 - Numbers refresh: 6 metrics updated, 2 material. Largest Δ: Fwd P/E ~149x (cited ~190x at lower price)→~105x. Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20260902-221057)]]
@@ -218,3 +239,19 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 2 fail (IPO multiple already prices v9/CSS/AGI-CPU). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — CSP in-house CPU acceleration + Muse agentic VM load soft-supports datacenter-CPU share narrative — not royalty-per-chip/AGI-CPU HIGH — conviction unchanged (low).
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: catalyst dating — FQ2 FY27 results 4 Nov after close; Qualcomm–Arm retrial Q4 2026 — conviction unchanged (low).
+
+### 2026-10-19
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]]: standalone Vera racks add Arm-ISA datacenter sockets but at architecture-licence royalty rates (Insight #1) and make Nvidia a direct rival to Arm's own AGI CPU for the agentic orchestration socket (Insight #2); HIGH leg (≥2 named AGI CPU hyperscaler endorsements beyond Meta) faces a new rival, not touched — conviction unchanged (low).
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — CPU Tight on inference/agentic demand (25–30W) — conviction unchanged (low).
+
+### 2026-10-29
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: weak match — standalone Vera at OCI adds an Arm data-centre socket (no volume disclosed) — conviction unchanged.
+

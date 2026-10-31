@@ -7,7 +7,8 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VICR
 source: https://www.vicorpower.com/about-the-company/fact-sheet
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5326
 ---
 > [!question] 2026-04-28 → Addressed 2026-04-28
 > **Prompt:** *What are the patent and technology or manufacturing technique advantages that prevent competitors from encroaching on VICR's market share*
@@ -142,16 +143,18 @@ Vicor designs and manufactures modular power conversion components, meaning phys
 
 | Metric                          | Value                              | Notes                                                                                                                                                                                                                                                                            |
 | ------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Market Cap | ~$8.0B | At $234.74 (Aug 16, 2026) |
+| Market Cap | ~$9.9B | At $234.74 (Aug 16, 2026) |
 | Stock Performance               | +400% TTM, −36% off July $366 peak | 52w $45.44–$382.65; Apr-27 $273.50 now −14%; Q1 print Apr 21 was the first-leg catalyst                                                                                                                                                                                           |
 | EV/Revenue (FY26E)              | ~18x                               | On $570M FY26 guide + ~$10.2B EV; still high vs industrial peers                                                                                                                                                                                                                 |
 | P/E (Trailing FY25)             | ~90x                               | $234.74 / $2.61 FY25 EPS; FY25 NI $118.6M includes $45M one-time Delta/Cyntec/Foxconn ITC settlement (ex-settlement NI ~$73M, ex-settlement trailing P/E ~146x)                                                                                                                   |
 | P/E (FY26E)                     | ~69–82x                            | Estimated FY26 NI $130–155M ($570M revenue × ~22–27% NI margin assuming Q1 2026 ~21% OpMargin sustains + licensing mix at ~90% GM lifts blended NI margin) / 45.4M diluted shares = $2.85–3.40 EPS at $234.74; Street $3.44 → ~68x; range still licensing-timing before 2027 ITC |
 | P/E (FY28E bull case)           | ~25–30x                            | Bull Case $5–7 FY28 EPS at 25–30x = $250–380 stock; current $234.74 still prices that rerate ahead of FY28 realization (spot sits above 25–30× on $5–7), so the multiple still has to compress with earnings rather than expand                                                  |
 | Revenue Growth (FY26 guide)     | +26% YoY                           | $570M vs $452M FY25; "contingent on licensing agreements awaiting resolution in 2027"                                                                                                                                                                                            |
+| Revenue (Q3 2026) | $197.1M | +78.5% YoY; EPS $1.33 (+$0.04 vs consensus); backlog up sharply, throughput now the binding constraint [1×: Semi Doped, 21 Oct daily] |
+| Gross Margin (Q3 2026) | ~68% blended | No product/licensing split in source, so HIGH-c (product-only >50%) is untestable from this print [1×: Semi Doped (Austin)] |
 | Gross Margin (Q1 2026)          | 55.2%                              | Up from ~37% FY24; ~50-52% product-only                                                                                                                                                                                                                                          |
 | Operating Margin (Q1 2026 est.) | ~21%                               | Levered to capacity utilization; rising                                                                                                                                                                                                                                          |
-| FCF Yield | ~0.6% | Working capital build for Andover ramp suppressing near-term FCF; yield tighter on a lower cap but still sub-1% |
+| FCF Yield | ~0.5% | Working capital build for Andover ramp suppressing near-term FCF; yield tighter on a lower cap but still sub-1% |
 | Backlog (Q1 2026)               | $300.6M                            | +70% YoY                                                                                                                                                                                                                                                                         |
 | Book-to-Bill (Q1 2026)          | >2.0x                              | Highest in company history                                                                                                                                                                                                                                                       |
 | Net Income FY25                 | $118.6M                            | Includes $45M Delta/Cyntec/Foxconn ITC settlement                                                                                                                                                                                                                                |
@@ -241,7 +244,7 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 
 - **Q2 2026 earnings (late July 2026)**: first read on whether Q1 backlog +70% momentum sustained; guide $126M revenue. Critical tells: Advanced Products growth rate, licensing-deal closure timing, product-only GM disclosure.
 - **NVIDIA GTC 2026 fall update (October 2026)**: typically NVIDIA gives Rubin/Rubin Ultra reference design updates; Vicor logo appearance or absence is binary signal for socket content.
-- **Q3 2026 earnings (late October)**: Andover second 3Di line installation status (planned Q3/Q4); capacity ramp visibility into 2027.
+- **Q3 2026 earnings (late October)**: Andover second 3Di line installation status (planned Q3/Q4); capacity ramp visibility into 2027. → *Printed (per [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]): revenue $197.1M (+78.5% YoY), EPS $1.33, ~68% blended GM, backlog up sharply [1×]. Source frames throughput, not demand, as the binding constraint, which makes the Andover line the swing variable; Andover status and the product/licensing GM split are not in the source — still open.*
 - **2027 LEO Federal Circuit appeal decision (timing TBD, possibly 2H 2026 or early 2027)**: patents survive scope-intact OR scope narrows; binary outcome for licensing pipeline.
 - **Vera Rubin NVL144 production ramp (H2 2026)**: first generation that physically requires VPD; field reliability and supplier consistency will be the procurement-decisive metric.
 - **Q4 2026 / FY26 earnings (Feb 2027)**: full-year licensing recognition + FY27 guide. The "contingent on licensing agreements awaiting resolution" footnote either resolves or persists, telling whether the $570M base is structural or contingent.
@@ -287,6 +290,7 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 	- Management & Culture [MC-3] · information-hop count: 1,092-person org, hop-zero is still Vinciarelli (79, 150+ patents, no COO).
 	- Management & Culture [MC-6] · bureaucratic entropy: 45-year firm, 3 board meetings in 2025, no succession; founder control is the fighting mechanism and is aging out.
 	- Management & Culture [MC-7] · product vs matrix: product/functional Advanced-vs-Brick at 1,092 headcount, well below the ~5,000 matrix ceiling; scaling constraint is fab/qualification not org-form.
+	- Industry-Semis #1 · emerging bottleneck — Q3 2026 backlog surge with throughput now binding moves the bottleneck inside Vicor (Andover 3Di capacity); hypothesis: pricing power accrues only if capacity lands before an MPS/Flex second source qualifies (per [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]], 2026-10-23)
 - **Disconfirming check** (evidence-updated): the models split cleanly along the thesis's own two axes (IP-toll evidence strengthening, socket evidence weakening), and the thesis explicitly claims the toll survives socket loss, so the July drawdown is not (yet) thesis damage. The disconfirm that matters: if Q2 (Jul 21) prints a second sub-10% Advanced quarter AND royalty growth stalls, the toll narrative loses its numerator too; that's the LOW trigger firing properly. Base rate: 90x fwd P/E on a $570M-revenue company requires the $2.5B model to be roughly right; management LT models hit <50% in semis. Single falsifiers: fall GTC (Oct 2026) socket disclosure; Federal Circuit ruling on the Foxconn-license appeal (Vicor win widens enforcement; loss caps it). Batch flag: correlates with the 800VDC macro ([[Macro & Technology/800VDC Adoption]]) alongside Murata's power-module entry, not with the test cluster. The Weak-fit MC read must still beat [MC-6]/[G-10]: most 45-year founder firms destroy value on the next adjacency (NVIDIA-rack attach) once the founder is the hop-zero bottleneck and is selling stock; dual-class duration does not by itself make this the outlier.
 
 ## Related Research
@@ -306,9 +310,37 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 - [[Research/2026-07-29 - LEGO Modular Datacenter Construction - deep-dive]]
 - [[Research/2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news]]: final current-multiplier stage inferred on the WSE package; article-linked, not a socket 8-K
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 12 high-density power conversion is thin archive coverage; no Vicor print
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct (ad-hoc-news): Q3 FY26 revenue guide reportedly raised above $186M, >30% growth — unverified single source
+
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — ITC 337 expanded to ~20 AI-server/power respondents (Foxconn, Luxshare, Quanta, Delta et al.) seeking import bans
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — Lite-On $348M 800 VDC power + liquid-cooling contract (Texas); Delta 13.8kV SST trial; Flex closes EPC Power — 800 VDC build colour, no Vicor socket
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Vicor Q3 2026 $197.1M (+78.5%), EPS $1.33, ~68% blended GM (no product/licensing split), backlog up sharply; throughput now the constraint
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$9.7B→~$9.9B (Δ2.1). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$11.6B→~$9.7B (Δ-16.4). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$12.9B→~$11.6B (Δ-10.4). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$12.7B→~$12.9B (Δ1.3). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$12.5B→~$12.7B (Δ1.9). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20260930-003642)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: Market Cap ~$8.5B→~$12.5B (+46.6%). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$8.0B→~$8.5B. Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20260902-215948)]]
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$10.6B→~$8.0B. Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20260902-214351)]]
@@ -365,3 +397,18 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: Layer 12 (VICR / MPS high-density power, P=I²R last 1.5mm) flagged as thin archive coverage (2 articles, not 3), not a Vicor socket number — conviction unchanged (medium).
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: UNVERIFIED and inconsistent with Key Metrics — a Q3 FY26 guide >$186M would sit far above the ~$142M quarterly average of the $570M FY26 guide [1×: ad-hoc-news via Semi Doped]; not propagated into Key Metrics; confirm at the 20 Oct print or a company release — conviction unchanged (medium).
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: ITC Section 337 expanded to ~20 AI-server/power-chain respondents seeking import bans; Luxshare 'not in MP' softens near-term bite — process risk remains — conviction unchanged (medium).
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: Lite-On $348M 800 VDC power/liquid-cooling contract (Texas), Delta 13.8kV SST trial at a US cloud, Flex–EPC Power close — the 800 VDC / solid-state build broadens, but no Vicor socket or BOM; HIGH/LOW legs untouched — conviction unchanged (medium).
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: Nvidia's OCP 800V DC talk ('nothing locked down') pushes 800 VDC timing right; Google already ±400V on Ironwood; HIGH/LOW legs untouched — conviction unchanged (medium).
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Q3 2026 revenue $197.1M (+78.5%), EPS $1.33, ~68% blended GM [1×] → HIGH-c (Q4 product-only GM >50%) evidence-touched but untestable (no product/licensing split); LOW leg (Advanced Products <10% YoY ×2) touched in the opposite direction on total revenue; Key Metrics + Q3 catalyst outcome updated — conviction unchanged (medium).

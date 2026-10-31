@@ -6,7 +6,8 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: 285A.T
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 19501
 ---
 
 # Kioxia Holdings (285A.T) — The Inventor's Edge in a Structurally Tight NAND Market
@@ -29,11 +30,11 @@ key_metrics_last_refreshed: 2026-09-02
 
 ## Outstanding Questions
 
-- **How durable is the NAND supercycle, and what are the leading indicators of its end?** The structural argument (HBM capacity diversion, AI demand, depleted inventories) is compelling, but memory supercycles have never sustained beyond 2–3 years historically. Kioxia's 2026 production is sold out with firm POs extending to 2027–2028, but Yole Group has flagged 2027 as a potential inflection point. The IC should monitor: (1) YMTC Phase III ramp pace, (2) Micron Fab 10B timeline (H2 2028 earliest), (3) Samsung's NAND capex decisions, and (4) enterprise SSD contract structure shifts from spot to LTA. If Samsung breaks ranks on capex discipline, as it has done in every prior cycle, the supply-demand equation could shift faster than consensus expects. *(Sources: [[Research/2026-03-31 - SanDisk Valuation Assessment]], web research)*
+- **How durable is the NAND supercycle, and what are the leading indicators of its end?** The structural argument (HBM capacity diversion, AI demand, depleted inventories) is compelling, but memory supercycles have never sustained beyond 2–3 years historically. Kioxia's 2026 production is sold out with firm POs extending to 2027–2028, but Yole Group has flagged 2027 as a potential inflection point. The IC should monitor: (1) YMTC Phase III ramp pace, (2) Micron Fab 10B timeline (H2 2028 earliest), (3) Samsung's NAND capex decisions, and (4) enterprise SSD contract structure shifts from spot to LTA. If Samsung breaks ranks on capex discipline, as it has done in every prior cycle, the supply-demand equation could shift faster than consensus expects. *(Sources: [[Research/2026-03-31 - SanDisk Valuation Assessment]], web research)* **2026-10-14 external anchor:** S&P (13 Oct) projects EBITDA of ¥7–8T for FY-Mar-2027 (was ~¥6T in May) and ~¥9T for FY-Mar-2028, vs ¥1.1–1.2T for FY-Mar-2026 [1×: S&P via finance.biggo.com], i.e. a through-cycle credit view that models FY-Mar-2028 as a plateau, not the down-leg, crediting ~50% LTA coverage by 2028. It does not resolve the question: agencies follow earnings rather than lead them, S&P says LTAs are untested in a prolonged downturn, and its named risks (hyperscaler capex cuts, Chinese state-backed capacity) map onto the YMTC monitor ([[Research/2026-10-14 - 285A SNDK - SP Upgrades Kioxia to BBB Positive Outlook AI NAND - news]]).
 
 - **With Bain gone, what does SK Hynix do with its ~14% stake?** Bain's overhang resolved itself: full exit completed early July 2026 at ~$15B profit on the $18B 2018 acquisition, far faster than the 2–3 years this question originally assumed. SK Hynix's ~14% position (now held via a Bain-created vehicle; it blocked a Kioxia–Western Digital merger in 2023) is the remaining strategic-shareholder question. The IC should assess: (1) is it a financial position or a strategic blocking stake against NAND consolidation; (2) whether SK Hynix sells into strength, a ~¥4T block at the current ~¥29.4T market cap, or holds it as an option on Flash Ventures; (3) whether post-Bain governance normalization (October TOPIX free-float review, targeted spring 2027 US listing) opens activist or index-flow dynamics that change its calculus.
 
-- **Can Kioxia's balance sheet withstand a cycle downturn, given its leveraged buyout origins?** Largely answered at current pricing: net debt/equity swung from 277% post-IPO to net cash (−8%) as of June 2026, equity ratio 51%, after a ¥407.5B senior-loan repayment; Q1 FY2026 core free cash flow was ¥827.2B. The residual question is capital-allocation discipline at the peak, not solvency: the ¥800B buyback (running through October 30) and ¥470B/yr FY2026–28 capex commit cash generated at 75–80% operating margins that no memory downcycle has ever preserved. If NAND pricing reverts toward 2023 levels (when Kioxia posted a ¥252.7B operating loss), the IC should assess how quickly net cash re-levers against those commitments versus competitors' capital structures.
+- **Can Kioxia's balance sheet withstand a cycle downturn, given its leveraged buyout origins?** Largely answered at current pricing: net debt/equity swung from 277% post-IPO to net cash (−8%) as of June 2026, equity ratio 51%, after a ¥407.5B senior-loan repayment; Q1 FY2026 core free cash flow was ¥827.2B. The residual question is capital-allocation discipline at the peak, not solvency: the ¥800B buyback (running through October 30) and ¥470B/yr FY2026–28 capex commit cash generated at 75–80% operating margins that no memory downcycle has ever preserved. If NAND pricing reverts toward 2023 levels (when Kioxia posted a ¥252.7B operating loss), the IC should assess how quickly net cash re-levers against those commitments versus competitors' capital structures. **2026-10-14:** S&P upgraded Kioxia BBB- → BBB with a Positive outlook (13 Oct; second upgrade in five months; Fitch still BBB- since May), formalising the solvency answer on net cash. The upgrade also lowers the cost of re-levering into a downturn, which cuts both ways for the capital-allocation question.
 
 - **Is the BiCS10 (332-layer) timeline achievable without yield degradation?** The expedited-to-2026 production target already slipped: 2026 is sampling, mass production is 2027. Kitakami Fab2 will be the production base, but executing a generational node transition on a new fab introduces compounding risk. If yields disappoint, the expected bit cost reduction from density improvement fails to materialize. The IC should monitor the 2027 mass-production ramp at Kitakami and the ~¥200B/yr R&D program now spanning BiCS10/11 and AI-inference SSDs for further timeline moves.
 
@@ -83,6 +84,9 @@ BiCS FLASH is Kioxia's proprietary 3D NAND architecture. The key innovation is C
 
 ## Industry Context
 
+
+**2026-10-15 shipment-rank colour (synced).** Counterpoint: YMTC **#3 global NAND shipments Q2 2026 (14%)**, ahead of Kioxia and Micron — Kioxia’s incumbent volume ranking is no longer insulated from a China-funded challenger on bits, though YMTC remains **#5 by revenue** (consumer mix / eSSD lag). Competitive pressure is volume-share first; ASP/mix still the near-term differentiator. Per [[Research/2026-10-15 - SNDK 285A - YMTC Q2 2026 Third Global NAND Shipments Counterpoint - news]].
+
 **The NAND Flash Oligopoly (2026 Market Structure):**
 
 The global NAND flash market is a tight oligopoly: five incumbents plus YMTC, which took the #3 unit-shipment slot at 14% in Q2 2026 (Counterpoint) while still trailing Kioxia and Micron on revenue:
@@ -123,10 +127,10 @@ Kioxia occupies a unique competitive niche as the only major NAND supplier that:
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ¥51,000 | Up ~2,371% from Dec 2024 IPO at ¥1,455 |
-| Market Cap | ¥27.91T | As of April 10, 2026 |
-| Trailing P/E | ~20x | Reflects LBO-era earnings base |
-| Forward P/E | ~6–7x | Massive earnings inflection expected |
+| Stock Price | ¥14,340 | Up ~2,371% from Dec 2024 IPO at ¥1,455 |
+| Market Cap | ¥23.61T | As of April 10, 2026 |
+| Trailing P/E | ~21.5x | Reflects LBO-era earnings base |
+| Forward P/E | ~4.1x | Massive earnings inflection expected |
 | FY2025 Revenue (guided) | ¥1706.5B | +28–33% YoY |
 | Q3 FY2025 OP Margin | 26.6% | Non-GAAP; record quarter |
 | NAND Market Share | ~14% | 3rd globally |
@@ -134,6 +138,8 @@ Kioxia occupies a unique competitive niche as the only major NAND supplier that:
 | 2026 Combined Capex | $4.5B | +41% YoY; most aggressive in NAND |
 | Bain Capital Stake | 0% (exit completed July 2026) | Exiting via secondary sales |
 | Net Debt/Equity | −8% (net cash) | Down from 277%; 7 consecutive FCF+ quarters |
+| Credit Rating (S&P / Fitch) | BBB, Positive / BBB- | S&P upgrade 13 Oct 2026 (BBB- since May); Fitch unchanged since May 2026; JV partner SanDisk BBB/Stable 12 Oct |
+| S&P EBITDA Projection | ¥7–8T FY3/27; ~¥9T FY3/28 | vs ¥1.1–1.2T FY3/26 actual; May forecast ~¥6T [1×: S&P via finance.biggo.com] |
 
 ## Management and culture
 Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10, HBF, GP Series, die-supply); Gate 2 fails because the −52% from the 22 Jun 2026 ¥112,700 ATH is flows/[G-3] reverse reflexivity, not psychosis that optionalities destroy capital. 6–7× forward is cycle-normalization of the NAND book. [MC-2] 24 Jun 2026 yukaisho: PSU vests 0–100% on 60-day average share price vs AGM-day baseline (no ROIC, no product volume); cash bonus is Revenue/NI/EBITDA/FCF (FY2025 common KPIs 133%). Chairman Stacy Smith ¥3,808M + ¥623M special (stock ¥3,438M); outgoing CEO Nobuo Hayasaka ¥794M. 25 Jun 2026 AGM raised RSU/PSU yen caps after a ~20× 12-month move; board table shows zero disclosed holdings. PE-era options (strike ¥1,667) left ~600 employees with >¥1B paper gain at the 22 Jun high (Nikkei, 28 Jun 2026): Bain grant, not a post-IPO ESOP. [MC-7] 15,218 headcount (31 Mar 2026), Memory + SSD + AMDC + Frontier R&D: Japanese product/functional form, no dated HBF org redesign; matches NAND node-execution, mismatches HBF-as-interface optionalities. [§4] Toshiba→Bain→IPO incomplete: Yuji Sugimoto and Masashi Suekane re-elected 25 Jun 2026 and still seated after Bain’s early-Jul cash exit (Nikkei Asia, 26 Jul 2026); SK Hynix convertible into BCPE Pangea Cayman2 (14.17%, 15% voting cap to 2028) constrains consolidation/HBF standards. CEO Hiroo Ota (1 Apr 2026) is Memory Division succession. [MC-6]/[G-10]: 17.6-year average tenure, residual PE directors, TSR-only PSU: entropy base rate not beaten. Swing variable: Bain seats replaced, and PSU/HBF org redesigned toward product-volume or ROIC.
@@ -164,7 +170,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - **BiCS10 production start:** 332-layer sampling in 2026; mass production 2027 at Kitakami Fab2
 - **Bain Capital exit below 50%: completed:** full exit early July 2026 (~$15B profit); remaining flow catalysts are the ¥800B buyback (through October 30), the October TOPIX free-float review, the 3-for-1 split (effective October 1), and the targeted spring 2027 US listing
 - **LC9 enterprise SSD revenue recognition:** Currently sampling; production shipments in 2026
-- **2027 NAND contract negotiations:** Kioxia targets ~50% of 2028 shipments under LTAs; locking elevated prices provides visibility
+- **2027 NAND contract negotiations:** Kioxia targets ~50% of 2028 shipments under LTAs; locking elevated prices provides visibility; S&P now treats the ~50% LTA target as rating-relevant (13 Oct 2026), upgrading it from company aspiration to an externally underwritten assumption. A company-disclosed coverage print is still needed (30 Oct Q2 FY2026 results).
 - **Flash Memory Summit 2026:** Technology roadmap updates; BiCS10 yield data
 
 ## Risks
@@ -181,7 +187,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
 - **Models applied** (2026-07-10 batch-4 pass, evidence-tested against July-2026 web research): [[Generalist - Overview]] (reflexivity, base rates) · [[Industry - Semiconductors]] (#3, #7, #13, #17) · [[Lens - Value Layer Monopoly]] · [[Lens - Management and Culture]] (2026-08-20 backfill)
 - **Triggers + evidence status:** hypotheses tested, not verdicts:
-	- *Earnings inflection CONFIRMED at record scale*: FY25 beat all guided ranges (revenue ¥2,337.6B +37%, OP ¥876.2B); **Q1 FY26 guide: OP ¥1,298B at 74% OPM, one quarter ≈ 1.5x all of FY25's OP**; balance sheet transformed (S&P BBB- upgrade, equity ratio 25→38%, record FCF ¥395B): the thesis's leverage bear is stale. Bain overhang RESOLVED clean: full exit by early July (~$15B profit), stock +10% on the news: Insight #5 (orderly exit = positive signaling) confirmed.
+	- *Earnings inflection CONFIRMED at record scale*: FY25 beat all guided ranges (revenue ¥2,337.6B +37%, OP ¥876.2B); **Q1 FY26 guide: OP ¥1,298B at 74% OPM, one quarter ≈ 1.5x all of FY25's OP**; balance sheet transformed (S&P BBB- upgrade in May → BBB/Positive 13 Oct, equity ratio 25→38%, record FCF ¥395B): the thesis's leverage bear is stale. Bain overhang RESOLVED clean: full exit by early July (~$15B profit), stock +10% on the news: Insight #5 (orderly exit = positive signaling) confirmed.
 	- *Reflexivity: flows are now a first-order driver, not a footnote*: the +2,736% 1Y (¥1,455 IPO → ~¥83,300, ~$250B+ cap, briefly Japan's most valuable company) has three dated flow catalysts stacked ahead: **TOPIX free-float 15%→50% October review (~¥3T/$18.5B passive bid)**, US listing targeted spring 2027, stock split: a melt-up mechanism independent of NAND fundamentals, which cuts both ways when it reverses. The Jul 7 -12% / Jul 9 +10% whipsaw shows the new volatility regime.
 	- *Valuation correction from this pass*: the watchlist's ~80x NTM is NOT corroborated: trailing ~107x but **forward ~9.3–11.5x** on supercycle consensus; like SNDK, the whole multiple debate is earnings normalization (#13), not the current-year print. `/numbers 285A`.
 	- *#3/#17: Kioxia is now itself the marginal supply*: capex ¥470B/yr FY26–28 (+66%), third Kitakami fab under evaluation, fabs only ~50% utilized (large bit-growth runway without greenfield), first-ever M&A posture, plus the **Nanya DRAM investment** ($490M + supply agreement: softening the no-DRAM bear by securing enterprise-SSD controller DRAM). The company's own expansion is the future-supply datapoint for the cycle-end; NAND Q3 pricing already decelerating to +10–15% QoQ ("affordability limit": TrendForce).
@@ -196,6 +202,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - **Management & Culture [MC-6]/[G-10] adversary (2026-08-20):** Weak-fit claim must beat the entropy / new-venture-destruction base rate; dated artifacts (TSR-only PSU, residual Bain directors, 15k functional org, competitor 14% vote-cap) do not yet show the fighting mechanism: defer to the base rate until Bain seats and HBF org/comp are redesigned.
 
 ## Related Research
+
+- [[Research/2026-10-15 - 285A - Stress Test]] — portfolio monthly stress (2026-10-15)
+- [[Research/2026-10-15 - SNDK 285A - YMTC Q2 2026 Third Global NAND Shipments Counterpoint - news]]
 
 - [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]
 - [[Research/2026-08-28 - 000660 SNDK 285A NVDA - Memory 68pct Capex NVIDIA 15pct Server Hike - news]]
@@ -244,8 +253,75 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA Hot Chips — HBF long-context multi-turn KV niche restated; hard to size — shared SNDK/Kioxia HBF option color
 - [[Research/2026-09-08 - 000660 - Memory Inventories Below 10 Days HBM4 Squeeze - news]]: KB Securities — Samsung/SKH finished memory inventory <10 days; HBM4 ~3× wafer vs DDR; 2027 bit gap >10pp
 - [[Research/2026-09-08 - 285A SNDK - Apple NAND LTA Kioxia 3-5yr No Cap - news]]: Apple→Kioxia NAND LTA 3–5yr no price cap (unconfirmed); allocation-over-ASP; foldable iPhone supply colour
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce Radar 003 — Kioxia CBA at 3D IC 2026
+
+- [[Research/2026-10-01 - MU SNDK 000660 285A - Micron Q4 FY26 Earnings Memory Shortage - earnings]]: Micron Q4 FY26 — NAND/memory shortage industry print
+
+- [[Research/2026-10-02 - 000660 DRAM - HBM ASP Double TrendForce 121pct - news]]: TrendForce HBM ASP double — memory pricing / wafer competition colour for NAND sleeve
+- [[Research/2026-10-02 - AMAT 285A - Kioxia Joins Applied EPIC AI Memory - news]]: Kioxia joins Applied EPIC as AI-memory innovation partner — stacking/materials co-dev
+
+- [[Research/2026-10-01 - Semis - P Equity WF6 Tungsten Lifecycle Chip Gas - deep-dive]]
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]] — sector tape only: KV-cache offload drives DC SSD; MU NAND bits below industry (Flash Ventures share opportunity)
+- [[Research/2026-10-06 - 000660 SNDK 285A - Solidigm Nasdaq Listing Minority Shareholder Block - news]] — Solidigm US listing would compete with Kioxia's targeted spring 2027 US listing for AI-storage capital; SKH ~14% Kioxia holder
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]] — CXMT evaluating a Beijing NAND line (market sources) — NAND-entrant watch item
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]] — Big Three NAND calendar: new NAND wafers 2H28+; Samsung P5 Ph2 V10 NAND under discussion (no PO)
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: W2W bonding "relatively less difficult" because NAND industrialised it (CBA / Xtacking precedent) — bonded-NAND know-how transferable to DRAM POC
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: first public close-up of the BiCS Gen 10 1Tb TLC die (ServeTheHome)
+- [[Research/2026-10-09 - 000660 DRAM SNDK 285A - Micron Taoyuan Union Strike Authorization - news]] — Micron Taoyuan union ~99% strike authorization; Taichung mediation 22 Oct; MU closed +4.06% after Street-high PT; base case Samsung-style ~10.5% chip-OP pool settle
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI: MU Taiwan labor/strike-auth peer continuity watch under memory tightness
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]] — Semi Doped 8 Oct: SKH NAND IPO-bank selection — peer flash capital-markets read
+
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — no direct Kioxia ops; Broadcom capital-vs-memory framing touches scarcity narrative
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — TrendForce: NAND/eSSD tightness + CSP supply locks through 2027
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Geopolitics Monthly #01 — geo/policy adjacency for Japan NAND supply chain
+- [[Research/2026-10-13 - 285A SNDK - Kioxia Sold-Out NAND Through 2027 TOPIX Reweight - news]] — sold-out NAND thru 2027; TOPIX FF 15→32.5→50%; BiCS8 LD4 OCP
+- [[Research/2026-10-14 - 285A SNDK - SP Upgrades Kioxia to BBB Positive Outlook AI NAND - news]] — S&P BBB-→BBB/Positive; EBITDA ¥7–8T FY3/27, ~¥9T FY3/28; ~50% LTA coverage treated as rating-relevant; Fitch lag
+- [[Research/2026-10-14 - SNDK 285A - SP Upgrades SanDisk BBB From BB Plus 23B FCF FY27 - news]] — JV partner SanDisk BB+→BBB/Stable; both Flash Ventures partners now IG; outlook asymmetry
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]] — Kioxia confirmed in EPIC innovation tier (not founding); CTO next-gen memory quote; no BiCS/HBF workstream
+- [[Research/2026-10-16 - NBIS CRWV - CoreWeave Bonds Turn Distressed Neocloud Cost of Capital - news]] — 14 Oct Asia risk-off; Kioxia >−11% (low signal)
+- [[Research/2026-10-16 - 000660 - SEDEX 2026 Samsung SK Hynix HBM4E 16Gbps HBF zHBM Base Die - news]] — SEDEX 2026: SK hynix HBF ~10× HBM capacity, undated; Samsung zNAND-O
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]] — MS: Kioxia OW ¥37,000 (largest rated upside) but tactical; NAND tight into 2028 if YMTC ~310k wpm
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — Nikkei: Kioxia two-thirds off peak market value; YMTC #3 in NAND shipments
+- [[Research/2026-10-18 - 000660 SNDK 285A - Solidigm IPO Leads Goldman MS Lobbying Dilution Debate - news]] — Goldman/Morgan Stanley named Solidigm IPO leads; Bloomberg $10–15B raise / $100–150B value; 1H26 revenue ₩12.25T (eSSD comp)
+- [[Research/2026-10-19 - 000660 DRAM NVDA SNDK 285A - KeyBanc HBM Prices to Double in Q1 2027 on LTA Renewals - news]] — KeyBanc: NAND ~+20% QoQ Q4 2026; PC/phone memory supply −20–30% 2027 as capacity shifts to the data centre
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]] — UBS (Aug model): Buy on Kioxia; SSD bits +62% / +51%; NAND upcycle to ~Q4 2027 (weak match)
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-20 - 000660 DRAM SNDK 285A - KB Securities Estimates Samsung Has Booked 80pct of 2027 Memory Output - news]] — KB Securities: ~80% of Samsung 2027 memory output booked (100% HBM), HBM ASP +100–150% 2027, HBM4 to 80% of HBM revenue, 2027 OP ₩555T [EconoTimes/Korea Herald]
+- [[Research/2026-10-20 - 000660 SNDK 285A - SK Hynix Drops 30pct Solidigm IPO Doubts FSS Dual Listing NPS Trim - news]] — SK Hynix −30% in a month: FSS says Solidigm US listing breaches dual-listing rules, Governance Forum demands halt, NPS trims to 7.32% [Benzinga/Edaily]
+- [[Research/2026-10-21 - 000660 DRAM SNDK 285A LRCX AMAT KLAC MU - Micron CTO 4F2 Density Edge a Myth 3D DRAM 1-Delta G11 Vertical HBM 2027 - news]] — Micron CTO DeBoer: 4F² density edge 'a bit of a myth', 3D DRAM after 1-zeta; 2H27 roadmap 1-delta DRAM, 400+ layer G11 NAND, vertical HBM; supply tight ≥2 years [Stocktwits; vlsi.kr]
+- [[Research/2026-10-21 - LRCX AMAT KLAC SNDK 285A 000660 - Lam Research Q1 FY27 Results Dec Guide 8p6B 2027 WFE Over 200B - earnings]] — Lam Sep-Q: revenue $8.22B (+54% y/y) vs ~$8.13B, non-GAAP GM 52.4%; Dec guide $8.6B ±$0.4B vs ~$9B whisper (−~6% AH); CY26 WFE mid-$150B, prelim 2027 >$200B DRAM-led; China 26%→35% of revenue [Lam press release + MarketBeat/Investing.com]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Samsung and SK Hynix upgrading China NAND fabs; YMTC overtakes Samsung in China domestic NAND (Digitimes)
+- [[Research/2026-10-21 - 000660 SNDK 285A LRCX AMAT KLAC DRAM - Samsung SK Hynix Upgrading China Plants Xian 286L Dalian 240L NAND - news]] — Reuters: Samsung Xi'an 'Monami' ~200L→286L V9 NAND (5k wpm Dec 2026 → 40k wpm Dec 2027), SK hynix Dalian/Solidigm 192L→240L+ (possible 300L+ R&D), 'in close consultation with Washington'; licence status unknown; Omdia China NAND YMTC 38.5% vs Samsung 33.5%, SKH 17% [CNBC/Reuters; Investing.com]
+- [[Research/2026-10-23 - 000660 SNDK 285A DRAM - SK Hynix Halts Solidigm US IPO and Pre-IPO Round on Dual Listing Pressure - news]] — SK hynix halts Solidigm pre-IPO round and US IPO review (23 Oct) under FSS/dual-listing pressure; SKHY ADR +~4% to $136.58 vs MU/SNDK +1–2% [24/7 Wall St; Korea Times]
+- [[Research/2026-10-24 - 000660 DRAM SNDK 285A NVDA - Jensen Huang No Memory Glut Through 2029 Goldman CXMT 130 Yuan Target - news]] — Huang (GTC Berlin): memory glut unlikely through 2029; Goldman raises CXMT target to ¥130 — Q3 rev ¥115–120B at ~46% net margin, +100k wpm within a year, 500–600k wpm by 2028, 2026 GM cut ~2.8pt [BigGo Finance, 1×]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]] — 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-24 - SPCX LRCX AMAT KLAC SNDK 285A - Citi SpaceX 90-Day Catalyst Watch Mizuho Buy Lam Pullback SLC NAND Terafab WFE - news]] — Citi opens positive 90-day Catalyst Watch on SpaceX (six catalysts incl. $/W 'above consensus', Flight 15, mobile, Grok cadence); Mizuho buy-the-pullback on LRCX (PT $360 from $365): 2027 revenue +37% vs ~30% consensus, ~90% NAND share claim (market undefined, 1×), Tesla Terafab WFE '10s of $B' early 2028 / $100B long-term [Investing.com]
+- [[Research/2026-10-23 - 000660 DRAM SNDK 285A - Counterpoint Global PC Shipments Minus 21pct Q3 Minus 27pct Q4 on Memory Prices - news]] — Counterpoint preliminary: Q3 2026 global PC shipments 57M, −21% YoY / −13.8% QoQ; Q4 forecast −27% YoY, 2027 flat; memory prices named as the cause; despec and DDR4 revival [BigGo; Counterpoint; The Verge]
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]] — Google Cloud A5X bare-metal Vera Rubin NVL72 GA 'coming' November 2026: Virgo scale-out fabric, Managed Lustre with GPUDirect Storage, planned tiered KV-cache offload beyond HBM, sovereign EMEA regions, planned ceiling 960k Rubin GPUs, first customer Ineffable Intelligence [Converge Digest; Google Cloud blog]
+- [[Research/2026-10-25 - 285A 000660 DRAM SNDK LRCX - YMTC Enters DRAM With 9600 MTs LPDDR and 4F2 VCT Cell Fab 3 Contingent - news]] — YMTC developing its first DRAM: 9,600 MT/s LPDDR on a 4F² vertical-channel-transistor cell; Wuhan Fab 3 the named mass-production home if validated; Counterpoint's ~500k wpm long-term target includes DRAM; 16.5% NAND shipment-share vector [CloudNews/DIGITIMES; Counterpoint]
+- [[Research/2026-10-25 - 000660 285A - SK Hynix Reportedly Weighs 16T Won Special Dividend From Kioxia Gains - news]] — SK Hynix reportedly distributing ~80% of its Kioxia gain (Bain-fund leg); ~14% CB position untouched; Kioxia −3.7% on headline
+- [[Research/2026-10-28 - 000660 285A DRAM SNDK - SK hynix 3Q26 Business Results Record 104.6T Won Revenue 80pct Margin LTAs Over Half of 2027-28 Capacity - earnings]] — SK hynix 3Q26: revenue ₩104.6T, OP ₩83.3T (80% OM) vs ₩77.2–80.1T pre-print; DRAM ASP +high-20% QoQ, NAND ASP +mid-20%; 14 customers on ~5-yr LTAs covering >50% of 2027–28 capacity; 2027 HBM volume/price finalised; ₩10,000/sh Kioxia special inside ₩20,000 Q3 dividend; ₩22.9T investment valuation loss [IR + transcript]
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-29 - 000660 SNDK 285A DRAM LRCX AMAT - Solidigm Plotting 45B US Flash Memory Factory Wants China Equipment Export Go-Ahead - news]] — Solidigm reportedly plotting a $45B first US NAND fab (up to $100B US total), funded via Dalian cash flow and conditional on a US Commerce licence to export upgrade equipment to Dalian (current licence expires 31 Dec 2026) [Bloomberg via Tom's Hardware / SEDaily]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ¥13,510→¥14,340 (Δ6.1). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~4.2x→~3.9x (Δ-8.3). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- [[2026-10-15]] | Stress test: confirmed sev 3 — no Conviction Triggers; YMTC overtook Q2 bits rank; Industry #16 walls under test. [[Research/2026-10-15 - 285A - Stress Test]] / [[Research/2026-10-15 - Portfolio - Monthly Stress Test]]. Conviction/status untouched.
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~5.1x→~4.2x (Δ-18.2). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261015-012702)]]
+- [[Research/2026-10-15 - SNDK 285A - YMTC Q2 2026 Third Global NAND Shipments Counterpoint - news]]: YMTC Q2’26 overtook Kioxia on NAND shipment share (#3 at 14%) while trailing on revenue rank — conviction unchanged (medium): volume challenger real; mix/ASP still the seat.
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Forward P/E ~1.7x→~5.1x (Δ202.4). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261008-014025)]]
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Forward P/E ~6–7x→~1.7x (Δ-71.2). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20260930-003638)]]
+
 ### 2026-04-16 (NAND sector research sync)
 - [NAND sector creation + web research]: Three conviction-relevant findings: (1) Kioxia posted 33.1% QoQ revenue growth in Q3 2025 — highest among all NAND producers — validates capacity utilization and enterprise demand thesis — strengthened. (2) YMTC at 13% share targeting 15% by end-2026 but primarily consumer/PC — Entity List blocks western enterprise procurement; Kioxia's enterprise/die-supply focus is structurally insulated from YMTC pricing pressure — conviction unchanged. (3) CBA architecture advantage confirmed: BiCS10 332L at 4.8 GT/s Toggle DDR 6.0 vs Samsung V10 at 5.6 Gbps; Samsung wins on raw IO speed but CBA's 15-20% density/layer advantage means Kioxia's 332L is density-competitive with Samsung's 400+L V10 — conviction unchanged. Additional: Solidigm QLC enterprise share at 51% with 321L QLC is the primary competitive threat to LC9; Micron 6600 ION 245TB in hyperscaler qualification creates direct product competition. NAND Q2 2026 contract prices +70-75% QoQ (TrendForce) — supports pricing through Q4 FY2025 earnings (May 14).
 
@@ -362,3 +438,97 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 
 ### 2026-09-09
 - [[Research/2026-09-09 - 000660 - CXMT 10pct Global DRAM Share Q2 - news]]: CXMT 10% DRAM + Big-3 <90% — China conventional-memory share/pricing intensity colour via Flash Ventures sleeve; not HBM contest — conviction unchanged
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — 3D IC 2026 (1–2 Oct) agenda: Kioxia CBA ~60% bit-density claim vs 8th-gen QLC — roadmap theatre colour — conviction unchanged (medium).
+
+### 2026-10-01
+- [[Research/2026-10-01 - MU SNDK 000660 285A - Micron Q4 FY26 Earnings Memory Shortage - earnings]]: Micron Q4 FY26 — NAND/memory shortage industry print; duration/ASP colour for Kioxia sleeve — conviction unchanged (medium).
+
+### 2026-10-02
+- [[Research/2026-10-02 - 000660 DRAM - HBM ASP Double TrendForce 121pct - news]]: TrendForce HBM ASP +121% — assertive memory pricing / advanced-wafer competition soft support for NAND LTA scarcity narrative — conviction unchanged (medium).
+- [[Research/2026-10-02 - AMAT 285A - Kioxia Joins Applied EPIC AI Memory - news]]: Chosun/Compsmag — Kioxia joins AMAT ~$5B EPIC Center for AI memory cell/stacking/materials; no PO/POR/BiCS node disclosed — partnership deepen, order book silent — conviction unchanged (medium).
+
+### 2026-10-04
+- [[Research/2026-10-01 - Semis - P Equity WF6 Tungsten Lifecycle Chip Gas - deep-dive]]: P Equity WF6 — Japanese/Korean producers found alternative feedstock; durable story is qualified WF6 concentration + fab qualification windows — conviction unchanged.
+
+### 2026-10-05
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]]: no issuer content — KV-cache offload as DC SSD driver and Micron NAND bit growth below industry (share opportunity for the Flash Ventures JV); NAND bit re-acceleration CY27–28 is the cycle watch — conviction unchanged (medium).
+
+### 2026-10-06
+- [[Research/2026-10-06 - 000660 SNDK 285A - Solidigm Nasdaq Listing Minority Shareholder Block - news]]: low weight — a Solidigm Nasdaq listing in the same window as Kioxia's targeted spring 2027 US listing would compete for the same AI-storage public capital; the Korean governance fight does not apply directly to Kioxia — conviction unchanged (medium).
+
+### 2026-10-07
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]]: low weight — a possible CXMT NAND line is a second China NAND-entrant watch item beside YMTC on the 2028+ horizon; evaluation-stage only — conviction unchanged (medium).
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]]: supports Risk #1 (supercycle extension through 2027) — Big Three NAND greenfield lands 2H28+ (Micron Singapore 2H28, M17 Dec 2028); P5 Ph2 V10 NAND (no PO) is the Samsung re-entry watch — conviction unchanged (medium).
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: low weight — validates the CBA wafer-bonding base as transferable know-how (the expert ranks W2W as the easier bonding problem because NAND already industrialised it); no NAND pricing/supply content — conviction unchanged (medium).
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: the BiCS Gen 10 1Tb TLC die close-up is a public artefact for the BiCS10 timeline OQ — existence, not yield or volume; no pricing — conviction unchanged (medium).
+### 2026-10-09
+- [[Research/2026-10-09 - 000660 DRAM SNDK 285A - Micron Taoyuan Union Strike Authorization - news]]: Low spillover ASP option if Micron Taiwan bits lost; base case settlement not stoppage — conviction unchanged.
+
+### 2026-10-10
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]]: peer labor continuity watch under DRAM/NAND tightness; no Kioxia ops content — conviction unchanged (medium).
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]]: SKH NAND IPO-bank colour only; no Kioxia operational update — conviction unchanged (medium).
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: Semi Doped — no Kioxia ops update; Broadcom capital-vs-memory framing is shared scarcity-narrative touch only — conviction unchanged (medium).
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: TrendForce Radar 005 — NAND/eSSD tightness + CSP supply locks through 2027 — scarcity colour — conviction unchanged (medium).
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01 — Hormuz/geo policy monthly; Japan semi-materials / NAND supply-chain geo adjacency only — conviction unchanged (medium).
+- [[Research/2026-10-13 - 285A SNDK - Kioxia Sold-Out NAND Through 2027 TOPIX Reweight - news]]: exec sold-out NAND through 2027 + TOPIX free-float 15%→32.5% (30 Oct)→50% (30 Nov); BiCS8 LD4 E1.L sampling; YTD +416% profit-take risk flagged — conviction unchanged (medium).
+
+### 2026-10-14
+- [[Research/2026-10-14 - 285A SNDK - SP Upgrades Kioxia to BBB Positive Outlook AI NAND - news]]: S&P BBB-→BBB/Positive (13 Oct); EBITDA ¥7–8T FY3/27 (from ~¥6T) and ~¥9T FY3/28; ~50% LTA target treated as rating-relevant — OQ balance-sheet formalised, OQ durability gets an external plateau anchor, Key Metrics/Catalysts/Mental Models updated — conviction unchanged (medium): duration support, not a cycle-bear falsifier.
+- [[Research/2026-10-14 - SNDK 285A - SP Upgrades SanDisk BBB From BB Plus 23B FCF FY27 - news]]: JV partner SanDisk BB+→BBB/Stable (12 Oct), FY27 FCF >$23B; both FV partners IG; Kioxia Positive vs SNDK Stable asymmetry; credit and equity reads diverging (285A −13% 14 Oct on CXMT/YMTC) — conviction unchanged (medium).
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]]: Kioxia in AMAT EPIC innovation tier while SK hynix/Micron hold founding seats; no BiCS node, HBF workstream or PO — conviction unchanged (medium): neutral.
+
+### 2026-10-16
+- [[Research/2026-10-16 - NBIS CRWV - CoreWeave Bonds Turn Distressed Neocloud Cost of Capital - news]]: Kioxia >−11% in the 14 Oct Asia risk-off with CRWV credit distress; cost-of-capital multiple shock, no NAND orders or pricing evidence — low signal — conviction unchanged (medium).
+- [[Research/2026-10-16 - 000660 - SEDEX 2026 Samsung SK Hynix HBM4E 16Gbps HBF zHBM Base Die - news]]: weak match — SK hynix HBF (NAND-based tier, ~10× HBM capacity) still concept-stage with no date; no Kioxia/NAND pricing content — conviction unchanged (medium).
+
+### 2026-10-18
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: MS Kioxia OW ¥37,000 (largest rated upside) but tactical; flat 2027 capex vs YMTC +67% — mixed — conviction unchanged (medium).
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: Nikkei: Kioxia two-thirds off peak value, YMTC #3 in NAND shipments — restates the 15 Oct Counterpoint YMTC risk, no new number — low signal — conviction unchanged (medium).
+- [[Research/2026-10-18 - 000660 SNDK 285A - Solidigm IPO Leads Goldman MS Lobbying Dilution Debate - news]]: a Solidigm IPO at Bloomberg's $100–150B would set a public eSSD multiple Kioxia (SK hynix its largest holder) is measured against; a discounted print supports the double-count bear — comp framing only, no trigger — conviction unchanged (medium).
+
+### 2026-10-20
+- [[Research/2026-10-19 - 000660 DRAM NVDA SNDK 285A - KeyBanc HBM Prices to Double in Q1 2027 on LTA Renewals - news]]: KeyBanc NAND ~+20% QoQ in Q4 2026 with data-centre capacity shift supports the contract-floor framing; low signal — conviction unchanged (medium).
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]]: weak match — UBS August Buy and SSD-bit lifts; no October NAND content — conviction unchanged (medium).
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: HDD 50W vs 16W with a 2028 shortage expected after 2028 LTAs (duration +) vs first 4Q26 eSSD round capped ~30% QoQ (slope −) → both legs of the MM #13 tension; no Conviction Triggers section to arbitrate (gap) — conviction unchanged (medium).
+- [[Research/2026-10-20 - 000660 DRAM SNDK 285A - KB Securities Estimates Samsung Has Booked 80pct of 2027 Memory Output - news]]: weak match — KB's five-year deals cover conventional NAND as well as DRAM → supports the LTA-floor framing — conviction unchanged.
+- [[Research/2026-10-20 - 000660 SNDK 285A - SK Hynix Drops 30pct Solidigm IPO Doubts FSS Dual Listing NPS Trim - news]]: weak match — Solidigm IPO delay keeps a large eSSD competitor's capital structure in limbo — conviction unchanged.
+
+### 2026-10-22
+- [[Research/2026-10-21 - 000660 DRAM SNDK 285A LRCX AMAT KLAC MU - Micron CTO 4F2 Density Edge a Myth 3D DRAM 1-Delta G11 Vertical HBM 2027 - news]]: Micron: supply tight ≥2 years; G11 NAND bit-density step is a 2028 supply watch — conviction unchanged.
+- [[Research/2026-10-21 - LRCX AMAT KLAC SNDK 285A 000660 - Lam Research Q1 FY27 Results Dec Guide 8p6B 2027 WFE Over 200B - earnings]]: weak match — Lam NAND commentary — conviction unchanged.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: weak match — YMTC overtaking Samsung in China domestic NAND restates the existing YMTC risk; Samsung/SK Hynix China NAND fab upgrades add supply-side colour, no number — conviction unchanged (medium).
+- [[Research/2026-10-21 - 000660 SNDK 285A LRCX AMAT KLAC DRAM - Samsung SK Hynix Upgrading China Plants Xian 286L Dalian 240L NAND - news]]: same China NAND read as SNDK: Xi'an 286L and Dalian 240L+ conversions bring Korean China fabs to YMTC mainstream and add 2027 bits ahead of the 2028 supply wave; YMTC 38.5% of China NAND (Omdia Q2) — conviction unchanged.
+
+### 2026-10-24
+- [[Research/2026-10-23 - 000660 SNDK 285A DRAM - SK Hynix Halts Solidigm US IPO and Pre-IPO Round on Dual Listing Pressure - news]]: Solidigm US IPO halt removes a competing AI-storage listing ahead of Kioxia's targeted spring-2027 US listing; mildly positive, comp-driven — conviction unchanged (medium).
+- [[Research/2026-10-24 - 000660 DRAM SNDK 285A NVDA - Jensen Huang No Memory Glut Through 2029 Goldman CXMT 130 Yuan Target - news]]: low signal — CXMT/Huang are DRAM items; NAND link is sentiment only — conviction unchanged.
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: weak match — 22 Oct macro sell-off; no structural input — conviction unchanged.
+
+### 2026-10-26
+- [[Research/2026-10-24 - SPCX LRCX AMAT KLAC SNDK 285A - Citi SpaceX 90-Day Catalyst Watch Mizuho Buy Lam Pullback SLC NAND Terafab WFE - news]]: weak match — Mizuho's SLC wafer-capacity multiplier helps NAND pricing only if makers add wafers — conviction unchanged (medium).
+- [[Research/2026-10-23 - 000660 DRAM SNDK 285A - Counterpoint Global PC Shipments Minus 21pct Q3 Minus 27pct Q4 on Memory Prices - news]]: PC −21%/−27% hurts consumer-mix NAND vendors most; Kioxia is enterprise-weighted but client SSD is non-zero — watch the 30 Oct print — conviction unchanged.
+- [[Research/2026-10-25 - NVDA SNDK 000660 NBIS - Google Cloud A5X Vera Rubin NVL72 November GA KV Cache Beyond HBM - news]]: Google's planned tiered KV-cache offload beyond HBM supports storage-as-AI-memory at the architectural level — conviction unchanged.
+- [[Research/2026-10-25 - 285A 000660 DRAM SNDK LRCX - YMTC Enters DRAM With 9600 MTs LPDDR and 4F2 VCT Cell Fab 3 Contingent - news]]: Counterpoint: YMTC's ~500k wpm target includes DRAM and Fab 3 is the DRAM home if validated → Fab 3 NAND overhang likely smaller (no split given); ⚠️ share flag: Counterpoint 16.5% YMTC shipment share vs the thesis's 14% (the 14% in this source is Q1'26 revenue share) — reconcile basis/period, not overwritten — conviction unchanged.
+
+### 2026-10-27
+- [[Research/2026-10-25 - 000660 285A - SK Hynix Reportedly Weighs 16T Won Special Dividend From Kioxia Gains - news]]: SK Hynix distributing the Kioxia gain points to a financial, not strategic, holder → bears on OQ 'what does SK Hynix do with its ~14%' and Risks #2/#6; no new selling implied (CB leg untouched); buyback support ends 30 Oct with Q2 print — no Conviction Triggers section; conviction unchanged (medium).
+
+### 2026-10-28
+- [[Research/2026-10-28 - 000660 285A DRAM SNDK - SK hynix 3Q26 Business Results Record 104.6T Won Revenue 80pct Margin LTAs Over Half of 2027-28 Capacity - earnings]]: SK hynix pays the Kioxia gain as a ₩10,000/sh special inside a ₩20,000 Q3 dividend (remainder at YE) → stake treated as a financial asset, raising odds the residual ~14% CB position is monetised (supply overhang); NAND ASP +mid-20% on falling bits = shortage phase; ₩22.9T valuation loss unattributed — conviction unchanged (medium).
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Kioxia credit upgrade lowers refinancing risk; bespoke NAND strategy undefined (low signal); Azure HAMR-SMR qualification caps cold-data migration to QLC (no number) — flag only — conviction unchanged (medium).
+- [[Research/2026-10-29 - 000660 SNDK 285A DRAM LRCX AMAT - Solidigm Plotting 45B US Flash Memory Factory Wants China Equipment Export Go-Ahead - news]]: Cross-thesis signal via [[Research/2026-10-29 - 000660 SNDK 285A DRAM LRCX AMAT - Solidigm Plotting 45B US Flash Memory Factory Wants China Equipment Export Go-Ahead - news]]: $45B Solidigm US NAND fab + Dalian layer migration add competing NAND bits from 2027–29 if Commerce approves — contradicts the protected 2028–29 deficit window at the margin; neutral if refused; not a trigger. Review §Risks/§Bear Case — conviction unchanged.
+

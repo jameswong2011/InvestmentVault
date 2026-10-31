@@ -541,4 +541,5 @@ If `completed_date:` within 30 days:
 - **Graph invalidation**: `[N] neighbors queued in .graph_invalidations` | `no neighbors` | `write failed — recommend /graph (full)`
 - **Manifest state**: `completed — retained for 30-day regret-recovery window` | `⚠️ flip verification failed — do NOT /rollback, resolve manually per warning above`
 - **Graph reminder**: `→ Run /graph last to update the dependency map.` (Closure runs require this to clear stale cross-thesis refs.)
+- **Quartr watchlist**: if any closure, upgrade-to-monitoring, or draft-to-active landed — print `→ /watchlist-sync` (this skill does not call Quartr; Claude sessions may lack the MCP server). Skip the reminder when the batch was conviction-only upgrades with no status change.
 - **Sector resolution logs** (if `normalized` or `substring`): list contract's `log_message` entries.

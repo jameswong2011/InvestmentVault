@@ -7,6 +7,7 @@ conviction: medium
 sector: Batteries & Energy Storage
 ticker: CATL
 source: Web research 2026-08-08 — CATL FY2025 annual report, H1 2026 interim results, SNE Research market-share data, company product disclosures, sell-side (UBS) notes; cross-read against vault Mental Models
+key_metrics_last_refreshed: 2026-10-29
 ---
 > [!question] 2026-08-08 → Addressed 2026-08-08
 > **Prompt:** *What is the current share of revenues going to overseas customers? What is the tariff rates in each geography for CATL's products. What is the outlook on exports and tariffs going forward.*
@@ -156,12 +157,12 @@ The gap decomposes into three different moats: vs **Chinese tier-2**, 300–1,30
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~RMB 1.80tn / ~US$250bn (A-share 300750, Aug 2026) | H-share 3750 trades ~+38% premium; blended ~US$271bn; peaked ~US$290bn Apr 2026 |
-| EV/Revenue | ~3.5x TTM (~3x fwd FY26) | Net-cash balance sheet, so EV/Rev sits below the 4.25x P/S; forward on ~RMB 555bn run-rate |
-| Revenue Growth | FY25 +17% (RMB 423.7bn); H1'26 +54.8% (RMB 276.9bn) | H1 reaccel on ESS surge + lithium-price base effect; Q2 slightly missed on soft China EV |
-| Gross Margin | ~24–25% blended | Power 23.8% / ESS 26.7% / materials 27.3%; net margin ~17%; op margin 18% (up from 10–15% 2020–24) |
-| FCF Yield | ~3–4% | Heavy growth capex masks strong operating cash generation; net cash + new H1'26 buyback |
-| P/E | ~20.7x | vs peer avg 45.7x; FY25 net profit RMB 72.2bn (+42%); H1'26 NP RMB 43.28bn (+42%) |
+| Market Cap | ~$1.01T | H-share 3750 trades ~+38% premium; blended ~US$271bn; peaked ~US$290bn Apr 2026 |
+| EV/Revenue | ~2.3x | Net-cash balance sheet, so EV/Rev sits below the 4.25x P/S; forward on ~RMB 555bn run-rate |
+| Revenue Growth | +17.0% | H1 reaccel on ESS surge + lithium-price base effect; Q2 slightly missed on soft China EV |
+| Gross Margin | ~24.0% | Power 23.8% / ESS 26.7% / materials 27.3%; net margin ~17%; op margin 18% (up from 10–15% 2020–24) |
+| FCF Yield | ~6.2% | Heavy growth capex masks strong operating cash generation; net cash + new H1'26 buyback |
+| P/E | ~15.6x | vs peer avg 45.7x; FY25 net profit RMB 72.2bn (+42%); H1'26 NP RMB 43.28bn (+42%) |
 
 ## Management and culture
 Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (sodium/solid-state/ESS/LRS is a high-frequency chemistry-and-model feed); Gate 2 passes because ~20x still prices a China-EV cyclical, so the pipeline sits at ≤0 even as Super Tech Day (21 Apr 2026) is consensus product news. [MC-2] Zeng Yuqun has been founder-chairman since Dec 2011 and chairman+CEO since Aug 2022 (HK C.2.1 deviation, 9 Mar 2026 AR), 22.45% via Xiamen Ruiting at 31 Dec 2025 (22.04% at 30 Jun 2026 after a 5.0m-share 31 Mar 2026 SJTU donation, not an open-market buy); FY2025 cash pay RMB 5.69m, zero RS, versus ~RMB 8.1bn on the 50% payout. 2021–23 A-share plans vest on cumulative revenue (2023 plan: RMB 380/810/1,290/1,830/2,430bn), not ROIC or product-volume; a 7 Apr 2025 RMB 4.39bn buyback of 16.0m A-shares funded the 3 Apr 2026 ESOP (3.66m @ RMB 183.64, mid-level/core). [MC-7]/[MC-6] 185,839 employees at 31 Dec 2025 vs 131,988 YE2024 (+41%), ~23,000 R&D: product/functional plant far past the ~5,000 matrix heuristic; conversion lives in the R&D island. [MC-4]/[MC-5] per-capita pay ~RMB 202k (2025) vs RMB 228k (2023); Dec 2025 RMB 150/month raise for grades 1–6 against the RMB 81bn founder dividend. [MC-6]/[G-10] 186k entropy plus revenue-metric incentives plus swap/chassis/mining capital destruction is the base rate this Weak claim must beat. Swing: whether Naxtra/LRS/ESS convert to disclosed profit before plant-scale entropy and frontline-pay compression degrade execution.
@@ -224,6 +225,24 @@ CATL is a commoditizing hardware maker levered to a maturing home market behind 
 - [[Macro & Technology/Humanoid Robotics Supply Chain]]: humanoid component-stack tracker; flags CATL's zero robot-battery content vs Samsung SDI/EVE solid-state robot-first moves (see Outstanding Questions)
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield ~8.9%→~6.2% (Δ-2.65). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF Yield ~7.3%→~8.9% (Δ1.64). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~7.0%→~7.3% (Δ0.28). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Market Cap ~$1.28T→~$1.28T (Δ0.3). Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261008-014025)]]
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$1.35T→~$1.28T (Δ-4.9). Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20260930-003639)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 3 material. Largest Δ: EV/Revenue ~3.5x TTM (~3x fwd FY26)→~2.4x. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20260917-005936).md]]
 ### 2026-08-08
 - Initial thesis created. Conviction: medium — #1 global battery maker (39.9% EV / ~30% ESS share) with a real bottom-of-curve cost moat and a ~20x multiple that already discounts the China/geopolitical wall; held medium not high because the layer-monopoly non-rivalry test fails (batteries commoditize), the geopolitical ceiling is hardening (1260H/FEOC/tariffs), and 2025's +42% profit was partly a lithium-cost-cycle artifact. Mispricing = under-priced ESS + LRS royalty mix shift.
 - Manual edit: Related Research now links [[Sectors/Batteries & Energy Storage]] (sector note created same day, replacing the no-sector-note flag) — conviction unchanged; structural link only.

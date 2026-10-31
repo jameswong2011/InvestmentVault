@@ -15,7 +15,7 @@ COVERED (deterministic):  #1 #2 #3 #4 #5(empty-only) #6 #8 #10 #11 #12 #13
   #29(a/b/c presence) #30 #32 #33 #34 #35 #36 #37 #38 #39 #41 #42 #43 #44
   #45 #46 #47 #48 #49 #50 #51 #52 #53 #54 #55(candidates) #56 #57 #58 #59
   #60 #61 #62(candidates) #63(stable-ID aggregate) #64 #65(candidates) #66
-  #67
+  #67 #68 #69 #70
 NOT COVERED (LLM judgment — run by the /lint skill after this script):
   #5 thin-but-nonempty sections, #7 old financial data, #9 unlinked mentions,
   #12/#13 interpretation (script emits mechanical flags only), #14 nuance,
@@ -346,6 +346,17 @@ def freshness(v, scoped_theses):
                 add("IMPORTANT" if hi else "NICE", "#61",
                     f"[[Theses/{p.stem}]] ({status}/{conv}) — Key Metrics {days_old(kmr)}d stale "
                     f"(refreshed {kmr}, >90d) — run /numbers {ticker_of(p)}")
+        # #68 quartr_id coverage (2026-09-09): active/monitoring company theses
+        # without a Quartr company id. Non-company names (crypto baskets, ETFs)
+        # are skipped via a small denylist. Missing id → cannot hit list_events.
+        NON_COMPANY = {"BTC-CRYPTO", "GLD"}
+        if status in ("active", "monitoring"):
+            tick = ticker_of(p)
+            if tick not in NON_COMPANY and not str(tick).startswith("BTC"):
+                qid = fm.get("quartr_id")
+                if qid in (None, "", "null"):
+                    add("IMPORTANT" if status == "active" else "NICE", "#68",
+                        f"[[Theses/{p.stem}]] ({status}) missing quartr_id: — run /watchlist-sync")
     # #8 inactive research (>60d since last research note per ticker)
     latest = {}
     for p in v["research"]:
@@ -689,6 +700,51 @@ def markers_and_locks(v):
 
 
 def utility_files(v, scoped):
+    # #69 / #70 Quartr watchlist + event-sweep freshness (2026-09-09)
+    if not scoped:
+        qw = VAULT / ".data" / "quartr_watchlists.json"
+        if not qw.exists():
+            add("NICE", "#69", ".data/quartr_watchlists.json missing — run /watchlist-sync --seed")
+        else:
+            import json as _json
+            try:
+                state = _json.loads(qw.read_text(encoding="utf-8"))
+            except Exception:
+                state = {}
+                add("IMPORTANT", "#69", ".data/quartr_watchlists.json unparseable — run /watchlist-sync")
+            ids = state.get("ids") or {}
+            id_keys = set(ids)
+            active_tickers = set()
+            vault_open = set()
+            for p in v["theses"]:
+                st = v["fm"].get(p, {}).get("status")
+                tick = ticker_of(p)
+                if st == "active":
+                    active_tickers.add(tick)
+                if st in ("active", "monitoring"):
+                    vault_open.add(tick)
+            missing = sorted(active_tickers - id_keys)
+            extra = sorted(id_keys - vault_open)
+            if missing:
+                add("IMPORTANT", "#69",
+                    f"Vault Active set-diff: {len(missing)} active theses missing from quartr ids "
+                    f"({', '.join(missing[:8])}{'…' if len(missing) > 8 else ''}) — run /watchlist-sync")
+            if extra:
+                add("NICE", "#69",
+                    f"quartr ids map has {len(extra)} tickers not active/monitoring "
+                    f"({', '.join(extra[:8])}) — run /watchlist-sync")
+        di = VAULT / "Daily Intel"
+        sweeps = sorted(di.glob("*Event Sweep.md")) if di.is_dir() else []
+        if not sweeps:
+            add("NICE", "#70", "no Daily Intel Event Sweep — run /event-sweep")
+        else:
+            latest = sweeps[-1]
+            d = parse_date(latest.name[:10]) or datetime.fromtimestamp(
+                latest.stat().st_mtime, timezone.utc).date()
+            if days_old(d) > 8:
+                add("IMPORTANT", "#70",
+                    f"newest Event Sweep is {days_old(d)}d old ({latest.name}) — run /event-sweep")
+
     # #27 catalyst staleness
     cat = VAULT / "_catalyst.md"
     if not scoped:

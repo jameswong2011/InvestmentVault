@@ -720,6 +720,7 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 - [[Research/2025-11-28 - DE - Gemini Equity Research Canvas]]: Foundational equity research on Deere & Company
 - [[Research/2026-04-15 - IOT - Samsara Business Deep Dive]]: Connected operations overlap with ag/industrial equipment
 - [[Macro & Technology/Iran War Trading Playbook]]: Second-order effects on farm input costs and equipment demand; Tier 3 fertilizer transmission (urea +50% to $700/MT, ammonia approaching $600/MT, 30% of global exportable fertilizer offline)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang: See & Spray >5M acres / ~50% herbicide cut (company claim); Komatsu 1,000th autonomous haul truck Apr 2026; 603k industrial robot installs 2025 [1×: Damnang]
 
 ## Log
 
@@ -739,3 +740,6 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: bounded-environment autonomy (ag, mining) is where Physical AI revenue already runs; Komatsu count supersedes the '700+' figure used in DE construction-gap text.

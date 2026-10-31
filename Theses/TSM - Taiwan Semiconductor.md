@@ -7,7 +7,8 @@ conviction: high
 sector: Semiconductor Foundries
 ticker: TSM
 source: https://pr.tsmc.com/english/news/3264
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3677
 ---
 
 # TSM — Taiwan Semiconductor Manufacturing Company
@@ -39,6 +40,8 @@ The strongest competitive tell arrived in early 2026: Broadcom, the most CPO-exp
 ### 5. Pricing power is rising, not topped — N2 @ +20% premium says monopoly rents are expanding
 
 This insight over-delivered: consensus feared a 58-59% ceiling; Q2 2026 printed **67.7%** (+910bps YoY) and the thesis's own 2028 "stretch" case (62-64%) was exceeded two years early. The N2 price premium (10-20% above N3, sold out at launch) and a fourth consecutive annual hike cycle say pricing power is still expanding as customers have nowhere else to go. N2 mix: 3% of wafer revenue in Q2 2026, scaling through 2027-28. Consensus fear has rotated from ceiling to peak: the Q3'26 guide (65-67%) is the first sequential GM decline of the cycle, with N2-ramp dilution (~3-4pts, 2H26) and overseas-fab dilution (2-3% early stages widening to 3-4% later) stacking into 2027. The re-based non-consensus claim: the decline is capacity-buildout arithmetic, not pricing erosion; monopoly pricing at node transitions still isn't in the sell-side model. Test: GM holding ≥63-64% through peak dilution in 2027.
+
+**2026-10-16 broker caveat (sync 2026-10-18):** post-call houses raised revenue while cutting gross-margin assumptions, and one cautious broker reads Q3 variable cost as running ahead of models. That is the first sell-side evidence that price is lagging node and location cost, not just being diluted by N2 depreciation. 2028 EPS estimates now span NT$165–217 (~31% range vs ~9% for 2027) [1×: Vocus 共識之外; brokers unnamed]. The N2-premium half of this insight holds; the blended-margin half is now contested. Test it on the Q4 print (65–67% guide) against the LOW leg (GM <63% for two quarters). Per [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]].
 
 ## Outstanding Questions
 
@@ -77,6 +80,7 @@ TSM trades at ~24x FY26E earnings (≈21x NTM consensus). AAPL+NVDA = ~40% of re
 ### 9. Can an already-allocated CoWoS / GPU wafer fail to become a shipped rack because the ODM cannot finance the box?
 
 TSPA ([[Research/2026-08-14 - TSM NVDA - TSPA AI Servers Bottleneck Money - deep-dive]]) argues the fifth bottleneck is Foxconn–Quanta–Wistron–Wiwynn working capital + Taiwan bank group concentration, not CoWoS or HBM. Consignment vs ODM-owned GPU is the swing: if ODMs buy the GPU, bank caps can gate shipment velocity of an already-allocated wafer. This is a delivery question, not a foundry-capacity question: TSMC can be sold out and still see customer-recognized revenue slip a quarter. Answer: ODM 10-Q WC / AR days + any Taiwan-bank AI-server exposure ceiling; NVDA/TSMC commentary that distinguishes "allocated" from "shipped."
+- Does Qualcomm's evaluation of Samsung 2nm for future Snapdragon (alongside Samsung moving its M2800 modem to 2nm) convert to a named flagship-mobile volume order? It would be the first wafer-layer break of the "no second" framing at high-volume mobile logic; today it is an evaluation, not a win (raised 2026-10-23, [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]).
 
 ## Business Model & Product Description
 
@@ -172,14 +176,17 @@ At every step TSMC either produces (wafer, packaging) or enables (hybrid bonding
 | Q2 2026 Operating Margin | 60.3% | net margin 55.6%: both records |
 | Q2 2026 Net Income | NT$706.56B | +77.4% YoY; diluted EPS NT$27.25 / $4.31 ADR |
 | Q3 2026 Guide | $44.6-45.8B rev; GM 65-67% | +12% QoQ mid; first sequential GM decline (N2 ramp ~3-4pts dilution) |
-| FY2026E Revenue | ~$170B implied | growth guide "slightly above 40%", raised from >30% (Jul 16) |
+| Q3 2026 Revenue | $46.72B (NT$1,494.24B) | +41.2% YoY USD, +16.2% QoQ; above the guide top; net income NT$763.06B (+68.7% YoY), EPS $4.60/ADR |
+| Q3 2026 Gross / Operating Margin | 66.4% / 58.7% | GM −130bp QoQ (N2 ramp); overseas-fab dilution "closer to 2%", widening to 3–4pp later in the five-year period |
+| Q4 2026 Guide | $52.3–54.3B rev; GM 65–67%; OM 56.5–58.5% | +14% QoQ / +58% YoY at mid; FX 31.8 |
+| FY2026E Revenue | ~$176B implied [est.] | growth guide raised to ~44% USD (15 Oct), from "slightly above 40%" (Jul 16); implied capital intensity ~35% [est.] |
 | 2026E Capex | $60-64B | raised from $52-56B; "next 3 years even more significantly higher" |
-| Advanced node mix (≤7nm) | 77% of wafer revenue | N5 33 / N3 30 / N7 11 / N2 3 |
-| Platform mix | HPC 66% / smartphone 22% | HPC +20% QoQ; AI-capex-cyclical rotation complete |
+| Advanced node mix (≤7nm) | 79% of wafer revenue (Q3'26) | N3 33 / N5 28 / N7 10 / N2 8 (Q2: N5 33 / N3 30 / N7 11 / N2 3); N2 capacity to more than double in 2027 |
+| Platform mix | HPC 68% / smartphone 21% (Q3'26) | HPC +22% QoQ; IoT 4%, auto 4%, DCE 1% |
 | Revenue Concentration Top 2 | ~40% | NVDA ~22% (#1), AAPL ~18% (per 07-09 pass) |
 | US investment commitment | $265B | +$100B Jul 2026; open to bond issuance: new capital-structure signal |
 | Net Cash | ~$70B+ | pre-Q2 estimate; refresh via `/numbers TSM` |
-| Dividend Yield | ~0.9% | per 07-12 /numbers |
+| Dividend Yield | ~1.0% | per 07-12 /numbers |
 
 ## Management and culture
 
@@ -220,7 +227,7 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 
 3. **Intel 18A lands a credible second customer** (MSFT ASIC, MediaTek, or AMD mobile): TSMC leading-edge share slips to 86-87%, pricing discipline cracks at the margin.
 
-4. **Arizona yield parity takes 6+ quarters longer than Taiwan**: blended gross margin drags 300-400bps by 2028. Capex efficiency falls. US fab ROIC becomes unattractive.
+4. **Arizona yield parity takes 6+ quarters longer than Taiwan**: blended gross margin drags 300-400bps by 2028. Capex efficiency falls. US fab ROIC becomes unattractive. **2026-10-16:** management's relayed 3–4pp later-period overseas dilution (2026 ~2pp, better than the 2–3pp guided) is the same size as this scenario, so treat it as the 2028 base case rather than a tail [1×: Vocus via [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]]].
 
 5. **Taiwan geopolitical escalation**: not invasion (tail), but Chinese blockade rehearsal, semiconductor embargo threat, or Trump administration renewed 100% tariff rhetoric. Stock re-rates to 15x from ~24x FY26E on discount-rate expansion alone = -37% multiple compression.
 
@@ -234,15 +241,18 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 
 - ~~**Q2 2026 earnings (mid-July 2026)**~~ **RESOLVED 2026-07-16**: the positive test fired at 1.4x its threshold (capex $60-64B vs the $44B+ bar), FY26 guide >40%, GM 67.7% record, and the stock fell ~5%. See [[Research/2026-07-24 - TSM Q2 2026 Results - earnings]].
 - ~~**Hyperscaler Q2 prints (Jul 28-31, Meta first)**~~ **RESOLVED Jul 29-Aug 13**: the second derivative held: Meta FY26 capex $125-145B, Microsoft ~$175B CY26 (Q4 FY26 capex+leases $41B, +69%; Azure +43% reaccelerating), Alphabet $195-205B, Amazon ~$220B: big-4 ~$655-685B. TSM troughed $374.67 into the prints (Jul 29) then round-tripped to ~$426: demand confirmed, no re-rate; the "fully priced" reading holds near-term; Meta's ~9% guide-day sell-off is the first spender-fatigue signal to watch into 2027 guides.
-- **Q3 2026 earnings (~mid-Oct)**: margin-peak narrative first test: GM ≥66% = dilution absorbed by pricing; N2 mix trajectory; any 2027 capex quantification.
+- ~~**Q3 2026 earnings (~mid-Oct)**~~ **RESOLVED 2026-10-15**: GM 66.4% cleared the ≥66% bar even with N2 at 8% of wafer revenue (from 3%), −130bp QoQ on N2 ramp arithmetic, not price erosion; revenue $46.7B (+41% YoY) above the guide top; Q4 guided $52.3–54.3B / GM 65–67%; FY26 raised to ~44% USD; 2026–28 capex "even more significantly higher" but no 2027 number; stock −1.8% on the day. See [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]].
 - **Apple September 2026 iPhone launch**: confirms N2/N2P volume commitment; AAPL revenue contribution trajectory (~18%, now #2 behind NVDA).
 - **NVDA Feynman architecture reveal**: GTC 2026 (expected October 2026) confirms A16 exclusivity and 2027 volume commit; A16 went unmentioned on the Q2 call.
 - **Huawei Ascend 950DT Q4 2026 ship**: negative read-across; confirms Chinese domestic alternatives are real but TSMC not directly affected (SMIC-made).
+- **Q4 2026 print (mid-Jan 2027)**: first 2027 capex number (HIGH-reaffirm leg 3, ≥$70B) and FY26 close vs the >40% leg; Q4 GM vs the 66% midpoint as N2 and overseas dilution stack.
 
 ### Medium-term (6-18 months)
 
 - **A16 HVM ramp milestone (Q4 2026 / Q1 2027)**: backside-power-rail first volume shipment; yield disclosure.
 - **Arizona Fab 22 first wafer out (2027)**: N2 parity with Taiwan timing; margin-dilution thesis test.
+- **Arizona Fab 2 (N3) volume 3Q27, slightly ahead of plan; Tainan N3 #1 1H27 and a newly added Tainan N3 #2 1H28; Japan Fab 2 (N3) 2028**: capacity adds disclosed 15 Oct ([[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]]).
+- **Texas / Terafab capacity talks (no date)**: Wei 15 Oct: "the fab has to be run by TSMC" no matter the framework; any deal is TSMC-run lines on Terafab land and power, at TSMC capex and overseas-margin cost ([[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]]).
 - **AMD MI400 ship with COUPE photonics (2H 2027)**: COUPE commercial validation.
 - **Intel 18A external customer announcements (2026-2027)**: threat to low-volume edge of leading-edge business.
 
@@ -295,6 +305,7 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 - Q3 2026 GM lands ≥66% (upper guide half: N2 dilution absorbed by pricing) AND
 - First 2027 capex guide (Jan 2027) ≥$70B
 - Rationale: monopoly rents absorbing dilution + demand outrunning the buildout, the durability-beyond-2028 leg strengthening
+- *Scoreboard 2026-10-16 (flag only, no conviction change)*: Q3 GM leg **observed** (66.4%); FY26 >40% leg **on track** (~44% guided, closes with the Jan print); 2027 capex ≥$70B leg **pending** (no number given) → HIGH-reaffirm **not fired**. LOW legs: GM <63% not touched (Q4 guide 65–67%); CoWoS-alternative win touched in the *opposite* direction (5x-reticle CoWoS sole-source claim; TSMC offers to back up EMIB-T customers); Arizona N2 delay not touched. [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]]
 
 → **LOW if**:
 - Any 2027 quarter HPC revenue growth <10% YoY (AI capex cycle topping) OR
@@ -399,7 +410,63 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 - [[Research/2026-09-01 - MRVL NVDA 000660 TSM - Semi Doped Daily Update August 28 - news]]: Foundry +29% Q2 / Samsung ~7%; CoWoS into 2027 constrained
 - [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Adv. packaging + leading-edge wafer still short into 2027 on shipment clock
 - [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: N12 logic base die into SKH HBM4; foundry annuity unchanged
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce Radar 003 — TSMC 2nm flagship wave
+
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news]]
+- [[Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news]]
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — soft: allied logic foundries named displaced-demand beneficiaries of a China DUVi ban; SMIC 7nm yields weak
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: N3P PDK ranked second-best, regressions mostly fixed; Cerebras yield issue inherent to wafer-scale, not a foundry fault
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]] — Goldman Buy, TP NT$3,100→3,300 / ADR $620→660; capex $64B/$85B/$98B 2026–28; FY26 USD growth 42.0%; Q3/Q4 GM 67.5%/67.3%; EPS 2027/28 NT$150/195.67; Texas after 2032; Terafab named an "emerging competitor"
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: SK hynix base-die team asked for an Intel-process evaluation for the HBM base die — feasibility only; moving a TSMC-developed design needs a new PDK and redesign
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Musk confirms TSMC early talks on the $119B Terafab; TSM +1.13%; TrendForce lists Terafab among five themes into the 15 Oct call
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — 3Q26 call (15 Oct) flagged as the first read on MI450/MI455 capacity and input-price pass-through; wafers among the inputs repricing
+- [[Research/2026-10-08 - LRCX AMAT KLAC TSM - Morgan Stanley Lam GAA Era Winner PT 385 - analyst-report]] — MS: Lam share of TSMC capex +~130bp by 2027; WFE per wafer +~30% at N2 vs N3; TSM record high (5 Oct) [1×: Longbridge relay]
+- [[Research/2026-10-08 - SPCX INTC TSM - Musk Rejects TSMC Terafab Takeover Intel 14A Sublease - news]] — Musk: TSMC at most a Terafab sublessee; Shilov: TSMC "hardly needs" sublet space with ~10 phases of its own planned
+
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]] — Semi Doped 8 Oct: TSMC quarterly revenue +51% YoY on AI demand; stocks barely moved; Siemens EDA agentic AI on TSMC nodes
+
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — Intel ≤+20% / Qualcomm ~10% CPU hikes tied to TSMC wafer + CoWoS pass-through; Panther Lake N3E tile driver
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — TrendForce: TSMC Q3 guide $44.6–45.8B; 2026 capex $60–64B; Musk Terafab sublease colour only
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]] — TSMC founding EPIC partner; C.C. Wei 'beyond 2nm' early access (new architecture, low-resistance wiring, advanced packaging)
+- [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]] — Q3'26 call: GM 66.4%, Q4 $52.3–54.3B, FY26 ~44%, 2026–28 capex step-up, extra Tainan N3 fab, N2 >2× 2027, A14 > N2, 5x CoWoS sole-source, High-NA 2030
+- [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]] — Wei on Terafab: TSMC must run any fab it uses; two-operator campus is the only structure consistent with both CEOs
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — TSMC one of five 300 mm SiPh foundries; Advantest V93000 + FormFactor TRITON cell in volume
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — Semi Doped 15 Oct: Q3 recap (rev +51% / NI +69%, FY26 44%), Terafab 'run by TSMC', ASML first EUV price rises as pass-through cost
+- [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]] — Post-call brokers: capex $80–90B 2027 / $92–105B 2028; 2028 EPS NT$165–217; GM cut while revenue raised; overseas dilution 3–4pp later
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]] — MS Tier-1 AI compute incl. TSMC OW NT$3,088; foundry mid-to-late cycle
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — Arizona Fab 2 construction complete → tool install; Texas/TeraFab 'must control the fab'; UBS $105B 2028 capex; Taiwan AI-chip export curb
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]] — every NVHBM stack adds a TSMC N3 base die (all three memory vendors); Fab 18 ×2 N3 (1H27/1H28), Arizona F2 3Q27, Kumamoto F2 2028; Samsung SF2 ~60% vs N3 >90% yield (industry est.)
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]] — TSMC Q3 strength cited as the bull rebuttal to neocloud credit stress
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]] — ~1.5 GW Google TPU financing (foundry not named)
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]] — UBS: CoWoS throughput named the core 2027 HBM risk (finished stacks pile up at memory makers)
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]] — Terafab reportedly copies Intel 14A (volume mid-2030, behind TSMC A12 late 2029); tension with Wei's 'TSMC must run it'
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]] — TPU v9 moves to Intel EMIB-T packaging (45–50% substrate yield)
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Qualcomm evaluating Samsung 2nm for Snapdragon; Samsung M2800 modem to 2nm; Kaohsiung scaffolding collapse (four deaths) suspends some construction
+- [[Research/2026-10-22 - SPCX NVDA TSM - Taiwan Semiconductor Wants In on SpaceX Terafab Only If It Runs the Fab - news]] — 24/7 Wall St. recap of TSMC–SpaceX Terafab operator standoff ('must be run by TSMC' vs Musk 'we will build and run'); adds Musk Q2 line that SpaceX gets 'a very small percentage' of Nvidia GPUs next year, TSM Q3 66.4% GM / HPC 68%, 22 Oct SPCX −3.61% TSM −3.05% [24/7 Wall St.]
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-10-28 - NVDA 000660 AMAT LRCX KLAC - TSMC Weighs 20pct CoWoS Price Increase Equipment Lead Times Eight Months - news]] — Report, unconfirmed by TSMC: another 10–20% CoWoS price increase under consideration, tool discounts forgone, equipment lead times 6–8 months, Rubin test time up to ~7x Hopper; 2027 wafer increase 3–6% vs 5–10% unsettled
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
+
 ## Log
+### 2026-10-29
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Dividend Yield ~1.0%→~1.0% (Δ-0.01). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Dividend Yield ~1.0%→~1.0% (Δ-0.01). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Dividend Yield ~0.9%→~1.0% (Δ0.06). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Dividend Yield ~1.0%→~0.9% (Δ-0.07). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261008-014025)]]
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Dividend Yield ~0.9%→~1.0% (Δ0.07). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20260930-003642)]]
 
 ### 2026-09-02
 - Numbers refresh: 0 metrics updated, 0 material. No mapped cell changes (custom/gap/complex cells left). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20260902-215621)]]
@@ -533,3 +600,81 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 ### 2026-09-04
 - [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Manufacturing layer (leading-edge wafer + advanced packaging) still short into 2027 on shipment clock — packaging slot gates finished accelerators — conviction unchanged (high).
 - [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: Touched as N12 logic-base-die supplier into SKH HBM4 — packaging/foundry annuity unchanged — conviction unchanged (high).
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — Qualcomm + MediaTek Dimensity 9600 Pro + Apple A20 Pro converging on TSMC 2nm; soft leading-edge fill — not CoWoS annuity re-arm — conviction unchanged (high).
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap SiPh foundry — CPO value accrues inside TSM SoIC bonding slots not bare-wafer ASP; merchant PIC + Photonics-SOI scarcity through 2027 — conviction unchanged (high).
+- [[Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news]]: Soft — Musk confirms TSMC–Terafab Texas collab talks; Culpan most-likely own/operate colour; no disclosed node/capacity/timeline — soft foundry-ops adjacency only — conviction unchanged (high).
+- [[Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news]]: Soft — Micron outsourcing HBM4E/NVHBM base die to TSMC (believed 3nm-class) vs HBM4 in-house; foundry logic-base-die wallet colour — conviction unchanged (high).
+
+### 2026-10-05
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: Soft — CTS names allied foundries (TSMC/Intel/Samsung) as displaced-demand beneficiaries; SMIC 7nm yields weak spring 2026 — supports Industry #16 parallel-market read; no node/CoWoS print — conviction unchanged (high).
+
+### 2026-10-06
+- [[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]: Soft — IA ranks N5/N4P PDK best and N3P second (N3E/N3P regressions ~2 years ago mostly fixed); Cerebras parametric-yield issue called inherent to wafer-scale, not a TSMC fault — no node/CoWoS print — conviction unchanged (high).
+
+### 2026-10-07
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]]: Goldman's forecasts line up with all three re-armed HIGH-reaffirm legs (FY26 42.0% >40%, Q3 GM 67.5% ≥66%, 2027 capex $85B ≥$70B) but they are forecasts — nothing fires before the 15 Oct print / Jan 2027 guide; OQ#3 (packaging vs logic capex split) answered differently — raise attributed to inflation + Texas; Risk #4 (US margin drag) lengthens as Texas spend precedes output; Insight #1 CoWoS figures (75k→130k wpm) look stale vs Goldman/UBS; MM Industry-Semis L2/#6 supported with an inflation-vs-volume qualifier — conviction unchanged (high).
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: low-signal — the Intel base-die evaluation is real but early; the PDK-switch cost the expert describes argues against a near-term move off TSMC for HBM4/4E base dies — no trigger — conviction unchanged (high).
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: Terafab two-way read — a TSMC role in a captive Musk fab is optionality (know-how / operations fees, deeper US presence) or a future competitor for Arizona capacity (Risk #4 US margin drag; Goldman's 10-07 "emerging competitor" framing is the counter-read); tape voted optionality (+1.13%); open: equity or know-how only? Watch 15 Oct — conviction unchanged (high).
+- [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: context — wafers are one of the inputs repricing up (with DRAM, CCL, power chips) into the 15 Oct call; no trigger touched — conviction unchanged (high).
+- [[Research/2026-10-08 - LRCX AMAT KLAC TSM - Morgan Stanley Lam GAA Era Winner PT 385 - analyst-report]]: context — WFE per wafer +~30% at N2 [1×] is the equipment-cost side of the 10-07 "capex raise is price on held wafers" read; nothing changes the capex guide before 15 Oct; no trigger — conviction unchanged (high).
+- [[Research/2026-10-08 - SPCX INTC TSM - Musk Rejects TSMC Terafab Takeover Intel 14A Sublease - news]]: supports Goldman's 10-07 "emerging competitor" framing over the 10-05 "optionality" read — Musk demotes TSMC from potential operator to potential sublessee, so a large TSMC role at Terafab looks less likely; LOW leg (Intel 18A customers / CoWoS alternatives) not touched by 14A licensing — conviction unchanged (high).
+
+### 2026-10-10
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]]: TSMC revenue +51% YoY AI-held; muted stock reaction = growth priced; Siemens EDA agentic RTL-to-GDSII on TSMC nodes = design-flow colour — conviction unchanged (high).
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: Intel ≤+20% / Qualcomm ~10% CPU price hikes explicitly tied to TSMC wafer + CoWoS costs (Panther Lake N3E GPU tiles) — pricing-power confirm — conviction unchanged (high).
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: TrendForce — record Q3 revenue guide $44.6–45.8B + 2026 budget $60–64B; Musk Terafab 'sublease if they want, nothing more' colour — conviction unchanged (high).
+
+### 2026-10-14
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]]: TSMC founding seat at AMAT EPIC; Wei frames it as beyond-2nm early access to equipment for new architectures, low-resistance wiring and advanced packaging — conviction unchanged (high): supplier-ecosystem colour.
+
+### 2026-10-16
+- [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]]: Q3 GM 66.4% clears the ≥66% leg on N2-ramp dilution, FY26 ~44%, Q4 $52.3–54.3B, extra Tainan N3 fab, N2 >2× in 2027, 5x-reticle CoWoS sole-source + EMIB-T backup, no secondary wafer market; HIGH-reaffirm 2/3 (2027 capex pending) — conviction unchanged (high).
+- [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]]: Wei — Texas under evaluation, Terafab capacity "in discussion", "the fab has to be run by TSMC"; optionality on a faster second US site at a wider overseas-margin cost; no trigger — conviction unchanged (high).
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]: TSMC named among five 300 mm SiPh foundries where the Advantest/FormFactor TRITON cell runs volume; COUPE-adjacent colour, no sizing — conviction unchanged (high).
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: Semi Doped recap of Q3 (revenue +51%, net income +69%, FY26 growth raised to 44% → HIGH-reaffirm '>40%' leg stays on track) plus Terafab 'has got to be run by TSMC'; ASML's first-ever EUV price rises are a cost TSMC passes through (October CPU price-wave precedent), so the GM LOW leg is untouched — conviction unchanged (high): confirmatory, low-signal vs the 16 Oct transcript note.
+
+### 2026-10-18
+- [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]]: post-call brokers cut GM while raising revenue; 2028 EPS NT$165–217; overseas dilution 3–4pp → Insight #5 blended-margin half contested, Bear #4 toward base case; HIGH-reaffirm ≥$70B leg not testable (street $80–90B) — conviction unchanged (high).
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: MS Tier-1 compute incl. TSMC (OW NT$3,088); foundry mid-to-late cycle — supportive, low delta — conviction unchanged (high).
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: Arizona Fab 2 construction complete → tool-in; UBS top-of-band $105B 2028 capex (~1.7x 2026's ~$62B, part EUV price) directionally supports but HIGH-reaffirm leg 'First 2027 capex guide (Jan 2027) ≥$70B' stays pending; Taiwan AI-chip export curb touches no LOW leg — conviction unchanged (high).
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]]: NVHBM adds a TSMC N3 logic die to every custom HBM stack across Samsung/SK hynix/Micron (Samsung's first HBM-stage work with TSMC), landing on the Fab 18/Arizona F2/Kumamoto F2 N3 adds; Samsung SF2 overflow validation is the competitive check; HIGH-reaffirm and LOW legs untouched — conviction unchanged (high).
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]]: TSMC Q3 cited as demand-side rebuttal to neocloud credit stress — no new TSM data — conviction unchanged (high).
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]]: ~1.5 GW Google TPUs financed; foundry not named — read-through only; LOW CoWoS-alternative leg untouched — conviction unchanged (high).
+
+### 2026-10-20
+- [[Research/2026-10-19 - 000660 NVDA DRAM - UBS Google TPU HBM Up 229pct in 2027 as Nvidia Share Falls to 41pct - news]]: UBS names CoWoS throughput as the core 2027 HBM risk → CoWoS stays the gate — conviction unchanged (high).
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]]: Terafab volume fab reportedly runs Intel 14A (mid-2030), in tension with Wei's 'TSMC must run it'; operator question left live — conviction unchanged (high).
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]: TPU v9 adopts Intel EMIB-T (45–50% substrate yield), small CoWoS content loss on one program — conviction unchanged (high).
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: N3 named co-binding with HBM; CoWoS sized to front-end wafers; 6.6 GW of shells short of silicon raises the 2027 capex incentive → supportive input to HIGH-reaffirm leg 3 (2027 capex ≥$70B in January), not fired — conviction unchanged (high).
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — 3Q26 $46.7B (+41% YoY), 4Q guide $52.3–54.3B, 3 new 3nm fabs, Maia 300 on 2nm [1×: TrendForce]; confirms the 16 Oct note — conviction unchanged (high).
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Qualcomm evaluating Samsung 2nm and Samsung modems moving to 2nm is the first named high-volume mobile challenge to flagship SoC share — evaluation, not a win, so LOW legs not touched (new Outstanding Question added); Kaohsiung accident is a construction suspension, not a fab delay as reported — conviction unchanged (high).
+
+### 2026-10-25
+- [[Research/2026-10-22 - SPCX NVDA TSM - Taiwan Semiconductor Wants In on SpaceX Terafab Only If It Runs the Fab - news]]: Wei insists Terafab 'must be run by TSMC'; Q3 66.4% GM, HPC 68% of revenue; TSM −3.05% 22 Oct — conviction unchanged.
+
+### 2026-10-26
+- [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: weak match — substrates flagged as a supply chokepoint alongside CoWoS; no TSMC data — conviction unchanged (high).
+
+### 2026-10-28
+- [[Research/2026-10-28 - NVDA 000660 AMAT LRCX KLAC - TSMC Weighs 20pct CoWoS Price Increase Equipment Lead Times Eight Months - news]]: 'Another round' of 10–20% CoWoS increases reported (unconfirmed); thesis already models the 20% 2026 CoWoS increase — do NOT double count until confirmed incremental; 2027 wafer increase 3–6% vs 5–10% unsettled; no trigger — conviction unchanged (high).
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: CoWoS up to +20% [1×: TrendForce] supports the pricing-power Insight; Vik's condition names EMIB-T yield as the variable that caps it (Anthropic S-1 lists TSMC concentration as a material risk) — HIGH-reaffirm framework untouched — conviction unchanged (high).
+- [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: weak match — KLA: leading-edge logic investment at 2nm/3nm and first 1.4nm in 2027 (consistent with ASM) — conviction unchanged.
+

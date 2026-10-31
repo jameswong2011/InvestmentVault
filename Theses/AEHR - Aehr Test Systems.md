@@ -7,7 +7,8 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: AEHR
 source: Q3 FY2026 earnings (April 2026) + market data + sell-side coverage
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 10088
 ---
 > [!question] 2026-05-26 → Addressed 2026-05-26
 > **Prompt:** *What is the engineering / physics moat that prevents traditional semi test vendors like Advantest or Teradyne's equipment or newly R&D equipment from competing against AEHR's products. Is this simply a case of photonics test being too small of a market to care about, which presents risk to the case as photonics now becomes a relevant market.*
@@ -146,7 +147,7 @@ See [[Sectors/Semiconductor Capital Equipment.md]] for full sector context: AEHR
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$2.50B | At $134.06/share (Aug 2026), ~32.6M shares; +54% since April $86.91 print; 52w high $147.40 |
+| Market Cap | ~$2.07B | At $134.06/share (Aug 2026), ~32.6M shares; +54% since April $86.91 print; 52w high $147.40 |
 | EV | ~$4.27B | Net cash ~$106M (cash $116.5M, debt $9.9M) |
 | 52-week range | $16.38–$147.40 | Massive re-rating on AI WLBI design-ins |
 | EV/Revenue (FY26E) | ~85x | FY26 printed $50.0M; FY27 $130-150M is ~28-33x |
@@ -156,7 +157,7 @@ See [[Sectors/Semiconductor Capital Equipment.md]] for full sector context: AEHR
 | Bookings (Q3 FY26) | $37.2M | 5x QoQ; book-to-bill >3.5x; Q4 bookings $60.7M record |
 | Effective backlog (Q3 FY26) | $50.9M | Q4 print $80.6M / $100.6M effective (Jul 14) |
 | Gross Margin (Q3 FY26) | 36.5% | FY26 35.3%; Q4 40.6% GAAP — still below historical 45-50% |
-| FCF Yield | -0% | Path to non-GAAP profitability in Q4 FY26 |
+| FCF Yield | -0.3% | Path to non-GAAP profitability in Q4 FY26 |
 | Operating Cash | Modestly negative | FY26 OCF -$3.3M / FCF -$5.4M; cash $116.5M covers OpEx through cycle |
 | Customer concentration (Q3 FY26) | ~88% | Q3 thesis figure; FY26 10-K 26%/14%/11%, top 5 70% (Q3 10-Q Customer A 42.1%) |
 | Sell-side targets | $29.50 (Stifel Hold) — $62-68 (Buy) | Street now ~$137 consensus (high $175 / low $110); Hold — the $29-68 book is stale |
@@ -273,6 +274,9 @@ The bear case is twofold: cycle compression and competitive dilution.
 
 ## Related Research
 
+- [[Research/2026-10-15 - AEHR - Stress Test]] — portfolio monthly stress (2026-10-15)
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
 - [[Sectors/Photonic Metrology]]: Direct sub-cluster MOC (optical wafer-test / burn-in / metrology); AEHR is one of two Photonic Test Pure-Plays alongside FORM; competitive dynamics, ATE-incumbent acquisition optionality, and 6-inch InP wafer transition framing
 - [[Sectors/Semiconductor Capital Equipment.md]]: Parent sector context, vendor map, AI/photonics enabler chain; AEHR listed in Tier 3 satellite allocation alongside FORM
 - [[Research/2026-04-29 - AIXA VECO - MOCVD Revenue Exposure to InP Photonics Cycle - synthesis.md]]: InP photonics cycle, SEMICAP enabler chain placement
@@ -291,8 +295,45 @@ The bear case is twofold: cycle compression and competitive dilution.
 - [[Research/2026-08-13 - LITE COHR Optical Investing Round Two Names - deep-dive]]: Damnang L7 pick: FY27 $130–150M / $100.6M backlog; SiPh unmanned line + follow-on; holders' territory
 - [[Research/2026-08-15 - AEHR - Stress Test]]: single AI customer remains binary; prior stress tests on file
 - [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two — AEHR Worth-paying-up (moat 3 / substance 1.8 vs ~65×); 2nd SiPh customer done; next trigger = repeat capacity from #2 or 3rd major SiPh (widens optical dollar pool)
-## Log
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: PhotonCap — Aehr named among globals: lead AI customer pulling burn-in from system to wafer level (cross-path test-intensity color)
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]] — DDR production burn-in crowded (Advantest, DI, UniTest, YIKC, TytanTest, SEICHITECH); UniTest HBM4 burn-in qualified — device-level, not WLBI
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]] — Teradyne Titan HP production kW-class per-device burn-in at SLT/package level (6 Oct); targets post-package reliability stress for high-power AI silicon; no wafer-level or multi-wafer capability disclosed
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: SK hynix 4-of-8 HBM layer-group salvage (one bad group → sold as 4-high)
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]] — ~$6M follow-on Sonoma PLBI systems + BIMs + sockets from the lead hyperscaler for its second AI processor (CY27 ramp, volume expected above device 1); per-package multi-zone thermal control cited; FOX-XP WLBI "in discussion" for future generations
 
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI: HBM die-value / W2W raises inspection & yield-management intensity — soft adjacency to pre-stack test value, not WLBI proof
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]] — Semi Doped 8 Oct: Aehr ~$6M Sonoma follow-on for next-gen AI processor burn-in — corroborates 10-08 primary filing; Sonoma≠WLBI unchanged
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]] — 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]] — Advantest Q2 FY2026: record quarter; FY guide raised (OP ¥967B, 51.9% margin, net profit ¥741.5B ≈ ¥1,020/sh [est.]); CY26 SoC tester market at top of range (~$11.5B), memory held at midpoint of $2.5–3.0B; >5,000 SoC systems/yr capacity in place, 10,000 'well ahead' of plan [Investing.com summary + prepared remarks]
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
+## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$2.08B→~$2.07B (Δ-0.5). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$2.42B→~$2.08B (Δ-14.0). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- [[2026-10-15]] | Stress test: confirmed sev 3 — Insight #2 narrowed to wafer-stage (Titan HP package burn-in; Sonoma≠WLBI); formal LOW unfired. [[Research/2026-10-15 - AEHR - Stress Test]] / [[Research/2026-10-15 - Portfolio - Monthly Stress Test]]. Conviction/status untouched.
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$2.89B→~$2.42B (Δ-16.1). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$3.21B→~$2.89B (Δ-9.9). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$3.16B→~$3.21B (Δ1.7). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$2.69B→~$3.16B (+17.4%). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: Burn-in timing color (system→wafer pull by lead AI customer) inside rising test-intensity map — conviction impact: unchanged (no AEHR bookings print)
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$2.50B→~$2.69B. Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20260917-005712).md]]
 ### 2026-09-02
 - Numbers refresh: 2 metrics updated, 2 material. Largest Δ: Market Cap ~$4.37B→~$2.50B. Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20260902-220034)]]
 ### 2026-04-29
@@ -351,3 +392,35 @@ The bear case is twofold: cycle compression and competitive dilution.
 
 ### 2026-09-06
 - [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang — Worth-paying-up holders' territory; next optical-pool wideners are repeat #2 capacity or 3rd SiPh customer — conviction unchanged (medium).
+
+### 2026-09-12
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: PhotonCap Quantum Map does not score AEHR; only prior SiPh wafer-test Three Pillars adjacency (AEHR/FORM/KEYS) — no quantum revenue print; registered AI/GM/FY27 triggers untouched — conviction unchanged.
+
+### 2026-10-04
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang — SiPh WLBI kicker stays live; every arch needs PIC wafer test + laser burn-in + BER; NPO/CPO multiply burn-in intensity — conviction unchanged (medium).
+
+### 2026-10-06
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]]: mildly weakens optional Bull path #3 (HBM/memory WLBI as a fifth end market) — memory burn-in is already crowded (Advantest, DI, UniTest, YIKC, TytanTest, now SEICHITECH DDR RDBI; UniTest HBM4 burn-in qualified early 2026); these are device/package-level tools, not multi-wafer WLBI, so the core AI-processor thesis and the LOW trigger (incumbent WLBI roadmap) are untouched; "Advantest has not entered WLBI" still literally true — conviction unchanged (medium).
+
+### 2026-10-07
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]]: weakens Insight #2 — at package/device level the "incumbents cannot do high-power, long-duration stress" claim no longer holds; the moat shrinks to the wafer stage (FOX-XP pre-bond screen); strongest hit is the Sonoma/PLBI growth leg (Apr $41M, Feb orders), now contested by one tool for SLT + burn-in with Atlas portability; OQ#2 partly answered (burn-in roadmap at SLT, not WLBI); Risk #3 two-sided (burn-in becoming mandatory for AI parts, but the package-level substitute is named); LOW (native multi-wafer WLBI) not touched — near-miss flagged; MM Industry-Semis #2 gate contested at the package step — conviction unchanged (medium).
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: low weight — 4-of-8 salvage raises the value of knowing which layer group fails before stacking, a small positive for pre-stack stress/test [VB read, low confidence]; no burn-in content — conviction unchanged (medium).
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]]: supports the PLBI leg against the 10-07 Teradyne Titan HP read — the lead hyperscaler re-selected Sonoma a day after the Titan HP launch, on the same independent-thermal-zone feature; weakens Insight #2 (WLBI non-substitutable) again; OQ#1 durability improves, identity still unnamed, and "FOX-XP in discussion" with this hyperscaler opens a possible two-customer reading vs the August WLBI buyer [est.] — ask on the Q1 FY27 call; FLAG trigger touch: CLOSE volume conjunct evidence-touched away from CLOSE; HIGH (second AI customer >$5M — same customer) and LOW untouched; low-weight partial hit on the 10-07 surface Opp 5 falsifier (Sonoma-only order); concentration deepens — conviction unchanged (medium).
+
+### 2026-10-10
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]]: soft adjacency — rising HBM die value and any W2W path make yield management 'extremely important' per PI expert; supports test-intensity framing without naming burn-in/WLBI — conviction unchanged (medium).
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]]: corroborates [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]] — confirmatory PLBI order flow; does not reverse Sonoma≠WLBI — conviction unchanged (medium).
+
+### 2026-10-23
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: Nvidia's most detailed back-end disclosure (test 2×, KYEC/Singapore) never names burn-in or WLBI, so the AI-processor WLBI leg (Key Insight #2) stays unconfirmed rather than supported; no customer/bookings trigger touched — conviction unchanged.
+
+### 2026-10-24
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: weak match — 22 Oct macro sell-off; no WLBI datapoint — conviction unchanged.
+
+### 2026-10-29
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]]: No burn-in/WLBI mention in Advantest prepared remarks; capacity all to functional SoC/memory test — consistent with Insight #2, low signal (no Q&A) — conviction unchanged.
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: LOW leg (Advantest/Teradyne WLBI platform) not fired — no WLBI platform in the release; record Integrated Systems Test + 'wafer to data center' framing keeps SLT/burn-in encroachment open — conviction unchanged.
+
+

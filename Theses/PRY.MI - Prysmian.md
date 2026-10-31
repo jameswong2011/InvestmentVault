@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: PRY.MI
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-08-31
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # PRY.MI - Prysmian
@@ -104,17 +104,17 @@ Structural forces: European TSO interconnectors and 2GW offshore programmes fill
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market cap | €35.7B | €122.05 close 28 Aug 2026; 292.25m shares; 52-week €73.12–€157.25 (ATH 11 May 2026); YTD +41% |
+| Market cap | €32.4B | €122.05 close 28 Aug 2026; 292.25m shares; 52-week €73.12–€157.25 (ATH 11 May 2026); YTD +41% |
 | Enterprise value | €40.0B | Net financial debt €4,079m at 30 Jun 2026 (€3,097m at YE2025; €4,694m at 30 Jun 2025) |
-| EV/Revenue | 1.84× TTM / ~1.8× 2026E | TTM sales €21.73B; street 2026E ~€22.2–22.4B |
-| EV/EBITDA | 14.3× TTM / ~14.0× 2026E mid-guide | 2026 adj. EBITDA guide €2.80–2.90B (was €2.625–2.775B); Nexans ~9×, NKT ~15× 2026E |
-| P/E | 26.0× trailing / 22.3× forward | TTM NI €1.36B; 2026E EPS ~€4.7–4.8; 2027E ~€6.0 |
-| Revenue growth | +9.4% organic Q2 / +7.2% H1 / +5.4% organic FY25 | Q2 reported +23% on Encore, Channell, metal; FY25 sales €19,650m |
+| EV/Revenue | 1.91x | TTM sales €21.73B; street 2026E ~€22.2–22.4B |
+| EV/EBITDA | 14.7x | 2026 adj. EBITDA guide €2.80–2.90B (was €2.625–2.775B); Nexans ~9×, NKT ~15× 2026E |
+| P/E | 26.2x | TTM NI €1.36B; 2026E EPS ~€4.7–4.8; 2027E ~€6.0 |
+| Revenue growth | +15.4% | Q2 reported +23% on Encore, Channell, metal; FY25 sales €19,650m |
 | Gross margin (GAAP TTM) | 37.7% | €8.20B / €21.73B, metal-inclusive; managed metric is adj. EBITDA at standard metal |
 | Adj. EBITDA margin | 15.4% std-metal Q2 (12.1% current-metal) | Transmission 21.2%; Digital Solutions 23.8%; I&C 13.6%; Power Grid 13.8% |
-| FCF yield | 2.7% on company LTM FCF | LTM FCF €978m at 30 Jun 2026 (flat YoY); FY25 FCF €1,171m; FY26 guide €1.65–1.75B (4.6–4.9% if delivered) |
+| FCF yield | 3.1% | LTM FCF €978m at 30 Jun 2026 (flat YoY); FY25 FCF €1,171m; FY26 guide €1.65–1.75B (4.6–4.9% if delivered) |
 | Transmission backlog | €17B + ~€2B awarded not booked | 30 Jun 2026; HVDC subset ~€3.8B (German corridors, Amprion, 50Hertz) |
-| Dividend yield | 0.74% | €0.90 FY25 (up 13%) |
+| Dividend yield | 0.83% | €0.90 FY25 (up 13%) |
 | Analyst consensus | Buy, 17 brokers, PT ~€156 | Range €90–€181; Goldman €174, Jefferies €178–180, Barclays €164, Citi €145; Bernstein Hold 13 Aug 2026 |
 | Next print | 29 Oct 2026 (Q3) | CMD 1H 2027; Atkore close targeted YE2026; EGM 29 Sep 2026 (bylaws) |
 
@@ -200,6 +200,24 @@ The world in which this loses money is the one where three mix facts assert them
 - [[Theses/HPS.A - Hammond Power Solutions]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap €32.3B→€32.4B (Δ0.4). Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market cap €34.0B→€32.3B (Δ-5.1). Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market cap €36.3B→€34.0B (Δ-6.3). Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend yield 0.72%→0.73% (Δ0.01). Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market cap €35.6B→€36.4B (Δ2.2). Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20260930-003641)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: Revenue growth +9.4% organic Q2 / +7.2% H1 / +5.4% organic FY25→+15.4%. Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — tweet's fibre/networking frame is 3–4% of group (Digital Solutions 9%, optical ~40% of that); HVDC oligopoly is real but a 2029–30 grid-served bind that BTM campuses skip and that 14× 2026E EV/EBITDA already prices after Molex, the Q2 guide raise and Atkore; mix, FCF conversion (€978m LTM vs €1.7B guide) and European wind FID are the bear the quality print has to beat.

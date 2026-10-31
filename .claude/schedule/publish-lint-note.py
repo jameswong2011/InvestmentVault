@@ -1,37 +1,61 @@
 #!/usr/bin/env python3
 """Publish the clean final /lint report as a dated vault note.
 
-The scheduled runner calls `claude -p "/lint" --output-format json`; this extracts
+The scheduled runner calls `grok -p "/lint" --output-format json`; this extracts
 the final report text from that envelope and writes it to a dated markdown note in
 `Daily Intel/`, so the headless weekly run is actually visible in Obsidian (morning
 scan) instead of buried in a raw log. Defensive: on any extraction failure it still
-writes a note pointing at the log, so a run is never silently invisible.
+writes a note pointing at the log, so a run is never silently invisible. Also
+accepts a plain-text capture if the file is not JSON.
 
 Usage: publish-lint-note.py <json-file> <note-path> <YYYY-MM-DD>
 """
 import sys, json, os
 
 
+def _text_from_obj(data):
+    if not isinstance(data, dict):
+        return None
+    for k in ("result", "text", "content", "output", "message"):
+        v = data.get(k)
+        if isinstance(v, str) and v.strip():
+            return v
+        if isinstance(v, dict):
+            inner = _text_from_obj(v)
+            if inner:
+                return inner
+        if isinstance(v, list):
+            # Anthropic-style content blocks: [{type: text, text: "..."}]
+            parts = []
+            for block in v:
+                if isinstance(block, dict):
+                    t = block.get("text") or block.get("content")
+                    if isinstance(t, str) and t.strip():
+                        parts.append(t)
+            if parts:
+                return "\n".join(parts)
+    return None
+
+
 def extract_result(raw):
-    """Pull the final assistant text from a `-p --output-format json` envelope.
-    Handles both the single result object and a stream-json array of events."""
+    """Pull the final assistant text from a grok/claude `-p --output-format json`
+    envelope. Handles a single result object, a stream-json array of events, and
+    a plain-text capture (non-JSON file)."""
+    stripped = (raw or "").strip()
+    if not stripped:
+        return None
     try:
-        data = json.loads(raw)
+        data = json.loads(stripped)
     except Exception:
-        return None
+        # grok --output-format plain captured by mistake, or truncated JSON
+        return stripped if len(stripped) > 40 else None
     if isinstance(data, dict):
-        for k in ("result", "text", "content"):
-            v = data.get(k)
-            if isinstance(v, str) and v.strip():
-                return v
-        return None
+        return _text_from_obj(data)
     if isinstance(data, list):
         for item in reversed(data):
-            if isinstance(item, dict):
-                for k in ("result", "text"):
-                    v = item.get(k)
-                    if isinstance(v, str) and v.strip():
-                        return v
+            got = _text_from_obj(item) if isinstance(item, dict) else None
+            if got:
+                return got
     return None
 
 

@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: MOD
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-08-31
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # MOD - Modine Manufacturing
@@ -95,14 +95,14 @@ Live-book implication ([[Theses/NVDA - Nvidia]], [[Theses/VICR - Vicor Corporati
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share price | $177.63 | 28 Aug 2026 close (stockanalysis); printed near $280 in the weeks after the 26 May LTA, so the handle is a post-re-rate drawdown rather than a pre-discovery print |
-| Market Cap | $9.43bn | ~52.8m shares outstanding at 22 May 2026; 54.0m diluted weighted-average in Q1 FY27 |
+| Share price | $141.05 | 28 Aug 2026 close (stockanalysis); printed near $280 in the weeks after the 26 May LTA, so the handle is a post-re-rate drawdown rather than a pre-discovery print |
+| Market Cap | $7.50B | ~52.8m shares outstanding at 22 May 2026; 54.0m diluted weighted-average in Q1 FY27 |
 | Enterprise Value | $10.01bn | Net debt $433m at 30 Jun 2026 (cash $95m, total debt $528m); leverage 0.9× |
-| EV/Revenue | 2.97× TTM / ~2.5× FY27E midpoint | TTM ~$3.4bn implied; FY27 sales guide $3.82–4.29bn still includes PT |
-| EV/EBITDA | ~22.3× TTM / ~15.1× FY27E midpoint | TTM 22.26× (stockanalysis 28 Aug); vault macro table 23×. FY27 $650–680m adj. EBITDA includes PT. Vertiv TTM EV/EBITDA ~38× on the same date |
-| P/E | 66× TTM GAAP / 21× forward | FY26 GAAP EPS $2.26 after a $116m pension-termination charge; adjusted EPS $5.02. Forward 21.4× |
-| Revenue Growth | +23% FY26 / +28% Q1 FY27 / +20–35% FY27 guide | DC +73% to $1.1bn FY26; +90% to $349m in Q1. Organic company +24% in Q1 after stripping $20m of HVAC acquisitions |
-| Gross Margin | 23.0% FY26 / 20.8% Q1 FY27 | Q1 −340 bps YoY. DC gross 20.2% (−960 bps); HVAC 24.4%; PT 17.6% |
+| EV/Revenue | 3.06x | TTM ~$3.4bn implied; FY27 sales guide $3.82–4.29bn still includes PT |
+| EV/EBITDA | ~34.1x | TTM 22.26× (stockanalysis 28 Aug); vault macro table 23×. FY27 $650–680m adj. EBITDA includes PT. Vertiv TTM EV/EBITDA ~38× on the same date |
+| P/E | 68.7x | FY26 GAAP EPS $2.26 after a $116m pension-termination charge; adjusted EPS $5.02. Forward 21.4× |
+| Revenue Growth | +23.1% | DC +73% to $1.1bn FY26; +90% to $349m in Q1. Organic company +24% in Q1 after stripping $20m of HVAC acquisitions |
+| Gross Margin | 22.2% | Q1 −340 bps YoY. DC gross 20.2% (−960 bps); HVAC 24.4%; PT 17.6% |
 | Adj. EBITDA | $471m FY26 (14.8% margin) / $106.5m Q1 (12.2%) | Q1 +5% on +28% sales. DC adj. EBITDA $51.7m, 14.8% margin vs 22.1% prior year. FY27 guide $650–680m |
 | FCF / FCF yield | $105m FY26 (1.1%) / −$5m Q1 FY27 | FY26 OCF $249m − capex $143m; Q4 FCF +$153m included the $165m LTA prepay. Q1 capex $46.4m. P/FCF ~94× |
 | Data Centers mix | 35% FY26 sales / 40% Q1 FY27 | PT 36% FY26 / 32% Q1; HVAC the residual. Post-spin RemainCo would be ~62–66% DC on FY27 midpoint maths |
@@ -195,6 +195,24 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $150.70→$141.05 (Δ-6.4). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $165.75→$150.70 (Δ-9.1). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $9.68B→$8.80B (Δ-9.1). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $183.49→$182.23 (Δ-0.7). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $183.59→$183.49 (Δ-0.1). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20260930-003640)]]
+
+### 2026-09-17
+- Numbers refresh: 7 metrics updated, 1 material. Largest Δ: EV/EBITDA ~22.3× TTM / ~15.1× FY27E midpoint→~34.1x. Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Musk/X idea-gen on 2027 chiller scarcity meets a name the vault already tagged at 23× as re-rated hard; Q1 DC margins 14.8%, FCF yield ~1%, LTA is reserved capacity not backlog, and facility chillers are not the GW-binding layer, so the multiple is the story and it does not survive the bear case without a 19–20% DC margin print.

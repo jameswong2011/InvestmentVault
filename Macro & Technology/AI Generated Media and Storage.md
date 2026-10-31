@@ -768,6 +768,7 @@ The recalibration reduces support for a long-duration aggregate NAND-shortage ca
 - [[Research/Models/2026-09-06 - NAND HDD 2030/model.py]]: standard-library Python model with exposed assumptions and accounting tests.
 - [[Research/Models/2026-09-06 - NAND HDD 2030/model-results.json]]: complete machine-readable inputs and unrounded results.
 - [[Research/2026-07-12 - SNDK - Industry Context (Cost, HBF, Supply-Demand to 2030) Deep Dive]]: industry context, cost structure, HBF and long-term supply–demand research.
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 
 ## Bottom line
 
@@ -791,3 +792,6 @@ The historically informed central case produces 2.24 ZB NAND and 3.49 ZB HDD in 
 
 ### 2026-09-08
 - Historical conversion base-rate update: central 2030 NAND/HDD supply 2.24/3.49 ZB; moderation clears, strong-demand gaps 11%/18% — conviction unchanged; persistent scarcity requires stronger demand or slower qualified migration. Snapshot: [[_Archive/Snapshots/AI Generated Media and Storage (pre-historical-conversion 2026-09-08-170353).md]].
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: HDD shortage expected into 2028 even after 2028 LTAs → supply-forced NAND displacement extends.

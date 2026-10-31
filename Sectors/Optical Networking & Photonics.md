@@ -143,6 +143,8 @@ ASP compression cycle ~30-40% per generation as Chinese module scale catches up;
 
 ## Competitive dynamics
 
+**Korea optics procurement blank (PhotonCap, Sep 2026):** Public Korean AI announcements name GPU + HBM and leave optical interconnect unspecified; domestic optics chain cannot yet certify/capacity at AI-factory scale — directing spend to US lasers/modules/packet-switch/CPO names already on NVIDIA capacity locks, with FCC transceiver-draft risk still able to reshape China-exposed module capacity. *(propagated 2026-09-17)*
+
 The optical networking & photonics value chain splits into six strata with distinct competitive structures, each with its own pricing power trajectory:
 
 | Stratum | Lead Players | Moat Structure | Pricing Power 2026 |
@@ -470,7 +472,7 @@ Photonic chips test fundamentally differently from electrical ICs: each device r
 **Cross-cycle valuation context.** The 2000 telecom bubble peaked at JDSU $153B + Nortel $398B = ~$550B optical equipment-and-component sector cap. The 2026 AI photonics sector cap (LITE + COHR + FN + AAOI + MRVL optical share + AVGO optical share + Innolight + Eoptolink + Accelink) ≈ $400-500B at current multiples, approaching but not yet matching the 2000 absolute peak. Critical difference: 2026 optical revenue runs ~$30B vs 2000 peak ~$40B (in nominal dollars; ~$70B inflation-adjusted), but customer concentration is healthier (8+ hyperscalers vs 1990s telco oligopoly), order visibility extends 18-24 months (vs 1990s build-on-spec), and the demand driver is physics-mandatory (vs 1990s speculative dark fiber). The 2000-2002 collapse was a 99% derate over 24 months on an industry that overbuilt 5-7x demand on dark fiber speculation. The 2026 cycle is supply-constrained, not demand-speculative; this asymmetry caps the symmetric downside risk.
 
 - **Damnang Sep 2026 bucket map:** Mispriced = COHR (thickest substance; FCF gate) / CRDO / FN; Worth-paying-up = LITE / MRVL / AEHR; drawdown −42% avg is multiple compression (rates, cash burn, layer-local headlines) while Aug reporters grew >20% YoY. Relative-value: LITE no longer the cheap accumulate vs COHR on Damnang’s screen ([[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]).
-
+- **"microLED is dead" is the wrong read of OCP 2026 (added 2026-10-23).** Consensus took Credo's first ALC shipping on micro-VCSELs as a single-winner verdict. The better frame is reach-band segmentation: GaAs micro-VCSELs (8-inch wafers, phone/Face ID supply chain, ~50 m, 25–50G/lane) take the 5–50 m pluggable scale-up gap between copper (~7 m at 224G) and InP; GaN microLEDs (~5 m, 3–5G/lane, heat-insensitive) retreat to in-tray scale-in. Where consensus is likely wrong: part of the scale-up optical volume priced as incremental InP laser demand diverts to GaAs VCSEL supply, so the InP-scarcity theses carry a mix question, and ALC emitter value accrues to merchant VCSEL/epi suppliers rather than to the cable vendor ([[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]).
 
 ## Adjacent applications and TAM extension vectors
 
@@ -543,6 +545,8 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 - **Disconfirming check**: Models agree LITE sits on a scarce qualified-laser layer; hunt the bear: Innolight-ban share gains prove temporary if COHR/Chinese substitutes clear same quals, or if NVDA rack-split optics paypoints shift content away from LITE’s mix. Single falsifier: hyperscaler dual-source laser quals with ASP compression > volume growth into 2H26/2027.
   - Industry Semiconductors #8 / VLM §1: hypothesis: the *increment* of AI capacity growth, once package beachfront is full, sits on optically connected flash, so CPO/LPO/NPO + InP/engines strengthen as HBF-beyond grows; on-package HBF is not a bear for optics unless models stop growing (per [[Research/2026-08-16 - SNDK MU 000660 - PhotonCap HBF vs Optics - deep-dive]]). Baker’s 13F does not corroborate a scale-across cluster: LITE was the one decision (sold to zero); Ciena/COHR/Nokia/Semtech +1.73% is drift (per [[Research/2026-08-17 - SNDK MU SPCX - PhotonCap Aschenbrenner Baker 13F - deep-dive]]).
 ## Related Research
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
 - [[Research/2026-04-15 - LITE COHR - Lumentum vs Coherent Analysis]]: "Great Photonic Divergence" LITE +1,098% vs COHR +328%; pure-play vs integrated value capture; 70.5% Cloud Light module-level gross margin
 - [[Research/2026-03-10 - LITE - Gemini Photonics CPO Canvas]]: CPO adoption timeline, NVIDIA $4B dual-investment intervention, OCS market dynamics, photonics investment outcomes
 - [[Research/2025-11-26 - Semis - Gemini Silicon Photonics Canvas]]: SiPh supply chain architecture for post-copper era; tiered investment framework
@@ -588,6 +592,27 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 - [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Light sources/InP tight; CPO pluggable-content risk
 - [[Research/2026-09-04 - NVDA MRVL LITE COHR - Damnang Optical Round Two Mispriced Conditional - deep-dive]]: Damnang Optical Round Two factor map — Mispriced COHR/CRDO/FN; Conditional CIEN/GLW/…; Worth-paying-up LITE/MRVL/AEHR; −42% drawdown = multiple compression
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: IA — AMS OSRAM 850 nm + OM3 packaging vs LITE/COHR 1060 nm GR-468/OM-fiber schedule tax on <30 m NPO/CPO
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
+- [[Research/2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive]]: PhotonCap microLED dispersion — physics→cost; OCP Oct falsifier
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA ECOC — Coherent CPO/NPO UHP phase-noise alleged intrinsic mislabel vs 1 MHz effective gate; LITE parametric winner
+- [[Research/2026-10-01 - MRVL NVDA - Huawei Hi-ONE NPO Ascend 960 Open CPX - deep-dive]]: Huawei Hi-ONE NPO 7.2T / Ascend 960 SuperPoD
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
+
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]] — PhotonCap: HBF→optics pull walked back; board/rack optics before package-edge; Avicena unnamed; Samsung SiPh hotter than SK packaging tone
+- [[Research/2026-10-12 - MRVL - Mugalli Investor Day Take PT420 FY31 Model - analyst-report]] — Mugalli: interconnect is the largest FY31 bucket (~$37.5B on ~$65B CY30 TAM ≈58% share [est.]); scale-up NPO/CPO multi-hundred-million from next year off ~zero; 1.6T ramp + 3.2T path; Teralynx past $1B next year
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — Nvidia places optical engines directly on the interposer (CPO) [1×: The Elec]
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — NTT-led optical-chiplet CPO consortium; Advanced Photonics Coalition manufacturing specs (directional, no numbers)
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — Reach-band map: GaAs micro-VCSEL takes 5–50 m pluggable scale-up, GaN microLED keeps in-tray scale-in; Credo ALC on micro-VCSEL; Astera NPO; OCP SRMO workstream
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia GTC Berlin DSX Pods: seven Rubin NVL72 racks per container
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-23 - SPCX 000660 SNDK - SpaceX Talks for 80000 US Cell Sites Fourth National Carrier Crown Castle - news]]: SpaceX in talks for ~80,000 US cell sites (Crown Castle et al.) toward a fourth national carrier; big three down, towers up; OpenAI round cut $1.4T→$1.25T line [BigGo Finance, 1× wrap]
+- [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]: PECC: Marvell/Celestial Photonic Fabric Memory Appliance pools 16–32 TB DDR5 behind ~1 TB HBM3e across up to 16 hosts; ~6× concurrent conversations is simulation-only, latency pre-silicon; 25–30 m practical reach [Converge Digest]
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+
 ## Log
 ### 2026-04-22
 - Initial sector note created via subsector split from [[_Archive/Sectors/Semiconductors]] — pending prompt-fill of sector analysis sections.
@@ -655,3 +680,48 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 
 ### 2026-09-08
 - [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]: Wavelength/packaging fork (850 vs 1060) is schedule tax, not ELS/OCS seat rewrite — no conviction/status change.
+
+### 2026-09-12
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: PhotonCap Quantum Map — optical interconnect as modality-neutral bottleneck; COHR Convergence 3 after ladder cut; component sleeve (+129%) mostly AI optics not disclosed quantum revenue.
+
+### 2026-09-17
+- [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Korea sovereign AI third blank layer — optics unnamed; bill for lasers/modules/CPO/OCS lands primarily on US names (LITE/COHR/AVGO/MRVL) behind NVIDIA allocation.
+- [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]: Credo uLED 30 m claim physics-challenged (maybe 10 m) — optical colour scrutiny.
+
+### 2026-09-18
+- [[Research/2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive]]: PhotonCap — microLED ALC dispersion contained (MOSAIC/Avicena) inside slow-and-wide architecture; investment question moves to fiber-bundle + analog-EQ cost vs laser optics on 5–50 m — CRDO option / MRVL Mojo proxy.
+
+### 2026-09-24
+- [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: Effective-vs-intrinsic linewidth gate challenge to Coherent UHP; LITE relative edge ([1×: IA])
+
+### 2026-10-01
+- [[Research/2026-10-01 - MRVL NVDA - Huawei Hi-ONE NPO Ascend 960 Open CPX - deep-dive]]: LeiPhone — Huawei Hi-ONE NPO 7.2T (~5 cm electrical hop) + Ascend 960 SuperPoD scale claims + Open CPX — NPO/CPO competitive colour — conviction/status unchanged on active theses.
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap SiPh foundry layer — scarce asset merchant PIC + Photonics-SOI through 2027; CPO value in SoIC slots; lasers beside foundry — no conviction/status change on active theses.
+- [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]: Damnang CPO/NPO/Always-Tested — unit of analysis is packaging path + path-agnostic optical test toll, not binary CPO timeline — no conviction/status change.
+
+### 2026-10-11
+- [[Research/2026-10-09 - 000660 CRDO LITE - PhotonCap SK Hynix HBF microLED SoC Edge - deep-dive]]: optics adjacency colour — UCIe electrical HBF; board/rack first; packaging lukewarm on microLED CPO-for-memory — no conviction/status change.
+
+### 2026-10-12
+- [[Research/2026-10-12 - MRVL - Mugalli Investor Day Take PT420 FY31 Model - analyst-report]]: Marvell's FY31 plan needs ~58% of the ~$65B CY30 interconnect TAM [est.] while scale-up optics starts from ~zero — a heavy share assumption against the October 1.6T ramp-impairment channels; no named scale-up optics customers or POs — no conviction/status change.
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: Nvidia interposer-level CPO is single-sourced (The Elec) — package-level optics colour, no volume or supplier names.
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: OCP 2026: 448G PAM4/PAM6 undecided, slow-and-wide NRZ over direct-drive optics, integrated-laser NPO looks like a reliability trap (four cold-spare lasers) → ELS economics and the laser oligopoly (LITE cutting off Ayar) favoured; COHR UHP linewidth miss repeated.
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: USFP (NVIDIA + Cisco, 400G/lane) keeps pluggables alongside CPO.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: optics bullets (NTT optical-chiplet consortium for CPO, Advanced Photonics Coalition specs) point the same way as existing CPO notes; no number.
+- [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: micro-emitter market re-segments by reach band (GaAs micro-VCSEL 5–50 m; GaN microLED scale-in) — Investor heuristics updated. Cross-thesis contradictions: [[Theses/LITE - Lumentum]] and [[Theses/COHR - Coherent]] InP-scarcity insight contradicted at the margin (GaAs serves the 5–50 m band; both hedged via VCSELs → mix, not direction; Tier B peer Log entries appended); [[Theses/IQE - IQE]] GaAs VCSEL epi validated, datacom microLED partnership contradicted; [[Theses/SIVE - Sivers Semiconductors]] ELS/CPO lasers — no read (different reach band).
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: SPIL CPO optical engines 15× by mid-2027, ~2× again by end-2028; DSP retimer removed (~70% lower power).
+
+### 2026-10-24
+- [[Research/2026-10-23 - SPCX 000660 SNDK - SpaceX Talks for 80000 US Cell Sites Fourth National Carrier Crown Castle - news]]: weak match — optical names rallied with the SpaceX cell-site story.
+- [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]: Celestial Photonic Fabric reach 25–30 m practical (50 m qualified), ~230–300 ns at 1 m + ~10 ns/m; PFMA memory appliance.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: >$60B/GW, ~15% unsecured neocloud yields, financing needs hyperscaler/lab offtake; substrates #2 and optics #3 bottlenecks; 2026 WFE ~$155B.

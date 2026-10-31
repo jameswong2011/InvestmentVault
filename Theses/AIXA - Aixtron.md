@@ -8,7 +8,8 @@ sector: Semiconductor Capital Equipment
 ticker: AIXA
 fmp_symbol: AIXA.DE
 source: https://www.aixtron.com/en/investors
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 12503
 ---
 > [!question] 2026-04-30 [[pinned]] → Addressed 2026-04-30
 > **Prompt:** *Describe the physics of MOCVD equipment, how its applied to photonics and InP in a specialised way compared to other deposition equipment types. Compare and contrast existing solutions in the market. Summarise with a assessment of AIXA's moat against new entrants that already have deposition know-how.*
@@ -158,7 +159,7 @@ This is disruption-immunity through small-TAM specialization, the inverse of the
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€4.7B | XETRA: AIXA, ~€41/share, ~+140% YTD 2026 |
+| Market Cap | ~€3.5B | XETRA: AIXA, ~€41/share, ~+140% YTD 2026 |
 | EV/Revenue (FY2026E) | ~7.5x | EV ~€4.2B (€4.7B mcap − €0.47B net financial assets); FY2026 €560M ±€30M guide (Apr 14 raise) |
 | EV/Revenue (FY2027E consensus) | ~5.3x | FMP FY2027E ~€788M (was ~€690M Bloomberg), reflects mix-shift acceleration |
 | Revenue Growth FY2026E | +0.5% | €557M actual → €560M ±€30M raised-guide midpoint; optically flat after -12% FY2025 (opto doubling offset by SiC/LED decline) |
@@ -168,7 +169,7 @@ This is disruption-immunity through small-TAM specialization, the inverse of the
 | EBIT Margin Q1 2026 | -38% | Light-revenue quarter, €59.4M revenue / €135M fixed-cost run-rate = operating deleverage |
 | FCF Yield FY2025 | ~3.5% | FY2025 trough on then-smaller cap; TTM already ~5.9% after H1 €162M FCF; the 5-7% FY2027 expansion is largely here on the €4.7B cap |
 | Net Cash | ~€467M | H1 net financial assets after €450M convertible; cash+STI €816M; 4-6 quarters runway |
-| Forward P/E | ~55x (FY2026E NTM) | Trough-year NTM on €0.74 FY26E EPS; FY2027E ~31x still in SiC-equipment (~25-30x) band vs photonics (~40-55x) |
+| Forward P/E | ~42.4x | Trough-year NTM on €0.74 FY26E EPS; FY2027E ~31x still in SiC-equipment (~25-30x) band vs photonics (~40-55x) |
 
 Reference comparables (multiples on FY2026E consensus; Kerrisdale Nov-2025 comparable set updated to current consensus where available):
 
@@ -413,46 +414,24 @@ Sector and macro context:
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~43.6x→~42.4x (Δ-2.9). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261029-013328)]]
 
-### 2026-04-29
-- Initial thesis created. Conviction: medium — strong non-consensus mix-shift angle (12% → 23% → Q1 2026 65% optoelectronics order share) with G10-AsP near-monopoly economics in 6-inch InP MOCVD; balanced against Q1 2026 -38% EBIT operating deleverage, +138% YTD rally pricing in upside, and single-customer NVIDIA 800V dependency for second-leg demand. Status draft pending Apr 30 Q1 2026 results validating thesis trajectory before promoting to active.
-- Manual edit: Added [[Sectors/Photonic Metrology]] to Related Research as a sister sub-cluster of Semiconductor Capital Equipment (created same day) covering the optical wafer-test/burn-in/metrology stratum. AIXA is listed there as an adjacent active thesis — same picks-and-shovels framing applied to the upstream MOCVD layer rather than the downstream test layer. Conviction unchanged.
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~48.2x→~43.6x (Δ-9.5). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261022-012552)]]
 
-### 2026-04-30
-- Addressed user callouts: 3 callouts addressed — (1) MOCVD physics + InP specialization + competitive comparison + 6-layer moat assessment added to §Industry Context (callout pinned, retained in-place); (2) Reference comparables table reformatted in §Key Metrics with Kerrisdale Nov-2025 comparable set (16 rows, grouped by Large-cap WFE / Small-cap WFE / Direct customers with median rows); (3) Kerrisdale Capital Nov-2025 long thesis sourced from kerrisdalecap.com PDF and summarised exhaustively in §Bull Case (3 pillars, full 2029 segment model, margin trajectory tables, two valuation methodologies yielding 271-322% upside / €55 avg fair value). Conviction unchanged — content scope-fill rather than thesis economics shift; Kerrisdale's view aligns with current Bull Case framework but adds substantial third-party quantitative support and surfaces specific data points (Veeco Q4-2024 €28M Epiluvac impairment, Veeco VP Tech interview quotes on planetary moat, customer enumeration across power semis/lasers/LEDs, Innoscience 70k wafers/month target by 2027, STMicro Catania €750M+ MOCVD opportunity).
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€4.3B→~€4.0B (Δ-7.7). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261015-012702)]]
 
-### 2026-05-19 (/sync)
-- Cross-thesis propagation from [[Macro & Technology/800VDC Adoption]]: Macro note created 2026-05-18 + enhanced 2026-05-19 with two new financial columns (AI-DC Rev/OP exposure %, ROIC/EV-EBIT LTM) across all six Layer tables in §Value chain map and named beneficiaries. AIXA is listed at Layer 6 (Passives, magnetics, substrates, tools) with ~35% / ~45% AI-DC Rev/OP and ~12% / ~20x ROIC / EV-EBIT — anchored as the MOCVD duopoly (with Veeco) gating SiC/GaN epi capacity for the 800VDC ramp. Quantitative anchor for §Industry Context "Industry → 2. Data-center 800V power" subsection where AIXA's GaN-on-Si epi-tools sit at the wide-bandgap-silicon layer, the only chain layer where capacity-cycle lead times (12-18 months) exceed the 800VDC ramp window — making epi-tool order pull a leading indicator of mid-2027 rack-volume realization. Conviction unchanged at medium — strengthens existing second-leg (NVIDIA 800V) Bull Case pillar without resolving Q1 2026 operating-deleverage execution risk or Veeco 6-inch InP competitive timeline.
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Forward P/E ~51.0x→~51.7x (Δ1.4). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261008-014025)]]
 
-### 2026-05-22 (manual)
-- Status change: portfolio-wide alignment — confirmed as current Live Portfolio holding; conviction medium→high.
 
-### 2026-05-26
-- [[Research/2026-05-24 - Semiconductor Portfolio Rebalancing - synthesis]]: Rebalancing flags HOLD at 1-2% (picks-and-shovels on InP buildout; structural mix-shift real but +337% 1Y) — sizing call; conviction unchanged (high).
-- Addressed user callouts: competitive dynamics + equipment uniqueness + why WFE incumbents stay out — added §Industry Context → "Why Lam Research and Applied Materials stay out of MOCVD" (MOCVD TAM ~4%/~7% of AMAT/LRCX revenue + below their R&D; process-DNA mismatch; unbuyable recipe moat; AMAT's 2005/2010 exits as revealed preference); parts 1-2 pointed to existing six-layer moat subsection. Conviction unchanged (high) — reinforces existing moat thesis, no economics shift.
 
-### 2026-05-29
-- [[Research/2026-05-29 - Earnings Transcripts vs Thesis - 6 Holdings - synthesis]]: FY26 guide corrected €560M→€520M ±€30M (mgmt "slightly down" from €557M, not a raise); 800V second-leg slipped to '27–'29 ("not there yet") — conviction unchanged (high), core opto mix-shift confirmed (opto 23% of FY25 equip rev, guided to >2× into 2026).
 
-### 2026-05-31 (/sync)
-- [[Research/2026-05-31 - CPO Scale-Up Inflection and Supply Chain - deep-dive]]: CPO external-laser ramp (each Nvidia CPO switch = 18 ELS × 8 CW DFB chips) reinforces InP MOCVD demand — corroborates the central optoelectronics mix-shift thesis (G10-AsP). Conviction unchanged (high).
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~48.5x→~51.0x (Δ5.1). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20260930-003638)]]
 
-### 2026-07-09
-- Mental models pass: batch-1 sweep populated ## Mental Models — #14 reclassification (SiC-cyclical → photonics semi-cyclical compounder, LITE-pattern) + time-boxed #2 gate fired; S-curve split identified (InP mid-chasm vs 800V pre-chasm single-customer) — conviction unchanged.
-- Mental models pass (evidence rerun): 8-agent web sweep — CORRECTS same-day entry: FY26 guide was RAISED to €560M±30M (Apr 14), not held; HIGH trigger 2/3 legs met (opto >65% orders, guide raised), Lumentum G10-AsP orders named (May 19), Coherent $650M Sherman quadrupling InP, Veeco LOW trigger not tripped ($250M orders mostly Spector IBD); -7.9% Jul 7 on conversion gap + gallium-suspension expiry (Nov 2026) — conviction unchanged; Jul 30 H1 report is the single live test.
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€3.8B→~€4.1B (+6.8%). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20260924-012312)]]
 
-### 2026-07-11
-- Status change: conviction high → medium — vault-wide multi-agent valuation scoreboard: Q1 revenue €59.4M (-47%) against €171M orders leaves a large backlog-to-revenue conversion gap at ~50x NTM / ~8.4x FY26E sales; monopoly window is explicitly time-boxed 2-3yr and Veeco is sharing the wave at the edges. Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-status 2026-07-11-063211)]]
-
-### 2026-07-12
-- Numbers refresh: 2 metrics updated, 2 material. Market cap +105% (~€2.4B→~€4.9B); forward P/E +86% (~32x→~60x). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20260712-180000)]]
-
-### 2026-07-12 (/numbers)
-- Numbers refresh: 0 metrics changed (second same-day pass, ~1hr after prior refresh) — Market Cap and Forward P/E both identical to prior refresh after rounding. Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20260712-183935)]]
-
-### 2026-08-16
-- Metrics synced: 23 figures across 6 sections. NTM ~60x→~55x on trough FY26 EPS; FY27E ~31x; EV/FY26E 4.0x→7.5x at €4.7B; guide €520M→€560M. Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-metrics-pass 2026-08-16-000858)]]
-
-### 2026-08-20
-- Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); photonics pipeline already in the multiple. Conviction unchanged.
-- Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged

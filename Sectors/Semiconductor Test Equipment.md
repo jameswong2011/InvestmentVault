@@ -368,16 +368,22 @@ For an investor expressing the "AI test capacity is the second-derivative chokep
 3. **Major OSAT cyber/operational disruption.** ATE customer concentration at OSATs (ASE + Amkor + SPIL ~55% of merchant test) creates correlated operational risk.
 4. **TSMC final test internalisation accelerating.** If TSMC builds in-house final test capacity meaningfully earlier than 2028, OSAT ATE purchase pattern destabilises; Advantest/Teradyne revenue visibility compresses.
 5. **JEDEC HBM5 specification volatility.** HBM5 spec uncertainty could push hybrid bonding earlier (Advantest negative: re-qual window opens for Teradyne) or push it later (Advantest positive: V93000 monopoly extends).
+6. **SiPh test socket control sits with the prober, not the tester.** (2026-10-16) Advantest's V93000 + FormFactor/TEL TRITON electro-optical cell is in volume at 300 mm SiPh foundries, but FormFactor owns the optical/fiber-alignment IP and Teradyne now holds FormFactor equity under a collab that names SiPh. A FormFactor-on-Teradyne version of the cell would contest Advantest's first-mover position ([[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]).
 
 ---
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
-- **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+- **Models applied** (first population 2026-10-14 /sync): [[Generalist - Overview]] · [[Industry - Semiconductors]] (#2, #8) · [[Lens - Value Layer Monopoly]] · [[Lens - Management and Culture]]
+- **Triggers that fired**:
+  - Value Layer Monopoly · platform envelopment, hypothesis: AMAT's EPIC hosts the co-development floor and picks complementary vendors; Advantest holds the only test seat (Teradyne/FormFactor absent), so test-vendor selection starts to happen upstream at process development, not at the OSAT/final-test RFP ([[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]]).
+  - Industry Semiconductors #8 · architecture remap, hypothesis: 3D/heterogeneous integration pulls test toward front-end process data (Lefever: joining front-end process development with back-end test), so the scarce asset becomes test-data feedback into yield, not tester count alone.
+  - Management & Culture [MC-3] · hop count, hypothesis: customer engineers on the equipment vendor's campus cut invention-to-fab hops; for test, the incumbent co-located on that floor gets the earliest view of next-node test requirements.
+- **Disconfirming check**: outside view: consortium logos rarely become exclusive tool-of-record wins without module-level process-of-record proof; the EPIC release has no partner dollars, nodes or test-insertion commitments, and the same week FormFactor + Teradyne formed a $300M HBM test collaboration, so the qualification-gate read (#2) must beat a credible duopoly-resumption path at HBM5 hybrid bonding.
 
 ## Related Research
+
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
 
 *First active research note added 2026-05-24:*
 
@@ -401,12 +407,32 @@ For an investor expressing the "AI test capacity is the second-derivative chokep
 ---
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: 19-layer AI-infra coverage map; NVIDIA guidance as spreading bottlenecks
 
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: Nomura recommends Advantest on ASIC/CPU tester demand alongside GPU — mix/sentiment colour
+
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Teradyne Magnum E2 HBM/AI-DRAM test launch
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]] — China memory ATE >80% imported; TBSTest/MaxOneSemi/ChangChuan/SEICHITECH; TBSTest DRAM CP+FT volume since 2024; Advantest 61% of $2.1B 2025 memory-tester market, 2026 $2.5–3B
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]] — CXMT CNY 10.8B in-house DRAM test + module-assembly plant (OSAT capacity shortfall + cost rationale)
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]] — Teradyne Titan HP: kW-class per-device burn-in folded into SLT; deployed in production; no customer/wattage disclosed
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]] — Aehr ~$6M Sonoma follow-on for the lead hyperscaler's second AI processor (per-package multi-zone thermal); FOX-XP "in discussion"
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI: HBM die value / W2W raises yield-management & inspection intensity
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]] — Semi Doped 8 Oct: Aehr ~$6M Sonoma follow-on corroboration (PLBI; Sonoma≠WLBI unchanged)
+
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Issue 01 — Japan semi-test geo adjacency
+- [[Research/2026-10-13 - 6857 - FormFactor Teradyne 300M Strategic HBM Test Collab - news]] — FORM–TER HBM/test collab + $300M TER→FORM equity
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]] — Advantest named AMAT EPIC innovation partner (front-end ↔ back-end test convergence); Teradyne/FormFactor absent
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest SiPh production test cell (V93000 + FormFactor TRITON) in 300 mm foundry volume
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]] — Advantest Q2 FY2026: record quarter; FY guide raised (OP ¥967B, 51.9% margin, net profit ¥741.5B ≈ ¥1,020/sh [est.]); CY26 SoC tester market at top of range (~$11.5B), memory held at midpoint of $2.5–3.0B; >5,000 SoC systems/yr capacity in place, 10,000 'well ahead' of plan [Investing.com summary + prepared remarks]
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
+
 ## Legacy Callouts
 
 *This section is owned exclusively by `/archive-callouts` and is currently empty. Addressed callouts older than 180 days will be swept here as plain bullets sorted descending.*
 
 ---
 
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]
 ## Log
 
 - **2026-05-16**: Sector note initialised. Scope: ATE (Advantest, Teradyne, Cohu) + cross-reference to FORM (probe cards) and AEHR (wafer burn-in) already in [[Sectors/Semiconductor Capital Equipment]] and [[Sectors/Photonic Metrology]]. Candidate theses: ADVT (Tier 1 — HBM monopoly), TER (Tier 2 — custom AI ASIC + UR divestiture catalyst), COHU (Tier 3 — contactor recurring revenue inflection). Central non-consensus insight: HBM test-time scaling (6h → 10h → 14-18h across HBM3/3e/4) is a capacity-demand step-function not modelled in sell-side Advantest forecasts.
@@ -426,3 +452,47 @@ For an investor expressing the "AI test capacity is the second-derivative chokep
 
 ### 2026-08-29
 - [[Research/2026-08-27 - NVDA AVGO MRVL 000660 - PhotonCap AI Infrastructure Value Chain Reading List - deep-dive]]: PhotonCap layer-5 test/probe adjacency only; no HBM4 test-time print — no conviction/status change.
+
+### 2026-09-12
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: AEHR/FORM SiPh wafer-test pillar adjacency only; AEHR not scored on 23-name quantum map; registered AEHR triggers untouched.
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: Advantest Buy-list / ASIC+CPU tester demand colour from Nomura Aug monthly — no per-stack test-time disclosure.
+
+### 2026-10-02
+- [[Research/2026-09-29 - NVDA AMD CBRS - Semi Doped Daily Update September 29 - news]]: Semi Doped 29 Sep — Teradyne Magnum E2 for next-gen HBM/AI-HPC DRAM test — Advantest competitive-watch colour; not a disclosed qual win — conviction/status unchanged on active theses.
+
+### 2026-10-06
+- [[Research/2026-10-06 - 6857 AEHR 000660 - China Memory Tester Localisation 80pct Import Market - news]]: challenges §Key industry questions #5 sequencing — TBSTest already runs DRAM final test as well as CP in volume production, two years ahead of the 2030 "parametric/wafer test lost to domestic" frame, and the China map omits the memory entrants (TBSTest, MaxOneSemi, ChangChuan, SEICHITECH); the HBM half holds (no Chinese HBM FT adoption); Macro shift #3 supported — no conviction/status change.
+
+### 2026-10-07
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]]: CXMT's CNY 10.8B in-house DRAM test/module plant adds captive commodity-DRAM test at China's largest DRAM maker, consistent with the 10-06 TBSTest localisation read; HBM test untouched — no conviction/status change.
+- [[Research/2026-10-07 - AEHR 6857 TER - Teradyne Titan HP Burn-In Into System Level Test - news]]: Teradyne folds burn-in into SLT (Titan HP, kW-class per device) while Aehr's lead AI customer has pulled burn-in toward wafer level — the burn-in insertion locus (wafer vs package/SLT) is now a contested cell; observable = which insertion named AI customers adopt — no conviction/status change.
+
+### 2026-10-08
+- [[Research/2026-10-08 - AEHR - 6M Sonoma Follow-On Second Hyperscale AI Processor - news]]: the package-level burn-in contest is now a live head-to-head on the same spec (Aehr design-in vs Teradyne Titan HP, no named customer); the wafer-migration read (10-07 surface Opp 5) takes a low-weight partial falsifier hit. Cross-thesis: contradicts the TER Titan HP displacement assumption (Tier B logged on TER); 6857 neutral — no conviction/status change.
+
+### 2026-10-10
+- [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]]: test-intensity framing — PI expects inspection/metrology to matter more as HBM die value rises and W2W arrives.
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]]: Aehr Sonoma ~$6M follow-on corroborates PLBI order flow; Sonoma≠WLBI distinction unchanged.
+
+- [[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]: Rubin stays 12-Hi primary per Counterpoint — 16-Hi/HB commercial volumes not the near-term Rubin catalyst for ATE timing.
+
+### 2026-10-13
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01 — Japan semi-test geo adjacency
+- [[Research/2026-10-13 - 6857 - FormFactor Teradyne 300M Strategic HBM Test Collab - news]]: FORM–TER broad HBM/advanced-pkg/SiPh collab + TER $300M FORM equity; no end-customer — probe+ATE ecosystem deepen around HBM HVM; Advantest V93000 consumable share watch.
+
+### 2026-10-14
+- [[Research/2026-10-14 - AMAT 6857 000660 285A - EPIC Center 5B Founding Partners Advantest SKH Kioxia - news]]: Advantest takes the only test seat in AMAT's EPIC innovation tier (front-end process ↔ back-end test convergence for 3D/heterogeneous integration); no Teradyne/FormFactor. Cross-thesis: mild support for 6857 incumbency; no TER contradiction beyond absence. Mental Models section first-populated (CHG-14 empty-scaffold exception).
+
+### 2026-10-16
+- [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]: SiPh test now a small shipping line (TRITON cell in foundry volume; racks sold out; ~40→80→100+ fibers, 2–4× parallel) but unsized; sector risk #6 added. Cross-thesis sweep: 6857 Insight #5 tester-ecosystem framing challenged (source thesis, OQ added); FORM validated (gains either tester path); TER gains a SiPh route via FORM.
+
+### 2026-10-23
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: Nvidia total test capacity 2× CY26→CY27; $1.1B KYEC US advance (HVM Apr 2027); Advantest 5,000/yr by Mar 2027.
+
+### 2026-10-24
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: weak match — test names in the 22 Oct macro sell-off.
+
+### 2026-10-29
+- [[Research/2026-10-29 - 6857 AEHR 000660 - Advantest Q2 FY2026 Record Quarter FY Guide Raised OP 967B Margin 51p9pct - earnings]]: Advantest FY guide raised (OP ¥967B, 51.9%); SoC market top of range (~$11.5B), memory midpoint; >5,000 SoC systems/yr capacity in place — growth on SoC, not the HBM test-time pillar.
+- [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: Teradyne Q3 $1.306B (+70%), record Memory; Q4 $1.25–1.35B with lower EPS midpoint → three-quarter plateau; no WLBI platform, no HBM qual disclosed.
+

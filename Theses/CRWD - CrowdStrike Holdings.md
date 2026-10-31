@@ -7,7 +7,8 @@ conviction: medium
 sector: Cybersecurity
 ticker: CRWD
 source: vault synthesis ([[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]) + public filings (Q4 FY26 release, Apr 2026)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 5482
 ---
 
 # CRWD — CrowdStrike Holdings
@@ -175,13 +176,13 @@ Not listed but worth flagging: **SentinelOne** (Purple AI autonomous endpoint, L
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$219B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
-| EV/Revenue | ~45x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
-| Revenue Growth | ~22% | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
-| Gross Margin | ~75% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
-| FCF Yield | ~0.7% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
+| Market Cap | ~$275B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
+| EV/Revenue | ~49.2x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
+| Revenue Growth | ~+21.7% | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
+| Gross Margin | ~75.2% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
+| FCF Yield | ~0.6% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
 | Falcon Flex ARR | $1.69B (+120% YoY) | 27% of ending ARR; consumption-pricing mechanic |
-| Operating Margin | -2% | Scaling with gross-margin durability + opex leverage |
+| Operating Margin | -2.2% | Scaling with gross-margin durability + opex leverage |
 | Net Retention | 115% (FY26 10-K; corrected 2026-07-10 from ">120%") | Exactly on the → CLOSE threshold (sub-115% for 2 consecutive qtrs); module expansion + Flex upsell; post-outage retention >95% |
 | RPO | +36% YoY | Forward contracted revenue; key leading indicator post-outage |
 | Customers | 30,000+ subscription | F500 penetration high; no single-customer concentration |
@@ -277,7 +278,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 - [[Research/2026-08-07 - Citrini Protection Matters Cybersecurity Winners - deep-dive]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$243B→~$275B (Δ13.0). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$262B→~$243B (Δ-7.3). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$274B→~$262B (Δ-4.6). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$269B→~$274B (Δ2.0). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~45.1x→~49.2x (Δ9.0). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$247B→~$263B (+6.5%). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: Market Cap ~$219B→~$247B. Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 6 metrics updated, 1 material. Largest Δ: EV/Revenue ~18x forward→~45x. Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20260902-220327)]]
 ### 2026-04-22

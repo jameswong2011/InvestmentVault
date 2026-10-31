@@ -7,7 +7,8 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: INTC
 source: Intel Q1 2026 earnings (April 23, 2026), Lip-Bu Tan turnaround strategy + Tesla 14A customer (April 2026), US government 10% equity stake (Aug 2025), Nvidia $5B investment (Sept 2025 / closed Dec 2025), SoftBank $2B investment (Aug 2025), web research April 2026
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 4689
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
 > **Prompt:** *What are the likely yield achievements for 18A and 14A. Will Intel be at a structural disadvantage vs. TSMC 2nm and be a second source supplier when TSMC is unable to fulfil orders due to capacity issues.*
@@ -192,12 +193,12 @@ The structural conflict (IDM running merchant foundry while competing with found
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$449B | Post NVDA/SoftBank/USG issuance; May 2026 |
+| Market Cap | ~$494B | Post NVDA/SoftBank/USG issuance; May 2026 |
 | Share Price (May 9, 2026 close) | ~$109 | 52-wk range $18.97–$133.48; +30–60% above thesis-date $82.73 |
 | Shares Outstanding | ~5.03B | Diluted; ~5.16B fully-diluted incl. warrants |
-| EV/Revenue (TTM) | ~9x | TTM revenue ~$55B; EV ~$555–600B |
+| EV/Revenue (TTM) | ~11.1x | TTM revenue ~$55B; EV ~$555–600B |
 | EV/EBITDA NTM | ~25.8x | vs TSMC 13.1x |
-| Forward P/E | ~59x | vs TSMC 22x, AMD 45x |
+| Forward P/E | ~59.9x | vs TSMC 22x, AMD 45x |
 | Sell-side consensus target | ~$66 (range $25–$118) | ~50% below current; HSBC $95 (most bullish) still ~15% below May 9 close |
 | SOTP fair value (illustrative) | $43–73 / share | Products 4–6x 2027E ($180–270B) + Foundry 2–5x + asset value ($40–100B) + Altera 49% (~$4B) + Mobileye residual (~$1B) − net debt; 60%+ below current at lower bound |
 | Q1 2026 Revenue | $13.58B (+7% YoY) | Sixth consecutive beat |
@@ -360,12 +361,43 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - [[Research/2026-08-13 - INTC SMIC TSM - SMIC N+3 vs Intel 18A Metal Pitch Teardown - deep-dive]]
 - [[Research/2026-08-13 - INTC TSM MRVL - ECTC 2026 EMIB-T Packaging Cooling Photonics - deep-dive]]
 - [[Research/2026-08-18 - NVDA LITE - Irrational Intel CPO Papers - news]]: SiPho group alive enough to publish; 8-λ / fake-16-λ BER garbage vs NVDA clock-forwarded bathtub (C+/B- vs A+)
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce Radar 003 — Server CPU lead-time colour
+- [[Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news]]
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — soft: Intel named among allied foundries gaining displaced demand if China DUVi banned
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: SK hynix base-die team requested an Intel-process evaluation for the HBM base die (feasibility, no decision)
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Musk confirms TSMC early Terafab talks; Intel the only other named partner; Intel fell on the news
+- [[Research/2026-10-08 - SPCX INTC TSM - Musk Rejects TSMC Terafab Takeover Intel 14A Sublease - news]] — Tan (Bloomberg, 7 Oct): Intel stays in Terafab on 14A; Musk: "we will build and run the fab"; unclear whether Intel helps ramp
+- [[Research/2026-10-13 - NVDA - Vera Rubin OCP MGX 1.2 and Vera CPU Racks Shipping - news]] — peer NVDA Vera Rubin OCP + Vera CPU racks shipping
+- [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]] — TSMC Terafab condition vs Intel 14A on site
+- [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]] — TSMC Q3: EMIB-T backup offer; IDM capacity factored into plans
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]] — Nvidia Vera team: chiplet x86 traded single-thread for cores; standalone Vera agentic racks vs Xeon/EPYC
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]] — Terafab reportedly runs Intel 14A (volume mid-2030; Intel 14A risk 2H27 / HVM 2H28)
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]] — TPU v9 on Intel EMIB-T at 45–50% substrate yield (root cause reportedly found)
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang names Intel among L3 device-compute suppliers; no share data
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
 
 ## Legacy Callouts
 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$485B→~$494B (Δ1.9). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~64.7x→~58.9x (Δ-8.9). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~73.8x→~64.7x (Δ-12.3). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~77.1x→~73.8x (Δ-4.3). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261008-014025)]]
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 2 material. Largest Δ: Market Cap ~$449B→~$597B (Δ33.0). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20260930-003640)]]
 
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Forward P/E ~102x→~59x. Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20260902-220539)]]
@@ -425,3 +457,41 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 ### 2026-08-21
 - [[Research/2026-08-18 - NVDA LITE - Irrational Intel CPO Papers - news]]: papers reopen the CPO file without reopening the grade — shared-SOA FWM + no clock-forwarding — conviction unchanged (low).
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — Server CPU scarcity + Muse CPU wave colour only; monitoring adjacency — no 18A/foundry trigger — conviction unchanged (low).
+
+### 2026-10-04
+- [[Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news]]: Soft — TSMC Terafab talks do not equal Intel exit; Apr Intel strategic-partner disclosure still on record; process split undisclosed — competitive colour only — conviction unchanged.
+
+### 2026-10-05
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: Soft — Intel named among allied logic foundries gaining displaced demand under a China DUVi ban; policy advocacy, not enacted; no 18A/foundry trigger — conviction unchanged (low).
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: monitoring — an SK hynix base-die evaluation of Intel process is a first memory-customer feasibility look for IFS; the PDK-switch cost makes it a 2028+ option at best — no trigger — conviction unchanged (low).
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: challenges the "Terafab anchors Intel Foundry" leg of OQ#2 (Tesla 14A Terafab conversion) — TSMC in early talks dilutes, does not break, Intel's role (still the only other named partner); Intel fell on the news; no 14A roster change, HIGH/CLOSE untouched — conviction unchanged (low).
+- [[Research/2026-10-08 - SPCX INTC TSM - Musk Rejects TSMC Terafab Takeover Intel 14A Sublease - news]]: FLAG trigger touch — → CLOSE "14A development is publicly slowed or cancelled by H1 2027": Tan's reaffirmation is evidence pointing away from CLOSE; HIGH (14A roster beyond Tesla) not touched (no new customer); but Musk's build-and-run makes Intel a licensor to a customer-operated fab, so the OQ "does the Tesla 14A Terafab commitment convert to material 2027–28 revenue?" stays open and arguably harder (licence ≠ IFS wafer revenue); reverses the 10-05 "TSMC dilutes Intel's role" read at the announced-structure level — conviction unchanged (low).
+
+### 2026-10-13
+- [[Research/2026-10-13 - NVDA - Vera Rubin OCP MGX 1.2 and Vera CPU Racks Shipping - news]]: NVDA Vera Rubin/MGX 1.2 open-rack + Vera CPU ship — competitive colour for x86/AI factory rack standards; monitoring only — conviction unchanged (low).
+
+### 2026-10-16
+- [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]] + [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]]: TSMC will only join Terafab as operator of its own lines; Tom's Hardware calls a TSMC presence beside on-site 14A "extremely complicated, if possible at all" → fork between 14A-only Terafab and TSMC lines displacing 14A volume; TSMC says Intel's internal capacity is in its plans; CLOSE leg (14A slowed/cancelled by H1 2027) not touched — conviction unchanged (low).
+
+### 2026-10-19
+- [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]]: Nvidia claims the high single-thread ground Intel held in the Haswell era and up to 2x vs the leading x86 part on agentic workloads (vendor benchmark); the Xeon 6 host slot under the Nvidia/Intel collaboration is a separate contest from standalone agentic racks — LOW/CLOSE untouched — conviction unchanged (low).
+
+### 2026-10-20
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]]: Terafab reportedly copies Intel 14A in a captive fab → external 14A validation, licensing economics undisclosed; CLOSE (14A slowed/cancelled) not touched — conviction unchanged (low).
+- [[Research/2026-10-19 - MRVL NVDA AVGO - GF Says Google TPU v9 Delay Leaves Marvell Seat Intact - news]]: TPU v9 adopts Intel EMIB-T at 45–50% substrate yield, a live test of Intel foundry packaging; yield is the near-term slip driver — conviction unchanged (low).
+
+### 2026-10-21
+- [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: weak match — CPU Tight (25–30W lead times); Xeon racks at 46,000 cores at OCP — conviction unchanged (low).
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: neutral, named-only — 18A/foundry triggers untouched — conviction unchanged.
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Vik/Austin: TSMC prices CoWoS at will only while EMIB-T is yield-uncompetitive; +20% CoWoS widens the EMIB cost gap → lands on the advanced-packaging row (#2 emerging, sub-scale); Classiq quantum-software deal colour — 18A / Maia 2 / 14A / foundry triggers untouched — conviction unchanged (low).
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: OCI HGX NVL8 Rubin clusters on dual Xeon 6 hosts support the 'Nvidia $5B = x86 supply guarantee' reading; standalone Vera >2x dual Xeon 6980P Stream bandwidth makes the host role contestable next generation — conviction unchanged (low).
+

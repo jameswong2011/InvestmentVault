@@ -7,7 +7,7 @@ description: Rename a thesis file when company name changes. Atomically updates 
 
 Rename a thesis file when the company name portion changes. **TICKER does NOT change** — only the segment after ` - `. Example: `Theses/META - Meta.md` → `Theses/META - Meta Platforms.md`.
 
-Without `$rename`, manual file renames break: (a) every inbound wikilink across the vault, (b) `_graph.md`'s adjacency header, (c) sector note Active Theses entries, (d) `snapshot_of:` fields in `_Archive/Snapshots/` (breaking `$rollback`), (e) `_hot.md` free-text mentions. `$lint #3` catches broken wikilinks only after the fact without auto-fix.
+Without `$rename`, manual file renames break: (a) every inbound wikilink across the vault, (b) `_graph.md`'s adjacency header, (c) sector note Active Theses entries, (d) `snapshot_of:` fields in `_Archive/Snapshots/` (breaking `$rollback`), (e) `_hot.md` free-text mentions. `$lint #3` catches broken wikilinks only after the fact without auto-fix. **`quartr_id:` is not rewritten** — it is a stable company identifier across ticker-name (not ticker-code) changes. A true ticker-code change is out of scope for `$rename` (same as today).
 
 Design rationale in `.agents/skills/rename/references/rationale.md` (§N.M anchors).
 

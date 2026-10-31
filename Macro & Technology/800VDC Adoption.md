@@ -370,6 +370,8 @@ The reports converge on a similar structural picture but diverge on emphasis. Sy
 
 - [[Research/2026-08-14 - NVDA - 800 VDC AI Factories OCP - news]]
 - [[Research/2026-08-15 - TSM AMAT LRCX - Chip Industry Week In Review - news]]: SE restates OCP 800V DC with GOOGL/MSFT/NVDA; no new MW/row figures vs 08-14 note
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-21 - NVDA NBIS 6857 VRT - Nvidia GTC Berlin DSX Pods Seven Rubin NVL72 Racks per Container - news]] — Nvidia GTC Berlin DSX Pods reference architecture
 
 ## Log
 
@@ -400,3 +402,6 @@ The reports converge on a similar structural picture but diverge on emphasis. Sy
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: Nvidia OCP 800V DC talk 'nothing locked down'; Google ±400V on Ironwood → adoption timing pushes right.

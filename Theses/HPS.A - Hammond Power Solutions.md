@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: HPS.A
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-08-31
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # HPS.A — Hammond Power Solutions
@@ -84,11 +84,11 @@ Relative to the book: [[Theses/VRT - Vertiv Holdings]] sells the integrated UPS 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | C$2.83B | 28 Aug 2026 close C$237.67 × ~11.905m shares (9.127m Class A + 2.778m Class B). 52-week range C$111.09–365.12; −28% 3m, +49% YTD, +102% 1y. |
-| EV / Revenue | ~2.7× TTM / 2.3× 2026E | Spot EV ~C$2.89B (GuruFocus) on TTM sales ~C$1.06B. MarketScreener 2026E EV C$3.24B (AEG debt in) on C$1.41B sales; 2027E EV/S 1.85× on C$1.72B. |
-| Revenue Growth | Q2 +44.7% YoY; YTD +38.5%; FY2025 +13.9% | Q2 sales C$324.8m; YTD C$589.6m. TTM ~C$1.06B. U.S. & Mexico Q2 +73%; Canada −23.7%. Street 2026E C$1.41B / 2027E C$1.72B includes AEG. |
-| Gross Margin | 31.5% Q2 2026 (YTD 30.9%; FY2025 30.3%) | Q2 +140bp vs Q1 30.1%, +80bp vs Q2 2025 30.7%. Mix, price and Monterrey absorption; tariffs still in the cost line. |
-| FCF Yield | FY2025 ~−0.3%; 2026E 1.39% | FY2025 cash from operations C$26.9m vs capex C$35.6m (WC absorption C$64.1m). Q2 2026 operations used C$6.4m cash. MarketScreener 2026E FCF yield 1.39%, EV/FCF 72×; 2027E 3.37%. |
+| Market Cap | $2.94B | 28 Aug 2026 close C$237.67 × ~11.905m shares (9.127m Class A + 2.778m Class B). 52-week range C$111.09–365.12; −28% 3m, +49% YTD, +102% 1y. |
+| EV / Revenue | ~3.22 | Spot EV ~C$2.89B (GuruFocus) on TTM sales ~C$1.06B. MarketScreener 2026E EV C$3.24B (AEG debt in) on C$1.41B sales; 2027E EV/S 1.85× on C$1.72B. |
+| Revenue Growth | +13.9% YoY | Q2 sales C$324.8m; YTD C$589.6m. TTM ~C$1.06B. U.S. & Mexico Q2 +73%; Canada −23.7%. Street 2026E C$1.41B / 2027E C$1.72B includes AEG. |
+| Gross Margin | 30.3% | Q2 +140bp vs Q1 30.1%, +80bp vs Q2 2025 30.7%. Mix, price and Monterrey absorption; tariffs still in the cost line. |
+| FCF Yield | -0.0% | FY2025 cash from operations C$26.9m vs capex C$35.6m (WC absorption C$64.1m). Q2 2026 operations used C$6.4m cash. MarketScreener 2026E FCF yield 1.39%, EV/FCF 72×; 2027E 3.37%. |
 | Adj. EBITDA | Q2 C$53.2m (16.4% of sales); FY2025 C$133.3m (14.8%) | Q2 adj. EPS C$2.76 vs GAAP C$0.79 (SBC, FX, C$5.0m acquisition costs). YTD adj. EBITDA C$94.3m. Street 2026E EBITDA C$216m / EV/EBITDA 15×; 2027E 12×. |
 | Backlog / mix | +96.9% YoY at Q2; DC >30% of sales | YE2025 backlog +122% YoY / +74% vs Q3. Q2 sequential −6.9% vs Q1, −3.1% vs Q4 as shipments exceeded bookings. DC mix 'beyond 30%', backlog more DC-weighted. |
 | Leverage / control | Q2 net debt C$36m; AEG ~2.7× PF; family ~57% votes | Q2 net debt pre-AEG ops. Close financed with US$300m term + US$150m revolver. William G. Hammond 100% of Class B. Short interest ~10% of shares, 4.5 days. |
@@ -165,6 +165,24 @@ The single datapoint that makes this the base rather than the tail is Q3/Q4 2026
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap $2.70B→$2.94B (Δ8.9). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap $3.36B→$2.70B (Δ-19.7). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap $3.43B→$3.36B (Δ-2.1). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap $3.36B→$3.43B (Δ2.0). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $2.81B→$3.36B (Δ19.7). Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20260930-003640)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 2 material. Largest Δ: FCF Yield FY2025 ~−0.3%; 2026E 1.39%→-0.0%. Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Q2 2026 conversion print is real (C$325m, DC >30%, Monterrey 4 at rate) but the tweet-list 'transformers' framing is a dry-type/GSU category error the 21× 2027E multiple already pays for, sequential backlog is rolling over as capacity lands, 800VDC gray-space content risk is named in the vault's own 800VDC work, and dual-class plus AEG leverage plus negative FY2025 FCF fail the layer-monopoly and cash-conversion tests the bull case needs.

@@ -7,12 +7,14 @@ conviction: medium
 sector: Cloud Infrastructure
 ticker: ORCL
 source: "Web research — Oracle Q4/FY2026 results (2026-06-10), S&P downgrade to BBB- (2026-07-09), OCI margin/RPO disclosures — synthesized against the vault coverage-gap flag in [[_Archive/Docs/Semiconductor bear market hedges 2]]"
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # ORCL - Oracle Corporation
 
 ## Summary
+
+**Sep 11 Semi Doped reframe:** Beyond financing/OpenAI-concentration scare, the daily treats the Q1 FY27 AI-cloud print (OCI +121%, RPO $664B, 300k GPUs delivered in-quarter, ~$90B FY revenue guide) as evidence OCI is operating as a hyperscaler peer whose commitments pull a continuous, bottleneck-prone GPU/power/packaging chain — cross-check [[Research/2026-09-11 - PLTR NVDA NBIS - Oracle Q1 FY27 Cloud AI Ontology - earnings]]. *(propagated 2026-09-17)*
 
 Oracle is two businesses the market keeps pricing as one, and it owns the wrong one for the story it is being sold on. The consensus trades Oracle as "the 4th hyperscaler": a single AI-infrastructure growth engine re-rated to a record ~$345 in late 2025 on a $638B RPO, then cut in half (to ~$120, −50%) through 2026 as OpenAI concentration and a −$24B free-cash-flow hole turned euphoria to panic. The variant view: the durable, mispriced asset is the ~70%-gross-margin Oracle Database franchise now enveloping rival clouds via multicloud (Database@Azure/@AWS/@Google, +531% YoY), a system-of-record layer monopoly extending into the AI-inference era. The risk everyone is trading, the OCI GPU-rental business, is a ~16%-gross-margin, negative-FCF, single-counterparty (OpenAI ≈ half of RPO) layer-renter with neocloud economics. Conviction is medium, not high, because the honest disconfirming case is strong: Oracle's interest/revenue is ~7%, nowhere near CoreWeave's 25.8% break-line, so a 70%-margin database annuity funds the build in a way no neocloud can, and the database layer-monopoly is a genuine long hiding inside the AI-capex fear.
 
@@ -91,11 +93,11 @@ Structural forces reshaping the field: (1) the AI-capex supercycle (Perez frenzy
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$407B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
-| EV/Revenue | ~7.9x | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
-| Revenue Growth | +17% | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
-| Gross Margin | ~66% | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
-| FCF Yield | -6% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
+| Market Cap | ~$395B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
+| EV/Revenue | ~7.2x | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
+| Revenue Growth | +17.4% | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
+| Gross Margin | ~64.0% | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
+| FCF Yield | -7.3% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
 | Valuation cross-check | ~15x FY27 non-GAAP EPS ($8.05) | Optically cheap for 30%+ growth, but the EPS excludes the capex/FCF drain and assumes RPO converts |
 | Balance sheet | ~$130B gross debt; BBB- | S&P cut to BBB- (one notch above junk) 2026-07-09; adj. leverage ~mid-4x FY27E |
 | RPO | $638B | +363% YoY; OpenAI ≈ half; $75B prepaid/customer-supplied hardware offsets some capital need |
@@ -164,6 +166,7 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 - **Disconfirming check** (mandatory: the models agree Oracle's AI-cloud is the fragile/mispriced piece, so hunt the bull case): the strongest disconfirming datapoints are (a) **interest/revenue ~7%, not 25.8%**: Oracle is not a neocloud on the metric that condemns them, because a 70%-margin database annuity funds the build; (b) the **multicloud database layer-monopoly** (VLM STRONG FIT) is a genuine mispriced long hiding in the panic; (c) the equity already fell ~50%, pricing much of the bear. **Single falsifying datapoint:** OpenAI services its 2027 ramp on schedule AND OCI delivered gross margin scales to ≥30% → retire the short and re-underwrite Oracle as a genuine database-moat hyperscaler. On the MC lens: [MC-6]/[G-10] the founder-controlled OCI conversion claim must beat the new-venture destruction base rate; Magouyrk's 80% time-based revenue PSOs and the −$42B FY27E FCF hole are the datapoints that keep the base rate alive.
 
 ## Related Research
+- [[Research/2026-09-17 - NBIS - BofA FMS Crowded Semis AI Credit Fear - news]]: BofA FMS — crowded semis + AI infra credit fear
 - [[Macro & Technology/AI Datacenter Financing Mechanism Design]]: T4 in-kind prepay ($75B of $638B RPO customer-prepaid/supplied GPUs); Stargate Abilene chain (Blue Owl/Crusoe/Primary Digital shell → Oracle 15y lease owns GPUs → OpenAI consumes) fractured Mar-26 (~600MW expansion scrapped) [web]
 - [[Theses/NVDA - Nvidia]]: GPU supplier and apex of the NVDA→OpenAI→Oracle→NVDA circular-financing loop; Oracle's cloud economics are pinned to NVIDIA pricing
 - [[Theses/CRWV - CoreWeave]]: neocloud comparable (Platinum tier); the credit-fragility yardstick Oracle is measured against (25.8% vs Oracle's ~7% interest/rev)
@@ -179,7 +182,39 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 - [[_Archive/Docs/Semiconductor bear market hedges 2]]: the coverage-gap flag + "Oracle as holdable carry-leg short" construction that motivated this thesis
 - [[Research/2026-07-17 - Power 10x Musk Turbine Bet AI Bottleneck - deep-dive]]
 
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]] — HB Capital: Oracle Baa2 Negative, debt heading past $100B; FY2026 external raises ~$48B
+- [[Research/2026-10-16 - NBIS CRWV - CoreWeave Bonds Turn Distressed Neocloud Cost of Capital - news]] — CoreWeave credit distress; neocloud/AI-capex cost-of-capital reprice (14–15 Oct)
+- [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]] — Nscale Loughton termination; Oracle New Mexico force-majeure notice cited as neocloud-financing context (weak match)
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-23 - NBIS NVDA ORCL CRWV - TikTok US Hunts 4GW Compute Capacity Oracle Stays Primary - news]] — CNBC: TikTok USDS JV sounding out multi-GW compute, one source says 4 GW by early 2030s; Oracle stays primary cloud (15% owner); no counterparty/site/price; CTOL sizes 4 GW at ~$85–134B [est.]; Oracle Investor Day 28 Oct [CNBC; CTOL Digital]
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]] — Oracle to offer Google TPUs in OCI from 2027 ('multi-year, multi-gigawatt', unsized) plus Cerebras CS-4 and SambaNova SN50 (GPU prefill / RDU decode); first non-Google hyperscale TPU channel
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]] — Alphabet Q3 2026: revenue $127.6B (+25%), Cloud backlog $561B, supply-constrained and renting third-party bridging compute from end-Q3; capex $51.4B vs ~$55.1B expected, 2027 capex to 'increase significantly'; TPU merchant-system channel (~100 customers, Oracle, Crux AI/Blackstone JV, customer DCs, TorchTPU with Meta); FCF −$9.1B; −$8.2B OI&E mostly SpaceX mark; GAAP EPS $2.12 vs adjusted $2.67 (LSEG) — sources disagree on basis [Investing.com transcript + CNBC]
+
 ## Log
+### 2026-10-29
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$393B→~$395B (Δ0.6). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -7.5%→-7.3% (Δ0.19). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -7.0%→-7.5% (Δ-0.51). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -7.3%→-7.0% (Δ0.32). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$423B→~$395B (Δ-6.6). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$412B→~$423B (+2.6%). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: EV/Revenue ~7.9x→~7.4x. Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Market Cap ~$333B→~$407B. Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20260902-221657)]]
 ### 2026-07-29
@@ -192,3 +227,30 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 2 fail at ~15× FY27 EPS / 71% Street buy still prices OCI pipeline. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-09-17
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]: Semi Doped 11 Sep frames Q1 FY27 — rev $19.3B (+30%), OCI +121%, RPO $664B, 300k GPUs in-quarter, $20B fresh capital, FY rev guide ~$90B — as OCI hyperscaler-peer proof whose commitments force bottleneck-prone supply chain — conviction unchanged.
+- [[Research/2026-09-17 - NBIS - BofA FMS Crowded Semis AI Credit Fear - news]]: Soft adjacency — Benzinga worked example ORCL $28.5B qtr capex / −$5.4B FCF / $20B ATM as supplier-revenue=customer-bill credit stress — conviction unchanged.
+
+### 2026-10-08
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]]: draft — observations on the → HIGH leg's "second agency notch to junk" condition, not a firing (Baa2 is still two notches above junk); FY26 $48B of external raises is ~2× the ~$24B FY26 FCF deficit in vault [est.] — conviction unchanged (medium).
+
+### 2026-10-16
+- [[Research/2026-10-16 - NBIS CRWV - CoreWeave Bonds Turn Distressed Neocloud Cost of Capital - news]]: Oracle 5Y CDS widened 26bp to a record 288bp alongside CRWV >1,000bp; the IG-adjacent version of the AI funding-gap question, demand-intact vs financing-repriced split — conviction unchanged (medium).
+
+### 2026-10-20
+- [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]]: weak match — SiliconANGLE lists Oracle's New Mexico force-majeure notice beside Nscale Loughton and Firmus' withdrawn IPO as financing-stress signals; no new Oracle fact — conviction unchanged (medium).
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: weak match — ORCL's ~4.5 GW of 2025 leases is SemiAnalysis's reference for lease-led capacity; the 2028 shell-surplus read applies — conviction unchanged (medium).
+
+### 2026-10-25
+- [[Research/2026-10-23 - NBIS NVDA ORCL CRWV - TikTok US Hunts 4GW Compute Capacity Oracle Stays Primary - news]]: TikTok USDS (Oracle 15% owner) seeking up to 4 GW with Oracle primary cloud — potential backlog add; watch Oracle Investor Day 28 Oct — conviction unchanged.
+
+### 2026-10-28
+- [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]]: TPU (2027, multi-GW, day-one generations), Cerebras CS-4 and SambaNova SN50 in OCI → first bargaining lever against Nvidia-pinned pricing (~16% GPU-rental margin could move); still a layer-renter (now renting from Google too) — conviction unchanged (medium, draft).
+
+### 2026-10-29
+- [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: Acceleron in-house networking + Xeon-hosted HGX NVL8 = a second lever (after TPU/Cerebras/SambaNova) to keep dollars from Nvidia; partly challenges §Industry Context 'toll-payer' framing; layer-renter classification unchanged — conviction unchanged (medium).
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]]: Google names Oracle as a TPU-system distribution partner (confirms the OCI TPU option from Google's side) — conviction unchanged.
+

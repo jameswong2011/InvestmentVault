@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: NVT
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-08-31
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # NVT - nVent Electric
@@ -104,14 +104,14 @@ Versus the live book: [[Theses/VRT - Vertiv Holdings]] is the vault's system-lev
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$24.0bn | $148.48 close 28 Aug 2026; 161.86m shares; 52-wk $87.16–$184.64; −19% from 22 Jun ATH $184.10; +61% 1-yr |
+| Market Cap | ~$22.5B | $148.48 close 28 Aug 2026; 161.86m shares; 52-wk $87.16–$184.64; −19% from 22 Jun ATH $184.10; +61% 1-yr |
 | Enterprise Value | ~$25.4bn | Net debt ~$1.24bn at 30 Jun (LT debt $1.479bn + current $14m − cash $256m) before Maverick cash-and-debt funding |
-| EV/Revenue | ~4.7× 2026E / ~5.3× TTM | FY26 sales guide $5.333–5.411bn; TTM sales $4.83bn |
-| P/E | ~29× 2026E adj / ~41× TTM GAAP | Adj EPS $5.00–$5.10; TTM GAAP EPS ~$3.60–3.65; vault macro 23× 2027E (FMP 30 Aug 2026) |
-| Revenue Growth | 32–34% organic / 37–39% reported FY26 | Q2 $1.471bn, +53% / +47% organic; Q3 guide +32–35% organic |
-| Gross Margin | 37.9% Q2 / 37.0% H1 | −70bp YoY Q2; mix and inflation; TTM ~37% |
+| EV/Revenue | ~5.6x | FY26 sales guide $5.333–5.411bn; TTM sales $4.83bn |
+| P/E | ~43.2x | Adj EPS $5.00–$5.10; TTM GAAP EPS ~$3.60–3.65; vault macro 23× 2027E (FMP 30 Aug 2026) |
+| Revenue Growth | +29.5% | Q2 $1.471bn, +53% / +47% organic; Q3 guide +32–35% organic |
+| Gross Margin | 37.0% | −70bp YoY Q2; mix and inflation; TTM ~37% |
 | Adj. operating ROS | 21.9% Q2 (+110bp) | Systems Protection 23.2% (+150bp); Electrical Connections 27.3% (−140bp); GAAP op. margin 20.4% |
-| FCF Yield | ~2.4% TTM | TTM FCF ~$577m; Q2 FCF $167m (+125%); FY26 conversion guided 90–95% of adj. net income |
+| FCF Yield | ~2.6% | TTM FCF ~$577m; Q2 FCF $167m (+125%); FY26 conversion guided 90–95% of adj. net income |
 | Backlog | $2.5bn | Mostly ≤12 months; sequential tick-down on Q2 shipments; $2.3bn at YE2025 (tripled YoY); organic orders Q2 'low double digits' |
 | Data-centre sales | >$2bn FY26E | $600m (2024) → >$1bn (2025) → >$2bn (2026E); ~37% of FY26 sales, not the sector table's 45% infrastructure mix |
 | Analyst set | Strong Buy (17) | Median PT ~$204 (~37% upside); the consensus this note is written against |
@@ -196,6 +196,24 @@ The density transition is early, not late: liquid cooling is 10–15% of data-ce
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$23.2B→~$22.5B (Δ-3.1). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$25.3B→~$23.2B (Δ-8.2). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$26.5B→~$25.3B (Δ-4.4). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$25.8B→~$26.5B (Δ2.8). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: P/E ~40.5x→~43.2x (Δ6.7). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20260930-003641)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 1 material. Largest Δ: P/E ~29× 2026E adj / ~41× TTM GAAP→~40.5x. Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — H1 47% organic and >$2bn DC sales are real, but 23× 2027E already pays the inside-the-fence scarcity rent, backlog is ≤12 months, and the X 'Cooling' tag misidentifies a manifold/cabinet/Deschutes-compliant CDU vendor as the 15 GW 2027 bind.

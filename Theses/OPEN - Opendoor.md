@@ -7,7 +7,8 @@ conviction: medium
 sector: PropTech & Real Estate Marketplaces
 ticker: OPEN
 source: Multi-source synthesis (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 3932
 ---
 
 # OPEN — Opendoor Technologies
@@ -103,8 +104,8 @@ Opendoor's ~67% share of the dedicated iBuyer segment sounds commanding, but the
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$3.04 | 52-week range: $0.51 - $10.87 |
-| Market Cap | ~$2.9B | 958M shares outstanding |
+| Stock Price | $1.87 | 52-week range: $0.51 - $10.87 |
+| Market Cap | ~$1.8B | 958M shares outstanding |
 | EV/Revenue (TTM) | ~0.5x | FY2025 revenue $4,371M |
 | Revenue Growth | -15.2% YoY | FY2025 $4,371M vs FY2024 $5,153M |
 | Gross Margin | ~8.3% | Q4 2025: 7.7% (up 50bps QoQ) |
@@ -188,7 +189,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (US iBuying
 - [[@PropTech & Real Estate Marketplaces]]: Sector MOC: iBuying economics, housing-cycle exposure, PropTech competitive landscape
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$2.0B→~$1.8B (Δ-9.1). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$1.9B→~$2.0B (Δ3.5). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $2.19→$2.00 (Δ-8.9). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $2.42→$2.19 (Δ-9.3). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue (TTM) ~0.6x→~0.5x (Δ-16.6). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price ~$2.63→~$2.62 (-0.4%). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ~$3.04→~$2.63. Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: EV/Revenue (TTM) ~1.0x→~0.5x. Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20260902-220749)]]
 ### 2026-04-15

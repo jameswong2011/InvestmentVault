@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: BE
 source: "Synthesis — [[Website/2026-07-29 - Sustainability of AI Capex]] + BE Q2 2026 earnings/10-Q + Brookfield/Oracle/AEP deal disclosures + Hunterbrook short report (2026-07-08) + web research (2026-07-29)"
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 > [!question] 2026-08-16 → Addressed 2026-08-16
 > **Prompt:** *Who are the main competitors to Bloom Energy. Benchmark the technology / cost and functionality / and manufacturing volume capacity differences between each of these vendors. Also provide valuation and growth benchmark if these companies are listed.*
@@ -216,12 +216,12 @@ Bloom is the only scaled commercial SOFC; that fact is real and is why Rystad co
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$63B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
-| EV/Revenue | ~12–13x FY26E / ~16x TTM | EV ~$50–54B (net debt roughly neutral); FY26E rev ~$4B; TTM ~$3.1B |
-| Revenue Growth | +37% YoY | FY25 $2.02B → FY26E $3.9–4.2B guide (raised twice) |
-| Gross Margin | ~31% | Install segment negative; product margin flattered by PPA deconsolidation |
-| FCF Yield | ~1.0% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
-| Forward P/E | ~60–67x | FY26 non-GAAP EPS guide $2.55–2.85; GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
+| Market Cap | ~$66.9B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
+| EV/Revenue | ~27.0x | EV ~$50–54B (net debt roughly neutral); FY26E rev ~$4B; TTM ~$3.1B |
+| Revenue Growth | +37.3% YoY | FY25 $2.02B → FY26E $4.4–4.6B guide (raised again at Q3, Oct-2026 [1×: blockspace.media]; prior $3.9–4.2B) |
+| Gross Margin | ~32.3% | Install segment negative; product margin flattered by PPA deconsolidation |
+| FCF Yield | ~0.7% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
+| Forward P/E | ~73.2x | FY26 non-GAAP EPS guide $3.10–3.40 (raised at Q3, Oct-2026 [1×: blockspace.media]; prior $2.55–2.85; multiple not recomputed); GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
 | Price/Book | ~50–55x | Book ~$2.75/sh; ~293M shares (+36% over 3yr — dilution) |
 
 ## Management and culture
@@ -238,12 +238,15 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 
 ## Catalysts
 
+- **DoD / Fluidstack financing colour (Semi Doped 11 Sep 2026):** Pentagon talks of a ~$5B direct loan to Fluidstack for a private AI-cloud campus (Cameron County, TX, ~$4B groundbreaking) — unprecedented DoD-as-creditor framing; demand-floor adjacency for onsite power solutions if projects clear. Not a BE contract print. [1×: Semi Doped] *(propagated 2026-09-17)*
+
 - **Aug–Oct 2026:** New Mexico air-permit hearing on the Oracle Project Jupiter campus (negative if rejected a third time).
 - **Oct/Nov 2026 (Q3 earnings):** RPO / backlog-conversion disclosure; related-party revenue mix; turbine-lead-time commentary. The single most important print for the thesis.
 - **2H 2026:** 1GW→2GW capacity-expansion completion; new hyperscaler/utility *primary-power* orders (positive) vs order deceleration (negative).
 - **Ongoing:** Rosen Law investigation / any SEC scrutiny of backlog disclosure; follow-up short-seller reports (negative).
 - **Jan–Feb 2027:** hyperscaler CY2027 capex guides (the [[Macro & Technology/Sustainability of AI Capex]] tell): sub-20% guides signal digestion (negative for BE); uniform 30%+ guides extend the build (positive).
 - **2027–2028:** turbine lead-time normalization (negative as arbitrage decays); AEP/Oracle deployment milestones (positive on-schedule, negative if slipping further).
+- **AEP–Google 702MW PPA (Semi Doped 15 Oct 2026):** 20-year fuel-cell PPA for a Wyoming data centre with Google as end-user, AEP committing $4B — test at Q3 whether RPO reflects it (draw on the existing AEP framework vs a repeat order). (+) [web: Reuters via Semi Doped] *(propagated 2026-10-17)*
 
 ## Risks
 
@@ -300,8 +303,38 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 - [[Research/2026-07-29 - LEGO Modular Datacenter Construction - deep-dive]]
 - [[Research/2026-08-31 - BE - Capacity Revenue Ramp and Product Inferiority Deep Dive]]: capacity→revenue arithmetic (~$3.2B per GW/yr; ~5 GW Fremont ceiling ≈ $16B; $100–150M per incremental GW), Rystad's 10.4 GW 2026–30 fuel-cell demand pool as the binding constraint rather than the factory, and the unrebutted Hunterbrook #2 metered-degradation dataset
 
-## Log
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Bloom 800V DC AI-rack architecture + Generac–Amazon power pact adjacency
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — AEP–Bloom–Google 20-yr 702MW fuel-cell PPA (Wyoming DC; AEP $4B) names a hyperscale end-user behind the AEP flagship [web: Reuters via Semi Doped]
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]] — Memphis council 18-month data-centre moratorium fails 6–6 (one absent) on 20 Oct; mayoral 90-day regulation study; Southaven turbine Clean Air Act suit; sessions to 10 Nov [Yahoo News]
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]] — Bloom's first fuel-cell power block ready at Nebius Vineland ~5 months after signing (~250 MW guaranteed / ~328 MW installed, three 10-yr phases, up to $2.6B fees, $1.7B third-party project capital); Nebius hall not yet online; Bloom FY26 guide raised to $4.4–4.6B [Blockspace; Simply Wall St]
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
 
+## Log
+### 2026-10-29
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~86.6x→~73.2x (Δ-15.4). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~93.2x→~86.6x (Δ-7.1). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~107.0x→~93.2x (Δ-12.9). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~0.8%→~0.7% (Δ-0.06). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: EV/Revenue ~25.7x→~27.0x (Δ5.2). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20260930-003639)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$80B→~$82B (+2.4%). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 3 material. Largest Δ: EV/Revenue ~12–13x FY26E / ~16x TTM→~25.7x. Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Market Cap ~$50–54B→~$63B. Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20260902-221139)]]
 ### 2026-07-29
@@ -335,3 +368,24 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 ### 2026-08-31
 - Deepened Business Model & Product Description: capacity is not the binding constraint on the 2030 ramp. 2 GW exit-2026 nameplate is ~77% of Rystad's entire 10.4 GW cumulative 2026–30 datacenter fuel-cell pool, capacity costs $100–150M/GW against ~$3.2B/GW of revenue (so the factory is not the moat), service GM is only 10%, and Hunterbrook's metered NYSERDA data (37/37 systems below the efficiency benchmark at a median 20 months; $18M FY25 + $8.4M Q1'26 performance-guarantee payments) remains unrebutted by Bloom's 8-K.
 - Conviction unchanged (low, draft): the bear leg is now better evidenced (share assumption embedded in price, measured degradation, 10% service margin), while the bull falsifier sharpens to permitting scarcity rather than backlog size. Mental Models side-update: [G-7] fired; VLM + [G-13] sharpened. Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-deepen 2026-08-31-154944)]]
+
+### 2026-09-17
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]: Semi Doped 11 Sep — MSFT 38 GW by 2032 demand floor + DoD-as-creditor Fluidstack loan talks / $4B Texas campus as power/behind-the-meter colour — conviction unchanged.
+
+### 2026-09-20
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — Bloom launches 800V DC AI DC power architecture (claimed cost cuts vs AC); Generac–Amazon $2.4B pact as peer committed-generation colour — architecture marketing until audited RPO; conviction/status unchanged.
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: AEP–Bloom–Google 20-yr 702MW fuel-cell PPA (AEP $4B) names a hyperscale end-user behind the AEP flagship — evidence against the LOW leg 'AEP flagship slips again' and toward HIGH's hyperscale-order condition, but most likely a draw on the existing AEP framework rather than a repeat order; audited RPO (>$3B HIGH / <$1B LOW) still decides; Catalyst added — conviction unchanged (low, draft).
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: Trigger touch: SemiAnalysis calls power generation 'broadly solved' (new OEMs, refurbished turbines) → the shortening-lead-time condition in → LOW is approached, not fired (not held) — conviction unchanged (low).
+
+### 2026-10-24
+- [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]]: weak match — Memphis vote keeps on-site generation's social licence (turbine emissions suit) as the binding local variable; supports power-as-constraint framing, no Bloom datapoint — conviction unchanged (low, draft).
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]]: Vineland first block ready ~5 months from signing → Insight #1 (time-to-power) confirmed; filed terms (~250 MW guaranteed, up to $2.6B fees, third-party financing) partly counter Insight #2 for this one order; OQ #2 (Tier-IV primary power) unanswered; FY26 guide raised to $4.4–4.6B (Key Metrics refreshed); draft triggers untouched — conviction unchanged (low), status draft.
+
+### 2026-10-29
+- [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Q3 revenue +138% YoY on DC fuel-cell deployments supports the demand narrative; HIGH/LOW legs keyed to audited RPO, not given — not testable — conviction unchanged (low).

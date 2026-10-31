@@ -3,7 +3,7 @@ snapshot_of: "[[Macro & Technology/AI Datacenter Financing Mechanism Design]]"
 snapshot_date: 2026-08-25
 snapshot_trigger: sync
 snapshot_batch: sync-2026-08-25-000009
-publish: true
+publish: false
 date: 2026-08-15
 tags: [macro, technology, ai-capex, datacenters, financing, credit, SPV, vendor-financing, prepayments, NVDA, AVGO, META, ORCL, CRWV, NBIS]
 status: active

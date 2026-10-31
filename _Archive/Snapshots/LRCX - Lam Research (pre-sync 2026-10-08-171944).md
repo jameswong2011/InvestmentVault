@@ -1,0 +1,428 @@
+---
+publish: true
+date: 2026-04-29
+tags: [thesis, semiconductor-capital-equipment, LRCX]
+status: active
+conviction: high
+sector: Semiconductor Capital Equipment
+ticker: LRCX
+source: Synthesis of Q3 FY26 print (2026-04-22), 2025 Investor Day, multi-source vault research, primary web research
+key_metrics_last_refreshed: 2026-10-08
+quartr_id: 3483
+snapshot_of: "[[Theses/LRCX - Lam Research]]"
+snapshot_date: 2026-10-08
+snapshot_trigger: sync
+snapshot_batch: sync-2026-10-08-171944
+---
+
+# Lam Research (LRCX)
+
+## Summary
+
+Lam is being priced as a memory-cycle WFE vendor levered to NAND/DRAM capex restart, but its Q3 FY26 print revealed a 59% Foundry/Logic revenue mix, a structural shift from "memory cyclical" to "logic+memory diversified" that the market has repriced through the multiple, not the beta: NTM P/E compressed 43x → ~35x (FY27 $9.38) after FY26 printed $5.79 / $23.2B (filed Aug 7) even as the stock held ~$332; LTM is 57x; beta still 1.78. Beneath that mix shift, Lam holds four independent content-per-wafer expansion vectors that compound rather than substitute: ~80% etch share at sub-3nm GAA via the Akara platform, dry resist Aether as production tool of record at SK Hynix (first commercial productization of a 5+yr R&D bet), Cryo 3.0 + ALTUS Halo Mo ALD for 400-1000 layer NAND, and a +40% advanced packaging guide for CY26 making Lam a full-stack AP vendor (TSV etch via Vantex, copper plating via SABRE 3D, hybrid bonding via CBA NAND). Management's 2028 IDay target of $25-27B revenue / 50% GM / 34-35% OM / $6-7 EPS implies structural margin expansion, not cyclical mean reversion. Lam is becoming the etch+deposition counterparty to ASML's lithography monopoly, but the market is still grading it on memory beta.
+
+## Key Non-consensus Insights
+
+**1. The dry resist Aether tool-of-record win at SK Hynix is the most underappreciated milestone in Lam's history.** Lam disclosed Aether as a production tool of record (TOR) at SK Hynix for advanced DRAM, after 5+ years of commercialization work. The market is reading this as one customer win; the structural read is that dry resist substitutes for liquid photoresist applied via traditional spin-coat tracks (TEL's ~90% share monopoly) and unlocks 40-60% materials cost reduction at advanced nodes where high-NA EUV is liquid-resist-incompatible at the limit. If Aether takes a #2 customer (TSMC for high-NA-paired logic, or Micron for HBM4) within 12-18 months, Lam picks up 100+bps of WFE category share that currently flows to TEL, and the optionality is structurally locked because Aether is dry+plasma-based, which Lam already manufactures for etch and deposition. TEL would need to rebuild that physics stack from scratch.
+
+**2. Sub-3nm GAA etch intensity is 15-20% per wafer above FinFET rather than 5-10%, and Akara has ~80% share of that step.** GAA architectures replace FinFET fins with horizontally stacked nanosheets, which require highly selective etch to release the channels without damaging adjacent layers, a step Lam built the Akara platform around (selective etch + atomic layer deposition + ALE). At sub-3nm (TSMC N2 ramping 2026, Samsung SF2 in qualification, Intel 18A ramping 2025-2026), every additional nanosheet stack adds proportional etch+ALD content. Lam disclosed Akara has shipped to all three leading-edge foundries with ~80% share of sub-3nm-specific etch. The market models this as cyclical capex; content-per-wafer is up by ~17% just from FinFET → GAA conversion, before any unit volume growth. By the time Intel 18A and Samsung SF2 cross 50% utilization (CY27), Lam captures ~$2-3B incremental annual revenue from GAA mix shift alone, independent of WFE TAM.
+
+**3. The Dec 2025 quarter's 59% Foundry/Logic / 34% Memory revenue split is a structural de-rating from "memory beta" to "logic+memory diversified" that hasn't shown up in beta or P/E.** Historically Lam's revenue split skewed 55-65% Memory / 30-40% Foundry-Logic, which earned it a 1.78 beta (vs SOX ~1.3) and the recurring "memory winter" derate every 18-24 months. The 59/34 inversion in the quarter prior to the latest print reflects three compounding drivers: (a) GAA Akara volumes ramping ahead of memory recovery, (b) dry resist Aether starting to ship for advanced DRAM but counted under memory, (c) NAND/DRAM still working through hyperscaler-driven memory cycle. As NAND restarts in CY26-27 with Cryo 3.0 + ALTUS Halo Mo, the revenue mix likely re-balances to ~50/50, not the historical memory-heavy ratio. A 50/50 mix should compress beta toward 1.4-1.5, and a beta de-rating alone is worth ~10-15% multiple expansion at constant FCF growth. Sell-side has not yet modeled the de-rating; consensus still calls Lam "memory-levered."
+
+**4. The 2026 NAND restart will run hotter on etch+deposition intensity per layer than the 2021 cycle, because Cryo 3.0 + ALTUS Halo Mo are layer-additive technologies on a 400-1000-layer roadmap.** NAND vendors (Samsung, SK Hynix, Micron, Kioxia/Sandisk) are guiding 400-layer in 2026, 600-layer in 2027-2028, with a path to 1000+ layers requiring a tungsten-to-molybdenum word-line transition and cryogenic high-aspect-ratio etch. Lam's Cryo 3.0 deep-trench etch and ALTUS Halo Mo ALD are the only commercial tools at production-grade for these transitions; competition from AMAT and TEL is at proof-of-concept. The 2026 NAND capex restart therefore deploys at 30-40% higher Lam content-per-wafer than 2021. Combined with hyperscaler-driven NAND demand for AI inference cache (NVMe SSDs in HBM-bypass tiers), Lam's NAND franchise becomes a 5-7 year secular ramp, not an 18-month bull cycle.
+
+**5. The +40% advanced packaging guide for CY26 reframes Lam from "etch specialist" to "full-stack advanced packaging vendor."** AP for HBM4 / chiplets / 3D-IC requires through-silicon-via (TSV) etch (Lam Vantex, ~60% share), copper plating (Lam SABRE 3D, 6,000+ cells installed and dominant), redistribution layer (RDL) deposition, and increasingly hybrid bonding (Lam CBA NAND for 3D NAND-to-logic stacking, AMAT/BESI Kinex for HBM4E). Most investors model AP as a BESI (hybrid bonding) and AMAT (HBM HBM CMP) story; Lam quietly captures more dollar content per package because TSV etch + plating happens earlier in the flow with higher tool intensity. Management's +40% AP guide for CY26 ($1.4B Q4 AP revenue → ~$5-6B CY27 run-rate) implies Lam captures ~30% of incremental AP WFE, comparable to or exceeding AMAT despite lower brand association with the category.
+
+## Outstanding Questions
+
+**1. Does dry resist Aether win a second tool-of-record customer within 12-18 months, or does SK Hynix remain the only commercial deployment?** The structural thesis for Lam category-share gain depends on Aether moving from one-customer R&D + production proof to multi-customer adoption. Watch for Lam disclosure on second TOR (TSMC for high-NA logic at A14 / N2P, Micron or Samsung for advanced DRAM), and tracker reports for shipment volumes vs TEL track-coater cannibalization. A single-customer Aether deployment is a $200-400M revenue stream; two customers becomes a $1B+ category. If second customer takes >24 months, the dry-resist insight downgrades from structural to optionality.
+
+**2. Is the China revenue glide path actually <30% in 2026, or does the geopolitical environment force a slower decline?** Lam guided China revenue to <30% of total in 2026 (down from 43% in early-mid CY25, 35% in Dec 2025 quarter, with ~$600M CY26 revenue drag from export controls and customer cap-ex shifts). The question is whether Chinese fabs accelerate domestic substitute-tool qualification (NAURA, AMEC, ACM Research) ahead of Lam's planned glide, accelerating the share loss, OR whether China holds at 32-35% because mature-node DRAM and trailing-edge logic still need Lam tools that domestic players cannot match. The bear case here is asymmetric: an upside surprise saves $300-500M revenue, but a downside surprise from accelerated localization removes another $1B from CY27.
+
+**3. When does NAND capex actually restart at scale, and at what intensity?** NAND has been in a multi-quarter capex pause as hyperscalers absorbed inventory and SSD ASPs reset. Lam's 2026 thesis depends on NAND restart by Q2-Q3 CY26 with vendors deploying 400-layer Cryo 3.0 + ALTUS Halo Mo. The risk: NAND restart slips to CY27, and the deceleration concern Morgan Stanley flagged for 2026 plays out as flat memory revenue. The bull case: NAND restarts hot with hyperscaler-driven inference SSD demand AND simultaneous Samsung/SK Hynix/Micron capacity adds, driving Memory revenue back to 50% mix at higher tool intensity than 2021.
+
+**4. Does Lam's CSBG (Customer Support Business Group) services revenue prove durable through a memory downturn the way KLA's service annuity has?** CSBG is 37-41% of total revenue and management has positioned it as Lam's "service annuity." Stress test: in the 2022-2023 memory downturn, did CSBG hold flat or compress with utilization? Lam's installed base is heavily tilted to memory fabs which see deeper utilization cuts than logic fabs. If CSBG compressed materially in the prior downturn, the durability narrative weakens; if it held within 5-10% of trend, the multiple-de-cycling case strengthens.
+
+**5. Why is Lam trading at ~35x NTM P/E (+86% above the ~19x 5Y average; LTM 57x on FY26 $5.79) when AMAT is at ~32x and KLA is at ~30x?** Lam's premium reflects momentum (+184% past year, +127% in 2025) and Akara/Aether enthusiasm; the 43x print was FY26-incomplete, not a further re-rate. The structural case justifies a premium to AMAT (more concentrated etch dominance, dry resist optionality), but does it justify a premium to KLA, which has 73% ROIC, 75-80% reticle share, and proven service annuity through-cycle? The IC question: at current valuation, where does Lam need to deliver on the 2028 IDay targets ($25-27B / 50% GM / 34-35% OM) to hold the multiple? FY26 already printed $23.2B / 50.5% GM / $5.79, inside the 2028 band two years early. Re-rate to 28x on FY27 $9.38 = ~$263 (~21% downside from $332); 28x on LTM $5.79 = ~$162 (~51% downside).
+
+**6. Is the 59/34 mix shift sustainable, or does it reverse when memory cycle restarts?** The Dec 2025 mix is partly a consequence of memory weakness, not just structural Foundry/Logic strength. When NAND restarts in 2026-2027, Memory revenue absolute dollars rise, potentially returning the mix toward 50/50 or 45/55. The non-consensus thesis (Insight #3) requires the ratio to settle at ~50/50 not flip back to memory-heavy. What is the equilibrium mix post-NAND restart at full capacity utilization?
+
+**7. Does AMAT's 9% BESI stake (April 2025) signal that AMAT views Lam's full-stack AP positioning as a competitive threat AMAT needs hybrid bonding capability to neutralize?** AMAT has historically been weak in advanced packaging beyond HBM CMP; the BESI stake gives AMAT a hybrid bonding seat. If AMAT-BESI Kinex commercialization accelerates in CY26-27, Lam's CBA NAND hybrid bonding loses some share-of-wallet. The reverse read: AMAT signaling this is a structural growth category big enough for Lam, AMAT, AND BESI to compound.
+
+## Business Model & Product Description
+
+Lam Research is the #1 etch and #2 deposition vendor in the global wafer fab equipment (WFE) market, with FY26 revenue of $23.2B (+26% YoY, $5.79 EPS, 50.5% GM; filed 2026-08-07). Lam is the dominant supplier of equipment that physically removes (etches) and adds (deposits) ultra-thin material layers on silicon wafers, the two operations that define every patterning step in chip manufacturing.
+
+**Revenue segmentation (Q3 FY26 / Dec 2025 quarter):**
+
+- **Systems revenue**: ~63% of total. Equipment sales of etch tools (Akara, Vantex, Argos, Prevos), deposition tools (ALTUS Halo, SABRE 3D, Aether dry resist), and clean tools.
+  - End-market mix: 59% Foundry/Logic, 34% Memory, 7% Specialty/Other (Dec 2025 quarter, structural inversion from historical 60%+ Memory)
+  - Geographic mix: China declining from 43% (early CY25) → 35% (Dec 2025) → <30% guide CY26
+- **Customer Support Business Group (CSBG)**: 37-41% of revenue. Service annuity: spare parts, upgrades, training, refurbishment. Larger as install base of 100,000+ tools compounds. Management positions as through-cycle stabilizer.
+
+**Key products:**
+
+| Product | Category | Position | What it does |
+|---|---|---|---|
+| **Akara** | Selective etch + ALE | ~80% share at sub-3nm GAA | Releases nanosheet channels in GAA architecture without damaging adjacent material; only commercial-grade tool for the step |
+| **Vantex** | High-aspect-ratio etch | ~60% share TSV etch | Etches 100:1+ aspect-ratio holes for through-silicon vias and HBM stacking |
+| **Cryo 3.0** | Cryogenic deep-trench etch | Production-grade at 400+ layer NAND | Sub-zero etching enables 400-1000 layer 3D NAND scaling |
+| **ALTUS Halo Mo** | Mo ALD | Sole production-grade Mo word-line tool | Replaces tungsten with molybdenum in NAND word-lines for 600+ layer scaling |
+| **Aether** | Dry photoresist | Production TOR at SK Hynix (advanced DRAM) | First commercial dry resist; substitutes for TEL liquid-track at advanced nodes; 40-60% materials cost reduction |
+| **SABRE 3D** | Copper plating | 6,000+ cells installed, dominant | Plates copper into TSVs for advanced packaging |
+| **CBA NAND** | Hybrid bonding (NAND-to-logic) | Lam's hybrid bonding entry | Direct copper-to-copper bonding for 3D NAND stacked on logic |
+
+**Mental model: the "etch+dep oligopoly counterparty" framework**: ASML monopolizes lithography (defines pattern). After every litho step, etch removes material the pattern said to remove, and deposition adds material the pattern said to add. The etch+deposition step count per wafer is rising structurally (10-15% per node) because patterning physics at sub-3nm requires more recipe steps to compensate for resolution limits: every pattern is now multi-step, and each step needs etch+dep. Lam captures the etch share that physically requires Lam-specific recipes (selective etch, cryo etch, high-AR etch). The market models WFE growth as ~6-8% CAGR; Lam-specific WFE category growth is closer to 10-12% because step-count expansion accrues to Lam's specific tool types disproportionately.
+
+**Capital allocation**: FY25 returned $4.46B to shareholders ($1.15B dividends + $3.31B buybacks). Dividend grown 12% CAGR over 5 years. 10-for-1 stock split executed October 2024.
+
+## Industry Context
+
+The WFE market is a five-vendor oligopoly with a non-overlapping product structure:
+
+| Vendor | Primary category | 2025 share | Direct competition with Lam |
+|---|---|---|---|
+| **ASML** | Lithography (DUV + EUV + High-NA) | ~30% WFE | None: different physics |
+| **Applied Materials** | Deposition + ion implant + CMP | ~19% WFE | Direct in deposition (~17% Lam vs ~25% AMAT); minimal overlap in etch |
+| **Lam Research** | Etch + deposition | ~13-15% WFE | This thesis |
+| **Tokyo Electron (TEL)** | Track + thermal + selective etch | ~12-13% WFE | Track (TEL ~90% liquid-resist coater monopoly threatened by Lam Aether); minor selective-etch overlap |
+| **KLA** | Process control / metrology | ~6-7% WFE | None: different category |
+
+**Where Lam sits in the value chain**: every fab's process flow runs litho → etch → deposition → litho → etch → deposition × 50-200 cycles. ASML defines which patterns are possible; Lam executes the etch and selective deposition; AMAT executes broader deposition and CMP; TEL coats resist; KLA inspects the result. Lam's leverage: the etch step is the most recipe-customized per device-class (foundry vs DRAM vs NAND each needs different selectivity profiles), making Lam-customer relationships sticky once the recipe is qualified.
+
+**Structural forces reshaping the industry:**
+
+1. **GAA transition (FinFET → nanosheet)**: 15-20% etch+dep intensity uplift per wafer, accruing to Lam Akara at sub-3nm.
+2. **NAND scaling to 400-1000 layers**: requires Cryo 3.0 + Mo ALD; Lam is sole production-grade vendor.
+3. **Advanced packaging (HBM4 / 3D-IC / chiplets)**: TSV etch + copper plating + hybrid bonding; Lam captures ~30% of incremental AP WFE. HBM4 ramp (Vera Rubin ~70% SK Hynix / ~30% Samsung / 0% Micron initial; see [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]) drives DRAM segment mix from ~14% to ~16% of Lam revenue through CY26-27 on TSV etch + copper plating volume; tighter bump-pitch (sub-10μm) increases etch step count per HBM stack 25-30%.
+4. **High-NA EUV (ASML)**: shrinks pitch but exacerbates resist limitations; opens dry-resist (Aether) opportunity.
+5. **China localization**: NAURA + AMEC + ACM Research take Lam's mature-node share over CY26-28; ~$1B annualized revenue at risk.
+
+**Pricing power trajectory**: Lam holds firm pricing at advanced-node tools (Akara, Aether, Vantex, Cryo 3.0) where qualification creates 18-24 month switching cost; pricing softer at trailing-edge tools where Chinese alternatives compete on cost. Management commentary suggests gross margin sustainable at 49-50% through cycle, with mix shift toward advanced-node tools structurally accretive.
+
+## Key Metrics
+
+| Metric | Value | Notes |
+|---|---|---|
+| Market Cap | ~$408B | Spot ~$332/share, ~1.25B shares post-split |
+| EV/Revenue | ~17.3x | FY26 TTM $23.2B; FY27 cons. ~$35B; net cash |
+| Revenue Growth | +26.0% YoY | Above 5-yr average; raised CY26 WFE forecast to $140B |
+| Gross Margin | ~50.5% | Q3 FY26 above guide; 2028 IDay target 50% |
+| FCF Yield | ~1.2% | FCF ~$4.9B trailing; capex light |
+| Forward P/E | ~34.4x | +86% above 5Y average ~19x (NTM FY27 $9.38; LTM 57x) |
+| Beta | 1.78 | Reflects historical memory-cycle exposure; thesis argues for compression to 1.4-1.5 with 50/50 mix |
+| Dividend Yield | ~0.34% | $1.15B FY25; 12% CAGR over 5 years |
+| Buyback | $3.31B FY25 | Active capital return; ~3-4% annual share count reduction |
+
+## Management and culture
+
+Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (Aether, Cryo 3.0, GAA, AP), Gate 2 fails at ~$332 / ~57× LTM where that pipeline is already in the multiple. [MC-2] Archer is a professional manager (CEO Dec 2018), not a founder; 24 Sep 2025 DEF 14A AIP pays on non-GAAP operating margin and gross margin (5% OM funding gate); no ROIC, no product-volume; 2025/2027 LTIP is 60% relative-TSR PRSUs vs XSOX / 40% time RSUs; CEO guideline 6× salary; Archer 1.48M shares (0.12%) at 5 Sep 2025; FY25 SCT $28.3M; Form 4s through 6 Aug 2026 are 10b5-1 sales, not clustered buys. [MC-7] product org at 23,300 employees (4 Aug 2026 10-K; 19,000 a year earlier): etch+dep combined into Global Products Group 1 Mar 2023; 3 Feb 2026 8-K promoted product-group head Sesha Varadarajan to COO (6 Mar), keeping product P&L and adding CSBG. Fernandes’ Global Customer Operations overlay leaves field-AE hop count to a product P&L [MC-3] unmeasured. [MC-6]/[G-10]: 23k-person oligopolist has no founder entropy-fighter; Aether still one TOR after 5+ years is slow conversion. Swing: 2026 proxy (~3 Nov) adding ROIC or product-volume, or Archer open-market buys.
+
+## Bull Case
+
+Lam achieves the 2028 IDay targets ($25-27B revenue / 50% GM / 34-35% OM / $6-7 EPS) ahead of schedule. Drivers:
+
+- **GAA Akara compounds**: TSM N2 + Samsung SF2 + Intel 18A all ramp to >50% utilization by CY27, contributing $2-3B incremental annual revenue.
+- **Aether wins second + third TOR customers (TSMC for high-NA, Micron for HBM4) by mid-2027**, driving dry-resist category to $1.5-2B annual run-rate and capturing 100-150bps of WFE category share from TEL. SK Hynix Aether TOR confirmed in HBM4 production stack per [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]: first-customer revenue compound validates dry-resist category economics ahead of TSMC/Micron expansion.
+- **NAND restart hits hard in mid-2026**: 400-layer ramps at SK Hynix + Samsung + Micron with Cryo 3.0 + ALTUS Halo Mo, driving Memory revenue from ~$2B/quarter (Q3 FY26) to $3.5-4B/quarter at peak.
+- **AP +40% guide tracks ahead**: CY26 AP revenue $5-6B, CY27 $7-8B; SABRE 3D extends share to 80%+ on chiplets/3D-IC packaging at TSMC, Samsung, Intel.
+- **CSBG durability through downturn**: service revenue holds 37-41% of total even in 2026 if memory soft, validating annuity narrative; multiple compresses less.
+- **Mix-shift de-rating earned**: 50/50 Memory/Foundry-Logic equilibrium compresses beta to 1.4-1.5; market repricers to 32-35x forward (sector mean) instead of momentum-premium 35x+.
+
+**Valuation framework, bull**: $26B FY28 revenue × 50% GM × 34% OM = $8.84B operating income × ~80% conversion = ~$7.07 EPS. At 35x = $247/share. Add ~3% annual buyback yield over 3 years compounds to ~$255 vs spot ~$140 = ~80% upside over 3 years.
+
+## Bear Case
+
+The market correctly prices Lam as a memory-cycle vendor that is now overrated on Akara enthusiasm, and CY26-27 plays out as flat-to-down rather than the IDay glide:
+
+- **Aether stalls at one customer**. SK Hynix remains the only TOR for 24+ months. TEL responds with cost-down liquid track upgrades that close the materials cost gap. Aether stays a $200-400M product, not a $1.5B category.
+- **NAND restart slips to CY27**: hyperscaler inventory absorption takes 3-4 more quarters; Samsung delays 400-layer to late CY26 / early CY27; ALTUS Halo Mo waits in line for capacity that never comes online.
+- **China revenue collapses faster than glide**: NAURA + AMEC + ACM Research accelerate localization; China revenue drops to 20% rather than 30% in CY26, removing another $1B from revenue.
+- **GAA Akara share compressed by AMAT counter-tool**: AMAT launches a competitive selective etch tool by end of CY26; pricing pressure on Akara compresses incremental margin from GAA mix shift.
+- **AP commoditizes**: BESI hybrid bonding wins HBM5 generation at all three memory vendors; Lam CBA NAND becomes single-vendor specialty (Samsung NAND only); SABRE 3D copper plating sees AMAT entry.
+- **Multiple compression**: 35x → 22-25x as growth rate decelerates and memory-beta narrative reasserts; -25-30% derate even at flat earnings.
+
+**Valuation framework, bear**: $20B FY28 revenue × 47% GM × 30% OM = $4.7B operating income × 80% = ~$3.76 EPS. At 22x = $83/share, vs spot ~$140 = ~40% downside.
+
+## Catalysts
+
+| Catalyst | Approximate Date | Direction | What it signals |
+|---|---|---|---|
+| Q4 FY26 earnings (June quarter print) | Aug 2026 | +/- | AP +40% guide tracking; China <30% glide actual; second Aether customer disclosure watch |
+| Samsung SF2 risk-production update | Q3 CY26 | +/- | GAA Akara order momentum from leading-edge foundry #2 |
+| TSMC N2 utilization milestone | Q4 CY26 | + | First 50%+ utilization confirms Akara revenue ramp on schedule |
+| Aether second TOR disclosure | H1 CY27 | + (if confirmed) | Validates dry-resist as multi-customer category, not single-customer R&D |
+| NAND capex restart confirmation | Mid-CY26 | + | 400-layer ramp begins → Cryo 3.0 + Mo ALD revenue compounds |
+| China export-control update | Ongoing | - | Tighter restrictions accelerate revenue decline beyond glide |
+| Intel 18A ramp confirmation | H2 CY26 | + | Third leading-edge foundry contributes Akara revenue |
+| Morgan Stanley / sell-side downgrade | Risk-watch | - | Consensus pivot to "deceleration in 2026" derates multiple |
+| 2028 IDay reaffirmation / reset | At any IR event | +/- | Management posture on $25-27B / 50% GM target |
+| Global lab-network expansion start | 2026–2031 | + (infra) | >$3B / 5yr / +>50% experiment capacity: qualification velocity, not a 2026 systems-order print |
+
+## Risks
+
+**Thesis risks (the investment case is wrong):**
+
+1. **Aether commercial productization fails to scale beyond SK Hynix**: dry resist remains a niche product, not the structural category-share win the thesis depends on. Insight #1 collapses; downside ~10% of stock value tied to dry-resist optionality vanishes.
+
+2. **GAA etch+dep intensity uplift is overstated**: AMAT or TEL launches a competitive selective etch tool that captures 30%+ share at sub-3nm, compressing Lam's ~80% Akara share. Insight #2 weakens: Lam still wins, but at lower share-of-wallet.
+
+3. **NAND scaling stalls at 400 layers**: thermal/structural limits at 600+ layers force vendors to pivot to alternative architectures (e.g., string-stacking dual-pillar) that don't favor Cryo 3.0 + Mo ALD. Insight #4 compresses; NAND franchise becomes a one-cycle bull rather than secular ramp.
+
+4. **CSBG service annuity proves cyclical, not stable**: 2026 memory weakness shows CSBG compresses materially with utilization; service durability narrative fails. Multiple-de-cycling thesis fails; beta stays at 1.78.
+
+**Position risks (thesis right, stock falls):**
+
+5. **Multiple compression independent of execution**: Lam delivers on Akara/Aether/NAND and earnings hit IDay glide, but multiple compresses from ~35x NTM to 25-28x as the broader semis cycle de-rates or AI-spending narrative softens. -20-29% even with thesis intact, a narrower air pocket than the 43x base at last refresh, because FY27 consensus ($9.38) reset the forward multiple while the stock held ~$332. Optical LTM 57x is the Aug 7 FY26 print ($5.79), not the earnings the tape discounts.
+
+6. **Cyclical memory drawdown lasts longer than expected**: NAND restart slips by 2-4 quarters; Memory revenue stays at 30-35% mix; 50/50 equilibrium not reached in CY26-27. Beta de-rating thesis pushed out 1-2 years.
+
+7. **China revenue cliff faster than glide**: $1.5B CY27 revenue at risk if NAURA/AMEC localization accelerates; absolute earnings impact exceeds management guide.
+
+8. **Geopolitical: Taiwan disruption**: Lam ships ~$3-4B/yr to Taiwan-based foundries (TSMC primary). Major Taiwan disruption removes 20-25% of revenue overnight.
+
+## Conviction Triggers
+
+→ **HIGH if**: Aether wins second tool-of-record customer (TSMC, Micron, or Samsung) by Q1 CY27 AND NAND capex restart confirmed at 400-layer scale by Q3 CY26 AND Q3 FY26 mix shift (59% Foundry/Logic) holds through Q1 FY27 print. Three legs of the structural thesis confirm in sequence.
+
+→ **HIGH if**: Q4 FY26 print (Aug 2026) shows AP revenue >$1.4B AND CY26 raised WFE forecast holds at ≥$140B AND CSBG holds within 5% of Q3 FY26 trend. Validates AP full-stack thesis + IDay glide tracking + service durability simultaneously.
+
+→ **LOW if**: Aether shows zero new customer disclosure for 18+ months past Q3 FY26 print (i.e., no new TOR by Oct CY27) OR Q4 FY26 China revenue >32% (failure of <30% guide indicating slower geopolitical glide).
+
+→ **LOW if**: TSMC or Samsung publicly switches to AMAT/TEL selective etch tool for any sub-3nm GAA step, breaking the ~80% Akara share narrative.
+
+→ **CLOSE if**: Multiple-compression on NAND restart slip + China cliff combination produces 2 consecutive quarters of revenue decline AND IDay 2028 targets formally lowered by management at any IR event. Thesis falsified on structural-cycle and category-share dimensions simultaneously.
+
+→ **CLOSE if**: Forward P/E drops to <22x on a sector-wide derate, signaling that the structural thesis premium has been priced out — re-evaluate at lower multiple as a different (value cyclical) thesis rather than holding through the regime shift.
+
+## Mental Models
+<!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
+- **Models applied** (2026-07-09 batch-1 pass, evidence-tested against July-2026 web research): [[Generalist - Overview]] · [[Industry - Semiconductors]] (#2, #8, #13, #14, #18, #19, L2) · [[Lens - Value Layer Monopoly]] · [[Lens - Management and Culture]]
+- **Triggers + evidence status**: hypotheses tested, not verdicts:
+	- *#8 Aether bottleneck-relocation*: STALLED, plus a new counter-force: no second TOR disclosed (LOW-trigger clock to Oct CY27 running); IBM–Lam 5-yr sub-1nm collaboration (2026-03-10) is R&D validation, not commercial capture; **JSR metal-oxide resist (MOR)** (liquid-applied, ~1/3 cost vs dry resist, plant supplying Samsung + SK Hynix, Taiwan plant planned for TSMC) is a liquid-side leapfrog that could cap the dry-resist category before it scales. Hypothesis downgraded: contested option, not category capture.
+	- *#14 reclassification / #18 decomposition*: the 59/34 mix REVERTED as #18 predicted: Mar-qtr 54% F/L / 39% memory (DRAM record 27%, NAND 12%). But the reversion driver is HBM/advanced-DRAM strength: contracted, structural revenue per L1, not commodity-memory beta, so the reclassification question mutates: "good memory" mix may deserve the compounder multiple even at 45/55. Beta compression untested; the market skipped it and expanded the P/E instead (35x → ~44x fwd).
+	- *#13/#4 NAND*: CONFIRMED and PULLED FORWARD: majority of the $40B NAND conversion investment now expected before end-CY27 (Q3 call); SK Hynix ~$65B Cheongju NAND fab; Kioxia/SanDisk capex +41% YoY, BiCS10 332L sampling (Jul 3). Cryo 3.0 / ALTUS Halo leg strengthened; NAND still only 12% of systems revenue, early.
+	- *AP*: guide RAISED >40% → **>50% CY26** (copper plating + TSV etch for HBM4/16-hi); quarterly AP revenue not disclosed, $1.4B/qtr bar unverifiable.
+	- *2028 IDay targets*: being overrun two years early: June-qtr guide annualizes ~$26.4B revenue / 50.5% GM / 36.5% OM (inside the 2028 band); management withheld reaffirmation pending a new framework "later in the year." First-ever dielectric etch wins at a key foundry customer = share gain adjacent to Akara; no Akara displacement evidence; CSBG first $2B+ quarter.
+	- *#19*: WFE view raised to $140B CY26 "bias to the upside"; CFO: "clean-room constrained, not demand constrained."
+	- Management & Culture [MC-1] · gates: Gate 1 pass (WFE process-optionality feed); Gate 2 fail (Aether/AP/GAA already in ~57× LTM / expanded P/E); lens inert as conviction modifier.
+	- Management & Culture [MC-2] · incentive duration: AIP operating-margin/gross-margin, no ROIC or product-volume; LTIP 60% relative TSR vs XSOX; CEO 0.12% / 6×-salary guideline; 10b5-1 sales not open-market buys.
+	- Management & Culture [MC-7] · product org: etch+dep Global Products Group (Mar 2023) + product-COO (Mar 2026) at 23,300 headcount; form matched to scale past the matrix ceiling.
+	- Management & Culture [MC-3] · information-hop count: Global Customer Operations overlay vs product P&L; field-AE hop count at TSMC/Samsung/SK Hynix unmeasured.
+	- Management & Culture [MC-6] · bureaucratic entropy: 23k professional-manager org has no founder-control fighter; Aether single-TOR after 5+ years is slow conversion vs outlier claim.
+- **Disconfirming check** (evidence-updated): China 34% of Mar-qtr revenue vs the <30% glide (guided down, late). The structural claims are winning while the price paid for them doubled: stock $140 → $334 (+138% since thesis), fwd P/E 35 → ~44x, then -10.2% (Jul 2) and -7.5% (Jul 7) on the Meta excess-capacity headline: the thesis's own CLOSE trigger contemplated derating below 22x, and instead the risk inverted into a crowded-multiple unwind. Single falsifiers to watch: Jul 29 print vs $6.6B guide; JSR MOR qualification at a logic maker (kills the Aether leg); memory pricing deceleration into Q3 (DRAM +58–63% QoQ in Q2 is the cycle-heat gauge). Batch flag: correlated WFE premise stress-testing live; fundamentals up, tape down. [MC-6]/[G-10] adversary on the culture read: most new-venture pursuit destroys value and 23k-person professional-manager WFE names are the entropy reference class; Aether remaining one TOR after 5+ years is the datapoint that keeps the conversion-rate claim from beating the base rate.
+
+## Related Research
+
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]
+
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]
+
+- [[Theses/AMAT - Applied Materials.md]]: direct WFE peer; deposition counterparty and AP competitor (BESI 9% stake)
+- [[Theses/KLA - KLA Corporation.md]]: process control counterparty in WFE oligopoly; comparable structural positioning at higher ROIC
+- [[Theses/BESI - BE Semiconductor Industries.md]]: hybrid bonding partner/competitor; AMAT-BESI Kinex affects Lam CBA NAND positioning
+- [[Sectors/Semiconductor Capital Equipment]]: sector-aggregate WFE peer view
+- [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]: Vera Rubin HBM4 ~70/30/0 SK Hynix/Samsung/Micron initial; Aether confirmed at SK Hynix HBM4 production stack; JEDEC 720→775→900µm relaxation extends MR-MUF runway (Lam SABRE 3D + TSV etch ramp continues independent of hybrid-bonding mandate timing); DRAM mix shift 14→16% on HBM4 etch step-count increase
+- [[Theses/NVDA - Nvidia.md]]: end-customer demand driver via HBM/AI inference SSD
+- [[Theses/AVGO - Broadcom.md]]: AI infrastructure end-demand
+- [[Theses/SNDK - SanDisk]]: NAND end-customer; Cryo 3.0 + ALTUS Halo Mo demand source
+- [[Theses/000660 - SK Hynix.md]]: Aether dry resist tool-of-record customer; HBM4/HBM4E/MR-MUF leadership
+- [[Theses/285A - Kioxia]]: NAND end-customer; Kioxia capex driver for Lam NAND etch/dep share
+- [[Theses/TSM - Taiwan Semiconductor.md]]: leading-edge foundry; N2/A14 GAA Akara revenue source
+- [[Sectors/Semiconductor Capital Equipment.md]]: sector context
+- [[AI Bubble Risk and Semiconductor Valuations]]: multiple-compression scenario macro context
+- [[Research/2026-03-20 - Semis - Gemini WFE Equipment Canvas.md]]: WFE TAM growth; Lam Vantex line for HBM4 TSV; Akara 2x-3x expansion 2026
+- [[Research/2026-03-20 - Lam Research and Applied Materials Evaluation.md]]: head-to-head AMAT vs LRCX; ALTUS Halo Mo / SABRE 3D / NAND share-of-wallet expansion data
+- [[Research/2026-02-26 - Semis - Gemini Lam vs AMAT Canvas.md]]: Dec 2025 quarter mix shift to 59% Foundry/Logic; CSBG $1.99B
+- [[Research/2026-04-10 - Hybrid Bonding and BESI Revenue Impact.md]]: AP competitive structure; AMAT-BESI Kinex; SK Hynix MR-MUF
+- [[Research/2025-11-27 - Semis - Gemini HBM4 Market Canvas.md]]: HBM4 demand context for Vantex TSV etch
+- [[Research/2026-04-24 - Dylan Patel on AI Token Supply and Demand - video-transcript.md]]: AI inference SSD demand driver; NAND restart context
+- [[Research/2026-05-24 - Semiconductor Portfolio Rebalancing - synthesis]]: Tier 2 WFE compounder; UPSIZE Low→5-6% (highest WFE ROIC NTM 50.6%; Aether dry resist taking TEL share)
+- [[Research/2026-05-31 - DRAM HBM Memory Supercycle - deep-dive]]: memory WFE upcycle: memory WFE capex +34% (SK Hynix) / +26% Samsung / +20% Micron 2026; 1b/1c node migration confirmed by mgmt; rising EUV layers
+- [[Research/2026-08-12 - TSM AMAT LRCX KLAC - TSMC Board US29.4B Capex Sony JV - news]]: TSMC board ~US$29.4B advanced/packaging/fab appropriations
+- [[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]]: CoWoS HVM yield/near-balance; packaging tool pull persists
+- [[Research/2026-08-12 - AMAT LRCX KLAC AEHR - SpaceX Terafab Off-Grid Power - news]]: SpaceX Terafab off-grid power architecture (WFE demand optionality)
+- [[Research/2026-08-13 - 000660 AMAT LRCX - SK hynix Yongin Y2 Cheongju M17 Fabs - news]]
+- [[Research/2026-08-14 - AMAT LRCX KLAC - Q3 FY2026 Earnings - earnings]]
+- [[Research/2026-08-15 - LRCX - 3B Global Lab Network - news]]: IR: >$3B / 5yr global lab network; experiment capacity +>50%; 24/7 US–Asia–Europe; cycle-time up to 2.5×; DeBoer FE+AP color (not TOR)
+
+- [[Research/2026-08-15 - TSM AMAT LRCX - Chip Industry Week In Review - news]]: SE week: restates $3B labs; AMAT AP +>70% 2026 peer color; SPIL $3.1B Douliu CoWoS 2028
+- [[Research/2026-08-20 - 000660 NVDA MRVL - PhotonCap SKHY CPO Track - deep-dive]]: named Avicena Series B participant; not Aether TOR / NAND-capex / AP-mix / China-glide
+
+- [[Research/2026-09-10 - AMAT LRCX KLAC - TSMC 25 Facilities Tool Count 1.9x - news]]: TSMC SEMICON — 25 fab+AP sites (~5× pace); tool-count need revised to 1.9× end-2025 baseline vs ~15% capex raise to $60–64B; CoWoS 5.5→14-reticle 2028 — TSV/plating/AP guide adjacency
+- [[Research/2026-09-11 - LRCX - Citi TMT WFE Outlook 150B - news]]: Citi TMT — CY26 WFE low-$150B; $9–10B WFE per $100B AI DC; clean-room under-supply
+
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: Nomura WFE colour — industry ≥20%; Lam ~35%; memory shortage spillover into equipment — adjacency only
+
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+
+- [[Research/2026-09-17 - LRCX AMAT KLAC 000660 - ASML High-NA Industry Adoption - news]]: ASML High-NA industry adoption — companion etch intensity
+- [[Research/2026-09-19 - LRCX AMAT KLAC - Equipment Parts Lead Times 40 Months - news.md]]: Equipment parts lead times ~40 months — BOM bottleneck
+- [[Research/2026-09-17 - AMAT 000660 - PhotonCap Hybrid Bonding 22 Company Map - deep-dive]]: PhotonCap HB map — TSV etch/Cu plate delay-neutral (no bonder); packaging growth without HB MP
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — soft CapEx backdrop only (memory roadmap / China compute path)
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce CoWoS-L through 2028 — packaging-tightness adjacency only
+
+
+- [[Research/2026-09-19 - Semis - Semi Doped MPC79 Conway Foundry Origins - deep-dive]]: Semi Doped MPC79/Conway — manufacturing side of design–fab wall; WFE theses as tools for the OS that MOSIS institutionalised
+- [[Research/2026-09-23 - NVDA LRCX - ABF Substrate CPU GPU ASIC Bottleneck - news]]: AllWeather — ABF effective-capacity crunch; laminator lead times→2031; light WFE/process-control attach to substrate expansion
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — YE27 CoWoS 270k wpm (ASE 70k / TSMC 180k / Amkor 20k); packaging-WFE timing colour only
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: SemiAnalysis — hybrid-bond / 3D RAM packaging path color for bytes/s-per-watt without stranded HBM capacity
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: PhotonCap — WFE/packaging intensity across four SK Hynix paths; HB yield/lifetime gates; CoWoS-class adjacency
+- [[Research/2026-09-24 - AMAT LRCX - UBS Silicon Wafer 40pct Hike Capacity Incentive - analyst-report]]: UBS silicon-wafer ASP/util path — etch/clean WFE timing colour under wafer-start scarcity
+- [[Research/2026-09-24 - AMAT LRCX KLAC - ASML Exploring 110 EUV Tools 2028 - news]]: ASML >110 EUV 2028 scenario — second-order etch/clean attach once scanners land
+- [[Research/2026-09-25 - NVDA AMAT LRCX - TSMC Jan 2027 Wafer Out Price Floor - news]]: TSMC Jan 2027 wafer-out price floor +3–6%; AI overflow ~20%+ — WFE colour
+
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION — Taiwan R&D + customer-region service/assembly footprint
+- [[Research/2026-09-26 - INTC TSM AMAT - SemiAnalysis Intel Panther Lake Teardown - deep-dive]]: SemiAnalysis — Panther Lake teardown; etch/dep intensity colour for Lam
+- [[Research/2026-09-29 - LRCX AMAT KLAC - UBS TSMC 2027 Capex 90B - analyst-report]]: UBS TSMC 2027/28 capex $90B/$105B; N2/N3 + advanced packaging
+- [[Research/2026-09-30 - LRCX AMAT KLAC - TSMC OIP Chip Industry Growth 1p7T - news]]
+
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-01 - Semis - P Equity WF6 Tungsten Lifecycle Chip Gas - deep-dive]]
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]] — Micron 1δ EUV-dependent 2H CY27; FY27 capex construction ≫ equipment; memory WFE after cleanrooms
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — CTS DUVi-only ban ask (legacy fabs spared); China 60–70% of ASML DUVi through 2026Q1; domestic etch/dep 'rapidly closing the gap'
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]] — Goldman TSMC capex $85B/$98B 2027/28 with N3/N2 capacity held; inflation + Texas (post-2032) drive the raise; sell-side 2028 band ~$98–105B with UBS
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]] — CXMT CNY 22.4B tool budget over ~30 months (~$3.3B [est.]); etch/dep most exposed to the reported domestic-toolmaker share
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]] — SK hynix M17 (first cleanroom Dec 2028) + possible Samsung P5 Ph2 V10 NAND (no PO) = Korean NAND tool demand 2027–28; Samsung asking suppliers to pre-secure parts
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: SK hynix weighing node transitions against costly etch/EUV tools ("make the most of the existing base"); new steps = W2W bonding, lateral chemical etch/film formation "within the cleaning area", internal 3D metrology
+
+## Log
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$403B→~$408B (Δ1.2). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20261008-014025)]]
+
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: EV/Revenue ~14.7x→~17.3x (Δ17.6). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260930-003640)]]
+
+### 2026-09-28
+- [[Research/2026-09-26 - INTC TSM AMAT - SemiAnalysis Intel Panther Lake Teardown - deep-dive]]: SemiAnalysis Panther Lake teardown — etch/dep intensity of RibbonFET/PowerVia stack as WFE attach colour; not near-term orders print — conviction unchanged (high).
+### 2026-09-24
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~28.8x→~32.4x (+12.3%). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260924-011202)]]
+
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: Packaging/WFE color — 3D/hybrid-bond memory paths as efficiency substrate for MoE midfill/decode, not orders print — conviction impact: unchanged
+- [[Research/2026-09-21 - 000660 AMAT LRCX - PhotonCap SK Hynix Four Packaging Paths - deep-dive]]: Packaging-WFE color across HBM extension + hetero-stack paths — conviction impact: unchanged
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Forward P/E ~31x→~28.8x. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260917-005712).md]]
+### 2026-09-02
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: EV/Revenue ~17.8x→~15.6x. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260902-215802)]]
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$416B→~$363B. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260902-214140)]]
+### 2026-04-29
+- Initial thesis created. Conviction: medium — strong 4-vector structural case (Akara sub-3nm ~80% share + Aether dry resist TOR at SK Hynix + Cryo 3.0/Mo ALD NAND restart + AP +40% full-stack) balanced against +86% above 5Y avg P/E, NAND restart timing risk, and China <30% guide execution risk.
+
+### 2026-05-11 (/sync)
+- [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]: Aether SK Hynix TOR + HBM4 production-stack confirmation validates Bull Case Aether trajectory; DRAM mix 14→16% on HBM4 etch-step-count increase added to Industry Context structural-force #3; Vera Rubin HBM4 ~70/30/0 SK Hynix/Samsung/Micron allocation locks Lam Memory exposure to SK Hynix-led HBM4 ramp. JEDEC 720→775→900µm relaxation extends MR-MUF runway — neutral-to-positive for Lam (SABRE 3D copper plating + TSV etch continue ramping independent of hybrid-bonding mandate timing, since LRCX shares are tied to per-wafer etch step count not bonding architecture). Conviction directionally strengthened on Aether commercial productization risk (Bear pillar #1 weakened); unchanged on cyclical-multiple-compression risks.
+
+### 2026-05-19 (/sync)
+- Cross-thesis propagation from [[Macro & Technology/800VDC Adoption]]: Macro note covers 800VDC rack-architecture transition + new quant-screening framework (AI-DC Rev/OP %, ROIC/EV-EBIT) across ~50 value-chain beneficiaries. LRCX listed under §Adjacent exposure in the semicap cluster: SiC/GaN fab buildout (per Layer 4 wide-bandgap silicon) drives selective-etch + ALD tool orders alongside AMAT (PVD/CMP) and AIXA (MOCVD). Macro's adoption forecast (10-15% of new AI racks 2027 → 65-75% by 2032) anchors mid-decade wide-bandgap capex independent of logic/memory cycles. Adds a wide-bandgap-fab tail to the existing 4-vector framework (Akara GAA + Aether dry resist + Cryo 3.0/ALTUS Halo + AP). Conviction unchanged at medium — indirect but durable demand-floor contribution.
+
+### 2026-05-22 (manual)
+- Status change: portfolio-wide alignment — confirmed as current Live Portfolio holding; conviction medium→high.
+
+### 2026-05-26
+- [[Research/2026-05-24 - Semiconductor Portfolio Rebalancing - synthesis]]: Rebalancing flags UPSIZE to 5-6% (Aether structural category-gain catalyst; logic+memory diversified mix) — conviction unchanged (high); sizing call.
+
+### 2026-06-01 (/sync)
+- [[Research/2026-05-31 - DRAM HBM Memory Supercycle - deep-dive]]: memory WFE capex +34% SK Hynix / +26% Samsung / +20% Micron 2026 + 1b/1c node migration confirmed by ASML+LRCX mgmt + rising EUV layers — directly validates memory-WFE (etch/dep) leverage; conviction unchanged (high).
+
+### 2026-07-09
+- Wikilink cleanup: Related Research bullet [[Theses/285A - SK Hynix (KOSPI).md]] repointed to [[Theses/285A - Kioxia]] — 285A is Kioxia (SK Hynix is 000660, already linked); description corrected to NAND end-customer. Conviction unchanged.
+- Mental models pass: batch-1 sweep populated ## Mental Models — bottleneck-relocation (#8, Aether vs TEL track) + reclassification (#14, beta 1.78→1.4–1.5 as falsifiable form) fired; key disconfirm is #18 cycle-vs-structural decomposition of the 59/34 mix — conviction unchanged.
+- Mental models pass (evidence rerun): 8-agent web sweep — mix reverted 54/39 (HBM-driven, #18 confirmed), NAND $40B conversion pulled forward to end-CY27, IDay 2028 targets overrun 2yrs early, no 2nd Aether TOR + new JSR MOR liquid-resist counter-threat; stock $140→$334 at ~44x fwd, -10%/-7.5% Jul 2/7 on Meta headline — conviction unchanged; Jul 29 print vs $6.6B guide is the live test.
+
+### 2026-07-12
+- Numbers refresh: 6 metrics updated, 3 material. Market cap ~$185-195B→~$438B (material, reflects stock rally $140→~$322); FCF yield ~3.5%→~1.5% (material); dividend yield ~0.85%→~0.30% (material); revenue growth +28%→+24% YoY; forward P/E ~35x→~43x. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260712-173508)]]
+
+### 2026-07-12 (/numbers)
+- Numbers refresh (2nd same-day pass): 0 metrics changed — Market Cap, Revenue Growth, Gross Margin, FCF Yield, Forward P/E, and Dividend Yield all render identical to prior refresh after rounding; data confirmed stable intraday. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20260712-184120)]]
+
+### 2026-07-12 (/deepen --sync-metrics)
+- Metrics synced: fwd P/E 35x→43x (+126% vs ~19x 5Y avg) across Summary, OQ #5, Risks #5, Fwd-PE Notes; Mkt-Cap Notes 'spot ~$140-145'→~$322. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-deepen-metrics-sync 2026-07-12-203456)]]
+
+### 2026-07-24 (/sync)
+- [[Research/2026-07-24 - TSM Q2 2026 Results - earnings]]: TSMC capex raised to $60-64B, "next three years even more significantly higher"; N2 ramp (3% of Q2 revenue, sold out) + AP at 10-20% of capex lift etch/deposition intensity per wafer — conviction unchanged (high); multi-year WFE floor rising from the #1 customer.
+
+### 2026-08-12
+- [[Research/2026-08-12 - TSM AMAT LRCX KLAC - TSMC Board US29.4B Capex Sony JV - news]] / CoWoS near-balance / Terafab: foundry capex + packaging cadence support WFE floor — conviction unchanged; CoWoS near-balance is a mix shift risk not a demand cliff.
+- Cross-thesis signal via [[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]]: CoWoS near-balance may reweight tool mix away from pure packaging scarcity narrative — review §Industry Context.
+
+### 2026-08-13
+- [[Research/2026-08-13 - 000660 AMAT LRCX - SK hynix Yongin Y2 Cheongju M17 Fabs - news]]: SK hynix KRW 54T Y2 DRAM + M17 NAND — memory-WFE + dry-resist-at-Hynix vector; 2028–29 cleanrooms — conviction unchanged.
+
+### 2026-08-14
+- [[Research/2026-08-14 - AMAT LRCX KLAC - Q3 FY2026 Earnings - earnings]]: AMAT Q3 DRAM 26% + AP tool intros is a peer 2H DRAM/AP tape — not LRCX AP>$1.4B / WFE≥$140B — conviction unchanged (high).
+
+### 2026-08-15
+- [[Research/2026-08-15 - LRCX - 3B Global Lab Network - news]]: IR >$3B / 5yr / +>50% experiment capacity; qualification-cycle compression, not 2026 AP/WFE/Aether TOR — DeBoer touches Micron HIGH-leg candidate only — conviction unchanged (high).
+- [[Research/2026-08-15 - TSM AMAT LRCX - Chip Industry Week In Review - news]]: roundup restates $3B labs; AMAT AP +>70% is peer color not an LRCX AP dollar — HIGH AP>$1.4B / WFE≥$140B unfired — conviction unchanged (high).
+- Metrics synced: 16 figures across 5 sections. NTM 43x→35x after FY26 $5.79/$23.2B print (LP 58x is FY26-est, not NTM); EV/S 9.0x→17.8x; $322→$332 / $438B→$416B. Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-metrics-pass 2026-08-15-194220)]]
+
+### 2026-08-20
+- Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Inert (Gate 2 fail); Aether/AP already in ~57x LTM. Conviction unchanged.
+- Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+### 2026-08-21
+- [[Research/2026-08-20 - 000660 NVDA MRVL - PhotonCap SKHY CPO Track - deep-dive]]: Lam on the Avicena Series B list is interconnect-layer colour, not an Aether/AP/China handle — HIGH/LOW/CLOSE no-touch — conviction unchanged (high).
+
+### 2026-09-10
+- [[Research/2026-09-10 - AMAT LRCX KLAC - TSMC 25 Facilities Tool Count 1.9x - news]]: TSMC 1.9× tool-count vs ~15% capex — demand real but ASP/mix disconnect; AP/TSV intensity path intact — HIGH AP>$1.4B / WFE≥$140B unfired — conviction unchanged (high).
+
+### 2026-09-11
+- [[Research/2026-09-11 - LRCX - Citi TMT WFE Outlook 150B - news]]: Bettinger/Citi — CY26 WFE low end $150B (from $135→$140); AI-DC intensity $9–10B/$100B; clean-room under-supply; SAM >36% — supports content-per-wafer frame; Triggers unfired — conviction unchanged (high).
+
+### 2026-09-12
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]: High-NA / advanced-node CapEx backdrop (TSMC ~2030; Samsung DRAM HVM High-NA ~2028) — adjacency only — conviction unchanged.
+- [[Research/2026-09-10 - NVDA - PhotonCap Quantum Cycle 23 Company Investment Map - deep-dive]]: PhotonCap Quantum Map explicitly does not score semicap/memory sleeve; live-book touch is NVDA decode axis + AEHR SiPh pillar only — no quantum revenue or trigger fire — conviction unchanged.
+- [[Research/2026-09-12 - 000660 285A SNDK - Nomura Memory Margins Toward 80pct - analyst-report]]: WFE ≥20% / Lam ~35% industry colour from memory-shortage spillover — no Lam-specific TOR/AP trigger — conviction unchanged (high).
+
+### 2026-09-17
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: TrendForce — memory/ABF Very Tight with GPU Balanced supports etch/dep WFE into memory and packaging — conviction unchanged.
+
+### 2026-09-18
+- [[Research/2026-09-17 - LRCX AMAT KLAC 000660 - ASML High-NA Industry Adoption - news]]: SemiWiki — industry High-NA schedule (Intel 18A HVM; Samsung/SKH DRAM ~2028; TSMC ~2030) pulls companion etch intensity even as ASML-only EXE organizes next node leap; anamorphic stitch tax on large AI dies — conviction unchanged (high).
+
+### 2026-09-19
+- [[Research/2026-09-19 - LRCX AMAT KLAC - Equipment Parts Lead Times 40 Months - news]]: Parts lead times stretching toward ~40 months (ABF/MLCC/HDD/DRAM + dep/laser/packaging) — ASP/pricing-power + delivery-slip colour; clean-room/supplier constrained, not demand air-pocket — conviction unchanged (high).
+
+### 2026-09-20
+- [[Research/2026-09-17 - AMAT 000660 - PhotonCap Hybrid Bonding 22 Company Map - deep-dive]]: PhotonCap HB map — LRCX delay-neutral via TSV/plate (no bonder exposure); collapsed Hanwha Semitech JV removes false HB-option narrative — conviction unchanged (high).
+- [[Research/2026-09-17 - NVDA 000660 NBIS - Semi Doped Daily Update September 17 - news]]: Semi Doped 17 Sep — soft WFE CapEx backdrop from memory roadmap + China compute path; no tool-order print — conviction unchanged (high).
+- [[Research/2026-09-20 - 000660 MRVL NVDA - TrendForce CoWoS-L Mainstream Through 2028 - news]]: TrendForce CoWoS-L mainstream through 2028 / TSMC packaging tightness — WFE capacity-timing colour only; no tool-order print — conviction unchanged (high).
+
+
+### 2026-09-23
+- [[Research/2026-09-19 - Semis - Semi Doped MPC79 Conway Foundry Origins - deep-dive]]: Mead-Conway/MPC79/MOSIS origin story — soft historical substrate for WFE on the manufacturing side of the fabless wall; no tool-order or High-NA print — conviction unchanged (high).
+- [[Research/2026-09-23 - NVDA LRCX - ABF Substrate CPU GPU ASIC Bottleneck - news]]: AllWeather — high-end ABF effective-capacity bind (CPU+GPU+ASIC); laminator LT stretch to 2031 — light substrate-expansion WFE adjacency only, not ABF equity print — conviction unchanged (high).
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — CoWoS industry capacity YE27 270k wpm (ASE→70k) on ~2× demand — packaging-WFE timing colour only; no tool-order print — conviction unchanged (high).
+### 2026-09-24
+- [[Research/2026-09-24 - AMAT LRCX - UBS Silicon Wafer 40pct Hike Capacity Incentive - analyst-report]]: UBS — 40–50% wafer ASP gate + 12″ util→99% 2028 — etch/clean WFE timing colour only; no tool-order print — conviction unchanged (high).
+- [[Research/2026-09-24 - AMAT LRCX KLAC - ASML Exploring 110 EUV Tools 2028 - news]]: SemiWiki — ASML exploring >110 EUV in 2028 (≥80 2027) — second-order etch/clean attach colour; not lithography equity — conviction unchanged (high).
+
+### 2026-09-25
+- [[Research/2026-09-25 - NVDA AMAT LRCX - TSMC Jan 2027 Wafer Out Price Floor - news]]: TSMC Jan 2027 wafer-out +3–6% floor; AI overflow ~20%+ — etch/clean WFE demand durability under foundry pricing power — conviction unchanged (high).
+
+### 2026-09-26
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION 24 Sep — same localisation footprint (Taiwan core R&D + customer-region field service/assembly); Korea short/long import→domestic-substitute split for etch/clean-adjacent tools — conviction unchanged (high).
+
+### 2026-09-29
+- [[Research/2026-09-29 - LRCX AMAT KLAC - UBS TSMC 2027 Capex 90B - analyst-report]]: UBS lifts TSMC 2027/28 capex to $90B/$105B (~2.6× 2025) with N2/N3 + advanced-packaging spend — etch/clean WFE intensity colour — conviction unchanged (high).
+
+### 2026-09-30
+- [[Research/2026-09-30 - LRCX AMAT KLAC - TSMC OIP Chip Industry Growth 1p7T - news]]: SemiEngineering/TSMC OIP — chip-industry growth framed ~$1.7T trajectory past prior forecast; WFE sleeve demand durability beyond single-foundry capex calendars — conviction unchanged (high).
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap — soft etch/dep adjacency to SiPh foundry layer; not primary optical thesis — conviction unchanged (high).
+- [[Research/2026-10-01 - Semis - P Equity WF6 Tungsten Lifecycle Chip Gas - deep-dive]]: P Equity WF6 — qualified semiconductor-grade WF6 concentration + fab qualification windows matter more than mine-gate ore headlines — conviction unchanged (high).
+
+### 2026-10-05
+- [[Research/2026-10-05 - MU 000660 SNDK 285A DRAM - Brodog Micron FQ4 FY26 DRAM Over HBM Margin 6x Peak Multiple - deep-dive]]: Soft — Brodog: Micron 1δ fully EUV-dependent (2H CY27) + FY27 capex skewed to construction over equipment → memory WFE intensity lands after cleanrooms (2H28 ID2/Japan/Singapore cluster), consistent with Industry #19 — no WFE order print — conviction unchanged (high).
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: CTS ask is DUVi-only with legacy fabs spared — narrower than MATCH Act; China 60–70% of ASML DUVi shipments through 2026Q1 argues against a fast China cliff for complementary etch/dep (leans to Q#2 "China 32–35%" branch) while domestic etch fills those lines; LOW (Q4 FY26 China >32%) needs the print — not fired — conviction unchanged (high).
+
+### 2026-10-07
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]]: a longer TSMC spend cycle to 2028 supports Insight #2 (sub-3nm GAA etch window) and the 59% Foundry/Logic mix, but the raise is inflation + Texas, not more N2 output — no new volume input for the ~$2–3B GAA mix-shift claim; Risk #8 (Taiwan foundry concentration) rises; HIGH (CY26 WFE ≥$140B) neither confirmed nor refuted — source gives no WFE total — conviction unchanged (high).
+- [[Research/2026-10-07 - 000660 AMAT LRCX KLAC 6857 - CXMT CNY35B Capex 93pct Tools In-House Test - news]]: weakens Risk #7 / OQ#2 on mechanism — China share loss arriving through a cash-rich DRAM customer's reported domestic-tool preference (etch/dep most exposed), not only export rules or SMIC-type foundry substitution; unquantified, market-sourced; LOW leg (China >32% of revenue) untouched — conviction unchanged (high).
+- [[Research/2026-10-07 - 000660 DRAM SNDK 285A - Big Three Memory Capacity Timeline Samsung P5 Pull In - news]]: supports OQ#3 (NAND capex restart timing) and Insight #4 (hotter etch/dep intensity) — M17 plus a possible V10 Phase 2 at P5 put Korean NAND tool demand in 2027–28; the 17-fab Korean pipeline and Samsung's early-parts ask fit the 40-month lead-time note (pricing power + shipment-timing risk) — no trigger — conviction unchanged (high).
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: mixed, mix not volume — an SK hynix insider says costly etch/EUV tools are making the company weigh node steps against cost (mild headwind to "each DRAM node raises etch intensity"), while 3D DRAM / POC add lateral selective-etch and clean-category steps where Lam selective etch/clean plays [VB read; 2030s, medium-low confidence]; bears on 2028+ DRAM WFE composition, not current-cycle memory capex; Insight #1 (Aether at SK hynix) and HIGH/LOW/CLOSE untouched — conviction unchanged (high).

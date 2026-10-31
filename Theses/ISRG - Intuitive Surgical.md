@@ -13,7 +13,8 @@ conviction: medium
 sector: Surgical Robotics
 ticker: ISRG
 source: Vault synthesis (3 research notes, 4 LLM archive exports) + web research
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 6078
 ---
 
 # ISRG — Intuitive Surgical
@@ -323,8 +324,8 @@ NVIDIA is playing Switzerland in surgical robotics, powering all sides. **ISRG i
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$369 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
-| Market Cap | ~$130B |  |
+| Stock Price | $447.67 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
+| Market Cap | ~$158B |  |
 | Forward P/E (2026) | ~45x | Based on consensus EPS ~$10.22; Q1 consensus $2.08 |
 | EV/Revenue (FY2025) | ~15x | |
 | FY2025 Revenue | $10.06B | +21% YoY |
@@ -333,10 +334,10 @@ NVIDIA is playing Switzerland in surgical robotics, powering all sides. **ISRG i
 | Installed Base | ~11,106 | +13% YoY |
 | dV5 Placements (Q4 2025) | 303 of 532 | 57% of quarterly placements |
 | Recurring Revenue | 83-85% | Instruments + services |
-| Gross Margin (non-GAAP) | 67% | Down ~250bps from FY2024 (dV5 mix shift) |
-| Operating Margin (non-GAAP) | ~31% | Expense growth (11-13%) below revenue growth (21%) |
+| Gross Margin (non-GAAP) | 67.2% | Down ~250bps from FY2024 (dV5 mix shift) |
+| Operating Margin (non-GAAP) | ~28.4% | Expense growth (11-13%) below revenue growth (21%) |
 | FCF | ~$2.5B | |
-| FCF Yield | ~2.5% | On ~$165B market cap |
+| FCF Yield | ~2.3% | On ~$165B market cap |
 | Cash & Investments | $9.03B | Fortress balance sheet |
 | Instrument Revenue | $6.02B | 60% of total; ~80% gross margin |
 | Ion Procedure Growth | +52% | FY2025; system placements -28% (utilization focus) |
@@ -427,9 +428,32 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (dV5, Ion,
 - [[Research/2026-07-14 - ISRG - Intuitive Surgical Business Breakdown - deep-dive]]: Quartr business-model profile (May 2025). Supplies the primary unit economics that corrected this note's per-procedure figure ($1,860 I&A/procedure, ~271 procedures/system/yr, >$500K/system/yr consumables, >50% of the da Vinci base on operating lease) and is the only vault record of the 2013 ACOG/FDA backlash, the base rate for the 2026 safety cluster. Pre-dates Hugo clearance and Ottava filing (stale on competition); silent on China VBP and remanufacturing
 - [[Sectors/Surgical Robotics]]
 - [[Research/2026-08-13 - Unitree Humanoid Robotics China Trajectory - deep-dive]]
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang picks Intuitive instruments as the L8 installed-base revenue exemplar; da Vinci base 12,094 at end-Sep 2026, 2025 revenue ~$10.06B [1×: Damnang]; autonomous surgery still ex-vivo research
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $424.09→$447.67 (Δ5.6). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Operating Margin (non-GAAP) ~31.3%→~28.4% (Δ-2.93). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $412.66→$417.50 (Δ1.2). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $406.39→$412.66 (Δ1.5). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$141B→~$144B (Δ1.8). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$136B→~$141B (+3.9%). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market Cap ~$130B→~$136B. Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Market Cap ~$144B→~$130B. Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20260902-220619)]]
 ### 2026-04-14
@@ -470,3 +494,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (dV5, Ion,
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2: multiple prices the org); professional-CEO succession, not founder conversion. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-25 (/sync)
+- [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: supports Insight 'hardware monopolist → surgical intelligence platform' (confirms priors, low new signal); 12,094 base vs ~11,100 in Business Model text — reconcile at next metrics refresh — conviction unchanged.

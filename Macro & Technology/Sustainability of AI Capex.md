@@ -831,6 +831,10 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-08-05 - AI Data Center Power Markets and Electricity Pricing - deep-dive]]: nodal/LMP power-market framework; the "demand is now (6–12mo WTP) vs multi-year plant underwriting" maturity mismatch sharpens the funding-duration logic (§VII physical delivery, §I funding crossover); track contract term / cancellation rights, not just dollar backlog
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]
 
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Issue 01 geo/tariff/diesel policy contests — soft AI CapEx external-shock adjacency (capital availability / trade friction)
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — Broadcom CEO capital-availability constraint + Tencent $5B AI CapEx debt — financing-ceiling colour
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — CSP server-DRAM reallocation + ABF price spiral — BOM/capex intensity into 2027
+
 ## Primary-source register
 
 ### Company financials and capex
@@ -921,6 +925,57 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-08-27 - NVDA - Q2 FY27 Earnings Vera Rubin Production - earnings]]: NVDA Q3 $108B ±2% ex-China DC; >$500B financing platforms still subject to definitive agreements.
 - [[Research/2026-08-27 - NVDA NBIS - Nscale 45B Vera Rubin Anthropic - news]]: $45B / 460 MW Anthropic-Nscale is a 2027 Rubin offtake, not 2026 energized MW.
 - [[Research/2026-08-27 - 000660 SNDK 285A - Memory 68pct Cloud Capex 2027 - news]]: memory becoming 68% of CSP capex is a BOM inversion that forces either more capex or less memory per system.
+
+### 2026-10-13
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01 geo/tariff/diesel policy contests — soft AI CapEx external-shock adjacency (capital availability / trade friction)
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: Broadcom CEO capital-availability constraint + Tencent $5B AI CapEx debt — financing-ceiling colour
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: CSP server-DRAM reallocation + ABF price spiral — BOM/capex intensity into 2027
+
+### 2026-10-18
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: MS increment math (2028 +12%) dates the second-derivative peak to 2027 — bears on §VII projection and §X falsifiers; financing-above-FCF is MS's swing variable (§XI).
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]]: in-housing lowers cost per token without lowering capex — capex-to-profit bridge (§VIII) shifts margin from Nvidia to hyperscalers.
+
+### 2026-10-19
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]]: Gartner ~$8.5T revenue need through 2030 vs ~$3.6T reaching data centres (>$4T write-down risk to 2032); CoreWeave ~15% unsecured yield and the Firmus/Nscale private-public gaps → the §XI financing ceiling is binding through credit cost before demand.
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]]: AI-lab first-loss compute debt repriced 8.5% → 10%+ in four months — the marginal cost of AI compute capital is rising, consistent with §XI racing to the financing ceiling.
+
+### 2026-10-21
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: neocloud convert trading hearsay as a credit-channel sentiment datapoint (Industry #5 / #18).
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]]: OpenAI IPO pushed out of 2026 and slowdown-pact talk soften the most levered compute buyer; Meta open weights shift inference cost to users' hardware — colour, no financing figures.
+- [[Research/2026-10-20 - NBIS NVDA AVGO - Anthropic Updated S-1 80p7B Half-Year Loss 750B Compute Tab - news]]: Anthropic 1H26 $80.7B GAAP loss, >$600B→~$750B compute tab, 20% revenue from two customers.
+- [[Research/2026-10-20 - NVDA NBIS - AWS Early Rack Receipt Buys GB300 Racks Then Waits for Power - news]]: AWS prepaying GB300 racks it cannot power, after its first negative FCF since 2023.
+- [[Research/2026-10-20 - SPCX NVDA NBIS - SpaceX Q3 2026 Earnings AI Overtakes Starlink Q1 Guide 33-37B - earnings]]: SpaceX AI capex ~2.2x AI revenue [est.].
+
+### 2026-10-22
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]]: Meta capex range implies Q4 ~$49–59B [est.], FCF −$2.1B, external funding.
+- [[Research/2026-10-21 - SPCX NVDA - SpaceX 10GW 2027 Compute Target 440k Vera Rubin Cluster - news]]: SpaceX +10 GW 2027 target.
+- [[Research/2026-10-21 - LRCX AMAT KLAC SNDK 285A 000660 - Lam Research Q1 FY27 Results Dec Guide 8p6B 2027 WFE Over 200B - earnings]]: Lam prelim 2027 WFE >$200B.
+
+### 2026-10-23
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]: Nvidia pre-funding 2028 substrate/test/optics capacity — duration signal vs 'capex peaking'.
+- [[Research/2026-10-22 - NBIS NVDA CRWV - Jensen Huang Neocloud Demand Off the Charts but Capital Is Scarce - news]]: Huang: demand exceeds available capital.
+
+### 2026-10-24
+- [[Research/2026-10-24 - SPCX NVDA NBIS - SpaceX 40B Chip SPV Debt Prices Above 8pct Junior 7.75pct Secured - news]]: Tripwire 2 incrementally supported — SpaceX >100bp through its own curve in the same week as Meta record CDS and CRWV distress.
+- [[Research/2026-10-23 - SPCX 000660 SNDK - SpaceX Talks for 80000 US Cell Sites Fourth National Carrier Crown Castle - news]]: weak match — OpenAI round cut $1.4T→$1.25T ('funding fatigue'), single-source.
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: MS $1.6T 2027 AI capex intact; shock is oil/Fed/funding, not demand.
+- [[Research/2026-10-22 - NBIS CRWV NVDA - Bernstein CoreWeave 76B Funding Gap vs Goldman 23B HSBC Reduce - news]]: Bernstein 9–12% unlevered IRR / HSBC 8.9% ROIC below 15% unsecured money — growth-destroys-value case for the most-levered neocloud.
+
+### 2026-10-26
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]]: CASPA: 1 GW >$60B vs ~$40B (2024); ~15% neocloud yields; Rasgon: Meta/Google 'may eventually need equity financing'; capital-rationed installation vs dark-fibre overbuild.
+- [[Research/2026-10-24 - SPCX LRCX AMAT KLAC SNDK 285A - Citi SpaceX 90-Day Catalyst Watch Mizuho Buy Lam Pullback SLC NAND Terafab WFE - news]]: Tesla quantifies Terafab WFE ('10s of $B' early 2028, $100B LT) via Mizuho; Citi SpaceX catalyst watch — aspiration until tool POs.
+
+### 2026-10-27
+- [[Research/2026-10-26 - SPCX NVDA NBIS - SpaceX Locks In 40B GPU Financing Deal With Apollo - news]] + [[Research/2026-10-26 - NBIS CRWV SPCX NVDA - Nebius CEO Admits Neocloud Financing Has Tightened Says Company Has Enough to Build Its Gigawatt - news]]: racing to the financing ceiling — SpaceX's $40B lease covers ~one quarter of Q4 capex guide; Nebius shifts risk to Microsoft/Meta via prepayments (debt-like claims on the leverage ledger).
+
+### 2026-10-28
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]]: Meta funds capex from equity, not FCF: demand leg now reflexive to the customer's share price.
+
+### 2026-10-29
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]]: Microsoft FCF −27% on revenue +19%, cash −$12.3B q/q, buybacks cut, 'other options' for funding; bookings −12%, RPO flat — last self-funding hyperscaler edging toward external financing (supports concern, not a break).
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]]: Alphabet TTM FCF $19.7B on $179.6B OCF, LT debt +~$103B YoY, $924B purchase commitments; 2027 capex 'increase significantly' — cycle now debt- and working-capital-funded (G-7 perceived vs real ROIC).
+
+
 ## Related Research
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]
 - [[Research/2026-08-12 - Macro - AWS Calvert County DC Withdrawal - news]]
@@ -937,6 +992,11 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-07-29 - LEGO Modular Datacenter Construction - deep-dive]]
 - [[Research/2026-08-14 - SPCX NVDA - xAI 10GW 2027 Compute Target - news]]
 - [[Research/2026-08-25 - NBIS - ClickHouse and Avride Private Stakes - synthesis]]: NBIS converts (Mar $4.34B + Aug $5.75B) as equity-linked claims in the neocloud tranche; stakes booked ~$1.6B, unsold
+- [[Research/2026-10-07 - MRVL - Investor Day FY31 70-90B FY28 20B Raise - news]] — Marvell FY31 $70–90B plan assumes ~$3T CY30 data-centre capex at a decelerating ~35% CAGR; Murphy: "we are all exposed if the world turns upside down"
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]] — Goldman TSMC capex $85B/$98B 2027/28; raise = equipment-cost inflation + Texas (post-2032); cycle "much longer than previously anticipated"
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]] — SemiAnalysis: Anthropic subscriptions ~41.7% of inference compute for ~10% of revenue; blended ~$66.7M/MW vs API ~$102.9M/MW; OpenAI halved Pro 200 tokens 29 Sep
+- [[Research/2026-10-08 - SPCX NVDA - SpaceX 40B Apollo GPU-Collateralized Nvidia Chip Financing - news]] — SpaceX plans a ~$30B single-issuer IG tranche inside ~$40B GPU financing; Naro: "larger than the railroads"
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]] — HB Capital: hyperscaler capex > operating cash flow from Q3 2026; debt share of capex 9%→32%; Big Four 2026–28 ~$1.8T capex vs ~$1.2T internal cash
 ### 2026-08-15
 - [[Research/2026-08-14 - LITE CRWV NBIS NVDA - Temple 8 Earnings Week 500B MOU - deep-dive]]: $500B MOU inverted as residual-value experiment that fails the toll-road triad; design target, not committed fund.
 - [[Research/2026-08-14 - TSM NVDA - TSPA AI Servers Bottleneck Money - deep-dive]]: ODM WC / bank-group concentration is a fifth financing tranche below the factory SPV.
@@ -961,3 +1021,43 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-08-27 - NVDA NBIS - Nscale 45B Vera Rubin Anthropic - news]]
 - [[Research/2026-08-27 - 000660 SNDK 285A - Memory 68pct Cloud Capex 2027 - news]]
 
+### 2026-09-30
+- [[Research/2026-09-30 - NVDA NBIS PLTR - SEMIVISION When Machines Can Do Everything - deep-dive]]: SEMIVISION/Hassabis — abundance / “what should we do when we can” overhang on why-capex; near-term investable claim is leverage dispersion not mass unemployment — long-dated demand-quality colour.
+- [[Research/2026-09-30 - SPCX NBIS NVDA - Anthropic IPO 518B Compute SpaceX 845B - news]]: InvestmentNews/Reuters — Anthropic confidential IPO: $518B compute bill + SpaceX Colossus offtake mostly 90-day cancellable (~$84.5B Nvidia-based through 2029 colour) — duration/cancel risk vs covered campus narrative — conviction unchanged.
+- [[Research/2026-09-30 - NET - Akamai 116B Anthropic CPU Inference - news]]: TechTimes — Akamai SEC-backed $11.6B Anthropic CPU inference expansion (from $1.8B MSA); memory-bandwidth/CPU path vs GPU-only consensus — peer distributed-cloud offtake colour for NET edge frame — conviction unchanged (medium).
+- [[Research/2026-10-02 - SPCX NBIS NVDA - TrendForce Data Center Tracker Google AWS GW - news]]
+
+### 2026-10-07
+- [[Research/2026-10-07 - MRVL - Investor Day FY31 70-90B FY28 20B Raise - news]]: a supplier underwriting a five-year plan on ~$3T CY30 data-centre capex (~35% CAGR, decelerating) with five-year supplier forecasts is another layer of the race-to-the-ceiling commitment stack; Murphy calls FY31 "a three-year kind of a pick" — the plan's multiple still rests on this note's capex regime.
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]]: Goldman extends the TSMC spend cycle (2028 $98B, Texas output after 2032) but attributes the raise partly to equipment-cost inflation — capex dollars rising faster than wafer capacity is a cost-of-capacity signal, not a demand print.
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NBIS - SemiAnalysis Anthropic Subscriptions 5x More Value Than OpenAI - deep-dive]]: a large share of measured inference demand is subsidised customer acquisition (~42% of Anthropic inference compute for ~10% of revenue, ~$16M/MW) [1×: SemiAnalysis] — capex underwritten on token growth should net out a tranche labs can withdraw by meter change; lab subscription-limit cuts (OpenAI 29 Sep) are a candidate §X leading indicator of margin repair vs capacity rationing.
+- [[Research/2026-10-08 - SPCX NVDA - SpaceX 40B Apollo GPU-Collateralized Nvidia Chip Financing - news]]: incrementally supports Tripwire 2 (AI paper saturating IG supply) — a $30B single-issuer IG tranche on top of hyperscaler issuance with buyers demanding higher yields; [G-3] reflexivity: wider SpaceX spreads raise the cost of the very GPU purchase that props up demand.
+- [[Research/2026-10-08 - NBIS SPCX NVDA - HB Capital Hyperscaler Capex Exceeds Cash Flow Q3 2026 - deep-dive]]: confirms the dated Q3 2026 crossover observable and starts the §XI tripwire 3 clock (capex >100% of OCF for 2–3 years) — ~1.5× internal cash across 2026–28 [est.] points to a 2028–29 trip, the same date as the digestion base case; the Big Four's ~$200B/yr shortfall [est.] alone uses the bottom of §VII's $200–300B/yr no-stress external capacity; the 48% liabilities-to-assets comfort metric is a Q3 2025 stock figure that excludes uncommenced leases — weaker than it reads.
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: hyperscaler capex $917B 2026 → $1.467T 2027 → $1.636T 2028; increment peaks ~$550B 2027 then ~$169B 2028 — suppliers paid on the increment; debt-financing above FCF named as swing variable [1×: MS via 404K]
+- [[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]]: Maia 300 margin-transfer not spend cut; Gartner ~$1T 2026 AI infra, revenue not covering until ≥2032; ~$8.5T needed 2026–30 vs ≤$3.6T expected
+- [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]]: Gartner ~$8.5T revenue need through 2030 vs ~$3.6T reaching data centres (>$4T write-down risk to 2032); CoreWeave ~15% unsecured; Firmus/Nscale private-public gap
+- [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]]: AI-lab first-loss compute debt 8.5% → 10%+ in four months (Project North Star, $60B / ~1.5 GW TPUs)
+- [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-10-18 - META AAPL - Semi Doped From the Editor Zucks Week Sams Week - news]] — Semi Doped editorial: Meta ships Muse Wonder (top-two) and releases Muse Spark Open weights (816B MoE, runs on two Mac Studios with Apple); OpenAI defends device program, IPO pushed out of 2026 [1×: Semi Doped]
+- [[Research/2026-10-20 - NBIS NVDA AVGO - Anthropic Updated S-1 80p7B Half-Year Loss 750B Compute Tab - news]] — Anthropic updated S-1 (WSJ via ZeroHedge): 1H26 revenue ~$16.3B vs $80.7B GAAP loss (~$72B convert reval), >$600B contracted compute heading to ~$750B, two customers 20% of revenue [1×: ZeroHedge]
+- [[Research/2026-10-20 - NVDA NBIS - AWS Early Rack Receipt Buys GB300 Racks Then Waits for Power - news]] — AWS 'Early Rack Receipt': takes ownership of ~$5B GB300 racks pre-install, ~$3B/month projected, some sit dark awaiting power [1×: Business Insider]
+- [[Research/2026-10-20 - SPCX NVDA NBIS - SpaceX Q3 2026 Earnings AI Overtakes Starlink Q1 Guide 33-37B - earnings]] — SpaceX Q3: revenue $14.58B vs $12.72B LSEG (+161% y/y), AI $7.56B (>Starlink $5.25B) with $431M OI, capex $19.6B (>$16.4B AI), Q1'27 guide $33–37B vs $22.2B Street [1×: CNBC]
+- [[Research/2026-10-21 - NVDA 000660 DRAM NBIS META - Meta Q3 2026 Results Capex Guide Implies Q4 Step-Up Class C Stock - earnings]] — Meta Q3: revenue $64.6B (+26%), OI −37% incl $9.89B legal charge; capex range narrowed to $135–145B → implied Q4 ~$49–59B [est.] vs Q3 $34.9B; FCF −$2.1B, LTD +$22B, new non-voting Class C for fundraising [Meta IR + CNBC]
+- [[Research/2026-10-21 - SPCX NVDA - SpaceX 10GW 2027 Compute Target 440k Vera Rubin Cluster - news]] — SpaceX call: 'highly confident' +10 GW compute in 2027 (≥13 GW total YE27), 440k Vera Rubin training cluster by end-Q2'27, power/cooling the constraint, payback <1 yr, Google contract cancellable on 90 days after 31 Dec [Blockspace + TSN/Fool transcript]
+- [[Research/2026-10-21 - LRCX AMAT KLAC SNDK 285A 000660 - Lam Research Q1 FY27 Results Dec Guide 8p6B 2027 WFE Over 200B - earnings]] — Lam Sep-Q: revenue $8.22B (+54% y/y) vs ~$8.13B, non-GAAP GM 52.4%; Dec guide $8.6B ±$0.4B vs ~$9B whisper (−~6% AH); CY26 WFE mid-$150B, prelim 2027 >$200B DRAM-led; China 26%→35% of revenue [Lam press release + MarketBeat/Investing.com]
+- [[Research/2026-10-21 - NBIS NVDA SPCX - Nebius CRO Says Compute Prices Rising Ahead of Plan Despite Neocloud Debt Fears - news]] — Nebius CRO: compute prices rising ahead of plan despite neocloud debt fears
+- [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
+- [[Research/2026-10-22 - NBIS NVDA CRWV - Jensen Huang Neocloud Demand Off the Charts but Capital Is Scarce - news]] — Huang at GTC Berlin: neocloud demand 'off the charts' but 'scarcity of capital' is the gap; Nvidia working to make its GPUs a 'financeable asset' (residual value), ties to Aug $500B financing platforms; Nebius/Mistral named for European power priority; 'no market is closed forever' on CXMT [CNBC; Stocktwits/Yahoo]
+- [[Research/2026-10-24 - SPCX NVDA NBIS - SpaceX 40B Chip SPV Debt Prices Above 8pct Junior 7.75pct Secured - news]]: SpaceX $40B chip financing restructured into Apollo-backed Atlas SP off-balance-sheet SPV, three 144A tranches: junior $25–30B ~8.3%, chip-secured senior ~7.75%, >100bp wide of SpaceX bonds; SPV to protect ratings [Benzinga/Semafor; Bloomberg via Mint]
+- [[Research/2026-10-23 - SPCX 000660 SNDK - SpaceX Talks for 80000 US Cell Sites Fourth National Carrier Crown Castle - news]]: SpaceX in talks for ~80,000 US cell sites (Crown Castle et al.) toward a fourth national carrier; big three down, towers up; OpenAI round cut $1.4T→$1.25T line [BigGo Finance, 1× wrap]
+- [[Research/2026-10-22 - NVDA 000660 SPCX NBIS LRCX AMAT KLAC - Markets Sell Off Worldwide Middle East Conflict Musk Cuts Capex Guidance - news]]: 22 Oct global sell-off: oil ~$112, Fed-hike pricing, Tesla capex cut ~$5B; Morgan Stanley still $1.6T 2027 AI capex with NVDA top beneficiary [Fortune; Reuters]
+- [[Research/2026-10-22 - NBIS CRWV NVDA - Bernstein CoreWeave 76B Funding Gap vs Goldman 23B HSBC Reduce - news]]: Bernstein CoreWeave $76B funding gap vs Goldman $23B (deducts ~$15.7B 20%-TCV prepay) vs HSBC Reduce (8.9% ROIC); CRWV −10%, NBIS −7%; first DDTL 5.0 1.35x DSCR test ~30 Nov [Crypto Briefing]
+- [[Research/2026-10-25 - NBIS NVDA 000660 MRVL LRCX AMAT KLAC - CASPA Patel Rasgon 1GW Over 60B Neocloud Bonds Near 15pct - news]] — CASPA (23 Oct) Patel/Rasgon: 1 GW now >$60B vs ~$40B in 2024; unsecured neocloud paper ~15% (≈12% coupon at 95c); project finance 'very difficult' without hyperscaler/lab offtake; Nvidia ~10% revenue share on Lambda–Anthropic; substrates the #2 bottleneck after memory, optics #3; 2026 WFE ~$155B (not >$200B); SemiAnalysis InferenceX has OpenAI's first-gen chip ahead of Blackwell [BigGo Finance, 1× translation]
+- [[Research/2026-10-24 - SPCX LRCX AMAT KLAC SNDK 285A - Citi SpaceX 90-Day Catalyst Watch Mizuho Buy Lam Pullback SLC NAND Terafab WFE - news]] — Citi opens positive 90-day Catalyst Watch on SpaceX (six catalysts incl. $/W 'above consensus', Flight 15, mobile, Grok cadence); Mizuho buy-the-pullback on LRCX (PT $360 from $365): 2027 revenue +37% vs ~30% consensus, ~90% NAND share claim (market undefined, 1×), Tesla Terafab WFE '10s of $B' early 2028 / $100B long-term [Investing.com]
+- [[Research/2026-10-26 - SPCX NVDA NBIS - SpaceX Locks In 40B GPU Financing Deal With Apollo - news]] — SpaceX $40B Apollo deal is a ~5–5.25-yr sale-to-lessor GPU lease (SpaceX lessee); Musk 'guppy-level death' for 200+ neoclouds
+- [[Research/2026-10-26 - NBIS CRWV SPCX NVDA - Nebius CEO Admits Neocloud Financing Has Tightened Says Company Has Enough to Build Its Gigawatt - news]] — Volozh: neocloud asset-backed/debt channel 'temporarily dried up'; customer advances fund 'this gigawatt at least'
+- [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
+- [[Research/2026-10-29 - MSFT NVDA NBIS MRVL - Microsoft Q1 FY27 Earnings Azure 48pct Bookings Down 12pct Backlog Flat - earnings]] — Microsoft FQ1 FY27: Azure +48% cc, Q2 Azure guide 49–50%; capex incl. finance leases $45.2B vs $50.67B expected (delayed GPU-as-a-service deliveries pushed to H2), ~75% short-lived GPU/CPU; commercial bookings −12% y/y, commercial RPO flat at $677B; FCF −27%; CNBC forward-capex figures internally inconsistent [CNBC + ZeroHedge]
+- [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]] — Alphabet Q3 2026: revenue $127.6B (+25%), Cloud backlog $561B, supply-constrained and renting third-party bridging compute from end-Q3; capex $51.4B vs ~$55.1B expected, 2027 capex to 'increase significantly'; TPU merchant-system channel (~100 customers, Oracle, Crux AI/Blackstone JV, customer DCs, TorchTPU with Meta); FCF −$9.1B; −$8.2B OI&E mostly SpaceX mark; GAAP EPS $2.12 vs adjusted $2.67 (LSEG) — sources disagree on basis [Investing.com transcript + CNBC]

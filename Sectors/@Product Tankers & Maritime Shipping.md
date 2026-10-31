@@ -269,6 +269,8 @@ UNCTAD-aligned estimate: 15-25% product-tanker ton-mile shock while closure pers
 - [[Research/2026-03-30 - Macro - Gemini Iran War Canvas]]: sanctions arbitrage creating ton-miles; Hawkish Start / Recessionary Finish framework
 - [[Research/2026-04-02 - GCC Market Shorting Options]]: GCC shorting instruments as complementary hedge to STNG Hormuz long
 
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Issue 01 — Hormuz AIS gap vs Kpler; cargo premium; Yanbu reroute
+
 ## Log
 ### 2026-04-22
 - Initial sector note created via subsector split from [[_Archive/Sectors/Energy & Commodities]] + cross-reference to macro-geopolitics notes per user preference — pending prompt-fill of sector analysis sections.
@@ -277,3 +279,6 @@ UNCTAD-aligned estimate: 15-25% product-tanker ton-mile shock while closure pers
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-13
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01 — Hormuz AIS gap vs Kpler; cargo premium; Yanbu reroute

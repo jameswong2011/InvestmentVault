@@ -1,12 +1,14 @@
 ---
 name: transcript
-description: Pull an earnings call transcript from Financial Modeling Prep, extract qualitative signal (management commentary deltas, hedging shifts, Q&A tone), and produce a thesis-delta-first Research note. Use when user says "transcript", "pull earnings call", "transcript diff", or "ingest [TICKER] earnings".
+description: Pull an earnings-call, fireside, CMD, or keynote transcript from Quartr (FMP fallback), extract qualitative signal (management commentary deltas, hedging shifts, Q&A tone), and produce a thesis-delta-first Research note. Use when user says "transcript", "pull earnings call", "transcript diff", "ingest [TICKER] earnings", or `/transcript TICKER --event ID`.
 model: opus
 effort: max
 allowed-tools: Read Grep Glob Edit Write Bash(date * cp * mkdir * ls * curl * grep * cat * jq * printf * awk * sed * wc * python3 *)
 ---
 
-Convert an FMP earnings transcript into a thesis-delta-first Research note. Pulls the target quarter's transcript plus the prior 2 quarters for delta analysis. Extracts qualitative signals — new/dropped management language, hedging shifts, Q&A skepticism, specificity changes — then cross-references against the thesis's Bull Case, Bear Case, and Conviction Triggers. Writes a Research note, appends a Log entry, and suggests `/sync` for propagation.
+Convert a Quartr (or FMP-fallback) transcript into a thesis-delta-first Research note. Default source is Quartr `read_transcript` (speaker-tagged, timestamped, Q&A-split, covers firesides/CMDs/keynotes/non-US/private SpaceX). FMP remains the fallback when Quartr has no transcript. Pulls the target event plus the prior 2 earnings calls for delta analysis. Extracts qualitative signals — new/dropped management language, hedging shifts, Q&A skepticism, specificity changes — then cross-references against the thesis's Bull Case, Bear Case, and Conviction Triggers. Writes a Research note, appends a Log entry, and suggests `/sync` for propagation.
+
+Per `_shared/quartr.md`. Event Sweep highlights print `/transcript TICKER --event ID` — that flag is this skill, not a separate one.
 
 **This skill creates a research note AND emits a research-driven Log prefix — `/sync` WILL propagate to affected sector and macro notes.** Run `/sync TICKER` and `/graph last` after this skill, in that order.
 
@@ -14,10 +16,13 @@ Convert an FMP earnings transcript into a thesis-delta-first Research note. Pull
 
 `$ARGUMENTS` should match one of:
 
-- **Latest quarter**: `NVDA` — fetch the most recent available transcript
-- **Specific quarter**: `NVDA Q4-2026` (format: `QN-YYYY` — fiscal year) — fetch a specific quarter
-- **Diff two quarters**: `NVDA --diff Q3-2026 Q4-2026` — produce a side-by-side comparison research note (source_type: analyst-report)
-- **List available**: `NVDA --list` — read-only; lists every transcript FMP has for the ticker, with year/quarter and approximate length. No writes.
+- **Latest event**: `NVDA` — most recent Quartr event with a transcript (earnings preferred; otherwise latest transcript-bearing event)
+- **Specific event**: `NVDA --event 736068` — Quartr eventId (the form Event Sweep prints)
+- **Type filter**: `NVDA --type fireside|cmd|investor_day|earnings|keynote` — latest of that type
+- **Live**: `NVDA --live` — `read_transcript` with `fromTimestamp` / `lastTimestamp` for an in-progress call; write the research note only after the call has a stable Q&A (or the user says to snapshot)
+- **Specific quarter (FMP-era / fallback)**: `NVDA Q4-2026` (format: `QN-YYYY` — fiscal year)
+- **Diff two quarters**: `NVDA --diff Q3-2026 Q4-2026` — side-by-side research note (`source_type: analyst-report`)
+- **List available**: `NVDA --list` — read-only; lists Quartr transcript-bearing events (and FMP quarters if FMP is reachable). No writes.
 
 Ambiguous / empty → ask user to clarify ticker.
 
@@ -47,7 +52,15 @@ ls "Theses/$TICKER - "*.md 2>/dev/null
 
 `/transcript` deliberately requires a thesis. Earnings transcripts without a thesis to anchor the analysis are noise — use `/ingest` for orphan-earnings content if needed.
 
-### 0.35: Resolve FMP symbol (foreign-listing catch-22 fix)
+### 0.36: Resolve Quartr company (primary)
+
+Per `_shared/quartr.md`. Read `quartr_id:` from the thesis; else `.data/quartr_watchlists.json`; else `search_companies`. Write `quartr_id:` on first successful unique hit (hygiene, not a conviction change). Aliases: ASMI→ASM, KLA→KLAC, SPCX→SpaceX. Strip FMP suffixes before searching.
+
+`--event` mode still resolves companyId (needed for cache keys and citation URLs) but does not re-search if `quartr_id:` is present.
+
+`mkdir -p .data/quartr .data/transcripts`
+
+### 0.35: Resolve FMP symbol (fallback only)
 
 FMP needs an exchange-suffixed symbol for non-US listings (`6981.T`, `2383.TW`, `GAW.L`, `AIXA.DE`) but the filename ticker and the invocation `$TICKER` carry the bare local code (`6981`, `2383`) or a display ticker (`TOTO` for `5332`). Resolve the FMP symbol from the thesis frontmatter, **preferring an explicit `fmp_symbol:` field, falling back to `ticker:`** (never the filename):
 
@@ -61,21 +74,21 @@ echo "FMP_SYMBOL=$FMP_SYMBOL"
 
 `$TICKER` (bare) still names cache files, the thesis path, and the Log entry — only the FMP URL uses `$RAW_TICKER`. Theses needing an explicit override carry `fmp_symbol:` in frontmatter (added 2026-07-09: 2383→2383.TW, 6981→6981.T, GAW→GAW.L, 5332/TOTO→5332.T, AIXA→AIXA.DE). Theses whose `ticker:` already carries the FMP suffix (`6857.T`, `000660.KS`, `285A.T`) resolve correctly through the fallback with no override needed.
 
-### 0.4: FMP API key probe
+### 0.4: FMP API key probe (soft — Quartr is primary)
 
 ```bash
-if [ ! -f .data/config.json ]; then
-  echo "❌ FMP API key config missing: .data/config.json"
-  exit 1
+FMP_OK=0
+if [ -f .data/config.json ]; then
+  API_KEY=$(jq -r '.fmp_api_key // empty' .data/config.json)
+  if [ -n "$API_KEY" ] && [ "$API_KEY" != "null" ]; then
+    FMP_OK=1
+    echo "FMP_KEY_OK"
+  fi
 fi
-# Use jq (already in allowed-tools) — the prior `sed -E 's/...\s.../'` form relied on
-# GNU `\s`, unsupported by BSD/macOS sed: it silently returned the WHOLE JSON line as
-# API_KEY, passed the `-z` guard, printed FMP_KEY_OK, then every curl exited rc=3 on a
-# malformed URL. jq parses the field correctly on every platform.
-API_KEY=$(jq -r '.fmp_api_key // empty' .data/config.json)
-[ -z "$API_KEY" ] && { echo "❌ FMP API key missing or empty in .data/config.json"; exit 1; }
-echo "FMP_KEY_OK"
+[ "$FMP_OK" = "0" ] && echo "FMP_UNAVAILABLE — Quartr-only this run; prior-quarter FMP fallback disabled"
 ```
+
+Do **not** abort on a missing FMP key. Abort only when Quartr has no transcript **and** FMP cannot fill the gap.
 
 ### 0.5: Transcript cache directory
 
@@ -83,25 +96,41 @@ echo "FMP_KEY_OK"
 mkdir -p .data/transcripts
 ```
 
-Raw transcripts cache to `.data/transcripts/TICKER_QN-YYYY.json`. Re-runs of `/transcript` on the same quarter read from cache (no API burn). Cache is gitignored via `.data/` in `.gitignore` (confirmed in Live Portfolio's frontmatter).
+Quartr transcripts cache to `.data/quartr/transcript_{companyId}_{eventId}.json`. FMP fallback still caches to `.data/transcripts/TICKER_QN-YYYY.json`. Re-runs read cache. Both trees are gitignored via `.data/`.
 
-## Step 1: Resolve target quarter(s)
+## Step 1: Resolve target event(s)
 
-### Default mode (latest quarter)
+### Default / `--type` / `--event` (Quartr primary)
+
+`list_events` with `companyId` from 0.36, `expand: ["documents", "transcript"]`, `order: desc`, `limit: 50`.
+
+- `--event ID` → that event. Must belong to this companyId (mismatch → abort).
+- `--type` → first event whose `eventTypes` matches the requested type (`earnings_call` / `q_1`–`q_4` / `h_1` / `h_2` for `earnings`; `fireside_chat`; `cmd` / `capital_markets_day`; `investor_day` / `analyst_day`; keynote/conference as `conference`).
+- Default (`TICKER` only) → first event that has a transcript document or for which `read_transcript` will succeed; prefer `earnings_call` in the last 130 days, else the latest transcript-bearing event.
+
+Cache-first: `.data/quartr/transcript_{companyId}_{eventId}.json`. On miss, `read_transcript` with `eventId` (`section: full`). Promote to cache only when paragraphs/content are non-empty.
+
+**Prior 2 comparators**: the two immediately preceding **earnings** events with transcripts (not firesides). Fireside/CMD/keynote targets still delta against the prior two earnings calls — language-delta is earnings-to-earnings; the target event's new phrases vs last earnings is the signal.
+
+**Edge cases**:
+- Quartr has no transcript → FMP fallback (Step 1b) if `FMP_OK=1`; else `⚠️ No transcript on Quartr for [TICKER] [event]. Appearances without transcripts wait for the next /event-sweep. Aborting.`
+- `--live` → `read_transcript` with `fromTimestamp` / next `lastTimestamp`. Do not write the research note until Q&A exists or the user asks to snapshot prepared remarks only.
+
+### Step 1b: FMP fallback (earnings quarters only)
+
+Used when Quartr missed, or the user passed `QN-YYYY` / `--diff` (FMP-era interface).
 
 ```bash
 TICKER_URL=$(printf '%s' "$RAW_TICKER" | jq -sRr @uri)
 BASE="https://financialmodelingprep.com/stable"
-
-# List of available transcript dates
 curl -sf "$BASE/earning-call-transcript-dates?symbol=$TICKER_URL&apikey=$API_KEY" > /tmp/transcript_dates_${TICKER}.json
 ```
 
-Parse the response (array of `{quarter, fiscalYear, date}` records sorted descending by `date` — the field is `fiscalYear`, NOT `year`; a `jq .year` parse returns null → malformed fetch URL). Map `fiscalYear` → the `year` parameter of the transcript endpoint. Pick `[0]` as the target quarter (most recent reported).
+Parse `{quarter, fiscalYear, date}` sorted descending by `date` (`fiscalYear`, NOT `year`). Pick `[0]` as latest.
 
 **Edge cases**:
-- Empty array → `⚠️ No transcripts available for [TICKER] via FMP. Possible causes: (1) non-US listing without earnings call coverage, (2) FMP coverage gap, (3) company doesn't host public earnings calls. Skill cannot proceed.`
-- Latest is older than 130 days → `ℹ️ Latest transcript is from [date] ([N] days old). Next earnings expected based on FMP calendar: [next-earnings-date or "unknown"]. Proceeding with this transcript anyway.`
+- Empty array and Quartr also empty → abort.
+- Latest older than 130 days → proceed with the info line as before.
 
 ### Specific quarter mode (`NVDA Q4-2026`)
 
@@ -119,14 +148,14 @@ Treat as TWO specific-quarter fetches. Both must succeed; if either fails, abort
 
 ### `--list` mode
 
-After fetching `earning-call-transcript-dates`, output:
+List Quartr transcript-bearing events first (date, type, eventId, word estimate). Then, if `FMP_OK=1`, list FMP quarters. Example:
 
 ```
-[TICKER] — transcripts available via FMP:
-  Q4-2026  (reported 2026-05-22, ~14,200 words)  ← most recent
-  Q3-2026  (reported 2026-02-15, ~13,800 words)
-  Q2-2026  (reported 2025-11-12, ~12,900 words)
-  ...
+[TICKER] — transcripts via Quartr:
+  2026-09-08  fireside   event 736068  ~4,200 words  ← most recent
+  2026-09-02  earnings   event 685349  ~14,200 words
+[TICKER] — transcripts via FMP (fallback):
+  Q3-2026  (reported 2026-09-02, ~14,200 words)
 ```
 
 Then release lock and exit. No further steps.
@@ -212,9 +241,11 @@ Record per-quarter:
 
 ```bash
 python3 .claude/skills/transcript/extract_transcript_signals.py \
-  --current .data/transcripts/${TICKER}_${TARGET_QY}.json \
-  --prior   .data/transcripts/${TICKER}_${PRIOR1_QY}.json \
-  --prior   .data/transcripts/${TICKER}_${PRIOR2_QY}.json
+  --current .data/quartr/transcript_${COMPANY_ID}_${EVENT_ID}.json \
+  --prior   .data/quartr/transcript_${COMPANY_ID}_${PRIOR1_EVENT_ID}.json \
+  --prior   .data/quartr/transcript_${COMPANY_ID}_${PRIOR2_EVENT_ID}.json
+# FMP-fallback runs keep the old --current .data/transcripts/${TICKER}_${TARGET_QY}.json paths.
+# The script accepts both FMP `{content}` JSON and Quartr `{paragraphs: [{speaker, text, start, url}]}`.
 ```
 
 It emits one JSON object with `new_language`, `dropped_language`, `hedging`, `specificity`, `qa_skeptical`, `evasiveness`, `guidance` — each already carrying the current/prior-2-avg values, deltas, and the ±25% / ≥20% / +50% flags that Steps 6/7/10/11/12 consume. `priors_used`/`degraded_single_prior` mark the 1-prior degradation case; `qa_detected: false` marks the no-Q&A fallback (4.5/4.6 → N/A). Exit 3 (self-validation: unreadable/empty current transcript) → surface the error, do not fabricate signals.
@@ -351,12 +382,13 @@ tags: [research, earnings, TICKER, SECTOR_TAG]
 status: active
 sector: [from thesis frontmatter]
 ticker: TICKER
-source: https://financialmodelingprep.com/stable/earning-call-transcript?symbol=TICKER&year=YYYY&quarter=N
+source: '[Quartr event URL, or FMP transcript URL on fallback]'
 source_type: earnings
-transcript_quarter: QN-YYYY
-transcript_date: YYYY-MM-DD  (from FMP `date` field — actual earnings call date)
+transcript_quarter: QN-YYYY   # omit for firesides/CMDs; use event title instead
+transcript_date: YYYY-MM-DD
 transcript_word_count: [N]
-prior_comparators: [QN-1-YYYY, QN-2-YYYY]
+quartr_event_id: N            # omit on pure-FMP fallback
+prior_comparators: [eventId or QN-YYYY, ...]
 ---
 ```
 
@@ -432,7 +464,7 @@ Body sections (in order — all required except where noted):
 
 > [Analyst Name, Firm]: "...verbatim question..."
 
-[Quotes should be SHORT — 1-3 sentences each. The reader can read the full transcript via the source: URL if they need more.]
+[Quotes should be SHORT — 1-3 sentences each. Attribute speaker + timestamp and link the Quartr paragraph URL on the quote (MCP citation rule).]
 ```
 
 **Required `## Key Segments` section** (per `/ingest` content-quality check #5 when `source_words >15,000`):
@@ -660,6 +692,8 @@ Suggested next steps:
 
 6. **`## Key Segments` section is required for transcripts >15,000 words.** Per `/ingest` content-quality check #5. Most US large-cap earnings calls cross this threshold. The 5-segment structure (Strategic Framing, Segment Discussion, Forward Construction, Most-Skeptical Exchange, New Information) reliably captures a 60-90 minute call's analytical substrate.
 
-7. **Wholesale tier is the assumed entitlement.** The earnings-transcript endpoint is gated on FMP wholesale tier (or higher). Lower tiers return 403/404 on this endpoint — the skill aborts cleanly with an FMP error rather than silently degrading.
+7. **Quartr is primary; FMP is fallback.** Do not abort a fireside/CMD/non-US/SpaceX pull because FMP has no quarter. Abort only when both sources are empty. FMP wholesale-tier 403 still applies to the fallback path only.
 
-8. **Never re-fetch when cache is fresh.** First-pass writes to `.data/transcripts/TICKER_QN-YYYY.json`. Subsequent runs (e.g., user iterating on prompt phrasing for the Research note) read cache. FMP wholesale has generous rate limits but every avoided fetch is one less API touchpoint and ~3-8 seconds faster per run.
+8. **Never re-fetch when cache is fresh.** Quartr cache key is `companyId+eventId`. FMP cache key remains `TICKER_QN-YYYY`. Subsequent runs read cache.
+
+9. **`--event` is the Event Sweep contract.** A highlight that prints `/transcript AMD --event 736068` must run without the user translating it into a fiscal quarter.

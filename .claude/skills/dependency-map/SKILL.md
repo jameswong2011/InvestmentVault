@@ -21,7 +21,7 @@ Before analysis, read `[[Mental Models/Generalist - Overview]]` plus any `[[Ment
 
 ## Method  (single source of truth — the `portfolio-correlation` workflow reads this section)
 1. **Read the thesis** (`Theses/TICKER - Name.md`) in full; skim its `## Related Research` for supporting evidence. Read `_graph.md` once for cluster peers (graph-primer Mode A — orient, do not skip reads).
-2. **Enumerate dependencies in five buckets**, each as a concrete named variable (not a category):
+2. **Enumerate dependencies in five buckets**, each as a concrete named variable (not a category). When Quartr MCP is available, `list_related_companies` may seed named counterparties; confirm load-bearing ones in transcripts/filings via `search_documents` before treating them as dependencies:
    - **Demand-side**: key customers / end-markets whose spend the revenue rides (name them; note revenue concentration if known).
    - **Supply-side**: critical inputs / suppliers / capacity the COGS or roadmap depends on (e.g. a specific foundry node, a single-source component, HBM allocation).
    - **Technology transition**: the shift the thesis is levered to (e.g. accelerated compute, hybrid bonding, GAA, on-device inference) — and what stalls it.

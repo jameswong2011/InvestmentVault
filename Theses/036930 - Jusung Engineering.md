@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: 036930
 fmp_symbol: 036930.KQ
 source: Jusung Engineering Q1 2026 earnings; ALG product launch announcement May-18-2026 (Korea Times, The Elec, Businesskorea); cross-referenced against [[Sectors/Semiconductor Capital Equipment]] and Korean tech market context (KOSPI +75% YTD, KOSDAQ retail bubble dynamics)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # 036930 - Jusung Engineering
@@ -125,14 +125,14 @@ Jusung competes in the deposition sub-segment of semiconductor capital equipment
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~KRW 7.9T | At ~243K KRW × 45.69M shares. Was ~3.22T KRW (~$2.4B) at April 2026 (~70K KRW) — +245% in 6 weeks. |
-| EV/Revenue | ~25.3x | Industry semicap median ~5-7x; ASMI ~10.5x; KLAC ~12x — Jusung at 2-4× peer median |
-| Forward P/E | ~110-130x FY26E (on sell-side 121B OP × ~75% NI ratio = ~90B NI) | Sector median 30-45x; -2-3σ above |
-| Trailing P/E | ~1238x | Per ad-hoc-news / getdir; 7× industry 34x average |
+| Market Cap | ~KRW8.48T | At ~243K KRW × 45.69M shares. Was ~3.22T KRW (~$2.4B) at April 2026 (~70K KRW) — +245% in 6 weeks. |
+| EV/Revenue | ~46.7x | Industry semicap median ~5-7x; ASMI ~10.5x; KLAC ~12x — Jusung at 2-4× peer median |
+| Forward P/E | ~202.9x | Sector median 30-45x; -2-3σ above |
+| Trailing P/E | ~1657x | Per ad-hoc-news / getdir; 7× industry 34x average |
 | Revenue Growth | -24.1% YoY | Q1 was 54.9B vs Q1 2025 121.0B; remaining 9 months need ~395B KRW = 2.4× Q1 run rate |
 | Operating margin | -6.6% | FY24 ~30%+ at cycle peak; FY25 ~10%; Q1 2026 negative |
-| Gross Margin | ~53% | Likely expands as ALG mix grows |
-| FCF Yield | -0% | Net cash position with current ratio 4.73 |
+| Gross Margin | ~52.9% | Likely expands as ALG mix grows |
+| FCF Yield | -0.2% | Net cash position with current ratio 4.73 |
 | Net cash | Positive (current ratio 4.73, D/E 0.08) | Conservative balance sheet protects against speculative volatility |
 | Dividend | 287 KRW annual (yield 0.12% at 243K) | Near-immaterial at current price; was 1% at 70K April price |
 | Analyst PT (stale) | 43,833 KRW average (high 60K / low 38K) | 6 analysts Strong Buy; PTs ~6-8 weeks stale (pre-rally) — disconnect is data quality not directional signal |
@@ -271,11 +271,34 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 - [[Theses/AIXA - Aixtron]]: German MOCVD specialty equipment comparable for non-US-listed semicap
 - [[Mental Models/Industry - Semiconductors]]: #1 (emerging bottlenecks), #2 (qualification-gate monopolies hidden behind share data), #10 (anchor customer concentration is binary survival test), #18 (cycle vs structural shifts; mid-chasm S-curve), #19 (reading equipment orders as direct demand signal)
 - [[AI Bubble Risk and Semiconductor Valuations]]: KOSPI/KOSDAQ bubble risk overlay; +75% YTD context
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: 3D DRAM lateral film formation inside the stack — conformal ALD exposure [VB read]
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Do NOT hand-edit. -->
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW9.37T→~KRW8.48T (Δ-9.5). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW10.99T→~KRW9.37T (Δ-14.8). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW11.31T→~KRW10.99T (Δ-2.8). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW10.62T→~KRW11.31T (Δ6.5). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~40.6x→~46.7x (Δ15.1). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW9.2T→~KRW9.6T (+4.1%). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 6 metrics updated, 2 material. Largest Δ: Forward P/E ~110-130x FY26E (on sell-side 121B OP × ~75% NI ratio = ~90B NI)→~221x. Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 7 metrics updated, 4 material. Largest Δ: FCF Yield Negative trailing on Q1 burn; FY26 dependent on H2 ramp→-0%. Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20260902-220146)]]
 ### 2026-06-07
@@ -294,3 +317,6 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: ALG premium already in the multiple); 3-CEO collapsed in 5 months. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: draft — 3D DRAM lateral film formation is a conformal-ALD use case [VB read, medium-low confidence; 2030s timing] — conviction unchanged (low).

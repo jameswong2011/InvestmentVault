@@ -8,7 +8,8 @@ sector: Semiconductor Capital Equipment
 ticker: ASMI
 fmp_symbol: ASM.AS
 source: https://www.asm.com/investors
-key_metrics_last_refreshed: 2026-08-15
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 11356
 ---
 
 # ASMI - ASM International
@@ -85,13 +86,13 @@ ASMI competes in deposition (~$22B WFE segment in 2024, growing to $30B+ by 2030
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | €43.8B (~$50.7B) | Spot €893.80 (15 Aug 2026); ~49.0M shares; €/$ ~1.16 |
-| EV/Revenue | ~12.7x | TTM (FMP EV €42.7B); 2026E €4.11B → ~10.4x |
-| Forward P/E | ~38.6x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
+| Market Cap | €37.3B | Spot €893.80 (15 Aug 2026); ~49.0M shares; €/$ ~1.16 |
+| EV/Revenue | ~12.6x | TTM (FMP EV €42.7B); 2026E €4.11B → ~10.4x |
+| Forward P/E | ~32.3x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
 | Revenue Growth | +8.2% YoY | FY25 LFY; Street 2026E +29.4% on €4.11B after H2 guide >+20% vs H1 (Q2 €1,003M / Q3 €1,100M ±5%) |
 | Gross Margin | 51.8% | TTM (Q2 51.9%; Q1 53.3%); up from ~45% in 2018; mgmt target 50-55% |
 | Operating Margin | 30.3% | TTM; Q2 adj 33.0% / Q1 33.1%; mgmt medium-term target 35% |
-| FCF Yield | ~1.6% | TTM; Q2 FCF record €355M; FCF/NI ~64%; net cash ~€1.1B |
+| FCF Yield | ~1.8% | TTM; Q2 FCF record €355M; FCF/NI ~64%; net cash ~€1.1B |
 | China Revenue Mix | >30% (FY25) | Q2 China still solid mature-LF; H2 mix shifts to memory/power: MATCH Act sensitivity higher than the old ~20% fade tape |
 | ALD Market Share | ~55% (single-wafer) | TEL/Kokusai dominate batch |
 | Patents | ~3,395 | Defensive moat in process chemistry |
@@ -188,8 +189,29 @@ Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 fo
 - [[Research/2026-08-13 - 000660 AMAT LRCX - SK hynix Yongin Y2 Cheongju M17 Fabs - news]]
 - [[Research/2026-08-14 - AMAT LRCX KLAC - Q3 FY2026 Earnings - earnings]]
 - [[Research/2026-08-16 - ASMI - Stress Test]]
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — CTS ask narrower than MATCH Act (DUVi only; servicing ban only at advanced fabs)
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: 3D DRAM needs lateral chemical etch and film formation inside the stack — a conformal-ALD use case [VB read]
+- [[Research/2026-10-27 - ASMI AMAT LRCX KLAC 000660 - ASM Reports Third Quarter 2026 Record 1p16B Revenue 2027 Above 5p7B First 1p4nm Sales - earnings]] — ASM Q3 2026: record ~€1.16B revenue; 2027 revenue guided above €5.7B; first solid 1.4nm sales; 1.4nm SAM up 'solid double-digit' vs 2nm with 'higher market share'; supply chains, not orders, the constraint
 ## Log
+### 2026-10-29
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~1.9%→~1.8% (Δ-0.06). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap €40.6B→€37.2B (Δ-8.4). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~38.4x→~35.2x (Δ-8.4). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap €43.5B→€44.2B (Δ1.7). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~10.9x→~12.6x (Δ15.7). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20260930-003639)]]
+
+### 2026-09-17
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~38.6x→~33.0x. Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20260917-005936).md]]
 ### 2026-04-29
 - Initial thesis created. Conviction: medium — POR annuity reframing is non-consensus and well-supported, but 1.4nm slot-count confirmation pending Q2/Q3 2026 earnings before promotion to high. Status: draft until activated via /status.
 
@@ -236,3 +258,12 @@ Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 fo
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: ~39x already prices ALD share-gain); org entropy (Glassdoor −10%, clustered insider sales) would not raise pipeline certainty anyway. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-05
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: CTS ask is DUVi-only with servicing banned only at advanced fabs — narrower than MATCH Act; 2026-08-16 stress-test servicing-ban tail unchanged — conviction unchanged (high).
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: low weight, 2030s — 3D DRAM's lateral film formation is a conformal-ALD use case [VB read, medium-low confidence; 3D DRAM ~2033 unconfirmed] — no trigger — conviction unchanged (high).
+
+### 2026-10-28
+- [[Research/2026-10-27 - ASMI AMAT LRCX KLAC 000660 - ASM Reports Third Quarter 2026 Record 1p16B Revenue 2027 Above 5p7B First 1p4nm Sales - earnings]]: Q3 record ~€1.16B; 2027 >€5.7B makes the Bull Case 2030 €6.5–7B look conservative; HIGH trigger (1.4nm POR incremental, SAM ≥$500M/100K WSPM) touched, not fired ('solid double-digit' over $400M <25%); frontmatter conviction high vs Summary 'Conviction medium' flagged for /lint — conviction unchanged.

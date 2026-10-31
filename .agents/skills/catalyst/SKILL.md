@@ -142,14 +142,28 @@ Per thesis:
 
 ## Phase 2: Enrich and Deduplicate
 
-📍 **Emit at Phase 2 start**: `📍 Phase 2: enriching catalysts with FMP earnings dates (FMP_OK=<0|1>)`
+📍 **Emit at Phase 2 start**: `📍 Phase 2: enriching catalysts with Quartr events (primary) then FMP estimates (FMP_OK=<0|1>)`
 
 - Where catalyst dates are vague ("Q2 2026", "H2"), convert to approximate calendar dates
 - Identify catalysts that affect MULTIPLE theses (e.g., an earnings report from a major customer that affects several supplier theses)
 - Flag catalysts that are stale — events that appear to have already passed based on their dates vs today's date
-- **Enrich with upcoming earnings dates — FMP-first, web search fallback.**
+- **Enrich with upcoming events — Quartr `list_events` on Vault Active (30182) + Vault Monitoring (if seeded) is primary.** Covers earnings, CMDs, firesides, conferences, AGMs, trading updates, private SpaceX. FMP is kept only for consensus EPS/revenue *estimates* (Quartr has none). web search is the last-resort cap-20 path when both miss.
 
-  ### 2a. FMP universe call (when `FMP_OK=1` from Phase 0.3)
+  ### 2a0. Quartr watchlist events (primary — 2026-09-09)
+
+  📍 **Emit before**: `📍 Phase 2a0: Quartr list_events on watchlist 30182 (+ monitoring) TODAY → +90d`
+  ✅ **Emit after**: `✅ Phase 2a0: Quartr returned <N> events across <M> tickers`
+  ⚠️ **Emit on MCP miss**: `⚠️ Phase 2a0: Quartr MCP unavailable — downshifting to FMP universe calendar`
+
+  Per `.agents/skills/_shared/quartr.md`. `list_events` with `watchlistId: 30182` (and monitoring_id from `.data/quartr_watchlists.json` if set), `startDate=TODAY`, `endDate=+90d`, `order: asc`, `expand: ["documents", "expectedContent", "transcript"]`. Also `list_conferences` for the same window; conferences that list a book ticker become calendar rows (this is how GS Communacopia / Citi TMT show up).
+
+  Map each event to a thesis via `quartr_id:` / watchlist JSON. Record date, event type, eventId, whether a transcript is expected/available. Source label: `Quartr`.
+
+  Transcript-ready tag (Phase 4 Notes): `→ $transcript TICKER --event ID` once the event has a transcript (or on the reporting date for earnings). Never the old `→ $transcript TICKER once reported` form.
+
+  Tickers with no Quartr event in +90d queue for FMP estimates (2a) then web search (2b).
+
+  ### 2a. FMP universe call (when `FMP_OK=1` from Phase 0.3) — estimates + residual misses
 
   📍 **Emit before**: `📍 Phase 2a: calling FMP universe earnings calendar (TODAY → +90d)`
   ✅ **Emit after success**: `✅ Phase 2a: FMP returned <rows> earnings rows, matched <hits>/<active+monitoring> theses`
@@ -276,7 +290,7 @@ tags: [meta, catalyst-calendar]
 
 A portfolio heavy in `untested-no-trigger` means the theses lack falsification machinery entirely; a portfolio heavy in `untested-unmatched` means the machinery exists but has coverage holes. Do not collapse them into one bucket — the distinction is the whole point.
 
-**Earnings-within-14-days → `$transcript` prompt.** For any earnings event in the Next 2 Weeks table (Phase 2 enrichment supplied the date), tag its Notes cell `→ run $transcript TICKER once reported`. `$transcript` extracts management-language deltas + Q&A tone + trigger touches — the vault's highest-signal, most-underused earnings input (it has run once, ever). The catalyst calendar is the natural place to surface that a transcript will be pullable within days, so the earnings event actually gets ingested instead of passing unremarked. Collect these into the Phase 6.2 report as a `Transcript-ready this fortnight:` line.
+**Earnings-within-14-days → `$transcript --event` prompt.** For any earnings (or transcript-bearing) event in the Next 2 Weeks table, tag its Notes cell `→ $transcript TICKER --event ID`. Collect these into the Phase 6.2 report as a `Transcript-ready this fortnight:` line.
 
 **Month 2-3** (grouped by week)
 | Approximate Date | Ticker(s) | Event | Notes |
@@ -348,6 +362,6 @@ fi
 
 Report to user: next 2 weeks of catalysts, any dangerous clusters, and the list of theses with no catalyst (these need attention or pruning). Include one line summarizing the `_hot.md` update: `_hot.md: Active Research Thread refreshed; [K] no-catalyst tickers added to Open Questions.` Point the user to `[[_catalyst.md]]` for the full calendar tables (Next 2 Weeks, Weeks 3-4, Month 2-3, No Catalyst Identified, Stale Catalysts, Cross-Thesis Events).
 
-Add a `Transcript-ready this fortnight: [TICKER (date), …] — run $transcript after each reports` line whenever any earnings event lands in the next 14 days (from the Phase 4 tagging). Omit the line entirely when none do — no noise on quiet fortnights.
+Add a `Transcript-ready this fortnight: [TICKER --event ID (date), …]` line whenever any earnings/transcript-bearing event lands in the next 14 days. Omit the line entirely when none do — no noise on quiet fortnights.
 
 If Phase 2b's web search cap activated, surface the degraded-mode warning in the report header: `⚠️ FMP unavailable this run — calendar reflects top-20-by-conviction web search results; [N] tickers carry pre-existing thesis Catalysts data only. Re-run $catalyst when FMP is healthy for full refresh.`

@@ -8,7 +8,7 @@ sector: Blockchain & Stablecoins
 ticker: BTC-CRYPTO
 asset_class: commodity/currency
 fmp_symbol: BTCUSD
-key_metrics_last_refreshed: 2026-07-12
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # Bitcoin & Digital Assets — Structural Supply Deficit Meets Institutional Adoption Inflection
@@ -190,8 +190,8 @@ Stablecoins represent the most commercially successful blockchain application, w
 
 | Metric | Bitcoin (BTC) | Ethereum (ETH) | Solana (SOL) | Notes |
 |---|---|---|---|---|
-| **Price** | ~$63,963 | ~$1,800 (est.) | ~$82 | April 2026 |
-| **Market Cap** | ~$1.28T | ~$240B | ~$47B | |
+| **Price** | ~$80426.59 | ~$1,800 (est.) |
+| **Market Cap** | ~$1.61T | ~$240B |
 | **Supply Cap** | 21M (fixed) | Uncapped (net deflationary target) | Uncapped (~570M circulating) | BTC's fixed cap is unique |
 | **Annual Inflation** | 0.85% | ~0.22% (net) | ~5-6% | Post-Merge ETH lowest inflation |
 | **Staking Yield** | N/A (PoW) | 3.6-4.8% | ~6-7% | ETH yield competitive with declining rates |
@@ -340,7 +340,25 @@ The quantum transition creates three investable dynamics:
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.68T→~$1.61T (Δ-4.4). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Price** ~$81978.51→~$83932.56 (Δ2.4). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.66T→~$1.64T (Δ-1.4). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.67T→~$1.66T (Δ-0.7). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.51T→~$1.67T (Δ10.3). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20260930-003639)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Price** ~$63,963→~$75,637. Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20260917-005936).md]]
 ### 2026-04-15
 - [Initial thesis creation]: Synthesised 8 vault research notes + deep web research into commodity/currency-adapted thesis format. BTC ~$91K, ETF demand 2.7x daily supply, stablecoin market $318.6B ATH, GENIUS Act signed, CLARITY Act advancing — conviction set at medium.
 - [ZIP archive audit + imports]: 4 new research notes created from previously unimported conversations (Circle/BRICS geopolitics, AI regulation impact, Strategy preferred stock stack, ETH investment dynamics). All wikilinked — conviction unchanged.

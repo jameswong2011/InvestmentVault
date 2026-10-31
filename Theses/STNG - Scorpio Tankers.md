@@ -6,7 +6,8 @@ status: monitoring
 conviction: medium
 sector: Product Tankers & Maritime Shipping
 ticker: STNG
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 10447
 ---
 
 # STNG — Scorpio Tankers
@@ -158,8 +159,8 @@ During the Iran-Iraq Tanker War, 451 attacks were carried out on merchant vessel
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$3.99B | As of April 13, 2026 |
-| Stock Price | ~$80 | 52-week range: $30.63 - $81.85 |
+| Market Cap | ~$4.44B | As of April 13, 2026 |
+| Stock Price | $88.59 | 52-week range: $30.63 - $81.85 |
 | Fleet Size | 90 vessels | 34 LR2, 42 MR, 14 Handymax |
 | Avg Fleet Age | 10.1 years | Industry avg ~12-13yr; 17% of global fleet >20yr |
 | Net Cash | ~$334M | From $3.1B net debt in 2021 |
@@ -168,7 +169,7 @@ During the Iran-Iraq Tanker War, 451 attacks were carried out on merchant vessel
 | Q1 2026 TCE (LR2) | $51,000/day | Pool/spot rate |
 | Q1 2026 TCE (MR) | $32,000/day | Pool/spot rate |
 | Q1 2026 TCE (Handy) | $34,000/day | Pool/spot rate |
-| FY2025 Revenue | ~$938M | Q4: $252.7M (+31.5% YoY) |
+| FY2025 Revenue | ~$938.2M | Q4: $252.7M (+31.5% YoY) |
 | FY2025 Adj. EBITDA | ~$568M | Q4: $151.6M |
 | FY2026E EPS | $3.06-$11.10 | Wide range reflects scenario dependence |
 | P/NAV | ~0.9-1.05x | Compressed from 0.7-0.85x discount |
@@ -250,8 +251,32 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 - [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: Scenario: kinetic conflict extends ton-mile demand shock through 2026-2027; ceasefire kill-switch structurally removed
 - [[Research/2026-05-11 - Private Credit BDC Redemption Gating Wave - news]]: BDC redemption gating wave (Golub joins Blue Owl, BlackRock peers; 8.5–41% redemption requests; TCPC 19% NAV cut); confirms private-credit clockwork + 9.2% systemic-default-rate trajectory referenced in §Risks
 
-## Log
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Issue 01 — Hormuz AIS observability gap (PortWatch 1.1/day vs Kpler ~9.9 mb/d); cargo premium as missing-oil price
 
+## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$4.14B→~$4.44B (Δ7.2). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $84.92→$82.75 (Δ-2.6). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$4.29B→~$4.25B (Δ-0.9). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $85.63→$85.69 (Δ0.1). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$4.10B→~$4.29B (Δ4.6). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20260930-003641)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$4.36B→~$4.10B (-6.0%). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$3.99B→~$4.36B. Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$3.95B→~$3.99B. Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20260902-220924)]]
 ### 2026-04-15 (Comprehensive thesis rebuild)
@@ -305,3 +330,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 1 fails (commodity tanker cycle, not product optionalities). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-13
+- [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01 — Hormuz free-AIS PortWatch (~1.1 crossings/day Sep) vs Kpler ~9.9 mb/d crude; cargo premium (Dated−futures) as missing-oil price; Yanbu dark/reroute — tanker-throughput observability colour — conviction unchanged (medium).

@@ -201,6 +201,8 @@ Per [[Research/2026-06-05 - AI Silicon Shortage - N3 and Memory Constraint - dee
 
 8. **"No second" logic-leader thesis is structurally robust but financially fragile.** TSMC's dominance is real; the fragility is that the entire AI infrastructure buildout rests on one company's Taiwan operations. Portfolio implication: any long-foundry exposure needs a paired Taiwan-event hedge (long defense LMT/NOC, long INTC call spreads as US-based foundry optionality, or outright put premium on TSM).
 
+9. **TSMC's 2026–28 capex step-up is a supply response, not a margin peak — and it is the long-dated bear.** (2026-10-16) The Q3 call added a fourth new N3 fab, guided N2-family capacity to more than double in 2027 and A14 to be bigger than N2, while GM fell only to 66.4% on N2 ramp arithmetic; the market priced it as a peak (−1.8%). Wei's "no intention to leave food on the table for others" plus no secondary wafer market and a 5x-reticle CoWoS sole-source claim means TSMC controls allocation as well as price. The same capacity wave is what eventually ends scarcity rents (capital-cycle response); watch it as a 2028+ bear, not a 2027 event. Terafab: TSMC joins only as operator of its own lines ([[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]], [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]]).
+
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
 - **Models applied**: [[Generalist - Overview]] · [[Industry - Semiconductors]] · [[Lens - Value Layer Monopoly]]
@@ -210,6 +212,8 @@ Per [[Research/2026-06-05 - AI Silicon Shortage - N3 and Memory Constraint - dee
 - **Disconfirming check**: Models agree the boom is already a Taiwan fiscal event: hunt the bear: the windfall is spent as a one-off cheque and does not finance the next growth cycle before AI capex slows (same durability question as [[Macro & Technology/Sustainability of AI Capex]]). Single falsifier: FY growth revisions reverse and the FY2027 budget slips into new borrowing / defence share <3% GDP.
 
 ## Related Research
+
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]
 
 ### Vault research (sector-relevant)
 - [[Research/2026-05-11 - INTC - Institutional Equity Research - deep-dive]]: Intel Q1 2026 sixth-consecutive-beat ($13.58B rev, $0.29 non-GAAP EPS, IFS $5.4B rev / -$2.4B op loss); 18A "two quarters ahead of plan" cost target mid-2026; EMIB-T H2 2026 cost arbitrage ($900–1,000 CoWoS Rubin vs "low hundreds" EMIB); Diamond Rapids slipped 2026 → mid-2027; Apple preliminary 14A deal (WSJ May 8, +14% rally); Tesla Terafab 14A volume 2029; Microsoft Maia 2/3 $15B contract; Nova Lake >90% TSMC N2
@@ -249,7 +253,48 @@ Per [[Research/2026-06-05 - AI Silicon Shortage - N3 and Memory Constraint - dee
 - [[Research/2026-08-20 - TSM - TSPA US vs Taiwan Tech Podcasts - news]]: B2B Trust Economy vs Narrative Economy; no wafer print
 - [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Wafer + advanced packaging short into 2027
 - [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: N12 logic base die into SKH HBM4
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — TSMC 3nm >NT$400B 2H26 crown shift; AI tape-outs
+
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]
+
+- [[Research/2026-09-19 - Semis - Semi Doped MPC79 Conway Foundry Origins - deep-dive]]: Semi Doped MPC79/Conway — foundry/fabless split as deliberate invention (lambda rules, MPW, MOSIS), not Moore inevitability
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — 2027 CoWoS demand 2.63M WE; YE27 270k wpm (TSMC 180k); ASIC/CPU mix dilutes NVDA share to 49%
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: SemiAnalysis — CoWoS/packaging adjacency via NVL-domain inference map (foundry peripheral)
+
+- [[Research/2026-09-23 - TSM CRWV NVDA - Semi Doped Daily Update September 23 - news]]: Semi Doped 23 Sep — TechInsights Apple A20 Pro on TSMC N2 commercial proof
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION — Taiwan foundry moat as ecosystem time-to-HVM under localisation
+- [[Research/2026-09-26 - INTC TSM AMAT - SemiAnalysis Intel Panther Lake Teardown - deep-dive]]: SemiAnalysis — Panther Lake teardown; Intel 18A vs TSMC foundry bar
+- [[Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news]]: TSMC Chiayi +5 packaging → 10-plant hub; Phase II→2031; Phase III 198.65ha; packaging stays Taiwan vs overseas wafer
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]
+- [[Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news]]
+- [[Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news]]
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — allied foundries named displaced-demand beneficiaries of a China DUVi ban; SMIC 7nm weak
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]] — Goldman TSMC: N3 200k→220k / N2 140k→200k wpm end-2027/28; CoWoS 2.73M/3.48M wafers 2027/28; GM 67.5%/67.3% Q3/Q4 then 67.8% 2028; Texas after 2032; Terafab an "emerging competitor"
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]] — Semi Doped 5 Oct: Musk confirms TSMC early talks on the $119B Terafab; Intel still the only other named partner; TSM +1.13%, INTC down
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: SK hynix HBM base-die team evaluating Intel process (feasibility only; TSMC PDK switch cost)
+- [[Research/2026-10-08 - SPCX INTC TSM - Musk Rejects TSMC Terafab Takeover Intel 14A Sublease - news]] — Musk rejects a TSMC Terafab takeover ("we will build and run the fab"); Intel reaffirms its 14A role; TSMC at most a sublessee
+- [[Research/2026-10-09 - SPCX AMAT LRCX KLAC - Terafab JETI Four-Phase Up to 119B Eligible Investment - news]] — Terafab four-phase JETI; owner-run fab claim; sub-2nm via partners [1×]
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]] — Semi Doped 8 Oct: TSMC revenue +51% YoY; Siemens EDA agentic AI on TSMC nodes; muted stock reaction
+
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]] — Intel/Qualcomm CPU hikes as TSMC wafer+CoWoS pass-through; Rapidus/MediaTek 2nm fringe
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]] — TSMC Q3 $44.6–45.8B guide; 2026 $60–64B capex; Musk Terafab sublease colour
+- [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]] — TSMC Q3'26 call: capex step-up, extra N3 fab, N2 >2× 2027, CoWoS 5x sole-source, no secondary wafer market
+- [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]] — TSMC Terafab condition: TSMC-run lines only
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — Semi Doped 15 Oct: Q3 recap; Terafab 'run by TSMC'; ASML EUV price rises as pass-through
+- [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]] — Brokers: GM cut while revenue raised; overseas dilution 2pp → 3–4pp; 2028 EPS NT$165–217
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]] — MS: foundry mid-to-late cycle; TSMC OW NT$3,088
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]] — TSMC Arizona Fab 2 construction complete; Texas/TeraFab only if TSMC runs the fab; UBS $105B 2028 capex; Japan up to $21B for GF US complex
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]] — Samsung taps TSMC N3 for NVHBM base dies (first HBM-stage cooperation); Fab 18 ×2 N3 1H27/1H28, Arizona F2 3Q27, Kumamoto F2 2028; SF2 ~60% vs N3 >90% yield (industry est.)
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]] — Terafab: first ASML EUV mid-2027; Grimes phase 1 late 2029, volume mid-2030 on reported Intel 14A, behind Intel 14A HVM (2H28) and TSMC A12 (late 2029)
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Samsung M2800 modem to 2nm; Qualcomm evaluating Samsung 2nm for Snapdragon; Samsung 4nm capacity reorganised toward HBM base dies; TSMC Kaohsiung construction suspension
+
 ## Log
+
+### 2026-09-28
+- [[Research/2026-09-28 - NVDA - TSMC Chiayi Five More Packaging Plants - news]]: TSMC Chiayi +5 adv packaging plants (→10); Phase II by 2031; Phase III NSTC consult; most advanced packaging remains Taiwan-anchored — conviction/status unchanged on active theses.
+- [[Research/2026-09-26 - INTC TSM AMAT - SemiAnalysis Intel Panther Lake Teardown - deep-dive]]: SemiAnalysis Panther Lake teardown — Intel Foundry 18A shipped-leadership narrative stress-tested at die level vs TSMC competitive bar.
 ### 2026-04-22
 - Initial sector note created via subsector split from [[_Archive/Sectors/Semiconductors]] — pending prompt-fill of sector analysis sections.
 - Reordered sections: Active Theses moved to first position per Sector Template / CLAUDE.md §Sector Notes (MOC navigation goes first).
@@ -304,3 +349,77 @@ Per [[Research/2026-06-05 - AI Silicon Shortage - N3 and Memory Constraint - dee
 ### 2026-09-04
 - [[Research/2026-09-01 - NVDA 000660 LITE - Damnang AI Investment Map Tokens to Megawatts - deep-dive]]: Leading-edge wafer + advanced packaging still short into 2027 on shipment clock — no conviction/status change.
 - [[Research/2026-09-01 - NVDA 000660 - SemiAnalysis Korea Sovereign AI Nvidia Wins Hynix Loses - deep-dive]]: TSMC N12 as SKH HBM4 logic base die — annuity colour only — no conviction/status change.
+
+### 2026-09-10
+- [[Research/2026-09-07 - NVDA 285A AMD TSM - Semi Doped Daily Update September 7 - news]]: Semi Doped 7 Sep — TrendForce TSMC 3nm >NT$400B 2H26 to displace 5nm revenue crown on Apple/Nvidia/AMD AI tape-outs; advanced share >70% — no conviction/status change.
+
+### 2026-09-12
+- [[Research/2026-09-09 - TSM 000660 SNDK 285A NVDA NBIS - Semi Doped Daily Update September 9 - news]]: ASML formal High-NA + 12-inch mask commitments from TSMC (A10/A11 ~2030) and Samsung; Intel Foundry already running Panther Lake High-NA layers in HVM.
+
+### 2026-09-17
+- [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]: ABF Very Tight + High-NA 12" photomask coalition; GPU Balanced — packaging/memory bind before foundry CUDA capacity.
+- [[Research/2026-09-11 - ORCL TSM MU 000660 NVDA BE - Semi Doped Daily Update September 11 - news]]: Hyperscaler peer demand floors (ORCL/MSFT) as sustained CoWoS/advanced-node pull.
+
+
+### 2026-09-23
+- [[Research/2026-09-19 - Semis - Semi Doped MPC79 Conway Foundry Origins - deep-dive]]: MPC79 load test + Mead-Conway dimensionless rules + MOSIS pipeline — load-bearing origin of pure-play foundry operating system; Soft Semis industry-structure memory, not a TSMC print.
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]]: UBS — 2027 CoWoS demand 2.63M WE; YE27 270k wpm (TSMC 180k); ASIC/CPU mix dilutes NVDA share to 49% — conviction/status unchanged on active theses.
+
+### 2026-09-24
+- [[Research/2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive]]: Peripheral foundry/CoWoS color from MoE NVL-domain serving map
+
+### 2026-09-26
+- [[Research/2026-09-23 - TSM CRWV NVDA - Semi Doped Daily Update September 23 - news]]: Semi Doped 23 Sep — TechInsights confirms Apple A20 Pro on TSMC N2 in shipping iPhone 18 Pro — commercial-scale N2 yield with Apple anchor — conviction/status unchanged on active theses.
+- [[Research/2026-09-24 - TSM 000660 AMAT - SEMIVISION Taiwan Localization Supply Chain - news]]: SEMIVISION 24 Sep — localisation reframes foundry advantage as cluster response time / time-to-HVM, not subsidised fab count — conviction/status unchanged on active theses.
+
+### 2026-09-30
+- [[Research/2026-09-28 - META NVDA MU AMD - TrendForce Weekly Radar 003 Server CPU Muse - news]]: TrendForce 003 — Qualcomm/MediaTek/Apple A20 Pro on TSMC 2nm wave + panel-level packaging colour at 3D IC — leading-edge fill adjacency — conviction/status unchanged on active theses.
+
+### 2026-10-04
+- [[Research/2026-10-01 - LITE COHR TSM - PhotonCap Silicon Photonics Foundry Layer - deep-dive]]: PhotonCap — merchant PIC wafer starts + Photonics-SOI scarce; CPO accrues in TSM SoIC bonding not bare-wafer ASP — no conviction/status change.
+- [[Research/2026-10-04 - SPCX - Musk Confirms TSMC Terafab Talks - news]]: Musk confirms TSMC–Terafab Texas collab talks; Culpan most-likely own/operate colour; no node/capacity/timeline — foundry-ops optionality colour — no conviction/status change.
+- [[Research/2026-10-04 - 000660 DRAM - Micron NVHBM TSMC Foundry Base Die - news]]: Soft — Micron HBM4E/NVHBM base die believed on TSMC 3nm-class; logic-base-die foundry wallet into custom HBM — no conviction/status change.
+
+### 2026-10-05
+- [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]]: Soft — CTS DUVi ban push names TSMC/Intel/Samsung as displaced-demand beneficiaries; SMIC 7nm yields weak in spring 2026 — parallel-market (Industry #16) colour — no conviction/status change.
+
+### 2026-10-07
+- [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]]: Goldman's TSMC path — capacity held, GM dip on N2 ramp then recovery, capex up on equipment inflation + Texas — keeps incremental leading-edge and CoWoS capacity in Taiwan through 2032; Terafab named an "emerging competitor" alongside Intel and Samsung for the 15 Oct call — no conviction/status change.
+
+### 2026-10-08
+- [[Research/2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news]]: Terafab tilts toward TSMC know-how — optionality for TSM, dilution (not exit) for Intel Foundry's anchor-customer story; TSMC 15 Oct call is the next read — no conviction/status change.
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: an Intel base-die feasibility look by SK hynix is the first memory-customer probe of IFS for HBM; PDK-switch cost keeps HBM4/4E base dies at TSMC — no conviction/status change.
+- [[Research/2026-10-08 - SPCX INTC TSM - Musk Rejects TSMC Terafab Takeover Intel 14A Sublease - news]]: reverses the 10-05 "Terafab tilts toward TSMC know-how" read at the announced-structure level — Intel 14A licence + self-operation, TSMC capped at tenant, and Intel's role may be licence-only (IFS revenue unclear). Cross-thesis: TSM optionality read weakened, INTC CLOSE leg evidence-away (both logged) — no conviction/status change.
+### 2026-10-09
+- [[Research/2026-10-09 - SPCX AMAT LRCX KLAC - Terafab JETI Four-Phase Up to 119B Eligible Investment - news]]: Terafab filings claim sub-2nm-class via partnerships; owner-operator path (Musk) with optional foundry sublease — still no process partner contract.
+
+### 2026-10-10
+- [[Research/2026-10-08 - 000660 NVDA TSM - Semi Doped Daily Update October 8 - news]]: TSMC +51% YoY AI demand; growth largely priced; Siemens EDA agentic flow colour.
+
+### 2026-10-13
+- [[Research/2026-10-12 - NVDA NBIS TSM VICR - Semi Doped Daily Update October 12 - news]]: Intel/Qualcomm CPU hikes as TSMC wafer+CoWoS pass-through; Rapidus/MediaTek 2nm fringe
+- [[Research/2026-10-12 - 000660 DRAM NVDA SPCX - TrendForce Weekly Radar 005 - news]]: TSMC Q3 $44.6–45.8B guide; 2026 $60–64B capex; Musk Terafab sublease colour
+
+### 2026-10-16
+- [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]]: Q3 GM 66.4%, Q4 $52.3–54.3B, FY26 ~44%, extra Tainan N3, N2 >2× 2027, CoWoS 5x sole-source + EMIB-T backup, High-NA 2030; investor heuristic #9 added; cross-thesis sweep: INTC 18A/EMIB-T leg weakened at the packaging layer (logged on INTC via Terafab entry), no foundry peer contradicted.
+- [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]]: TSMC must run any Terafab fab → two-operator campus; Texas optionality for TSM, 14A-coexistence fork for INTC.
+
+### 2026-10-17
+- [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]]: confirmatory Q3/Terafab recap; ASML EUV price rises and 2029–30 slot rationing are a cost TSMC passes through and an allocation lever for whoever holds slots ('T' customer hint = Terafab per Culpium, one outlet); no foundry peer contradicted.
+
+### 2026-10-18
+- [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]]: first sell-side read that price lags node/location cost; concurrent multi-node demand (N2 3%→8%, N3 30%→33%).
+- [[Research/2026-10-17 - 000660 NVDA NBIS SNDK 285A AMAT LRCX KLAC - Morgan Stanley Hyperscaler Capex Growth Peaking Memory Late Cycle - analyst-report]]: supportive positioning frame.
+
+### 2026-10-19
+- [[Research/2026-10-16 - AMAT BESI NBIS TSM 000660 - Semi Doped Daily Update October 16 - news]]: Arizona Fab 2 to tool-in and TSMC's 'run it ourselves' condition on TeraFab extend the US build on TSMC's terms; Japan's up-to-$21B GF offer adds subsidised duplication (Industry #15).
+- [[Research/2026-10-18 - 000660 NVDA DRAM TSM MU - Nvidia Custom HBM Samsung TSMC 3nm Base Die - news]]: NVHBM base dies on TSMC N3 for all three memory vendors add a new logic-die demand line to N3 (Fab 18 ×2 1H27/1H28, Arizona F2 3Q27, Kumamoto F2 2028); Samsung Foundry SF2 (~60% vs N3 >90% yield, industry est.) is validating as overflow; the N3 "allocation ceiling" shared with HPC/smartphone is the bottleneck flag. Cross-thesis sweep: TSM validates; no peer contradiction.
+
+### 2026-10-20
+- [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]]: Terafab re-anchors to a copied Intel 14A process on conventional EUV (no FEL), at least 1.5 years behind Intel's own HVM and behind TSMC A12, which is in tension with Wei's 'TSMC must run it'; both operator stories stay live. Cross-thesis sweep: INTC validates (external 14A use); TSM operator-role read challenged but not a named TSM assumption.
+
+### 2026-10-21
+- [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]]: N3 co-binding with HBM; CoWoS sized to front-end wafers; supportive for TSM 2027 capex ≥$70B leg.
+
+### 2026-10-23
+- [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Samsung Foundry back in contention for high-volume flagship mobile logic (M2800 modem 2nm; Qualcomm evaluating SF2 for Snapdragon — evaluation, not a win) and redeploying 4nm toward HBM base dies [1×]. Cross-thesis sweep: [[Theses/TSM - Taiwan Semiconductor]] "no second" at mobile logic — touched, not contradicted yet (Outstanding Question added on TSM). TSMC Kaohsiung scaffolding collapse suspended some construction (not a fab delay as reported).

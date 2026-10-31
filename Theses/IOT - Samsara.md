@@ -7,7 +7,8 @@ conviction: medium
 sector: Industrial IoT & Connected Operations
 ticker: IOT
 source: Vault research synthesis + web search (investor.samsara.com, G2, SaaStr, MIT News, IDC, Samsara Safety Report)
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-10-29
+quartr_id: 11346
 ---
 
 # IOT — Samsara
@@ -151,8 +152,8 @@ Safety is both the primary customer value proposition and a regulatory tailwind.
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ~$39 | Down ~40% from 52-wk highs |
-| Market Cap | ~$22.5B |  |
+| Stock Price | $43.30 | Down ~40% from 52-wk highs |
+| Market Cap | ~$25.4B |  |
 | FY2026 ARR | $1.89B | +30% YoY |
 | FY2026 Revenue | $1.6B | +30% YoY |
 | Q4 FY2026 Revenue | $444.3M | +28% YoY |
@@ -249,7 +250,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (physical-
 ---
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $43.56→$43.30 (Δ-0.6). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261029-013328)]]
 
+### 2026-10-22
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$24.2B→~$25.5B (Δ5.4). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $40.72→$41.86 (Δ2.8). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $38.58→$40.72 (Δ5.5). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261008-014025)]]
+
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$22.6B→~$22.3B (Δ-1.5). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20260930-003640)]]
+
+### 2026-09-24
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$23.9B→~$22.6B (-5.6%). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$39→~$41. Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20260917-005936).md]]
 ### 2026-09-02
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$21.2B→~$22.5B. Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20260902-220601)]]
 ### 2026-04-15

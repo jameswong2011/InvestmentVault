@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: 6146
 source: vault synthesis — [[Sectors/Semiconductor Capital Equipment]] + [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]] + [[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]] + DISCO Q1 (Apr–Jun 2026) results (reported 2026-07-23) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-08-16
+key_metrics_last_refreshed: 2026-10-29
 ---
 
 # 6146 — DISCO
@@ -113,11 +113,11 @@ DISCO Corporation (founded 1937 as a grinding-wheel maker; Tokyo Stock Exchange:
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥7.10T (~$48B) | Price ¥65,470 (Aug 14, 2026); 52-wk range ¥37,260–¥91,680 (~60% peak-to-trough) |
-| EV/Revenue | ~14–15x TTM (¥461B) | Net cash (large cash/securities, negligible debt) → EV ≈ market cap − net cash |
-| Revenue Growth | +15.2% TTM; +11% FY-Mar26; +26% YoY Q1 (Apr–Jun 26) | Accelerating on HBM/AI; Q2 shipment guide ¥141B (+4% q/q) |
-| Gross Margin | ~65–70% | Among the highest in semicap; consumables mix lifts the blend (op margin ~38–40%) |
-| FCF Yield | ~1.5% (est.) | ~31% net margin, low capex intensity; growth-stage, not a cash-return story |
+| Market Cap | ~¥5.68T | Price ¥65,470 (Aug 14, 2026); 52-wk range ¥37,260–¥91,680 (~60% peak-to-trough) |
+| EV/Revenue | ~12.9x | Net cash (large cash/securities, negligible debt) → EV ≈ market cap − net cash |
+| Revenue Growth | +11.1% YoY | Accelerating on HBM/AI; Q2 shipment guide ¥141B (+4% q/q) |
+| Gross Margin | ~71.2% | Among the highest in semicap; consumables mix lifts the blend (op margin ~38–40%) |
+| FCF Yield | ~0.0% | ~31% net margin, low capex intensity; growth-stage, not a cash-return story |
 | Trailing / Forward P/E | ~48.8x / ~34.1x | Forward < trailing = consensus expects strong EPS growth; sector median ~30–45x |
 | Consumables % of revenue | ~30–35% | The annuity leg; beat forecast in Q1 while equipment missed |
 | Customer concentration | Diversified (whole chip industry) | The anti-ALAB: no single-anchor binary; China OSAT ~35% of Q1 mix |
@@ -209,10 +209,36 @@ The world where this loses money is paying a compounder multiple for a business 
 - [[Theses/NVDA - Nvidia]]: the demand engine behind HBM/CoWoS/CoPoS content growth
 - [[Theses/TSM - Taiwan Semiconductor]]: advanced-packaging (CoWoS/SoIC/CoPoS) volume driver; shared Taiwan tail
 - [[Theses/ALAB - Astera Labs]]: fellow AI-infrastructure picks-and-shovels; instructive contrast on concentration (ALAB single-customer / priced-franchise → low conviction vs DISCO diversified monopoly → medium)
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: W2W bonding for DRAM cell/peripheral separation, possibly as early as next year in the expert's framing — thinning/grinding exposure [VB read]
 
 ## Log
+### 2026-10-29
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Gross Margin ~70.6%→~71.2% (Δ0.57). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261029-013328)]]
+
+### 2026-10-22
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥6.30T→~¥5.81T (Δ-7.8). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261022-012552)]]
+
+### 2026-10-15
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥6.66T→~¥6.30T (Δ-5.4). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261015-012702)]]
+
+### 2026-10-08
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥6.23T→~¥6.66T (Δ6.9). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261008-014025)]]
+
+
+
+### 2026-09-30
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: EV/Revenue ~11.4x→~12.9x (Δ13.1). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20260930-003638)]]
+
+### 2026-09-24
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥5.53T→~¥5.69T (+2.8%). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20260924-011202)]]
+
+### 2026-09-17
+- Numbers refresh: 5 metrics updated, 2 material. Largest Δ: Market Cap ~¥7.10T (~$48B)→~¥5.53T. Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20260917-005936).md]]
 ### 2026-08-16
 - Initial thesis created. Conviction: medium — DISCO is a rare whole-industry back-end monopoly (~70–80% dice/grind/polish) with a ~30–35% consumables annuity (beat while equipment missed in Q1), diversified customers (the anti-ALAB), ~70% GM and net cash, and content-per-wafer that compounds on every AI packaging transition (HBM 16→24-Hi, hybrid bonding, CoPoS, SiC Kabra). Medium not high because the entry offers no margin of safety: ~48x trailing on a stock whose 52-wk range is ¥37,260–¥91,680 (~60% peak-to-trough) — the market still trades it as a high-beta AI-cycle instrument, the de-cyclicalization thesis is unproven through a downturn, and China is simultaneously the biggest buyer (35% Q1) and the coming low-end competitor. → HIGH on a valuation reset or annuity-proven de-cyclicalization; → LOW if consumables prove utilization-linked. Status: draft (promote via /status 6146 status draft→active).
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: 34x fwd already prices AP/SiC conversion); [MC-7] product-org at 5.5k. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-10-08
+- [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: draft — if DRAM POC lands, W2W bonding adds thinning/grinding steps per DRAM wafer [VB read, est.; timing per one engineer's view] — conviction unchanged (medium).
