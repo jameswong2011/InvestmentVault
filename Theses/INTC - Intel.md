@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: INTC
 source: Intel Q1 2026 earnings (April 23, 2026), Lip-Bu Tan turnaround strategy + Tesla 14A customer (April 2026), US government 10% equity stake (Aug 2025), Nvidia $5B investment (Sept 2025 / closed Dec 2025), SoftBank $2B investment (Aug 2025), web research April 2026
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 4689
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
@@ -193,12 +193,12 @@ The structural conflict (IDM running merchant foundry while competing with found
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$494B | Post NVDA/SoftBank/USG issuance; May 2026 |
+| Market Cap | ~$275B | Post NVDA/SoftBank/USG issuance; May 2026 |
 | Share Price (May 9, 2026 close) | ~$109 | 52-wk range $18.97–$133.48; +30–60% above thesis-date $82.73 |
 | Shares Outstanding | ~5.03B | Diluted; ~5.16B fully-diluted incl. warrants |
 | EV/Revenue (TTM) | ~11.1x | TTM revenue ~$55B; EV ~$555–600B |
 | EV/EBITDA NTM | ~25.8x | vs TSMC 13.1x |
-| Forward P/E | ~59.9x | vs TSMC 22x, AMD 45x |
+| Forward P/E | ~34.5x | vs TSMC 22x, AMD 45x |
 | Sell-side consensus target | ~$66 (range $25–$118) | ~50% below current; HSBC $95 (most bullish) still ~15% below May 9 close |
 | SOTP fair value (illustrative) | $43–73 / share | Products 4–6x 2027E ($180–270B) + Foundry 2–5x + asset value ($40–100B) + Altera 49% (~$4B) + Mobileye residual (~$1B) − net debt; 60%+ below current at lower bound |
 | Q1 2026 Revenue | $13.58B (+7% YoY) | Sixth consecutive beat |
@@ -265,6 +265,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - **Multiple compression scenario**: AT 30x forward earnings on $1.50 EPS (no Coral Rapids recovery, foundry loss extending), share price = $45, ~45% downside from current. 24/7 Wall St. bear case framing of "$60–80B market cap" implies $12–16/share, 80%+ downside in extreme execution-failure scenario.
 - **Paisner shareholder lawsuit (filed March 2025) succeeds in voiding the USG 10% stake** on fiduciary-breach grounds tied to Trump's August 7, 2025 demand for Tan's resignation. Removes the structural floor and forces the equity buyer set to re-underwrite Intel as a foundry-execution bet rather than a sovereign-backed entity. Remote but discrete legal-overhang risk; Bloomberg Law tracking ongoing.
 - **Triggering event window**: Q4 2026 yield disclosure + 14A external customer commitments by H1 2027 are the binary tests. The Apollo Fab 34 buyback ($14.2B announced April 1, 2026, funded with cash + ~$6.5B new debt) consolidates control of the most advanced EUV-capable fab under Tan's "no blank checks" doctrine but tightens the cash cushion; any combination of a yield miss + IFS customer slip + DCAI deceleration now lands with less balance-sheet runway than the August 2025 starting point.
+- **Revenue now capped from both ends (added 2026-11-01):** servers are supply-gated (Intel 3 yields, advanced organic substrates for EMIB, Fab 28) "throughout 2027 and into 2028", while client is demand-gated by memory prices (industry PC units −12% 2026 / −10% 2027; client revenue down >20% QoQ in Q4). Capex keeps rising (~$20B FY26, "up strongly" 2027) and the CFO does not expect positive FCF in 2027 — the turnaround is being financed through both constraints. STH channel colour has demand shifting toward AMD 192-core Turin with no direct Intel answer ([[Research/2026-10-30 - INTC 000660 SNDK DRAM AMAT LRCX KLAC NVDA - Intel Q3 2026 Earnings Data Center Up 78pct PC Units Down 12pct on Memory Q4 Guide Miss Fab 28 - earnings]]).
 
 ## Catalysts
 
@@ -278,7 +279,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 | **H2 2026** | EMIB-T launches (120×180mm 24-HBM-stack packaging at $1B+ per customer revenue trajectory) | + on EMIB external $1B+ per customer materializing |
 | **Q3 2026** | Jaguar Shores launch (AI accelerator rack-scale) | + on shipping; - on delay |
 | **Q3 2026** | Clearwater Forest (Xeon 6+ E-core) commercial availability | + on competitive vs AMD Bergamo |
-| **Late Oct 2026** | Q3 2026 earnings + 18A yield commentary (full-yield disclosure window) | Critical proof point |
+| ~~**Late Oct 2026**~~ | ~~Q3 2026 earnings + 18A yield commentary (full-yield disclosure window)~~ → Resolved 2026-10-29/30: revenue $16.5B (+21%), DCAI $7.3B (+78%, 41.5% OM), CCPG $8.1B (−5%), Foundry loss −$1.9B (narrower); Q4 guide $15–16B / $0.25 vs $17.1B / $0.43 consensus incl. ~$300M Fab 28 hit; stock −25% premarket. No 18A yield figure in the sources (18A steered to DC pending substrates) ([[Research/2026-10-30 - INTC 000660 SNDK DRAM AMAT LRCX KLAC NVDA - Intel Q3 2026 Earnings Data Center Up 78pct PC Units Down 12pct on Memory Q4 Guide Miss Fab 28 - earnings]]) | test deferred to Q4 print |
 | **H2 2026** | Google IFS commitment confirmation | + on validation; quiet on absence |
 | **Late Jan 2027** | Q4 2026 earnings + 18A yield disclosure for FY2026 | Binary credibility test |
 | **H1 2027** | Lip-Bu Tan 14A external customer firm decision (per Tan) | Binary 14A continuation test |
@@ -289,6 +290,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 | **Ongoing** | US-China tariff regime + Taiwan tail | + on geopolitical premium for US-domiciled IDM |
 | **Ongoing** | Mobileye + Altera further divestitures (~$12B Mobileye / ~$4B Altera 49% residual still monetizable) | + on cash; - on capital-constraint signaling |
 | **Ongoing** | AMD EPYC server share trajectory: **41.3% Q4 2025 confirmed** | - if crosses 50% in any quarter through 2026 (now a 2026 base case, not tail) |
+- **Naming the first 18A-P customer (added 2026-11-20):** Lip-Bu Tan says Intel 'just signed the first customer' for 18A; CTO Pushkar Ranade says it is on 18A-P. The customer is unnamed, and Socionext already announced 18A-P design work in August. Microsoft is the first company to announce Intel EMIB packaging for its first-party Azure silicon, under a long-term deal that includes multiyear Xeon supply with Diamond Rapids. TrendForce chatter puts 18A yields at about 70% [1×: Semi Doped; yield unconfirmed] ([[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]). The customer's name and volume are the next test.
 
 ## Risks
 
@@ -307,6 +309,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 8. **Geopolitical tail materialization changes the entire cycle**. Taiwan invasion / blockade per [[Research/2026-04-19 - TSM - Stress Test]] would benefit Intel's positioning eventually but cause 30–50% drawdown in the near-term as all semiconductors derate.
 9. **Tariff regime escalation** (Trump 2025 + ongoing) creates input-cost disruption that Intel partially absorbs.
 10. **Insider / cap-table dynamics**. Government 10% + Nvidia 4.4% + SoftBank ~2% are passive holders; if any signals exit (Nvidia post-Feynman 2028, government post-2030 if 18A succeeds), market reads as confidence loss.
+- **EMIB-T TPU chatter vs a shareholder suit (added 2026-11-17):** Kuo says OpenAI and Anthropic orders extend Google TPU visibility to 2029 and that TPU v9 onward uses Intel EMIB-T packaging [1×: Kuo, unconfirmed], a positive for the Foundry packaging leg. The offset is a shareholder suit filed after Intel's 29% one-day drop. No trigger touched ([[Research/2026-11-16 - NVDA 000660 TSM NBIS CRWV INTC - Semi Doped Daily Update November 16 - news]]).
+- **Passed over for the TPU 8TX confidential-compute host (added 2026-11-18):** Google chose AMD EPYC/SEV over Intel TDX for the secure TPU head node; the hosts guess security history (Vik) or supply doubts (Austin) [1×: Semi Doped hosts, speculative]. Austin's 'come on, Intel, EMIB, get in the game' implies EMIB is not in TPU packaging today, which sits against the 17 Nov EMIB-T TPU chatter. Adverse colour for the server-share leg; no share print, nothing fires. See [[Research/2026-11-17 - AMD ARM 2454 NVDA INTC - Semi Doped Google Built Two New TPUs 8i Max 8TX - video-transcript]].
+- **EMIB-T yield chatter goes the other way (unconfirmed, added 2026-11-21):** Industry Chatter says Google tested Intel's EMIB-T packaging for its next TPUs, found yields short of target, and asked TSMC for help again [1×: MoneyDJ / Newsquawk; unconfirmed] ([[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]]). This contradicts the 16 Nov EMIB-T TPU chatter logged as support for the packaging leg and the Insight that Foveros + EMIB are architecturally competitive with CoWoS (surfaced, not merged). No 18A yield or customer-commitment trigger is touched.
 
 ## Conviction Triggers
 
@@ -377,12 +382,42 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang names Intel among L3 device-compute suppliers; no share data
 - [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
 - [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]] — Semi Doped 28 Oct roundup: Broadcom $63B Anthropic XPU RVS reframed as collateral quality (custom-XPU resale market is a handful of buyers vs merchant GPU); CXMT HBM3E at 20–30% yield, China-only, 4F² vs SK hynix EUV 6F²; SK hynix $75B return programme (Bloomberg $45B, unreconciled); Oracle adds TPU/Cerebras/SambaNova for 2027 plus expanded Vera Rubin; SEMCO 8x AI MLCC demand and ABF pricing lever; ASMI 2027 target +~24% [1×: Semi Doped]
+- [[Research/2026-10-28 - INTC TSM MRVL 000660 - Semi Doped Intel Foundry Ravi Mahajan EMIB History - video-transcript]] — Semi Doped podcast with EMIB inventor Ravi Mahajan (Intel Foundry): EMIB's hard yield step is thin-bridge embedding plus mixed-pitch thermo-compression attach (substrate/assembly), not bridge silicon; foreign-foundry dies 'conceptually very similar'; interposer area scales with die area vs EMIB panel-scalable (16–20 bridges per package); EMIB-T 'will take a lot more work'; no yield/cost/capacity numbers, sponsored + inventor bias
+- [[Research/2026-10-30 - INTC 000660 SNDK DRAM AMAT LRCX KLAC NVDA - Intel Q3 2026 Earnings Data Center Up 78pct PC Units Down 12pct on Memory Q4 Guide Miss Fab 28 - earnings]] — Intel Q3 2026: $16.5B (+21%), DCAI +78%, CCPG −5%, Foundry −$1.9B; Q4 guide $15–16B vs $17.1B; PC units −12%/−10% on memory; server CPU +30% 2026/2027 supply-gated into 2028; capex $20B → up strongly 2027; no positive FCF 2027; Fab 28 ~$300M
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]] — Semi Doped 30 Oct daily: Nvidia credit support on Nscale's $45B Anthropic contract tied to a ~$35B Nscale IPO (FT); Samsung Q3 ₩107.4T OP with device loss; Intel −23% on guide; TSMC buying 2 AUO fabs for CoWoS; SEMCO 8 MLCC LTAs >₩5T, Murata ¥1T; Hanmi ₩90.8B OP at ~50% margin on TC bonders + SK Hynix decade-alliance plaque
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]
+- [[Research/2026-11-10 - NVDA AMD TSM ONTO AVGO - Semi Doped Daily Update November 10 - news]] — Semi Doped 10 Nov: EPYC host in TPU 8tx and at >10 hyperscalers; Rapidus 2nm SRAM slip
+- [[Research/2026-11-11 - SPCX 000660 SNDK LRCX - Terafab Targets 1M Wafers Month 700k Memory DRAM HBM - news]] — El Chapuzas/TrendForce via Nikkei: Terafab targets ~1M wpm by 2032, ~700k for memory; Musk-stated mass production Q3/H2 2028 (conflicts with 2026-10-19 mid-2030 volume-fab read); no partner, node or POs
+- [[Research/2026-11-11 - NVDA CRWV TSM AMD NBIS - Semi Doped Daily Update November 11 - news]] — Semi Doped 11 Nov: AMD claims Zen 6 EPYC 2.2× a Xeon 6980P system on a standard integer benchmark; Meta lead customer
+- [[Research/2026-11-12 - NVDA AMD ARM INTC - Semi Doped Jensen Huang Resigns - video-transcript]] — Semi Doped podcast: Huang resigns, Kress interim; near-term demand intact, medium-term entropy risk; succession list (Buck, Haas; Su/Tan/Cook ruled out) [opinion]
+- [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]] — Semi Doped Daily 13 Nov: DOJ probes incl. an antitrust probe aimed at Nvidia itself [1×: Semafor]; ≥4 export bills (overseas GPU-rental ban, allied tool pressure) aimed at the NDAA; SemiAnalysis >1.5GW restricted Nvidia chips in China [1×]; Huang testimony expected before Thanksgiving; AMAT 2027 WFE >+30% vs bullwhip caveat; Cisco FQ1 $18.5B, hyperscaler AI target $9B; Nebius/Cerebras both blame land/power/construction; Advantest 10,000 testers/yr pulled to end-2027 [Nikkei; Digitimes]; Samsung in talks to buy Modine [1×: Bloomberg]; Marvell adds Lam CFO Bettinger to board
+- [[Research/2026-11-16 - NVDA 000660 TSM NBIS CRWV INTC - Semi Doped Daily Update November 16 - news]] — Semi Doped 16 Nov: Kuo TPU v9+ on EMIB-T to 2029 (unconfirmed); shareholder suit after −29% day
+- [[Research/2026-11-17 - AMD ARM 2454 NVDA INTC - Semi Doped Google Built Two New TPUs 8i Max 8TX - video-transcript]] — Semi Doped episode: Intel TDX passed over for TPU 8TX host; EMIB not yet in TPU packaging per the hosts.
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]] — Semi Doped 19 Nov: Micron 75% of 2027 production sold, customers negotiating 2028, 26 supply/collaboration agreements backed by $32B of upfront cash and commitments with take-or-pay terms and pricing bands, 2027–28 'even tighter' than 2026; Intel's first (unnamed) 18A-P customer and Microsoft's EMIB/Xeon deal; remote-access rule hitting Alibaba, Tencent and Datasection (forecast −89%); Anthropic's $107.3B raise and its risk factor on providers' third-party chip financing; unconfirmed chatter: Heidrick & Struggles approached Arm's Rene Haas, Anthropic renting another 10 GW from SpaceX.
+- [[Research/2026-11-20 - AMAT LRCX KLAC 000660 - Morgan Stanley Says 300B 2028 WFE Target May Fall Short - news]] — Morgan Stanley (17 Nov): WFE +39%/+38%/+19% → ~$163.6B/$225.5B/$266–269B (2028 raised from $254B), short of the $300B street number because the tool supply chain would need ~2.5x capacity; DRAM is half the gap ($79.5B vs $95B); big-four DRAM adds ~450k/445k wpm in 2027/28; 2027 NAND WFE cut to $22.8B, 2027 NAND demand +23% vs supply +30%; advanced logic ~$92B [BigGo; growth path 2 sources]
+- [[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]] — Semi Doped 20 Nov: remote-access rule reaches foundries (TSMC halts affected Chinese designs at 16nm and below without licences, 28/40nm without HBM or advanced packaging; TSMC and Samsung delay some China shipments); SK hynix converts ¥129B Kioxia CBs for a votable ~14.1% stake (close 4 Dec, 15% voting cap to 2028); SpaceX $32B bonds in a $40B+ Apollo-trust lease package for ~$47.3B of Vera Rubin NVL72 at 8.26%; Hunterbrook alleges IEIT kept loading AMD firmware (AMD −7.7%); Mast licence data and California AG subpoena of Nvidia; Samsung puts HBM developer Hwang Sang-joon in charge of memory; unconfirmed chatter on Google EMIB-T yields, SK hynix Besi bonders, Zen 6 on N2X.
+- [[Research/2026-11-23 - TSM AMAT LRCX KLAC MU NVDA - Viks Where Are We in AI Now Tasks Not Tokens - deep-dive]] — Vik's Newsletter (22 Nov, post-TomorrowX): Druckenmiller 'least 12-month clarity in ~50 years', infrastructure a tactical trade on washed-out positioning but no longer the engine, 'tasks, not tokens'; Vik calls bottleneck hunting over and favours TSMC (capex conservatism), WFE and perf-per-watt; cites SemiAnalysis 2030 capex ~$1.5T → ~$900B [1×]; Vik: Intel lacks durable moat, sustained demand and execution today (opinion).
+- [[Research/2026-11-29 - NVDA TSM MRVL AVGO - DIGITIMES 2027 CoWoS Demand 2p165M Wafers TSMC 85p8pct of AI Accelerator Packaging Broadcom MediaTek 393k - news]] — DIGITIMES via Taiwan press: 2027 TSMC CoWoS customer demand ~2.165M wafers (~180k/month), TSMC 85.8% of AI-accelerator packaging; Broadcom + MediaTek ~393k ≈ Nvidia's ~400k increment; vs Nomura ~1.81M capacity → ~355k gap [est.]; Marvell not named [1× origin]
+- [[Research/2026-11-29 - 000660 MRVL - Google TPU v10t Custom HBM5 512GB MediaTek Base Die TSMC A14 Intel EMIB-T 2028 - news]] — KGI (10 Nov) + Korean exclusive via PBX Science: Google TPU v10t (2028/29) custom HBM5 up to 512GB (~2.7× Ironwood), MediaTek candidate for base die + SerDes, TSMC A14 compute die, Intel EMIB-T packaging; no stacked-DRAM vendor named [1× broker origin]
 
 ## Legacy Callouts
 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$293B→~$275B (Δ-6.2). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$309B→~$293B (Δ-5.1). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$322B→~$309B (Δ-4.0). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 2 material. Largest Δ: Market Cap ~$494B→~$322B (Δ-34.9). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$485B→~$494B (Δ1.9). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261029-013328)]]
 
@@ -495,3 +530,48 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Vik/Austin: TSMC prices CoWoS at will only while EMIB-T is yield-uncompetitive; +20% CoWoS widens the EMIB cost gap → lands on the advanced-packaging row (#2 emerging, sub-scale); Classiq quantum-software deal colour — 18A / Maia 2 / 14A / foundry triggers untouched — conviction unchanged (low).
 - [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: OCI HGX NVL8 Rubin clusters on dual Xeon 6 hosts support the 'Nvidia $5B = x86 supply guarantee' reading; standalone Vera >2x dual Xeon 6980P Stream bandwidth makes the host role contestable next generation — conviction unchanged (low).
 
+### 2026-10-31
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]]: host-CPU attach argument only; Maia 300 demo is adjacent to the Maia trigger family — checked, not fired — conviction unchanged (low).
+- [[Research/2026-10-28 - INTC TSM MRVL 000660 - Semi Doped Intel Foundry Ravi Mahajan EMIB History - video-transcript]]: EMIB inventor places the hard yield step in bridge embedding + mixed-pitch attach (substrate/assembly), independent of Intel wafer yield; foreign-foundry dies 'conceptually very similar' → challenges §Industry Context 'packaging-only foundry pivot is not a real strategic option' (reason 1). PROPOSAL only, not rewritten: move 'foreclosed' to 'materialising, yield-gated' alongside the Google TPU packaging bookings; reason 2 (CHIPS 50.1%) untouched. Soft schedule-risk flag on Catalysts 'H2 2026 EMIB-T launches' ('will take a lot more work', ambiguous). Sponsored, inventor bias, no numbers — conviction unchanged (low).
+
+### 2026-11-01
+- [[Research/2026-10-30 - INTC 000660 SNDK DRAM AMAT LRCX KLAC NVDA - Intel Q3 2026 Earnings Data Center Up 78pct PC Units Down 12pct on Memory Q4 Guide Miss Fab 28 - earnings]]: Q3 catalyst resolved + Bear bullet — DC demand > supply into 2028, client crushed by memory, guide miss partly Fab 28; trigger check: CLOSE 'IFS Q4 loss >$3B' not touched (Q3 −$1.9B, narrowing); LOW 'AMD >50% share' touched qualitatively by STH Turin colour, not fired (no share number); 18A yield untested — conviction unchanged (low).
+
+### 2026-11-02
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]]: restates Q3 print (−23% AH on guide); Austin flags server CPU supply shortfall for many quarters. LOW leg (AMD EPYC share >50%) touched, not fired — no share figure; CLOSE legs untouched — conviction unchanged (low).
+
+### 2026-11-07
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]: EMIB substrate short persists despite Ibiden prepay; industry est. ~45% EMIB substrate yield; ~40% capacity add mostly H2'27 — binds server CPU shipment growth — conviction unchanged (low).
+
+### 2026-11-11
+- [[Research/2026-11-10 - NVDA AMD TSM ONTO AVGO - Semi Doped Daily Update November 10 - news]]: EPYC as TPU 8tx host and across >10 hyperscalers is another adverse datapoint for the LOW leg (AMD EPYC share >50%) — no share print, not fired; Rapidus slip restates how hard leading-edge ramps are (mild support for US-HQ alternative, cuts against 18A/14A timeline optimism) — conviction unchanged (low).
+- [[Research/2026-11-11 - SPCX 000660 SNDK LRCX - Terafab Targets 1M Wafers Month 700k Memory DRAM HBM - news]]: Terafab restates Intel 14A (plus 2nm via Jiji) logic participation; no new terms — conviction unchanged (low).
+
+### 2026-11-12
+- [[Research/2026-11-11 - NVDA CRWV TSM AMD NBIS - Semi Doped Daily Update November 11 - news]]: Adverse context for the LOW leg (AMD EPYC share >50%); no share print, leg not fired — conviction unchanged (low).
+
+### 2026-11-13
+- [[Research/2026-11-12 - NVDA AMD ARM INTC - Semi Doped Jensen Huang Resigns - video-transcript]]: Lip-Bu Tan named and dismissed as an Nvidia candidate; 'Intel just had a terrible quarter' and 'AMD crushing x86' are unquantified asides (EPYC-share LOW leg not tested) — weak, conviction unchanged (low).
+
+### 2026-11-14
+- [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]]: Weak, unconfirmed chatter: Lip-Bu Tan cites ~'2 billion' of Crescent Island purchases (currency unspecified) and sell-side counts seven EMIB-T engagements [1×: X posts]; no 18A-yield, foundry-revenue or EPYC-share datapoint, so no trigger leg moves — conviction unchanged (low).
+
+### 2026-11-17
+- [[Research/2026-11-16 - NVDA 000660 TSM NBIS CRWV INTC - Semi Doped Daily Update November 16 - news]]: EMIB-T TPU chatter supports the packaging leg; shareholder suit after the 29% drop added to Risks — unchanged.
+
+### 2026-11-18
+- [[Research/2026-11-17 - AMD ARM 2454 NVDA INTC - Semi Doped Google Built Two New TPUs 8i Max 8TX - video-transcript]]: Lost 8TX host socket (speculative reasons) and EMIB 'not in the game' remark are adverse colour; Risks bullet — weakened (mild), no trigger fired.
+
+### 2026-11-20
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]: First (unnamed) 18A-P customer and the Microsoft EMIB/Xeon deal support the foundry leg; ~70% 18A-yield chatter sits at the LOW threshold (<70%) and below HIGH (≥75% confirmed), so neither fires; the Microsoft deal is packaging, not Maia-on-18A — Catalyst — strengthened (mild), conviction unchanged (low).
+- [[Research/2026-11-20 - AMAT LRCX KLAC 000660 - Morgan Stanley Says 300B 2028 WFE Target May Fall Short - news]]: MS puts 2027 Intel WFE at ~$20.2B (+55%), one of the bank's upside scenarios that came true — context (capex intensity), no trigger touched — unchanged; conviction unchanged (low).
+
+### 2026-11-21
+- [[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]]: Google EMIB-T yields short of target, back to TSMC (unconfirmed) — Risks bullet; contradicts 16 Nov EMIB-T support (surfaced); no trigger touched — weakened (mild); conviction unchanged (low).
+
+### 2026-11-23
+- [[Research/2026-11-23 - TSM AMAT LRCX KLAC MU NVDA - Viks Where Are We in AI Now Tasks Not Tokens - deep-dive]]: Vik's verdict that Intel lacks durable moat, sustained demand and execution today is opinion and adds no evidence — Related Research only — unchanged; conviction unchanged (low).
+
+### 2026-11-29
+- [[Research/2026-11-29 - NVDA TSM MRVL AVGO - DIGITIMES 2027 CoWoS Demand 2p165M Wafers TSMC 85p8pct of AI Accelerator Packaging Broadcom MediaTek 393k - news]]: Dated EMIB-M (Trainium 3, 1H27) and EMIB-T (TPU v9, 1H28) customer roadmaps — stronger than "evaluating"; a packaging release valve from CoWoS — strengthened (mild); conviction unchanged (low).
+- [[Research/2026-11-29 - 000660 MRVL - Google TPU v10t Custom HBM5 512GB MediaTek Base Die TSMC A14 Intel EMIB-T 2028 - news]]: Second-generation Google EMIB-T commitment (v9t→v10t) supports the foundry-packaging leg (2028+, single broker origin) — conviction unchanged (low).

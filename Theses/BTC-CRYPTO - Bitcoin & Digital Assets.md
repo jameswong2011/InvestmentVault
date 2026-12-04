@@ -8,7 +8,7 @@ sector: Blockchain & Stablecoins
 ticker: BTC-CRYPTO
 asset_class: commodity/currency
 fmp_symbol: BTCUSD
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # Bitcoin & Digital Assets — Structural Supply Deficit Meets Institutional Adoption Inflection
@@ -190,8 +190,8 @@ Stablecoins represent the most commercially successful blockchain application, w
 
 | Metric | Bitcoin (BTC) | Ethereum (ETH) | Solana (SOL) | Notes |
 |---|---|---|---|---|
-| **Price** | ~$80426.59 | ~$1,800 (est.) |
-| **Market Cap** | ~$1.61T | ~$240B |
+| **Price** | ~$58139.19 | ~$1,800 (est.) |
+| **Market Cap** | ~$1.17T | ~$240B |
 | **Supply Cap** | 21M (fixed) | Uncapped (net deflationary target) | Uncapped (~570M circulating) | BTC's fixed cap is unique |
 | **Annual Inflation** | 0.85% | ~0.22% (net) | ~5-6% | Post-Merge ETH lowest inflation |
 | **Staking Yield** | N/A (PoW) | 3.6-4.8% | ~6-7% | ETH yield competitive with declining rates |
@@ -340,6 +340,18 @@ The quantum transition creates three investable dynamics:
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.29T→~$1.17T (Δ-9.3). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Price** ~$73572.94→~$63899.49 (Δ-13.1). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Price** ~$78249.77→~$73572.94 (Δ-6.0). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.61T→~$1.56T (Δ-2.9). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.68T→~$1.61T (Δ-4.4). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261029-013328)]]
 

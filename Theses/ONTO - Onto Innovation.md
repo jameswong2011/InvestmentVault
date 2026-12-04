@@ -7,7 +7,7 @@ conviction: medium
 sector: Advanced Semi Metrology
 ticker: ONTO
 source: Onto Innovation Q1 2026 results (8-K + earnings call, May 5 2026) + FY2025/FY2024 results + vault synthesis ([[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]], [[Sectors/Advanced Semi Metrology]], [[Theses/KLA - KLA Corporation]]); web research 2026-06-22
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 > [!question] 2026-06-22 → Addressed 2026-06-22
 > **Prompt:** *What is the current share of CoPoS that ONTO has. Is its equipment uniquely qualified to do panel level process steps. How much could this business grow.*
@@ -109,15 +109,15 @@ Even the bull case (~3x today) is ~30-40% of current revenue: differentiated, no
 
 | Metric | Value | Notes |
 |:---|:---|:---|
-| Market Cap | ~$10.7B | ~$336/share (Jun 18 2026); +174% over 12 months |
+| Market Cap | ~$7.9B | ~$336/share (Jun 18 2026); +174% over 12 months |
 | Enterprise Value | ~$15.75B | Net cash ~$850M, $0 long-term debt |
 | EV/Revenue | ~13.5x | On >$1.3B 2026E / $1.005B FY2025 |
-| Forward P/E | ~27.0x | On ~$7.22 2026E non-GAAP EPS |
+| Forward P/E | ~19.0x | On ~$7.22 2026E non-GAAP EPS |
 | Trailing P/E | ~112.1x | P/E ~326% above 5-yr median; +174% 1-yr move |
 | Revenue Growth | +1.8% | $987M (FY24) → $1.005B (FY25, digestion) → >$1.3B (FY26E) |
-| Gross Margin | ~50.4% | Guided 56-56.5% Q2; GAAP down from 53.7% YoY |
-| Operating Margin | 12.5% | +50bp/qtr trajectory |
-| FCF Yield | ~2.4% | FY24 FCF $214M; rising with 2026 growth; low yield = premium multiple |
+| Gross Margin | ~51.7% | Guided 56-56.5% Q2; GAAP down from 53.7% YoY |
+| Operating Margin | 16.1% | +50bp/qtr trajectory |
+| FCF Yield | ~3.1% | FY24 FCF $214M; rising with 2026 growth; low yield = premium multiple |
 | AP segment growth | >50% (2026E) | Dragonfly G5, Iris, 3Di, $240M+ HBM VPA through 2027 |
 | Panel-level franchise | ~$200M (JetStep + Firefly) | Qualified at 2 AI-packaging suppliers; 2027 ramp; CoPoS upside |
 | Process-control share | ~6-8% | vs KLA 56-63%; AP-inspection ~65% combined with Camtek |
@@ -227,8 +227,22 @@ The world where ONTO loses money: you buy the vault's "uncovered panel-litho gap
 - [[Mental Models/Industry - Semiconductors]]: #2 (qualification-gate monopolies: ONTO is partial, not full), #8 (architecture transitions remap bottlenecks: CoPoS panel litho), #13/#14 (classify before valuing: ONTO = semi-cyclical specialist with transition optionality, not compounder)
 - [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: "growing need and opportunity for new metrology equipment" for internal 3D DRAM layers; vendor fit unproven [VB read]
 - [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
+- [[Research/2026-11-10 - NVDA AMD TSM ONTO AVGO - Semi Doped Daily Update November 10 - news]] — Semi Doped 10 Nov Sector Watch: record Q3 $409.7M (+88% YoY); Q4 guide $430–450M [1×: ONTO IR via Semi Doped]
+- [[Research/2026-11-14 - NBIS AMAT ONTO RKLB ASTS - Analytical Edge Earnings Review November 9-13 2026 11 Watchlist Tickers Q3 - earnings]] — The Analytical Edge scorecard: record $409.7M (+88%), ~57.6% non-GAAP GM, Q4 guide $430–450M, backlog >$1.3B, advanced-node revenue +~50%; 'strong upgrade candidate' [1×]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$9.8B→~$7.9B (Δ-19.2). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$9.7B→~$9.8B (Δ1.0). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Operating Margin 12.5%→16.1% (Δ3.63). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~27.0x→~24.9x (Δ-7.6). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~27.7x→~27.0x (Δ-2.7). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261029-013328)]]
 
@@ -274,3 +288,8 @@ The world where ONTO loses money: you buy the vault's "uncovered panel-litho gap
 ### 2026-10-29
 - [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: Cross-thesis signal via [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]]: KLA says AP process-control systems (~$1.1B CY26, +>70%) grew ~2x the AP market — a management share claim against Onto's AP inspection/metrology share; unmeasured. Review §Risks — conviction unchanged.
 
+### 2026-11-11
+- [[Research/2026-11-10 - NVDA AMD TSM ONTO AVGO - Semi Doped Daily Update November 10 - news]]: Record Q3 $409.7M (+88% YoY) and Q4 guide $430–450M — LOW (AP + advanced nodes <+15% two quarters) and CLOSE (2026 growth <+15%) legs refuted in direction; HIGH unscorable (no AP split, GM or panel backlog). Follow-up: ingest the primary Q3 earnings release rather than lean on a one-line Sector Watch item — conviction unchanged (medium).
+
+### 2026-11-15
+- [[Research/2026-11-14 - NBIS AMAT ONTO RKLB ASTS - Analytical Edge Earnings Review November 9-13 2026 11 Watchlist Tickers Q3 - earnings]]: Restates the 9 Nov print; 57.6% GM clears the 56% bar but the +50% is advanced-node, not AP, so the HIGH 'AP >50% with GM ≥56%' leg is not touched until the AP figure is confirmed — low signal, conviction unchanged (medium).

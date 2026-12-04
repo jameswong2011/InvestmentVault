@@ -8,7 +8,7 @@ sector: Semiconductor Test Equipment
 ticker: 6515
 fmp_symbol: 6515.TW
 source: Web research June 2026 — WinWay investor materials (winwayglobal.com), Digitimes, Taipei Times, CommonWealth, stockanalysis.com (TPE:6515), Simply Wall St, Goldman Sachs note (via Investing.com). Disambiguated from MA-tek / 3587.
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # 6515 - WinWay Technology
@@ -81,11 +81,11 @@ The market is fragmented (50+ socket suppliers), which is the bear's anchor, but
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$178.4B | TWSE:6515, early-June 2026; ~36.0M shares; +680% over 12 mo; ~25% below NT$11,490 April-2026 high. Trailing P/E ~171x / forward P/E ~76x |
+| Market Cap | ~NT$109.5B | TWSE:6515, early-June 2026; ~36.0M shares; +680% over 12 mo; ~25% below NT$11,490 April-2026 high. Trailing P/E ~171x / forward P/E ~76x |
 | EV/Revenue | ~20.1x | EV ~NT$298.6B; net cash ~NT$3.4B; EV/EBITDA ~126x: rich on any horizon |
 | Revenue Growth | +35.5% | TTM ~NT$8.54B; Q1'26 ~NT$2.98B; FY24 was +57%. 2026/27E per Goldman |
-| Gross Margin | ~40.9% | Operating margin ~24.8%; net margin ~20.6%; EBITDA margin ~30%; EPS (TTM) ~NT$48.9 |
-| FCF Yield | ~0.3% | FCF ~NT$596M (OCF ~NT$1.12B) vs ~NT$302B cap: suppressed by capacity-expansion capex. Quality offsets: ROIC ~49.7%, ROE ~29.8%; div NT$25 (~0.3% yield) |
+| Gross Margin | ~40.6% | Operating margin ~24.8%; net margin ~20.6%; EBITDA margin ~30%; EPS (TTM) ~NT$48.9 |
+| FCF Yield | ~1.2% | FCF ~NT$596M (OCF ~NT$1.12B) vs ~NT$302B cap: suppressed by capacity-expansion capex. Quality offsets: ROIC ~49.7%, ROE ~29.8%; div NT$25 (~0.3% yield) |
 
 ## Management and culture
 
@@ -144,11 +144,24 @@ The valuation prices multi-year flawless execution and offers no margin of safet
 - [[AI Bubble Risk and Semiconductor Valuations]]: the de-rate / AI-capex-digestion scenario that frames the position risk
 - [[Research/2026-06-06 - semiconductors - Surface Scan]]: flagged the consumable/qualification-gate test-interface gap this thesis fills
 - [[Mental Models/Industry - Semiconductors]]: #1 (emerging bottleneck), #2 (qualification-gate monopoly), #14 (reclassification), L2 (rising floors)
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]] — SEMIVISION (TE-aligned): at 224G+ socket contact geometry, compression and thermal design are the electrical channel
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections. Do NOT hand-edit. To exempt a callout from sweeping, add [[pinned]] to its header in-place. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~NT$129.3B→~NT$109.5B (Δ-15.3). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~0.4%→~1.1% (Δ0.65). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$145.4B→~NT$148.5B (Δ2.1). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~NT$178.4B→~NT$145.4B (Δ-18.5). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$179.7B→~NT$178.4B (Δ-0.7). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261029-013328)]]
 
@@ -186,3 +199,6 @@ The valuation prices multi-year flawless execution and offers no margin of safet
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 2 fail after 股后 re-rate (171x/76x prices the pipeline). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-11-11
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]]: Adjacent analogy only (WinWay sells test, not production NPO sockets): the 'socket is the channel' mechanism matches the thermal-socket moat; production NPO sockets and socket-contact test are a speculative adjacency — conviction unchanged (medium).

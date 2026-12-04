@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: CRWD
 source: vault synthesis ([[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]) + public filings (Q4 FY26 release, Apr 2026)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 5482
 ---
 
@@ -176,13 +176,13 @@ Not listed but worth flagging: **SentinelOne** (Purple AI autonomous endpoint, L
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$275B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
+| Market Cap | ~$208B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
 | EV/Revenue | ~49.2x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
 | Revenue Growth | ~+21.7% | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
-| Gross Margin | ~75.2% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
-| FCF Yield | ~0.6% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
+| Gross Margin | ~75.5% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
+| FCF Yield | ~0.8% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
 | Falcon Flex ARR | $1.69B (+120% YoY) | 27% of ending ARR; consumption-pricing mechanic |
-| Operating Margin | -2.2% | Scaling with gross-margin durability + opex leverage |
+| Operating Margin | -0.9% | Scaling with gross-margin durability + opex leverage |
 | Net Retention | 115% (FY26 10-K; corrected 2026-07-10 from ">120%") | Exactly on the → CLOSE threshold (sub-115% for 2 consecutive qtrs); module expansion + Flex upsell; post-outage retention >95% |
 | RPO | +36% YoY | Forward contracted revenue; key leading indicator post-outage |
 | Customers | 30,000+ subscription | F500 penetration high; no single-customer concentration |
@@ -244,6 +244,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 - **Position risk: cybersecurity-sector rotation.** April 10 2026 sector rout dragged PANW from $207 to $163; CRWD similarly exposed. Correlated-drawdown risk independent of fundamentals.
 - **Position risk: founder dependency.** George Kurtz is the strategic and cultural anchor. Any exit or health event = re-rating regardless of fundamentals.
 - **Position risk: RSU overhang.** High-multiple software names carry employee stock compensation outflow risk as vesting tranches hit, share-price-independent selling pressure.
+- **CrowdStrike–Zscaler (~$43.9B, all stock) (added 2026-11-24):** 1.135 CRWD shares per ZS share (~$260.41, 34% premium), more than $10B of combined ARR at close (expected 2H FY2028, subject to Zscaler holder and regulatory approval); CRWD −8%+ premarket [IR; CNBC]. It is the largest platform deal in the sector, larger than PANW–CyberArk, and Zscaler's cloud proxy is a separate architecture from the single Falcon agent, so the tuck-in-discipline / architectural-purity Insight is directly challenged and the triggers do not cover integration risk. Same release: FQ3 FY27 revenue +28% to $1.58B, ARR +27% to $6.26B, FY outlook raised [IR] ([[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]]).
+- **Cyber capability is moving to unrestricted domain models (added 2026-11-26):** frontier labs are tightening cyber safety classifiers, and SemiAnalysis says unmitigated cyber access is 'extremely non-trivial'; open and abliterated models 'never refused any of our cyber tasks', and it expects most cyber users to be 'better off using models from different providers' (domain post-trains such as Hinoki HO1) [1×: SemiAnalysis; source silent on CRWD]. Two-sided for the 12–24 month agentic-AI lead: a frontier lab is less likely to ship a general cyber agent that commoditises Charlotte AI, but attackers get unrestricted open-weight tooling and defenders a cheaper non-CRWD build path. Low signal; no Conviction Trigger touched ([[Research/2026-11-26 - NVDA SPCX CRWD - SemiAnalysis Evaluating Recent Model Releases on GDPx - deep-dive]]).
 
 ## Conviction Triggers
 
@@ -276,8 +278,23 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 - [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: Scenario: kinetic conflict accelerates Iran cyber retaliation → F500 emergency cyber budget reallocation
 - [[Research/2026-05-11 - Private Credit BDC Redemption Gating Wave - news]]: Tangential: AI productivity disruption pressuring private-credit-financed software borrowers (TCPC ~33% of Q1 markdowns software-related); CRWD platform consolidator benefits structurally as cash-burning peers fail
 - [[Research/2026-08-07 - Citrini Protection Matters Cybersecurity Winners - deep-dive]]
+- [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]] — Semi Doped 23 Nov: CrowdStrike to buy Zscaler (~$43.9B all stock, >$10B combined ARR); FQ3 FY27 ARR +27% to $6.26B
+- [[Research/2026-11-26 - NVDA SPCX CRWD - SemiAnalysis Evaluating Recent Model Releases on GDPx - deep-dive]] — SemiAnalysis GDPx update (26 Nov): OpenAI #1 (Astra 19.3%), Anthropic #2 (Fable 5.2 16.4%), Google best #5 (10.9%); OpenAI holds the whole cost-performance Pareto; Neon serving ~18–32% dearer on cache hits; SpaceX 'fighting for 4th'; cyber shifting to domain post-trains [1×]
+- [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]] — Semi Doped 27 Nov (Winbond guest Nir Tasher): AI-lowered attack cost + EU Cyber Resilience Act push root of trust into monolithic hardware-only secure NOR; vendor-sourced, no financials
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Operating Margin -2.2%→-0.9% (Δ1.32). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$231B→~$225B (Δ-2.7). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$251B→~$231B (Δ-7.9). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$275B→~$251B (Δ-8.9). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$243B→~$275B (Δ13.0). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261029-013328)]]
 
@@ -340,3 +357,12 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: ~30x fwd already prices founder-AI optionality); 2025–26 hop-count response dated, not outage lore. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-11-24
+- [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]]: $43.9B all-stock Zscaler deal directly challenges the architectural-purity / tuck-in Insight; ARR +27% touches the HIGH ARR leg (dir HIGH, not fired) — Risks — mixed (growth up, integration risk new); conviction unchanged (medium).
+
+### 2026-11-26
+- [[Research/2026-11-26 - NVDA SPCX CRWD - SemiAnalysis Evaluating Recent Model Releases on GDPx - deep-dive]]: classifier-restricted frontier models push cyber work to domain post-trains/open weights — new two-sided competitive vector for the agentic-AI lead — Risks (new bullet) — mixed (low signal); conviction unchanged (medium).
+
+### 2026-11-28
+- [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]]: Winbond argues software defence is "fighting fire with fire" and CRA pushes trust into secure NOR — counters the generalised form of Insight #4 but sits outside CRWD's served endpoints (no agents on IoT/BMC/router firmware) — conviction unchanged (low signal).

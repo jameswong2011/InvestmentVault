@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Cybersecurity
 ticker: PANW
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 5040
 ---
 > [!question] 2026-05-31 → Addressed 2026-05-31
@@ -18,7 +18,7 @@ quartr_id: 5040
 
 ## Summary
 
-Five security domains: network (Strata), cloud (Prisma), SecOps (Cortex), identity (CyberArk, $25B), observability (Chronosphere, $3.35B), unified under a single AI-powered data lake ingesting 15+ PB daily. The non-consensus case is the compounding ML advantage from unified cross-domain telemetry rather than "vendor consolidation" (consensus): threat detection models achieve categorically superior fidelity when correlating network, endpoint, cloud, identity, and observability signals, an advantage that widens with each product pillar and customer added. At ~$313B market cap (~27.4x forward EV/Revenue, ~102x forward non-GAAP P/E, up ~170% from the ~$116B this thesis was priced off), the stock prices a triple-digit earnings multiple for a 20%+ growth narrative a ~14-15% organic run-rate has not delivered. The 2026-07-11 medium downgrade is more binding at 102x than it was at 44x; the flywheel is fully in the price. Critical risk: four major integrations simultaneously while defending against CrowdStrike (endpoint), Wiz (CNAPP, 94% growth), and Zscaler (SSE). The question is whether data breadth beats data depth before the market loses patience with the "platformization tax" on margins.
+Five security domains: network (Strata), cloud (Prisma), SecOps (Cortex), identity (CyberArk, $25B), observability (Chronosphere, $3.35B), unified under a single AI-powered data lake ingesting 15+ PB daily. The non-consensus case is the compounding ML advantage from unified cross-domain telemetry rather than "vendor consolidation" (consensus): threat detection models achieve categorically superior fidelity when correlating network, endpoint, cloud, identity, and observability signals, an advantage that widens with each product pillar and customer added. At ~$326B market cap (~28.4x forward EV/Revenue, ~102x forward non-GAAP P/E, up ~180% from the ~$116B this thesis was priced off), the stock prices a triple-digit earnings multiple for a 20%+ growth narrative a ~14-15% organic run-rate has not delivered. The 2026-07-11 medium downgrade is more binding at 102x than it was at 44x; the flywheel is fully in the price. Critical risk: four major integrations simultaneously while defending against CrowdStrike (endpoint), Wiz (CNAPP, 94% growth), and Zscaler (SSE). The question is whether data breadth beats data depth before the market loses patience with the "platformization tax" on margins.
 
 ## Key Non-consensus Insights
 
@@ -329,14 +329,14 @@ PANW's platform play aims to own the full value chain, from threat intelligence 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$326B | $313B market cap (~$384/sh), up ~170% from the $116B / ~$163 thesis-creation anchor and +41% from the July-12 $222B refresh. Per-share price isn't a tracked row here |
-| EV/Revenue | ~28.3x | On $11.42B FY2026 guided revenue (FQ3 raise); EV $313B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone). TTM EV/S 29.5x |
+| Market Cap | ~$326B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
+| EV/Revenue | ~28.4x | On $11.48B FY2026 revenue; EV $326.5B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone) |
 | Revenue Growth | +24.5% | ~15% organic ex-acquisitions (FQ3 raised headline FY26 to +24% / $11.42B); watch for reacceleration to 20%+ |
-| Gross Margin | ~70.4% | Down from ~77%; "platformization tax" + acquisition integration costs |
-| FCF Yield | ~1.3% | ~$4.3B TTM FCF / $313B market cap (~1.4% yield): yield compressed on the $222B→$313B re-rate, not an FCF miss |
+| Gross Margin | ~68.9% | Down from ~77%; "platformization tax" + acquisition integration costs |
+| FCF Yield | ~1.3% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
 | NGS ARR | $6.3B (+33% YoY) | 28% organic; FY2026 guide $8.52-8.62B (+53-54%); target $20B by FY2030 |
 | RPO | $16.0B (+23% YoY) | Forward contracted revenue backlog; key leading indicator |
-| Operating Margin | 6.0% | Value is FMP GAAP TTM (9.65%), not non-GAAP: cell left as labeled; FQ3 FY26 non-GAAP op-margin guide is 28.9-29.2%. Do not read 9.7% as a 21pp collapse |
+| Operating Margin | 3.9% | Value is FMP GAAP TTM (3.9%), not non-GAAP: cell left as labeled; FQ3 FY26 non-GAAP op-margin guide is 28.9-29.2%. Do not read 3.9% as a ~25pp collapse |
 | P/E (GAAP / Non-GAAP) | ~96x / ~102x forward | GAAP NTM ~96x (Yahoo; FMP FY27 EPS $4.11 → 93x); non-GAAP ~102x on FQ3 $3.77-3.79 FY26 guide at $384: GAAP/non-GAAP forward have converged |
 | Customers | 70,000+ | Platform customers: 120% NRR, near-zero churn, 4+ products avg |
 | XSIAM Bookings | $1B+ cumulative (2025) | Fastest-growing product in PANW history |
@@ -428,8 +428,22 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (cybersecu
 
 - [[Research/2026-08-13 - NET PANW - Cloudflare FedRAMP High - news]]
 - [[Research/2026-08-07 - Citrini Protection Matters Cybersecurity Winners - deep-dive]]
+- [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]] — Semi Doped 23 Nov: CrowdStrike–Zscaler ($43.9B) puts CRWD on the mega-deal side with PANW; competitor gains SSE scale
+- [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]] — Semi Doped 27 Nov (Winbond guest Nir Tasher): AI-lowered attack cost + EU Cyber Resilience Act push root of trust into monolithic hardware-only secure NOR; vendor-sourced, no financials
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Operating Margin 6.0%→3.9% (Δ-2.13). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$267B→~$253B (Δ-5.2). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$287B→~$267B (Δ-6.9). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$326B→~$287B (Δ-12.1). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$288B→~$326B (Δ13.3). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261029-013328)]]
 
@@ -513,3 +527,15 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (cybersecu
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2: ~102x already prices the org); CyberArk GTM fiefdom is the swing. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-11-24
+- [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]]: CRWD–ZS ends the integration-risk asymmetry framing vs PANW; competitor gets SSE scale — Related Research only — mixed; conviction unchanged (medium).
+
+### 2026-11-28
+- [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]]: bounds Insight #1 (telemetry flywheel) to enterprise endpoint/network/cloud; CRA routes part of compliance spend into device BOM rather than subscriptions — conviction unchanged (low signal).
+
+### 2026-12-02
+- Numbers refresh: 3 metrics updated (2 FMP, 1 FMP-derived: EV/Revenue = EV $326.5B / FY26 rev $11.48B), 0 material. Largest Δ: Market Cap ~$286B→~$326B (+14.1%). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 5 locations in 2 sections (all via refreshed Key Metrics table). Largest: Market Cap reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-deepen-metrics-sync 2026-12-02-215119)]]

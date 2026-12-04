@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 3110
 fmp_symbol: 3110.T
 source: Web research 2026-06-10 (Digitimes, TrendForce, Tom's Hardware, Nikkei Asia, CompositesWorld, Goldman Sachs initiation via Investing.com, stockanalysis, MarketScreener, GlobalTechResearch); see Related Research
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # 3110 - Nitto Boseki
@@ -92,10 +92,10 @@ Japanese makers (Nittobo + Asahi Kasei + AGC) collectively control the overwhelm
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥550.63B | 36.4M shares; price ~¥17,400; **+244% LTM** but **−47% from ¥32,900 ATH (7 May 2026)**; 52-wk range ¥4,790–32,900 |
+| Market Cap | ~¥382.17B | 36.4M shares; price ~¥17,400; **+244% LTM** but **−47% from ¥32,900 ATH (7 May 2026)**; 52-wk range ¥4,790–32,900 |
 | EV/Revenue | ~4.7x | On ~¥118B trailing / ~¥137B guided sales; net cash (asset-sale proceeds) so EV ≲ mkt cap |
 | Revenue Growth | +8.4% | Electronic Materials +18–20% YoY is the driver; legacy segments low-single-digit |
-| Gross Margin | ~41.7% | Not separately disclosed; OP margin ~18% (ROS 17.6%→~19%), EBITDA margin ~26–27%; Electronic Materials segment margin structurally higher |
+| Gross Margin | ~42.9% | Not separately disclosed; OP margin ~18% (ROS 17.6%→~19%), EBITDA margin ~26–27%; Electronic Materials segment margin structurally higher |
 | FCF Yield | 0.0% | Peak capex: ¥15B near-term + >¥50B 2026–2027 (Japan + Taiwan); not an FCF story at this multiple |
 
 Earnings anchor: trailing net ¥41.8B (+225%) **inflated by extraordinary asset/securities-sale gains** → trailing P/E ~16x is misleading; clean **forward P/E ~35x** (current-year net ~¥17B), **~18x on Goldman FY2027E**. Coverage split: 6 buy / 0 sell on most screens (avg PT ¥19,103–27,144, wide dispersion post-run), but **Goldman initiated Neutral, PT ¥10,840**: the rigorous bear anchor.
@@ -174,11 +174,23 @@ This is a +244%-in-a-year glass stock, still up huge even after a −47% peak-to
 - M9 node contest (2026-06-27): [[Research/2026-06-27 - M9 Quartz vs Low-Dk Glass - deep-dive]]: quartz cohort taking the early M9 majority; substantially confirms the →LOW trigger (bounded by M9-slice-size + quartz cost/yield)
 - [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — Nittobo: no further T-Glass price rise planned; FY2028 capacity ~3× FY2025
 - [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
-
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries. Do NOT hand-edit. To exempt a callout from sweeping, add [[pinned]] to its header in-place. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥435.51B→~¥382.17B (Δ-12.2). Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥510.05B→~¥435.51B (Δ-14.6). Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Gross Margin ~41.7%→~42.9% (Δ1.18). Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥550.63B→~¥484.02B (Δ-12.1). Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥553.36B→~¥550.63B (Δ-0.5). Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261029-013328)]]
 
@@ -232,3 +244,6 @@ This is a +244%-in-a-year glass stock, still up huge even after a −47% peak-to
 
 ### 2026-10-21
 - [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]]: T-glass capacity to 3x FY2025 'only meets expectations' and ABF still 48–56W → bottleneck stays at substrates for now; this is the new-capacity setup → LOW fears, not touched — conviction unchanged (medium).
+
+### 2026-11-07
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]: T-glass ~90% share, plants full, hyperscalers booked early; core CCL late/+30% — named current core bottleneck; author rotates to equipment/yield from 2028 when Nittobo adds — conviction unchanged (medium).

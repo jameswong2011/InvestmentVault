@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: TOTO
 fmp_symbol: 5332.T
 source: TOTO Ltd. FY3/2025 Integrated Report + IR briefings (https://jp.toto.com/en/ir/); Nikkei Asia coverage on Ceramics segment; Trendforce ESC supplier coverage 2024–2025
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 ## Summary
@@ -101,13 +101,13 @@ Structural forces reshaping the industry:
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥948.52B | At ¥6,820 spot, 160 JPY/USD |
+| Market Cap | ¥847.93B | At ¥6,820 spot, 160 JPY/USD |
 | EV/Revenue | ~1.2x | Trailing FY3/2025 revenue ¥740B; modest net cash |
 | Revenue Growth | +1.8% YoY | Group; Ceramics segment +18% YoY |
-| Gross Margin | ~35.6% | Ceramics carries the group |
+| Gross Margin | ~36.0% | Ceramics carries the group |
 | FCF Yield | ~0.0% | After ¥30B+ annual capex bias to Ceramics expansion |
 | P/E (trailing) | 26.4 | Sector mean ~17.8: implies re-rating begun but incomplete |
-| Dividend Yield | ~2.1% | ¥120/share annual (corrected 2026-07-10 from ¥110); stable payer |
+| Dividend Yield | ~2.3% | ¥120/share annual (corrected 2026-07-10 from ¥110); stable payer |
 | Net Debt / Equity | 0.13 | Underlevered relative to industrial-products peers |
 | Ceramics Segment OP | ¥28.9B (FY25) | ~55% of group OP |
 | Ceramics Segment OP Margin | ~43% | Vs ~3% group ex-Ceramics |
@@ -206,6 +206,18 @@ This is the genuine downside rather than a polite "what if growth slows". The be
 - [[_hot.md]]: running context
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend Yield ~2.2%→~2.3% (Δ0.13). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥944.95B→¥883.28B (Δ-6.5). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥918.14B→¥944.95B (Δ2.9). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Gross Margin ~35.6%→~36.0% (Δ0.43). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥943.59B→¥948.52B (Δ0.5). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261029-013328)]]
 

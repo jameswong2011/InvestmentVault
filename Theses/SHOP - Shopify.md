@@ -7,7 +7,7 @@ conviction: high
 sector: E-commerce Infrastructure
 ticker: SHOP
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 4014
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 4014
 
 ## Summary
 
-FY2025: $11.6B revenue (+30% YoY), $378.4B GMV, $2.0B FCF at 17% margins, first-ever $2B buyback. TTM has run on to $13.3B (+32.5%); Q2 printed $3.58B (+34%) and 18% FCF margin, and the Aug-5 beat-and-raise re-rated the stock to ~$154 / ~$200B (~81x FY26E, ~15x TTM sales). April's −29% YTD de-rate is gone. Shopify's moat is an interlocking ecosystem of Shop Pay (200M+ users, 50% conversion advantage), Shopify Payments (68% GPV penetration), 16,000+ apps, Capital ($4.2B outstanding), and Audiences (up to 50% CAC reduction), creating compounding switching costs no competitor can replicate. At ~3% take rate vs marketplace peers at 10-30%, and Plus at $2,300/month vs Salesforce Commerce Cloud at $500K-$1.5M/year, Shopify holds the deepest reservoir of unharvested pricing power in enterprise software. Three dynamics drive the thesis: the Payments penetration flywheel silently expanding take rate, the agentic commerce "protocol wars" (UCP with Google vs ACP with Stripe/OpenAI) where Shopify hedges both, and whether Stripe's up-stack expansion crosses from coopetition into competition.
+FY2025: $11.6B revenue (+30% YoY), $378.4B GMV, $2.0B FCF at 17% margins, first-ever $2B buyback. TTM has run on to $13.3B (+32.5%); Q2 printed $3.58B (+34%) and 18% FCF margin, and the Aug-5 beat-and-raise re-rated the stock to ~$141 / ~$181B (~74x FY26E, ~14x TTM sales). April's −29% YTD de-rate has largely reversed. Shopify's moat is an interlocking ecosystem of Shop Pay (200M+ users, 50% conversion advantage), Shopify Payments (68% GPV penetration), 16,000+ apps, Capital ($4.2B outstanding), and Audiences (up to 50% CAC reduction), creating compounding switching costs no competitor can replicate. At ~3% take rate vs marketplace peers at 10-30%, and Plus at $2,300/month vs Salesforce Commerce Cloud at $500K-$1.5M/year, Shopify holds the deepest reservoir of unharvested pricing power in enterprise software. Three dynamics drive the thesis: the Payments penetration flywheel silently expanding take rate, the agentic commerce "protocol wars" (UCP with Google vs ACP with Stripe/OpenAI) where Shopify hedges both, and whether Stripe's up-stack expansion crosses from coopetition into competition.
 
 ## Key Non-consensus Insights
 
@@ -242,8 +242,8 @@ Each expansion increases the share of merchant economics Shopify captures. The t
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $166.85 | −15% off 52w high $182; Q2 beat erased most of the April −29% YTD drawdown |
-| Market Cap | ~$216.5B |  |
+| Stock Price | $140.88 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
+| Market Cap | ~$181.2B |  |
 | FY2025 Revenue | $11.6B | +30% YoY |
 | Q4 2025 Revenue | $3.672B | +31% YoY |
 | FY2025 GMV | $378.4B | +29% YoY; Q4 first $100B+ quarter ($123.8B) |
@@ -260,11 +260,11 @@ Each expansion increases the share of merchant economics Shopify captures. The t
 | Ecommerce Market Share | ~11% global | 26.2% of ecommerce websites, 29% US platform share |
 | Buyback Program | $2B | Announced Feb 2026, no fixed expiration |
 | Q1 2026 Revenue Guidance | Low-thirties % growth | Q2 printed +34%; Q3 guide still low-thirties |
-| Analyst Consensus | Buy (52 analysts) | Avg $168 / median $175; Wells Fargo $180; +9% to avg at $154 |
+| Analyst Consensus | Buy (52 analysts) | Avg $168 / median $175; Wells Fargo $180; +19% to avg at $141 |
 | EV/Revenue (FY2025) | ~17.2x | $11.6B FY25; EV ~$199B (~$1.5B net cash); TTM ~15.0x on $13.3B |
 | EV/EBITDA (FY2025) | ~133x | OI $1.47B + $31M D&A ≈ $1.50B (prior ~$200M D&A was overstated); EV/EBIT-like |
 | P/FCF (trailing) | ~85x | $200B / $2.35B TTM FCF |
-| FCF Yield | ~1.1% | Inverse of P/FCF; still a buyback story, not a yield story |
+| FCF Yield | ~1.5% | Inverse of P/FCF; still a buyback story, not a yield story |
 | P/E (FY2026E consensus) | ~81x | At $1.90 FY26E EPS; stockanalysis headline fwd 74x |
 | PEG (FY2026E) | ~2.5x | Vs ~32% FY26E revenue growth ($15.2B) |
 
@@ -337,6 +337,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (agentic c
 - [[Research/2026-08-15 - SHOP - Stress Test]]: Q2'26 print unlogged; Insight #3 Instant Checkout false; deepen not downgrade
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$182.6B→~$162.8B (Δ-10.9). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $146.61→$141.90 (Δ-3.2). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $142.57→$146.61 (Δ2.8). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $166.85→$142.57 (Δ-14.6). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $176.73→$166.85 (Δ-5.6). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261029-013328)]]
 
@@ -403,3 +415,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (agentic c
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); 81x already prices Tobi/AI/payments optionality. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $126.52→$140.88 (+11.3%). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 1 clusters updated across 3 locations in 2 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap / valuation multiples reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-deepen-metrics-sync 2026-12-02-215119)]]

@@ -7,7 +7,7 @@ conviction: medium
 sector: Cloud Infrastructure
 ticker: ORCL
 source: "Web research — Oracle Q4/FY2026 results (2026-06-10), S&P downgrade to BBB- (2026-07-09), OCI margin/RPO disclosures — synthesized against the vault coverage-gap flag in [[_Archive/Docs/Semiconductor bear market hedges 2]]"
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # ORCL - Oracle Corporation
@@ -93,11 +93,11 @@ Structural forces reshaping the field: (1) the AI-capex supercycle (Perez frenzy
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$395B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
+| Market Cap | ~$314B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
 | EV/Revenue | ~7.2x | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
 | Revenue Growth | +17.4% | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
 | Gross Margin | ~64.0% | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
-| FCF Yield | -7.3% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
+| FCF Yield | -9.2% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
 | Valuation cross-check | ~15x FY27 non-GAAP EPS ($8.05) | Optically cheap for 30%+ growth, but the EPS excludes the capex/FCF drain and assumes RPO converts |
 | Balance sheet | ~$130B gross debt; BBB- | S&P cut to BBB- (one notch above junk) 2026-07-09; adj. leverage ~mid-4x FY27E |
 | RPO | $638B | +363% YoY; OpenAI ≈ half; $75B prepaid/customer-supplied hardware offsets some capital need |
@@ -130,6 +130,7 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 - **Position risk, squeeze/melt-up:** 98%-take-or-pay contracts, NVIDIA's strategic backstop, Ellison's ~40% ownership (thin float/borrow), and a race-to-financing-ceiling can rip the equity higher before any digestion; the naked short bleeds carry and marks against you exactly when unneeded.
 - **Position risk, anti-hedge to the book's Taiwan tail:** a Taiwan/GPU-supply shock raises the value of Oracle's installed capacity, so it can rise while the vault's fab/WFE longs crater ([[_Archive/Docs/Semiconductor bear market hedges 2]]).
 - **Credit/refinancing risk:** rolling $150B+ of debt into a higher-rate or risk-off environment; a downgrade cascade repricing the capital plan.
+- **RPO quality / counterparty concentration (added 2026-11-02):** S&P Global Ratings estimates roughly half of the $638B RPO is OpenAI, and FCF swung from +$11.8B (FY to May 2024) to −$23.7B (FY to May 2026) [1×: TIKR] ([[Research/2026-10-31 - NBIS CRWV ORCL NVDA - Satya Nadella Bashes Neoclouds Renting AI Capacity Not a Business - news]]); Nadella's 'like 4 customers ... not a business' was widely read as aimed at Oracle and CoreWeave. Abilene is a chain of leases (OpenAI from Oracle, Oracle from Crusoe) with a $10B JPMorgan loan taken out by a Crusoe/Blue Owl/Primary Digital shell, which an AFR/Open Markets report calls 'precarious', and $288B of signed-not-commenced leases sits outside the debt line [1×: FourWeekMBA] ([[Research/2026-11-01 - NBIS SPCX NVDA META - How Big Tech Finances AI Data Centres Off Balance Sheet Alphabet 91.9B Backstops Meta 41.5B RVGs - news]]). Both support the fragile-tranche framing (Insights 2–3); no HIGH/LOW/CLOSE leg fires.
 
 ## Conviction Triggers
 
@@ -191,8 +192,34 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 - [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]] — Oracle to offer Google TPUs in OCI from 2027 ('multi-year, multi-gigawatt', unsized) plus Cerebras CS-4 and SambaNova SN50 (GPU prefill / RDU decode); first non-Google hyperscale TPU channel
 - [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
 - [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]] — Alphabet Q3 2026: revenue $127.6B (+25%), Cloud backlog $561B, supply-constrained and renting third-party bridging compute from end-Q3; capex $51.4B vs ~$55.1B expected, 2027 capex to 'increase significantly'; TPU merchant-system channel (~100 customers, Oracle, Crux AI/Blackstone JV, customer DCs, TorchTPU with Meta); FCF −$9.1B; −$8.2B OI&E mostly SpaceX mark; GAAP EPS $2.12 vs adjusted $2.67 (LSEG) — sources disagree on basis [Investing.com transcript + CNBC]
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]] — Semi Doped 28 Oct roundup: Broadcom $63B Anthropic XPU RVS reframed as collateral quality (custom-XPU resale market is a handful of buyers vs merchant GPU); CXMT HBM3E at 20–30% yield, China-only, 4F² vs SK hynix EUV 6F²; SK hynix $75B return programme (Bloomberg $45B, unreconciled); Oracle adds TPU/Cerebras/SambaNova for 2027 plus expanded Vera Rubin; SEMCO 8x AI MLCC demand and ABF pricing lever; ASMI 2027 target +~24% [1×: Semi Doped]
+- [[Research/2026-10-30 - NBIS NVDA CRWV - Microsoft and Alphabet Cap AI Spending Forecasts as Infrastructure Delays Expose Risks for Neoclouds - news]] — Tekedia: Microsoft (capex $175B→$170B) and Alphabet ($195–205B held) both blame part of capex shortfall on late third-party capacity; CRWV/NBIS/IREN/ORCL sold off; Firmus IPO withdrawn, Nscale prospectus stale, Gartner 80% neocloud consolidation by 2030
+- [[Research/2026-10-31 - NBIS CRWV ORCL NVDA - Satya Nadella Bashes Neoclouds Renting AI Capacity Not a Business - news]] — TIKR: Nadella calls concentrated capacity rental 'not a business' and sells to big buyers only 'as long as the pricing is right'; CRWV top-3 36/26/10%, debt $29.8B; ORCL RPO $638B ~half OpenAI (S&P), FCF −$23.7B
+- [[Research/2026-11-01 - NBIS SPCX NVDA META - How Big Tech Finances AI Data Centres Off Balance Sheet Alphabet 91.9B Backstops Meta 41.5B RVGs - news]] — FourWeekMBA from 10-Qs: Alphabet $91.9B backstops, Meta $41.5B RVGs (max exposure $68.4B), tenant-credit ~6% vs ~9%; SpaceX $40B Apollo lease on balance sheet; Nvidia $105B SB Energy cap; CoreWeave ~1,000bp CDS
+- [[Research/2026-11-02 - NBIS ORCL NVDA SPCX CRWV - Oracle Files to Sell 20 Billion in New Stock Bonds to Finance AI Buildout - news]] — Oracle files $10B common + $10B senior notes (six tranches); FCF positive 2H CY28 via vendor financing, customer-provided hardware, prepayments; 2031s 7.28%, CDS 292bp, BBB−; debt $125.3B (not $236.1B total liabilities); −8.8% [CNBC; SEC 424B2/424B5]
+- [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]] — Oracle Arm CPU on OCI 2027, per-task AI pricing, capex approaching $95B
+- [[Research/2026-11-08 - NBIS - IREN 90pct GPU Capex Prepayment vs Microsoft Filing - deep-dive]] — Cape Fear: IREN advertised 90% GPU-capex prepay is ~32.7% of contract value vs Microsoft 20% of value — percentages do not share a base [Cape Fear]
+- [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]] — TSCSW: 7–8.65% coupons on $10B of Oracle paper, consistent with a strained BBB- credit; no rating action
+- [[Research/2026-11-12 - NVDA 000660 AMD AVGO NBIS CRWV - SemiAnalysis Nvidia and the World Without Jensen - deep-dive]] — SemiAnalysis: Huang exit; founder-mediated Nvidia supply/credit/allocation; SK Hynix 2027 HBM4 ~$3.0–3.3/Gb Nvidia vs ~$3.7–4.1/Gb other Tier 1 [est.]; 'Jensen put' neocloud backstops; RASA House 369–22
+- [[Research/2026-11-15 - NBIS NVDA CRWV - Fed Found Over 3tn of AI Obligations Off Balance Sheet - deep-dive]] — Fed FSR via No Diligence: Oracle among seven firms with >$1tn undiscounted not-yet-commenced leases and >$2tn take-or-pay + RVGs (firm split not given)
+- [[Research/2026-11-16 - NVDA AVGO MRVL AMD 2454 000660 - Damnang The ASIC Era Is Coming NVIDIA and Its Rivals After Jensen - deep-dive]] — Damnang: Oracle plans to deploy TPUs from 2027
+- [[Research/2026-11-20 - MRVL NVDA LITE COHR AVGO - PhotonCap Wiring of the Inference War 72 on Copper 1000 on Light - deep-dive]] — PhotonCap: inference competition is moving to domain size (NVL72 72 GPUs on copper vs TPU 8i up to 1,152 chips via OCS, not a like-for-like 10x); Marvell–Lumentum read as a light-source/InP grab (AXT 6-yr reservation) as much as OCS; author puts ~60% (qualitative) on NVL576 not in meaningful customer volume by end-2027; NVL576 absent from 17 Nov call; Coherent InP capacity doubling again by end-2027, Guangzhi ≥$600M InP LOI cancellable on China licence.
+- [[Research/2026-11-23 - NBIS NVDA CRWV - Asymmetrical Bets We Asked CoreWeave Co-Founder About Bonds Nvidia Elon Musk - deep-dive]] — Asymmetrical Bets: ORCL −9% on the 14 Oct neocloud-bond chart day
+- [[Research/2026-11-27 - NVDA - Nvidia B300 Chip Exporters Have to Find New Buyers as US Curbs AI Computing Rentals to China - news]] — CNBC via WinBuzzer: thousands of B300s meant for China-renting DCs being resold; some suppliers refuse neoclouds with any China renters; Liquid Compute B300 index $7.72→$7.19/GPU-hr (end-Oct→24 Nov) [1×]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -8.2%→-9.2% (Δ-0.95). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -8.1%→-8.2% (Δ-0.15). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -7.5%→-8.1% (Δ-0.55). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -7.3%→-7.5% (Δ-0.23). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$393B→~$395B (Δ0.6). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261029-013328)]]
 
@@ -254,3 +281,40 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 - [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: Acceleron in-house networking + Xeon-hosted HGX NVL8 = a second lever (after TPU/Cerebras/SambaNova) to keep dollars from Nvidia; partly challenges §Industry Context 'toll-payer' framing; layer-renter classification unchanged — conviction unchanged (medium).
 - [[Research/2026-10-29 - NVDA NBIS SPCX MRVL AVGO - Alphabet Q3 2026 Earnings Call Profit Miss Cloud 103pct 561B Backlog TPU System Sales 2027 Capex - earnings]]: Google names Oracle as a TPU-system distribution partner (confirms the OCI TPU option from Google's side) — conviction unchanged.
 
+### 2026-10-31
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]]: OCI adds Google TPU, Cerebras and SambaNova (2027) alongside expanded Vera Rubin → multi-architecture reseller role; supports multicloud framing, but gross margin on third-party silicon is the open question; no trigger leg fired or relieved — conviction unchanged (medium).
+
+### 2026-11-02
+- [[Research/2026-10-31 - NBIS CRWV ORCL NVDA - Satya Nadella Bashes Neoclouds Renting AI Capacity Not a Business - news]]: Risks bullet — RPO ~half OpenAI (S&P est.) on $638B, FCF −$23.7B; Nadella landlord critique aimed at Oracle/CoreWeave; supports Insights 2–3, no trigger fires — conviction unchanged (medium).
+- [[Research/2026-10-30 - NBIS NVDA CRWV - Microsoft and Alphabet Cap AI Spending Forecasts as Infrastructure Delays Expose Risks for Neoclouds - news]]: ORCL fell with the neoclouds on Microsoft/Alphabet late-third-party-capacity disclosures; context only — conviction unchanged (medium).
+- [[Research/2026-11-01 - NBIS SPCX NVDA META - How Big Tech Finances AI Data Centres Off Balance Sheet Alphabet 91.9B Backstops Meta 41.5B RVGs - news]]: Abilene chain-of-leases + $10B shell-held JPMorgan loan; $288B uncommenced leases off the debt line; no trigger — conviction unchanged (medium).
+
+### 2026-11-03
+- [[Research/2026-11-02 - NBIS ORCL NVDA SPCX CRWV - Oracle Files to Sell 20 Billion in New Stock Bonds to Finance AI Buildout - news]]: OQ#5 partly answered — $20B raise split $10B common (~2.5–2.8% dilution at ~$119–131 [est.]) / $10B senior notes across six tranches; positive FCF targeted 2H CY28 via vendor financing, customer-provided hardware and prepayments; debt $125.3B at 31 Aug (the $236.1B figure is total consolidated liabilities, not debt; ~$107.2B of subsidiary liabilities rank structurally ahead of the notes). Smaller than the '$20B equity at ~$120' dilution-spiral assumption (Insight 3 counterpoint). HIGH 'second notch to junk' unfired (BBB−; CDS trades junk-like) — draft, conviction unchanged (medium).
+
+### 2026-11-05
+- [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]]: weak match — sector-watch link: Arm-based OCI CPU in 2027 and per-task pricing; capex approaching $95B [1×: Engineering.com] — conviction unchanged (medium).
+
+### 2026-11-08
+- [[Research/2026-11-08 - NBIS - IREN 90pct GPU Capex Prepayment vs Microsoft Filing - deep-dive]]: Oracle answered Bloomberg's Microsoft-unwind report saying the portfolio was "renewed or resold at a 20% premium," adding "for long-term contracts" to a September remark that lacked that phrase — RPO-quality colour (Insight #2); not a new contract file — conviction unchanged (medium).
+
+### 2026-11-12
+- [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]]: Context only for the bear → HIGH clause (second agency notch to junk); no rating action reported — conviction unchanged (medium).
+
+### 2026-11-13
+- [[Research/2026-11-12 - NVDA 000660 AMD AVGO NBIS CRWV - SemiAnalysis Nvidia and the World Without Jensen - deep-dive]]: Oracle named (with Nvidia) as lobbying hard against RASA; with Huang gone SemiAnalysis expects the bill to move, a minor policy-exposure datapoint for OCI capacity sold to Chinese customers — low signal, conviction unchanged (medium).
+
+### 2026-11-16
+- [[Research/2026-11-15 - NBIS NVDA CRWV - Fed Found Over 3tn of AI Obligations Off Balance Sheet - deep-dive]]: Oracle is one of the seven named obligors in the Fed's >$3tn off-balance-sheet tally; extends the 2 Nov financing read with an aggregate, no Oracle-specific figure or rating action — context, conviction unchanged (medium).
+
+### 2026-11-17
+- [[Research/2026-11-16 - NVDA AVGO MRVL AMD 2454 000660 - Damnang The ASIC Era Is Coming NVIDIA and Its Rivals After Jensen - deep-dive]]: Confirms the TPU-from-2027 distribution role; low incremental signal — unchanged.
+
+### 2026-11-21
+- [[Research/2026-11-20 - MRVL NVDA LITE COHR AVGO - PhotonCap Wiring of the Inference War 72 on Copper 1000 on Light - deep-dive]]: OCI hosting 8th-gen TPUs from 2027 could spread OCS-stitched domains outside Google; OCS treatment in Oracle DCs undisclosed — low signal; conviction unchanged (medium).
+
+### 2026-11-24
+- [[Research/2026-11-23 - NBIS NVDA CRWV - Asymmetrical Bets We Asked CoreWeave Co-Founder About Bonds Nvidia Elon Musk - deep-dive]]: neocloud credit contagion datapoint — Related Research only — unchanged.
+
+### 2026-11-28
+- [[Research/2026-11-27 - NVDA - Nvidia B300 Chip Exporters Have to Find New Buyers as US Curbs AI Computing Rentals to China - news]]: Cited only as the ByteDance-via-Oracle rental example; article does not say Oracle's business is covered — no delta; conviction unchanged (medium).

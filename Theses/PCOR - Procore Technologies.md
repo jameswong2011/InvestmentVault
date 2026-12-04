@@ -7,7 +7,7 @@ conviction: high
 sector: Building & Construction Software
 ticker: PCOR
 source: Multi-source synthesis — Procore FY24/Q1-26 filings, AIA Consensus Construction Forecast, ENR Top 400 contractor reports, sector competitive intelligence (Autodesk ACC, Trimble Viewpoint, SAP Industry Cloud), Davis CEO transition coverage, Datagrid acquisition rationale
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 > [!question] 2026-05-24 → Addressed 2026-05-24
 > **Prompt:** *What actual value is there to adding agentic AI to the workflows of a Procore customer. Doesnt the typical Procore customer deal with physical world problems where there cannot really be an end to end automation opportunity available in the software / digital twin of the construction site. Please critically evaluate this assumption.*
@@ -113,14 +113,14 @@ The agent value proposition is real but structurally narrower than horizontal-Sa
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$9.4B | At ~$59.80/share, ~151M shares outstanding |
+| Market Cap | ~$10.9B | At ~$59.80/share, ~151M shares outstanding |
 | EV/Revenue | ~5.1x | FY26E revenue ~$1.51B; net cash ~$435M; TTM EV/S 6.0x; premium to software median (~2.35x) but discount to vertical-SaaS peers (Veeva 8x, Tyler 9x) |
 | Revenue Growth | +14.8% | Q2 +16%; deceleration is the FY25 print + guide, not a new cliff; mega-project mix improving ARPU |
-| Gross Margin | ~79.8% | Q2 GAAP 80% / non-GAAP 84%; industry-leading pure-SaaS, no services drag |
-| FCF Yield | ~3.1% | FCF margin ~20% TTM / 19.5% FY26 guide on $1.51B; ~$295M FCF |
+| Gross Margin | ~80.0% | Q2 GAAP 80% / non-GAAP 84%; industry-leading pure-SaaS, no services drag |
+| FCF Yield | ~2.6% | FCF margin ~20% TTM / 19.5% FY26 guide on $1.51B; ~$295M FCF |
 | NRR | ~110% | FY25 106% (annual); Q2 GRR 95%; no intra-year NRR: 1pt above 105% LOW line |
 | Customers | ~16,000+ | Total count discontinued; $100K+ ARR customers 2,871 (+14% YoY) as of 2026-06-30 |
-| Operating Margin (non-GAAP) | ~-4.0% | Q2 21%; FY26 guide 18.5–19%; FY27 25%: Ansys lift pulled forward vs prior FY28 20%+ target |
+| Operating Margin (non-GAAP) | ~-3.3% | Q2 21%; FY26 guide 18.5–19%; FY27 25%: Ansys lift pulled forward vs prior FY28 20%+ target |
 | Stock vs 52-wk range | $46-48 vs $45.54-$82.32 | $59.80 vs 52-wk $38.03–$82.32; mid-range, 57% off the $38 trough: trough framing retired |
 
 ## Management and culture
@@ -216,6 +216,18 @@ Tail risk: GenAI horizontal agents (OpenAI, Anthropic Claude, Google Gemini) dem
 - [[Research/2026-08-15 - PCOR - Stress Test]]: NRR 106%; customer-count metric retired; /status followup
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$11.2B→~$10.9B (Δ-2.3). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$11.4B→~$11.2B (Δ-1.9). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$9.6B→~$11.4B (Δ18.8). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Operating Margin (non-GAAP) ~-4.0%→~-3.3% (Δ0.73). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$9.3B→~$9.4B (Δ1.4). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261029-013328)]]
 

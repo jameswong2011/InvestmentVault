@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: JCI
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # JCI - Johnson Controls
@@ -116,7 +116,7 @@ Live-book implication: we do not own VRT, so this is not a substitution question
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price / 52-week | $139.59 / $103.82–$157.06 | Close 28 Aug 2026 (IR / Morningstar) |
-| Market cap | ~$95.5B | 605.7M shares |
+| Market cap | ~$79.2B | 605.7M shares |
 | Enterprise value | ~$93.4bn | Net debt $8.83bn at 30 Jun 2026 (10-Q: debt $9.48bn, cash $0.64bn) |
 | EV / FY26E sales | ~3.7x | ~$25.5bn FY26E (8% organic guide; MarketScreener $25.5bn) |
 | EV / FY26E EBITDA | ~19.7x | Trane ~21.1x, Carrier ~12.6x (MarketScreener 30 Jul 2026) |
@@ -210,6 +210,18 @@ The X-post is how a frenzy tags the last remaining industrial with a cooling log
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$81.8B→~$79.2B (Δ-3.1). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$85.5B→~$81.8B (Δ-4.3). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$90.8B→~$85.5B (Δ-5.9). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap ~$95.5B→~$90.8B (Δ-4.9). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market cap ~$91.1B→~$95.5B (Δ4.9). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261029-013328)]]
 

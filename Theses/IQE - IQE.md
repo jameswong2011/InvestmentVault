@@ -8,7 +8,7 @@ sector: Optical Networking & Photonics
 ticker: IQE
 fmp_symbol: IQE.L
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok conversations; web research April 2026)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 12530
 ---
 
@@ -16,7 +16,7 @@ quartr_id: 12530
 
 ## Summary
 
-World's largest independent compound semiconductor epitaxial wafer manufacturer: the only scaled provider spanning all major III-V material systems (GaAs, InP, GaN, GaSb) across three deposition platforms (MBE, MOCVD, CBE). SiPh foundries cannot generate their own light, creating structural demand for III-V laser sources that IQE supplies from its Western (UK/US) base. Evaluate primarily as an M&A special situation overlaid on a structural InP demand story: formal UK Takeover Code offer period active since September 2025, board negotiating non-binding bids while separately marketing Taiwan operations for sale. Stock surged from 4.7p (November 2025) to a ~52.5p April-2026 peak (>1,000% at the high) and now trades at ~46.6p, ~16% through analyst consensus (~40p) and through the peer EV/Revenue band (~7.1x vs Win Semi 6.7x / Coherent 6.9x). Standalone financials remain fragile: five years of revenue decline, quarterly covenant waivers, margins a fraction of competitors'. Risk/reward finely balanced between strategic acquisition value and severe downside if the review fails.
+World's largest independent compound semiconductor epitaxial wafer manufacturer: the only scaled provider spanning all major III-V material systems (GaAs, InP, GaN, GaSb) across three deposition platforms (MBE, MOCVD, CBE). SiPh foundries cannot generate their own light, creating structural demand for III-V laser sources that IQE supplies from its Western (UK/US) base. Evaluate primarily as an M&A special situation overlaid on a structural InP demand story: formal UK Takeover Code offer period active since September 2025, board negotiating non-binding bids while separately marketing Taiwan operations for sale. Stock surged from 4.7p (November 2025) to a ~52.5p April-2026 peak (>1,000% at the high) and now trades at ~28.1p, ~30% below analyst consensus (~40p) and below the peer EV/Revenue band (Win Semi 6.7x / Coherent 6.9x). Standalone financials remain fragile: five years of revenue decline, quarterly covenant waivers, margins a fraction of competitors'. Risk/reward finely balanced between strategic acquisition value and severe downside if the review fails.
 
 ## Key Non-consensus Insights
 
@@ -28,11 +28,11 @@ World's largest independent compound semiconductor epitaxial wafer manufacturer:
 
 - **The Taiwan sale and defense demand acceleration could transform IQE into a pure-play Western defense/photonics company at the exact moment sovereign supply chain demand is accelerating.** Taiwan sale proceeds fully repay the HSBC facility and convertible loan notes; the remaining UK/US operations (defense GaN, InP photonics, microLED) become a cleaner acquisition target. H2 2025's beat was partly driven by faster-than-expected US defense funding releases. Trade-off: Taiwan contributed meaningfully to H2 revenue recovery, so the remaining entity would be smaller.
 
-- **At ~46.6p, the stock has retraced only ~11% from the ~52.5p April print; the M&A premium that justified the position at 19p has not re-deflated the way it had at 38.8p, and at ~2.5x the 19p entry it is still not cheap.** EV/Revenue is ~7.1x, through Win Semiconductors (6.7x) and Coherent (6.9x). Analyst consensus remains ~40p; the stock is ~16% through it.
+- **At ~28.1p, the stock has retraced ~46% from the ~52.5p April print and ~61% from the 72.9p June high; the M&A premium that justified the position at 19p has largely re-deflated, and at ~1.5x the 19p entry it is no longer stretched against peers.** EV/Revenue has fallen back below Win Semiconductors (6.7x) and Coherent (6.9x). Analyst consensus remains ~40p; the stock now trades ~30% below it.
 
 ## Outstanding Questions
 
-1. Will the strategic review produce a firm offer, and at what price? At ~46.6p, a bid clearing ~60-80p now implies +29-72% upside (tighter than at 38.8p, still wider than at 52p); who has the strategic rationale AND balance sheet to pay that?
+1. Will the strategic review produce a firm offer, and at what price? At ~28.1p, a bid clearing ~60-80p now implies +114-185% upside (wider than at 38.8p or 46.6p); with the review closed and MACOM choosing a stake over a bid, who has the strategic rationale AND balance sheet to pay that?
 2. Taiwan sale valuation: what multiple do the Taiwan operations command? Does the transaction close the balance sheet gap entirely, or does a residual debt position remain?
 3. Post-Taiwan-sale, can the remaining UK/US business achieve standalone profitability? H1 2025 UK/US operations alone were unprofitable.
 4. How much InP epiwafer demand will IQE actually capture from the CPO/SiPh buildout? Coherent's new 6-inch InP platform, IntelliEPI's CHIPS-funded expansion, and the Eindhoven 6-inch InP fab (EUR 150M, operational 2028) are all adding III-V capacity.
@@ -101,7 +101,7 @@ IQE's moat rests on unmatched technology breadth (the only independent provider 
 
 **Coherent Corp** (~$5B+ revenue) represents the vertical integration threat. Coherent launched "the world's first 6-inch InP production platform" across four facilities in August 2025, claiming ~4x device density at ~50% of legacy 3-inch costs. Coherent produces epiwafers internally for its own VCSEL and transceiver products, directly reducing the addressable market for outsourcers. Yet Coherent still purchases EML lasers FROM Lumentum, demonstrating that wafer diameter is secondary to epitaxial process mastery in certain applications.
 
-**LandMark Optoelectronics** (Taiwan, ~$60M trailing revenue, $4.77B market cap) specializes in InP/GaAs epi for optical communications. 76% YoY cumulative revenue growth in 2025 driven by 800G/1.6T optical module demand. The market cap disparity with IQE (LandMark at ~49x revenue vs IQE at ~6.4x sales / ~7.1x EV) reflects the growth premium on pure InP exposure.
+**LandMark Optoelectronics** (Taiwan, ~$60M trailing revenue, $4.77B market cap) specializes in InP/GaAs epi for optical communications. 76% YoY cumulative revenue growth in 2025 driven by 800G/1.6T optical module demand. The market cap disparity with IQE (LandMark at ~49x revenue vs IQE at ~3.8x sales) reflects the growth premium on pure InP exposure.
 
 **VPEC** (Taiwan) holds ~14% of the GaAs epitaxial wafer market, shifting focus toward optical components for AI data centers.
 
@@ -137,15 +137,15 @@ Silicon photonics is on the cusp of a significant growth surge as data centers s
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $37.55 | Up >1,000% from Nov 2025 low of 4.7p; ~16% through analyst consensus (40p) |
-| Market Cap | ~£495.7M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
-| EV/Revenue | ~5.6x | Through peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p |
+| Stock Price | $28.10 | Up ~500% from Nov 2025 low of 4.7p; ~30% below analyst consensus (40p) |
+| Market Cap | ~£370.9M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
+| EV/Revenue | ~5.6x | Below peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p; cell not refreshed at 28.1p (FMP field null) |
 | FY2025 Revenue | ~£97.3M | Upper end of £90-100M guidance; five consecutive years of decline from FY2020 peak |
 | Adj. EBITDA | ~£2.0M | Returned to positive after H1 2025 was -£0.4M; vs Win Semi ~33% margin |
 | Net Debt | ~£70M | Quarterly HSBC covenant waivers required; CLNs maturing 2026 |
 | Cash | £15.6M | As of 31 December 2025 |
-| Analyst Target Range | 20-61p | Consensus ~40p; stock is ~16% through consensus |
-| 52-Week Range | 4.66p – 72.90p | ~36% below the 72.9p June high; mid-upper range, not a high |
+| Analyst Target Range | 20-61p | Consensus ~40p; stock is ~30% below consensus |
+| 52-Week Range | 4.66p – 72.90p | ~61% below the 72.9p June high; lower third of the range |
 | Status | Under strategic review | Offer period active; negotiating non-binding bids; Taiwan sale in progress |
 
 ## Management and culture
@@ -188,7 +188,7 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 3. **Customer concentration**: Apple/Lumentum VCSEL chain is the revenue anchor; Coherent's growing VCSEL capability and Apple's direct engagement with Coherent represent a secular competitive threat
 4. **Scale disadvantage**: Win Semi at 50%+ share with 33% margins vs IQE's 2%; the competitive gap is structural, not cyclical, and persists regardless of end-market growth
 5. **New III-V capacity**: Coherent's 6-inch InP platform, IntelliEPI's CHIPS-funded expansion, and the EUR 150M Eindhoven fab could erode IQE's scarcity premium over 2-3 years
-6. **Valuation at ~46.6p**: Stock is ~16% through analyst consensus (~40p); at ~7.1x EV/Revenue (through Win Semi 6.7x / Coherent 6.9x; inflated by the MACOM dilution), the M&A discount that justified the position has closed rather than reopened
+6. **Valuation at ~28.1p**: Stock is ~30% below analyst consensus (~40p) and below the Win Semi 6.7x / Coherent 6.9x EV/Revenue band (~3.8x market cap to FY2025 revenue); the discount reflects standalone and dilution risk with the M&A leg dead, rather than a reopened special-situation entry
 7. **Gallium/indium supply risk**: China's export controls on primary feedstock (98% Ga, 59% In) create upstream cost and availability risk
 8. **Post-Taiwan-sale revenue gap**: Remaining UK/US operations may be subscale and unprofitable as a standalone entity
 
@@ -227,8 +227,24 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 - [[Research/2026-08-15 - LITE AAOI NVDA - CPO Delay Rumors Crushed - news]]: CPO calendar on-track (not delayed) → supports InP-epi pull-through timing; UHP CPO laser demand "gaining momentum"; IQE not named
 - [[Research/2026-08-15 - IQE - Stress Test]]: M&A premise dead Apr 27; rewrite to MACOM/InP foundry
 - [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — AI scale-up micro-VCSEL band is a new demand vector for GaAs VCSEL epi; datacom microLED retreats to in-tray scale-in
+- [[Research/2026-11-10 - NVDA MRVL - Nvidia 4B Laser Bets InP Wafer Crunch Tightens - news]] — Yole: ~35% usable 2026 InP coverage (~65% gap); $4B of $21B announced is real fab spend
 
 ## Log
+### 2026-12-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $26.00→$28.10 (Δ+8.1%). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $30.45→$26.00 (Δ-14.6). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $32.10→$30.45 (Δ-5.1). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $32.40→$32.10 (Δ-0.9). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $37.55→$32.40 (Δ-13.7). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $39.70→$37.55 (Δ-5.4). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261029-013328)]]
 
@@ -312,3 +328,12 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 
 ### 2026-10-23
 - [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: supports §Business Model short-reach DC VCSEL epi line with an AI scale-up (5–50 m) demand vector; challenges the datacom microLED partnership (nearest AI application goes to VCSELs). No trigger registered — flag only; Outstanding Question added — conviction unchanged (medium).
+
+### 2026-11-09
+- Cross-thesis signal via [[Research/2026-11-06 - CRDO MRVL AVGO TSM AIXA NVDA - Irrational Analysis Avicena Deep-Dive uLED Optical Interconnect - deep-dive]]: datacom-microLED merchant-epi assumption contradicted by Avicena evidence — the leading datacom uLED player grows its GaN epi on an in-house Aixtron reactor, and a credible uLED 5–10 m AOC would also contest GaAs micro-VCSEL epi volume in that band. Review §Risks/§Bear Case.
+
+### 2026-11-12
+- [[Research/2026-11-10 - NVDA MRVL - Nvidia 4B Laser Bets InP Wafer Crunch Tightens - news]]: ~65% usable-coverage gap corroborates the sector ‘InP supply gap ~70%’ from a second analyst house; supportive for merchant InP epi demand; no trigger registered — conviction unchanged (medium).
+
+### 2026-12-03
+- Metrics synced: 2 clusters updated across 9 locations in 6 sections (all via refreshed Key Metrics table). Largest: Stock Price reconciled across 7 locations. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-deepen-metrics-sync 2026-12-02-215119)]]

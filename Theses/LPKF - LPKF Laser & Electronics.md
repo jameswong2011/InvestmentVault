@@ -8,7 +8,7 @@ sector: ABF Substrates & Advanced Packaging Supply Chain
 ticker: LPKF
 fmp_symbol: LPK.DE
 source: LPKF Q1 2026 earnings call + AGM 4-Jun-2026 disclosures; cross-referenced against [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]], Intel/Samsung/TSMC glass-substrate roadmaps (Intel NEPCON Jan-2026, TSMC CoPoS C.C. Wei 2026 roadmap, Samsung-Absolics Sejong pilot)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 > [!question] 2026-06-07 → Addressed 2026-06-07
 > **Prompt:** *Provide a more detailed engineering view into LIDE technology including any competing approaches that can achieve the same objective / why LIDE is the only solution feasible.*
@@ -162,11 +162,11 @@ Per [[Sectors/Optical Networking & Photonics|Optical Networking sector]] and the
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€284.2M | At €24.80/share × ~22.55M shares (Morningstar 16-May-2026). Stock has risen >100% YTD on glass-substrate narrative; sat at €10 in late 2025 |
+| Market Cap | ~€173.4M | At €24.80/share × ~22.55M shares (Morningstar 16-May-2026). Stock has risen >100% YTD on glass-substrate narrative; sat at €10 in late 2025 |
 | EV/Revenue | ~4.1x | EV ~€590M (~€5M net cash) / €110M revenue midpoint of guide. Compares to industrial-laser peers (Han's 1.4x, IPG 2.1x) and semicap peers (Onto 6.8x, Camtek 8.4x, Disco 7.2x, Lasertec 14.5x); LPKF priced between industrial laser and semicap |
 | Revenue Growth | -6.2% YoY | Decline driven by Solar wind-down; LIDE production orders NOT included in guide: upside optionality |
-| Gross Margin | ~10.5% | Industrial laser equipment typical range; should expand as LIDE mix grows (higher margin) and Solar mix shrinks (lower margin) |
-| FCF Yield | 3.8% | Cash burning; €1.2M/quarter Q1 burn rate; €5.8M cash at end Q1 = 4–5 quarter runway absent bridge financing |
+| Gross Margin | ~26.0% | Industrial laser equipment typical range; should expand as LIDE mix grows (higher margin) and Solar mix shrinks (lower margin) |
+| FCF Yield | 3.1% | Cash burning; €1.2M/quarter Q1 burn rate; €5.8M cash at end Q1 = 4–5 quarter runway absent bridge financing |
 | Order intake (Q1 2026) | €24.1M (+17% YoY) | Book-to-bill 1.4: leading indicator that revenue inflection is approaching |
 | Cash | €5.8M end Q1 2026 (down from €7.0M end 2025) | Thin buffer; CEO refusing capital raise; Welding + PCB cash flow must offset Development + Solar losses |
 | Net debt | ~€0 (slightly negative net cash position) | Technically net cash but only €0.5–1M net positive |
@@ -413,6 +413,18 @@ Combined: equity falls 60–75% from €25 to €6–10 within 18 months. The �
 <!-- Auto-managed by /archive-callouts. Do NOT hand-edit. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€209.2M→~€173.4M (Δ-17.1). Snapshot: [[_Archive/Snapshots/LPKF - LPKF Laser & Electronics (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€225.4M→~€209.2M (Δ-7.2). Snapshot: [[_Archive/Snapshots/LPKF - LPKF Laser & Electronics (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€258.4M→~€225.4M (Δ-12.8). Snapshot: [[_Archive/Snapshots/LPKF - LPKF Laser & Electronics (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 2 material. Largest Δ: Gross Margin ~10.5%→~26.0% (Δ15.46). Snapshot: [[_Archive/Snapshots/LPKF - LPKF Laser & Electronics (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€282.9M→~€284.2M (Δ0.4). Snapshot: [[_Archive/Snapshots/LPKF - LPKF Laser & Electronics (pre-numbers 20261029-013328)]]
 

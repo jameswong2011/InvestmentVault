@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: BESI
 fmp_symbol: BESI.AS
 source: Vault research synthesis + web search (TrendForce, Investing.com, Simply Wall St, Reuters, 36Kr, EE Times, BESI IR)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 4102
 ---
 
@@ -24,7 +24,7 @@ quartr_id: 4102
 
 - **BESI is a 3D integration monopoly the market has miscategorized as an HBM play.** 150+ installed base predominantly at logic foundries (TSMC SoIC, Intel Foveros Direct), not memory fabs. HBM revenue is additive to an already-entrenched logic position. 13% selloff on JEDEC relaxation news reflects fundamental misunderstanding of installed base composition.
 
-- **Memory vendor adoption is advancing on survival necessity, not JEDEC timelines.** Samsung HBM share collapsed 41% to 17% from thermal failures, making HCB existential (>20% thermal resistance reduction vs. thermocompression); dedicated HCB lines at Cheonan independent of any standard. SK Hynix's March 2026 Kinex order is the key underweighted signal: the dominant HBM producer (53-60% share), never used thermocompression, most vocal skeptic, has begun the transition. When the market leader moves, Micron follows.
+- **Memory vendor adoption is advancing on survival necessity, not JEDEC timelines.** Samsung HBM share collapsed 41% to 17% from thermal failures, making HCB existential (>20% thermal resistance reduction vs. thermocompression); dedicated HCB lines at Cheonan independent of any standard. SK Hynix's March 2026 Kinex order is the key underweighted signal: the dominant HBM producer (53-60% share), off TC-NCF since HBM2 and the most vocal hybrid-bonding skeptic, has begun the transition (its Advanced MR-MUF flow still tacks every die on TC bonders, so the move is from TC-placed mass reflow to hybrid bonding, not from a TC-free baseline). When the market leader moves, Micron follows.
 
 - **Applied Materials' stake (9%, rising to ~20% pending HSR per the 26 Oct 2026 accelerated purchase, with no board seat and no intent beyond ~20%) and the 2026 takeover interest validate irreplaceable strategic infrastructure.** AMAT spent five years co-developing Kinex because it cannot offer complete advanced packaging without BESI's bonding technology. Takeover interest from the two largest WFE companies (March 2026). Kinex reduces queue-time contamination from up to 13 hours to minutes. Samsung Semes "lags behind BESI" per April 2026 analysis; ASMPT LITHOBOLT remains pre-production.
 
@@ -94,7 +94,7 @@ The critical manufacturing challenges are formidable: copper pad surface roughne
 
 **Samsung: betting survival on hybrid bonding.** Samsung's aggressive HCB pivot is inseparable from its HBM market share collapse (41% → 17%). Samsung finally passed NVIDIA's 12-layer HBM3E qualification in ~September 2025, approximately 18 months after development completion. Initial HBM4 (12-layer, shipped February 2026) still uses TC-NCF, but dedicated HCB lines at Cheonan are being equipped with March 2026 delivery. Samsung's 1c DRAM yields were ~50% as of November 2025, compounding the hybrid bonding yield challenge. Samsung claims HCB reduces thermal resistance by >20%, a direct response to the thermal issues that cost it the NVIDIA contract. Samsung is planning a 50% HBM capacity surge in 2026 to ~250K wafers/month.
 
-**SK Hynix: "Maximize MR-MUF for as long as possible."** SK Hynix has never used thermocompression bonding. Its proprietary Mass Reflow with Molded Underfill process delivers higher throughput, ~10% better thermal dissipation, and lower bump damage risk vs. TC-NCF. VP Lee Kang-seok confirmed HBM4 (up to 16-layer) will use Advanced MR-MUF, with hybrid bonding partially introduced for HBM4E 20-layer stacks and fully adopted at HBM5. **SK Hynix's March 2026 Kinex order is for logic-line/2nm primary use with dual-use HBM5 hybrid-bonding qualification path** (clarified via [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]): confirms the transition has begun but at a slower architectural pace than a direct HBM-line order would have implied. The company projects ~70% of NVIDIA Vera Rubin HBM4 supply (vs ~30% Samsung, 0% Micron initial), giving it no incentive to rush a technology transition. JEDEC HBM4 height-spec relaxation 720→775→900µm extends the MR-MUF runway through HBM4E 16-Hi (2026-2027) and likely HBM5 first-gen 20-Hi (2028-2029) before hybrid bonding becomes architecturally mandatory at HBM5+ 24-Hi (2029-2030).
+**SK Hynix: "Maximize MR-MUF for as long as possible."** SK Hynix used the industry-standard TC-NCF process through HBM2 and switched to MR-MUF from HBM2E (2019) [web: news.skhynix.com]; it has not used TC-NCF since, but it has never been free of thermocompression tools. Advanced MR-MUF (12-Hi onward) places each die with a low-temperature, low-force TC step on a TC bonder before a single mass-reflow pass and molded underfill [web: TrendForce/FMS 2025], and Hanmi co-developed those bonders with SK Hynix in 2017, with ASMPT and Hanwha added as second sources since [web: trendforce.com]. Hanmi's Q3 2026 ₩90.8B operating profit at ~50% margin and SK Hynix's plaque for a decade-long HBM alliance [1×: Semi Doped, 2026-10-30] size that TC-bonder incumbency ([[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]]). (Corrected 2026-11-02: earlier text said SK Hynix "has never used thermocompression bonding", which was wrong on both counts.) Its proprietary Mass Reflow with Molded Underfill process delivers higher throughput, ~10% better thermal dissipation, and lower bump damage risk vs. TC-NCF. VP Lee Kang-seok confirmed HBM4 (up to 16-layer) will use Advanced MR-MUF, with hybrid bonding partially introduced for HBM4E 20-layer stacks and fully adopted at HBM5. **SK Hynix's March 2026 Kinex order is for logic-line/2nm primary use with dual-use HBM5 hybrid-bonding qualification path** (clarified via [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]): confirms the transition has begun but at a slower architectural pace than a direct HBM-line order would have implied. The company projects ~70% of NVIDIA Vera Rubin HBM4 supply (vs ~30% Samsung, 0% Micron initial), giving it no incentive to rush a technology transition. JEDEC HBM4 height-spec relaxation 720→775→900µm extends the MR-MUF runway through HBM4E 16-Hi (2026-2027) and likely HBM5 first-gen 20-Hi (2028-2029) before hybrid bonding becomes architecturally mandatory at HBM5+ 24-Hi (2029-2030).
 
 **Micron: pragmatic silence.** Micron uses TC-NCF and has licensed hybrid bonding IP from Adeia (180+ patents) but made no public production timeline commitment. Its HBM4 uses an in-house base die emphasizing 30% lower power efficiency. Micron broke ground on a $7B HBM advanced packaging facility in Singapore in 2025 (production 2027). Likely the last major vendor to adopt hybrid bonding, at HBM5 or later.
 
@@ -130,16 +130,16 @@ Reuters reported in March 2026 that BESI is fielding takeover interest from Lam 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€12.8B | ~29% below €328.4 52-wk high |
-| Share Price | €161.80 | 2026-08-15; 52-wk €105.40–€328.40 |
+| Market Cap | ~€11.4B | ~56% below €328.4 52-wk high |
+| Share Price | €144.50 | 2026-08-15; 52-wk €105.40–€328.40 |
 | FY2025 Revenue | €591.3M | Down 2.7% YoY — printed trough; 2026E consensus +67.8% |
 | FY2025 Orders | €685M | +16.8% YoY — inflection signal |
 | Q4 2025 Orders | €250.4M | +105.4% YoY — hybrid bonding driven |
 | Q1 2026 Guidance | €175–191M rev | +5–15% QoQ; GM 63–65% |
 | FY2025 Gross Margin | 63.3% | |
-| Trailing P/E | ~73.7x |  |
-| Forward P/E (2026E) | ~53.2x | Based on ~€4.39 consensus EPS |
-| Price/Sales (ttm) | ~25.2x | |
+| Trailing P/E | ~39.8x |  |
+| Forward P/E (2026E) | ~32.6x | Based on ~€4.39 consensus EPS |
+| Price/Sales (ttm) | ~12.9x | |
 | D2W Market Share | ~67% | Dominant position |
 | Hybrid Bonding Revenue | €36M (2023) → ~€476M (2026E) | FT estimate; not separately disclosed |
 | Installed Hybrid Bonding Systems | 150+ installed; cumulative demand >215 systems (Q3 2026) | 18 customers installed → 23 customers in cumulative demand; demand ≠ installed base [web: inelectronics.co.uk] |
@@ -169,6 +169,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 - 3D NAND beyond 300 layers creates additional hybrid bonding demand independent of HBM, broadening the TAM beyond current consensus estimates
 - Micron's $7B Singapore facility (production 2027) represents a major greenfield equipment demand event
 - **HBM4→hybrid bonding + CoWoS cadence**: HBM advanced flows moving to hybrid bonding; TSMC CoWoS tech cadence annual with SoIC pitch roadmap ([[Research/2026-08-12 - 6857 000660 BESI - HBM 3D Assembly Test Yield - news]], [[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]]): extends Kinex/hybrid-bonding demand beyond a single HBM timing print.
+- **Named memory customer with a path to volume (added 2026-11-21):** Seoul Economic Daily identifies Besi's Q3 'major memory maker' hybrid-bonder order as SK hynix and reports SK hynix plans to source initial and follow-on bonders for 16-high-plus HBM from Besi, citing ~100 nm alignment vs ~500 nm for Hanwha Semitech/Hanmi [1×: sedaily.com, industry sources; translation renders the share as 'entirely' or 'the bulk']. That is a qualification-gate moat on precision (Industry - Semiconductors #2); Korean tools still get 'parts of' mass-production lines. Plan, not placed order; no size, value or timing ([[Research/2026-11-21 - 000660 BESI AMAT - SK hynix Plans to Order Hybrid Bonders for Next HBM From Besi - news]]).
 
 ## Bear Case
 
@@ -194,11 +195,13 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 - **Micron Singapore advanced packaging facility** (production 2027): greenfield $7B investment requiring bonding equipment
 - **TSMC COUPE volume production** (2026): first material CPO/photonics equipment demand
 - **Samsung and SK Hynix hybrid-bonded HBM3E samples submitted to NVIDIA for testing** (reported April 2026): qualification cycle has begun regardless of JEDEC decisions
+- **SK hynix 20-high HBM5 bonder qualification (unconfirmed, added 2026-11-20):** Besi–Applied Materials and Hanwha Semitech hybrid bonders are reportedly installed at Cheongju to test 20-high HBM5 stacks [unconfirmed: Munhwa Ilbo via Semi Doped] ([[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]). Qualification-stage and contested; a tool-of-record decision is the observable.
+- **SK hynix first hybrid-bonder batch (unconfirmed, added 2026-11-21):** Digitimes chatter that SK hynix will buy its first batch of hybrid bonders for next-generation HBM from Besi, ahead of Korean rivals [1×: Digitimes; unconfirmed] ([[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]]). Would be the first order-level datapoint after the 19 Nov 20-high HBM5 test report; unconfirmed. Corroborated 20 Nov by Seoul Economic Daily (initial + follow-on tools; Cheongju trials; ~100 nm vs ~500 nm); Besi Q4 order intake (Feb 2027) is the test of development-to-volume ([[Research/2026-11-21 - 000660 BESI AMAT - SK hynix Plans to Order Hybrid Bonders for Next HBM From Besi - news]]).
 
 ## Risks
 
-1. **Timing risk (primary):** The entire acceleration case depends on when hybrid bonding transitions from pilot to volume production; JEDEC decisions could shift this by 1–2 years. The secular case is intact, but 89.1x LTM / 53.2x NTM still prices 2026E +67.8% before the annual print has left the −2.7% trough
-2. **Valuation risk:** 89.1x trailing P/E, 53.2x 2026E and 25.2x P/S still price the rebound as delivered. Multiple compressed from 127x/66x on estimate upgrades plus the fade from €255, not a printed recovery; a 2026 miss still derates hard
+1. **Timing risk (primary):** The entire acceleration case depends on when hybrid bonding transitions from pilot to volume production; JEDEC decisions could shift this by 1–2 years. The secular case is intact, but 39.8x LTM / 32.6x NTM still capitalises 2026E +67.8% before the annual print has left the −2.7% trough, though the rebound is now far less front-loaded into the multiple
+2. **Valuation risk:** 39.8x trailing P/E, 32.6x 2026E and 12.9x P/S price much of the rebound as delivered, but with less cushion than before. Multiple compressed from 127x/66x on estimate upgrades plus the fade from €255 to €144.50, not a printed recovery; a 2026 miss would still derate the stock
 3. **Competitive risk:** ASMPT, SUSS MicroTec, Hanmi, and Samsung Semes are all investing heavily; BESI's 67% D2W share could erode as the market scales and customers seek second-source options. The March "ASML exploring" report has firmed into SemiAnalysis's October report that ASML is developing a die-to-wafer hybrid bonder, aimed first at logic (TSMC, Intel), the only place D2W runs in volume today and the core of Besi's installed base [1×: SemiAnalysis via Semi Doped, 2026-10-16]. A tool in development is not a customer qualification, and the incumbent flow is the integrated AMAT–Besi Kinex process, but this is the first entrant with front-end-grade access at every major fab
 4. **Customer concentration:** TSMC is likely the dominant revenue contributor; any slowdown in TSMC's advanced packaging capex disproportionately impacts BESI
 5. **Yield risk:** Hybrid bonding at ~10% yield is pre-production quality; if fundamental yield barriers prove harder to solve, the entire transition timeline shifts
@@ -226,6 +229,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 - **Disconfirming check** (evidence-updated): the alpha structure is now precisely two-legged: the logic/CPO leg confirmed and partially priced (stock €252, +22% since April, peak €328; fwd P/E compressed 66→~53x via estimate upgrades; the multiple is being earned), while the memory-HB leg, the marginal driver of Q1's order doubling narrative, slipped again on Jul 7. Falsifier unchanged and now sharper: if Q2 (Jul 23) orders hold ≥€270M with management bridging the HB delay via logic/CPO, the miscategorization insight survives; if orders crack with the memory leg, the 2026–28 bridge thins. M&A stays excluded from conviction math (dormant since March, Dutch review unopened). Batch flag: correlated WFE premise stress-testing live. The [MC-6] entropy and [G-10] new-venture-destruction base rates are not the binding constraint on this lens: Gate 2 already prices hybrid-bonding conversion as a premium, so even a justified-outlier org would not raise the [G-7] certainty coefficient; the live adversary is Blickman key-person risk (72, sole BoM, unpublished succession) plus Die Attach remaining ~80% of mix if HB volume slips.
 
 ## Related Research
+
+- [[Research/2026-11-06 - AMAT BESI - Applied Materials Accelerates Stake Toward 20pct Besi - news]]
 
 - [[Research/2026-04-10 - Hybrid Bonding and BESI Revenue Impact]]: Comprehensive hybrid bonding market analysis, vendor strategies, BESI financials, JEDEC dynamics
 - [[Research/2025-11-01 - BESI - BESI Role in HBM Manufacturing]]: BESI's role in HBM hybrid bonding (note: source file contains ingestion artifacts)
@@ -274,8 +279,29 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 - [[Research/2026-10-26 - AMAT BESI LRCX 000660 - Applied Materials Raises Besi Stake to About 20pct Hybrid Bonding - news]] — Applied raises its Besi stake to ~20% (blocking stake, no board seat); TCB and die-on-panel added to collaboration scope
 - [[Research/2026-10-27 - BESI AMAT 000660 - Besi Q3 2026 Orders EUR342.6M Up 96pct Hybrid Bonding Orders YTD Over 2x 2025 - earnings]] — Besi Q3 2026 orders €342.6M (+96% YoY, +17% QoQ); 9M hybrid-bonding orders >2x FY2025; cumulative demand >215 systems across 23 customers; logic / CPO / memory legs (named memory order is TC Next); Q4 revenue guide flat ±5%
 - [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]] — Semi Doped 30 Oct daily: Nvidia credit support on Nscale's $45B Anthropic contract tied to a ~$35B Nscale IPO (FT); Samsung Q3 ₩107.4T OP with device loss; Intel −23% on guide; TSMC buying 2 AUO fabs for CoWoS; SEMCO 8 MLCC LTAs >₩5T, Murata ¥1T; Hanmi ₩90.8B OP at ~50% margin on TC bonders + SK Hynix decade-alliance plaque
+- [[Research/2026-11-11 - 000660 DRAM LRCX AMAT KLAC - Samsung SK Hynix Race for ASML EUV 2027-2028 Shortages Orders Up to KRW 20T Each - news]] — TrendForce: Samsung/SK hynix reportedly committing KRW 10–20T each to ASML EUV [1×, unconfirmed]; lead times doubled; ASML short in 2027 and 2028; memory 46% of ASML system sales
+- [[Research/2026-11-12 - MU 000660 DRAM LRCX AMAT KLAC ASML - Damnang When Will Next Generation DRAM Make Economic Sense - deep-dive]] — Damnang expert call: DRAM-on-logic (Samsung zHBM, Micron vHBM) and Micron wafer bonding at 1ε add bonding demand; hybrid vs other bonding and D2W vs W2W not specified [1×: Damnang]
+- [[Research/2026-11-12 - AMAT LRCX KLAC 000660 285A - Applied Materials Q4 FY26 Record 10p41B DRAM 33pct China 25pct Q1 Guide 11p1B - earnings]] — AMAT Q4 FY26: Besi named an EPIC Center innovation partner; AMAT stake (~20%) context unchanged
+- [[Research/2026-11-13 - 000660 DRAM NVDA - Samsung Chairman Vows Mass Production of HBM4E at Onyang Plant - news]] — SEDaily: Samsung HBM4E mass production H1 2027; Onyang 46T-won back-end/packaging fab from June 2028 [1×]
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]] — Semi Doped 19 Nov: Micron 75% of 2027 production sold, customers negotiating 2028, 26 supply/collaboration agreements backed by $32B of upfront cash and commitments with take-or-pay terms and pricing bands, 2027–28 'even tighter' than 2026; Intel's first (unnamed) 18A-P customer and Microsoft's EMIB/Xeon deal; remote-access rule hitting Alibaba, Tencent and Datasection (forecast −89%); Anthropic's $107.3B raise and its risk factor on providers' third-party chip financing; unconfirmed chatter: Heidrick & Struggles approached Arm's Rene Haas, Anthropic renting another 10 GW from SpaceX.
+- [[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]] — Semi Doped 20 Nov: remote-access rule reaches foundries (TSMC halts affected Chinese designs at 16nm and below without licences, 28/40nm without HBM or advanced packaging; TSMC and Samsung delay some China shipments); SK hynix converts ¥129B Kioxia CBs for a votable ~14.1% stake (close 4 Dec, 15% voting cap to 2028); SpaceX $32B bonds in a $40B+ Apollo-trust lease package for ~$47.3B of Vera Rubin NVL72 at 8.26%; Hunterbrook alleges IEIT kept loading AMD firmware (AMD −7.7%); Mast licence data and California AG subpoena of Nvidia; Samsung puts HBM developer Hwang Sang-joon in charge of memory; unconfirmed chatter on Google EMIB-T yields, SK hynix Besi bonders, Zen 6 on N2X.
+- [[Research/2026-11-21 - 000660 BESI AMAT - SK hynix Plans to Order Hybrid Bonders for Next HBM From Besi - news]] — SEDaily 20 Nov: SK hynix plans initial + follow-on hybrid bonders for 16-Hi+ HBM from Besi; Besi vs Hanwha Semitech tools in Cheongju trials; Hanmi tool not yet delivered; ~100 nm vs ~500 nm alignment; Applied agreed 26 Oct to lift its Besi stake to ~20% (Hardware Signal)
+- [[Research/2026-11-26 - 000660 - Huawei May Unveil Custom HBM Architecture with 2x HBM4 Interface Width and Hybrid Bonding - news]] — TrendForce: Huawei ISSCC 2027 paper on 4096-bit, 64-channel HBM with integrated controller, 5-layer W2W hybrid bonding; Ascend 960DT (Q1 2027) still uses Samsung/SK hynix HBM via grey market [1×]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price €149.55→€137.50 (Δ-8.1). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€12.5B→~€11.8B (Δ-5.4). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price €152.45→€157.45 (Δ3.3). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€12.8B→~€12.1B (Δ-5.8). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€12.9B→~€12.8B (Δ-0.8). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261029-013328)]]
 
@@ -426,3 +452,35 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 
 ### 2026-10-29
 - [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: AMAT lifts stake to ~20% into negative hybrid-bonding sentiment (HBM stacks back at 12-Hi, Nvidia slowing pin speeds); Vik still expects 16-Hi+ with hybrid bonding eventually → long-run case supported, 2026 timing unfavourable — conviction unchanged (medium).
+
+### 2026-11-02
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]]: Industry Context + Insight #2 corrected — SK Hynix used TC-NCF through HBM2 and its Advanced MR-MUF still uses TC bonders (Hanmi decade alliance, ₩90.8B Q3 OP at ~50% margin), so "never used thermocompression" was wrong [web: news.skhynix.com, TrendForce]; Vik (TC stays until high HB stacks get cheaper) restates the HBM timing bear; HBM5 hybrid-bonding mandate argument unchanged — conviction unchanged (medium).
+
+### 2026-11-06
+- [[Research/2026-11-06 - AMAT BESI - Applied Materials Accelerates Stake Toward 20pct Besi - news]]: AMAT accelerating toward ~20% Besi stake — strategic-partner deepening / float-governance implication; hybrid-bonding demand read intact — conviction unchanged (medium).
+
+### 2026-11-11
+- [[Research/2026-11-11 - 000660 DRAM LRCX AMAT KLAC - Samsung SK Hynix Race for ASML EUV 2027-2028 Shortages Orders Up to KRW 20T Each - news]]: Hanmi/Amkor 2–3-year TC-bonder backlogs say HBM packaging capacity is rationed — not evidence on hybrid-bonding timing — conviction unchanged (medium).
+
+### 2026-11-12
+- [[Research/2026-11-12 - MU 000660 DRAM LRCX AMAT KLAC ASML - Damnang When Will Next Generation DRAM Make Economic Sense - deep-dive]]: Weak-match colour: bonding demand from DRAM-on-logic and Micron 1ε bonding, bonding type unspecified; thesis still lacks a Conviction Triggers section — conviction unchanged (medium).
+
+### 2026-11-13
+- [[Research/2026-11-12 - AMAT LRCX KLAC 000660 285A - Applied Materials Q4 FY26 Record 10p41B DRAM 33pct China 25pct Q1 Guide 11p1B - earnings]]: Partnership restates the AMAT–Besi hybrid-bonding alignment (26 Oct stake note); no order data — low signal, conviction unchanged (medium).
+- [[Research/2026-11-13 - 000660 DRAM NVDA - Samsung Chairman Vows Mass Production of HBM4E at Onyang Plant - news]]: Onyang is packaging capacity in the window where HBM hybrid bonding could enter (HBM4E/HBM5); no tool selection disclosed — option value, conviction unchanged (medium).
+
+### 2026-11-20
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]: HBM5 20-high hybrid-bonding tests at SK hynix with Besi–AMAT and Hanwha tools (unconfirmed) — Catalyst — supportive (option value), conviction unchanged (medium); thesis still lacks a Conviction Triggers section.
+
+### 2026-11-21
+- [[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]]: SK hynix first Besi hybrid-bonder batch for next-gen HBM (unconfirmed) — Catalysts — supportive (option value); conviction unchanged (medium); thesis still lacks a Conviction Triggers section.
+- [[Research/2026-11-21 - 000660 BESI AMAT - SK hynix Plans to Order Hybrid Bonders for Next HBM From Besi - news]]: the anonymous Q3 memory order is named as SK hynix with follow-on tools planned and a quantified precision lead; still a plan, single-source translation — Bull Case bullet + Catalysts addendum — strengthened; conviction unchanged (medium).
+
+### 2026-11-28
+- [[Research/2026-11-26 - 000660 - Huawei May Unveil Custom HBM Architecture with 2x HBM4 Interface Width and Hybrid Bonding - news]]: Huawei W2W hybrid-bonded HBM validates hybrid bonding as China's workaround path; Samsung/SK hynix still defer HB to 16-Hi HBM4E at earliest — timing unchanged, China access limited — conviction unchanged (medium).
+
+### 2026-12-02
+- Numbers refresh: 5 metrics updated (all FMP), 3 material. Trailing P/E ~73.7x→~39.8x (-46%), Forward P/E 53.2x→32.6x, P/S 25.2x→12.9x. Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 4 clusters updated across 3 locations in 2 sections (all via refreshed Key Metrics table). Largest: Trailing P/E reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-deepen-metrics-sync 2026-12-02-215119)]]

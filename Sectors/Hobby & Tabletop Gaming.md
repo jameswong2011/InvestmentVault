@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-04-22
+date: 2026-12-03
 tags: [sector, moc, hobby, tabletop, wargaming, miniatures, trading-cards, board-games, TTRPG, IP-monetization, GAW, Games-Workshop]
 status: active
 ---
@@ -8,15 +8,15 @@ status: active
 # Hobby & Tabletop Gaming
 
 ## Active Theses
-- [[Theses/GAW - Games Workshop]]: Games Workshop (Warhammer IP monopoly / 73.7% ROCE / Amazon Studios licensing inflection / behavioral lock-in moat)
+- [[Theses/GAW - Games Workshop]]: Games Workshop (active, high conviction; Warhammer IP monopoly / 73.7% ROCE / Amazon Studios licensing inflection / behavioral lock-in moat; FY25/26 core +10.9% but licensing £32.9M −37%, the pillar the high rating leaned on)
 
 ## Key industry questions
 
 - **Is miniature wargaming a structurally defended sub-segment** (Games Workshop at 75–80% premium share, 73.7% ROCE, 5% annual price increases absorbed) **or is 3D printing plus AI-generative STLs the category's delayed ChatGPT moment**: a step-change in consumer access that takes 3–5 years to mature but eventually collapses substitution economics the way ChatGPT collapsed Chegg's homework-answer business?
 - **Is IP licensing (not miniatures, cards, or boards) the terminal monetization layer of the whole hobby**? Space Marine 2 (12M+ players by April 2026), MTG Universes Beyond (Final Fantasy became the best-selling MTG set of all time, Avatar: The Last Airbender the #3), and Pokémon TCG Pocket ($500M in 100 days) suggest the incremental dollar flows to whoever controls licensable universes, and the physical product becomes the loss-leader for mainstream-franchise conversion.
-- **Did the April 2025 tariff shock structurally bifurcate the industry** between China-manufacturing publishers (CMON paused, Greater Than Games shut, Asmodee's US FY slump) and home-market-manufacturing publishers (Games Workshop UK / WotC Kansas/Washington / Pokémon Japan + North Carolina)? If 145%-level tariffs re-emerge in 2026–2027 negotiation cycles, supply-chain geography becomes the dominant competitive variable for the next five years.
-- **Are trading card games (MTG at $1.7B, Pokémon TCG at ~10B+ cards/year, Lorcana normalising after the hype) an IP bubble or a structurally superior unit economic**? 45% MTG revenue growth in one year on the back of crossover-brand licensing suggests the category's economics more closely resemble luxury-branded collectibles than games.
-- **Is the Embracer → Asmodee spin-off (Feb 2025) the start of a pure-play tabletop re-rating**, creating a second publicly listed scaled incumbent next to GW, or the precursor to a forced divestiture of catalog assets as €900M of debt grinds against a 6.3% organic revenue profile?
+- **Did the April 2025 tariff shock structurally bifurcate the industry** between China-manufacturing publishers (CMON paused, Greater Than Games shut, Asmodee's US FY slump) and home-market-manufacturing publishers (Games Workshop UK / WotC Kansas/Washington / Pokémon Japan + North Carolina)? The Supreme Court struck the IEEPA tariffs down on 20 February 2026, yet by 24 July Section 301 duties had taken the aggregate rate on Chinese goods to 37.5%; the 145% peak has gone but China-sourced cost has settled at a higher floor, keeping supply-chain geography a live variable at lower amplitude.
+- **Are trading card games (MTG at $1.7B in 2025 and a record $616M in Q3 2026 alone, Pokémon at ~10B cards/year and 85B lifetime, Lorcana normalising after the hype) an IP bubble or a structurally superior unit economic**? MTG's +34% in Q3 2026 suggests the crossover engine did not peak with Final Fantasy; Lorcana's 2025 decline is the counter-datapoint that investor-buyers exit when the secondary market stops paying.
+- **Is the Embracer → Asmodee spin-off (Feb 2025) the start of a pure-play tabletop re-rating**? The debt-grind bear case has been answered (FY25/26 +25.9% organic, 0.9x leverage), but trading cards supplied more than two-thirds of Q1 FY26/27 revenue, so the question has moved from solvency to whether a distributor riding Pokémon and other licensors' IP deserves a publisher's multiple.
 - **Does AI-generated 3D (Meshy, Tripo, Sloyd, Rodin) collapse the creative-talent moat underneath every miniature publisher** within 5 years, or does it selectively commoditize generic monsters while leaving the Warhammer/Star Wars/MCU-style IP-anchored lineup structurally protected?
 
 ## Industry history
@@ -42,7 +42,7 @@ The modern tabletop hobby industry has six distinct eras, each defined by a shif
 
 ### Consolidation + plastic/TCG inflection (1994–2007)
 
-- **1996**: Pokémon TCG launches in Japan via Media Factory + Wizards of the Coast international distribution. Becomes the largest-ever TCG by unit volume; over 75 billion cards printed lifetime by 2025.
+- **1996**: Pokémon TCG launches in Japan via Media Factory + Wizards of the Coast international distribution. Becomes the largest-ever TCG by unit volume; over 75 billion cards printed lifetime by 2025 and 85 billion by March 2026.
 - **1997**: Citadel converts to lead-free white metal (child safety); accelerates move to plastic injection molding through 2000s.
 - **1999**: **Hasbro acquires Wizards of the Coast** for $325M. Largest industry consolidation to date. WotC becomes Hasbro's gaming-IP engine for the next 25 years; ultimately drives Hasbro's 2025 turnaround (Hasbro 2025: $4.7B revenue; WotC segment alone $2.2B, +45%).
 - **2000**: **Games Workshop IPOs** on LSE (market cap ~£40M). Over the next 25 years, compounds to £5–6B+ at 2024–2025 peaks.
@@ -74,31 +74,35 @@ The modern tabletop hobby industry has six distinct eras, each defined by a shif
 
 ### The 2025 tariff + bifurcation era (2025–present)
 
-- **Feb 7 2025**: **Asmodee spun off from Embracer** on Nasdaq Stockholm. Asmodee now has €900M+ of intercompany debt. Embracer renames remaining operations "Fellowship Entertainment" (planned end-2025). Asmodee FY2024/25 revenue: €1,369M (+6.3%).
+- **Feb 7 2025**: **Asmodee spun off from Embracer** on Nasdaq Stockholm. Asmodee carried €900M+ of debt at separation. Embracer subsequently spun off Coffee Stain (listed 11 December 2025) and now plans to spin off Fellowship Entertainment as a separate company in calendar 2027. Asmodee FY2024/25 revenue: €1,369M (+6.3%).
 - **Apr 2025**: **Trump administration imposes 145% tariffs on Chinese imports**, including board games. Industry hits existential crisis within 2 weeks: CMON pauses all crowdfunding/game development and lays off staff (>$22M of undelivered pledges), Greater Than Games (Spirit Island) ceases operations (Apr 17 2025), Arcane Wonders and dozens of others withdraw from Gen Con. Most tabletop publishers cannot onshore: US manufacturing infrastructure has been gutted by 30 years of China-centric supply chain. A $100K container suddenly costs $245K to land.
 - **May 2025**: Tariffs drop to 30% in 90-day "truce"; damage is permanent. Shipping prices spike on resumed demand.
 - **Jun 2025**: **MTG Universes Beyond: Final Fantasy** launches, becomes the best-selling MTG set of all time; MTG revenue +59% for 2025 to $1.7B.
 - **Aug 2025**: **Gen Con 2025**: ~72,000 attendees and 575+ exhibitors, both records despite tariff backdrop; Spiel Essen October 2025 hits 220,000 attendees (record, surpassing 2019's 204K).
 - **Nov 2025**: **Warhammer 40K STL mega-leak**: 180,000+ production-grade STL file downloads within 24 hours. Galactic Armory and others receive cease-and-desist letters; files already mirrored across Cults3D, MyMiniFactory, Thingiverse, and encrypted P2P. GW does not disclose a financial impact.
 - **Q4 2025**: **MTG Avatar: The Last Airbender** set goes #3 all-time; MTG Q4 revenue +141% YoY to $502M. Hasbro FY2025 revenue ~$4.7B (+14%).
+- **Jan–Feb 2026**: GW bans generative AI across its design process (13 January); Hasbro guides 2026 group revenue +3–5%; the Supreme Court strikes down the IEEPA tariffs 6-3 (20 February) and a 10–15% Section 122 surcharge replaces them the next day.
 - **Feb 2026**: **GW H1 FY2025/26**: record £332.1M revenue (+10.9%); core +17.3%; licensing -46.8% to £16.0M (comp with Space Marine 2-driven prior-year period). UK manufacturing base insulated GW entirely from the tariff shock, reinforcing the structural advantage investors had previously categorized as trivia.
 - **Apr 2026**: Amazon Warhammer 40K show still in development with no announced showrunner; Cavill confirms "early pre-production" in June 2025 Instagram post; CEO Rountree publicly defers timeline to Amazon.
 - **Apr 2026**: **Asmodee leadership reshuffle**: co-founder Philippe Mouret, Catan Studio head Pete Fenlon step back; Julia Marcelin elevated to oversee five studios; Mike Bisogno (ex-Spin Master) takes Catan Studio.
+- **Mar–May 2026**: The Pokémon Company reports a record FY to February 2026 (net sales ¥531.4B, ~$3.4B, +29.3%; net profit +70.7%); Asmodee closes the €180M ATM Gaming acquisition (8 April) and reports FY25/26 net sales €1,683.6M (+25.9% organic) at 0.9x leverage.
+- **Jun–Jul 2026**: Warhammer 40K 11th Edition launches as GW's biggest launch box ever; GW FY25/26 (to 31 May) reports revenue £659.7M (+6.8%), core £626.8M (+10.9%), licensing £32.9M (−37%, below the ~£35M floor bulls had underwritten) and record PBT £275.7M; the annual report names Mike Flanagan and United Artists on the Amazon 40K series, with no release date. Section 301 duties replace the lapsed Section 122 tariffs on 24 July (37.5% aggregate on Chinese goods).
+- **Aug–Nov 2026**: Gen Con (74,000) and Spiel Essen (~230,000) set attendance records; Hasbro Q3 Magic revenue reaches a record $616.1M (+34%); Asmodee Q2 FY26/27 net sales €551.8M (+36.8%); CMON seeks up to $17.5M from outside investors as its rights issue falls short.
 
 ## Competitive dynamics
 
 The sector's competitive structure is best mapped as **six interconnected sub-segments**, each with distinct economics, moat profiles, and AI/tariff exposure. Cross-segment players (Asmodee, Hasbro) extract rent across multiple segments; pure-plays (Games Workshop, Paizo) dominate one segment with unique depth.
 
-### Sub-segment map (April 2026)
+### Sub-segment map (December 2026)
 
 | Sub-segment | 2024–2025 TAM | Growth | Dominant incumbents | Moat profile | AI/3D-print risk | Tariff exposure |
 |---|---|---|---|---|---|---|
-| **Premium miniature wargaming** | $1.5–2B | 10–15% | **Games Workshop** (75–80% share) | IP + vertical manufacturing + tournament infrastructure + behavioral lock-in | Medium (contained at 15% adoption; mega-leak stress-tested) | Low (UK-origin for GW; 145% tariffs impact £12M PBT) |
+| **Premium miniature wargaming** | $1.5–2B | 10–15% | **Games Workshop** (75–80% share) | IP + vertical manufacturing + tournament infrastructure + behavioral lock-in | Medium (contained at 15% adoption; mega-leak stress-tested; AI-cloned STLs from preview images a new 2026 vector) | Low (UK-origin for GW; £12M PBT hit estimated at the 2025 peak, fully offset in FY25/26) |
 | **Licensed miniature skirmish** | $200–300M | 5–10% | **Atomic Mass Games** (Asmodee), Privateer Press (→Steamforged), Para Bellum, Corvus Belli | Licensed IP (Star Wars, Marvel); cheaper than GW | High (generic/licensed sculpts are directly substitutable) | High (most China-sourced) |
-| **Trading card games** | $6–8B | 15–45% | **The Pokémon Company** ($2.9B FY24/25), **Hasbro/WotC MTG** ($1.7B FY25), **Ravensburger Lorcana**, **Bandai One Piece** | Brand + collectibility + metagame network effect + secondary market liquidity | Low (physical card = authentication anchor) | Medium (WotC US-printed; Pokémon NC + Japan; Bandai Japan; Lorcana EU+US) |
-| **Hobby board games** | $6–8B | 10–11% | **Asmodee** (€1.37B), **Ravensburger** (€790M), **Mattel** (~$1B+ estimated), **Hasbro** (Monopoly/Scrabble) | Catalog depth + brand + distribution + crowdfunding-era IP | Low (physical components + social ritual) | **High** (90%+ China-manufactured industry-wide) |
+| **Trading card games** | $6–8B | 15–45% | **The Pokémon Company** (~$3.4B FY to Feb 2026, +29.3%), **Hasbro/WotC MTG** ($1.7B FY25; $616M Q3 2026), **Ravensburger Lorcana**, **Bandai One Piece**; **Asmodee** as the scaled European TCG distributor | Brand + collectibility + metagame network effect + secondary market liquidity | Low (physical card = authentication anchor) | Medium (WotC US-printed; Pokémon NC + Japan; Bandai Japan; Lorcana EU+US) |
+| **Hobby board games** | $6–8B | 10–11% | **Asmodee** (€1.68B FY25/26, majority now TCG-driven), **Ravensburger** (€744M 2025), **Mattel** (~$1B+ estimated), **Hasbro** (Monopoly/Scrabble) | Catalog depth + brand + distribution + crowdfunding-era IP | Low (physical components + social ritual) | **High** (90%+ China-manufactured industry-wide; 37.5% aggregate Section 301 on Chinese goods from Jul 2026) |
 | **TTRPGs** | $800M–1.2B | 8–12% | **Hasbro/WotC D&D** (~$150–250M, 40–50% share), **Paizo** (~12% Pathfinder), **Chaosium** (Call of Cthulhu), emerging Daggerheart/Draw Steel | Rules system + community + DM economy | Low-medium (AI-as-DM is a complement, not substitute yet) | Low (mostly book printing, US/EU) |
-| **Crowdfunded / indie** | $300–500M | -20% to +50% depending on platform | **Kickstarter** ($216.6M tabletop 2024), **Gamefound** ($84.5M tabletop 2024 / $156M incl. late pledge), **BackerKit** | Community + IP optionality + pre-order economics | Medium | **Extreme** (majority China-manufactured; 2025 tariff kill-zone) |
+| **Crowdfunded / indie** | $300–500M | -20% to +50% depending on platform | **Kickstarter** ($216.6M tabletop 2024), **Gamefound** ($84.5M tabletop 2024 / $156M incl. late pledge), **BackerKit** | Community + IP optionality + pre-order economics | Medium | **Extreme** (majority China-manufactured; 2025 tariff kill-zone; IEEPA refunds pending at the Court of International Trade) |
 
 ### The Games Workshop monopoly in premium miniatures
 
@@ -106,43 +110,43 @@ No public or private competitor within one order of magnitude of GW's scale exis
 
 | Company | Revenue | Primary product | Notes |
 |---|---|---|---|
-| **Games Workshop** | **£617.5M FY24/25** (+17.5%) | Warhammer 40K / AoS / Old World / Kill Team / Warcry / Necromunda / Blood Bowl / Heresy | 75–80% premium miniature share; 73.7% ROCE; 42.3% blended op margin |
-| **Atomic Mass Games (Asmodee)** | Estimated £40–60M | Star Wars Legion / Marvel Crisis Protocol / Shatterpoint | AMG restructured late 2024 to refocus on Legion + MCP; X-Wing/Armada deprioritized |
+| **Games Workshop** | **£659.7M FY25/26** (+6.8%; core £626.8M +10.9%, licensing £32.9M −37%) | Warhammer 40K / AoS / Old World / Kill Team / Warcry / Necromunda / Blood Bowl / Heresy | 75–80% premium miniature share; 73.7% ROCE and 42.3% blended op margin (FY24/25); record PBT £275.7M FY25/26 |
+| **Atomic Mass Games (Asmodee)** | Estimated £40–60M (at April 2026) | Star Wars Legion / Marvel Crisis Protocol / Shatterpoint | AMG restructured late 2024 to refocus on Legion + MCP; X-Wing/Armada deprioritized |
 | **Privateer Press / Steamforged** | Estimated £15–25M | Warmachine MkIV / Iron Kingdoms | Steamforged licensed IP 2024; PP pivot to direct-to-print MDF |
 | **Corvus Belli (Spain)** | Estimated £10–15M | Infinity (sci-fi skirmish) | Deep loyal niche; zero licensed IP |
 | **Mantic Games (UK)** | Estimated £10–15M | Kings of War / Deadzone / Armada / Hellboy | Positioned as "more models per box at half the price" of GW |
 | **Wyrd Miniatures (US)** | Estimated £5–10M | Malifaux (victorian horror skirmish) | Cult following; single core system |
 | **Para Bellum (Greece)** | Estimated £3–8M | Conquest: The Last Argument of Kings | Crowdfund-funded entry 2019; highest-quality plastic rivaling GW |
 
-**The structural reason**: Premium miniature wargaming requires simultaneous investment in IP depth (40+ years of lore), vertically integrated plastic injection molding (530+ proprietary molds at GW; £24M annual tooling), retail/community infrastructure (570 GW stores + 8,100 trade partners), and tournament legitimacy. No competitor has all four; most have one. GW's Nottingham manufacturing base also proved the sub-segment's most decisive single advantage during the April 2025 tariff crisis. While AMG, CMON, and every China-dependent competitor faced 145% duties, GW's UK-origin product walked into the US tariff-free for core miniatures.
+**The structural reason**: Premium miniature wargaming requires simultaneous investment in IP depth (40+ years of lore), vertically integrated plastic injection molding (530+ proprietary molds at GW; £24M annual tooling), retail/community infrastructure (570 GW stores + 8,100 trade partners), and tournament legitimacy. No competitor has all four; most have one. GW's Nottingham manufacturing base also proved the sub-segment's most decisive single advantage during the April 2025 tariff crisis. While AMG, CMON, and every China-dependent competitor faced 145% duties, GW's UK-origin product walked into the US tariff-free for core miniatures, and FY25/26 fully offset the residual tariff cost through a ~3.5% price rise without visible volume loss.
 
 ### The TCG triopoly: Pokémon > Magic > Lorcana
 
 Trading card games are the most lucrative sub-segment and the largest driver of 2025's industry growth:
 
-| TCG | Publisher | 2024–2025 Revenue | YoY | Notes |
+| TCG | Publisher | Latest revenue | YoY | Notes |
 |---|---|---|---|---|
-| **Pokémon TCG (physical)** | TPC / TPCi | ~$1.8–2.2B (est.) | +15–20% | 10.2B cards produced FY24/25; Millennium Print Group at max capacity; new plant online late 2028 |
+| **Pokémon TCG (physical)** | TPC / TPCi | ~$1.8–2.2B (est. FY24/25); TPC group ¥531.4B (~$3.4B) FY to Feb 2026 | group +29.3% | ~10B cards produced FY25/26 (10.2B FY24/25); 85B lifetime at March 2026; Millennium Print Group at max capacity; new plant online late 2028 |
 | **Pokémon TCG Pocket** | TPC/DeNA | ~$600M+ annualized | new | $500M profit in 100 days post-Oct 2024 launch |
-| **Magic: The Gathering** | Hasbro/WotC | **$1.7B (+59%)** 2025 | | Final Fantasy = best-selling set ever; Avatar #3; Universes Beyond drove the surge |
-| **Disney Lorcana** | Ravensburger | ~$500M+ (est.) 2024; **-5.9% group** 2025 | | >1B cards sold lifetime; demand normalised after initial collector hype |
+| **Magic: The Gathering** | Hasbro/WotC | **$1.7B (+59%)** 2025; **$616.1M Q3 2026** | Q3 2026 +34% | Final Fantasy = best-selling set ever; Avatar #3; The Hobbit + Reality Fracture drove the record Q3; Wizards guided +16–18% for 2026 |
+| **Disney Lorcana** | Ravensburger | ~$500M+ (est.) 2024; group **€744M (−5.9%)** 2025 | Lorcana down, core +3% | >1B cards sold lifetime; Ravensburger says sales 'settled at a high level' as investment-driven buyers exited |
 | **One Piece Card Game** | Bandai | ~$300M (est.) | +30–50% | Japanese manga IP, strong Asia and growing US |
 | **Yu-Gi-Oh!** | Konami | ~$300–400M (est.) | stable | Legacy TCG; Asia-dominant |
 | **Flesh and Blood / Other** | Legend Story Studios et al. | ~$50–100M | variable | Indie TCG niche |
 
-The key 2025 competitive dynamic: **Universes Beyond re-invents MTG's business model**. By letting crossover IP (Fortnite, LotR, FF, Marvel) enter Standard tournament play, WotC sacrificed some legacy-purity appeal for enormous new customer acquisition. Result: 59% revenue growth in a category that was previously maturing. Pokémon has a structurally simpler model (one IP, one card game, ~75 billion lifetime cards) and TPC Pocket is a cannibalization-free mobile extension, the strongest digital-physical hybrid in the industry.
+The key 2025 competitive dynamic: **Universes Beyond re-invents MTG's business model**. By letting crossover IP (Fortnite, LotR, FF, Marvel) enter Standard tournament play, WotC sacrificed some legacy-purity appeal for enormous new customer acquisition. Result: 59% revenue growth in a category that was previously maturing, then +34% in Q3 2026 on The Hobbit and Reality Fracture, evidence of a repeatable release engine rather than a Final Fantasy windfall (~$40M of Q4 shipments were pulled into Q3, so Q4 will flatter the bears). Pokémon has a structurally simpler model (one IP, one card game, 85 billion lifetime cards at March 2026) and TPC Pocket is a cannibalization-free mobile extension, the strongest digital-physical hybrid in the industry.
 
 ### The Asmodee/Ravensburger/Mattel/Hasbro board game oligopoly
 
 The board game sub-segment is less concentrated than miniatures but more concentrated than indie crowdfunding:
 
 - **Hasbro (~24% share)**: Monopoly (8.1M units 2024, ~$243M revenue), Scrabble, Risk, Clue, Trivial Pursuit. Mass-market evergreen IP; not hobbyist-facing.
-- **Asmodee (~18% share)**: Catan (5.4M units 2024, est. ~$135M franchise revenue 2025), Ticket to Ride, Dobble/Spot it!, 7 Wonders, Splendor, Carcassonne, Azul, Exploding Kittens (acquired Dec 2025), plus the Atomic Mass miniatures arm. FY24/25 €1.37B revenue; €228M adjusted EBITDA; top five product lines generate >50% of revenue; **two of which are Magic and Pokémon via distribution**, which is a hidden concentration risk.
-- **Ravensburger (~10% share)**: Labyrinth, Disney Villainous, Disney Lorcana. Disney IP focus. €790M 2024 revenue; 2025 -5.9% attributed to Lorcana demand normalization.
+- **Asmodee (~18% share)**: Catan (5.4M units 2024, est. ~$135M franchise revenue 2025), Ticket to Ride, Dobble/Spot it!, 7 Wonders, Splendor, Carcassonne, Azul, Exploding Kittens (acquired Dec 2025), ATM Gaming's Speed Bac/Quickstop party games (closed Apr 2026), Zombicide and Cthulhu: Death May Die (bought from CMON), plus the Atomic Mass miniatures arm. FY25/26 €1,683.6M revenue (+25.9% organic); €285.4M adjusted EBITDA (17.0% margin); top five product lines generate >50% of revenue; **two of which are Magic and Pokémon via distribution**, and with trading cards at more than two-thirds of Q1 FY26/27 revenue the concentration is no longer hidden.
+- **Ravensburger (~10% share)**: Labyrinth, Disney Villainous, Disney Lorcana. Disney IP focus. €790.8M 2024 revenue; 2025 €744M (−5.9%) as Lorcana fell while games, puzzles and books grew ~3%.
 - **Mattel (~8–10% share)**: UNO (>100M lifetime units), Pictionary, Phase 10, Rook.
 - **Indie/hobbyist publishers (Stonemaier, Leder Games, CMON, Awaken Realms, GMT, Fantasy Flight-legacy)**: deeper mechanical complexity; hobby-facing; ~$10–80M revenue each.
 
-The Asmodee structural question post-spin-off: **can a €1.37B-revenue, €900M-debt publisher with 6.3% organic growth justify independence** against a 2025 tariff environment that hammered its US segment? The stock has traded meaningfully below Embracer's spin-off price. A forced catalog divestiture (Catan to Hasbro? FFG IP to SEGA?) is a non-trivial 2026–2027 scenario.
+The Asmodee structural question at the April 2026 writing was **whether a €1.37B-revenue, €900M-debt publisher with 6.3% organic growth could justify independence** against a tariff environment that hammered its US segment, with a forced catalog divestiture (Catan to Hasbro? FFG IP to SEGA?) a live scenario; FY25/26 free cash flow of €199.4M has since taken leverage to 0.9x and funded ATM Gaming and a first dividend, so the divestiture scenario has receded behind a quality-of-growth question, since the acceleration rides European TCG distribution of other owners' IP whose terms Asmodee does not control and whose cycle is the one that took Lorcana down in 2025.
 
 ### The TTRPG duopoly and the Daggerheart / Draw Steel insurgency
 
@@ -165,7 +169,7 @@ The 2025 tariff shock kneecapped crowdfunding: CMON halted all future campaigns;
 
 | Segment / Company | Entry point | Typical mid-tier | High-tier | Price-increase cadence |
 |---|---|---|---|---|
-| GW Warhammer 40K | £50–120 (starter set) | £35 (10-model unit) | £140–160 (centerpiece kit) | **5% annually**, zero measurable elasticity |
+| GW Warhammer 40K | £50–120 (starter set) | £35 (10-model unit) | £140–160 (centerpiece kit) | **~5% annually** historically (~3.5% in FY25/26, tariffs fully offset), zero measurable elasticity |
 | GW Age of Sigmar | £50–120 | £35 | £140–160 | 5% annually |
 | AMG Star Wars Legion | $100 core set | $30–50 per squad | $70–120 hero | ~3–4% annually |
 | AMG Marvel Crisis Protocol | $100–120 core set | $30–50 character | $50–80 pairs | ~3–4% annually |
@@ -178,13 +182,13 @@ The 2025 tariff shock kneecapped crowdfunding: CMON halted all future campaigns;
 | Pathfinder Core | $40–60 | $40–60 | $150+ collector | 5% annually |
 | Kickstarter box | $60 | $100–150 | $300–500 all-in | pledge-driven, tariff-broken in 2025 |
 
-**Games Workshop's 5% per annum price increase with zero churn** remains the industry's most extreme expression of pricing power, more comparable to LVMH, Hermès, or Ferrari than to Hasbro or Mattel. MTG Secret Lair and Pokémon's booster-pack economics achieve similar outcomes through collectibility + secondary market liquidity rather than direct ticket-price extraction.
+**Games Workshop's 3.5–5% per annum price increase with zero measurable churn** remains the industry's most extreme expression of pricing power, more comparable to LVMH, Hermès, or Ferrari than to Hasbro or Mattel. MTG Secret Lair and Pokémon's booster-pack economics achieve similar outcomes through collectibility + secondary market liquidity rather than direct ticket-price extraction.
 
 ## Product level analysis
 
 ### Games Workshop — the vertically integrated miniatures monopoly
 
-**Warhammer 40,000 (10th Edition, launched June 2023)**: Sci-fi wargame set in the 41st millennium. 20+ factions (Space Marines, Orks, Aeldari, Chaos, Tyranids, Necrons, Adeptus Mechanicus, T'au, etc.). Each codex on a ~3-year refresh cycle drives faction-specific repurchase. 10th Edition launch generated GW's best single sales month in company history. Leviathan launch box (Space Marines vs Tyranids) sold out globally on release week.
+**Warhammer 40,000 (11th Edition, launched June 2026; 10th Edition ran June 2023 to 2026)**: Sci-fi wargame set in the 41st millennium. The 11th Edition launch box became GW's biggest ever; its repurchase wave lands in the H1 FY26/27 results due January 2027. 20+ factions (Space Marines, Orks, Aeldari, Chaos, Tyranids, Necrons, Adeptus Mechanicus, T'au, etc.). Each codex on a ~3-year refresh cycle drives faction-specific repurchase. 10th Edition launch generated GW's best single sales month in company history at the time. Leviathan launch box (Space Marines vs Tyranids) sold out globally on release week.
 
 **Warhammer Age of Sigmar (4th Edition, launched June 2024)**: Fantasy wargame replacing the 2015 "End Times" reboot. Skaventide starter box (Stormcast Eternals vs Skaven) + 24 new Stormcast + 50 new Skaven including long-awaited Warplock Jezzails. The Ruination Chamber re-positioned Stormcast Eternals away from gold-armored heroes toward grittier, "reforging cost their humanity" aesthetics.
 
@@ -200,11 +204,11 @@ The 2025 tariff shock kneecapped crowdfunding: CMON halted all future campaigns;
 
 **Warhammer+** (digital subscription): Animations (Hammer & Bolter, Astartes, Angels of Death), painting tutorials, exclusive miniatures, lore content. Management has disclosed little on economics; functions primarily as engagement/retention tool and secondary revenue.
 
-**Licensed video game catalog**: Total War: Warhammer trilogy (Creative Assembly/SEGA; hundreds of hours of player engagement per title), Warhammer 40K: Space Marine 2 (Saber/Focus, 12M+ players by April 2026, Space Marine 3 confirmed), Warhammer 40K: Darktide (Fatshark, live-service), Warhammer 40K: Boltgun, Warhammer: Vermintide 2, plus dozens of mobile and indie titles under the quality-gated licensing strategy introduced post-2015.
+**Licensed video game catalog**: Total War: Warhammer trilogy (Creative Assembly/SEGA; hundreds of hours of player engagement per title), Warhammer 40K: Space Marine 2 (Saber/Focus, 12M+ players by April 2026, Space Marine 3 confirmed but pointing to 2028–29), Total War: Warhammer 40,000 (Creative Assembly/SEGA, announced December 2025), Warhammer 40K: Darktide (Fatshark, live-service, ~57K concurrents mid-2026), Warhammer 40K: Boltgun, Warhammer: Vermintide 2, plus dozens of mobile and indie titles under the quality-gated licensing strategy introduced post-2015.
 
 ### The Pokémon Company — the category-defining mass-market TCG
 
-**Pokémon TCG (physical)**: ~10.2B cards produced FY24/25; ~75B lifetime. Set releases on ~3-month cadence (Scarlet & Violet base, Paldea Evolved, Obsidian Flames, 151, Paradox Rift, Temporal Forces, Twilight Masquerade, Shrouded Fable, Stellar Crown, Surging Sparks, Prismatic Evolutions, Journey Together, Destined Rivals, Prismatic Evolutions 2). Booster packs $4.99; elite trainer boxes ~$150; booster boxes $150–200 MSRP with secondary market spikes up to $400–1000+ on chase sets (Prismatic Evolutions ETBs briefly $400 resale; normalized to $110 post-crackdown).
+**Pokémon TCG (physical)**: ~10B cards produced FY25/26 (10.2B FY24/25); 85B lifetime at March 2026. Set releases on ~3-month cadence (Scarlet & Violet base, Paldea Evolved, Obsidian Flames, 151, Paradox Rift, Temporal Forces, Twilight Masquerade, Shrouded Fable, Stellar Crown, Surging Sparks, Prismatic Evolutions, Journey Together, Destined Rivals, Prismatic Evolutions 2). Booster packs $4.99; elite trainer boxes ~$150; booster boxes $150–200 MSRP with secondary market spikes up to $400–1000+ on chase sets (Prismatic Evolutions ETBs briefly $400 resale; normalized to $110 post-crackdown).
 
 **Pokémon TCG Live** (PC/Mac/iOS/Android): Replaced TCG Online in 2023. Free-to-play; serves competitive play and Standard format testing.
 
@@ -218,7 +222,7 @@ The 2025 tariff shock kneecapped crowdfunding: CMON halted all future campaigns;
 
 **Standard-legal sets** (3 major per year): Duskmourn, Foundations, Aetherdrift, Tarkir: Dragonstorm (2024 cadence) plus Universes Beyond: Final Fantasy (June 2025), Spider-Man (Fall 2025), Avatar: The Last Airbender (Q4 2025).
 
-**Universes Beyond** (the 2025 monetization inflection): Lord of the Rings 2023 (-inch drove $200M+); Final Fantasy 2025 (best-selling MTG set ever, #1 all-time); Avatar 2025 (#3 all-time); Marvel 2026 announced. Now Standard-legal; ended the "silver-bordered" non-tournament firewall in June 2025.
+**Universes Beyond** (the 2025 monetization inflection): Lord of the Rings 2023 (-inch drove $200M+); Final Fantasy 2025 (best-selling MTG set ever, #1 all-time); Avatar 2025 (#3 all-time); The Hobbit and Reality Fracture carried a record $616.1M Magic quarter in Q3 2026; Marvel 2026 announced. Now Standard-legal; ended the "silver-bordered" non-tournament firewall in June 2025.
 
 **Secret Lair** (direct-to-consumer drops): $30–300+ thematic card drops. High-margin; community collectible loops.
 
@@ -336,6 +340,9 @@ The Nov 2025 mega-leak collapsed marginal file-access cost for GW IP to effectiv
 | 2025 (Feb) | Embracer → Nasdaq | Asmodee (spin-off) | ~€900M debt carry | Unwind conglomerate | Asmodee independent publicly listed |
 | 2025 (Dec) | Asmodee | Exploding Kittens | undisclosed | Category extension | Folded into catalog |
 | 2026 (Apr) | Asmodee leadership reshuffle | (internal) | — | Post-spinoff ops restructure | Julia Marcelin over five studios; Mike Bisogno heads Catan Studio |
+| 2025 (Dec) | Embracer → Nasdaq First North | Coffee Stain Group (spin-off) | — | Further conglomerate unwind | Listed 11 Dec 2025; Fellowship Entertainment spin-off targeted calendar 2027 |
+| 2026 (Apr) | Asmodee | ATM Gaming (Speed Bac, Quickstop) | €180M EV (€120M cash upfront, balance in class B shares at ~€9.90; up to €70M earn-outs, total up to €250M) | Social/party-game catalog | Closed 8 Apr 2026; guided ≥€50M sales, >€25M EBITDA FY26/27 |
+| 2026 | Asmodee / Tabletop Tycoon | Zombicide, Cthulhu: Death May Die / Blood Rage (from CMON) | undisclosed | Distressed IP disposals | CMON halves workforce, closes Singapore HQ, seeks up to $17.5M after rights issue shortfall (Sep 2026) |
 
 ### New entrant disruption vectors
 
@@ -359,21 +366,21 @@ The Nov 2025 mega-leak collapsed marginal file-access cost for GW IP to effectiv
 
 ## Macro shifts
 
-- **Supply-chain geography is now the #1 competitive variable**: The April 2025 tariff shock reclassified "where you manufacture" from operational trivia to structural moat. GW (Nottingham UK), WotC MTG (Texas/Kansas US), Pokémon TCG (Millennium Print NC + Japan) weathered the 145% China tariffs without material disruption. Asmodee, CMON, Ravensburger, and the entire crowdfunded mid-tier saw direct margin compression, canceled products, or shutdowns. If 2026–2027 US-China trade negotiations re-escalate tariffs (the April 2025 peak was only interrupted by a 90-day "truce"), the bifurcation hardens further. **Investors who treated China manufacturing as fungible are mispriced.**
+- **Supply-chain geography is now the #1 competitive variable**: The April 2025 tariff shock reclassified "where you manufacture" from operational trivia to structural moat. GW (Nottingham UK), WotC MTG (Texas/Kansas US), Pokémon TCG (Millennium Print NC + Japan) weathered the 145% China tariffs without material disruption. Asmodee, CMON, Ravensburger, and the entire crowdfunded mid-tier saw direct margin compression, canceled products, or shutdowns. The 2026 legal sequence tested whether the bifurcation was a one-off: the Supreme Court voided the IEEPA tariffs on 20 February 2026 (refunds remanded to the Court of International Trade), a 10–15% Section 122 surcharge bridged its statutory 150 days, and Section 301 duties took over on 24 July at 37.5% aggregate for China, so the regime changed legal basis twice without the China premium returning to its pre-2025 level, while the hundreds of cancelled publisher projects do not come back when the rate falls. **Investors who treated China manufacturing as fungible are mispriced**, though the magnitude of the insulation premium is now set by a 37.5% rather than a 145% differential.
 
-- **Generative AI has asymmetric cross-segment impact**. AI-text-to-3D tools (Meshy, Tripo, Sloyd) compress miniature sculpting cost from weeks to minutes; threatens Patreon-STL middle tier and the licensed-miniatures mid-tier (AMG, Mantic). Does not meaningfully threaten GW's IP-anchored flagship: the 180K-download Nov 2025 leak disrupted nothing measurable in H1 FY25/26 results. AI-as-DM tooling threatens the solo-play TTRPG niche, but group social ritual survives. AI generates incremental demand for TCG mobile (TCG Pocket, Arena) and for video game tie-ins (Amazon show, Space Marine 3). **Archetype-specific, not category-wide.**
+- **Generative AI has asymmetric cross-segment impact**. AI-text-to-3D tools (Meshy, Tripo, Sloyd) compress miniature sculpting cost from weeks to minutes; threatens Patreon-STL middle tier and the licensed-miniatures mid-tier (AMG, Mantic). Does not meaningfully threaten GW's IP-anchored flagship: the 180K-download Nov 2025 leak disrupted nothing measurable in H1 FY25/26 results. GW's 13 January 2026 ban on generative AI in its own design process turns the threat into a positioning choice ('Human Made' as a scarcity attribute), while AI image-to-3D cloning of GW preview images opened a new piracy vector in 2026 that has so far also failed the revenue test (core +10.9% FY25/26). AI-as-DM tooling threatens the solo-play TTRPG niche, but group social ritual survives. AI generates incremental demand for TCG mobile (TCG Pocket, Arena) and for video game tie-ins (Amazon show, Space Marine 3). **Archetype-specific, not category-wide.**
 
-- **IP licensing, not product, is the secular accelerant**: 2025's single largest industry data point is MTG's 59% revenue growth to $1.7B driven by Universes Beyond (Final Fantasy, Avatar, Spider-Man). The same logic explains Lorcana's explosive 2023–2024 launch (Disney IP) and Pokémon TCG Pocket's $600M run-rate (Pokémon IP in mobile format). Games Workshop's Amazon show + Space Marine 3 + ongoing Total War Warhammer trilogy sit at the same strategic junction. **For the next decade, the largest pool of gaming revenue flows to whoever holds licensable universes, not whoever sells the most physical product.**
+- **IP licensing, not product, is the secular accelerant**: 2025's single largest industry data point is MTG's 59% revenue growth to $1.7B driven by Universes Beyond (Final Fantasy, Avatar, Spider-Man), extended in 2026 by a record $616.1M Q3 (+34%) and Wizards guided +16–18% for the year, while The Pokémon Company's FY to February 2026 net profit rose 70.7% on TCG Pocket and physical cards. The same logic explains Lorcana's explosive 2023–2024 launch (Disney IP) and Pokémon TCG Pocket's $600M run-rate (Pokémon IP in mobile format). Games Workshop's Amazon show + Space Marine 3 + ongoing Total War Warhammer trilogy sit at the same strategic junction. **For the next decade, the largest pool of gaming revenue flows to whoever holds licensable universes, not whoever sells the most physical product.**
 
-- **The hobby demographic tailwind is real but not infinite**. 47% of regular board game players are 18–34; millennials and Gen Z have embraced tabletop as a social and anti-digital alternative to smartphones. But birth rates in every major developed market are declining, and screen-time pushback that benefits physical tabletop is a double-edged sword: what benefits Catan night also benefits book clubs and running clubs, none of which are investable categories. Convention attendance records (Spiel Essen 220K, Gen Con 72K, UKGE 42K in 2025) suggest peak demand 2025–2027; trajectory beyond 2028 is an open question as Gen Alpha comes into discretionary spending age.
+- **The hobby demographic tailwind is real but not infinite**. 47% of regular board game players are 18–34; millennials and Gen Z have embraced tabletop as a social and anti-digital alternative to smartphones. But birth rates in every major developed market are declining, and screen-time pushback that benefits physical tabletop is a double-edged sword: what benefits Catan night also benefits book clubs and running clubs, none of which are investable categories. Convention attendance records (Spiel Essen 220K, Gen Con 72K, UKGE 42K in 2025, then Spiel ~230K turnstile visits and Gen Con 74K in 2026) suggest peak demand 2025–2027; trajectory beyond 2028 is an open question as Gen Alpha comes into discretionary spending age.
 
 - **The D&D OGL crisis permanently changed IP-ownership norms in TTRPG**. Pre-2023: every third-party publisher built on OGL 1.0a; WotC tolerated the ecosystem because it expanded D&D's footprint. Post-2023: all non-WotC publishers operate on ORC License (Paizo, Chaosium, Kobold Press, Monte Cook) or other independent licenses. D&D's 40–50% market share is durable in the near term but the walled-garden tax that WotC attempted to impose has been permanently resisted; mega-Kickstarters for insurgent systems (Cosmere RPG $15.1M, Daggerheart, Draw Steel $4M+) are now viable entry paths.
 
-- **TCG scalping has created permanent distribution friction**. Pokémon TCG shortages through 2024–2025 drove Walmart (5-pack limits Nov 2025), Target/Best Buy (2-item limits), and anti-bot CAPTCHAs. Print run increased to 10.2B cards FY24/25 but Millennium Print Group's new facility doesn't reach full output until late 2028; supply gap persists. Secondary market retention strengthens the collectible thesis but damages retail relationships and introduces volatility to sell-through data. Every MTG/Lorcana/One Piece launch now runs scalper-friction scenarios.
+- **TCG scalping has created permanent distribution friction**. Pokémon TCG shortages through 2024–2025 drove Walmart (5-pack limits Nov 2025), Target/Best Buy (2-item limits), and anti-bot CAPTCHAs. Print runs held at ~10B cards in FY25/26 (10.2B FY24/25) and still did not clear demand, while Millennium Print Group's new facility doesn't reach full output until late 2028; supply gap persists. Secondary market retention strengthens the collectible thesis but damages retail relationships and introduces volatility to sell-through data. Every MTG/Lorcana/One Piece launch now runs scalper-friction scenarios.
 
 - **Physical retail is bifurcating into GW-style vertical and LGS-style community**. GW's 570 company-owned stores (net +22 FY24/25, ~35 net new annual target) operate a capital-light community-hub model that does not exist for any competitor. Independent local game stores (LGS) face structural pressure: Amazon and Hasbro's direct distribution have eroded the distributor margin stack, and Pokémon scalping broke LGS–distributor trust. Many LGSes operate on sub-$100K proprietor income and close on retirement. **This consolidation of physical retail into vertical (GW) + mass-market (big-box) + e-commerce (Amazon, gamestores) squeezes the hobbyist middle tier LGS, but creates a durable structural rent for the vertical integrators.**
 
-- **Convention ecosystem is at peak monetization**. Spiel Essen (220K), Gen Con (72K), UKGE (42K), PAX Unplugged, and Adepticon collectively host 500K+ paying attendees in 2025. Exhibitor slots are oversubscribed. Cost-per-attendee visibility is historically high. The convention layer acts as a TAM for both brand-building and direct commercial activity (Gen Con exclusives sell out in hours). But tariff-impaired publishers withdrew from Gen Con 2025 (Arcane Wonders and dozens of others); convention presence is now a cost-of-capital signal for tariff exposure.
+- **Convention ecosystem is at peak monetization**. Spiel Essen (220K in 2025; ~230K in 2026, occupying every Messe Essen hall for the first time), Gen Con (72K in 2025; 74K in 2026, a third straight sellout), UKGE (42K in 2025; its biggest year in 2026), PAX Unplugged, and Adepticon collectively host 500K+ paying attendees a year. Exhibitor slots are oversubscribed. Cost-per-attendee visibility is historically high. The convention layer acts as a TAM for both brand-building and direct commercial activity (Gen Con exclusives sell out in hours). But tariff-impaired publishers withdrew from Gen Con 2025 (Arcane Wonders and dozens of others); convention presence is now a cost-of-capital signal for tariff exposure.
 
 - **Chinese TCG trajectory is a wildcard**. Pokémon TCG has not yet been officially licensed in mainland China (distribution via grey market and Hong Kong/Taiwan only); Chinese tabletop publishers (Hobbymax, YOUZU) are small but growing. If the Chinese regulatory environment opens (unlikely near-term given digital gaming crackdowns) or if a domestic Chinese TCG reaches cultural breakout, the global TCG share map redraws. Current base case: flat share dynamics through 2028.
 
@@ -385,19 +392,19 @@ The Nov 2025 mega-leak collapsed marginal file-access cost for GW IP to effectiv
 
 Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer discretionary category with pockets of premium brand value, undermined by 3D printing, AI commoditization, and tariff volatility**. This frame drives:
 
-- **GW** at ~27x trailing P/E (below peak hobby multiples but above broad consumer discretionary); 5% price increases accepted as durable but Amazon show optionality priced at ~zero; short interest +523% reflecting bear-case 3D-printing thesis.
-- **Hasbro** re-rated on MTG-driven WotC segment growth (+45% 2025); the rest of the business (Entertainment/Family Brands) still drags multiple.
-- **Asmodee** trades below Embracer spin-off price; debt load and tariff-exposed US business trigger structural de-rating.
-- **Private Pokémon Company** remains the most-watched unlisted asset in the sector; 75B lifetime cards + $2.9B FY24/25 + TCG Pocket's $600M mobile franchise + Pokémon GO's 650M downloads implies a $40–80B valuation range if spun out; Nintendo's partial ownership + consumer products focus makes a listing improbable near-term.
+- **GW** at 28.8x trailing P/E (~£161.60 a share and £5.3B market cap at the 2 December 2026 refresh), having touched ~31.6x in July 2026 against a 24.1x ten-year median, so the core beat was pre-paid; price increases accepted as durable but Amazon show optionality priced at ~zero; short interest up +523% at the April 2026 writing on the bear-case 3D-printing thesis (not re-verified since).
+- **Hasbro** re-rated on MTG-driven WotC segment growth (+45% 2025, +31% Q3 2026, full-year 2026 guided +16–18%) and lifted group 2026 constant-currency guidance from 5–7% to 7–9% in October; Consumer Products and Entertainment (each −4% in 2025) still drag the multiple.
+- **Asmodee** was de-rated on debt and a tariff-exposed US business through 2025; 0.9x leverage and consecutive beats (Q2 FY26/27 sales ~12.6% and adjusted operating profit ~19% above Infront consensus) have moved the debate to whether TCG-distribution-led growth is durable.
+- **Private Pokémon Company** remains the most-watched unlisted asset in the sector; 85B lifetime cards + ¥531.4B (~$3.4B, +29.3%) net sales and ¥120.1B net profit in the FY to February 2026 + TCG Pocket's $600M mobile franchise + Pokémon GO's 650M downloads implies a $40–80B valuation range if spun out; Nintendo's partial ownership + consumer products focus makes a listing improbable near-term.
 - **Pathfinder/Paizo + insurgent TTRPG** remain private; no scaled public comp for the TTRPG segment.
 
 ### What's actually priced into Games Workshop
 
-- 5% annual price increases continue indefinitely
+- 3.5–5% annual price increases continue indefinitely (FY25/26 took ~3.5% and still offset tariffs)
 - 3D printing erodes revenue growth by 2–3% per year by 2030
 - Amazon Warhammer 40K show premieres 2028–2029 with moderate reception; +£20M annual licensing optionality
 - Core growth decelerates from 17% to ~6–8% long-term (reflecting saturation)
-- Licensing cyclical at £40–60M; no breakout beyond Space Marine 2
+- Licensing cyclical at £40–60M; no breakout beyond Space Marine 2 (FY25/26 printed £32.9M, below even this band)
 - ROCE sustains at 60%+ with operating margins at 38–42%
 - Zero credit for Factory 4 capacity-led faster release cadence
 - Zero credit for official STL/digital monetization pivot
@@ -405,8 +412,8 @@ Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer
 
 ### What's priced into Hasbro (ex-WotC drag)
 
-- MTG 2025 revenue surge (+59%) extrapolated into mid-single-digit long-term growth (conservative)
-- Universes Beyond crossover strategy continues but with Final Fantasy as peak; Avatar + Spider-Man normalize to LotR-level revenue
+- MTG 2025 revenue surge (+59%) extrapolated into mid-single-digit long-term growth (conservative); 2026 group guidance has since been raised from +3–5% to +7–9%
+- Universes Beyond crossover strategy continues but with Final Fantasy as peak; Avatar + Spider-Man normalize to LotR-level revenue (the record $616.1M Q3 2026 contradicts the 'peak' assumption)
 - D&D digital transition moderately successful; $200–400M D&D Beyond revenue
 - 2025 video game pipeline (5 D&D titles) priced at ~neutral
 - China tariff + consumer weakness in core non-WotC drag persists
@@ -414,32 +421,32 @@ Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer
 
 ### Where consensus is most likely wrong
 
-1. **Mispricing GW's tariff insulation**: Investors model GW as a consumer-discretionary equity with normal supply-chain exposure; the April 2025 tariff shock proved UK manufacturing is a structural moat worth 500–1000bps of margin vs. any China-dependent competitor. This is the single largest mispriced variable in the thesis, especially if tariff cycles re-escalate 2026–2027.
+1. **Mispricing GW's tariff insulation**: Investors model GW as a consumer-discretionary equity with normal supply-chain exposure; the April 2025 tariff shock proved UK manufacturing is a structural moat worth 500–1000bps of margin vs. any China-dependent competitor. This is the single largest mispriced variable in the thesis, though the February 2026 Supreme Court ruling and the July 2026 Section 301 replacement reset the China differential to 37.5% aggregate, so the quantum of the advantage is smaller than the 145% peak implied while its persistence is better evidenced.
 
-2. **Underestimating the Universes Beyond blueprint**: MTG's 59% revenue growth from crossover IP (Final Fantasy, Avatar) is the clearest public demonstration of IP-licensing leverage in gaming history. Hasbro guides conservatively; WotC segment grew 45% to $2.2B; **the structural re-rating to "IP platform" multiples hasn't happened**. If Spider-Man (Fall 2025) + Marvel 2026 + follow-on sets sustain 20–30% growth, WotC segment alone is worth a meaningful premium over Hasbro's current company multiple.
+2. **Underestimating the Universes Beyond blueprint**: MTG's 59% revenue growth from crossover IP (Final Fantasy, Avatar) is the clearest public demonstration of IP-licensing leverage in gaming history. Hasbro guides conservatively; WotC segment grew 45% to $2.2B; **the structural re-rating to "IP platform" multiples hasn't happened**. If Spider-Man (Fall 2025) + Marvel 2026 + follow-on sets sustain 20–30% growth, WotC segment alone is worth a meaningful premium over Hasbro's current company multiple; Q3 2026 (Wizards +31%, Magic +34%) is tracking that condition.
 
-3. **GW's Amazon show is a free call option, not the thesis**: The market's focus on Amazon show timeline and quality is distracting from the primary value driver: Space Marine 2's 12M+ players, Space Marine 3 in development, Total War: Warhammer trilogy ongoing, and a pipeline of dozens of licensed video games under Rountree's quality-gated strategy. **The gaming licensing engine is already delivering 94% operating margin licensing revenue; Amazon is incremental, not foundational.**
+3. **GW's Amazon show is a free call option, not the thesis**: The market's focus on Amazon show timeline and quality is distracting from the primary value driver: Space Marine 2's 12M+ players, Space Marine 3 in development, Total War: Warhammer trilogy ongoing, and a pipeline of dozens of licensed video games under Rountree's quality-gated strategy. **The gaming licensing engine is already delivering 94% operating margin licensing revenue; Amazon is incremental, not foundational.** FY25/26 weakened this point: licensing fell 37% to £32.9M, below the ~£35M floor, with the replacement pipeline (Total War: Warhammer 40,000, Space Marine 3) monetising 2027–29; [[Research/2026-08-15 - GAW - Stress Test]] flagged the high rating as resting on the pillar that missed.
 
-4. **3D printing is a threat to generic-IP miniatures, not to GW**: The consensus short thesis conflates GW with AMG/Mantic/Privateer on 3D printing exposure. Generic/licensed sculpts are directly substitutable by AI-STL; **IP-anchored flagship products with tournament infrastructure and community moats are not**. Nov 2025 mega-leak (180K downloads) stress-tested this distinction: GW H1 FY25/26 core +17.3% proved the thesis.
+4. **3D printing is a threat to generic-IP miniatures, not to GW**: The consensus short thesis conflates GW with AMG/Mantic/Privateer on 3D printing exposure. Generic/licensed sculpts are directly substitutable by AI-STL; **IP-anchored flagship products with tournament infrastructure and community moats are not**. Nov 2025 mega-leak (180K downloads) stress-tested this distinction: GW H1 FY25/26 core +17.3% and full-year core +10.9% proved the thesis.
 
-5. **Asmodee's capital structure is the real pure-play comp distortion**: Asmodee at €1.37B revenue is often cited as a scaled comp to GW, but €900M debt + tariff-exposed US business + 6.3% organic growth + hybrid publisher/distributor model makes it a fundamentally different business. The relevant GW comp set is luxury goods (Hermès, Ferrari, LVMH) or premium IP rent (Pokémon Company, Disney), not tabletop peers.
+5. **Asmodee's business mix is the real pure-play comp distortion**: Asmodee at €1.68B FY25/26 revenue is often cited as a scaled comp to GW, and while the April 2026 objection (€900M debt + tariff-exposed US business + 6.3% organic growth) has been overtaken by 0.9x leverage and +25.9% organic growth, the hybrid publisher/distributor model, with trading cards above two-thirds of Q1 FY26/27 revenue, still makes it a fundamentally different business that is long other owners' collectible cycles rather than its own IP. The relevant GW comp set is luxury goods (Hermès, Ferrari, LVMH) or premium IP rent (Pokémon Company, Disney), not tabletop peers.
 
-6. **Pokémon's TAM ceiling is structurally higher than any peer**: 75B lifetime cards, $2.9B FY24/25 net sales, TCG Pocket $600M run-rate, Pokémon GO 650M downloads: Pokémon already operates at 3–5x the scale of MTG. The right private-market valuation reference for Pokémon is $40–80B (before Nintendo's partial ownership complications); the public-market implication is that no listed TCG competitor (MTG, Lorcana, One Piece) has a realistic path to Pokémon-scale monetization. **Every listed TCG is structurally capped below the private benchmark.**
+6. **Pokémon's TAM ceiling is structurally higher than any peer**: 85B lifetime cards, ~$3.4B net sales in the FY to February 2026 (+29.3%) on ¥120.1B net profit, TCG Pocket $600M run-rate, Pokémon GO 650M downloads: Pokémon already operates at roughly twice MTG's revenue at the company level and several times its unit volume. The right private-market valuation reference for Pokémon is $40–80B (before Nintendo's partial ownership complications); the public-market implication is that no listed TCG competitor (MTG, Lorcana, One Piece) has a realistic path to Pokémon-scale monetization. **Every listed TCG is structurally capped below the private benchmark.**
 
-7. **Tariff reversal is under-modeled**: Consensus models 2025's tariff shock as a one-off. But US-China trade policy is structurally antagonistic through at least 2029 (both party platforms hawkish); every re-escalation scenario hurts China-manufactured publishers more. GW's structural advantage is not a one-time benefit; it compounds through every future tariff cycle. **Buy the vertical integrators during tariff calm; they outperform during tariff escalation.**
+7. **Tariff reversal is under-modeled**: Consensus models 2025's tariff shock as a one-off. But US-China trade policy is structurally antagonistic through at least 2029 (both party platforms hawkish), and 2026 supplied the evidence: when the Supreme Court removed the IEEPA legal basis the administration rebuilt China duties under Section 122 and then Section 301 within five months; every re-escalation scenario hurts China-manufactured publishers more. GW's structural advantage is not a one-time benefit; it compounds through every future tariff cycle. **Buy the vertical integrators during tariff calm; they outperform during tariff escalation.**
 
 ### Where consensus might be right
 
-- **Amazon Warhammer 40K show timeline**: The 4+ year "development" stretch is real. Showrunner absence as of April 2026 makes 2027 premiere very unlikely, 2028 plausible, 2029 realistic. Optionality priced at zero may be correctly priced at zero for another 18 months.
-- **Asmodee structural drag**: €900M debt + US slump + tariff exposure + 6.3% organic growth is not a tabletop LVMH. Asmodee-as-pure-play thesis has real headwinds.
-- **Post-Space Marine 2 licensing trough**: GW FY2025/26 licensing is already -46.8% H1. The licensing segment will show a down year. Consensus is right to discount until pipeline materializes.
+- **Amazon Warhammer 40K show timeline**: The 4+ year "development" stretch is real. The July 2026 annual report finally attached Mike Flanagan and United Artists (outlines complete, moving to script) plus an animated Deathwatch series, but with no release date a 2027 premiere is very unlikely, 2028 plausible at best and 2029 realistic; Rountree's own line is that adaptations 'will take years', so optionality priced at zero may be correctly priced through FY27/28.
+- **Asmodee structural drag**: €900M debt + US slump + tariff exposure + 6.3% organic growth was not a tabletop LVMH at April 2026; the debt and growth legs have since reversed, but a growth rate built on distributing Pokémon and other licensors' cards is not a tabletop LVMH either, and the Lorcana 2025 decline shows how quickly collector demand can reset.
+- **Post-Space Marine 2 licensing trough**: GW FY2025/26 licensing fell 46.8% in H1 and finished the year at £32.9M (−37%), the down year consensus expected and deeper than the ~£35M floor. Consensus is right to discount until the 2027–29 pipeline materialises.
 - **3D printing + AI compresses generic-miniatures TAM**: The AMG/Mantic/Privateer mid-tier is genuinely exposed. Consensus is right about the generic portion of the market; the mistake is applying the same lens to GW.
 
 ### Non-consensus edge (synthesized framework)
 
 - **Hobby & Tabletop is an IP-rent business, not a physical-product business.** Every top-of-industry 2025 data point (MTG +59%, Pokémon TCG Pocket +$600M, Lorcana 1B+ cards, Space Marine 2 12M+ players, MTG Final Fantasy = best-selling set ever) traces to IP monetization, not unit economics of physical goods. The investor reflex to value these businesses on P/E ratios of mature consumer discretionary is structurally wrong: the correct comp set is IP licensing (Disney, Nintendo, The Pokémon Company private mark).
 
-- **Vertical integration + tariff insulation + community moat = luxury-goods economics**. GW's 73.7% ROCE, 5% annual price increases with zero churn, 570 company-owned stores, and UK manufacturing are more analogous to Hermès (price-inelastic craft + retail + tariff-insulated geography) than to Hasbro (diversified consumer products). Multiple re-rating is the equity return driver.
+- **Vertical integration + tariff insulation + community moat = luxury-goods economics**. GW's 73.7% ROCE, 3.5–5% annual price increases with zero measurable churn, 570 company-owned stores, and UK manufacturing are more analogous to Hermès (price-inelastic craft + retail + tariff-insulated geography) than to Hasbro (diversified consumer products). Multiple re-rating was the equity return driver, and at 28.8x trailing (against a 24.1x ten-year median) much of it has been banked, so forward returns now depend on core compounding rather than further rating.
 
 - **The 2025 tariff shock is a permanent competitive re-stratification**. Pre-tariff, the industry had many "comparable" publishers at different scales. Post-tariff, the industry has two classes: home-market-manufactured (GW, WotC, Pokémon) and China-exposed (Asmodee, CMON, Ravensburger partially, mid-tier crowdfunders). The gap widens each tariff cycle.
 
@@ -447,16 +454,16 @@ Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer
 
 ## Watchlist
 
-- **The Pokémon Company** (private, Nintendo/Creatures/Game Freak JV): $2.9B FY24/25 net sales; 10.2B cards produced; $600M TCG Pocket run-rate; 650M Pokémon GO lifetime downloads. Unlisted; Nintendo partial ownership makes spinout improbable but valuation reference is $40–80B.
-- **Hasbro (HAS, US$)**: WotC segment $2.2B (+45% 2025) driven by MTG Universes Beyond; broader consumer products business drags consolidated multiple; D&D digital transition (19M DDB users, 60% DTC) under-recognized.
-- **Asmodee Group (ASMDEE-B.ST)**: Spun off from Embracer Feb 2025 with €900M+ debt; FY24/25 revenue €1.37B (+6.3% organic); €228M adjusted EBITDA; US tariff slump Q4 2025; Apr 2026 leadership reshuffle. Potentially under-loved post-spinoff at depressed multiple; structural concerns on debt + tariff exposure remain.
-- **Ravensburger** (private, Germany): €790M 2024 revenue; Lorcana slowdown drove -5.9% group 2025; Disney IP depth + puzzle core business; potential LBO/strategic target.
+- **The Pokémon Company** (private, Nintendo/Creatures/Game Freak JV): ¥531.4B (~$3.4B, +29.3%) net sales and ¥120.1B (+70.7%) net profit in the FY to February 2026; ~10B cards produced in the year, 85B lifetime; $600M TCG Pocket run-rate; 650M Pokémon GO lifetime downloads. Unlisted; Nintendo partial ownership makes spinout improbable but valuation reference is $40–80B.
+- **Hasbro (HAS, US$)**: WotC segment $2.2B (+45% 2025) driven by MTG Universes Beyond; Q3 2026 Wizards $747M (+31%), Magic a record $616.1M, full-year Wizards guided +16–18% and group +7–9% constant currency; broader consumer products business drags consolidated multiple; D&D digital transition (19M DDB users, 60% DTC) under-recognized.
+- **Asmodee Group (ASMDEE-B.ST)**: Spun off from Embracer Feb 2025 with €900M+ debt; FY25/26 revenue €1,683.6M (+25.9% organic), €285.4M adjusted EBITDA, €199.4M FCF, 0.9x leverage (1.5x after M&A commitments), first dividend €0.17; Q1 FY26/27 €422.1M (+20.9%) and Q2 €551.8M (+36.8%); ATM Gaming closed Apr 2026; Apr 2026 leadership reshuffle. The debt concern has been retired; the live concern is TCG-distribution concentration and cycle exposure.
+- **Ravensburger** (private, Germany): €790.8M 2024 revenue; Lorcana slowdown drove −5.9% group 2025 to €744M while the core grew ~3%; Disney IP depth + puzzle core business; potential LBO/strategic target.
 - **Mattel (MAT)**: ~$5B revenue; board games portion small relative to toys (Barbie etc.); UNO + Monopoly-adjacent evergreen brands; not a pure-play tabletop exposure.
-- **Embracer Group / Fellowship Entertainment (EMBRAC-B.ST)**: Post-Asmodee-spinoff residual; Coffee Stain Group spinoff pending end-2025; IP library (LotR, Crystal Dynamics, Saber Interactive/Space Marine 2) key investable asset.
+- **Embracer Group / Fellowship Entertainment (EMBRAC-B.ST)**: Post-Asmodee-spinoff residual; Coffee Stain Group spun off and listed 11 Dec 2025; Fellowship Entertainment spin-off now targeted for calendar 2027; IP library (LotR, Crystal Dynamics, Saber Interactive/Space Marine 2) key investable asset.
 - **Saber Interactive / Focus Entertainment (FOCEN.PA)**: Developer/publisher of Space Marine 2 (12M+ players) and Space Marine 3 in development; non-pure-play but primary licensee of GW's most successful video game.
-- **SEGA Sammy (6460.T)**: Publisher of Total War: Warhammer trilogy via Creative Assembly; primary GW strategy-game licensee.
+- **SEGA Sammy (6460.T)**: Publisher of Total War: Warhammer trilogy via Creative Assembly, with Total War: Warhammer 40,000 announced December 2025; primary GW strategy-game licensee.
 - **Privateer Press / Steamforged Games** (private, UK): Steamforged acquired Warmachine/Iron Kingdoms IP 2024; Warmachine MkIV commercial recovery underway; private crowdfunding-dependent.
-- **CMON Limited (01792.HK)**: Zombicide/Marvel United publisher; paused crowdfunding April 2025 on tariff shock; currently highly distressed; acquisition target or restructuring candidate.
+- **CMON Limited (01792.HK)**: Former Zombicide/Marvel United publisher; paused crowdfunding April 2025 on tariff shock; 2025 loss $19.9M, workforce halved, flagship IP sold (see M&A table), June 2026 current liabilities $7.34M above current assets. The 2025 tariff kill-zone's clearest casualty, now a restructuring case rather than an acquisition target.
 
 ## Cross-Sector Links
 
@@ -467,15 +474,18 @@ Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
+- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) --> [[Generalist - Overview]] (2026-12-03 refresh pass)
 - **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+	- Generalist [G-10] · base rates vs inside view: every scaled TCG participant printed 25–40% growth in the same window (Magic +59% 2025 and +34% Q3 2026, Pokémon Company +29.3%, Asmodee Q2 FY26/27 +36.8% on TCG-led mix); the reference class for simultaneous collectible surges (Pokémon 1999–2000, Lorcana's 2025 reset after its 2023–24 launch) is reversion once investment-driven buyers leave, so the sector's IP-rent framing has to beat that prior rather than assume it away.
+	- Generalist [G-3] · mean reversion vs trend continuation: hypothesis that TCGs carry a secular IP-licensing layer on top of a cyclical collector layer, making Hasbro's Wizards a trend asset and Asmodee's distribution margin a cyclical one; misclassifying the distributor as the licensor is the expensive error.
+- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat --> Agreement across the TCG datapoints is the cue to disconfirm: the single falsifying datapoint is Hasbro's Q4 2026 Magic decline exceeding the ~$40M pull-forward, or Pokémon sealed-product secondary prices falling below MSRP while print runs stay at ~10B cards, either of which would mark sell-in running ahead of sell-through and reprice Asmodee before Hasbro.
 
 ## Related Research
 
 - [[Research/2026-04-15 - GAW - Investment Analysis]]: Comprehensive financial analysis: £617.5M FY2024/25 revenue, 42.3% blended operating margin, 73.7% ROCE, Amazon Studios partnership, FY2025/26 licensing decline guidance, tariff impact £12M PBT.
 - [[Research/2026-04-15 - GAW - 3D Printing Competitive Impact]]: 15% hobbyist adoption, 8K+ resin parity, 50–90% cost savings, November 2025 STL mega-leak (180K downloads), structural defense analysis, tournament infrastructure as demand preservation.
 - [[Research/2026-08-15 - GAW - Stress Test]]: HIGH licensing pillar missed (FY26 £32.9M −37%); no triggers; live; /status followup
+- [[Research/2026-07-14 - GAW - Games Workshop Business Breakdown - deep-dive]]: Quartr business-history profile: ~354x total return since 1994 IPO, EBIT margin 14% → 38% FY2015–24, hire-for-attitude culture with >20-year senior tenure; corroborates the vertical-integration and cultural legs of the GW moat rather than testing the live falsifiers.
 
 ## Log
 
@@ -491,3 +501,6 @@ Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-03
+- Refreshed: FY25/26 actuals (GW licensing £32.9M −37%, core +10.9%; Asmodee +25.9% organic, 0.9x leverage; Pokémon ¥531B; Magic Q3 2026 $616M), SCOTUS IEEPA ruling → 37.5% Section 301 on China — sector view unchanged: GW core moat confirmed, licensing and TCG-cycle risk now the swing factors.

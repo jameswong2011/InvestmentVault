@@ -7,7 +7,7 @@ conviction: low
 sector: Social Platforms & Digital Advertising
 ticker: GRND
 source: _Inbox WSB DD "The best setup in the market right now is a gay dating app" (2026-08-03) + multi-source web research (earnings, NINGI Research short report, FTC settlement, take-private filings)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # GRND — Grindr
@@ -184,12 +184,12 @@ Three reads: (1) the bull's "double penetration toward Tinder's ~19%" is arithme
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$2.3B | ~$17.34 (Jul 31 2026) × ~185M sh; 52-wk high $18.69; ATH $36.50 (Nov 2022) |
+| Market Cap | ~$2.4B | ~$17.34 (Jul 31 2026) × ~185M sh; 52-wk high $18.69; ATH $36.50 (Nov 2022) |
 | EV/Revenue | ~6.3x | EV ~$3.4B (incl. ~$250M net debt) / $535M FY26E revenue; ~7.7x on FY25 $440M |
 | EV/EBITDA | ~23.2x | On $227M adj. EBITDA guide; screens ~in line with Match (~11x) despite ~2x growth |
 | Revenue Growth | +27.6% | FY26 guide ≥$535M implies ~+22% |
-| Gross Margin | ~74.7% | App-store take + hosting + payments; 44% adj. EBITDA margin, 30% FCF margin |
-| FCF Yield | ~6.6% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
+| Gross Margin | ~74.9% | App-store take + hosting + payments; 44% adj. EBITDA margin, 30% FCF margin |
+| FCF Yield | ~6.1% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
 | Paying Users | ~1.3M avg (FY25) | ~8–9% of 15.0M MAU; APU +19% Q1'26: **the metric NINGI alleges is under SEC review** |
 | ARPPU | $25.63 (Q1'26, +12%) | Price-led growth component |
 | Net Debt / Leverage | ~$250M / ~1.1x | $400M term loan, revolver undrawn, maturity Jan 2031 |
@@ -277,6 +277,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 - [[Research/2026-08-13 - GRND - Grindr Short Squeeze Retail Setup WSB - web-clip]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.8%→~6.1% (Δ0.34). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~6.2%→~5.8% (Δ-0.39). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~6.5%→~6.2% (Δ-0.25). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: FCF Yield ~6.6%→~6.5% (Δ-0.05). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~6.1%→~6.6% (Δ0.46). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261029-013328)]]
 

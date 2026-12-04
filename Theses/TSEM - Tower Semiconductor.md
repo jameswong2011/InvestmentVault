@@ -7,7 +7,7 @@ conviction: low
 sector: Semiconductor Foundries
 ticker: TSEM
 source: https://towersemi.com/2026/05/13/05132026/
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # TSEM — Tower Semiconductor
@@ -154,11 +154,11 @@ Pricing power is strongest during qualification and capacity scarcity. Tower's 1
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$21.4B | $229.68 per share on 2026-07-14 market-data snapshot |
+| Market Cap | ~$12.7B | $229.68 per share on 2026-07-14 market-data snapshot |
 | EV/Revenue | ~15.3x | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
 | Revenue Growth | +9.1% YoY | FY2025 revenue was $1.566B, +9% YoY; Q2 midpoint is a record $455M |
-| Gross Margin | 26.9% | 23.2% FY2025; management's 2028 model targets 40% with 59% incremental gross margin |
-| FCF Yield | 1.4% | FY2025 OCF $395.5M less net capex $436.5M; Q1 excludes the increase in customer advances before subtracting $156M capex |
+| Gross Margin | 29.7% | 23.2% FY2025; management's 2028 model targets 40% with 59% incremental gross margin |
+| FCF Yield | 1.9% | FY2025 OCF $395.5M less net capex $436.5M; Q1 excludes the increase in customer advances before subtracting $156M capex |
 
 ## Management and culture
 
@@ -288,8 +288,22 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 
 - [[Research/2026-08-13 - LITE COHR Optical Investing Round Two Names - deep-dive]]: Damnang L5 pick: SiPh >$680M ARR / $1B Q4 target; $1.3B 2027 + $290M prepay restated; already-in-price
 - [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest V93000 + FormFactor TRITON SiPh cell in 300 mm foundry volume
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]] — SEMIVISION (TE-aligned): NPO as a distinct multi-year category with separately qualified engines
+- [[Research/2026-11-19 - MRVL LITE COHR TSM AVGO NVDA AAPL - PhotonCap Apple Data Center SoC Silicon Photonics Hires - deep-dive]] — PhotonCap: four Apple careers postings (Silicon Photonics EPM, Data Center SoC) staff a product-grade programme for package-level SiPh / optical I/O on Apple's own DC SoC, read as scale-up; FY26 capex $9.0B (−~30%); no supplier, chip or date named; first Baltra generation probably electrical.
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$15.4B→~$12.7B (Δ-17.3). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$16.8B→~$15.4B (Δ-8.1). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$18.5B→~$16.8B (Δ-9.4). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Gross Margin 26.9%→29.7% (Δ2.77). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$21.0B→~$21.4B (Δ2.0). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261029-013328)]]
 
@@ -336,3 +350,9 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 
 ### 2026-10-16
 - [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]]: Tower named among five 300 mm SiPh foundries where the Advantest/FormFactor test cell runs volume production — signals SiPh volume, no Tower-specific figures — conviction unchanged (low).
+
+### 2026-11-11
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]]: Supports management's XPO/NPO-before-CPO sequencing; separately qualified engines suit a merchant PIC foundry more than logic-coupled CPO (inference, not in source) — conviction unchanged (low).
+
+### 2026-11-19
+- [[Research/2026-11-19 - MRVL LITE COHR TSM AVGO NVDA AAPL - PhotonCap Apple Data Center SoC Silicon Photonics Hires - deep-dive]]: Apple package-level SiPh programme widens the SiPh foundry demand pool, but the author watches TSMC's optical packaging as the likely platform; nothing Tower-specific — unchanged, conviction unchanged (low).

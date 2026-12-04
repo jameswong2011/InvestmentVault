@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-06-18
+date: 2026-12-03
 tags: [macro, technology, semiconductors, packaging, advanced-packaging, CoPoS, FOPLP, panel-level, CoWoS, TSM, NVDA, glass-core]
 status: active
 sector: ABF Substrates & Advanced Packaging Supply Chain
@@ -13,25 +13,25 @@ source: vault synthesis (2026-06-18) — TrendForce CoPoS pilot-line + FOPLP/gla
 
 ## Thesis Delta
 
-- **The vault's own record is stale and pointing the wrong direction.** [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]] and [[Macro & Technology/Organic ABF to Glass-Core Substrate Transition]] both encode the March-2026 narrative that TSMC pushed CoPoS "to Q4 2030 minimum." June-2026 reporting reverses this: pilot-line tool deliveries began Feb 2026, full pilot line completes ~June 2026 (VisEra), pilot production 2027, mass production H2 2028–29 at the AP7 Chiayi campus, anchored by NVIDIA Rubin (R100, late 2027) and Rubin Ultra (2028), with Feynman (2028+) explicitly designed to break the CoWoS reticle barrier. The "extended OSAT overflow runway" thesis built on the delay is the single most exposed position in the vault book if the acceleration holds.
+- **The June-2026 timing reversal has held on the calendar but not on the anchor customer.** The March-2026 record that TSMC pushed CoPoS "to Q4 2030 minimum" is superseded and now reconciled in [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]] and [[Macro & Technology/Organic ABF to Glass-Core Substrate Transition]]: pilot-tool deliveries began in February 2026, C.C. Wei said in early June that a pilot line is in place with mass production '2–3 years' out, UBS (via AllWeatherFinance, September) marks process and tool selection for mid-2027 with mass production in 2028 on the 310×310mm panel, and Kuo puts it at 2H28, with the AP7 Chiayi campus (Phase I packaging in mass production since June, five more plants planned) as the host. What has not held is the Rubin anchor: Rubin R100 (late 2027) ships before any CoPoS mass-production date, TSMC's Q3 call (15 October) put 5× reticle CoWoS in production at excellent yield with 9× and 14× in development and gave no CoPoS date, UBS keeps ASIC and CPU volume on CoWoS through 2028–29 and TrendForce calls CoWoS-L mainstream through 2028, while Kuo now frames Feynman (2H28) as the first major CoPoS product and other reports tie Feynman to Intel EMIB-T. The base case is therefore a 2028–29 size-and-capacity complement that starts with the largest packages. The 'extended OSAT overflow runway' question has moved from 'reversed by CoPoS' to 'extended by wafer-level CoWoS outsourcing' (UBS has ASE CoW capacity rising from 20k to 70k wpm between end-2026 and end-2027, and Nvidia is financing SPIL capacity), with panel-format OSAT risk pushed to 2029 and beyond.
 
-- **CoPoS is a bottleneck-relocation event, not a cost story.** CoWoS-S tops out at ~3.3× reticle (~2,700 mm²) and converts only ~57% of a round 300mm wafer into usable large interposers; the rest is edge waste. A rectangular panel runs >87% area utilization; a 515×510mm panel yields ~20 interposers and supports ~9.5× reticle area, enough for 2+ compute dies plus 12–16 HBM4 stacks in a single package, physically impossible to yield reliably on a circle. The binding constraint moves off the silicon interposer and onto panel-format lithography, inspection, placement accuracy, and large-format glass handling. Per [[Mental Models/Industry - Semiconductors]] #8, reading this remap before it is priced is the alpha.
+- **CoPoS is a bottleneck-relocation event, not a cost story.** CoWoS-S tops out at ~3.3× reticle (~2,700 mm²) and converts only ~57% of a round 300mm wafer into usable large interposers; the rest is edge waste. A rectangular panel runs >87% area utilization; a 515×510mm panel yields ~20 interposers and supports ~9.5× reticle area, enough for 2+ compute dies plus 12–16 HBM4 stacks in a single package, physically impossible to yield reliably on a circle. The binding constraint moves off the silicon interposer and onto panel-format lithography, inspection, placement accuracy, and large-format glass handling. Per [[Mental Models/Industry - Semiconductors]] #8, reading this remap before it is priced is the alpha. TSMC's own framing (Kevin Zhang, 2026 European Technology Symposium, via Tom's Hardware) is the counterweight: panel packaging will not initially match wafer-level interconnect density, wafer-level CoWoS can still scale to 14× reticle, and panel-level tools are 'considerably less advanced', so the relocation is real but starts at the largest packages only.
 
-- **"Picking stocks off the word glass leaves you most exposed."** The cleanest equipment exposure is **inspection/metrology**, which is required on every path (CoWoS, CoPoS, and CoWoP) and ships first (validation/qual stage, 2026), before anyone knows which format or substrate material wins. Glass-carrier and TGV-specific tooling is high-beta to the CoPoS path specifically and dies if timelines slip or competing formats (Intel EMIB-T, panel-on-organic) take share. The vault already owns the golden-coordinate names ([[Theses/KLA - KLA Corporation]]) and the placement/laser layers ([[Theses/BESI - BE Semiconductor Industries]], [[Theses/LPKF - LPKF Laser & Electronics]]); it does not own the panel-lithography layer (Onto Innovation), the highest-leverage gap.
+- **"Picking stocks off the word glass leaves you most exposed."** The cleanest equipment exposure is **inspection/metrology**, which is required on every path (CoWoS, CoPoS, and CoWoP) and ships first (validation/qual stage, 2026), before anyone knows which format or substrate material wins, though TSMC's Longtan pilot line is reportedly running a dual-track evaluation (global vendors against Taiwanese equipment makers) in which Utechzone, VisEra and GPM are contesting inspection against KLA and Camtek, so 'path-agnostic' does not mean 'incumbent-locked'. Glass-carrier and TGV-specific tooling is high-beta to the CoPoS path specifically and dies if timelines slip or competing formats (Intel EMIB-T, panel-on-organic) take share. The vault already owns the golden-coordinate names ([[Theses/KLA - KLA Corporation]]) and the placement/laser layers ([[Theses/BESI - BE Semiconductor Industries]], [[Theses/LPKF - LPKF Laser & Electronics]]); the panel-lithography layer (Onto Innovation) is now covered only at draft status ([[Theses/ONTO - Onto Innovation]], medium), and Onto's Q3 2026 call (9 November) supports the read, with JetStep panel revenue guided to double in 2026, backlog already supporting more than 40% growth in 2027 and a new panel customer added in the quarter.
 
 - **The biggest beneficiary set is downstream, not in the supply chain.** CoPoS is a supply-unlock for the AI accelerator buyers. It breaks the CoWoS capacity ceiling that has rationed [[Theses/NVDA - Nvidia]], [[Theses/AMD - Advanced Micro Devices]], [[Theses/AVGO - Broadcom]], and [[Theses/MRVL - Marvell Technology]] since 2023, and it roughly doubles HBM content per package (8–12 → 12–16 stacks), a direct demand multiplier for [[Theses/000660 - SK Hynix]]. More shippable accelerators with more HBM per unit is the second-order trade most investors miss while staring at the equipment names.
 
-- **The non-obvious winner is the display industry crossing into semiconductors.** FOPLP already runs at 620×750mm panels for PMIC/RF, and Taiwan's panel makers own exactly the capability CoPoS needs: large-format glass handling, precision alignment, uniform deposition on rectangular substrates. Innolux (3481.TW) and Ibiden are named TSMC glass-substrate validation partners; AUO (2409.TW) sits adjacent via its [[Theses/EINK - E Ink Holdings]] JV and IRIS Optronics arm. This is a capability-migration story straight out of [[Sectors/Display Technology & E-Paper]]: idle/commoditized LCD-fab competence repriced as scarce advanced-packaging competence.
+- **The non-obvious winner is the display industry crossing into semiconductors.** FOPLP already runs at 620×750mm panels for PMIC/RF, and Taiwan's panel makers own exactly the capability CoPoS needs: large-format glass handling, precision alignment, uniform deposition on rectangular substrates. Innolux (3481.TW) and Ibiden are named TSMC glass-substrate validation partners; AUO (2409.TW) sits adjacent via its [[Theses/EINK - E Ink Holdings]] JV and IRIS Optronics arm. This is a capability-migration story straight out of [[Sectors/Display Technology & E-Paper]]: idle/commoditized LCD-fab competence repriced as scarce advanced-packaging competence, and the first physical evidence has arrived in ASE's Lujhu site (an ex-AUO panel plant, NT$6.5B phase-1 site cost per Semi Doped, 16 November).
 
-- **CoPoS and glass-core are sequenced, not simultaneous.** Initial CoPoS (2027–28) uses a 310×310mm panel with an organic/RDL build; ABF survives here. The 515mm generation (2028–29) is where glass-core enters the CoPoS frame, linking this note to its companion. Anyone modeling "glass kills Ajinomoto in 2028" is conflating the format shift (now) with the material shift (later); see [[Theses/2802 - Ajinomoto]] durability.
+- **CoPoS and glass-core are sequenced, not simultaneous.** Initial CoPoS (2027–28) uses a 310×310mm panel with an organic/RDL build; ABF survives here. The 515mm generation (2028–29) is where glass-core enters the CoPoS frame, linking this note to its companion; CommonWealth (6 July) reported that gen-1 may be glass-free, and UBS frames 310×310mm as the 2028 mass-production format, which pushes the 515mm and glass-core step later still. Anyone modeling "glass kills Ajinomoto in 2028" is conflating the format shift (now) with the material shift (later); see [[Theses/2802 - Ajinomoto]] durability.
 
 ## Summary
 
 CoWoS (Chip-on-Wafer-on-Substrate) has been the chokepoint of the AI build-out since 2023: every leading-edge accelerator from H100 to Blackwell is assembled on a silicon interposer cut from a round 300mm wafer, and TSMC's inability to add interposer capacity fast enough has rationed GPU supply industry-wide. The architecture has a hard ceiling. CoWoS-S interposers max out near 3.3× reticle (~2,700 mm²); the round wafer wastes ~43% of its area to edge geometry when tiling large rectangular interposers; and the next NVIDIA generations (Rubin Ultra 2028, Feynman 2028+) want packages with 2+ compute dies and 12–16 HBM4 stacks that simply do not fit. CoPoS (Chip-on-Panel-on-Substrate) answers all three by swapping the round wafer for a large rectangular panel: ~87% area utilization, ~9.5× reticle interposer area on a 515mm panel, and a roadmap of panel sizes (310×310mm → 515×510mm → 750×620mm) that scales with reticle growth rather than fighting it.
 
-The timing inflected in 2026 and the vault has not yet caught up. As recently as the March-2026 roadmap revision encoded in [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]], CoPoS was understood to be slipping toward "Q4 2030 minimum," which underwrote a bullish "pure-play OSAT advanced-packaging franchise extends 18–24 months" read. June-2026 reporting reverses that: TSMC began CoPoS pilot-tool deliveries in February, expects the pilot line complete around June at its VisEra subsidiary, targets pilot production in 2027 and mass production in 2H 2028–2029 at the AP7 Chiayi campus, and NVIDIA has reportedly selected CoPoS as the foundational packaging for Rubin. The "no shortcuts / 2-3 years away" framing from C.C. Wei in early 2026 has compressed into an active 2028 ramp. This is the inflection per [[Mental Models/Industry - Semiconductors]] #1 and #8: the bottleneck is relocating, and equipment-validation orders pull 12–24 months ahead of the production ramp (#19: do not over-read those orders as production demand, but do read them as a leading timing signal).
+The timing inflected in 2026 and the vault record has since been reconciled, with the anchor-customer claim needing a downgrade. As of the March-2026 roadmap revision, CoPoS was understood to be slipping toward "Q4 2030 minimum," which underwrote a bullish "pure-play OSAT advanced-packaging franchise extends 18–24 months" read. June-2026 reporting reversed that: TSMC began CoPoS pilot-tool deliveries in February, the pilot line was reported in place by early June (VisEra, with a dual-track global-versus-Taiwanese equipment evaluation; no yield or customer commitment has been disclosed), pilot production is targeted for 2027 and mass production for 2H 2028–2029 at AP7 Chiayi, where Phase I packaging entered mass production in June. The June claim that NVIDIA had selected CoPoS as the foundational packaging for Rubin has not been corroborated: later reporting puts Rubin on CoWoS-L, Feynman as the first major CoPoS candidate (Kuo, unconfirmed), and TSMC's October call talked only about CoWoS 9× and 14× development and a GlobalFoundries interposer deal to relieve a 'little bit' of back-end shortage. The 'no shortcuts / 2-3 years away' framing from C.C. Wei in early 2026 has compressed into a 2028 ramp that complements rather than replaces CoWoS. This is the inflection per [[Mental Models/Industry - Semiconductors]] #1 and #8: the bottleneck is relocating, and equipment-validation orders pull 12–24 months ahead of the production ramp (#19: do not over-read those orders as production demand, but do read them as a leading timing signal; Onto's panel backlog is now exactly that signal).
 
-The value created splits into five equipment layers plus materials, foundry/OSAT, and downstream demand. The structurally safest equipment exposure is inspection/metrology, which is path-agnostic (needed on CoWoS, CoPoS, and CoWoP alike) and ships first: KLA and the uncovered specialists Camtek and Onto Innovation. The highest-leverage new exposure is panel-format lithography, where round-wafer steppers do not physically apply and the field is being defined by Onto Innovation's JetStep, SUSS MicroTec, and adapted Canon/Nikon/SCREEN systems. Placement/bonding (BESI, ASMPT, Kulicke & Soffa), plating/deposition (Applied Materials, Lam, SCREEN, TEL), dicing/grinding (DISCO), and laser through-glass-via (LPKF for the glass-core variant) round out the picks-and-shovels. The losers are the silicon-interposer-centric CoWoS-S supply chain, round-wafer-format-locked tooling, and, if TSMC internalizes CoPoS as it did CoWoS, the pure-play OSAT overflow franchise whose runway the March-2026 delay had appeared to extend.
+The value created splits into five equipment layers plus materials, foundry/OSAT, and downstream demand. The structurally safest equipment exposure is inspection/metrology, which is path-agnostic (needed on CoWoS, CoPoS, and CoWoP alike) and ships first: KLA and the specialists Camtek and Onto Innovation (the latter two now draft theses, [[Theses/CAMT - Camtek]] and [[Theses/ONTO - Onto Innovation]]). The highest-leverage new exposure is panel-format lithography, where round-wafer steppers do not physically apply and the field is being defined by Onto Innovation's JetStep, SUSS MicroTec, and adapted Canon/Nikon/SCREEN systems. Placement/bonding (BESI, ASMPT, Kulicke & Soffa), plating/deposition (Applied Materials, Lam, SCREEN, TEL), dicing/grinding (DISCO), and laser through-glass-via (LPKF for the glass-core variant) round out the picks-and-shovels. The losers are the silicon-interposer-centric CoWoS-S supply chain, round-wafer-format-locked tooling, and, if TSMC internalizes CoPoS as it did CoWoS, the pure-play OSAT overflow franchise whose runway the March-2026 delay had appeared to extend.
 
 The widely-discussed names (NVIDIA as the demand anchor, TSMC as the developer) are correctly priced or hyped. The under-priced exposure sits where it always does in an architecture transition: the qualification-gated equipment layers that compound 12–24 months before the foundry ramp, and the adjacent-industry capability migration (Taiwan display-panel makers and glass suppliers) that the semiconductor sell-side does not cover.
 
@@ -43,8 +43,8 @@ The widely-discussed names (NVIDIA as the demand anchor, TSMC as the developer) 
 |---|---|
 | CoPoS is a cheaper version of CoWoS | CoPoS is a capacity-and-size unlock; cost crossover comes later, the binding driver is reticle/area physics and HBM-stack count |
 | "Glass" is the CoPoS trade | Glass is one high-beta slice; the durable trade is path-agnostic inspection/metrology + panel litho that wins on CoWoS, CoPoS and CoWoP |
-| CoPoS displaces CoWoS in 2028 | CoWoS, CoPoS and CoWoP coexist; CoPoS takes the largest/highest-HBM packages first, CoWoS retains mid-tier through 2030+ |
-| CoPoS delayed to 2030 (March-2026 vault record) | Reversed: Feb-2026 tool deliveries, ~June-2026 pilot line, 2028–29 mass production, NVIDIA Rubin anchor |
+| CoPoS displaces CoWoS in 2028 | CoWoS, CoPoS and CoWoP coexist; CoPoS takes the largest/highest-HBM packages first, CoWoS retains mid-tier through 2030+ (TSMC: CoWoS scales to 14× reticle wafer-level; panel will not initially match its interconnect density) |
+| CoPoS delayed to 2030 (March-2026 vault record) | Reversed: Feb-2026 tool deliveries, June-2026 pilot line, 2027 pilot production, 2028–29 mass production; anchor customer unconfirmed (Feynman more likely than Rubin) |
 | Glass-core kills Ajinomoto when CoPoS ramps | Format shift (now) ≠ material shift (515mm panel, 2028–29); ABF survives the first CoPoS generation |
 | Panel packaging is a foundry/OSAT story | Equipment + adjacent display-industry capability capture most of the transition-year value |
 
@@ -59,7 +59,7 @@ The widely-discussed names (NVIDIA as the demand anchor, TSMC as the developer) 
 | **Interposer material** | Silicon (wafer-fabbed): capital-intensive, capacity-constrained | RDL-on-panel / organic (2027) → glass-core (2028–29) |
 | **Litho** | Wafer steppers (ASML/Canon/Nikon) | Panel litho: Onto JetStep, SUSS, adapted Canon/Nikon/SCREEN |
 | **First mass production** | Shipping since 2017 | 2H 2028–29 (TSMC AP7 Chiayi); pilot 2027 (VisEra) |
-| **Anchor customer** | NVIDIA, AMD, AVGO, hyperscaler ASICs | NVIDIA Rubin / Feynman (reported) |
+| **Anchor customer** | NVIDIA, AMD, AVGO, hyperscaler ASICs | Unconfirmed; Feynman reported as first major candidate (Kuo), Rubin ships earlier on CoWoS-L |
 
 ### Historical analogs
 
@@ -87,12 +87,12 @@ Five layers, each gating the next; today's binding layer is **panel-format proce
 |---|---|---|---|---|---|
 | CoWoS-S (2023–) | 300mm round Si wafer | 1.0× (≈57% usable) | ~3.3× reticle | 8 | Mass production: H100/B200 |
 | CoWoS-L (2024–26) | 300mm round Si wafer + RDL | 1.0× | ~3.3–5.5× reticle | 8–12 | Mass production: Blackwell/early Rubin |
-| CoPoS Gen-1 (2027 pilot) | 310×310mm panel (organic/RDL) | ~1.4× | larger, sub-9.5× | 12+ | TSMC VisEra pilot |
-| CoPoS Gen-2 (2028–29 HVM) | 515×510mm panel (+ glass-core) | ~3× | ~9.5× reticle (~20 interposers/panel) | 12–16 | TSMC AP7 Chiayi: NVIDIA Rubin Ultra |
-| CoPoS Gen-3 (post-2030) | 750×620mm panel (glass-core) | ~4× | reticle-scaling-natural | 16+ | Projected: Feynman class |
+| CoPoS Gen-1 (2027 pilot) | 310×310mm panel (organic/RDL; possibly glass-free per CommonWealth) | ~1.4× | larger, sub-9.5× | 12+ | TSMC VisEra pilot; UBS: tool selection mid-2027, 310×310 is the 2028 mass-production format |
+| CoPoS Gen-2 (2028–29 HVM) | 515×510mm panel (+ glass-core) | ~3× | ~9.5× reticle (~20 interposers/panel) | 12–16 | TSMC AP7 Chiayi: customer unconfirmed (Feynman candidate; Rubin Ultra reported CoWoS-L-limited) |
+| CoPoS Gen-3 (post-2030) | 750×620mm panel (glass-core) | ~4× | reticle-scaling-natural | 16+ | Projected: Feynman class; Unimicron chairman sees substrate panels at 14× current scale by 2030 |
 | FOPLP (today) | up to 620×750mm panel | ~4× | n/a (fan-out) | n/a | Volume production: PMIC/RF/low-end |
 
-The decisive number is HBM stacks × usable area per package: a 515mm panel supports the 12–16-stack HBM4 configurations that Rubin Ultra and Feynman require and that no round wafer can yield economically. The 2026–28 window is the proving period: panel litho/inspection vendors compound on validation+qual orders, TSMC proves panel yield, NVIDIA commits volume.
+The decisive number is HBM stacks × usable area per package: a 515mm panel supports the 12–16-stack HBM4 configurations that Rubin Ultra and Feynman require and that no round wafer can yield economically. The 2026–28 window is the proving period: panel litho/inspection vendors compound on validation+qual orders (Onto's panel backlog already extends into 2028), TSMC proves panel yield (no figure disclosed at December 2026), and a customer commits volume.
 
 ## Value chain — beneficiaries by layer
 
@@ -100,19 +100,19 @@ Legend: **[VAULT]** = existing thesis; **[WATCH]** = on [[Watchlist]] / monitore
 
 | Layer | Beneficiary | Vault status | Why it wins on CoPoS |
 |---|---|---|---|
-| **Panel lithography** | Onto Innovation (ONTO) | **[NEW]** | JetStep S3500/G purpose-built for PLP: corrects die-shift, CTE mismatch, panel warpage that wafer steppers cannot. Highest-leverage uncovered name. |
+| **Panel lithography** | [[Theses/ONTO - Onto Innovation]] (ONTO) | **[VAULT/draft]** | JetStep S3500/G purpose-built for PLP: corrects die-shift, CTE mismatch, panel warpage that wafer steppers cannot. Q3 2026: panel revenue guided to double in 2026, backlog supports >40% growth in 2027. Highest-leverage name, but re-rated hard since June. |
 | | SUSS MicroTec (SMHN.DE) | **[NEW]** | Panel litho (mask aligners/coaters) + temporary bond/debond for panel carriers. |
 | | Canon (7751.T) / Nikon (7731.T) | **[NEW]** | Adapting steppers + nanoimprint to panel format; relative share shifts from pure wafer steppers. |
 | **Inspection / metrology** ("golden coordinate") | [[Theses/KLA - KLA Corporation]] (KLAC) | **[VAULT]** | Path-agnostic: needed on CoWoS, CoPoS, CoWoP; ships first at validation/qual. Qualification-gate moat per #2. |
-| | Camtek (CAMT) | **[NEW]** | Advanced-packaging / panel inspection pure-play; the cleanest mid-cap PLP inspection beta. |
-| | Onto Innovation (ONTO) | **[NEW]** | Dragonfly inspection + metrology in addition to litho: double exposure. |
+| | [[Theses/CAMT - Camtek]] (CAMT) | **[VAULT/draft]** | Advanced-packaging / panel inspection pure-play (Golden Eagle, panels to 650×650mm); the cleanest mid-cap PLP inspection beta. Q3 2026 revenue $161M (+28% YoY), initial 2027 outlook >$800M. Contested in TSMC's pilot by Taiwanese inspection vendors. |
+| | [[Theses/ONTO - Onto Innovation]] (ONTO) | **[VAULT/draft]** | Dragonfly inspection + metrology in addition to litho: double exposure. |
 | **Placement / bonding / hybrid bond** | [[Theses/BESI - BE Semiconductor Industries]] (BESI.AS) | **[VAULT]** | Die placement accuracy + D2W hybrid bonding; panel-scale placement is a content-per-tool expansion. |
 | | ASMPT (0522.HK), Kulicke & Soffa (KLIC) | **[NEW]** | Panel die-attach / TCB at throughput. |
 | **Deposition / plating / etch (RDL)** | [[Theses/AMAT - Applied Materials]] (AMAT) | **[VAULT]** | Panel-format PVD/plating; existing PLP tool exposure. |
 | | [[Theses/LRCX - Lam Research]] (LRCX) | **[VAULT]** | Cu plating (SABRE) + etch for panel RDL. |
 | | SCREEN (7735.T), Tokyo Electron (8035.T) | **[NEW]** | Coater/developer + wet process scaled to panels. |
 | | [[Theses/ASMI - ASM International]] (ASM.AS) | **[VAULT]** | ALD: more front-end-weighted; neutral-to-modest panel pull. |
-| **Dicing / grinding** | DISCO (6146.T) | **[NEW]** | Dominant in AP grinding/dicing; panel singulation is incremental TAM. |
+| **Dicing / grinding** | [[Theses/6146 - DISCO]] (6146.T) | **[VAULT/draft]** | Dominant in AP grinding/dicing; panel singulation is incremental TAM. |
 | **Laser / through-glass-via** | [[Theses/LPKF - LPKF Laser & Electronics]] (LPK.DE) | **[VAULT/draft]** | LIDE TGV + panel singulation for the glass-core CoPoS variant (2028–29). Cross-ref glass-core note. |
 | **Glass / panel material** | Corning (GLW), AGC (5201.T), NEG (5214.T), Schott | **[NEW]** | Large-format glass panels/carriers; industrial-glass qualification moat. |
 | | AUO (2409.TW), Innolux (3481.TW) | **[NEW]** | Taiwan display-panel makers; **Innolux a named TSMC glass-substrate validation partner**; large-format-glass capability migration. |
@@ -128,7 +128,7 @@ Legend: **[VAULT]** = existing thesis; **[WATCH]** = on [[Watchlist]] / monitore
 
 | Beneficiary | Vault status | Mechanism |
 |---|---|---|
-| [[Theses/NVDA - Nvidia]] | **[VAULT]** | Rubin/Feynman anchored on CoPoS; breaks the CoWoS capacity ceiling that rationed GPU supply since 2023; larger packages = more compute + HBM per accelerator. |
+| [[Theses/NVDA - Nvidia]] | **[VAULT]** | Feynman (2H28) the most likely first CoPoS product, Rubin on CoWoS-L; breaks the CoWoS capacity ceiling that rationed GPU supply since 2023, though through 2027 supply remains CoWoS-gated (TSMC: 'a little bit' of back-end shortage); larger packages = more compute + HBM per accelerator. |
 | [[Theses/000660 - SK Hynix]] | **[VAULT]** | 8–12 → 12–16 HBM stacks per package ≈ HBM content multiplier per accelerator; biggest second-order memory winner. Per [[Sectors/DRAM & HBM Memory]]. |
 | [[Theses/AMD - Advanced Micro Devices]], [[Theses/AVGO - Broadcom]], [[Theses/MRVL - Marvell Technology]] | **[VAULT]** | More interposer area for chiplet + HBM scaling on MI400-class and custom hyperscaler ASICs; relieves the shared CoWoS allocation fight. |
 | [[Theses/META - Meta]] + hyperscalers; [[Theses/NBIS - Nebius Group]], [[Theses/CRWV - CoreWeave]] | **[VAULT/WATCH]** | More AI compute shippable per TSMC packaging dollar = more accelerators into racks; neocloud supply eases. |
@@ -140,7 +140,7 @@ Legend: **[VAULT]** = existing thesis; **[WATCH]** = on [[Watchlist]] / monitore
 |---|---|---|
 | **Silicon-interposer / CoWoS-S supply chain** | partial | CoPoS substitutes RDL-on-panel / glass for large Si interposers; per-package silicon-interposer wafer consumption falls at the high end. The capital-intensive, capacity-constrained CoWoS-S interposer is the thing CoPoS is built to escape. |
 | **Round-wafer-format-locked equipment** | mixed | Tools that cannot scale to rectangular panels lose share to panel-native vendors. **ASML**: EUV/DUV front-end unaffected, but packaging-litho share is contestable to Onto/SUSS/Canon on panels (relative, not absolute, risk). |
-| **Pure-play OSAT overflow franchise** | **[NEW]** | If TSMC internalizes CoPoS (CoWoS base rate), the "delay extends overflow 18–24 months" thesis in [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]] reverses; ASE/Amkor advanced-packaging runway compresses. |
+| **Pure-play OSAT overflow franchise** | **[NEW]** | If TSMC internalizes CoPoS (CoWoS base rate), the "delay extends overflow 18–24 months" thesis in [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]] reverses; ASE/Amkor advanced-packaging runway compresses. Near-term the opposite is happening on wafer-level CoWoS (ASE CoW 20k to 70k wpm by end-2027 per UBS; Nvidia-financed SPIL capacity; TSMC adding a GlobalFoundries interposer source), so the compression is a 2029+ risk rather than a 2028 one. |
 | **ABF substrate incumbents (long-term)** | **[VAULT]** | Glass-core within the 515mm CoPoS generation (2028–29) is the slow displacement vector for [[Theses/2802 - Ajinomoto]] / Ibiden / Unimicron, gradual, per the companion glass-core note; ABF survives Gen-1 CoPoS. |
 | **High-end wafer-level fan-out (InFO/FOWLP)** | n/a | Panel-level supersedes wafer-level fan-out for the largest packages; wafer-level retains mobile/edge/smaller die. |
 | **Wafer-level burn-in test format** | **[VAULT]** | [[Theses/AEHR - Aehr Test Systems]] WaferPak is wafer-format; a shift of test steps to panel level is a watch-item (niche, not core; flag only). |
@@ -149,40 +149,46 @@ Legend: **[VAULT]** = existing thesis; **[WATCH]** = on [[Watchlist]] / monitore
 
 The transition-year value concentrates in qualification-gated equipment layers 12–24 months ahead of the 2028–29 foundry ramp. Ranked by edge:
 
-1. **Panel lithography, the uncovered gap.** Onto Innovation (ONTO) is the cleanest expression: JetStep is purpose-built for PLP and round-wafer steppers physically do not apply. **Candidate for `/thesis ONTO`.** SUSS MicroTec (SMHN.DE) is the secondary litho+bond play.
-2. **Path-agnostic inspection.** [[Theses/KLA - KLA Corporation]] (owned) wins regardless of format/material and ships first. Camtek (CAMT) is the uncovered mid-cap beta, **candidate for `/thesis CAMT`.**
+1. **Panel lithography.** Onto Innovation (ONTO) is the cleanest expression: JetStep is purpose-built for PLP and round-wafer steppers physically do not apply; [[Theses/ONTO - Onto Innovation]] now exists as a draft and the open question is price, since the stock re-rated sharply after the June gap was flagged. SUSS MicroTec (SMHN.DE) remains the uncovered secondary litho+bond play.
+2. **Path-agnostic inspection.** [[Theses/KLA - KLA Corporation]] (owned) wins regardless of format/material and ships first. Camtek (CAMT) is the mid-cap beta, now a draft at [[Theses/CAMT - Camtek]], with the caveat that Taiwanese vendors are contesting TSMC's panel inspection slots.
 3. **Owned equipment layers with CoPoS optionality.** [[Theses/BESI - BE Semiconductor Industries]] (placement/hybrid bond), [[Theses/AMAT - Applied Materials]] + [[Theses/LRCX - Lam Research]] (panel plating/depo), [[Theses/LPKF - LPKF Laser & Electronics]] (glass TGV): CoPoS is incremental upside to existing theses; revisit position sizing on the acceleration.
 4. **Adjacent-industry capability migration.** Glass (Corning/AGC/NEG) + Taiwan panel makers (AUO/Innolux). Initiate after first CoPoS panel-yield confirmation 2027. DISCO (6146.T) for dicing/grinding.
 5. **Downstream re-rate.** The owned accelerator + HBM book ([[Theses/NVDA - Nvidia]], [[Theses/000660 - SK Hynix]], [[Theses/AMD - Advanced Micro Devices]], [[Theses/AVGO - Broadcom]], [[Theses/MRVL - Marvell Technology]]) is the largest beneficiary by dollars: CoPoS is a supply-ceiling removal, not just an equipment trade.
 
 ## Catalysts and signposts
 
-**Near-term (next 90 days):**
-- **~June 2026: TSMC CoPoS pilot-line completion at VisEra**: the marquee signpost; any disclosure on panel yield / size confirms the acceleration.
-- **TSMC Q2 2026 earnings (mid-July)**: CoPoS roadmap update vs the "2-3 years away" March-2026 framing; AP7 Chiayi capex.
-- **NVIDIA commentary**: confirmation/denial that Rubin/Rubin Ultra is on CoPoS.
-- **SEMICON West (July 2026)**: Onto / SUSS / Camtek / DISCO panel-tool disclosures; competitive intelligence on the litho/inspection battleground.
+**Resolved since June 2026:**
+- **TSMC CoPoS pilot-line completion (June)**: reported in place by early June (Wei: mass production 2–3 years out), run as a dual-track global-versus-Taiwanese equipment evaluation; no panel yield or size disclosure, so the acceleration is confirmed on schedule only.
+- **TSMC Q2 (24 July) and Q3 (15 October) earnings**: no CoPoS date change; the roadmap talk was CoWoS 5× in production and 9×/14× in development, TSMC as EMIB-T backup, and a GlobalFoundries interposer deal for back-end shortage. The 2026 capex guide moved from $52–56B to $60–64B.
+- **NVIDIA commentary**: no confirmation that Rubin or Rubin Ultra is on CoPoS; Kuo points to Feynman, other reports to EMIB-T.
+- **Equipment prints (Q3, November)**: Onto's panel backlog extends into 2028 and Camtek guides 2027 above $800M; neither names CoPoS directly.
+
+**Near-term (next 90 days, to end-February 2027):**
+- **TSMC Q4 2026 earnings (mid-January)**: first guidance read for 2027 capex and any panel-line or AP7 Phase 4–5 timing; the 2027 pilot-production milestone is the thing to look for.
+- **Onto and Camtek Q4 prints (February)**: panel order conversion into 2027 revenue.
+- **NVIDIA GTC (March 2027, just outside the window)**: Feynman packaging disclosure.
 
 **Medium-term (3–12 months):**
+- **Mid-2027**: UBS-reported CoPoS process and equipment selection point.
 - Equipment-validation order flow at panel-litho/inspection vendors (read as timing signal per #19, not production demand).
 - Innolux / AUO / Ibiden glass-substrate qualification milestones with TSMC.
 - Powertech / ASE FOPLP-panel pilot progress (the OSAT hedge against internalization).
 
 **Long-term (12–36 months):**
-- **2027: CoPoS pilot production**; NVIDIA Rubin R100 (late 2027) first volume.
+- **2027: CoPoS pilot production**; NVIDIA Rubin R100 (late 2027) first volume, on CoWoS-L rather than CoPoS.
 - **2028–29: mass production at AP7 Chiayi**; 515mm panel + glass-core convergence; Rubin Ultra.
 - **Post-2030: 750×620mm panels**; Feynman-class glass-core CoPoS.
 
 **Negative catalysts (transition slips right):**
 - TSMC panel-yield miss pushes HVM past 2029 (re-validates the OSAT-overflow extension).
-- NVIDIA keeps Rubin on CoWoS-L + reticle-stitching, defers CoPoS to Feynman only.
+- NVIDIA keeps Rubin on CoWoS-L + reticle-stitching and defers CoPoS to Feynman only (already the working base case at December 2026; the open leg is Feynman moving to EMIB-T instead).
 - Intel EMIB-T / panel-on-organic takes the large-package share CoPoS targets.
 - AI-accelerator demand inflection (per [[AI Bubble Risk and Semiconductor Valuations]]) removes the package-size growth that makes panels necessary.
 
 ## Trading and portfolio implications
 
-- **Audit the stale OSAT read first.** [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]] and [[Macro & Technology/Organic ABF to Glass-Core Substrate Transition]] encode "CoPoS to Q4 2030." If the June-2026 acceleration holds, the bullish OSAT-overflow-extension thesis weakens: run `/sync` to propagate this delta, or revisit OSAT sizing manually.
-- **Initiate the uncovered equipment layer.** `/thesis ONTO` (panel litho, the cleanest gap) and `/thesis CAMT` (path-agnostic panel inspection). Both lead the 2028–29 ramp by 12–24 months and are absent from the book.
+- **The OSAT timing read is reconciled; the anchor-customer read is not.** [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]] and [[Macro & Technology/Organic ABF to Glass-Core Substrate Transition]] now carry the 2028–29 timing, but still describe NVIDIA Rubin as the CoPoS anchor, which later evidence does not support; the OSAT overflow thesis is weaker against CoPoS only from 2029, and stronger near-term on wafer-level CoWoS outsourcing.
+- **Size the draft equipment theses against the re-rating.** [[Theses/ONTO - Onto Innovation]] (panel litho) and [[Theses/CAMT - Camtek]] (panel inspection) exist as drafts; both lead the 2028–29 ramp by 12–24 months, but Onto's panel-order evidence is now in the price and neither is in the book.
 - **Re-rate owned CoPoS optionality.** [[Theses/KLA - KLA Corporation]], [[Theses/BESI - BE Semiconductor Industries]], [[Theses/AMAT - Applied Materials]], [[Theses/LRCX - Lam Research]], [[Theses/LPKF - LPKF Laser & Electronics]]: CoPoS is incremental upside not yet in consensus models.
 - **Hold the downstream beneficiaries for the supply-unlock.** [[Theses/NVDA - Nvidia]] + [[Theses/000660 - SK Hynix]] are the largest-dollar winners (capacity ceiling removed + HBM-per-package multiplier).
 - **Watchlist the capability-migration names.** Corning (GLW), AGC (5201.T), AUO (2409.TW), Innolux (3481.TW), DISCO (6146.T): initiate after 2027 panel-yield confirmation.
@@ -191,7 +197,7 @@ The transition-year value concentrates in qualification-gated equipment layers 1
 ## Related theses + sectors
 
 - [[Macro & Technology/Organic ABF to Glass-Core Substrate Transition]]: **companion note**; material shift (glass core) that converges with this format shift at the 515mm panel generation (2028–29)
-- [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]]: CoPoS internalization vs OSAT overflow; **stale "Q4 2030" timing to reconcile**
+- [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]]: CoPoS internalization vs OSAT overflow; "Q4 2030" timing reconciled, Rubin-anchor wording still to correct
 - [[Sectors/Semiconductor Capital Equipment]]: equipment picks-and-shovels framework (no CoPoS coverage yet: gap)
 - [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]]: incumbent substrate stack; displacement timing
 - [[Sectors/Display Technology & E-Paper]]: Taiwan panel-maker capability migration into packaging (AUO/Innolux)
@@ -204,6 +210,7 @@ The transition-year value concentrates in qualification-gated equipment layers 1
 - [[Theses/KLA - KLA Corporation]]: path-agnostic inspection (golden coordinate)
 - [[Theses/BESI - BE Semiconductor Industries]]: placement / hybrid bonding
 - [[Theses/AMAT - Applied Materials]], [[Theses/LRCX - Lam Research]], [[Theses/ASMI - ASM International]]: panel deposition/plating/etch
+- [[Theses/ONTO - Onto Innovation]], [[Theses/CAMT - Camtek]], [[Theses/6146 - DISCO]]: panel litho, panel inspection and panel singulation (draft theses)
 - [[Theses/LPKF - LPKF Laser & Electronics]]: glass TGV for glass-core CoPoS
 - [[Theses/FORM - FormFactor]], [[Theses/6857 - Advantest]], [[Theses/TER - Teradyne]], [[Theses/6515 - WinWay Technology]]: test layer
 - [[Theses/2802 - Ajinomoto]]: ABF incumbent; survives Gen-1 CoPoS, slow glass-core displacement
@@ -222,6 +229,12 @@ The transition-year value concentrates in qualification-gated equipment layers 1
 - [[Research/2026-10-02 - LITE COHR FORM - Damnang Co-Packaged Near-Packaged Always Tested - deep-dive]]
 - [[Research/2026-10-07 - AMAT LRCX KLAC NVDA TSM - Goldman TSMC Capex 98B 2028 CoWoS Path - analyst-report]] — Goldman CoWoS annual capacity 675k (2025) → 2.73M (2027) → 3.48M (2028) wafers; 2027→28 step ~+27% [est.]
 - [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]] — Unimicron chairman: substrate panel sizes 14x current scale by 2030; Kinsus NT$23.5B AI substrate capex through 2028
+- [[Research/2026-10-28 - INTC TSM MRVL 000660 - Semi Doped Intel Foundry Ravi Mahajan EMIB History - video-transcript]] — Semi Doped podcast with EMIB inventor Ravi Mahajan (Intel Foundry): EMIB's hard yield step is thin-bridge embedding plus mixed-pitch thermo-compression attach (substrate/assembly), not bridge silicon; foreign-foundry dies 'conceptually very similar'; interposer area scales with die area vs EMIB panel-scalable (16–20 bridges per package); EMIB-T 'will take a lot more work'; no yield/cost/capacity numbers, sponsored + inventor bias
+- [[Research/2026-11-07 - NVDA - Nvidia Financing Billions SPIL ASE CoWoS Capacity - news]] — Nvidia financing CoWoS at ASE SPIL — customer-prepaid OSAT CoWoS outside TSMC
+- [[Research/2026-09-08 - NVDA AVGO MRVL - UBS CoWoS 260k CPO Test Bottleneck - news]] — UBS: CoPoS 310×310mm process/tool selection mid-2027, mass production 2028; ASE CoW spillover H2-2027
+- [[Research/2026-09-23 - NVDA 000660 MRVL - UBS CoWoS 2027 Demand Double - news]] — UBS keeps ASIC and CPU on CoWoS through 2028–29; EMIB-T and CoPoS provide large-accelerator capacity from 2028–29
+- [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]] — CoWoS 5× in production, 9× and 14× in development; no CoPoS date; GlobalFoundries interposer deal
+- [[Research/2026-11-27 - 000660 NVDA 2454 TSM MU NBIS - Semi Doped Daily Update November 27 - news]] — Semi Doped 27 Nov: ASE no cancellations (LEAP+test >$4B → ~$8B 2027), KYEC 2nd Singapore site; TrendForce DRAM declines from 1Q28 (bear 4Q27), demand-led; Google custom HBM5 base die via MediaTek for TPU v10; Goldman 0.5–0.75 GW China-tied capacity to re-lease (chatter); MATCH Act; InP squeeze
 
 ## Log
 
@@ -250,3 +263,16 @@ The transition-year value concentrates in qualification-gated equipment layers 1
 
 ### 2026-10-23
 - [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]: Unimicron chairman forecasts substrate panel sizes reaching 14× current scale by 2030; Kinsus NT$23.5B ABF/glass-core capex through 2028 [1×: Digitimes via Semi Doped] — supports the panel-trajectory section directionally; no change to scenario timing.
+
+### 2026-10-31
+- [[Research/2026-10-28 - INTC TSM MRVL 000660 - Semi Doped Intel Foundry Ravi Mahajan EMIB History - video-transcript]]: Mahajan: interposer area grows with die area (fewer per wafer at 2×/4× reticle) while EMIB is 'easily scalable to a panel scale process' → bridge architecture is the alternative answer to the base-size problem; TSMC CoPoS addresses it directly; inventor bias.
+
+### 2026-11-07
+- [[Research/2026-11-07 - NVDA - Nvidia Financing Billions SPIL ASE CoWoS Capacity - news]]: Nvidia prepaid CoWoS at ASE SPIL — expands CoWoS supply via OSAT customer financing, not only TSMC build.
+
+### 2026-11-28
+- [[Research/2026-11-27 - 000660 NVDA 2454 TSM MU NBIS - Semi Doped Daily Update November 27 - news]]: Related Research — Nomura CoWoS +80% 2027; ASE advanced packaging ~$8B 2027 with 22 construction projects; no panel-level datapoint.
+
+
+### 2026-12-03
+- Refreshed: Rubin-as-CoPoS-anchor claim downgraded (TSMC Q3 call talks CoWoS 9×/14×, UBS/TrendForce keep volume on CoWoS-L to 2028–29, Feynman the candidate); 2028–29 timing, ONTO/CAMT/DISCO draft theses and Onto/Camtek Q3 prints folded in — sector view weakened on the anchor, unchanged on timing and the equipment-layer thesis.

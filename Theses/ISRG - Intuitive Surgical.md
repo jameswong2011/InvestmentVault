@@ -13,7 +13,7 @@ conviction: medium
 sector: Surgical Robotics
 ticker: ISRG
 source: Vault synthesis (3 research notes, 4 LLM archive exports) + web research
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 6078
 ---
 
@@ -324,8 +324,8 @@ NVIDIA is playing Switzerland in surgical robotics, powering all sides. **ISRG i
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $447.67 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
-| Market Cap | ~$158B |  |
+| Stock Price | $428.50 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
+| Market Cap | ~$149B |  |
 | Forward P/E (2026) | ~45x | Based on consensus EPS ~$10.22; Q1 consensus $2.08 |
 | EV/Revenue (FY2025) | ~15x | |
 | FY2025 Revenue | $10.06B | +21% YoY |
@@ -337,7 +337,7 @@ NVIDIA is playing Switzerland in surgical robotics, powering all sides. **ISRG i
 | Gross Margin (non-GAAP) | 67.2% | Down ~250bps from FY2024 (dV5 mix shift) |
 | Operating Margin (non-GAAP) | ~28.4% | Expense growth (11-13%) below revenue growth (21%) |
 | FCF | ~$2.5B | |
-| FCF Yield | ~2.3% | On ~$165B market cap |
+| FCF Yield | ~2.4% | On ~$165B market cap |
 | Cash & Investments | $9.03B | Fortress balance sheet |
 | Instrument Revenue | $6.02B | 60% of total; ~80% gross margin |
 | Ion Procedure Growth | +52% | FY2025; system placements -28% (utilization focus) |
@@ -429,8 +429,21 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (dV5, Ion,
 - [[Sectors/Surgical Robotics]]
 - [[Research/2026-08-13 - Unitree Humanoid Robotics China Trajectory - deep-dive]]
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang picks Intuitive instruments as the L8 installed-base revenue exemplar; da Vinci base 12,094 at end-Sep 2026, 2025 revenue ~$10.06B [1×: Damnang]; autonomous surgery still ex-vivo research
+- [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: PhotonCap medical-robot-engineer dialogue: automating da Vinci beats humanoid surgery; instrument use-count limits (10, 12–18 since 2020); force-feedback 24-year path; Hugo general surgery (17 Nov 2026) and Ottava De Novo (Jul 2026)
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $430.53→$428.50 (Δ-0.5). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $450.04→$430.53 (Δ-4.3). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $440.75→$450.04 (Δ2.1). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $447.67→$440.75 (Δ-1.5). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $424.09→$447.67 (Δ5.6). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261029-013328)]]
 
@@ -497,3 +510,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (dV5, Ion,
 
 ### 2026-10-25 (/sync)
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: supports Insight 'hardware monopolist → surgical intelligence platform' (confirms priors, low new signal); 12,094 base vs ~11,100 in Business Model text — reconcile at next metrics refresh — conviction unchanged.
+
+### 2026-11-29
+- [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: Engineer dialogue: automating da Vinci beats a humanoid on technology; humanoid wedge is price/setup only, 132°C sterilisation a hard barrier — supports Risk #11 (7–15yr) and Insight #1 I&A razor-blade (chip use-count limits; 10→12–18 uses since 2020 is a self-chosen per-procedure headwind; cable-wear link is inference, not disclosure); Insight #3 FF utilisation still undisclosed → Jan 26 2027 Q4 is the test. Conviction unchanged (medium).
+- ⚠️ Stale-fact flag via [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: Hugo general-surgery indication (17 Nov 2026) and Ottava De Novo (Jul 2026) contradict §Competitive Dynamics text (Hugo urology-only; Ottava not cleared) and press on Insight #2's 5–10yr sequential-expansion read — verify with a news ingest, then edit body; not edited by this sync.

@@ -27,14 +27,16 @@ Read `_shared/quartr.md`. Read `.data/quartr_watchlists.json` if present. If `mo
 
 ## Step 1: Universe
 
-`list_events` on watchlist 30182 (and monitoring_id if set) with `startDate` = window start minus 1 day, `endDate` = window end plus 1 day, `order: desc`, `expand: ["documents", "expectedContent", "transcript"]`. Cache per the contract.
+**Ledger first.** Read `.data/quartr/ledger.json` per `_shared/quartr.md` § Cache. If `generated` is under 36 hours old and the window starts on or after `windowStart`, the universe is the ledger's `events[]` filtered to the window: no `list_events` call, and Step 2 uses each event's `summary` field instead of `get_event_summary`. The ledger covers every Watchlist name (active, monitoring and draft); keep draft-status names out of the highlights unless they cross-reference a covered thesis. Report the ledger's `unmatched` tickers in the hygiene line.
+
+Otherwise (ledger stale, absent, or the window reaches back past `windowStart`): `list_events` on watchlist 30182 (and monitoring_id if set) with `startDate` = window start minus 1 day, `endDate` = window end plus 1 day, `order: desc`, `expand: ["documents", "expectedContent", "transcript"]`, for the part of the window the ledger does not cover. Cache per the contract. Open the report with `⚠️ Quartr ledger stale (generated …)` when this branch ran because the ledger was stale or absent.
 
 Classify each event:
 - **transcript-bearing** — a transcript document or `read_transcript` succeeds
 - **happened-no-transcript** — event date ≤ today, no transcript yet
 - **upcoming** — event date > today
 
-Do not call `read_transcript` on every event. For transcript-bearing events, prefer `get_event_summary`; pull `read_transcript section: qna` only for the events that survive Step 2 (cap 8 Q&A extracts per run).
+Do not call `read_transcript` on every event. For transcript-bearing events, prefer the ledger's `summary` (or `get_event_summary` for an event the ledger does not hold or whose `summary` is null); pull `read_transcript section: qna` only for the events that survive Step 2 (cap 8 Q&A extracts per run).
 
 ## Step 2: Thesis-touching highlights
 

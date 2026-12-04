@@ -7,7 +7,7 @@ conviction: medium
 sector: Enterprise Storage Infrastructure
 ticker: PSTG
 source: Consolidated — Gemini Canvas, ChatGPT deep-dive, Claude, web research April 2026
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 5636
 ---
 
@@ -182,14 +182,14 @@ Pure's strategic insight was recognizing that the commodity SSD layer is a **val
 | Market Cap | ~$28.49B | 330M shares at ~$60.75 (April 2026) |
 | EV/Revenue (TTM) | 7.11x | Forward (FY2027): 4.74x |
 | Revenue Growth | +15.6% YoY | Q4 FY26 accelerated to +20% |
-| Gross Margin | 70.2% | Product: 68.4%, Subscription: 76.6% |
-| FCF Yield | ~0.6% | $616M FCF / $21.15B market cap; 16.8% FCF margin |
+| Gross Margin | 69.0% | Product: 68.4%, Subscription: 76.6% |
+| FCF Yield | ~0.9% | $616M FCF / $21.15B market cap; 16.8% FCF margin |
 | Forward P/E | 35.2x | PEG: 0.57 — attractive relative to growth |
 | Subscription ARR | $1.924B (+16% YoY) | ~45% of total revenue |
 | RPO | $3.67B (+40% YoY) | Fastest-growing visibility metric |
 | Cash & Investments | >$1.5B | Fortress balance sheet; Debt/Equity: 0.15 |
 | Customers | 14,500+ | Fortune 500: 64%, Global 2000: 42%, NPS: 84 |
-| Operating Margin | 4.2% | Record; +390bps YoY improvement in Q4 |
+| Operating Margin | 5.9% | Record; +390bps YoY improvement in Q4 |
 | ESS Market Share | 6.8% (#4) | Double-digit growth; +13pts since 2013 |
 
 ## Management and culture
@@ -269,6 +269,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 - [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Operating Margin 4.2%→5.9% (Δ1.71). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 0 metrics updated, 0 material. Largest Δ: FCF Yield ~0.6%→~0.6% (Δ-0.05). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261029-013328)]]
 

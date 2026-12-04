@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: AAON
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # AAON - AAON Inc
@@ -93,9 +93,9 @@ Hyperscaler oligopsony is worse for a custom job-shop than for an integrated ven
 | EV / sales | 3.80 | TTM sales $1.93bn; FY26 guide $2.24–$2.31bn (55–60% on $1.44bn) |
 | P/E | 43.3x | TTM EPS $1.92 GAAP; Street FY26 EPS ~$2.37, KeyBanc $2.23 |
 | Revenue growth | +20.1% | Q2 $627.0m; H1 $1.12bn; Q2 is not the run-rate (guide implies flattish H2) |
-| Gross margin | 25.6% | 2023 peak 34.1%; Coil Products Q2 16.0%; BASX segment 30.0%; Oklahoma 24.3% / 31.2% ex-Memphis |
+| Gross margin | 25.5% | 2023 peak 34.1%; Coil Products Q2 16.0%; BASX segment 30.0%; Oklahoma 24.3% / 31.2% ex-Memphis |
 | Operating / EBITDA margin | TTM 11.1% / 15.5% | Q2 adj. EBITDA $94.2m, 15.0%; 2023 EBITDA margin 24.1% |
-| FCF yield | -1.9% | TTM FCF −$119m; H1 OCF $55.0m, H1 capex $97.3m |
+| FCF yield | -0.6% | TTM FCF −$119m; H1 OCF $55.0m, H1 capex $97.3m |
 | Backlog | $1.97bn (−7.4% q/q, +98% y/y) | BASX-branded $1.43bn (−12% q/q, +185% y/y); AAON-branded $540m |
 | Brand mix (Q2 / TTM) | Q2 BASX $345m / AAON $282m; TTM $878m / $1.05bn | YTD ~49/51; Coil Products liquid cooling $126.6m in Q2 |
 | ROIC | 9.1% (company); 11.8% non-GAAP | Invested capital $1.52bn at 30 Jun |
@@ -184,6 +184,18 @@ The world in which this loses money from $76 is not a 2025-style 'the revenue is
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: FCF yield -0.5%→-0.6% (Δ-0.06). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: FCF yield -0.6%→-0.5% (Δ0.07). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF yield -2.1%→-0.6% (Δ1.54). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: FCF yield -1.9%→-2.1% (Δ-0.19). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: FCF yield -2.0%→-1.9% (Δ0.1). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261029-013328)]]
 

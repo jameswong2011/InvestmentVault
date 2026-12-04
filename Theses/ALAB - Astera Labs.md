@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: ALAB
 source: vault synthesis — [[Research/2026-08-06 - ALAB Astera Labs Switch Company Scorpio X - deep-dive]] + Astera Labs Q2 FY2026 results (reported 2026-08-04) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # ALAB — Astera Labs
@@ -65,7 +65,7 @@ Astera Labs is mid-flip from a PCIe/CXL retimer analog into a second merchant sw
 
 - **Does the scale-up standard war strand or favor a PCIe-native fabric?** Scorpio is PCIe scale-up; the intra-rack socket is also contested by Broadcom SUE (Scale-Up Ethernet), UALink, and NVLink Fusion. If Ethernet scale-up wins the socket, Scorpio X is stranded on the wrong protocol. Adoption ranking (2026-08-16, §Industry Context → Adoption calculus): three of four paths converge on the Ethernet physical layer; PCIe-native is the 2025–27 bridge. Resolution: OCP Global Summit (Oct 2026), hyperscaler rack disclosures, Trainium 4 fabric award.
 
-- **Is COSMOS a genuine switching-cost moat or a replicable feature?** In-network compute + telemetry are supposed to keep the switch from becoming a merchant ASIC. Can Broadcom/Marvell replicate the utilization gains, collapsing the differentiation to $/Tbps? Decomposed 2026-08-16 (§Business Model → COSMOS decomposed): the operations plane tracks the SONiC base rate (vendor NOS value → 0 at hyperscalers); the performance plane tracks the SHARP analog (retained via hw/sw co-design). Resolution: independent benchmarking, customer retention across generations, an OCP-style PCIe management abstraction emerging, Atlas porting collectives.
+- **Is COSMOS a genuine switching-cost moat or a replicable feature?** In-network compute + telemetry are supposed to keep the switch from becoming a merchant ASIC. Can Broadcom/Marvell replicate the utilization gains, collapsing the differentiation to $/Tbps? Decomposed 2026-08-16 (§Business Model → COSMOS decomposed): the operations plane tracks the SONiC base rate (vendor NOS value → 0 at hyperscalers); the performance plane tracks the SHARP analog (retained via hw/sw co-design). Resolution: independent benchmarking, customer retention across generations, an OCP-style PCIe management abstraction emerging, Atlas porting collectives. Update 2026-11-25: Cornelis Networks (private, ~250 staff) now pitches a fully programmable in-network compute layer (KV cache, MoE, collectives) inside the NIC/switch on UALink/ESUN, so the performance plane is attracting more merchant entrants; its 50% utilisation / $1.5B figures are vendor marketing with no methodology ([[Research/2026-11-25 - ALAB NVDA AMD AVGO - Semi Doped Cornelis Active Compute Fabric KV Cache MoE - video-transcript]]).
 
 - **What do CXL (Leo) and optics (NPO/CPO) actually contribute?** Leo has one US-hyperscaler design win, controllers shipping to two US hyperscalers in 2027; NPO is 2027, CPO later. Real 2027 TAM or perennial "next year"? Resolution: 2027 Leo shipment confirmation.
 
@@ -156,12 +156,12 @@ Astera's stated strategy against Broadcom is to ship smaller, fewer-port switche
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$50.9B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
+| Market Cap | ~$33.4B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
 | EV/Revenue | ~50.1x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
 | Revenue Growth | +115.1% YoY | Q3 guide $540–560M (+40% seq mid) |
-| Gross Margin | ~75.1% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
-| FCF Yield | ~0.5% | LTM FCF ~$246M / ~$56B market cap: growth-stage, not a cash-return story |
-| Forward P/E | ~73.4x | Non-GAAP FY26E EPS ~$3.08; ~185M diluted shares; sector median ~32x |
+| Gross Margin | ~73.9% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
+| FCF Yield | ~1.0% | LTM FCF ~$246M / ~$56B market cap: growth-stage, not a cash-return story |
+| Forward P/E | ~44.0x | Non-GAAP FY26E EPS ~$3.08; ~185M diluted shares; sector median ~32x |
 | Q2 FY26 non-GAAP EPS | $0.80 | Beat $0.69; 8th consecutive beat |
 | Customer concentration | One customer >70% of 2025 revenue | Amazon $6.5B warrant (Feb 2026); several >10% customers in 2026 |
 
@@ -212,6 +212,7 @@ The world where this loses money is a great business bought at a price that alre
 5. **Valuation de-rate on capex digestion.** At ~150x forward P/E the multiple compresses on any AI-capex deceleration headline regardless of ALAB execution.
 6. **TSMC / Taiwan tail.** Fabless, ~100% leading-edge on TSMC; a kinetic escalation is a permanent impairment shared with the whole complex.
 7. **Insider-selling / lockup flow overhang.**
+- **Merchant in-network compute entrants on open scale-up standards (added 2026-11-25):** Cornelis's Active Compute Fabric targets the same utilisation pitch as COSMOS on UALink/ESUN, and a vendor committing to both standards is another datapoint that scale-up converges on Ethernet-adjacent fabrics, which raises the bar for a PCIe-native fabric to benchmark its utilisation gains independently. CLOSE leg (Broadcom Atlas / Marvell) not touched ([[Research/2026-11-25 - ALAB NVDA AMD AVGO - Semi Doped Cornelis Active Compute Fabric KV Cache MoE - video-transcript]]).
 
 ## Conviction Triggers
 
@@ -251,8 +252,23 @@ The world where this loses money is a great business bought at a price that alre
 - [[Research/2026-09-14 - QCOM AMZN CRDO CBRS - Irrational Analysis Market Memo - news]]
 - [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
 - [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]] — Micro-VCSEL NPO shown at the Astera Labs booth (OCP 2026)
+- [[Research/2026-11-03 - MRVL LITE AVGO CRDO - Irrational Analysis Marvellous Value Destruction - news]] — IA: Astera a destination for Innovium/Marvell talent
+- [[Research/2026-11-25 - ALAB NVDA AMD AVGO - Semi Doped Cornelis Active Compute Fabric KV Cache MoE - video-transcript]] — Semi Doped podcast: Cornelis programmable in-network compute (KV cache/MoE) on UALink/ESUN — mild challenge to the COSMOS performance-plane moat
+- [[Research/2026-11-27 - NVDA ALAB AMZN 000660 MRVL - SemiAnalysis AWS Challenger Trainium3 Inference and Microarchitecture Deep Dive - deep-dive]] — SemiAnalysis 27 Nov: Trainium3 on vLLM beats every accelerator except Vera Rubin on perf/TCO vs p90 interactivity (73.5% vs GB300+SGLang 53% modelled margin at 135 tok/s/user [1×: SemiAnalysis]); 17% of GB300 FP4 flops but 61% of bandwidth at ~30% TCO; 144GB HBM "Short King"; Trainium3n on 320-lane Scorpio X
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~48.8x→~44.0x (Δ-9.9). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~50.0x→~48.8x (Δ-2.4). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~58.3x→~50.0x (Δ-14.3). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~73.4x→~58.3x (Δ-20.6). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~71.1x→~73.4x (Δ3.3). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261029-013328)]]
 
@@ -294,3 +310,12 @@ The world where this loses money is a great business bought at a price that alre
 
 ### 2026-10-23
 - [[Research/2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript]]: weak match — micro-VCSEL NPO at the Astera booth shows Astera following the same emitter as Credo, so NPO does not differentiate either vendor (Insight #3 colour); Scorpio/qual/concentration triggers untouched — conviction unchanged (low).
+
+### 2026-11-05
+- [[Research/2026-11-03 - MRVL LITE AVGO CRDO - Irrational Analysis Marvellous Value Destruction - news]]: weak match — Astera named as a destination for Marvell switching talent ([MC-5] talent gravity colour) — conviction unchanged (low).
+
+### 2026-11-25
+- [[Research/2026-11-25 - ALAB NVDA AMD AVGO - Semi Doped Cornelis Active Compute Fabric KV Cache MoE - video-transcript]]: a new merchant in-network compute entrant on UALink/ESUN; moat question sharpened, no trigger touched — Outstanding Questions, Risks — weakened (mild, moat); conviction unchanged (low).
+
+### 2026-11-28
+- [[Research/2026-11-27 - NVDA ALAB AMZN 000660 MRVL - SemiAnalysis AWS Challenger Trainium3 Inference and Microarchitecture Deep Dive - deep-dive]]: Trainium3n is a deployed AWS SKU with eight 320-lane Scorpio X per rack as the single switch plane (all-to-all 2.8x gen1 [1×: SemiAnalysis]) — supports Insight #1, pushes → CLOSE further out for Trainium3, but reinforces the → LOW top-customer concentration leg — conviction unchanged (draft).

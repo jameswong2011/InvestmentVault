@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: AIXA
 fmp_symbol: AIXA.DE
 source: https://www.aixtron.com/en/investors
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 12503
 ---
 > [!question] 2026-04-30 [[pinned]] → Addressed 2026-04-30
@@ -25,7 +25,7 @@ quartr_id: 12503
 
 ## Summary
 
-Aixtron is being repriced from a cyclical SiC/GaN power-equipment supplier into the dominant MOCVD toolmaker for the InP photonics buildout, but the market has not yet underwritten how complete the application mix has flipped: optoelectronics moved from 12% of equipment revenue in 2024 to 23% in 2025, and Q1 2026 order intake hit 65% optoelectronics, a structural transition compressed into four quarters. The thesis is that AIXA captures a near-monopolistic share of a multi-year InP capacity wave (Lumentum Greensboro, Coherent, Nokia G10-AsP, SMART Photonics, plus three undisclosed leading laser makers) at the same time GaN-on-Si data-center power demand layers on as an independent second leg via NVIDIA's 800V transition expected in 2027. Despite a +138% YTD rally to €41 (~€4.7B) and Q1 2026's -38% EBIT operating deleverage (revenue €59.4M), NTM P/E is ~55x on trough FY2026E €0.74 EPS: the mix-shift is in the NTM multiple. On FY2027E €1.34 consensus the stock is still ~31x, inside the SiC-equipment 30-40x band, vs LITE/COHR at 48-60x: the gap is now a 2027-earnings claim, not an NTM one. The market still prices AIXA as a SiC equipment cycle name with a photonics call option rather than a photonics enabler with a SiC tail. Initial conviction medium pending Apr 30 Q1 2026 results validating mix-shift durability, FY guide reaffirmation, and free cash flow trajectory.
+Aixtron is being repriced from a cyclical SiC/GaN power-equipment supplier into the dominant MOCVD toolmaker for the InP photonics buildout, but the market has not yet underwritten how complete the application mix has flipped: optoelectronics moved from 12% of equipment revenue in 2024 to 23% in 2025, and Q1 2026 order intake hit 65% optoelectronics, a structural transition compressed into four quarters. The thesis is that AIXA captures a near-monopolistic share of a multi-year InP capacity wave (Lumentum Greensboro, Coherent, Nokia G10-AsP, SMART Photonics, plus three undisclosed leading laser makers) at the same time GaN-on-Si data-center power demand layers on as an independent second leg via NVIDIA's 800V transition expected in 2027. After a rally to €41 that has since retraced to ~€28.54 (~€3.2B), and with Q1 2026's -38% EBIT operating deleverage (revenue €59.4M) still in the base, NTM P/E is ~40x on trough FY2026E €0.71 EPS: the mix-shift is still in the NTM multiple. On FY2027E €1.34 consensus the stock is ~21x, below the SiC-equipment 30-40x band and well under LITE/COHR at 48-60x: the gap is a 2027-earnings claim, and the retracement has turned it from an in-band valuation into a discount to the SiC-equipment band. The market still prices AIXA as a SiC equipment cycle name with a photonics call option rather than a photonics enabler with a SiC tail. Initial conviction medium pending Apr 30 Q1 2026 results validating mix-shift durability, FY guide reaffirmation, and free cash flow trajectory.
 
 ## Key Non-consensus Insights
 
@@ -35,7 +35,7 @@ Aixtron is being repriced from a cyclical SiC/GaN power-equipment supplier into 
 
 **Headline MOCVD market share (VECO 28%, AIXA 24%) understates AIXA's dominance in the InP-specific segment by ~3x**: Public market-share data aggregates all MOCVD applications (LED, laser, power, photonics) into a single "MOCVD equipment" denominator, in which Veeco's mature LED-MOCVD installed base inflates its top-line share. Within InP/photonics-specific MOCVD, customer disclosures and equipment supplier audits put Aixtron at >70% share, and within the 6-inch InP subset specifically (G10-AsP class) the share is approximately 90%+. Kerrisdale Capital's published long thesis triangulates this from the customer side (Lumentum, Coherent, Nokia, SMART Photonics public capacity guidance + IQE epi-foundry buildout). The investor-bias error is that a sell-side analyst pulling "MOCVD market share" from Yole or Mordor Intelligence will see a balanced 24/28/48 (Aixtron / Veeco / others) split and conclude AIXA has commoditized competition risk, when the actual exposed segment AIXA is winning has near-monopoly economics. This understates both pricing power on incoming orders and gross margin defensibility through the cycle.
 
-**AIXA is implicitly long LITE/COHR/NVDA at semis-cycle equipment multiples**: Aixtron sells the picks-and-shovels into the InP capacity wave that Lumentum, Coherent, IQE, and II-VI epi customers are building to feed NVIDIA's CPO transition and the broader 1.6T/3.2T optical transceiver upgrade. [[Theses/LITE - Lumentum]] currently trades at ~50x forward earnings on the high-conviction CPO/EML thesis; [[Theses/NVDA - Nvidia]] silicon photonics roadmap is priced at premium multiples. Aixtron, as the equipment supplier capturing first-dollar capacity capex (typically 18-24 months ahead of customer revenue ramp), trades at ~31x FY2027E consensus EPS (~55x NTM on trough FY2026E €0.74), still the SiC/GaN equipment-cycle band on 2027 earnings, not the NTM print. The 2027E valuation gap implies the market is pricing AIXA's photonics exposure at ~0% probability of materializing into the equipment book at scale, when the application-mix data already shows it has materialized. Re-rating to a photonics-equipment multiple (40-55x) on consensus 2027 EPS would imply 30-60% upside before any fundamental beat. The argument is direct multiple arbitrage between a customer that pays AIXA's invoices and AIXA itself, not a derivative valuation.
+**AIXA is implicitly long LITE/COHR/NVDA at semis-cycle equipment multiples**: Aixtron sells the picks-and-shovels into the InP capacity wave that Lumentum, Coherent, IQE, and II-VI epi customers are building to feed NVIDIA's CPO transition and the broader 1.6T/3.2T optical transceiver upgrade. [[Theses/LITE - Lumentum]] currently trades at ~50x forward earnings on the high-conviction CPO/EML thesis; [[Theses/NVDA - Nvidia]] silicon photonics roadmap is priced at premium multiples. Aixtron, as the equipment supplier capturing first-dollar capacity capex (typically 18-24 months ahead of customer revenue ramp), trades at ~21x FY2027E consensus EPS (~40x NTM on trough FY2026E €0.71), below the SiC/GaN equipment-cycle band on 2027 earnings, with the NTM print the only place the premium shows. The 2027E valuation gap implies the market is pricing AIXA's photonics exposure at ~0% probability of materializing into the equipment book at scale, when the application-mix data already shows it has materialized. Re-rating to a photonics-equipment multiple (40-55x) on consensus 2027 EPS would imply roughly 90-160% upside before any fundamental beat. The argument is direct multiple arbitrage between a customer that pays AIXA's invoices and AIXA itself, not a derivative valuation.
 
 **800V data center power is a second independent demand leg, not photonics 2.0**: NVIDIA's 800V architecture transition (publicly targeted for 2027 GPU racks) requires GaN-on-Si and SiC power conversion stages with ~3x the device count of current 48V/54V systems, and current 200mm/300mm GaN-on-Si epi capacity is sized for consumer/auto applications rather than the AI data-center vertical at scale. AIXA's G10-SiC and AIX G5+C platforms are the dominant tools for the GaN-on-Si epi capacity that this requires. The non-consensus point is timing: photonics MOCVD orders are landing in 2026-2027 (capacity for 2028-2029 transceiver shipments), and 800V power MOCVD orders land later than first modeled: management (Feb 2026 FY25 call) said the 800V GaN ramp is "not there yet… still some time out into the future," framing it as a '27–'29 cycle rather than the late-2026/1H-2027 landing originally assumed. These are uncorrelated demand cycles drawing on the same equipment base, meaning AIXA's revenue growth path through 2027-2028 has two independent S-curves stacking rather than the single SiC-recovery curve sell-side currently models. The bear case requires both cycles to disappoint simultaneously, which has historically been rare.
 
@@ -159,17 +159,17 @@ This is disruption-immunity through small-TAM specialization, the inverse of the
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€3.5B | XETRA: AIXA, ~€41/share, ~+140% YTD 2026 |
-| EV/Revenue (FY2026E) | ~7.5x | EV ~€4.2B (€4.7B mcap − €0.47B net financial assets); FY2026 €560M ±€30M guide (Apr 14 raise) |
+| Market Cap | ~€3.2B | XETRA: AIXA, ~€28.54/share, retraced from the ~€41 level carried through 2026 |
+| EV/Revenue (FY2026E) | ~7.5x | EV ~€2.7B (€3.2B mcap − €0.47B net financial assets); FY2026 €560M ±€30M guide (Apr 14 raise) |
 | EV/Revenue (FY2027E consensus) | ~5.3x | FMP FY2027E ~€788M (was ~€690M Bloomberg), reflects mix-shift acceleration |
 | Revenue Growth FY2026E | +0.5% | €557M actual → €560M ±€30M raised-guide midpoint; optically flat after -12% FY2025 (opto doubling offset by SiC/LED decline) |
 | Revenue Growth FY2027E | +37% | FMP FY2027E €788M vs FY2026E €576M; bull case +35-45% if InP order book +5-6x current run-rate |
 | Gross Margin FY2025 | ~41% | Down from 43.5% FY2024 due to SiC/LED mix; recovers as InP/photonics share grows |
 | EBIT Margin FY2025 | 18.0% | €100.3M EBIT on €556.6M revenue; below 22-25% steady-state target |
 | EBIT Margin Q1 2026 | -38% | Light-revenue quarter, €59.4M revenue / €135M fixed-cost run-rate = operating deleverage |
-| FCF Yield FY2025 | ~3.5% | FY2025 trough on then-smaller cap; TTM already ~5.9% after H1 €162M FCF; the 5-7% FY2027 expansion is largely here on the €4.7B cap |
+| FCF Yield FY2025 | ~3.5% | FY2025 trough on then-smaller cap; TTM already ~5.9% after H1 €162M FCF; the 5-7% FY2027 expansion is already here on the €3.2B cap |
 | Net Cash | ~€467M | H1 net financial assets after €450M convertible; cash+STI €816M; 4-6 quarters runway |
-| Forward P/E | ~42.4x | Trough-year NTM on €0.74 FY26E EPS; FY2027E ~31x still in SiC-equipment (~25-30x) band vs photonics (~40-55x) |
+| Forward P/E | ~40.4x | Trough-year NTM on €0.707 FY26E EPS; FY2027E ~21x on €1.34 consensus, below the SiC-equipment (~25-30x) band and well under photonics (~40-55x) |
 
 Reference comparables (multiples on FY2026E consensus; Kerrisdale Nov-2025 comparable set updated to current consensus where available):
 
@@ -409,11 +409,25 @@ Sector and macro context:
 - [[Sectors/Optical Networking & Photonics]]: adjacent sector; demand-side framework for InP capacity wave
 - [[Research/2026-05-24 - Semiconductor Portfolio Rebalancing - synthesis]]: Tier 5 convex bet; HOLD Low→1-2% (ASML-of-compound-semi; Q1 65% optoelectronics order share; +337% 1Y captured material upside)
 - [[Research/2026-05-31 - CPO Scale-Up Inflection and Supply Chain - deep-dive]]: SemiAnalysis CPO deep-dive: CPO external-laser (ELS) ramp drives InP/III-V epitaxy demand → MOCVD tool pull (AIXA G10-AsP); corroborates the central optoelectronics mix-shift thesis
+- [[Research/2026-11-06 - CRDO MRVL AVGO TSM AIXA NVDA - Irrational Analysis Avicena Deep-Dive uLED Optical Interconnect - deep-dive]] — IA Avicena deep-dive: Avicena runs its own Aixtron MOCVD reactor; epi tuning drove the 2026 lane-yield step [1×: IA]
+- [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]] — Semi Doped 25 Nov: Nokia repeat AIXTRON G10-AsP orders to scale InP photonics through 2027 (no figures); Avicena $100M raise for microLED interconnect
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€3.6B→~€3.0B (Δ-17.6). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~47.1x→~44.5x (Δ-5.5). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~44.5x→~47.1x (Δ5.9). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~42.4x→~44.5x (Δ5.0). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~43.6x→~42.4x (Δ-2.9). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261029-013328)]]
 
@@ -435,3 +449,14 @@ Sector and macro context:
 ### 2026-09-24
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€3.8B→~€4.1B (+6.8%). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20260924-012312)]]
 
+### 2026-11-09
+- [[Research/2026-11-06 - CRDO MRVL AVGO TSM AIXA NVDA - Irrational Analysis Avicena Deep-Dive uLED Optical Interconnect - deep-dive]]: Avicena grows its GaN epi on an in-house Aixtron MOCVD reactor and credits epi tuning for the 2026 lane-yield step (~85% → 98.5%); small, real datacom-uLED optionality on the LED/microLED line, not a near-term order driver — conviction unchanged (medium).
+
+### 2026-11-26
+- [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]: Nokia repeat G10-AsP orders for InP photonics through 2027 support the optoelectronics mix-shift directionally; no share figure, HIGH leg not testable — Related Research only — strengthened (mild, low signal); conviction unchanged (medium).
+
+### 2026-12-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~37.0x→~40.4x (+9.1%). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 2 clusters updated across 7 locations in 3 sections (all via refreshed Key Metrics table). Largest: Market Cap / Stock Price reconciled across 4 locations. Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-deepen-metrics-sync 2026-12-02-215119)]]

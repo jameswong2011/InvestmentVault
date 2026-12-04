@@ -8,7 +8,7 @@ sector: Hobby & Tabletop Gaming
 ticker: GAW
 fmp_symbol: GAW.L
 source: Vault research synthesis + web search (investor.games-workshop.com, License Global, Spikey Bits, Collider, Stockopedia, Bell of Lost Souls)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 12473
 ---
 
@@ -16,7 +16,7 @@ quartr_id: 12473
 
 ## Summary
 
-75–80% share of premium miniature wargaming, 73.7% ROCE, 16% revenue CAGR since FY2019/20 (FY2025/26 +6.8% pulled the since-FY20 rate from 18%), and 5% annual price increases absorbed with zero measurable demand elasticity: luxury/software economics now at 30.6x P/E after the multiple re-rated through the 27x toy-company frame. The market's two consensus concerns are structurally misframed: revenue grew 18% CAGR through the entire era of consumer 3D printing acceleration (2019–2025), and the licensing business is in its infancy rather than "volatile", with Space Marine 2 (7M copies) and the Amazon Studios Warhammer 40K partnership representing the first serious attempts to convert 40 years of IP depth into a mainstream media franchise. The correct mental model is early-stage Pokemon or pre-MCU Marvel: a behavioral addiction engine built on cultural identity, wrapped in a vertically integrated manufacturing monopoly, with an embryonic franchise licensing platform at 94% margins, on the cusp of a media-driven TAM expansion that could dwarf the miniatures business within a decade.
+75–80% share of premium miniature wargaming, 73.7% ROCE, 16% revenue CAGR since FY2019/20 (FY2025/26 +6.8% pulled the since-FY20 rate from 18%), and 5% annual price increases absorbed with zero measurable demand elasticity: luxury/software economics now at 28.8x P/E, still above the 27x toy-company frame the multiple re-rated through. The market's two consensus concerns are structurally misframed: revenue grew 18% CAGR through the entire era of consumer 3D printing acceleration (2019–2025), and the licensing business is in its infancy rather than "volatile", with Space Marine 2 (7M copies) and the Amazon Studios Warhammer 40K partnership representing the first serious attempts to convert 40 years of IP depth into a mainstream media franchise. The correct mental model is early-stage Pokemon or pre-MCU Marvel: a behavioral addiction engine built on cultural identity, wrapped in a vertically integrated manufacturing monopoly, with an embryonic franchise licensing platform at 94% margins, on the cusp of a media-driven TAM expansion that could dwarf the miniatures business within a decade.
 
 ---
 
@@ -134,8 +134,8 @@ The UK manufacturing base also provides a structural tariff advantage: GW's prod
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share Price | £16,190.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
-| Market Cap | £5.4B | FTSE 100 constituent |
+| Share Price | £16,160.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
+| Market Cap | £5.3B | FTSE 100 constituent |
 | FY2024/25 Revenue | £617.5M | +17.5% YoY |
 | H1 FY2025/26 Revenue | £332.1M | +34% YoY (record half-year) |
 | Core Operating Margin | 37.5% | FY2024/25; +220bps YoY |
@@ -223,6 +223,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: hobby mini
 ---
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price £17,030.00→£16,230.00 (Δ-4.7). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price £16,580.00→£17,030.00 (Δ2.7). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap £5.4B→£5.5B (Δ1.6). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Share Price £16,190.00→£16,340.00 (Δ0.9). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap £5.6B→£5.4B (Δ-4.5). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261029-013328)]]
 
@@ -279,3 +291,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: hobby mini
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 1 fail); hobby miniatures is not a high-frequency optionality feed, org protects the core. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap £5.4B→£5.3B (-1.0%). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 1 clusters updated across 1 locations in 1 sections (all via refreshed Key Metrics table). Largest: Trailing P/E reconciled across 1 locations. Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-deepen-metrics-sync 2026-12-02-215119)]]

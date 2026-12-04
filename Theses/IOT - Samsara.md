@@ -7,7 +7,7 @@ conviction: medium
 sector: Industrial IoT & Connected Operations
 ticker: IOT
 source: Vault research synthesis + web search (investor.samsara.com, G2, SaaStr, MIT News, IDC, Samsara Safety Report)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 11346
 ---
 
@@ -152,8 +152,8 @@ Safety is both the primary customer value proposition and a regulatory tailwind.
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $43.30 | Down ~40% from 52-wk highs |
-| Market Cap | ~$25.4B |  |
+| Stock Price | $38.70 | Down ~40% from 52-wk highs |
+| Market Cap | ~$22.7B |  |
 | FY2026 ARR | $1.89B | +30% YoY |
 | FY2026 Revenue | $1.6B | +30% YoY |
 | Q4 FY2026 Revenue | $444.3M | +28% YoY |
@@ -246,10 +246,23 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (physical-
 - [[Theses/NOW - ServiceNow]]: Adjacent workflow automation thesis (IT/business process layer vs Samsara's physical operations layer)
 - [[Theses/DE - John Deere]]: Samsara integration partner via Operations Center; overlapping physical operations / precision ag thesis
 - [[@Industrial IoT & Connected Operations]]: Sector Note
+- [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]] — Semi Doped 27 Nov (Winbond guest Nir Tasher): AI-lowered attack cost + EU Cyber Resilience Act push root of trust into monolithic hardware-only secure NOR; vendor-sourced, no financials
 
 ---
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $39.27→$38.70 (Δ-1.5). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$24.3B→~$23.0B (Δ-5.4). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $41.11→$41.45 (Δ0.8). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$25.4B→~$24.1B (Δ-5.2). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $43.56→$43.30 (Δ-0.6). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261029-013328)]]
 
@@ -300,3 +313,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (physical-
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); quality multiple already prices founder/optionality. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-11-28
+- [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]]: CRA updatability and verifiable-firmware obligations (main obligations 2027) make Samsara gateways/cameras a compliance engineering item before EU deadlines — cost item, not a break of the hardware-embedded-contract insight — conviction unchanged.

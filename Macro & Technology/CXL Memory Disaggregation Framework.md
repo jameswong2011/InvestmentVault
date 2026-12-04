@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-04-26
+date: 2026-12-03
 tags: [macro, technology, CXL, memory-disaggregation, photonics, mental-model, MRVL, AVGO]
 status: active
 sector: Custom Silicon & Networking Semiconductors
@@ -13,27 +13,32 @@ source: vault synthesis — conversation about memory-disaggregation framework +
 
 # CXL Memory Disaggregation Framework
 
-*SAN-for-DRAM mental model + April 2026 vendor + thesis mapping. Builds on [[Research/2026-03-14 - CXL Technology Adoption.md]].*
+*SAN-for-DRAM mental model + April 2026 vendor + thesis mapping, with dated updates through 2026-12-03 (latest: §Evidence → Incremental delta, December 2026). Builds on [[Research/2026-03-14 - CXL Technology Adoption.md]].*
 
 ## Thesis Delta
 
 - **MRVL:** Celestial AI Photonic Fabric is the physical-layer enabler for CXL.mem at rack scale (1–10 m reach vs ~30 cm electrical PCIe). Memory disaggregation is the single largest binary upside lever in the MRVL thesis: multi-bagger upside on $3.25B Celestial purchase if 2027–2028 architectural primitive validates ($6–12B FY30 revenue at 30–40% TAM capture); $300M ceiling + goodwill impairment if not. Strengthens existing Non-consensus Insight #2 (Celestial as memory-disaggregation, not CPO re-skin) with the historical-pattern framing: Marvell Celestial is the Brocade/Cisco-MDS analog of the SAN era, with the same multi-decade compounding pattern.
 	- **Update 2026-07-10:** Celestial gen-1 chiplet "already selected by a tier 1 hyperscaler for its next-generation XPU scale-up networks" (May 27 call, the note's flagged milestone, landed positive; scale-up optics outlook >2× the prior ~$150M). UBS (Jun 30, PT $230→$340) is the first sell-side underwriting of MRVL CXL as a P&L line: ~$1B CY27 / ~$2B CY28 via XPU-attach at two US hyperscalers. Offsets: the Dec-2025 ">$2B CXL+NIC by FY29" guide was NOT restated (replaced by ambiguous ">$1B" XPU-attach phrasing), XConn guided to only ~$100M FY28, Structera has zero disclosed customers with sampling starting CQ3 2026, and the stock re-rated first (~70x fwd P/E, consensus PT ~$249 below price, S&P 500 add Jun 22). Full detail: §Evidence → Incremental delta, July 2026.
+	- **Update 2026-12-03:** the Dec 1 Q3 FY27 print ($3.155B, +52% YoY; FY28 outlook raised to >$22B from $20B at the Oct 6 Investor Day) moved the Celestial leg from option to scheduled ramp (scale-up optics 'preproduction', >$1B run-rate by end FY28, multiple $B in FY29; CPO from Celestial 'more meaningfully in 28'), while the CXL leg stayed unrestated: the call did not mention CXL, Structera or Photonic Fabric by name, and memory expansion now appears only as semi-custom XPU-attach at all four US hyperscalers. The Nov 16 Penguin pairing (Structera X cards by YE26, Photonic Fabric appliance sampling 2H27) is the first named channel partner for both tiers. Two overhangs the note did not carry: the pending Lumentum combination (announced Nov 2, close expected 2027) makes Photonic Fabric one optical leg among several inside a much larger optics story, and the thesis frontmatter now reads medium / active, not the 'HIGH' recorded in the July opportunity map. Full detail: §Evidence → Incremental delta, December 2026.
 
 - **AVGO:** Indirect exposure via Broadcom Atlas 3 (PCIe 6.0 / CXL 3.1, 144 lanes, 5nm, sampling) and Atlas 4 (PCIe 7.0, 3nm) PCIe+CXL switch silicon; leverages the 2015 PLX acquisition. Atlas franchise is durable adjacency (~$500M–$1B revenue contribution by 2028) but does not compete with Marvell Photonic Fabric at the rack-scale memory-pool layer. CXL is not the AVGO primary AI bet: Tomahawk / Jericho networking + custom XPUs dominate. CXL Atlas growth is a bull-case adjacency, not a thesis driver.
 
 - **NVDA:** NVLink + NVLink Fusion + NVL576 cross-rack memory addressing is the closed-ecosystem alternative to CXL.mem-over-photonic. If CXL wins the open-fabric layer for non-Nvidia compute, Nvidia loses fabric-economics control on AMD / Intel / custom-ASIC fleets. The $2B Marvell March 2026 deal is the containment move: Nvidia paying to keep merchant photonic-fabric silicon inside the NVLink ecosystem rather than the CXL ecosystem.
 	- **Update 2026-07-10:** containment visibly succeeding. The marquee GPU-adjacent KV-cache socket is standardized on Ethernet-attached NAND (CMX / BlueField-4, H2 2026, zero CXL in the partner stack), Rubin CPX was cancelled in favour of Groq LPX SRAM (~$20B license), Enfabrica (the one shipping Ethernet+CXL memory fabric) was absorbed for ~$900M, and NVLink Fusion added Marvell ("first Fusion partner"), Lightmatter, and ALAB itself. CXL's inference beachhead is confined to the x86 CPU-attached middle tier.
+	- **Update 2026-12-03:** the contest for the middle tier now includes flash masquerading as DRAM on the CPU side (AMD MEXT, Nov 10: cold pages to NVMe, AMD claims 20–75% less DRAM per server) and, for retrieval workloads, SSD-as-GPU-memory (Kioxia/Nvidia SCADA); neither needs a CXL fabric. Directionally the same pressure as the July NAND read, now arriving from the CPU vendor rather than the GPU vendor.
 
 - **000660 (SK Hynix):** CXL pooling expands HBM/DRAM consumption per dollar of compute capex (Jevons effect). Higher utilization through pooling means hyperscalers buy MORE memory in absolute terms, not less; HBM TAM expands rather than contracts. Bull for SK Hynix HBM franchise; same logic applies to Micron (no current thesis) and Samsung.
 
 - **285A (Kioxia), SNDK (SanDisk), PSTG (Pure Storage):** historical-pattern analog: the SAN-for-DRAM cycle does NOT cannibalise NAND/SSD demand; rather, memory pooling at the DRAM tier increases overall data-pipeline throughput, expanding storage ingest/egress demand. Storage-tier players are unaffected by CXL adoption directly.
 	- **Revision 2026-07-10:** "unaffected" no longer holds. NAND is now competing FOR the KV-cache capacity tier, not sitting below it. HBF (SK Hynix + SanDisk OCP standardization Feb 2026; >1.6 TB/s, 512 GB/stack, 18.8× concurrent-query simulation on 10M-token KV cache; AIN samples H2 2026) plus Nvidia CMX Ethernet-NAND target exactly the pool CXL DRAM wants. SNDK gains a direct new lever from the inference memory wall; Kioxia has no disclosed HBF seat (monitor). Recorded as new Contradiction #9.
+	- **Update 2026-12-03:** the Aug 28 Hot Chips read (OXMIQ: HBF-only rack gives 294.9 TB but ~60% of HBM bandwidth, 'HBM for the rack, HBF for the box') positions HBF as a capacity tier alongside HBM rather than a substitute, which sharpens the contested tier to long-context KV and cold expert weights; HBF still has no real-workload benchmark in the vault, so the simulation caveat stands. Samsung's CXL 3.2 module (MD310) now reads samples early 2027 and mass production 2H27 [1×: The Elec via Semi Doped Nov 26], later than the July 'CMM-D 3.1 MP target Q4 2026' framing (possibly a different SKU; the vault has no Samsung note reconciling the two).
 
-- **No-thesis-yet adjacency to evaluate:** Astera Labs (ALAB) is the most direct CXL pure-play (Aries CXL retimer + smart cable + Scorpio Smart Fabric Switch; FY2025 ~$830M revenue from $116M in 2023, fastest-growing CXL beneficiary). Worth a thesis evaluation given the SAN-for-DRAM framework: Astera occupies the "CXL retimer + cable assembly" niche analogous to QLogic/Emulex in the Fibre Channel era.
+- **Astera Labs (ALAB), thesis drafted since July ([[Theses/ALAB - Astera Labs]], draft / low conviction):** Astera Labs (ALAB) is the most direct CXL pure-play (Aries CXL retimer + smart cable + Scorpio Smart Fabric Switch; FY2025 ~$830M revenue from $116M in 2023, fastest-growing CXL beneficiary). Worth a thesis evaluation given the SAN-for-DRAM framework: Astera occupies the "CXL retimer + cable assembly" niche analogous to QLogic/Emulex in the Fibre Channel era.
 	- **Update 2026-07-10:** evaluation resolves **validated-but-priced**. Validation: Leo on Azure M-series (private beta → GA by YE2026, the only public-cloud CXL deployment), hyperscaler KV-cache custom-Leo win (ships 2027), Scorpio X 320-lane fabric switch ramping 2H26. Price: $71.6B mcap / ~70× EV/S TTM / ~123× fwd P/E / +352% 52-wk, chairman's $60.5M sale (Jul 1), BofA + UBS neutral even at raised PTs. Moat: retimer niche is crowding (Broadcom retimer+switch bundling, Microchip <12 ns XpressConnect, Marvell Alaska P), and the note's own QLogic/Emulex analog commoditized within ~5 years of the SAN build-out peak, which argues against paying peak multiples for the HBA layer. No entry at current price; re-look on material derating. Checkpoint: Q2 print Aug 4.
+	- **Update 2026-12-03:** both checkpoints resolved. Q2 (Aug 4) printed $392.4M; Q3 (Nov 3) printed $584.9M (+154% YoY, +49% QoQ, non-GAAP EPS $1.32 vs $1.19 consensus) with Scorpio the largest family at >$1B annualised and the 320-lane Scorpio X in high-volume production, Q4 guided $730–750M, non-GAAP gross margin 72.4% (76.4% a year earlier, warrant contra-revenue and mix). The revenue engine is the switch, not CXL: the CXL-specific content is Leo 2 (CXL 3.2, E/P-Series, doubled bandwidth/capacity) and Leo X for fabric-attached GPU memory (company-tested up to 62% faster time-to-first-token), with the Azure M-series deployment still described as preview in the latest coverage found, so the July 'GA by YE2026' expectation is unconfirmed. The derating the July note asked for has partly arrived: forward P/E ~44x in the thesis key metrics (26 Nov refresh) against ~123x in July, though that table's market-cap row still carries an August mark and the live valuation needs a refresh before any entry call.
 
 - **PENG (Penguin Solutions), new adjacency to evaluate (2026-07-10):** the only company with in-window P&L-visible AI-inference CXL revenue: FQ3 (reported Jul 7) revenue $478.7M +48% YoY, Integrated Memory segment $275M +111% YoY, CXL expansion cards "generating both revenue and new bookings," a tier-1 financial-services customer repeat-ordering KV-cache servers (11 TB DDR5+CXL, built on ALAB Leo controllers), FY26 growth guide raised 12%→22%, preliminary FY27 ~30%. Critical frame: systems integrator / layer-renter on merchant CXL silicon (Value-Layer-Monopoly: no owned layer, SMART Modular commodity heritage). Treat as the cleanest 'demand tell' for inference-pulled CXL and a possible small convex position, not a compounder. Worth a `/thesis` pass with valuation work.
+	- **Update 2026-12-03:** FQ4 (Oct 6) revenue $566.7M (+68% YoY), FY26 $1.73B (+26%), CXL memory backlog now 'at least four quarters', FY27 guide raised to roughly +40% growth (press-summary midpoint figures conflict, ~$2.2B vs ~$2.4B, so growth rate only is carried here). The Nov 16 Marvell collaboration changes the supply frame: SMART CXL cards on Marvell Structera X controllers (qualification by YE26, pooling of recycled DDR4 across hosts) sit beside the ALAB Leo-based KV-cache server, so Penguin now rents silicon from two merchant vendors and the July 'loss of the ALAB Leo supply relationship' falsifier carries less weight; the MemoryAI Photonic Appliance (up to 16 TB DDR5, multi-rack) samples 2H27. Layer-renter verdict unchanged, and the thesis pass is still outstanding.
 
 ## Summary
 
@@ -78,6 +83,8 @@ The disaggregation tradeoff is workable when `(device latency + fabric overhead)
 | NVMe SSD | ~30–50 μs | NVMe-oF: 50–200 μs | 1.5–5× | Yes: production today |
 | NAND (HDD-class era) | ~10 ms | SAN fabric: 10–20 ms | 1–2× | Yes: production for 25 years |
 
+The Photonic Fabric row needs a distance qualifier as of December 2026: Marvell now quotes 25–30 m practical reach (50 m qualified) with ~230–300 ns at 1 m plus ~10 ns per metre on the PF-NIC path (pre-silicon, vendor), which is ~480–590 ns at 25–30 m by vault arithmetic, so the 250–500 ns band holds at rack scale (1–10 m, ~230–400 ns by the same arithmetic) and reaches its top edge only at cross-rack distances ([[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]).
+
 Memory disaggregation sits at the edge of the viable ratio: workable, but with workload-dependent penalty. Microsoft benchmarking found 20% of applications see no penalty, 23% see <5% slowdown, 25% see >20% degradation, and 12% see >30% slowdown. This is precisely why hyperscaler adoption is workload-segmented rather than universal: capacity-bound workloads (large model weights, KV cache, embedding tables) benefit; bandwidth-bound workloads (training compute, real-time inference of small models) do not.
 
 ### CXL stack vs alternatives
@@ -98,13 +105,14 @@ CXL competes with NVLink at the protocol-semantic layer (cache-coherent memory a
 
 ### CXL versions and capabilities
 
-| Version | Released | Key capability | Physical layer | Production status April 2026 |
+| Version | Released | Key capability | Physical layer | Production status (April 2026; December 2026 where noted) |
 |---|---|---|---|---|
 | CXL 1.0/1.1 | 2019 | Cache-coherent device-attached memory; CXL.io + CXL.cache + CXL.mem | PCIe 5.0 (32 GT/s) | Mature |
-| CXL 2.0 | 2020 | Memory pooling between hosts; switched topology; SR-IOV | PCIe 5.0 | **In production: Microsoft Azure Nov 2025 first cloud deployment** |
+| CXL 2.0 | 2020 | Memory pooling between hosts; switched topology; SR-IOV | PCIe 5.0 | **In production: Microsoft Azure Nov 2025 first cloud deployment** (Azure M-series still preview in the latest coverage found, Dec 2026); Meta Vistara in-house ASIC described by the CXL Consortium as deployed across millions of servers (expansion, not pooling) |
 | CXL 3.0 | 2022 | Fabric-attached memory; multi-host coherence; switched fabric scaling | PCIe 6.0 (64 GT/s) | Switch silicon sampling (Atlas 3, Marvell XConn) |
 | CXL 3.1 | Nov 2023 | TEE-IO security; fabric-scale extensions | PCIe 6.0 | Atlas 3, Montage M88MX6852 sampling 2025–2026 |
-| CXL 4.0 | 2026 (expected) | PCIe 7.0 backbone; further fabric extensions | PCIe 7.0 (128 GT/s) | IP-only (Synopsys, Cadence offer 4.0 IP) |
+| CXL 3.2 | Dec 2024 | Memory-device and RAS refinements; multi-host sharing (up to four hosts on Structera X gen-2) | PCIe 6.0 | December 2026: Marvell Structera X 3406/3506 (six-channel, announced Oct 12, sampling Q1 2027), Astera Leo 2 (announced), Samsung MD310 (samples early 2027, MP 2H27); no volume shipments disclosed |
+| CXL 4.0 | Nov 2025 (CXL Consortium; the April table carried it as 'expected 2026') | 128 GT/s per lane, bundled ports, multi-rack pooling | PCIe 7.0 (128 GT/s) | IP-only (Synopsys, Cadence offer 4.0 IP; Synopsys shipped complete IP in 2026); no silicon disclosed |
 
 ### Latency budgets across the memory hierarchy
 
@@ -119,6 +127,7 @@ CXL competes with NVLink at the protocol-semantic layer (cache-coherent memory a
 | CXL 3.x switched DRAM pool | 250–500 ns | 100 GB/s (PCIe 6.0 x16) |
 | Photonic-fabric attached HBM (Marvell Celestial Gen 1) | 100–200 ns | 16 Tbps/chiplet (~2 TB/s) |
 | Photonic-fabric Gen 2 (Celestial 2027) | 100–200 ns | 64 Tbps/chiplet (~8 TB/s) |
+| Photonic Fabric PF-NIC path (Dec 2026, vendor pre-silicon est.) | ~230–300 ns at 1 m + ~10 ns/m (~480–590 ns at 25–30 m, vault arithmetic) | 2 Tbps per PF-NIC (PCIe Gen6 x16 / CXL 3.x) |
 | NVLink 5.0 intra-rack (NVL72) | 150 ns | 1.8 TB/s bidirectional per GPU |
 | NVMe-oF SSD (RDMA) | 50–200 μs | ~10 GB/s |
 | Network-attached SSD (TCP/IP iSCSI) | 1–5 ms | ~1 GB/s |
@@ -137,7 +146,7 @@ CXL competes with NVLink at the protocol-semantic layer (cache-coherent memory a
 
 The single most important driver is **reasoning / agentic inference**: as frontier model providers move from chat to agentic deployment, KV cache + activation memory per session grows 10–100×. This is the workload that makes memory disaggregation a 2027–2028 architectural primitive rather than a 2030+ adjunct. The second most important is **recommendation / embedding workloads** at hyperscale where today's per-chip replication of TB-scale tables is a known capex inefficiency hyperscalers have publicly acknowledged.
 
-### TAM scenarios (April 2026 update)
+### TAM scenarios (April 2026 base; December 2026 marks below the table)
 
 | Layer | 2026 size | 2030 base | 2030 bull |
 |---|---|---|---|
@@ -149,17 +158,20 @@ The single most important driver is **reasoning / agentic inference**: as fronti
 | Astera Labs Aries (CXL retimer + smart cable) | ~$300M of $830M total FY25 | ~$2B | ~$5B |
 | Broadcom Atlas (PCIe + CXL switch) | ~$500M–$1B est | ~$2B | ~$3–4B |
 
+December 2026 marks against the April base: (1) Astera total revenue is tracking ~$2.0B for CY26 (Q1 $308.4M, Q2 $392.4M, Q3 $584.9M, Q4 guide $730–750M), against the table's $830M FY25 base, with Scorpio rather than Aries/CXL as the largest family (>$1B annualised), so the Aries row above is no longer the driver of the ALAB number; (2) Marvell's scale-up optics line (the closest guided proxy for the Celestial row) moved to '>$1B run-rate by end FY28, multiple $B in FY29' on the Dec 1 call, ahead of the '$500M Q4 FY28 / $1B FY29' framing, though it now bundles NPO and CPO and is not Photonic-Fabric-only; (3) Yole's latest quoted ecosystem path is ~$2.1B in 2026 to ~$16B by 2028 [1×: search summary], two years earlier than the table's $15B 2030 base, unverified against the Yole report itself.
+
 Comparable scale references: Nvidia NVLink franchise generates ~$3–4B in fabric-attached revenue today; the SAN switching market peaked at ~$8B annually in the 2010s; memory-fabric photonics could reach 2–3× current NVLink scale by 2030 if memory disaggregation becomes the dominant scale-up architecture.
 
 ### 2026 production milestones (timeline for thesis monitoring)
 
 - **March 2026**: Marvell-Nvidia $2B NVLink Fusion deal: implicit acknowledgment that hyperscalers will mix non-Nvidia compute with Nvidia scale-up; CXL.mem adoption follows the same logic
 - **April 2026**: Anthropic-Google-Broadcom 3.5GW deal extends through 2031: Google TPU + Broadcom networking + (probable) CXL-attached DRAM memory pools
-- **Q2 FY27 (May 2026)**: Marvell Q1 FY27 earnings: first Celestial integration commentary
-- **June 2026**: OCP Summit: CXL 3.1 fabric switch silicon deployment evidence; UALink vs NVLink Fusion vs SUE evidence
-- **Q3 FY27 (Aug 2026)**: Marvell Q2 FY27 earnings: Celestial Photonic Fabric chiplet tape-out status
-- **H2 2026**: Nvidia Vera Rubin / NVL576 production launch: NVLink 6.0 with cross-rack memory addressing; sets the closed-ecosystem benchmark CXL.mem must beat
-- **November 2026**: AWS re:Invent: likely Trainium 3 production scale + Trainium 4 design partner signal; both will use CXL or proprietary memory architecture
+- **Q2 FY27 (May 2026)**: Marvell Q1 FY27 earnings: first Celestial integration commentary. Outcome: landed May 27, positive (tier-1 hyperscaler selection of the gen-1 chiplet)
+- **June 2026**: OCP Summit: CXL 3.1 fabric switch silicon deployment evidence; UALink vs NVLink Fusion vs SUE evidence. Outcome: no OCP deployment evidence for CXL fabric switching in the vault from June; the Oct 2026 OCP Global Summit brought Structera X gen-2 (sampling Q1 2027) and an ALAB Scorpio X Hypercast / in-network-compute demo instead
+- **Q3 FY27 (Aug 2026)**: Marvell Q2 FY27 earnings: Celestial Photonic Fabric chiplet tape-out status. Outcome: reported Aug 27 ($2.739B, FY28 outlook raised to ~$18B); no tape-out date disclosed, and the Dec 1 call still describes scale-up optics as 'preproduction' with zero revenue today
+- **H2 2026**: Nvidia Vera Rubin / NVL576 production launch: NVLink 6.0 with cross-rack memory addressing; sets the closed-ecosystem benchmark CXL.mem must beat. Status not re-verified for this refresh
+- **November 2026**: AWS re:Invent: likely Trainium 3 production scale + Trainium 4 design partner signal; both will use CXL or proprietary memory architecture. Outcome not re-verified; the vault's Nov 27 SemiAnalysis note shows Trainium3n deployed with eight 320-lane Scorpio X switches per rack as the scale-up plane (per the ALAB thesis log), which is switch content rather than CXL.mem pooling
+- **Q4 2026 to Q1 2027 (new)**: Penguin Structera X cards (YE26 qualification), Structera X gen-2 sampling (Q1 2027), Samsung MD310 samples (early 2027), Astera Q4 print (guide $730–750M), Aries 7 PCIe 7 sampling (Q4 2026), Orion rack reference (Q1 2027)
 - **2027**: First production CXL 3.x fabric deployments at hyperscale; Linux CXL Type 2 mainlining (per ABI Research, "no earlier than 2027")
 - **2028**: Marvell Photonic Fabric first material revenue ($500M Q4 FY28 guide); inflection on whether memory disaggregation is a 2027–2028 primitive or a 2030+ one
 
@@ -167,15 +179,15 @@ Comparable scale references: Nvidia NVLink franchise generates ~$3–4B in fabri
 
 | Vendor | Product | CXL/photonic role | SAN-era analog | Investment exposure |
 |---|---|---|---|---|
-| **Marvell** | Celestial Photonic Fabric (16/64 Tbps chiplet); XConn switch ($540M acquisition); Inphi DSP | Photonic memory-fabric; switching | **Brocade / Cisco MDS** | [[Theses/MRVL - Marvell Technology]] |
-| **Astera Labs** | Aries CXL retimer; Scorpio Smart Fabric Switch; smart cable | CXL retimer + cable assembly + switch | **QLogic / Emulex** (HBAs) | No thesis: evaluate |
+| **Marvell** | Celestial Photonic Fabric (16/64 Tbps chiplet); XConn switch ($540M acquisition); Structera S/X (X gen-2 3406/3506, six-channel CXL 3.2, up to 9 TB DDR4 / 6 TB DDR5 per controller, sampling Q1 2027); Inphi DSP | Photonic memory-fabric; switching | **Brocade / Cisco MDS** | [[Theses/MRVL - Marvell Technology]] |
+| **Astera Labs** | Aries CXL retimer; Scorpio Smart Fabric Switch (Scorpio X 320-lane in HVP, Q3 CY26); Leo 2 CXL 3.2 controller | CXL retimer + cable assembly + switch | **QLogic / Emulex** (HBAs) | [[Theses/ALAB - Astera Labs]] (draft, low) |
 | **Broadcom** | Atlas 3 (PCIe 6.0/CXL 3.1, 144 lanes, 5nm); Atlas 4 (PCIe 7.0, 3nm) | PCIe + CXL switch silicon | **Cisco MDS** (silicon layer) | [[Theses/AVGO - Broadcom]] |
 | **Microchip** | XpressConnect CXL/PCIe retimers; Gen 6 PCIe switches with CXL fabric | CXL retimer + switch | QLogic-adjacent | No thesis |
 | **Synopsys / Cadence** | CXL controller IP through 4.0 (~92% market share combined) | IP licensing | Verisign-equivalent for protocols | No thesis |
 | **Montage Technology** | World's first MXC (May 2022); CXL 3.1 MXC M88MX6852 (Sep 2025, 70 ns latency) | CXL memory expander controller | Adaptec / LSI | China-listed, no thesis |
 | **Samsung** | CMM-D modules (128/256 GB CXL 2.0); CMM-B pooling appliance; CMM-Ax accelerator; SCMC management software | DRAM + module + appliance | EMC / NetApp (array layer) | No thesis |
 | **SK Hynix** | 96/128 GB CMM-DDR5 modules (first validated, April 2025); proprietary CXL controller via TSMC for 3.0/3.1 | DRAM + module | EMC-equivalent | [[Theses/000660 - SK Hynix]] |
-| **Micron** | CZ120 modules (128/256 GB CXL 2.0); furthest along in volume production | DRAM + module | EMC-equivalent | No thesis |
+| **Micron** | CZ120 modules (128/256 GB CXL 2.0); furthest along in volume production | DRAM + module | EMC-equivalent | [[Theses/MU - Micron Technology]] |
 | **Ayar Labs** | TeraPHY photonic chiplet | Direct Celestial competitor at photonic interconnect layer | Smaller HBA vendors | No thesis |
 | **Lightmatter** | Passage photonic interposer | Optical-compute-oriented; adjacent | None | No thesis |
 | **Nvidia** | NVLink + NVLink Fusion + NVL576 | Closed-ecosystem alternative | n/a (CISCO-equivalent control of own ecosystem) | [[Theses/NVDA - Nvidia]] |
@@ -287,6 +299,25 @@ PhotonCap's 23 August Micron-optics follow-up restates the electrical-holds-the-
 
 Damnang (21 Aug) treats CXL pooling and Photonic Fabric as the high-optionality / low-P&L bucket (Memory scored 3.0 proven / 2.0 in FY27–28 earnings / 5.0 upside [est.]) and **separates CMM-Ax from PF**: CMM-Ax is Structera A PNM + SK hynix memory + SK hynix software, validation-stage at FMS 2026, no disclosed production customer [1×: Damnang]. Three pairwise collaborations (NVIDIA–Marvell, NVIDIA–SK hynix, Marvell–SK hynix) are confirmed; a three-party integrated program is not. No evidence SK hynix or NVIDIA adopted Photonic Fabric. KV-cache growth with context length and agentic steps remains the demand driver for capacity *outside local HBM* — consistent with this framework and with the July KV-cache-socket-capture caution. Confirmation for a PF–DRAM inference is still first disclosed PF customer and memory partner.
 
+### Incremental delta — December 2026 (since the August passes; Q3 earnings season)
+
+The quarter's earnings resolved the July note's open checkpoints (Astera Q2 and Q3, Penguin FQ4, Marvell Q2 and Q3 FY27) and show value capture running through switching and optics rather than through CXL controllers: the vendors with the largest revenue steps (Astera Scorpio, Marvell scale-up optics and XPU-attach) are selling fabric and interconnect content into custom-silicon racks, while the CXL-specific lines (Leo, Structera, XConn) still lack a disclosed volume customer outside Azure preview, Meta's in-house ASIC and Penguin's enterprise servers. Adoption is therefore broadening on the expansion side and thickening on the optics side, with the pooling primitive that the SAN analogy predicts (multi-host shared DRAM behind a switch) still at sampling and qualification stage.
+
+| Datapoint | Detail | Read |
+|---|---|---|
+| Marvell Q3 FY27 (Dec 1) | Revenue $3.155B (+52% YoY), data centre ~$2.65B (+75%); FY28 outlook >$22B (Aug ~$18B, Oct 6 Investor Day $20B); Q4 guide $3.9B ±5% | Celestial leg de-risked on scale, CXL leg unrestated: no CXL, Structera or Photonic Fabric mention on the call |
+| Scale-up optics | Revenue effectively zero today ('preproduction'); >$1B run-rate by end FY28, multiple $B FY29; CPO from Celestial 'more meaningfully in 28'; 'advanced discussions with multiple tier-1 customers' on scale-up switching | The July '>2× prior ~$150M' outlook is superseded; bundles NPO and CPO, so not a clean Photonic Fabric read |
+| XPU-attach | Semi-custom memory-expansion, storage-controller and NIC attach, design wins at all four US hyperscalers, ramps FY27 and 'more meaningfully' FY28–29, 'typically replacing merchant solutions that we don't supply' | Confirms the July bear read: the memory-expansion TAM Marvell captures is in-sourced-then-rented custom attach, not merchant CXL |
+| Structera X gen-2 (Oct 12) | 3406/3506, six-channel CXL 3.2, PCIe 6.0 x16, up to 9 TB DDR4 / 6 TB DDR5 per controller, four-host sharing, inline LZ4; sampling Q1 2027; gen-1 2404/2504 'shipping to hyperscalers' (vendor claim, no named customer) | First CXL 3.2 pooling-capable expander on a dated schedule; the July 'zero disclosed customers' statement softens to 'unnamed' |
+| Marvell and Penguin (Nov 16) | SMART CXL cards on Structera X (qualification YE26, pooled recycled DDR4); MemoryAI Photonic Appliance up to 16 TB DDR5, multi-rack, sampling 2H27 | First named channel partner for both tiers; sub-scale versus a hyperscaler PO |
+| Photonic Fabric product shape (Oct 22) | PFMA pools 16–32 TB DDR5 behind ~1 TB HBM3e across up to 16 hosts; targets the G2.5 tier between host DRAM and storage; PF-NIC ~300 ns at 1 m including CXL, pre-silicon | Aims at the same tier as CMX and HBF, simulated only; the card path avoids needing an XPU package seat |
+| Astera Q3 (Nov 3) | $584.9M (+154% YoY); Scorpio >$1B annualised; non-GAAP GM 72.4%; Q4 guide $730–750M; Leo 2 and Leo X announced; Azure M-series still preview | Switch company, CXL as option; see ALAB update in §Thesis Delta |
+| Penguin FQ4 (Oct 6) | $566.7M (+68%); CXL backlog 'at least four quarters'; FY27 guide ~+40% | Demand tell persists; integrator economics |
+| DRAM famine | TrendForce 4Q26: conventional DRAM contracts +10–15% QoQ (+15–20% including HBM), server contracts rising quarterly into 2H27 at a moderating pace | Famine-driven expansion demand (the July #1 driver) extends into 2027 |
+| CXL 4.0 | Specification published Nov 2025 (128 GT/s, bundled ports, multi-rack pooling); Synopsys complete IP shipped 2026; no silicon | The April table's 'expected 2026' was wrong by a year; multi-rack pooling has a standard but no product |
+
+The CPU-side flash alternatives (AMD MEXT, Nov 10; Kioxia/Nvidia SCADA) add a fourth tier-capture vector beside CMX, HBF and Meta's in-house ASIC: each removes a different slice of the DRAM-expansion pool that merchant CXL silicon was meant to serve, and none requires a CXL fabric. Framework re-test: Semis #8 (architecture transition remaps the bottleneck) keeps firing on the CXL side, now with the remap arriving from software (MEXT) as well as from memory vendors; Value-Layer-Monopoly still finds no merchant owner of the CXL layer (controller, switch and retimer vendors multiply, and the Marvell call frames memory attach as replacing merchant parts it does not supply); the Lumentum combination, if it closes in 2027, shifts the Marvell optics value layer toward modules and lasers where Photonic Fabric is a minority leg. Because the last four updates leaned toward 'adoption real, capture narrower', the disconfirming hunt this pass went to the bull side: the strongest counter-evidence is Marvell's raised FY28 outlook and the Structera X gen-2 schedule, which together argue the vehicle is executing even where the CXL-specific P&L stays undisclosed.
+
 ## Contradiction Check
 
 What could break the SAN-for-DRAM analogy and the memory-disaggregation thesis?
@@ -317,6 +348,15 @@ The strongest contradiction is #1 (NVLink Fusion captures Nvidia compute). But e
 - **#9 (NEW) NAND captures the capacity tier from below.** Nvidia CMX standardizes KV-cache offload on Ethernet-attached NAND (H2 2026, ~150 TB/DPU); HBF (SK Hynix + SanDisk, OCP standardization Feb 2026, >1.6 TB/s stacked, 18.8× concurrent-query simulation) arrives 2027 targeting exactly the long-context KV/weights tier CXL DRAM wants; the DRAM famine pushes hyperscalers toward cheaper NAND tiers rather than pooled DRAM. Probability: medium. This attacks the viability-table assumption that NAND stays at μs latencies: the fabric-overhead ratio framework itself needs a NAND-tier row refresh once HBF samples benchmark. Falsifier for #9: HBF failing real-workload benchmarks vs its simulation. Falsifier for CXL: no top-5 hyperscaler deploying CXL KV-cache pooling at fleet scale by end-2027 (none public as of July 2026; Azure expansion is the only cloud deployment).
 - Items #3, #4, #5, #7, #8: no new evidence either way; probabilities unchanged.
 
+### December 2026 re-test (dated addendum)
+
+- **#1 NVLink Fusion captures the open-fabric layer: medium-high, unchanged.** Marvell remains a Fusion partner and the Oct 6 Investor Day listed the Nvidia agreement (optics, NVLink Fusion scale-up, AI RAM) beside AWS and Google; no new CXL-side evidence cuts against it.
+- **#2 Hyperscalers in-source: confirmed further at the attach layer.** Marvell describes its all-four-hyperscaler memory-expansion programmes as semi-custom parts replacing merchant solutions it does not supply, and Meta Vistara is now described by the CXL Consortium as deployed across millions of servers (expansion). Merchant TAM haircut stands; the component-layer boundary (photonics, switch silicon) still holds.
+- **#6 Software ecosystem: mixed, unchanged.** No evidence in this pass of CXL entering Dynamo/KVBM or LMCache first-class tiers; Astera's Leo X time-to-first-token claim (up to 62%) is company-tested only.
+- **#9 NAND captures the capacity tier: medium, widened.** HBF positioned as a capacity tier (Hot Chips), plus AMD MEXT and Kioxia/Nvidia SCADA as flash-for-DRAM substitutes on the CPU side; falsifier unchanged (HBF real-workload benchmark, AIN samples H2 2026 status not re-verified).
+- **Falsifier for CXL (top-5 hyperscaler deploying CXL KV-cache pooling at fleet scale by end-2027): still unmet.** Marvell's gen-1 Structera 'shipping to hyperscalers' is an unnamed vendor claim and Meta's deployment is expansion; no pooling deployment is public.
+- **#10 (watch, not scored) Optics value layer dilutes the Photonic Fabric option.** If the Lumentum combination closes, Photonic Fabric competes for management attention and capital inside a laser-and-module franchise; trigger to score: any Photonic Fabric tape-out or named-customer disclosure that is not folded into a combined 'scale-up optics' line.
+
 ## Source Excerpts
 
 This note synthesizes prior vault research and conversational framework: no external excerpts.
@@ -337,6 +377,11 @@ Cross-references:
 - Marvell Q1 FY27 preview, custom-silicon + CXL/NIC attach guidance: [TradingKey](https://www.tradingkey.com/analysis/stocks/us-stocks/261924282-marvell-mrvl-earnings-ai-optical-datacenter-trainium-analyst-upgrades-valuation-tradingkey), [Yahoo/Zacks](https://uk.finance.yahoo.com/news/mrvl-post-q1-earnings-time-144300668.html)
 - Marvell Structera S 30260 CXL switch, announced 2026-03-17: [Marvell newsroom](https://www.marvell.com/company/newsroom/marvell-next-gen-cxl-switch-memory-pooling-breaks-ai-memory-wall.html)
 - Celestial AI acquisition + Photonic Fabric roadmap: [Optica OPN](https://www.optica-opn.org/home/industry/2025/december/marvell_looks_to_acquire_celestial_ai/), [Tom's Hardware](https://www.tomshardware.com/tech-industry/marvells-celestial-ai-acquisition-expands-its-role-in-ai-data-center-hardware)
+
+**December 2026 delta, external sources:**
+- Marvell Q3 FY27 (2026-12-01): [press release](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction), [Motley Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/); Structera X gen-2 (2026-10-12): [Marvell IR](https://investor.marvell.com/news-events/press-releases/detail/1037/marvell-unveils-second-generation-structera-x-industry-first-six-channel-cxl-3-2-memory-expanders-for-ai-inference), [Blocks & Files](https://www.blocksandfiles.com/ai-ml/2026/10/13/marvell-boosts-cxl-connected-memory-capacity-and-speed-with-ai-in-mind/5302832); Marvell and Penguin (2026-11-16): [Marvell IR](https://investor.marvell.com/news-events/press-releases/detail/1044/marvell-and-penguin-solutions-collaborate-to-address-data-center-ai-memory-and-accelerate-inference-at-scale)
+- Astera Labs Q3 2026 (2026-11-03): [release](https://www.financialcontent.com/article/gnwcq-2026-11-3-astera-labs-reports-third-quarter-2026-financial-results); Penguin FQ4 (2026-10-06): [Pulse 2](https://pulse2.com/penguin-solutions-q4-revenue-jumps-68-to-record-567-million-as-company-raises-fiscal-2027-outlook/); CXL 4.0 specification (2025-11-18): [CXL Consortium via Business Wire](https://www.businesswire.com/news/home/20251118275848/en/CXL-Consortium-Releases-the-Compute-Express-Link-4.0-Specification-Increasing-Speed-and-Bandwidth); TrendForce 4Q26 memory price forecast: [TrendForce](https://www.trendforce.com/presscenter/news/20260930-13258.html)
+- Vault: [[Research/2026-10-07 - MRVL - Investor Day FY31 70-90B FY28 20B Raise - news]], [[Research/2026-11-02 - MRVL LITE NVDA COHR - Marvell Buys Lumentum for 115B Definitive All-Stock Deal - news]], [[Research/2026-08-28 - SNDK 285A - HBF Capacity Tier Not HBM Replacement Hot Chips - news]]
 
 **July 2026 delta, external sources:**
 - Marvell Q1 FY27 call (2026-05-27): [Motley Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/05/27/marvell-mrvl-q1-2027-earnings-transcript/), [8-K exhibit](https://www.sec.gov/Archives/edgar/data/0001835632/000183563226000014/q127_8kx522026ex-991.htm); UBS CXL PT raise (2026-06-30): [Yahoo](https://finance.yahoo.com/markets/stocks/articles/marvells-cxl-outlook-brightens-120824153.html), [TIKR](https://www.tikr.com/blog/marvell-stock-rose-7-after-ubs-backed-a-340-target-on-cxl-heres-where-the-stock-could-go); Computex keynote: [Marvell newsroom](https://www.marvell.com/company/newsroom/marvell-keynote-computex-2026-future-of-scaling-ai-depends-on-connectivity.html)
@@ -367,3 +412,15 @@ Cross-references:
 
 ### 2026-10-24
 - [[Research/2026-10-24 - MRVL 000660 - PECC Summit Marvell Photonic Fabric Optical Memory KV Cache - news]]: Vendor now states 25–30 m practical reach (50 m qualified) and ~230–300 ns at 1 m + ~10 ns/m → ~480–590 ns at 25–30 m [arithmetic]; at/above the top of the framework's 250–500 ns, 1–10 m 'Photonic Fabric works' band — table numbers refresh pending (not edited this run).
+
+### 2026-11-11
+- [[Research/2026-11-11 - 000660 SNDK 285A AMD DRAM - AMD MEXT Memory Solution Flash Replaces DRAM Same Performance - news]]: MEXT uses NVMe flash as the cold tier instead of pooled CXL DRAM — modest challenge to 'SAN-for-DRAM' for cold capacity; hot-tier and KV-cache CXL cases unaffected.
+
+### 2026-11-18
+- [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]]: Marvell–Penguin pair CXL expansion with Photonic Fabric optical pooling (samples late 2027) — a named-partner data point for the optical-pooling branch; no framework change.
+
+### 2026-11-27
+- [[Research/2026-11-26 - NVDA 285A 000660 MU AVGO CRWV - Semi Doped Daily Update November 26 - news]]: Samsung MD310 CXL 3.2 module samples early 2027, mass production 2H27; Kioxia/Nvidia SCADA SSD-as-GPU-memory is a flash-tier alternative to CXL DRAM pooling for retrieval workloads — evidence only, no framework change.
+
+### 2026-12-03
+- Refreshed: Q3 earnings season folded in (Marvell Q3 FY27 FY28 outlook >$22B, scale-up optics >$1B run-rate by end FY28 but no CXL/Structera mention; Astera Q3 $584.9M with Scorpio >$1B annualised; Structera X gen-2 sampling Q1 2027; Penguin pairing), CXL 4.0 corrected to Nov 2025, photonic reach/latency rows refreshed — view unchanged: adoption broadening, merchant CXL capture still narrow (#2 confirmed further, #9 widened, new watch #10 Lumentum dilution).

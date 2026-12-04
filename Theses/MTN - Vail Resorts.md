@@ -7,7 +7,7 @@ conviction: medium
 sector: Ski Resorts & Destination Leisure
 ticker: MTN
 source: Multi-source consolidation (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 5883
 ---
 
@@ -136,7 +136,7 @@ Climate change is a present, compounding structural headwind for the ski industr
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5.4B | At ~$130/share (April 2026) |
+| Market Cap | ~$5.3B | At ~$130/share (April 2026) |
 | Enterprise Value | ~$7.2B | Leverage is 3.9x EBITDA (up from 3.0x); see the dedicated Net Debt/EBITDA row (3.9x, Liquidity $1.5B); the weather-driven EBITDA cut is doing as much work here as any debt increase |
 | EV/Revenue | ~2.8x | On FY2025 $2.96B revenue |
 | EV/EBITDA (trailing) | ~8.5x | On FY2025 $844M Resort EBITDA |
@@ -145,7 +145,7 @@ Climate change is a present, compounding structural headwind for the ski industr
 | Resort EBITDA (FY2025) | $844M | +2.3% YoY; 28.5% margin |
 | Net Income (FY2025) | $280M | +21.2% YoY |
 | FY2026 EBITDA Guide | $745-$775M | Cut from $842-$898M (weather) |
-| Dividend Yield | 5.9% | $8.88/year; ~$320M annual payout |
+| Dividend Yield | 6.0% | $8.88/year; ~$320M annual payout |
 | P/E Ratio | ~20.9x | Trailing; forward ~28x on FY2026 guide midpoint |
 | Epic Pass Holders | ~2.3M | Units -2-3% YoY (2nd consecutive decline) |
 | N.A. Skier Visits (FY2025) | Down 3% | Through Jan 4, 2026: down 20% |
@@ -215,6 +215,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: ski/destin
 - [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: Scenario: gasoline shock + sentiment collapse cascades to destination travel; Epic Pass elasticity tested
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend Yield 5.8%→6.0% (Δ0.22). Snapshot: [[_Archive/Snapshots/MTN - Vail Resorts (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend Yield 5.7%→5.8% (Δ0.15). Snapshot: [[_Archive/Snapshots/MTN - Vail Resorts (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend Yield 5.8%→5.7% (Δ-0.13). Snapshot: [[_Archive/Snapshots/MTN - Vail Resorts (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend Yield 5.9%→5.8% (Δ-0.11). Snapshot: [[_Archive/Snapshots/MTN - Vail Resorts (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend Yield 6.0%→5.9% (Δ-0.14). Snapshot: [[_Archive/Snapshots/MTN - Vail Resorts (pre-numbers 20261029-013328)]]
 

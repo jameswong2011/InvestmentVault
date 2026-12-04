@@ -7,7 +7,7 @@ status: active
 
 # Watchlist — All Theses
 
-**Last refreshed:** 2026-09-09 01:02 — 96/96 tickers (FMP) · 11 live holdings
+**Last refreshed:** 2026-12-02 21:28 — 96/96 tickers (FMP) · 15 live holdings
 
 > [!tip] How this works
 > Tracks every thesis ticker (active / monitoring / draft — `closed` excluded) against trailing returns and NTM P/E. Pulls live from FMP using the same `.data/config.json` key as [[Live Portfolio]]. Click **Refresh** to pull the latest data. In the chart below: **green** = currently held in [[Live Portfolio]], **red** = watchlist only (researched, not held). Live-Portfolio membership is re-read from its rendered Holdings table on every refresh — add/remove a row there and Watchlist's green/red flips on next refresh.
@@ -348,104 +348,104 @@ btn.onclick = async () => {
 
 <!--TABLE-START-->
 
-| #   | Name                            | Ticker       | Status     | Live | 1W %   | 1M %   | 3M %   | 1Y %     | NTM P/E |
-| --- | ------------------------------- | ------------ | ---------- | ---- | ------ | ------ | ------ | -------- | ------- |
-| 1   | Advantest                       | 6857.T       | active     | Y    | +3.9%  | -1.3%  | +34.3% | +165.9%  | 72.9    |
-| 2   | Aehr Test Systems               | AEHR         | active     | N    | +15.0% | -13.1% | -10.4% | +244.0%  | -688.8  |
-| 3   | Aixtron                         | AIXA.DE      | active     | N    | +5.6%  | -6.8%  | -31.5% | +205.3%  | 50.8    |
-| 4   | Ajinomoto                       | 2802.T       | active     | N    | -3.0%  | -3.9%  | -0.3%  | +20.8%   | 38.0    |
-| 5   | AMD                             | AMD          | active     | N    | +10.0% | +7.0%  | +2.9%  | +222.6%  | 65.9    |
-| 6   | Applied Materials               | AMAT         | active     | N    | +6.7%  | -10.4% | -15.3% | +186.1%  | 36.5    |
-| 7   | AppLovin                        | APP          | active     | N    | -2.5%  | -8.3%  | -35.0% | -44.3%   | 19.7    |
-| 8   | ASM International               | ASM.AS       | active     | N    | +4.3%  | -3.2%  | -14.5% | +97.1%   | 35.6    |
-| 9   | BE Semiconductor                | BESI.AS      | active     | N    | +0.6%  | -11.9% | -37.1% | +73.8%   | 43.9    |
-| 10  | Broadcom                        | AVGO         | active     | Y    | +0.9%  | -12.3% | -3.9%  | +10.1%   | 31.9    |
-| 11  | Cerebras                        | CBRS         | active     | N    | +9.7%  | -12.0% | -10.7% | -35.0%   | -389.1  |
-| 12  | Circle Internet                 | CRCL         | active     | N    | +10.8% | +46.5% | +18.9% | -16.7%   | 93.6    |
-| 13  | Cloudflare                      | NET          | active     | Y    | +2.5%  | -10.0% | +22.9% | +27.9%   | 221.7   |
-| 14  | CoreWeave                       | CRWV         | active     | N    | +21.7% | +11.7% | +2.9%  | -1.7%    | -24.6   |
-| 15  | Duolingo                        | DUOL         | active     | N    | -7.3%  | +6.6%  | +18.1% | -46.5%   | 53.2    |
-| 16  | Games Workshop                  | GAW.L        | active     | N    | -0.1%  | -4.6%  | -6.1%  | +19.7%   | 3015    |
-| 17  | IQE                             | IQE.L        | active     | N    | +8.5%  | +2.8%  | +8.8%  | +512.2%  | -4491   |
-| 18  | John Deere                      | DE           | active     | N    | -2.3%  | +12.0% | +20.0% | +43.5%   | 37.7    |
-| 19  | Kioxia                          | 285A.T       | active     | Y    | +12.6% | +19.6% | -23.9% | +1708.2% | 60.2    |
-| 20  | KLA Corp                        | KLAC         | active     | N    | +9.6%  | -2.1%  | -21.7% | +105.7%  | 50.9    |
-| 21  | Lam Research                    | LRCX         | active     | N    | +10.6% | +4.1%  | -12.0% | +202.1%  | 56.0    |
-| 22  | Lumentum                        | LITE         | active     | N    | +11.6% | +19.4% | +9.2%  | +540.4%  | 118.1   |
-| 23  | Marvell                         | MRVL         | active     | Y    | +10.9% | +9.8%  | -18.4% | +242.5%  | 80.5    |
-| 24  | Murata Manufacturing            | 6981.T       | active     | N    | +1.5%  | -3.8%  | -21.7% | +185.8%  | 58.6    |
-| 25  | Nebius Group                    | NBIS         | active     | Y    | +19.0% | +31.9% | +9.2%  | +153.6%  | -126.8  |
-| 26  | Nvidia                          | NVDA         | active     | Y    | +1.2%  | +4.4%  | +10.9% | +33.0%   | 48.4    |
-| 27  | Palantir                        | PLTR         | active     | Y    | +1.4%  | -1.9%  | +31.1% | +5.9%    | 107.8   |
-| 28  | Palo Alto Networks              | PANW         | active     | N    | +1.4%  | -13.5% | +19.1% | +68.6%   | 88.1    |
-| 29  | Sandisk                         | SNDK         | active     | Y    | +14.3% | +43.4% | -5.6%  | +2417.9% | 26.6    |
-| 30  | ServiceNow                      | NOW          | active     | N    | -1.9%  | +5.3%  | +30.2% | -28.1%   | 32.9    |
-| 31  | Shopify                         | SHOP         | active     | N    | -5.1%  | -13.2% | +21.9% | -6.1%    | 69.9    |
-| 32  | Sivers Semiconductors           | SIVE.ST      | active     | N    | +33.9% | -32.5% | -63.3% | +655.1%  | -59.2   |
-| 33  | SK Hynix                        | 000660.KS    | active     | Y    | +11.2% | +26.3% | -14.7% | +522.6%  | 5.0     |
-| 34  | SpaceX                          | SPCX         | active     | Y    | +5.0%  | +6.5%  | -8.2%  | -8.2%    | -985.4  |
-| 35  | Spotify                         | SPOT         | active     | N    | -5.2%  | +3.6%  | +9.1%  | -26.3%   | 42.6    |
-| 36  | Take-Two Interactive            | TTWO         | active     | N    | -1.4%  | -15.9% | +0.5%  | -14.0%   | 54.6    |
-| 37  | TSMC                            | TSM          | active     | N    | +5.3%  | +4.6%  | +4.0%  | +74.4%   | 0.8     |
-| 38  | Uber                            | UBER         | active     | N    | -4.0%  | -6.0%  | +5.5%  | -23.1%   | 21.9    |
-| 39  | Vertiv Holdings                 | VRT          | active     | N    | +13.1% | +7.5%  | -2.5%  | +131.2%  | 43.2    |
-| 40  | Vicor                           | VICR         | active     | N    | +7.0%  | -6.9%  | -34.8% | +288.2%  | 56.6    |
-| 41  | WiseTech Global                 | WTC.AX       | active     | N    | -6.4%  | -14.1% | -4.7%  | -62.6%   | 32.1    |
-| 42  | Cameco                          | CCJ          | monitoring | N    | +6.9%  | +5.9%  | +4.1%  | +33.1%   | 66.4    |
-| 43  | CoStar Group                    | CSGP         | monitoring | N    | -3.3%  | -3.9%  | -7.4%  | -65.7%   | 22.1    |
-| 44  | CrowdStrike                     | CRWD         | monitoring | N    | +2.9%  | -7.1%  | +21.0% | +97.6%   | 225.4   |
-| 45  | E Ink Holdings                  | 8069.TW      | monitoring | N    | —      | —      | —      | —        | —       |
-| 46  | Edelweiss Financial             | EDELWEISS.NS | monitoring | N    | +10.0% | +17.2% | +31.6% | +20.3%   | —       |
-| 47  | FormFactor                      | FORM         | monitoring | N    | +14.5% | -1.7%  | -15.1% | +275.8%  | 36.3    |
-| 48  | Hims & Hers Health              | HIMS         | monitoring | N    | -1.6%  | -11.1% | -2.2%  | -40.9%   | -48.9   |
-| 49  | Intel                           | INTC         | monitoring | N    | +14.7% | +5.9%  | -11.7% | +322.5%  | 68.9    |
-| 50  | Intuit                          | INTU         | monitoring | N    | -8.1%  | -5.8%  | +13.8% | -53.0%   | 13.2    |
-| 51  | Intuitive Surgical              | ISRG         | monitoring | N    | -5.6%  | -10.8% | -15.0% | -24.9%   | 32.5    |
-| 52  | Kambi Group                     | KAMBI.ST     | monitoring | N    | +0.0%  | -4.3%  | +1.9%  | +37.1%   | 257.7   |
-| 53  | Meta                            | META         | monitoring | N    | +3.6%  | +3.2%  | +8.1%  | -19.8%   | 19.6    |
-| 54  | Netflix                         | NFLX         | monitoring | N    | -7.5%  | +0.3%  | -5.8%  | -39.4%   | 21.3    |
-| 55  | Opendoor                        | OPEN         | monitoring | N    | +1.1%  | -10.2% | -30.1% | -48.9%   | -5.0    |
-| 56  | Pinterest                       | PINS         | monitoring | N    | -4.8%  | -17.1% | -6.0%  | -44.6%   | 10.0    |
-| 57  | Pure Storage                    | PSTG         | monitoring | N    | +15.6% | +15.6% | +24.3% | +8.8%    | 44.3    |
-| 58  | Reliance Industries             | RELIANCE.NS  | monitoring | N    | -1.4%  | -2.4%  | +2.5%  | -5.9%    | 21.5    |
-| 59  | Samsara                         | IOT          | monitoring | N    | +9.5%  | +1.1%  | +24.9% | +4.4%    | 79.4    |
-| 60  | Scorpio Tankers                 | STNG         | monitoring | N    | -0.1%  | +6.4%  | +6.8%  | +42.4%   | 7.1     |
-| 61  | SK Telecom                      | SKM          | monitoring | N    | +2.0%  | +13.6% | -0.3%  | +76.2%   | 0.0     |
-| 62  | SPDR Gold Shares                | GLD          | monitoring | N    | +0.2%  | +0.3%  | +4.5%  | +20.8%   | —       |
-| 63  | Teradyne                        | TER          | monitoring | N    | +9.9%  | +2.8%  | -1.6%  | +226.2%  | 40.8    |
-| 64  | Vail Resorts                    | MTN          | monitoring | N    | +0.4%  | -6.4%  | +0.4%  | -7.1%    | 31.7    |
-| 65  | Applied Optoelectronics         | AAOI         | draft      | N    | +12.7% | -12.5% | -32.7% | +389.9%  | 157.0   |
-| 66  | Arm Holdings                    | ARM          | draft      | N    | +10.2% | -3.3%  | -24.3% | +83.9%   | 147.7   |
-| 67  | Astera Labs                     | ALAB         | draft      | N    | +11.1% | -4.0%  | -17.1% | +42.0%   | 76.2    |
-| 68  | Bloom Energy                    | BE           | draft      | N    | +26.9% | +30.9% | +10.8% | +401.5%  | 103.3   |
-| 69  | Camtek                          | CAMT         | draft      | N    | +12.9% | -5.8%  | -19.1% | +80.1%   | 41.2    |
-| 70  | Cheniere Energy                 | LNG          | draft      | N    | -6.3%  | +4.4%  | +15.5% | +18.3%   | 52.8    |
-| 71  | Coherent                        | COHR         | draft      | N    | +16.6% | -3.7%  | -13.9% | +215.6%  | 57.2    |
-| 72  | Constellation Software          | CSU.TO       | draft      | N    | -4.8%  | -12.2% | -5.2%  | -36.7%   | 26.7    |
-| 73  | Contemporary Amperex Technology | 300750.SZ    | draft      | N    | -3.7%  | -14.8% | -12.2% | +4.8%    | 16.0    |
-| 74  | Credo Technology                | CRDO         | draft      | N    | +6.5%  | -26.7% | -33.6% | +18.0%   | 53.2    |
-| 75  | DISCO                           | 6146.T       | draft      | N    | -2.3%  | -14.4% | -23.0% | +42.6%   | 44.4    |
-| 76  | Elite Material                  | 2383.TW      | draft      | N    | -1.9%  | +0.9%  | +4.8%  | +335.9%  | 46.5    |
-| 77  | Grindr                          | GRND         | draft      | N    | -1.7%  | -5.7%  | +34.4% | -1.5%    | 26.2    |
-| 78  | IREN Limited                    | IREN         | draft      | N    | +21.7% | +24.4% | -15.0% | +59.6%   | -70.1   |
-| 79  | Jusung Engineering              | 036930.KS    | draft      | N    | —      | —      | —      | —        | —       |
-| 80  | Live Nation Entertainment       | LYV          | draft      | N    | -4.8%  | -7.4%  | -0.8%  | +0.4%    | -501.2  |
-| 81  | LPKF Laser                      | LPK.DE       | draft      | N    | +3.1%  | -13.5% | -36.0% | +72.4%   | -43.5   |
-| 82  | MediaTek                        | 2454.TW      | draft      | N    | +10.2% | +18.9% | +15.3% | +211.9%  | 68.7    |
-| 83  | Micron Technology               | MU           | draft      | N    | +6.2%  | +18.0% | +2.0%  | +651.0%  | 13.8    |
-| 84  | Nitto Boseki                    | 3110.T       | draft      | N    | -6.5%  | +4.3%  | -15.3% | +119.0%  | 14.8    |
-| 85  | On Holding                      | ONON         | draft      | N    | -1.9%  | -29.7% | -30.4% | -38.6%   | 19.6    |
-| 86  | Onto Innovation                 | ONTO         | draft      | N    | +11.0% | -3.0%  | -6.9%  | +171.1%  | 56.9    |
-| 87  | Oracle Corporation              | ORCL         | draft      | N    | +12.3% | +8.3%  | -11.1% | -32.2%   | 21.9    |
-| 88  | Procore Technologies            | PCOR         | draft      | N    | -6.4%  | -4.3%  | +32.0% | -20.4%   | 33.1    |
-| 89  | Robinhood Markets               | HOOD         | draft      | N    | +14.0% | +29.0% | +32.2% | +2.9%    | 57.2    |
-| 90  | Sea Limited                     | SE           | draft      | N    | +0.3%  | -1.4%  | +32.1% | -41.3%   | 30.8    |
-| 91  | Soitec                          | SOI.PA       | draft      | N    | +27.1% | +18.3% | +10.7% | +348.5%  | -73.4   |
-| 92  | Taiyo Yuden                     | 6976.T       | draft      | N    | +2.1%  | -5.3%  | -45.6% | +201.1%  | 79.3    |
-| 93  | TOTO                            | 5332.T       | draft      | N    | -1.6%  | -11.4% | -22.1% | +41.2%   | 29.5    |
-| 94  | Tower Semiconductor             | TSEM         | draft      | N    | +8.4%  | -11.2% | -13.2% | +247.1%  | 58.0    |
-| 95  | Vishay Intertechnology          | VSH          | draft      | N    | +4.0%  | -3.9%  | -45.7% | +108.8%  | 37.7    |
-| 96  | WinWay Technology               | 6515.TW      | draft      | N    | +9.2%  | +12.7% | -11.7% | +337.5%  | 79.4    |
+| #   | Name                            | Ticker       | Status     | Live | 1W %   | 1M %   | 3M %   | 1Y %    | NTM P/E |
+| --- | ------------------------------- | ------------ | ---------- | ---- | ------ | ------ | ------ | ------- | ------- |
+| 1   | Advantest                       | 6857.T       | active     | Y    | +17.3% | -22.1% | -13.7% | +40.6%  | 60.1    |
+| 2   | Aehr Test Systems               | AEHR         | active     | Y    | +30.4% | +5.0%  | -29.2% | +140.5% | -403.1  |
+| 3   | Aixtron                         | AIXA.DE      | active     | N    | +12.3% | -14.7% | -19.1% | +67.3%  | 40.5    |
+| 4   | Ajinomoto                       | 2802.T       | active     | N    | +8.2%  | -14.5% | -15.3% | +24.7%  | 32.9    |
+| 5   | AMD                             | AMD          | active     | N    | +14.2% | -0.7%  | +1.7%  | +115.4% | 57.4    |
+| 6   | Applied Materials               | AMAT         | active     | Y    | +11.0% | -7.7%  | -20.7% | +30.2%  | 27.0    |
+| 7   | AppLovin                        | APP          | active     | N    | +12.9% | +86.9% | +36.4% | -34.5%  | 26.3    |
+| 8   | ASM International               | ASM.AS       | active     | N    | +8.3%  | -11.4% | -18.1% | +32.9%  | 26.3    |
+| 9   | BE Semiconductor                | BESI.AS      | active     | N    | +7.8%  | -5.7%  | -24.4% | +10.2%  | 32.6    |
+| 10  | Broadcom                        | AVGO         | active     | N    | +13.6% | +6.1%  | -4.3%  | -10.4%  | 29.3    |
+| 11  | Cerebras                        | CBRS         | active     | N    | +30.2% | +21.2% | -38.7% | -62.5%  | 973.1   |
+| 12  | Circle Internet                 | CRCL         | active     | N    | +2.6%  | -31.3% | -52.0% | -36.1%  | 39.9    |
+| 13  | Cloudflare                      | NET          | active     | Y    | +17.4% | +25.4% | +16.9% | +65.3%  | 246.0   |
+| 14  | CoreWeave                       | CRWV         | active     | N    | +19.9% | +1.8%  | -39.7% | -32.9%  | -13.4   |
+| 15  | Duolingo                        | DUOL         | active     | N    | +3.3%  | +17.2% | -0.2%  | -13.2%  | 57.8    |
+| 16  | Games Workshop                  | GAW.L        | active     | N    | +0.7%  | +1.1%  | -11.8% | -18.0%  | 2685    |
+| 17  | IQE                             | IQE.L        | active     | N    | +12.2% | -14.1% | -37.7% | +461.0% | -3135   |
+| 18  | John Deere                      | DE           | active     | N    | +1.9%  | -2.2%  | -5.9%  | +39.2%  | 36.1    |
+| 19  | Kioxia                          | 285A.T       | active     | Y    | +39.9% | -15.0% | -44.0% | +213.9% | 30.4    |
+| 20  | KLA Corp                        | KLAC         | active     | Y    | +13.8% | -0.3%  | -11.7% | +28.3%  | 41.1    |
+| 21  | Lam Research                    | LRCX         | active     | Y    | +12.0% | -9.0%  | -29.2% | +30.9%  | 36.4    |
+| 22  | Lumentum                        | LITE         | active     | N    | +21.8% | -15.2% | -31.5% | +91.7%  | 70.6    |
+| 23  | Marvell                         | MRVL         | active     | Y    | +17.4% | -10.3% | -26.4% | +65.4%  | 54.0    |
+| 24  | Murata Manufacturing            | 6981.T       | active     | N    | +22.3% | -10.6% | -17.9% | +73.1%  | 47.3    |
+| 25  | Nebius Group                    | NBIS         | active     | Y    | +21.9% | -26.7% | -50.8% | +7.5%   | -93.3   |
+| 26  | Nvidia                          | NVDA         | active     | Y    | +4.9%  | -22.5% | -31.4% | -13.7%  | 33.4    |
+| 27  | Palantir                        | PLTR         | active     | Y    | +10.4% | +1.2%  | -1.1%  | +5.8%   | 107.0   |
+| 28  | Palo Alto Networks              | PANW         | active     | N    | +11.6% | +13.0% | +19.8% | +109.4% | 105.2   |
+| 29  | Sandisk                         | SNDK         | active     | Y    | +27.5% | -30.2% | -51.7% | +265.7% | 11.2    |
+| 30  | ServiceNow                      | NOW          | active     | N    | -1.7%  | -14.6% | -37.8% | -45.1%  | 22.9    |
+| 31  | Shopify                         | SHOP         | active     | N    | +5.6%  | -9.8%  | -3.4%  | -10.2%  | 75.8    |
+| 32  | Sivers Semiconductors           | SIVE.ST      | active     | N    | +10.7% | -39.1% | -52.1% | +200.5% | -24.4   |
+| 33  | SK Hynix                        | 000660.KS    | active     | Y    | +25.3% | -12.3% | -19.1% | +131.4% | 3.6     |
+| 34  | SpaceX                          | SPCX         | active     | Y    | +7.9%  | +0.8%  | -8.2%  | -14.6%  | 597.8   |
+| 35  | Spotify                         | SPOT         | active     | N    | +1.4%  | +5.2%  | +11.6% | +8.4%   | 53.9    |
+| 36  | Take-Two Interactive            | TTWO         | active     | N    | +5.9%  | +25.3% | +12.4% | -2.5%   | 61.6    |
+| 37  | TSMC                            | TSM          | active     | N    | +10.5% | -5.1%  | -9.3%  | +29.5%  | 0.7     |
+| 38  | Uber                            | UBER         | active     | N    | -0.6%  | -1.1%  | -13.2% | -24.7%  | 19.6    |
+| 39  | Vertiv Holdings                 | VRT          | active     | N    | +16.9% | -9.6%  | -24.6% | +12.0%  | 28.2    |
+| 40  | Vicor                           | VICR         | active     | N    | +16.8% | -16.2% | -18.0% | +60.8%  | 35.3    |
+| 41  | WiseTech Global                 | WTC.AX       | active     | N    | +34.8% | +50.8% | +66.2% | -12.0%  | 55.7    |
+| 42  | Cameco                          | CCJ          | monitoring | N    | +8.1%  | -9.3%  | -33.9% | -24.6%  | 58.8    |
+| 43  | CoStar Group                    | CSGP         | monitoring | N    | -5.6%  | +0.9%  | +1.4%  | -52.9%  | 22.9    |
+| 44  | CrowdStrike                     | CRWD         | monitoring | N    | +11.3% | -3.7%  | +8.4%  | +80.4%  | 250.9   |
+| 45  | E Ink Holdings                  | 8069.TW      | monitoring | N    | —      | —      | —      | —       | —       |
+| 46  | Edelweiss Financial             | EDELWEISS.NS | monitoring | N    | -3.4%  | -4.1%  | -11.4% | +7.6%   | —       |
+| 47  | FormFactor                      | FORM         | monitoring | N    | +13.3% | -6.2%  | -15.3% | +46.2%  | 24.3    |
+| 48  | Hims & Hers Health              | HIMS         | monitoring | N    | +5.9%  | -38.5% | -44.2% | -57.3%  | -15.8   |
+| 49  | Intel                           | INTC         | monitoring | N    | +14.8% | +4.3%  | -31.8% | +43.9%  | 41.8    |
+| 50  | Intuit                          | INTU         | monitoring | N    | +0.7%  | -22.3% | -20.5% | -56.9%  | 11.5    |
+| 51  | Intuitive Surgical              | ISRG         | monitoring | N    | -2.5%  | -4.7%  | +12.6% | -26.6%  | 37.0    |
+| 52  | Kambi Group                     | KAMBI.ST     | monitoring | N    | +8.3%  | +13.1% | -0.6%  | +25.5%  | 272.2   |
+| 53  | Meta                            | META         | monitoring | N    | +6.2%  | +6.8%  | +6.1%  | +0.1%   | 22.3    |
+| 54  | Netflix                         | NFLX         | monitoring | N    | +2.7%  | -2.1%  | -26.2% | -44.2%  | 17.0    |
+| 55  | Opendoor                        | OPEN         | monitoring | N    | -6.0%  | -34.2% | -62.1% | -83.0%  | -1.5    |
+| 56  | Pinterest                       | PINS         | monitoring | N    | +8.1%  | +4.9%  | +2.2%  | -20.8%  | 11.0    |
+| 57  | Pure Storage                    | PSTG         | monitoring | N    | +28.7% | +28.7% | +28.7% | -9.0%   | 44.3    |
+| 58  | Reliance Industries             | RELIANCE.NS  | monitoring | N    | -1.8%  | +3.8%  | +3.6%  | -12.8%  | 22.4    |
+| 59  | Samsara                         | IOT          | monitoring | N    | +4.2%  | -3.4%  | +4.5%  | +6.6%   | 79.8    |
+| 60  | Scorpio Tankers                 | STNG         | monitoring | N    | +1.6%  | -6.6%  | +1.0%  | +43.6%  | 5.1     |
+| 61  | SK Telecom                      | SKM          | monitoring | N    | +4.6%  | -7.4%  | -25.0% | +39.5%  | 0.0     |
+| 62  | SPDR Gold Shares                | GLD          | monitoring | N    | +1.0%  | -8.6%  | -19.4% | -14.6%  | —       |
+| 63  | Teradyne                        | TER          | monitoring | N    | +17.2% | -4.7%  | -26.6% | +30.9%  | 26.2    |
+| 64  | Vail Resorts                    | MTN          | monitoring | N    | -7.1%  | -12.7% | -0.6%  | -2.6%   | 32.2    |
+| 65  | Applied Optoelectronics         | AAOI         | draft      | N    | +18.3% | -29.9% | -56.4% | +68.3%  | 64.3    |
+| 66  | Arm Holdings                    | ARM          | draft      | N    | +11.1% | -8.8%  | -26.0% | +31.5%  | 102.4   |
+| 67  | Astera Labs                     | ALAB         | draft      | N    | +18.9% | -1.5%  | -20.0% | +58.3%  | 52.5    |
+| 68  | Bloom Energy                    | BE           | draft      | N    | +48.6% | +15.8% | -3.5%  | +116.4% | 73.0    |
+| 69  | Camtek                          | CAMT         | draft      | N    | +14.2% | +0.9%  | -21.3% | -1.5%   | 30.3    |
+| 70  | Cheniere Energy                 | LNG          | draft      | N    | +6.0%  | +2.7%  | +10.1% | +53.0%  | 22.6    |
+| 71  | Coherent                        | COHR         | draft      | N    | +35.5% | +33.0% | +0.5%  | +61.2%  | 48.5    |
+| 72  | Constellation Software          | CSU.TO       | draft      | N    | +2.7%  | -8.5%  | +3.7%  | -5.0%   | 27.0    |
+| 73  | Contemporary Amperex Technology | 300750.SZ    | draft      | N    | +2.1%  | -11.4% | -39.1% | -44.0%  | 11.1    |
+| 74  | Credo Technology                | CRDO         | draft      | N    | +9.6%  | -16.4% | -28.7% | -37.9%  | 35.4    |
+| 75  | DISCO                           | 6146.T       | draft      | N    | +14.2% | -7.7%  | -14.2% | +9.1%   | 38.2    |
+| 76  | Elite Material                  | 2383.TW      | draft      | N    | +24.6% | -11.2% | -21.0% | +190.3% | 31.5    |
+| 77  | Grindr                          | GRND         | draft      | N    | +8.4%  | +17.0% | -4.6%  | +14.9%  | 47.7    |
+| 78  | IREN Limited                    | IREN         | draft      | N    | +22.8% | -28.3% | -62.1% | -61.6%  | -23.0   |
+| 79  | Jusung Engineering              | 036930.KS    | draft      | N    | —      | —      | —      | —       | —       |
+| 80  | Live Nation Entertainment       | LYV          | draft      | N    | +4.0%  | +6.7%  | +6.5%  | +47.1%  | -507.0  |
+| 81  | LPKF Laser                      | LPK.DE       | draft      | N    | +12.9% | -24.2% | -39.4% | +35.4%  | -21.0   |
+| 82  | MediaTek                        | 2454.TW      | draft      | N    | +7.7%  | -1.1%  | -9.6%  | +177.4% | 54.2    |
+| 83  | Micron Technology               | MU           | draft      | N    | +21.7% | -12.2% | -23.6% | +205.5% | 9.9     |
+| 84  | Nitto Boseki                    | 3110.T       | draft      | N    | +22.3% | -9.1%  | -13.3% | +2.6%   | 13.0    |
+| 85  | On Holding                      | ONON         | draft      | N    | -0.8%  | -12.0% | +10.2% | -30.8%  | 21.0    |
+| 86  | Onto Innovation                 | ONTO         | draft      | N    | +14.9% | +3.3%  | -21.7% | +28.4%  | 39.8    |
+| 87  | Oracle Corporation              | ORCL         | draft      | N    | +5.1%  | -8.4%  | -29.1% | -45.7%  | 14.6    |
+| 88  | Procore Technologies            | PCOR         | draft      | N    | +6.9%  | +27.4% | +31.6% | +5.9%   | 46.8    |
+| 89  | Robinhood Markets               | HOOD         | draft      | N    | +12.2% | -11.9% | -40.8% | -41.4%  | 34.9    |
+| 90  | Sea Limited                     | SE           | draft      | N    | +4.3%  | -7.6%  | -38.3% | -49.4%  | 18.4    |
+| 91  | Soitec                          | SOI.PA       | draft      | N    | +21.9% | -16.6% | -16.1% | +312.5% | -53.4   |
+| 92  | Taiyo Yuden                     | 6976.T       | draft      | N    | +29.2% | -8.6%  | -14.3% | +118.5% | 66.5    |
+| 93  | TOTO                            | 5332.T       | draft      | N    | +6.9%  | -5.5%  | -6.7%  | +35.5%  | 28.0    |
+| 94  | Tower Semiconductor             | TSEM         | draft      | N    | +21.9% | -4.4%  | -28.0% | +27.5%  | 36.5    |
+| 95  | Vishay Intertechnology          | VSH          | draft      | N    | +17.6% | +5.3%  | -11.8% | +91.2%  | 26.7    |
+| 96  | WinWay Technology               | 6515.TW      | draft      | N    | +20.9% | -18.7% | -47.9% | +42.4%  | 40.0    |
 
 <!--TABLE-END-->
 

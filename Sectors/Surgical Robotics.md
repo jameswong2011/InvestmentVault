@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-04-22
+date: 2026-12-03
 tags: [sector, moc, surgical-robotics, medtech]
 status: active
 ---
@@ -8,20 +8,20 @@ status: active
 # Surgical Robotics
 
 ## Active Theses
-- [[Theses/ISRG - Intuitive Surgical]]: Intuitive Surgical (da Vinci 5 upgrade cycle / razor-razorblade recurring revenue / surgical data platform transition)
+- [[Theses/ISRG - Intuitive Surgical]] (monitoring, medium conviction): Intuitive Surgical (da Vinci 5 upgrade cycle / razor-razorblade recurring revenue / surgical data platform transition)
 
 ## Key Industry Questions
-- **Can any challenger close the ~95% US soft-tissue procedure share gap before da Vinci 5's data flywheel makes the moat terminal?** Hugo (FDA-cleared Dec 2025, urology) and Ottava (De Novo submitted Jan 2026, not cleared anywhere) each entered with single-indication clearances against a six-specialty, ~85-instrument, 25-year predicate chain; every year of delay compounds.
+- **Can any challenger close the ~95% US soft-tissue procedure share gap before da Vinci 5's data flywheel makes the moat terminal?** Hugo (urology Dec 2025, then general surgery upper and lower abdomen on 17 Nov 2026, eleven months later) and Ottava (De Novo granted 22 Jul 2026 for ten upper-abdominal general surgery procedures, limited US launch) are now two cleared multi-port challengers with a general-surgery footprint, against a six-specialty, ~85-instrument, 25-year predicate chain; the pace of Hugo's second clearance is faster than the 5–10 year sequential-expansion framing this note carried at April 2026, while thoracic, cardiac and single-port remain uncontested.
 - **Is AI democratization via NVIDIA Isaac for Healthcare the one thing that breaks the ISRG data moat?** ISRG has 3.15M procedures/yr and 20M+ cumulative cases; Hugo has "tens of thousands," Versius ~45K. If Cosmos synthetic data + Omniverse digital twins let J&J, Moon, CMR, and Activ close the performance gap without the patient base, ISRG's most durable asset erodes over 5–10 years.
-- **Does the US regulatory fortress hold?** No Chinese endoscopic robot has FDA clearance; 145% China tariffs make import economics prohibitive. But MicroPort Toumai has an FDA IDE and completed trans-continental telesurgery; the clearance pathway is being actively tested.
+- **Does the US regulatory fortress hold?** No Chinese endoscopic robot has FDA clearance; 145% China tariffs make import economics prohibitive. But MicroPort Toumai has an FDA IDE (no 510(k) found at December 2026), passed 300 global commercial orders in Jun 2026 and guided to its first half-year profit; the clearance pathway is being actively tested.
 
 > [!question] 2026-05-01
 > What is the price per machine / price per procedure delta between chinese competitors and Intuitive's solutions
 
 - **Is architectural separation durable or converging?** Multi-port, single-port, flexible catheter, orthopedic haptic arm, and handheld robotic tools remain architecturally distinct; incumbents dominate within modality (ISRG soft tissue, Stryker ortho, ISRG/Noah endoluminal). Does anyone build a universal platform or does specialization persist?
-- **How much margin is at risk from instrument remanufacturing + antitrust?** Restore Robotics holds 4 FDA 510(k) clearances for remanufactured EndoWrists; hospital buyer class certified in 2024 in California. Deutsche Bank projects 10–15% US instrument revenue erosion by 2028. Does dV5's patent layer confine damage to the Xi base or does the legal theory extend?
-- **Will China's VBP expand to surgical robot consumables?** Consumable VBP rounds have achieved 60–90% price cuts across stents, orthopedic implants, infusion sets. Regional pilots for robot consumables are underway; a national round could gut the ~80% GM instrument economics in ISRG's second-largest growth market.
-- **Does the ASC (ambulatory surgical center) shift reshape the buyer?** CMS added 560 procedures and 35 ancillary services to the ASC Covered Procedures List for CY2026. ASC owner-operators have different capex tolerance, throughput demands, and service model preferences than hospital systems, advantaging modular/portable platforms (Versius, Mako RPS, Distalmotion Dexter) over capital-heavy da Vinci installs.
+- **How much margin is at risk from instrument remanufacturing + antitrust?** Restore Robotics holds 4 FDA 510(k) clearances for remanufactured EndoWrists; the hospital buyer class (certified 2024) settled for $450M plus five years of structural relief including an EndoWrist refurbishment authorisation process (disclosed 20 Oct 2026, court approval pending, preliminary hearing listed for 1 Apr 2027). Deutsche Bank projects 10–15% US instrument revenue erosion by 2028. Does dV5's patent layer confine damage to the Xi base or does the injunctive relief extend the remanufacturing envelope?
+- **Will China's VBP expand to surgical robot consumables?** Consumable VBP rounds have achieved 60–90% price cuts across stents, orthopedic implants, infusion sets. Laparoscopic robots have now been brought into provincial procurement (per Chinese press, December 2026 unverified against primary NHSA notices), domestic brands reportedly won ~63% of public-hospital laparoscopic robot tenders in H1 2026, and ISRG itself announced I&A pricing actions of 3–5% revenue per procedure at constant mix (China from Q4 2026, other regions from H1 2027); a national consumables round could still gut the ~80% GM instrument economics in ISRG's second-largest growth market.
+- **Does the ASC (ambulatory surgical center) shift reshape the buyer?** CMS added 560 procedures and 35 ancillary services to the ASC Covered Procedures List for CY2026, although ISRG management put ASCs at slightly under 10% of US soft-tissue surgery on the Q3 2026 call, with ~70% of that volume affiliated with existing hospital systems (IDNs). ASC owner-operators have different capex tolerance, throughput demands, and service model preferences than hospital systems, advantaging modular/portable platforms (Versius, Mako RPS, Distalmotion Dexter) over capital-heavy da Vinci installs.
 
 ## Industry History
 
@@ -58,7 +58,7 @@ ACOG publicly warned against robotic hysterectomy in 2013; the FDA followed with
 
 The base rate this sets for the category: a safety + regulatory + litigation shock compresses the multiple and stalls placements for roughly two years without breaking the instrument annuity, and the incumbent resets the cycle with the next platform generation.
 
-**Transferability caveat: the reason the base rate may not apply in 2026.** The 2013 shock landed when Intuitive had zero FDA-cleared soft-tissue competitors: a hospital that paused a purchase had no alternative platform to switch to, so deferred demand was recoverable by definition. Hugo cleared in December 2025 and Ottava filed in January 2026. The 2013 observation is drawn from a monopoly regime and should not be assumed to transfer to a contested one; the live test is ISRG's 2026 product-safety cluster (SureForm 30 Gray stapler recall with one death; dV5 foot-pedal Class II recall), where a hesitating buyer now has a cleared alternative in at least one indication. (Recall specifics per [[Theses/ISRG - Intuitive Surgical]] §Mental Models; 2013 event and leasing response per [[Research/2026-07-14 - ISRG - Intuitive Surgical Business Breakdown - deep-dive]].)
+**Transferability caveat: the reason the base rate may not apply in 2026.** The 2013 shock landed when Intuitive had zero FDA-cleared soft-tissue competitors: a hospital that paused a purchase had no alternative platform to switch to, so deferred demand was recoverable by definition. Hugo cleared in December 2025 (general surgery added Nov 2026) and Ottava was authorised in July 2026. The 2013 observation is drawn from a monopoly regime and should not be assumed to transfer to a contested one; the live test is ISRG's 2026 product-safety cluster (SureForm 30 Gray stapler recall with one death; dV5 foot-pedal Class II recall), where a hesitating buyer now has a cleared alternative in general surgery and urology; the Q3 2026 print (US da Vinci procedure growth slowed to 10% from 12% in Q2 and 14% in Q1, against ~14% worldwide) is the first quarter in which that test can be read, and the 2013 pattern of multiple compression without annuity damage has so far held on the instrument line (I&A +18%). (Recall specifics per [[Theses/ISRG - Intuitive Surgical]] §Mental Models; 2013 event and leasing response per [[Research/2026-07-14 - ISRG - Intuitive Surgical Business Breakdown - deep-dive]].)
 
 ### Platform evolution (2003–2024): S → Si → Xi → dV5 — planned obsolescence as strategy
 Each generation introduced architectural features that reset the competitive baseline before patents expired on the prior generation:
@@ -66,7 +66,7 @@ Each generation introduced architectural features that reset the competitive bas
 - **da Vinci Si (2009–2014)**: dual-console training, improved optics.
 - **da Vinci Xi (2014–2024)**: overhead boom architecture enabling multi-quadrant access, thinner arms, 68+ patent families. Still the most widely deployed platform globally.
 - **da Vinci SP (2018–)**: single-port architecture, expanded from urology-only at launch to six specialty categories by 2025 (urology, colorectal, thoracic, transoral, +Dec 2025: inguinal hernia, cholecystectomy, appendectomy).
-- **da Vinci 5 (FDA cleared Mar 2024)**: 10,000x computing uplift, force feedback haptics (first in 20+ years of robotic surgery), OTA software via Network CCM, Case Insights AI analytics, fresh patent layer. Cardiac cleared Jan 2026 (~160K US procedure TAM). ~1,500 dV5 installed by Q1 2026 (up from 1,232 at year-end 2025).
+- **da Vinci 5 (FDA cleared Mar 2024)**: 10,000x computing uplift, force feedback haptics (first in 20+ years of robotic surgery), OTA software via Network CCM, Case Insights AI analytics, fresh patent layer. Cardiac cleared Jan 2026 (~160K US procedure TAM). ~1,500 dV5 installed by Q1 2026 (up from 1,232 at year-end 2025) and more than 2,000 by Q3 2026 (315 of 546 Q3 placements; dV5 plus SP were 65% of placements).
 
 ### Patent cliff and new-entrant wave (2016–2025)
 Intuitive's earliest foundational patents began expiring 2016. Post-2019 new-entrant cadence:
@@ -76,9 +76,9 @@ Intuitive's earliest foundational patents began expiring 2016. Post-2019 new-ent
 - 2023: Noah Medical Galaxy FDA cleared (bronchoscopy); CMR Versius De Novo cleared October 2024.
 - 2024: Virtual Incision MIRA De Novo cleared (Feb), first miniaturized robot; Distalmotion Dexter De Novo cleared (Q4, inguinal hernia); Karl Storz acquires Asensus for $0.35/share (Aug).
 - 2025: Hugo FDA cleared for urology (Dec 3, 2025); Versius Plus 510(k) cleared for cholecystectomy (Dec 17, 2025); CMR raised $200M for US entry (Apr); Cornerstone Robotics $200M raise (Apr); Distalmotion cholecystectomy (May) and hysterectomy (Oct) clearances.
-- 2026: Ottava De Novo submitted (Jan); Edge Medical HKEX IPO at HKD 43.24/share raising HK$1.12B (Jan 8); dV5 cardiac FDA cleared (Jan); Hugo first US commercial case at Cleveland Clinic (Feb 17); Toumai surpasses 200 global commercial orders (Feb).
+- 2026: Ottava De Novo submitted (Jan) and granted (Jul 22); Edge Medical HKEX IPO at HKD 43.24/share raising HK$1.12B (Jan 8); dV5 cardiac FDA cleared (Jan); Hugo first US commercial case at Cleveland Clinic (Feb 17); Toumai surpasses 200 global commercial orders (Feb) and 300 (Jun); Versius Plus US launch (Mar); Medtronic files Hugo general surgery and gynaecology 510(k)s (Jun 3); Stryker takes ~$400M preferred stake in CMR with an option on the remaining equity and exclusive US sales agency (Oct 12); ISRG settles the hospital antitrust class for $450M (Oct 20); Hugo cleared for general surgery (Nov 17).
 
-The structural insight: **every new entrant arrived with a single-indication clearance against a multi-specialty incumbent**; the 25-year predicate chain proved the binding constraint, not hardware engineering.
+The structural insight: **every new entrant arrived with a single-indication clearance against a multi-specialty incumbent**; the 25-year predicate chain proved the binding constraint, not hardware engineering. Hugo's general-surgery clearance eleven months after its urology debut (an expanded 510(k) building on the December 2025 predicate) shows the constraint loosens once the first De Novo or 510(k) is banked, so the breadth gap is closing indication-by-indication faster than the earlier 5–10 year estimate.
 
 ## Architectural Taxonomy
 
@@ -97,7 +97,7 @@ Surgical robotics is five architecturally distinct sub-industries that mostly do
 ## Competitive Dynamics
 
 ### The paradox: crowded and concentrated
-At least **8 soft-tissue robotic systems hold US FDA clearance** (da Vinci, Hugo, Versius, Senhance/LUNA, MIRA, Maestro, Dexter, Galaxy as endoluminal; Ottava pending), yet **ISRG performs ~95% of US robotic soft-tissue procedures**. The paradox resolves through procedural breadth compounding: more procedures → more clinical evidence → more trained surgeons → more system sales → more instruments → more R&D → more new indications.
+At least **9 soft-tissue robotic systems hold US FDA clearance** (da Vinci, Hugo, Ottava, Versius, Senhance/LUNA, MIRA, Maestro, Dexter, Galaxy as endoluminal), yet **ISRG performs ~95% of US robotic soft-tissue procedures**. The paradox resolves through procedural breadth compounding: more procedures → more clinical evidence → more trained surgeons → more system sales → more instruments → more R&D → more new indications.
 
 ### Penetration ceilings (US, 2025)
 
@@ -111,21 +111,21 @@ At least **8 soft-tissue robotic systems hold US FDA clearance** (da Vinci, Hugo
 
 72.6% of US hospitals had at least one surgical robot in 2023 (up from 54.3% in 2021). The TAM expansion story rests on the ~55–75% of procedures in each specialty that remain laparoscopic or open.
 
-### US competitive landscape (April 2026)
+### US competitive landscape (December 2026; unrefreshed rows carry April 2026 data)
 
 | System | Status | US clearances | Architecture | Key differentiator |
 |---|---|---|---|---|
-| **da Vinci Xi / 5 / SP / Ion** (ISRG) | 11,395 installed; 1,500 dV5 | 6 specialties multi-port; 6 specialties SP; bronchoscopy | Multi-port + SP + flex | Data flywheel (20M+ cases); 85+ instruments; force feedback dV5 |
-| **Hugo RAS** (Medtronic) | FDA Dec 2025; first case Feb 17 2026 | Urology only | Multi-port (4 mobile arm carts) | LigaSure bundle + Touch Surgery AI; modular arms across ORs |
-| **Ottava** (J&J) | De Novo submitted Jan 2026 | Pending (general surgery upper abdomen) | Multi-port (table-integrated arms) | Twin Motion (patient-robot sync repositioning); Ethicon instruments |
-| **Versius Plus** (CMR Surgical) | 510(k) Dec 2025; US launch 2026 | Cholecystectomy | Multi-port (modular cart-based) | Portable, no dedicated OR; vLimeLite NIR fluorescence |
+| **da Vinci Xi / 5 / SP / Ion** (ISRG) | 12,094 installed (Sep 2026; 6,807 US); 2,000+ dV5; 1,152 Ion | 6 specialties multi-port; 6 specialties SP; bronchoscopy | Multi-port + SP + flex | Data flywheel (20M+ cases); 85+ instruments; force feedback dV5 |
+| **Hugo RAS** (Medtronic) | FDA Dec 2025; first case Feb 17 2026; general surgery Nov 17 2026 | Urology; general surgery (upper and lower abdomen incl. cholecystectomy, RYGB, ventral and inguinal hernia, appendectomy); gynaecology 510(k) filed Jun 2026, outcome unverified | Multi-port (4 mobile arm carts) | LigaSure bundle + Touch Surgery AI; modular arms across ORs |
+| **Ottava** (J&J) | De Novo granted Jul 22 2026; limited US launch (first install Memorial Hermann) | 10 upper-abdominal general surgery procedures; inguinal hernia IDE ongoing | Multi-port (table-integrated arms) | Twin Motion (patient-robot sync repositioning); Ethicon instruments |
+| **Versius Plus** (CMR Surgical) | 510(k) Dec 2025; US launch Mar 2026; Stryker exclusive US sales agent and ~$400M preferred investor (Oct 2026) | Cholecystectomy; gynaecology 510(k) filed | Multi-port (modular cart-based) | Portable, no dedicated OR; vLimeLite NIR fluorescence; Stryker hospital and ASC channel |
 | **Dexter** (Distalmotion, CH) | De Novo Q4 2024 | Inguinal hernia, cholecystectomy, hysterectomy | Multi-port (compact, table-side) | Reusable instruments; targets ASCs; $150M raise 2025 |
 | **MIRA** (Virtual Incision) | De Novo Feb 2024 | Colectomy | Miniaturized single-incision (2 lbs) | Fits in any OR; spaceMIRA tested on ISS |
 | **Maestro + ScoPilot** (Moon) | 510(k) Jun 2024 + Mar 2025 | Laparoscopy augmentation | Tool augmentation | AI scope control (Holoscan); PCCP for AI updates |
 | **Senhance / LUNA** (Karl Storz) | Cleared; LUNA in dev | General, gyn, urology (legacy Senhance) | Multi-port | European installed base via Karl Storz |
 | **Galaxy** (Noah Medical) | FDA 2023 | Bronchoscopy | Flex catheter | 96.7% dx yield (MATCH 2); disposable scope, but FDA warning letter Apr 2025 (CMS #702414) |
 | **Maestro / Monarch** (J&J) | Cleared | Bronchoscopy, urology (kidney stones 2026) | Flex catheter | NVIDIA simulation partnership for MONARCH Urology |
-| **Mako + RPS** (Stryker) | Mako cleared 2013; RPS Aug 2025, first cases Jan 2026 | Ortho (6 indications) | Haptic arm + handheld | 3,000+ Mako installed; 1.5M procedures; RPS targets ASCs |
+| **Mako + RPS** (Stryker) | Mako cleared 2013; RPS Aug 2025, first cases Jan 2026 | Ortho (6 indications); soft tissue via Versius agency | Haptic arm + handheld | 3,000+ Mako installed at April 2026; 1.5M procedures; RPS targets ASCs |
 | **ActivSight / ActivEdge** (Activ Surgical) | Cleared | Imaging overlay | Hardware-agnostic AI | Works with any scope/robot; NVIDIA Holoscan |
 
 ### Chinese market bifurcation
@@ -137,17 +137,17 @@ Two tiers are separating:
 
 | Player | HQ | 2026 status | International footprint |
 |---|---|---|---|
-| **MicroPort MedBot (Toumai)** | Shanghai | 200+ commercial orders (Feb 2026), ~130 systems installed, ~50 countries; Revenue +114.2% YoY to ¥551.1M (FY25); FDA IDE received; completed Orlando→Angola trans-continental telesurgery (Jun 2025) | India (14), Brazil (10+), Belt and Road markets |
+| **MicroPort MedBot (Toumai)** | Shanghai | 300+ commercial orders (Jun 2026; 200+ in Feb); ~130 systems installed at Feb 2026, ~50 countries; Revenue +114.2% YoY to ¥551.1M (FY25), overseas 73%; H1 2026 profit alert guided revenue +200–230% and first half-year net profit of RMB 28–40M (preliminary, interim results not verified); FDA IDE received, no 510(k) found; completed Orlando→Angola trans-continental telesurgery (Jun 2025) | India (14), Brazil (10+), Belt and Road markets |
 | **Shenzhen Edge Medical** | Shenzhen | HKEX Main Board IPO Jan 8 2026, HKD 43.24/share, HK$1.12B raised; 61 global orders across 20+ countries mid-2025; CE MDR on SP1000/MSP2000 (Oct 2025) | Europe, ASEAN, LATAM |
 | **KangDuo / Sagebot** | Beijing | CE MDR Dec 2025 | India, Saudi Arabia, Indonesia, Central Asia |
 | **Cornerstone Robotics (Sentire)** | Hong Kong | $200M Series D+ (2025); UK clinical trials at Portsmouth NHS Trust (Jun 2025); Hong Kong Investment Corp backing | UK, Netherlands, China |
 
-The competitive threat to ISRG is geographic: US (67% of ISRG revenue) is insulated by 145% tariffs and the FDA gap; EU/EM growth, where Chinese players have CE MDR, is where ISRG's international acceleration narrative is tested.
+Domestic brands reportedly took ~63% of public-hospital laparoscopic robot tenders in H1 2026 (from >50% in 2025; Chinese-language press, not verified against tender data), and ISRG disclosed China tender delays and policy-driven I&A price reductions on its Q3 2026 call. The competitive threat to ISRG is geographic: US (67% of ISRG revenue) is insulated by 145% tariffs and the FDA gap; EU/EM growth, where Chinese players have CE MDR, is where ISRG's international acceleration narrative is tested.
 
 ### Durability asymmetry
 Competitors must cross three sequential moats:
 1. **Hardware parity**: solved by Hugo, Ottava, Versius, Toumai against Xi baseline.
-2. **Procedural breadth**: each indication requires separate FDA clearance. Hugo needs 5–10 years to reach da Vinci's six-specialty, 85-instrument footprint.
+2. **Procedural breadth**: each indication requires separate FDA clearance. Hugo has two (urology, general surgery) after eleven months and still lacks thoracic, cardiac and single-port against da Vinci's six-specialty, 85-instrument footprint; the 5–10 year estimate carried at April 2026 now looks long for the benign multi-port specialties and intact only for cardiac, thoracic and SP.
 3. **Data network effect**: ISRG has 20M+ cases; Hugo "tens of thousands"; Versius ~45K. Two orders of magnitude gap; PCCP framework rewards incumbents with existing regulatory relationships.
 
 ## Product Level Analysis
@@ -160,24 +160,24 @@ The most significant platform shift since Xi, built to transform ISRG from hardw
 - **Over-the-air updates via Network CCM**: SaaS-like continuous improvement.
 - **~85 instruments** compatible across dV5/Xi/X (70 multi-port + 14 SP-specific + dV5-exclusive force-sensing).
 - **Six surgical categories**: urologic, gynecologic, general laparoscopic, thoracoscopic, cardiac (Jan 2026), transoral.
-- **Installed**: ~1,500 systems, ~13,000 surgeons as of Q1 2026. 431 system placements Q1 2026 (vs 367 Q1 2025).
-- **International**: CE Mark July 2025 (urology, gyn, general lap); South Korea late 2025; Japan 2026 phased.
+- **Installed**: 2,000+ systems and 18,000+ surgeons at Q3 2026 (~1,500 and ~13,000 at Q1 2026). 315 dV5 of 546 total placements in Q3 2026 (placements +28% YoY); FDA cleared surgeon-initiated tool eject and multi-arm targeting.
+- **International**: CE Mark July 2025 (urology, gyn, general lap), extended Sep 2026 to adult cardiac and force-feedback instruments; South Korea late 2025; Japan 2026 phased.
 
 ### Hugo RAS (Medtronic)
 - **Architecture**: 4 independently mobile arm carts: modular, can share arms across ORs; larger OR footprint than da Vinci boom.
-- **FDA urology cleared Dec 3, 2025** (prostatectomy, nephrectomy, cystectomy; ~230K US procedures/yr); first commercial case Cleveland Clinic Feb 17, 2026.
+- **FDA urology cleared Dec 3, 2025** (prostatectomy, nephrectomy, cystectomy; ~230K US procedures/yr); first commercial case Cleveland Clinic Feb 17, 2026. **General surgery cleared Nov 17, 2026** (cholecystectomy, Roux-en-Y bypass, ventral hernia, small bowel resection, inguinal hernia, appendectomy).
 - **Expand URO IDE**: largest ever completed for multi-port robotic urology in US; met primary safety/effectiveness endpoints.
-- **Hernia IDE**: 193 participants, zero mid-procedure conversions to traditional surgery; FDA submission pending.
-- **Gyn IDE** initiated Oct 2025.
+- **Hernia IDE**: 193 participants, zero mid-procedure conversions to traditional surgery; folded into the Nov 2026 general-surgery clearance.
+- **Gyn**: IDE initiated Oct 2025; 510(k) submitted Jun 3, 2026 alongside general surgery; clearance not verified at December 2026.
 - **International**: CE Mark across 35+ countries for urology, gyn, general surgery; tens of thousands of cases since 2021.
 - **Competitive wedge**: Bundling with LigaSure vessel sealer (industry-first robotic, CE July 2025), Touch Surgery AI ecosystem, Medtronic portfolio (cardiac implants etc.) for CFO-level "total hospital" discounts.
 
 ### Ottava (J&J)
 - **Architecture**: **Table-integrated arms**, the only major competitor with this design; arms deploy and stow beneath a standard surgical table.
 - **Twin Motion**: Synchronized patient-robot repositioning during surgery without re-docking, genuinely novel for multi-quadrant cases.
-- **De Novo submitted Jan 2026** for general surgery upper abdomen (gastric bypass, gastric sleeve, small bowel resection, hiatal hernia). Second IDE for inguinal hernia approved late 2025.
+- **De Novo granted Jul 22, 2026** (submitted Jan 2026) for ten upper-abdominal general surgery procedures (gastric bypass, gastrectomy, cholecystectomy, splenectomy, gastric sleeve, small bowel resection, appendectomy, lysis of adhesions, fundoplication, hiatal hernia). Limited US launch with select customers; inguinal hernia IDE still running. J&J claims a 30–50% smaller footprint than conventional robots (company claim).
 - **Ethicon integration**: Exclusively uses J&J's Ethicon instruments; leverages decades of hospital familiarity.
-- **Analyst FDA timeline**: Leerink late 2026; JPMorgan 2028+. Not cleared anywhere in the world.
+- **Analyst FDA timeline**: Leerink (late 2026) proved closer than JPMorgan (2028+); cleared in the US ahead of any other jurisdiction found.
 - **AI**: NVIDIA Isaac for Healthcare partnership (Oct 2025): using Omniverse digital twins for simulation and Cosmos synthetic data for clinical workflow optimization.
 
 ### Versius Plus (CMR Surgical)
@@ -185,7 +185,7 @@ The most significant platform shift since Xi, built to transform ISRG from hardw
 - **Architecture**: Compact, modular cart-based arms; switch between robotic and non-robotic procedures in same OR.
 - **Differentiation**: vLimeLite NIR fluorescence imaging (ICG dye highlighting blood flow), first advanced-energy instrument (ultrasonic dissector); digital data platform.
 - **International**: 45,000+ procedures globally, second-most-used soft-tissue robot after da Vinci; urology, gyn, general, thoracic, colorectal in international markets.
-- **Capital**: $200M raised Apr 2025 for US entry; 2026 US commercial launch.
+- **Capital and channel**: $200M raised Apr 2025 for US entry; US launch Mar 2026; Stryker took a ~$400M preferred stake with an option to acquire the remaining equity and became exclusive US sales agent (Oct 12, 2026), CMR keeping development and ex-US commercialisation. First soft-tissue entry for Stryker, and the ASC-oriented modular design now rides Stryker's hospital and ASC sales force.
 
 ### Ion (ISRG, flexible endoluminal)
 - **84.2% diagnostic yield** vs Monarch 71.0% in head-to-head retrospective studies; 37-min median procedure time (Monarch 70 min); 1.0% pneumothorax rate (Monarch 4.3%).
@@ -194,7 +194,7 @@ The most significant platform shift since Xi, built to transform ISRG from hardw
 - **Strategic vision**: Diagnose with Ion → resect with da Vinci in same anesthetic event: pathway-level competitive advantage no disjointed platform can match; bridge into thoracic surgery.
 
 ### Toumai (MicroPort MedBot)
-- **NMPA Jan 2022**; **200+ global commercial orders Feb 2026** (doubled from 100 in Oct 2025); ~130 systems installed across ~50 countries.
+- **NMPA Jan 2022**; **300+ global commercial orders Jun 2026** (200+ Feb 2026, 100 Oct 2025); ~130 systems installed across ~50 countries at Feb 2026.
 - **FY2025 revenue ¥551.1M (+114.2% YoY)**; only company covering 5 subsectors (endoscopic, orthopedic, vascular, natural orifice, percutaneous).
 - **FDA IDE received**; completed FDA-IDE-approved Orlando → Angola trans-continental telesurgery Jun 2025: technological leadership in 5G/satellite telesurgery.
 - **Clinical evidence**: 8 RCTs showing non-inferiority vs da Vinci in lobectomy, gastrectomy, nephrectomy, but sample sizes small (541 total patients).
@@ -324,14 +324,14 @@ Clinical evidence is the durable defense layer beneath patents and surgeon train
 - **GLP-1 era surgical volume base rates**: all extant clinical evidence predates the bariatric volume collapse; population baselines for benchmark studies are shifting.
 - **Direct head-to-head challenger vs da Vinci RCTs**: almost none exist outside Toumai's 8 small RCTs (541 patients total) and Edge Medical's partial nephrectomy non-inferiority study.
 
-### Pivotal IDE pipeline (April 2026)
+### Pivotal IDE pipeline (December 2026)
 
 | System | Indication | Trial status | Expected read-out |
 |---|---|---|---|
-| Hugo (Medtronic) | Hernia | Enrollment complete (193 patients, zero conversions) | FDA submission 2026 |
-| Hugo | Gynecology | Enrolling (Oct 2025 IDE start) | 2027 |
-| Ottava (J&J) | General surgery upper abdomen | De Novo submitted Jan 2026 | 2026–2028 (Leerink late 2026; JPM 2028+) |
-| Ottava | Inguinal hernia | IDE approved late 2025 | 2027–2028 |
+| Hugo (Medtronic) | Hernia / general surgery | Cleared Nov 17, 2026 (193-patient IDE, zero conversions) | Done; real-world data from 2027 |
+| Hugo | Gynecology | 510(k) submitted Jun 3, 2026 | Clearance outcome unverified |
+| Ottava (J&J) | General surgery upper abdomen | De Novo granted Jul 22, 2026 | Limited US launch; Q4 2026 and 2027 install cadence |
+| Ottava | Inguinal hernia | IDE ongoing | 2027–2028 |
 | Mako RPS | TKA, expansion | Limited market release Feb 2026 | Iterative real-world data |
 | Toumai | Multiple: FDA IDE | Active | 2027+ |
 
@@ -433,7 +433,7 @@ CMS CY2026 ASC Final Rule (Nov 21, 2025):
 ASCs have different economics than hospitals: higher throughput, lower capex tolerance, physician-owner influence on purchasing. This **advantages modular/portable/handheld systems**: Distalmotion Dexter (positioning for ASCs), CMR Versius (no dedicated OR), Stryker Mako RPS (lighter handheld), Virtual Incision MIRA (2 lbs, any OR). **Disadvantages da Vinci**: $1.5–2.5M system + ORs engineered around boom architecture is a mismatch for high-throughput ASC economics.
 
 ### 4. China VBP expansion — the highest-impact policy risk
-Volume-Based Procurement precedent (2019–2024): coronary stents -90%, orthopedic implants -80%, infusion sets -70%, dental/ophthalmic -60%. **6th national round announced in NHSA's 2025 plan.** Surgical robot capital equipment not yet targeted nationally; **regional pilots for consumables are underway.** If consumables fall into a VBP round, Intuitive-Fosun JV instruments (historically ~80% GM) face existential pricing pressure; Fosun insulation helps but bidding against Edge Medical at 30–40% discount is margin-destructive. This is the highest expected-value risk to the ISRG recurring revenue model.
+Volume-Based Procurement precedent (2019–2024): coronary stents -90%, orthopedic implants -80%, infusion sets -70%, dental/ophthalmic -60%. **6th national round announced in NHSA's 2025 plan.** Surgical robot capital equipment not yet targeted nationally; laparoscopic robots have been brought into provincial procurement (Chinese press, unverified against primary notices) and NHSA set national pricing categories for robot-assisted surgery in Jan 2026 by degree of robot participation rather than brand. ISRG has pre-empted with I&A pricing actions of 3–5% per procedure (China from Q4 2026, elsewhere H1 2027). If consumables fall into a VBP round, Intuitive-Fosun JV instruments (historically ~80% GM) face existential pricing pressure; Fosun insulation helps but bidding against Edge Medical at 30–40% discount is margin-destructive. This is the highest expected-value risk to the ISRG recurring revenue model.
 
 ### 5. GLP-1 second-order effects — contained but extending
 - **Bariatric surgery decline**: Mass General Brigham (Oct 2024) documented **25.6% decrease in bariatric surgery** and **132.6% increase in GLP-1 prescriptions** (H2 2022 → H2 2023). Vault thesis data: bariatric -46.4% Q4 2022–Q3 2025 (sleeve gastrectomy -50%, gastric bypass -44%).
@@ -444,14 +444,14 @@ Volume-Based Procurement precedent (2019–2024): coronary stents -90%, orthoped
 ### 6. Instrument remanufacturing + antitrust — near-term margin risk
 - **Restore Robotics**: 4 FDA 510(k) clearances for remanufactured da Vinci Xi instruments (added cautery hook + spatula Mar 2026). ISRG granted contractual approval for Restore to remanufacture any EndoWrist under a cleared 510(k).
 - **Surgical Instrument Service v. Intuitive**: Jan 28, 2025: Judge Martínez-Olguín **dismissed SIS's aftermarket claims** (Intuitive win). Per 9th Circuit Epic precedent, SIS failed to prove a separate EndoWrist aftermarket.
-- **Hospital buyer class action**: Martínez-Olguín is also presiding over health provider class action (filed May 2021, alleging anticompetitive contracts inflated prices). **Class certified in 2024**. Still active as of Apr 2026.
+- **Hospital buyer class action**: filed May 2021 alleging anticompetitive contracts inflated prices; class certified 2024; **settled Oct 2026 for $450M plus five years of structural relief** (incl. EndoWrist refurbishment authorisation process), subject to court approval.
 - **Deutsche Bank projection**: Remanufactured instruments could erode US instrument sales 10–15% by 2028.
 - **ISRG counter**: dV5 force-sensing instruments carry fresh patents and more complex encryption; confines remanufacturers to shrinking Xi base.
 
 ### 7. Tariffs and manufacturing geography
 - **90% of ISRG instrument/accessory production in Mexicali, Mexico**; 25% tariff on Mexican imports = direct hit.
-- 2026 ISRG guidance includes **1.2% of revenue tariff drag**.
-- Mitigation: New Bulgaria and Germany facilities under build.
+- 2026 ISRG guidance now includes **~0.9% of revenue tariff drag** (from 1.2% at April 2026), excluding recognised IEEPA refunds ($28M pre-tax in Q3).
+- Mitigation: New Bulgaria and Germany facilities under build; Ion plant in Penang, Malaysia planned for 2028.
 - **Section 232 investigation** into medical devices could expand tariffs further.
 - **145% China tariffs** make Chinese surgical robot import economics prohibitive; US market insulation holds.
 
@@ -470,7 +470,7 @@ Regulatory pathway asymmetry is the single most underappreciated structural moat
 | **De Novo** (novel systems: Hugo, Ottava, Versius, MIRA, Dexter) | 12–24+ months | ~$162K | Creates new predicate | Bears full time/cost burden; later entrants can reference the De Novo predicate |
 | **PCCP** (AI-enabled devices, final guidance Dec 2024) | Integrated with 510(k)/De Novo/PMA | N/A | Pre-approved modification envelope | Massive: continuous AI model updates without new submission; advantages players with established FDA relationships |
 
-**Consequence**: Hugo's December 2025 urology clearance is a clearance for 3 specific procedures, not a platform endorsement. Each additional indication (hernia, gyn, thoracic, cardiac) requires separate clinical evidence + IDE + submission. At typical surgical robot review cadence, Hugo needs 5–10 years of sequential expansions to approach da Vinci's six-specialty footprint. **By then, dV5 Case Insights will have accumulated another decade of procedural data no competitor can replicate.**
+**Consequence**: Hugo's December 2025 urology clearance covered 3 specific procedures; each additional indication (hernia, gyn, thoracic, cardiac) still requires separate clinical evidence + IDE + submission, but the November 2026 general-surgery clearance (six named procedure groups, 510(k), eleven months after the first De Novo-equivalent entry) shows a challenger with a completed IDE and an existing predicate can bank a specialty in under a year, so the 5–10 year estimate for the full six-specialty footprint now applies mainly to cardiac, thoracic and single-port. **dV5 Case Insights still accumulates procedural data no competitor can replicate, which moves the weight of the moat argument from the clearance pathway towards the data layer and the surgeon-training standard.**
 
 ## Patent Landscape
 
@@ -495,12 +495,12 @@ The IP estate is the structural foundation beneath the regulatory moat: patent e
 4. **Surgical AI and Case Insights ML**: newest patent layer; dV5-exclusive computational advantages. Patents on application-specific surgical AI inferencing pipelines, not on general ML methods.
 5. **Trademark / surgeon network / training certification**: non-IP defensive layer; "Trained at Intuitive" certification is ungenerable by competitors and survives all patent expirations.
 
-### Active litigation watchpoints (April 2026)
+### Active litigation watchpoints (December 2026)
 
 | Case | Status | Significance |
 |---|---|---|
-| **SIS v. Intuitive** | Dismissed Jan 2025 (9th Circuit Epic precedent) | Aftermarket antitrust theory failed; precedent supports ISRG service contract structure |
-| **Larkin et al. v. Intuitive** (hospital buyer class) | Class certified 2024; active under Judge Martínez-Olguín | Tests anticompetitive contract claims; ongoing: material risk if class wins damages or injunction |
+| **SIS v. Intuitive** | Aftermarket claims dismissed Jan 2025 (9th Circuit Epic precedent); a separate SIS case reportedly continues | Aftermarket antitrust theory failed on that claim; precedent supports ISRG service contract structure |
+| **In re Da Vinci Surgical Robot Antitrust Litigation** (hospital buyer class, ~2,200 hospitals and surgery centres) | Settlement agreed Oct 2026: $450M ($347M after tax, booked in Q3 SG&A) plus five years of structural relief including an EndoWrist refurbishment authorisation process; preliminary approval hearing listed 1 Apr 2027; no admission of liability | Caps the damages tail but concedes an authorised remanufacturing route; objections or appeals could alter terms |
 | **Restore Robotics v. Intuitive** | Resolved 2024: contractual arrangement | Restore can remanufacture under cleared 510(k); Xi patent layer determines economics envelope |
 
 ### IP-related strategic questions
@@ -575,49 +575,48 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 
 ## Investor Heuristics
 
-### What is priced in (April 2026)
+### What is priced in (April 2026, rows annotated for December 2026)
 
 | Narrative | Consensus view | Implied expectation |
 |---|---|---|
 | dV5 data flywheel | Validated | ~45× fwd P/E (down from ~70× historical peak but well above medtech average ~25×) |
 | Chinese threat to international | Partially priced | ISRG down ~20% YTD (2026); Chinese domestics gaining international share |
-| Instrument remanufacturing | Discounted | Xi patent cliff priced, dV5 protection priced |
+| Instrument remanufacturing | Discounted | Xi patent cliff priced, dV5 protection priced; $450M settlement (Oct 2026) removes the damages tail |
 | GLP-1 second-order | Not well priced | Analyst models assume bariatric-contained; hernia/general surgery second-order not modeled |
-| VBP China consumables | Not priced | Regional pilots underway but no national round priced into ISRG international growth |
-| Hugo + Ottava competitive arrival | Priced as "eventual" threat | Assumes 5–10 year catch-up timeline, procedural breadth gap persists |
+| VBP China consumables | Not priced | Provincial robot procurement and 3–5% ISRG I&A price actions announced; no national consumables round priced into ISRG international growth |
+| Hugo + Ottava competitive arrival | Priced as "eventual" threat (April 2026) | Both now cleared in general surgery (Jul, Nov 2026); US da Vinci procedure growth already 10% in Q3 vs 14% in Q1; the 5–10 year catch-up timeline needs re-testing for benign multi-port |
 | ASC shift | Partially priced | Modular/handheld players (Dexter, Mako RPS) accruing value; ISRG implications under-modeled |
 
-### Analyst snapshot (April 2026)
+### Analyst snapshot (December 2026; April 2026 where stated)
 
 | Firm / metric | Value | Notes |
 |---|---|---|
-| ISRG current price | ~$465 | -20% YTD; -24% from Jan 2025 ATH $610 |
-| ISRG market cap | $165B | |
-| ISRG fwd P/E (2026) | 45–46× | Industry avg 25×; still premium |
-| Consensus target | ~$615 | Median of 44 analysts |
-| Analyst ratings | 24 Buy / 9 Hold / 2 Sell | |
-| Citi target | $590 | Upgrade to Buy March 2026 |
-| 2026 procedure guide | 13.5–15.5% (up from 13–15%) | Moderating from 17% Q1 2026 |
-| 2026 GM guide | 67.5–68.5% (up from 66–67%) | Tariff drag 1.2% of revenue |
-| Stryker fwd P/E | ~24× | Diversified orthopedic/soft-tissue base |
-| Medtronic fwd P/E | ~27× | Portfolio breadth; Hugo upside embedded |
-| J&J fwd P/E | ~16× | Pharma + devices; Ottava speculative |
+| ISRG price / market cap | ~$480 / ~$170B (5 Nov 2026, Trefis); other snapshots $399–480, $124–170B | Live quote not verified; 52-week high ~$604; ~$465 at April 2026 |
+| ISRG fwd P/E | ~36.5× on one Yahoo snapshot (undated); 45–46× at April 2026 | Industry avg ~25× at April 2026; still premium |
+| Consensus target | ~$483–488 (StockAnalysis, Google Finance, Dec 2026; low $324–366, high $685) | ~$615 at April 2026; Oppenheimer Outperform $500 (Aug 2026) |
+| Analyst ratings | "Buy" consensus (34 analysts, StockAnalysis) | 24 Buy / 9 Hold / 2 Sell at April 2026 |
+| 2026 procedure guide | 14–15%, nearer midpoint (Oct 2026) | 13.5–15.5% at April 2026; US da Vinci growth 10% in Q3 vs 14% in Q1 |
+| 2026 non-GAAP GM guide | 68.7–69.3% (Oct 2026) | 67.5–68.5% at April 2026; ~0.9% tariff impact; Q3 GM 69.9% incl. $28M tariff refund |
+| Q3 2026 | Revenue $3.05B (+22%), I&A +18% to $1.80B, non-GAAP EPS $3.00; $2.94B buyback in quarter | Recurring revenue 84% of total |
+| Stryker fwd P/E | ~24× (April 2026) | Diversified orthopedic base; CMR stake adds soft tissue |
+| Medtronic fwd P/E | ~27× (April 2026) | Portfolio breadth; Hugo upside embedded |
+| J&J fwd P/E | ~16× (April 2026) | Pharma + devices; Ottava now cleared, limited launch |
 
 ### Non-consensus insights from this sector research
 
-1. **Architectural specialization → modality monopoly is the stable equilibrium on a 3–5 year horizon. The 15-year view carries three structural erosion paths the market does not price.** Attempts to build horizontal platforms across multi-port + single-port + flex + ortho have failed historically; within-modality dominance (ISRG soft-tissue 95% US, Stryker Mako ortho, ISRG Ion endoluminal) has held for two decades. Ion's monopolization of the diagnostic-therapeutic pathway is a case study the market has not priced. **But three 7–15 year convergence vectors visible as of GTC 2026 qualify the equilibrium**: (a) **KUKA/Midea industrial pathway**: Midea (China) owns 100% of KUKA post-2022 delisting, KUKA China revenue +59% YoY, LBR Med medical-certified since 2015 with deliberate component-supplier posture reversible under Chinese state-sponsored surgical-champion policy that could fuse Midea/KUKA with MicroPort MedBot / Edge Medical / Cornerstone into a vertically integrated Belt-and-Road platform. (b) **Platform-layer Physical AI convergence**: GTC 2026 NVIDIA coalition lumps ABB/FANUC/KUKA/Yaskawa (industrial, 2M+ installed robots) alongside ISRG/CMR/J&J/Medtronic/Moon/Rob Surgical (surgical) on the same Isaac/GR00T/Cosmos/Omniverse stack; the AI infrastructure that took ISRG 20 years to build becomes commodity for any hospital-adjacent robotics player. (c) **Stryker Mako RPS (Feb 2026 LMR) AccuStop technology explicitly positioned to "reduce soft tissue damage"**: Stryker's first soft-tissue-aware messaging from an ortho-native platform targeting the ASC channel, consistent with CEO Lobo's multi-year unannounced soft-tissue ambitions. Lowest-probability humanoid creep (Figure, Agility, AGIBOT, Skild AI in same GTC coalition) is a 10–15 year path with zero current regulatory pathway. Cumulative 7-year probability of meaningful industrial-path share displacement of ISRG soft-tissue dominance: ~15–25% vs stock-implied ~5–10%, a tail-risk mispricing that stacks on top of GLP-1 second-order (Heuristic #7), NVIDIA-Switzerland data-convergence (Heuristic #3), and China-VBP + ASC-shift headwinds already partially priced.
+1. **Architectural specialization → modality monopoly is the stable equilibrium on a 3–5 year horizon. The 15-year view carries three structural erosion paths the market does not price.** Attempts to build horizontal platforms across multi-port + single-port + flex + ortho have failed historically; within-modality dominance (ISRG soft-tissue 95% US, Stryker Mako ortho, ISRG Ion endoluminal) has held for two decades. Ion's monopolization of the diagnostic-therapeutic pathway is a case study the market has not priced. **But three 7–15 year convergence vectors visible as of GTC 2026 qualify the equilibrium**: (a) **KUKA/Midea industrial pathway**: Midea (China) owns 100% of KUKA post-2022 delisting, KUKA China revenue +59% YoY, LBR Med medical-certified since 2015 with deliberate component-supplier posture reversible under Chinese state-sponsored surgical-champion policy that could fuse Midea/KUKA with MicroPort MedBot / Edge Medical / Cornerstone into a vertically integrated Belt-and-Road platform. (b) **Platform-layer Physical AI convergence**: GTC 2026 NVIDIA coalition lumps ABB/FANUC/KUKA/Yaskawa (industrial, 2M+ installed robots) alongside ISRG/CMR/J&J/Medtronic/Moon/Rob Surgical (surgical) on the same Isaac/GR00T/Cosmos/Omniverse stack; the AI infrastructure that took ISRG 20 years to build becomes commodity for any hospital-adjacent robotics player. (c) **Stryker Mako RPS (Feb 2026 LMR) AccuStop technology explicitly positioned to "reduce soft tissue damage"**: Stryker's first soft-tissue-aware messaging from an ortho-native platform targeting the ASC channel, consistent with CEO Lobo's multi-year unannounced soft-tissue ambitions, and since converted into action by the Oct 2026 CMR deal (~$400M preferred stake, option on the remaining equity, exclusive US Versius sales agency), which moves vector (c) from messaging to capital commitment. Lowest-probability humanoid creep (Figure, Agility, AGIBOT, Skild AI in same GTC coalition) is a 10–15 year path with zero current regulatory pathway. Cumulative 7-year probability of meaningful industrial-path share displacement of ISRG soft-tissue dominance: ~15–25% vs stock-implied ~5–10%, a tail-risk mispricing that stacks on top of GLP-1 second-order (Heuristic #7), NVIDIA-Switzerland data-convergence (Heuristic #3), and China-VBP + ASC-shift headwinds already partially priced.
 
-2. **The regulatory pathway is the binding moat, not the hardware.** Hardware parity is achievable with ~$500M–$1B of capital (Hugo, Ottava, Versius all built capable systems). **Procedural breadth** is not: each indication requires separate clinical evidence + clearance, compounding on the incumbent's 25-year predicate chain. This is structurally similar to FDA-protected biologics in pharma.
+2. **The regulatory pathway is the binding moat, not the hardware, but the 2026 evidence says it binds less tightly than this note argued at April.** Hardware parity is achievable with ~$500M–$1B of capital (Hugo, Ottava, Versius all built capable systems). **Procedural breadth** requires separate clinical evidence + clearance per indication, compounding on the incumbent's 25-year predicate chain; yet Ottava's De Novo took six months (Jan to Jul 2026) and Hugo's general-surgery 510(k) eleven months from first entry, so the gate behaves more like a one-year toll per specialty for a well-funded challenger with a finished IDE than a decade-long wall. Cardiac, thoracic and single-port, where no challenger has an IDE, carry the remaining regulatory protection, alongside the training standard and the data layer.
 
 3. **NVIDIA's Switzerland strategy reshuffles the long-duration risk profile.** NVIDIA partnering with every major player (ISRG at GTC 2026, J&J Ottava + MONARCH, Moon, Activ, Virtual Incision, CMR) means AI infrastructure is no longer a moat; only **procedural data** is. This is a 5–10 year risk not yet priced into ISRG's premium multiple.
 
-4. **The ASC shift is a buyer-mix inversion that disadvantages da Vinci.** CMS CY2026 Final Rule adds 560 procedures to ASC CPL. High-throughput outpatient economics favor modular/handheld platforms (Dexter, Versius, MIRA, Mako RPS) over $2M boom-mounted systems. This is a 3–5 year structural headwind to system placement growth that investors treat as incremental, likely mispriced.
+4. **The ASC shift is a buyer-mix inversion that disadvantages da Vinci.** CMS CY2026 Final Rule adds 560 procedures to ASC CPL. High-throughput outpatient economics favor modular/handheld platforms (Dexter, Versius, MIRA, Mako RPS) over $2M boom-mounted systems. This is a 3–5 year structural headwind to system placement growth that investors treat as incremental, likely mispriced; counter-evidence is ISRG's own Q3 2026 disclosure that ASCs are slightly under 10% of US soft-tissue surgery with ~70% of that volume IDN-affiliated, and a +28% placement quarter, so the buyer-mix inversion has not yet shown in ISRG's numbers.
 
 5. **Chinese domestic surgical robots are a Belt-and-Road story, not a China story.** US (67% ISRG revenue) is insulated by 145% tariffs + FDA gap. The real competitive action is Europe (~2% robot penetration, massive greenfield), Brazil, India, Saudi Arabia, Indonesia, where Chinese players hold CE MDR and Belt-and-Road distribution. ISRG's international growth narrative (23% procedure growth FY2025) depends on markets where the competitive intensity is rising fastest.
 
-6. **Instrument remanufacturing risk is bounded by dV5 transition velocity.** Restore Robotics has 4 clearances, but only on Xi. As dV5 installed base grows (currently ~1,500, up from ~1,232 at year-end 2025; 57% of Q4 2025 placements), the vulnerable Xi base shrinks. **Planned technological obsolescence is the competitive strategy**, and it's working.
+6. **Instrument remanufacturing risk is bounded by dV5 transition velocity.** Restore Robotics has 4 clearances, but only on Xi. As dV5 installed base grows (2,000+ at Q3 2026, up from ~1,500 at Q1 2026 and ~1,232 at year-end 2025; 58% of Q3 2026 placements), the vulnerable Xi base shrinks. **Planned technological obsolescence is the competitive strategy**, and it's working.
 
-7. **The GLP-1 second-order thesis is the single most underappreciated risk.** Direct bariatric impact (<3% of robotic) is contained and modeled. If GLP-1 broadly reduces obesity-related comorbidities → slower hernia, reflux, general surgery volumes → this is ISRG's US growth engine decelerating. The causal chain is 3–5 years; current guidance (13.5–15.5%) does not appear to model this tail.
+7. **The GLP-1 second-order thesis is the single most underappreciated risk.** Direct bariatric impact (<3% of robotic) is contained and modeled. If GLP-1 broadly reduces obesity-related comorbidities → slower hernia, reflux, general surgery volumes → this is ISRG's US growth engine decelerating. The causal chain is 3–5 years; current guidance (14–15% at Oct 2026, with US da Vinci growth already down to 10% in Q3 on management-cited ACA subsidy, Medicaid and 340B headwinds rather than GLP-1) does not appear to model this tail.
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -627,7 +626,8 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 	- **[[Lens - Value Layer Monopoly]] §1B/§2 · pricing power, run adversarially.** "A layer monopoly that cannot price is either not a monopoly or is restrained by a disqualifier." ISRG voluntarily extended instrument lives 6→15 uses (May 2025), cutting its own per-procedure take-rate in the window Hugo cleared and Ottava filed. Hypothesis: the cut is the §2 "commoditizing layer" tell, not the moat-widening move it was narrated as. Counter-evidence to weigh: 2020 Extended Use modelled -7%, realized -2%.
 	- **[[Generalist - Overview]] [G-10] · base rates / outside view.** The 2013 backlash is the category's only reference-class observation of a safety shock: multiple compression without annuity damage, reset by Xi in 2014. Adversarial read: observed under zero cleared competitors, so it may not transfer. See §Industry History → The 2013 demand shock.
 	- **[[Lens - Automation & AI Readiness]] §6 healthcare overlay + §2 Lens C.** "High bar, slow, durable when cleared." The evidence firewall and the 2013 survival are the overlay's durability evidence. §7 down-weight is live: if Cosmos synthetic data closes the gap without the patient base, the durability was regulatory rather than data-derived, and regulatory durability is exactly what Hugo and Ottava are buying, indication by indication.
-- **Disconfirming check**: four lenses (VLM STRONG-FIT, Lens C flywheel, [G-6] pricing power, [G-7] ROIIC×runway) agree ISRG owns the layer, which per the READING PROTOCOL is the trigger to disconfirm rather than commit. The disconfirming read: **VLM §4 fails at sector level; the layer monopoly is fully consensus-recognised.** ~95% US share is the single most-cited fact about this sector, so "owns the layer" is a business verdict carrying no variant perception. The sector's mispricing lives in the lenses that don't agree: ASC buyer-mix (Heuristic #4), GLP-1 second-order (Heuristic #7), industrial-path convergence (Heuristic #1). Single falsifying datapoint for the layer read: a China VBP national round on robot consumables; it would price the instrument socket by decree and settle the socket-vs-training-standard question empirically.
+- **Update 2026-12-03 (Q3 2026 print, Hugo/Ottava clearances)**: ISRG's announced 3–5% I&A revenue-per-procedure reduction (China Q4 2026, elsewhere H1 2027) is a second voluntary take-rate cut after the 2025 6→15 use extension, which reads further toward the §2 'commoditising layer' hypothesis than the moat-widening one; the counter-reading is that I&A still grew 18% and dV5 plus SP were 65% of placements. Hugo's eleven-month second clearance weakens the 'regulatory durability' leg of the Automation §6 overlay and shifts weight to the surgeon-training standard as the contestable-by-none candidate layer. Both remain hypotheses to test against the Q4 print (26 Jan 2027) and the first Hugo/Ottava US placement counts.
+- **Disconfirming check**: four lenses (VLM STRONG-FIT, Lens C flywheel, [G-6] pricing power, [G-7] ROIIC×runway) agree ISRG owns the layer, which per the READING PROTOCOL is the trigger to disconfirm rather than commit. The disconfirming read: **VLM §4 fails at sector level; the layer monopoly is fully consensus-recognised.** ~95% US share is the single most-cited fact about this sector, so "owns the layer" is a business verdict carrying no variant perception. The sector's mispricing lives in the lenses that don't agree: ASC buyer-mix (Heuristic #4), GLP-1 second-order (Heuristic #7), industrial-path convergence (Heuristic #1). Single falsifying datapoint for the layer read: a China VBP national round on robot consumables (provincial robot procurement and ISRG's self-imposed China price cut are partial, not full, versions of it); it would price the instrument socket by decree and settle the socket-vs-training-standard question empirically.
 
 ## Related Research
 - [[Research/2026-01-18 - Healthcare and Biotech Stock Screen]]: Initial healthcare screen that identified ISRG
@@ -637,6 +637,7 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 - [[Research/2026-04-23 - ISRG - Industrial Robotics Convergence Risk - deep-dive]]: Industrial-robotics + humanoid long-tail convergence (7–15yr horizon): KUKA/Midea 100% Chinese ownership + LBR Med medical-certified since 2015; Stryker Mako RPS "AccuStop reduces soft tissue damage" Feb 2026 as first soft-tissue-aware ortho messaging; GTC 2026 Physical AI coalition lumps ABB/FANUC/KUKA/Yaskawa industrial alongside ISRG/CMR/J&J/Medtronic surgical on same Isaac/GR00T/Cosmos/Omniverse stack; probability framework 7yr ~15-25% vs stock-implied ~5-10%; qualifies Investor Heuristic #1
 - [[Research/2026-07-14 - ISRG - Intuitive Surgical Business Breakdown - deep-dive]]: Quartr business-model profile (May 2025): only vault record of the 2013 ACOG/FDA backlash and the leasing response (>50% of the da Vinci base, ~40% of Ion); primary unit economics ($1,860 I&A/procedure, ~271 procedures/system/yr, >$500K/system/yr); management's own line-of-sight TAM (8M procedures vs 2.7M in 2024, 22M long-term; Ion 0.7M→1.5M), which sits below this note's §Global Market Sizing 2040 build of 35-55M. Pre-dates Hugo clearance and Ottava filing (stale on competition); silent on China VBP and remanufacturing
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang: surgeon-controlled systems dominate commercial market; da Vinci base 12,094 end-Sep 2026; autonomous surgery ex-vivo research only [1×: Damnang]
+- [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: PhotonCap medical-robot-engineer dialogue: humanoid surgery distant; instrument use-count economics; Hugo/Ottava regulatory progress
 
 ## Log
 
@@ -660,3 +661,9 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 
 ### 2026-10-25 (/sync)
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: installed-base/consumables model is the Physical AI L8 exemplar; autonomy threat remains distant — confirms sector heuristics.
+
+### 2026-11-29
+- [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: Humanoid surgery remains distant (sterilisation, no grip/touch feedback); instrument use-count limits confirm consumables model. ⚠️ Hugo general surgery (17 Nov 2026) and Ottava De Novo (Jul 2026) arrive faster than the 5–10yr sequential-expansion heuristic — verify via news ingest before editing.
+
+### 2026-12-03
+- Refreshed: Hugo general-surgery clearance (17 Nov 2026) and Ottava De Novo (22 Jul 2026) verified; Q3 2026 ISRG print (US da Vinci +10%, I&A price cut 3–5%, $450M antitrust settlement), Stryker–CMR deal and China tender share folded into body — breadth-moat claim weakened for benign multi-port; sector view on ISRG unchanged (medium), Heuristic #1(c) strengthened.

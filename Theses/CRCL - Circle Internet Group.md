@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Blockchain & Stablecoins
 ticker: CRCL
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 20576
 ---
 
@@ -14,7 +14,7 @@ quartr_id: 20576
 
 ## Summary
 
-USDC issuer ($60-79B in circulation, ~25% stablecoin market share) priced as a rate-sensitive financial institution at ~$108/share ($21B market cap, ~7.8x EV/FY25 Revenue): 99% of $2.7B FY2025 revenue from reserve interest income. The non-consensus thesis: Circle is executing a deliberate transition to fee-based payments infrastructure, mirroring Visa's evolution from bank-dependent settlement to independent network economics. Five converging catalysts are underappreciated: (1) August 2026 Coinbase revenue-sharing renegotiation, the first post-IPO opportunity to claw back the $908M/year Coinbase tax with CPN and direct bank leverage; (2) CPN launched April 8, 2026 with Santander, Deutsche Bank, SocGen, Standard Chartered as first institutional on-ramp to stablecoin-settled cross-border payments; (3) x402 protocol with 99% of AI agent payments settling in USDC and 75M+ transactions on Base/Solana, bypassing Coinbase entirely; (4) EURC capturing 41-70% of euro stablecoin share post-MiCA, making Circle the only dual-currency regulated stablecoin issuer globally; (5) Hashnote/USYC acquisition ($2.2B supply, overtook BlackRock in tokenized treasuries). Conviction medium; upgrade to high on successful Coinbase renegotiation and CPN volume traction.
+USDC issuer ($60-79B in circulation, ~25% stablecoin market share) priced as a rate-sensitive financial institution at ~$49.52/share (~$12.7B market cap, down from ~$21B at thesis creation): 99% of $2.7B FY2025 revenue from reserve interest income. The non-consensus thesis: Circle is executing a deliberate transition to fee-based payments infrastructure, mirroring Visa's evolution from bank-dependent settlement to independent network economics. Five converging catalysts are underappreciated: (1) August 2026 Coinbase revenue-sharing renegotiation, the first post-IPO opportunity to claw back the $908M/year Coinbase tax with CPN and direct bank leverage; (2) CPN launched April 8, 2026 with Santander, Deutsche Bank, SocGen, Standard Chartered as first institutional on-ramp to stablecoin-settled cross-border payments; (3) x402 protocol with 99% of AI agent payments settling in USDC and 75M+ transactions on Base/Solana, bypassing Coinbase entirely; (4) EURC capturing 41-70% of euro stablecoin share post-MiCA, making Circle the only dual-currency regulated stablecoin issuer globally; (5) Hashnote/USYC acquisition ($2.2B supply, overtook BlackRock in tokenized treasuries). Conviction medium; upgrade to high on successful Coinbase renegotiation and CPN volume traction.
 
 ## Key Non-consensus Insights
 
@@ -40,7 +40,7 @@ USDC issuer ($60-79B in circulation, ~25% stablecoin market share) priced as a r
 
 ## Outstanding Questions
 
-- **Can Circle meaningfully renegotiate the Coinbase revenue-sharing at August 2026 expiry?** Coinbase's equity stake (~8.4M shares, ~$900M+) and veto power over distribution deals create leverage. Coinbase can argue Base L2 (47% of L2 DeFi TVL) and retail distribution remain essential. If renegotiation fails or terms worsen, profitability path narrows; if reduced to even 60/40, margin expansion is transformative.
+- **Can Circle meaningfully renegotiate the Coinbase revenue-sharing at August 2026 expiry?** Coinbase's equity stake (~8.4M shares, ~$420M at current prices) and veto power over distribution deals create leverage. Coinbase can argue Base L2 (47% of L2 DeFi TVL) and retail distribution remain essential. If renegotiation fails or terms worsen, profitability path narrows; if reduced to even 60/40, margin expansion is transformative.
 
 - **Will Fed rate cuts compress reserve income faster than fee-based revenue scales?** 100bps cut = -$441M annual income (per S-1). Other Revenue was only $37M in FY2025; scaling to $500M+ requires rapid CPN, Arc, and Programmable Wallets adoption. The timing of the crossover between declining reserve income and growing fee revenue is the critical valuation variable.
 
@@ -50,7 +50,7 @@ USDC issuer ($60-79B in circulation, ~25% stablecoin market share) priced as a r
 
 - **Will USDC maintain or grow market share against Tether and new entrants?** USDC's market share has been growing (USDC transaction volume exceeded USDT for the first time since 2019, hitting $2.2T YTD in 2026) but Tether still commands 57.85% of stablecoin market cap at $187B. USDT's dominance in emerging markets, Tron-based remittances, and offshore trading creates a parallel universe where regulation is a weakness, not a strength. If the GENIUS Act's compliance requirements reduce USDT accessibility in US markets, USDC benefits directly. But if non-US markets continue to preference USDT's permissionless nature, USDC's addressable market has a ceiling.
 
-- **What is the realistic timeline for CPN to generate material revenue, and can Circle monetize it without the Coinbase tax?** CPN Managed Payments launched April 8, 2026, but bank integrations typically take 6-18 months to reach production volume. Revenue model details (per-transaction fees, subscription tiers, settlement spreads) have not been disclosed. If CPN generates basis-point-level take rates on cross-border volume (analogous to SWIFT pricing), the revenue could be transformative, but the ramp timeline matters enormously for a stock trading at $21B market cap.
+- **What is the realistic timeline for CPN to generate material revenue, and can Circle monetize it without the Coinbase tax?** CPN Managed Payments launched April 8, 2026, but bank integrations typically take 6-18 months to reach production volume. Revenue model details (per-transaction fees, subscription tiers, settlement spreads) have not been disclosed. If CPN generates basis-point-level take rates on cross-border volume (analogous to SWIFT pricing), the revenue could be transformative, but the ramp timeline matters enormously for a stock now trading at ~$12.7B market cap, roughly 40% below the ~$21B at thesis creation.
 
 - **How does the stablecoin yield dispute in the CLARITY Act resolve, and does it affect Circle's Coinbase revenue-sharing arrangement?** The banking industry argues GENIUS Act language left a loophole allowing third-party "rewards" on stablecoins; the crypto industry contends rewards are necessary for competitive parity. If Congress closes the loophole, Coinbase's USDC "rewards" program (which drives retail USDC holding and contributes to Coinbase's 100% on-platform revenue capture) could be curtailed, potentially reducing USDC held on Coinbase and improving Circle's revenue mix. But it could also reduce retail demand for USDC. Resolution is expected before the November 2026 midterms.
 
@@ -182,7 +182,7 @@ Open HTTP-native payment protocol reviving the HTTP 402 "Payment Required" statu
 - FY2024: Circle paid Coinbase $908M (~60% of revenue)
 - FY2025 Q4: Distribution costs $461M (+52% YoY), majority to Coinbase
 - Coinbase holds veto power over new distribution deals
-- Coinbase equity stake: ~8.4M Circle shares (~$900M+ at current prices)
+- Coinbase equity stake: ~8.4M Circle shares (~$420M at current prices)
 - **Agreement initial term expires August 2026**; renewal is automatic unless mutually terminated or deemed illegal
 
 ## Industry Context
@@ -261,8 +261,8 @@ Cross-border correspondent banking: 3-5 day settlement, $25-50 per retail transf
 
 | Metric | Value | Notes |
 |---|---|---|
-| **Stock Price** | $79.76 | April 14, 2026; IPO at $31 (June 5, 2025) |
-| **Market Cap** | ~$20.2B |  |
+| **Stock Price** | $49.52 | April 14, 2026; IPO at $31 (June 5, 2025) |
+| **Market Cap** | ~$12.7B |  |
 | **EV/Revenue (FY25)** | ~7.8x | On $2.7B revenue |
 | **P/S (TTM)** | ~11.2x | vs peer average 10.3x |
 | **FY2025 Revenue** | $2.7B | +64% YoY |
@@ -373,6 +373,18 @@ Circle remains a leveraged bet on interest rates with a permanently value-destru
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Stock Price** $54.63→$45.79 (Δ-16.2). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$16.7B→~$14.0B (Δ-16.1). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Stock Price** $75.22→$64.98 (Δ-13.6). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Stock Price** $79.76→$75.22 (Δ-5.7). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$22.4B→~$20.2B (Δ-9.6). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261029-013328)]]
 
@@ -437,3 +449,9 @@ Circle remains a leveraged bet on interest rates with a permanently value-destru
 ### 2026-09-02
 - Numbers refresh: 2 metrics updated, 2 material. Largest Δ: **Stock Price** ~$66.14→~$89.48. Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20260902-220315)]]
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]: Settlement-finality / value-date vs system-business-day gap is payment-rail temporal-buffer context for tokenised settlement debates — not a USDC demand print; no triggers — conviction unchanged (medium).
+
+### 2026-12-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$11.7B→~$12.7B (+8.6%). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 4 locations in 3 sections (all via refreshed Key Metrics table). Largest: Derived: Coinbase equity stake value reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-deepen-metrics-sync 2026-12-02-215119)]]

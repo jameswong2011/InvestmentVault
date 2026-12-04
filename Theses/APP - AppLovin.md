@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Mobile Advertising Technology
 ticker: APP
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 10403
 ---
 > [!tip] 2026-04-28 → Addressed 2026-04-28
@@ -18,13 +18,13 @@ quartr_id: 10403
 
 ## Summary
 
-~$507 (down ~32% from ATH $745), FY2025 revenue $5.48B (+70%), 82% EBITDA margins, $4B+ FCF: pure-play AI advertising infrastructure after shedding mobile gaming. Three unresolved qualitative questions define the investment case: (1) whether AXON's advantage derives from superior AI or data practices regulators may curtail, (2) whether AppLovin can replicate gaming dominance in e-commerce advertising where incrementality remains contested, and (3) whether the competitive vacuum from Unity's 2022-2024 collapse is permanent or a temporary gift eroding as Unity's Vector, CloudX, and Meta's iOS recovery each mature. The stock embeds regulatory and competitive discount: genuine asymmetry if the SEC probe resolves benignly and e-commerce self-serve scales.
+~$428 (down ~43% from ATH $745), FY2025 revenue $5.48B (+70%), 82% EBITDA margins, $4B+ FCF: pure-play AI advertising infrastructure after shedding mobile gaming. Three unresolved qualitative questions define the investment case: (1) whether AXON's advantage derives from superior AI or data practices regulators may curtail, (2) whether AppLovin can replicate gaming dominance in e-commerce advertising where incrementality remains contested, and (3) whether the competitive vacuum from Unity's 2022-2024 collapse is permanent or a temporary gift eroding as Unity's Vector, CloudX, and Meta's iOS recovery each mature. The stock embeds regulatory and competitive discount: genuine asymmetry if the SEC probe resolves benignly and e-commerce self-serve scales.
 
 ## Key Non-consensus Insights
 
 - **The competitive vacuum is narrowing, but the MoPub-created information asymmetry moat is more durable than the AI narrative suggests.** Unity Vector at 53% growth (on pace for $1B+ in 2026), CloudX launched with seven bidders, Moloco certified on MAX: uncontested runway is ending. But MoPub's 2022 shutdown gave AppLovin structural visibility into billions of daily impressions including competitor bid prices and clearing rates. Competitors compete within its ecosystem. 618 employees processing $11B in annual ad spend ($8.9M revenue/employee).
 
-- **The SEC investigation is being mispriced as binary when the actual risk is operational, not existential.** Probe centers on potential "persistent identity graphs" violating platform TOS, not fraud or financial misstatement. Negative outcome likely means modified data practices and fines, not destruction of AXON's core capability. SEC language about "fabricating evidence" and "influencing witness testimony" suggests evidence-gathering, not enforcement-ready. ~32% drawdown still embeds a meaningful regulatory discount, though roughly a third less than at the ~45% level flagged at inception.
+- **The SEC investigation is being mispriced as binary when the actual risk is operational, not existential.** Probe centers on potential "persistent identity graphs" violating platform TOS, not fraud or financial misstatement. Negative outcome likely means modified data practices and fines, not destruction of AXON's core capability. SEC language about "fabricating evidence" and "influencing witness testimony" suggests evidence-gathering, not enforcement-ready. ~43% drawdown embeds a regulatory discount close to the ~45% level flagged at inception, so the narrowing seen at ~$507 has fully reversed.
 
 - **E-commerce incrementality is the thesis-determining variable, and the evidence is genuinely mixed.** Muddy Waters claims 25-35% truly incremental; AppLovin claims near-100%. Independent results: Immi 11.3% incremental Shopify lift with 46% lower CPA; Digital Position found AppLovin outperformed Meta's ROI in ~half of tests; Jones Road Beauty pulled back after incrementality tests showed losses; Cann found zero measurable performance in controlled geo holdout testing. AXON performs for certain categories/spend levels while underdelivering for others.
 
@@ -114,7 +114,7 @@ The short case rests on four interlocking claims compiled across Muddy Waters (M
 | Dimension | Short-case strength | Counter-weight |
 |---|---|---|
 | Incrementality | Mixed third-party data partially validates (Cann, Jones Road) | Mixed third-party data partially refutes (Immi, Digital Position) |
-| TOS violation / SEC | SEC language suggests serious investigation; Muddy Waters' specific data-practice claims map onto SEC focus area | No charges filed; ~32% drawdown from ATH still embeds a regulatory discount (narrowed from ~45%) |
+| TOS violation / SEC | SEC language suggests serious investigation; Muddy Waters' specific data-practice claims map onto SEC focus area | No charges filed; ~43% drawdown from ATH embeds a regulatory discount (back near the ~45% level at inception) |
 | Advertiser churn | Specific 23% figure with documented methodology | Company contests; no third-party validation either way |
 | Governance | Culper extant; recurrent 15–20% drawdown-recovery cycle on each new report | CapitalWatch retracted; Quinn Emanuel investigating Muddy Waters |
 | Volatility regime | Recurring drawdowns create momentum-sensitive capital exit | Each report partially recovers: favors long-duration holders |
@@ -125,9 +125,9 @@ Short sellers will continue publishing. The thesis-determining variable is wheth
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $258.32 | Down ~32% from ATH $745 (Sep 2025); 52wk range $222–$746 |
-| Market Cap | ~$86.8B |  |
-| Forward P/E | ~16.4x | On FY2026E EPS ~$14–15 |
+| Stock Price | $427.82 | Down ~43% from ATH $745 (Sep 2025); 52wk range $222–$746 |
+| Market Cap | ~$128.9B |  |
+| Forward P/E | ~26.3x | On FY2026E EPS ~$14–15 |
 | PEG Ratio | ~0.51 | Undervalued relative to growth rate |
 | FY2025 Revenue | $5.48B | +70% YoY |
 | FY2025 Net Income | $3.33B | +111% YoY |
@@ -211,6 +211,21 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 - [[Research/2026-05-26 - FTC Cox Media Active-Listening Ad Fraud Settlement - news]]: FTC action on deceptive ad-tech data-practice claims; adjacent to (legally distinct from) APP's open SEC data-practice probe: fabricated-capability deception vs improperly-sourced real targeting
 
 ## Log
+### 2026-12-02
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~23.4x→~26.3x (Δ12.5%). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~24.6x→~23.4x (Δ-4.7). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $395.51→$398.94 (Δ0.9). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 3 material. Largest Δ: Stock Price $245.51→$395.51 (Δ61.1). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $258.32→$245.51 (Δ-5.0). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $267.89→$258.32 (Δ-3.6). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261029-013328)]]
 
@@ -285,3 +300,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 
 ### 2026-08-27
 - Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium).
+
+### 2026-12-03
+- Metrics synced: 1 clusters updated across 4 locations in 4 sections (all via refreshed Key Metrics table). Largest: Stock Price / drawdown from ATH reconciled across 4 locations. Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-deepen-metrics-sync 2026-12-02-215119)]]

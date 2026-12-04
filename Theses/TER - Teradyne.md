@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: TER
 source: Teradyne Q1 2026 earnings + Northland sell-side initiation (Apr 2026) + Quantifi Photonics partnership announcement (Jan 2026) + sector primary research at [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 4630
 ---
 
@@ -136,7 +136,7 @@ Demand drivers (2026-2028):
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$47.9B | TER ~$155 × ~166M shares |
+| Market Cap | ~$30.7B | TER ~$155 × ~166M shares |
 | EV/Revenue (TTM) | ~13.8x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
 | EV/Revenue (NTM) | ~7.5x | On $3.4-3.6B 2026E revenue (consensus + upside on Compute SoC trajectory) |
 | Revenue Growth (TTM) | +13.1% | $2.62B 2024 → $2.94B TTM; accelerating on Compute SoC trajectory |
@@ -144,7 +144,7 @@ Demand drivers (2026-2028):
 | UltraFLEXplus Lead Time | 12-16 weeks | Stable through March 2026; >18 weeks signals continued shortage |
 | Gross Margin | ~59.3% | Industry-standard ATE GM; robotics segment ~50% pulls blended down ~150bp |
 | Operating Margin | ~32.1% | Lower than Advantest's ~25%+ due to robotics segment dilution |
-| FCF Yield | ~2.1% | ~$900M FCF on $26B market cap; modest given premium multiple |
+| FCF Yield | ~3.3% | ~$900M FCF on $26B market cap; modest given premium multiple |
 | Trailing P/E | ~53.8x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
 | HBM Wafer Test Share | >50% | Magnum EPIC platform; sell-side conflates with HBM final test (Advantest 95%) |
 | Robotics Revenue | ~$375M | ~13% of total; Flex partnership scaling, not divesting |
@@ -191,6 +191,8 @@ The first merchant GPU win is AMD MI400 (not Nvidia), worth $100-150M and confin
 **5. Multiple compression risk**: 62x trailing P/E vs 25x ATE-peer median is a 2.5x premium contingent on AI growth narrative continuation. Any catalyst that calls the AI compute narrative into question (DeepSeek-style efficiency shock, hyperscaler capex guide-down, US export-control expansion to ~all China hyperscalers including India / Middle East routing) compresses the multiple before earnings respond, driving 30-40% drawdown even with intact operating fundamentals. Held position should be sized for this.
 
 **6. Humanoid encroachment on the UR / cobot optionality (new, 2026-08-14).** Insight #5 frames Universal Robots as Teradyne's option on AI-physical convergence in electronics/automotive assembly. The humanoid supply chain now lands on that exact turf: UBTech's Walker S2 is in mass production at Foxconn / BYD / Geely / Airbus electronics-assembly lines ([[Macro & Technology/Humanoid Robotics Supply Chain]]): the first humanoid deployment on UR's core customer base. Near-term immaterial (~13k humanoids shipped globally in 2025 vs UR's installed base; humanoid deployment is pre-chasm per [G-10], no OEM publishes fleet MTBF), and the humanoid frenzy also re-rates robotics-adjacent multiples (two-sided). But from 2027 the cobot-vs-humanoid win-rate at shared customers is the read on whether the UR re-rating optionality survives or gets disintermediated. Watch: a Foxconn-class UR customer piloting humanoids for tasks a cobot runs today.
+
+**7. ATE-agnostic optical front ends (new, 2026-11-24).** ficonTEC's wafer- and die-level photonic probers plug into existing ATE rather than replacing it, so the optical front end becomes a shared layer that can feed Teradyne or Advantest testers [1×: SEMIVISION]. That weakens Insight #3's 'captured almost entirely by Teradyne via Quantifi'; Quantifi and ficonTEC overlap at die-level optical-engine test. No TER trigger touched ([[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]]).
 
 ## Conviction Triggers
 
@@ -248,8 +250,23 @@ The first merchant GPU win is AMD MI400 (not Nvidia), worth $100-150M and confin
 - [[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]] — Nvidia prepays six back-end suppliers: IBIDEN Ono 3× (Q1'28), SEMCO 'significant portion' by 2028, Unimicron KF (Q2'27), Amkor Korea interposer >300% by end-2028, SPIL CPO engines 15× by mid-2027, total test capacity 2× CY26→CY27 incl $1.1B KYEC US advance (HVM Apr 2027); $279B supply commitments [Nvidia release; The Register; TechTimes]
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang census: 603,307 industrial robot installs / $18.6B in 2025, >5M installed base; learned-model general-purpose robots still in field validation [1×: Damnang]
 - [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
+- [[Research/2026-11-02 - AEHR - Q1 FY2027 Record Revenue 33M Bookings 46p7M FY27 Guide 150M New FOX-XP Customer - earnings]] — AEHR Q1 FY27: $33.0M, GM 47.5%, bookings $46.7M, backlog $100.9M, FY27 $150M; new FOX-XP HVM evaluation at a Taiwan OSAT; Sonoma >12 systems/month, second hyperscaler processor qualified; SiPh silent [IR via StockTitan]
+- [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]] — SEMIVISION ficonTEC/HTSI: ATE-agnostic photonic probing; overlap with Quantifi at die-level optical-engine test
+- [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: PhotonCap: "grippers first", tool-swap end-effectors; cobot-plus-end-effector automation keeps fixed-object work longer
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$36.6B→~$30.7B (Δ-16.2). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$38.3B→~$36.6B (Δ-4.5). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$42.1B→~$38.3B (Δ-9.0). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$47.9B→~$42.1B (Δ-12.1). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: FCF Yield ~1.5%→~2.1% (Δ0.64). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261029-013328)]]
 
@@ -327,3 +344,11 @@ The first merchant GPU win is AMD MI400 (not Nvidia), worth $100-150M and confin
 ### 2026-10-29
 - [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: Q3 $1.306B (+70% YoY), record Memory; Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B; H1-weighted fade did not occur) but a three-quarter ~$1.28–1.33B plateau with margin give-back; Robotics profitable ($96M, supports Insight #5). Trigger touch: HIGH (Nvidia named + SoC >55%) neither fired nor refuted — call transcript is the checkpoint. ⚠️ Reconcile: release implies FY26 ~$5.2B / non-GAAP EPS ~$9.26–9.56 vs §Mental Models 'FY26 guide $6B / EPS $9.50–11.00'; no vault source shows $6B as an FY26 guide (BofA '~$6B' may be a longer-dated framing) — not overwritten; verify Q1/Q2 call wording via /numbers TER. Conviction unchanged (medium), status monitoring.
 
+### 2026-11-03
+- [[Research/2026-11-02 - AEHR - Q1 FY2027 Record Revenue 33M Bookings 46p7M FY27 Guide 150M New FOX-XP Customer - earnings]]: weak match — the lead hyperscaler qualified Aehr's Sonoma for its second AI processor (ramp CY2027) rather than moving to Titan HP; no Teradyne WLBI platform implied — conviction unchanged (medium).
+
+### 2026-11-24
+- [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]]: ATE-agnostic optical probers challenge Insight #3's 'almost entirely'; tester socket stays with incumbents — Risks — weakened (mild); conviction unchanged (medium).
+
+### 2026-11-29
+- [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: Agility tool-swap design and "grippers first" ordering suggest cobot + end-effector automation keeps winning fixed-object work for longer — mild support for UR cobot incumbency vs humanoids — weak match, Related Research only — conviction unchanged (medium).

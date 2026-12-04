@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: FORM
 source: https://www.formfactor.com
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 10704
 ---
 
@@ -106,11 +106,11 @@ The probe-card market is ~$3B globally and consolidates around three pure-play v
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$8.4B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
+| Market Cap | ~$5.3B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
 | EV/Revenue | ~12.6x | Premium to historical 2-3x; reflects HBM growth premium |
 | Revenue Growth | +2.8% | HBM4 ramp + foundry recovery driving |
-| Gross Margin | ~45.6% | HBM mix + scale leverage; 200bps short of historical peak |
-| FCF Yield | ~1.6% | Light by historical standards; capex cycle elevated for HBM4 capacity |
+| Gross Margin | ~49.5% | HBM mix + scale leverage; 200bps short of historical peak |
+| FCF Yield | ~3.4% | Light by historical standards; capex cycle elevated for HBM4 capacity |
 | Trailing P/E | ~99.0x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
 | Net Cash | ~$300M | No debt; capacity for $400-500M tuck-in M&A |
 | Top Customer Concentration | ~22.9% (Samsung) | Top 3 (SK Hynix + Samsung + Micron) >50% |
@@ -150,6 +150,7 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 6. **Multiple compression on growth-momentum unwind**: 130x trailing P/E is fragile to any deceleration print, regardless of structural story. Probability: 35%. Severity: medium-high (15-25% drawdown without thesis change).
 7. **Customer concentration whiplash**: single quarter of weak Samsung HBM order book causes 15-20% stock decline even though three-customer oligopoly structure is intact. Probability: 30% in any given quarter. Severity: medium.
 8. **Tariff/export-control collateral damage**: FORM ships >40% of revenue to Korea, Taiwan, Japan; any new US-Asia trade-action wave creates revenue volatility. Probability: 20% over 12 months. Severity: medium.
+9. **ficonTEC moves upstream into wafer-level electro-optical test (added 2026-11-24):** SEMIVISION describes a 300 mm double-sided platform (INS-2 / WLT-D2) with optical access from the back face of EIC-PIC stacks, which a probe card plus standard prober cannot reach, a single-sided 300 mm platform for photonic foundries (WLT-S2) and a die-level known-good-optical-engine tester (INS-3 / DLT-D1); 'sales volumes increasing' is unquantified, and Taiwan assembly/FAT moved to HTSI Hsinchu on 16 Nov 2026 [1×: SEMIVISION, vendor-aligned]. This weakens the 'only credible candidate' wording in Insight #4 / Structural force #3 and raises the price of the $300–500M acquisition path (ficonTEC is itself a possible target). No customers or throughput are named ([[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]]).
 
 ## Conviction Triggers
 
@@ -209,8 +210,23 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 - [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]] — Damnang WSE: PE-granularity diagnosis / repair-retest load as probe-intensity adjacency if wafer-scale becomes production bottleneck
 - [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest V93000 + FormFactor TRITON SiPh cell in 300 mm foundry volume
 - [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]] — Teradyne Q3 2026: revenue $1.306B (+70% YoY), record Memory test, Robotics profitable ($96M); Q4 guide $1.25–1.35B, non-GAAP EPS midpoint $2.10 vs Q3 $2.29 → H2 ≈ H1 (~$2.61B) on a three-quarter plateau [IR press release]
+- [[Research/2026-11-02 - AEHR - Q1 FY2027 Record Revenue 33M Bookings 46p7M FY27 Guide 150M New FOX-XP Customer - earnings]] — AEHR Q1 FY27: $33.0M, GM 47.5%, bookings $46.7M, backlog $100.9M, FY27 $150M; new FOX-XP HVM evaluation at a Taiwan OSAT; Sonoma >12 systems/month, second hyperscaler processor qualified; SiPh silent [IR via StockTitan]
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]] — SEMIVISION (TE-aligned): KGD screening, photonic test and fibre alignment; 'serviceability begins in the factory'
+- [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]] — SEMIVISION: ficonTEC INS-2/WLT-D2 double-sided 300 mm wafer-level E-O test, WLT-S2, INS-3/DLT-D1; HTSI Hsinchu assembly/FAT from 16 Nov 2026
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.5B→~$5.3B (Δ-17.9). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.7B→~$6.5B (Δ-2.8). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$7.6B→~$6.7B (Δ-11.7). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Gross Margin ~45.6%→~49.5% (Δ3.86). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$8.6B→~$8.4B (Δ-1.9). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261029-013328)]]
 
@@ -282,3 +298,11 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 ### 2026-10-29
 - [[Research/2026-10-29 - TER 6857 AEHR 000660 - Teradyne Q3 2026 Revenue 1p306B Up 70pct Record Memory Test Q4 Guide 1p25-1p35B - earnings]]: weak match — Teradyne record Memory test quarter (no memory $ figure) is directional support for AI memory test intensity; no trigger — conviction unchanged.
 
+### 2026-11-03
+- [[Research/2026-11-02 - AEHR - Q1 FY2027 Record Revenue 33M Bookings 46p7M FY27 Guide 150M New FOX-XP Customer - earnings]]: weak match — Aehr's Q1 FY27 release lists silicon photonics only among end markets (no order/shipment figure) two months before AEHR's SiPh HIGH window closes; a relevant silence for the photonic-test read — conviction unchanged (medium).
+
+### 2026-11-11
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]]: Known-good-device screening, photonic test and late-defect cost match Damnang's socketed-NPO test-content read — supports photonic test as a path-agnostic toll; no trigger touched — conviction unchanged (medium).
+
+### 2026-11-24
+- [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]]: a shipping specialist at the wafer-level optical-probe insertion challenges Insight #4's 'only credible candidate'; no FORM trigger touched (HBM/Technoprobe-based) — Risks — weakened (optical option); conviction unchanged (medium).

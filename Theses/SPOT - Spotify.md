@@ -7,7 +7,7 @@ conviction: medium
 sector: Music Streaming
 ticker: SPOT
 source: Multi-source synthesis (Claude conversation, web research, earnings data)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 4267
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 4267
 
 ## Summary
 
-€2.9B FCF, 32.8% TTM gross margin, ~$513 (~$105B market cap, ~41x forward P/E): bounce toward the 200-day, still ~31% below the $745 52-week high; the July $480/38x print was the trough, not a re-rating. Spotify transitioned from a chronically unprofitable music pipe to a profitable audio platform with an emerging supply-side marketplace. Three under-appreciated structural shifts: (1) audiobook bundling reclassification saves €205-256M annually in mechanical royalties, with Premium gross margin holding flat at 34.8% despite 2025 label deal headwinds; (2) Discovery Mode, Campaign Kit, and the 1,000-stream threshold generate $150-225M+ annually at <5% artist participation; (3) audio commands 20% of media time but only 2.9% of ad spend, with SAX now at 44% programmatic across 30+ DSPs. Revenue accelerating (Q1 2026 guided ~15% YoY vs 10% FY2025). Q1 earnings April 29.
+€2.9B FCF, 32.8% TTM gross margin, ~$625 (~$128B market cap, ~42x forward P/E): a ~30% rebound off the July $480/38x trough, still ~16% below the $745 52-week high; the multiple has re-expanded above the trough but remains under the ~50x peak, a recovery rather than a re-rating on new growth. Spotify transitioned from a chronically unprofitable music pipe to a profitable audio platform with an emerging supply-side marketplace. Three under-appreciated structural shifts: (1) audiobook bundling reclassification saves €205-256M annually in mechanical royalties, with Premium gross margin holding flat at 34.8% despite 2025 label deal headwinds; (2) Discovery Mode, Campaign Kit, and the 1,000-stream threshold generate $150-225M+ annually at <5% artist participation; (3) audio commands 20% of media time but only 2.9% of ad spend, with SAX now at 44% programmatic across 30+ DSPs. Revenue accelerating (Q1 2026 guided ~15% YoY vs 10% FY2025). Q1 earnings April 29.
 
 ## Key Non-consensus Insights
 
@@ -303,17 +303,17 @@ Even in the **full-unwind scenario** (15% probability) gross margin lands at ~29
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $553.54 | August 2026; down ~31% from 52-week high ($745) |
-| Market Cap | ~$114B |  |
+| Stock Price | $625.15 | 2 December 2026; down ~16% from 52-week high ($745) |
+| Market Cap | ~$128B |  |
 | EV/Revenue | ~4.6x | On ~€17.2B FY2025 revenue |
 | FY2025 Revenue | ~€17.2B | +10% YoY |
 | Revenue Growth | +9.7% | Q1 2026 guided at ~15% (accelerating) |
 | FY2025 Operating Income | ~€2.5B | +50%+ YoY; second consecutive profitable year |
 | Gross Margin | 33.1% | +640bps in two years; FY2025 ~32% |
-| Operating Margin | ~14.5% | From chronic unprofitability |
+| Operating Margin | ~14.6% | From chronic unprofitability |
 | FCF | €2.9B | 17% cash margin; record |
-| FCF Yield | ~3.2% |  |
-| Forward P/E | ~40.2x | Compressed from ~50x at peak |
+| FCF Yield | ~2.7% |  |
+| Forward P/E | ~41.9x | Compressed from ~50x at peak |
 | Premium Subscribers | 290M | +10% YoY; Q1 2026 guide 293M |
 | MAUs | 751M | +38M in Q4: record quarterly net additions |
 | Premium ARPU | €4.57/month | +3% YoY; Q1 2026 guide +5-6% |
@@ -369,7 +369,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (audio 
 4. **Advertising execution risk**: Q4 2025 ad revenue decline despite SAX infrastructure launch; structural CPM disadvantage vs video and social formats where visual creative commands premium pricing
 5. **Regulatory scrutiny**: Congressional scrutiny of Discovery Mode and 1,000-stream threshold; 65% of independent labels report "significant negative impact"; potential legislative constraints on royalty restructuring levers
 6. **Co-CEO structure risk**: No precedent at this scale in consumer technology; resource allocation disagreements between advertising, AI, and emerging market investment could slow execution
-7. **Valuation**: ~41x forward P/E, richer than the July ~38x/$480 print after a bounce toward the 200-day, with no growth upgrade; still requires sustained 15%+ revenue growth and continued margin expansion; compression risk if the +10% FY2025 run-rate holds
+7. **Valuation**: ~42x forward P/E, richer than the July ~38x/$480 print after a ~30% rebound to $625, with no growth upgrade; still requires sustained 15%+ revenue growth and continued margin expansion; compression risk if the +10% FY2025 run-rate holds
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -392,6 +392,18 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (audio 
 - [[Research/2026-08-15 - SPOT - Stress Test]]: Music Pro insight on unlaunched product; deepen section
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~2.8%→~2.9% (Δ0.05). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$125B→~$124B (Δ-1.0). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~2.9%→~2.8% (Δ-0.06). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Stock Price $553.54→$600.09 (Δ8.4). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Stock Price $524.25→$553.54 (Δ5.6). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261029-013328)]]
 
@@ -469,3 +481,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (audio 
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; Gate 2 closed on converted audiobook/podcast/margin algorithm at ~41x, 2026 org is a harvest-era functional split past the matrix ceiling. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Stock Price $597.83→$625.15 (+4.6%); Forward P/E kept on FY2027 EPS basis (~41.9x; FY2026 basis 53.9x not applied). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 2 clusters updated across 3 locations in 3 sections (all via refreshed Key Metrics table). Largest: Stock Price reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-deepen-metrics-sync 2026-12-02-215119)]]

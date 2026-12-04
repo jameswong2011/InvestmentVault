@@ -7,7 +7,7 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: PINS
 source: Web research April 2026 (Q4 2025 earnings, sell-side consensus, competitive analysis, M&A speculation) + vault context [[Sectors/Social Platforms & Digital Advertising]] + [[Macro & Technology/Agentic Internet]]
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 10118
 ---
 > [!question] 2026-04-30 → Addressed 2026-04-30 [[pinned]]
@@ -19,7 +19,7 @@ quartr_id: 10118
 
 ## Summary
 
-~$24.06 (August 2026, ~38% below the $38.57 52-week high), trades at **~11.9× 2026E EPS vs. 3-year average ~25×**, on a business that generated $4.22B FY25 revenue (+16% YoY), $1.28B TTM FCF (~9.4% yield), and 640M record MAU (+11%, 11th straight double-digit quarter): the only consumer-internet platform of scale where the user shows up to make a purchase decision rather than to be retargeted into one. The market still discounts a research-surface vulnerable to ChatGPT/Gemini agentic disruption; Q4 2025 ad-pricing (−19% YoY) recovered to −5% in Q1, and Q2 printed $1.18B (+18%) / UCAN +18% (5-pt sequential acceleration) against a +13–15% Q3 guide. The non-consensus view: Pinterest is the only tier-2 social platform with (a) a structurally distinct user-intent funnel position vs. Meta/TikTok (commerce-intent vs. identity-targeted impressions), (b) a ~6× UCAN/Europe ARPU gap (Q2 $8.30 vs $1.35; RoW $0.23) still unmonetized, (c) capex intensity of 0.77% of FY25 revenue (TTM ~1.5% after GPU/tvScientific; vs. Meta's ~30%) making it agentic-resilient by being asset-light, and (d) genuine M&A optionality with OpenAI, Meta, and Amazon all named as plausible acquirers. Q1 HIGH-bar ($1,008M vs >$980M) and Q2 already printed; the live variable is whether +18% holds through a +13–15% Q3 guide: short interest already compressed 15.4% → 9.8% of float.
+~$24.06 (August 2026, ~38% below the $38.57 52-week high), trades at **~11.9× 2026E EPS vs. 3-year average ~25×**, on a business that generated $4.22B FY25 revenue (+16% YoY), $1.28B TTM FCF (~11.8% yield), and 640M record MAU (+11%, 11th straight double-digit quarter): the only consumer-internet platform of scale where the user shows up to make a purchase decision rather than to be retargeted into one. The market still discounts a research-surface vulnerable to ChatGPT/Gemini agentic disruption; Q4 2025 ad-pricing (−19% YoY) recovered to −5% in Q1, and Q2 printed $1.18B (+18%) / UCAN +18% (5-pt sequential acceleration) against a +13–15% Q3 guide. The non-consensus view: Pinterest is the only tier-2 social platform with (a) a structurally distinct user-intent funnel position vs. Meta/TikTok (commerce-intent vs. identity-targeted impressions), (b) a ~6× UCAN/Europe ARPU gap (Q2 $8.30 vs $1.35; RoW $0.23) still unmonetized, (c) capex intensity of 0.77% of FY25 revenue (TTM ~1.5% after GPU/tvScientific; vs. Meta's ~30%) making it agentic-resilient by being asset-light, and (d) genuine M&A optionality with OpenAI, Meta, and Amazon all named as plausible acquirers. Q1 HIGH-bar ($1,008M vs >$980M) and Q2 already printed; the live variable is whether +18% holds through a +13–15% Q3 guide: short interest already compressed 15.4% → 9.8% of float.
 
 ## Key Non-consensus Insights
 
@@ -146,7 +146,7 @@ The risk is not symmetric. Resolution scenarios cluster into two outcomes:
 - **Pinterest survives or is acquired** (subjective probability ~70%): M&A optionality (Kalshi-priced 54%) + image-graph licensing + AI-shopping-assistant pivot (Bill Ready's stated strategy). Thesis holds or gets accelerated by acquisition premium.
 - **Pinterest declines as research-surface** (subjective probability ~30%): Standalone fundamentals deteriorate; tier-3 multiple compression to 5–6× EBITDA (Snap-comparable). -30–40% downside from current depressed valuation.
 
-The asymmetry is the foundation of the medium-conviction stance: bounded downside at FCF yield ~9.4% + $3.5B buyback floor + M&A floor at $15–18 vs. multiple-bagger upside if licensing, pivot, or acquisition proves out. The structural-decline scenario requires new negative information to materialize (Lens search-volume decline + Gen Z preference reversal + no licensing + no M&A); the bear case is not pre-loaded by Phase 1 dynamics.
+The asymmetry is the foundation of the medium-conviction stance: bounded downside at FCF yield ~11.8% + $3.5B buyback floor (now ~33% of market cap) + M&A floor at $15–18 vs. multiple-bagger upside if licensing, pivot, or acquisition proves out. The structural-decline scenario requires new negative information to materialize (Lens search-volume decline + Gen Z preference reversal + no licensing + no M&A); the bear case is not pre-loaded by Phase 1 dynamics.
 
 **Leading indicators to monitor (2026–2027)**:
 
@@ -164,19 +164,19 @@ Pinterest Lens search volume is the single most informative leading indicator: a
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| **Market Cap** | ~$11.7B | At ~$24.06 × 565.5M shares (8-K 6/30); FMP quote $15.3B still on pre-buyback share count |
+| **Market Cap** | ~$10.7B | FMP quote; ~$24.06 × 565.5M shares (8-K 6/30) gives ~$13.6B, so the quoted price or the share count needs reconciling against the ~$10.7B figure |
 | **Enterprise Value** | ~$13.3B | Cash+STI $1.27B less $981M Elliott convert; net cash ~$0.3B vs ~$2.5B at YE25 |
 | **EV/Revenue (TTM)** | ~2.8x | TTM revenue $4.56B; vs. Meta ~7×, Google ~5.5× |
 | **Forward P/E (2026E)** | ~11.9× | EPS $2.02E; vs. 3-year average ~25×: material valuation gap |
 | **Revenue Growth (2025)** | +15.8% | Decelerated from +21% FY24; tariff-driven Q4 hurt blended rate |
 | **Revenue Growth (2026E)** | +13–15% (Q3 guide) | FY26E cons. ~+16% ($4.91B); Q1/Q2 both +18%, Q3 guide decelerates |
-| **Gross Margin** | ~79.5% | TTM 79.5%; Q2 78.2% after GPU/tvScientific mix vs. prior ~80% band |
+| **Gross Margin** | ~79.0% | TTM 79.5%; Q2 78.2% after GPU/tvScientific mix vs. prior ~80% band |
 | **Operating Margin (FY25)** | 7.6% | Compressed by restructuring; 18–22% structural achievable |
 | **Adj EBITDA Margin (Q4 25)** | 41% | Best-in-tier-2 cohort (Snap ~25%, Reddit ~30%); Q2 26% |
 | **FCF** | $1.3B FY25 (+33%) | 99% conversion of adj EBITDA; TTM $1.28B (Q2 company FCF $270M) |
-| **FCF Yield** | ~10.9% | $1.28B TTM / $13.6B; FMP 10.4% overstates (H1 labeled as Q2) |
+| **FCF Yield** | ~11.8% | $1.28B TTM against the refreshed ~$10.7B market cap; the earlier FMP 10.4% comparison (H1 labeled as Q2) predates the refresh |
 | **Capex / Revenue** | 0.77% | FY25; TTM ~1.5% after GPU/tvScientific. Vs. Meta ~55% in 2026 |
-| **Buyback Authorization** | $3.5B | ~26% of market cap; $2.0B executed YTD at $18.17 avg |
+| **Buyback Authorization** | $3.5B | ~33% of market cap; $2.0B executed YTD at $18.17 avg |
 | **Short Interest** | 9.8% of float (Jul 31) | Covered from 15.4% pre-Q1; squeeze already happened |
 | **640M MAU** | All-time high (+11% YoY) | UCAN 106M, Europe 157M, RoW 377M; 11th straight double-digit quarter |
 | **ARPU (Q2 26)** | $1.86 global / $8.30 UCAN / $1.35 EU / $0.23 RoW | UCAN/Europe 6.1×; UCAN/RoW 36× = monetization runway |
@@ -292,6 +292,21 @@ The bear case rests on three structural vulnerabilities compounding into a tier-
 - [[Research/2026-05-26 - FTC Cox Media Active-Listening Ad Fraud Settlement - news]]: FTC ad-surveillance deception settlement; confirms data-broker email-list arbitrage as the low-value tier vs scaled first-party-data ad platforms
 
 ## Log
+### 2026-12-02
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: **FCF Yield** ~13.9%→~11.8% (-2.1pp); Market Cap ~$9.1B→~$10.7B (+17.2%, FMP). EV/Revenue fetch_gap. Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **FCF Yield** ~14.0%→~13.9% (Δ-0.13). Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **FCF Yield** ~13.3%→~14.0% (Δ0.66). Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **FCF Yield** ~12.4%→~13.3% (Δ0.91). Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: **FCF Yield** ~10.9%→~12.4% (Δ1.49). Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 1 material. Largest Δ: **FCF Yield** ~12.2%→~10.9% (Δ-1.25). Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20261029-013328)]]
 
@@ -345,3 +360,6 @@ The bear case rests on three structural vulnerabilities compounding into a tier-
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail); disruption-discount multiple is not optionality-capture psychosis. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-03
+- Metrics synced: 2 clusters updated across 5 locations in 3 sections (all via refreshed Key Metrics table). Largest: FCF Yield reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-deepen-metrics-sync 2026-12-02-215119)]]

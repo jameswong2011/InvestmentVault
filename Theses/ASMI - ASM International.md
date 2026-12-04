@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: ASMI
 fmp_symbol: ASM.AS
 source: https://www.asm.com/investors
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 11356
 ---
 
@@ -16,7 +16,7 @@ quartr_id: 11356
 
 ## Summary
 
-ASMI is mispriced as an "ALD pure-play with cyclical capex exposure" when it is structurally a process-of-record (POR) annuity business with two compounding engines (ALD + Epi) and ~$400-500M SAM expansion per logic node. The sell-side framing of "55% ALD market share" obscures the real economics: each node win locks ASMI into 5-7 years of consumables-like equipment revenue across every wafer the foundry runs at that geometry, and the 1.4nm transition (TSMC pilot H2 2026, Samsung 2027) is doubling ALD intensity per wafer through gate-all-around (GAA), backside power delivery, and dipole engineering layers. The market is pricing ASMI on ~41x LTM / ~39x NTM after 2026E EPS was marked €16→€23.1: multiple compressed on an earnings upgrade, not a POR downgrade. Halo/Trillium still attack adjacencies (Mo ALD for NAND wordlines, batch ALD for spacers) rather than the HKMG stack core; N3/N2 POR annuity funds the next decade regardless of that noise. With CFET (epi-grown stacked channels) emerging as the post-GAA architecture beyond 2030, ASMI's epi franchise (currently treated as a #2 footnote behind AMAT) becomes a second compounding leg. Conviction medium pending verification of 1.4nm POR slot count.
+ASMI is mispriced as an "ALD pure-play with cyclical capex exposure" when it is structurally a process-of-record (POR) annuity business with two compounding engines (ALD + Epi) and ~$400-500M SAM expansion per logic node. The sell-side framing of "55% ALD market share" obscures the real economics: each node win locks ASMI into 5-7 years of consumables-like equipment revenue across every wafer the foundry runs at that geometry, and the 1.4nm transition (TSMC pilot H2 2026, Samsung 2027) is doubling ALD intensity per wafer through gate-all-around (GAA), backside power delivery, and dipole engineering layers. The market is pricing ASMI on ~41x LTM / ~26x forward after 2026E EPS was marked €16→€23.1: the multiple compressed on an earnings upgrade and a ~29% price fall since August, not a POR downgrade. Halo/Trillium still attack adjacencies (Mo ALD for NAND wordlines, batch ALD for spacers) rather than the HKMG stack core; N3/N2 POR annuity funds the next decade regardless of that noise. With CFET (epi-grown stacked channels) emerging as the post-GAA architecture beyond 2030, ASMI's epi franchise (currently treated as a #2 footnote behind AMAT) becomes a second compounding leg. Conviction medium pending verification of 1.4nm POR slot count.
 
 ## Key Non-consensus Insights
 
@@ -24,11 +24,11 @@ ASMI is mispriced as an "ALD pure-play with cyclical capex exposure" when it is 
 
 **ASMI is structurally a two-engine play (ALD + Epi), and the Epi engine is dramatically underweighted.** Consensus treats ASMI as "the ALD company," with epi as a $700M-ish footnote behind Applied Materials' Epi business. This ignores that epi becomes architecturally critical at CFET (complementary FET, the post-GAA architecture targeted for 2030+), where the n-channel and p-channel transistors are stacked vertically rather than placed side-by-side, requiring multiple precisely epi-grown SiGe and Si layers for channel formation. ASMI's Intrepid Epitaxy platform is already the #2 player and has been gaining share at TSMC and Samsung in selective epi for source/drain regions at N3/N2. If CFET arrives on schedule, epi intensity per wafer roughly doubles, and ASMI's epi franchise transitions from "diversification line item" to "second ALD-style compounding engine." The sell-side does not yet treat epi as a strategic franchise; the equity gets re-rated when they do.
 
-**Hidden book value in ASMPT stake and Axus acquisition optionality.** ASMI owns ~25% of ASMPT (HK: 0522), the back-end packaging and surface-mount equipment company, currently worth ~$1.0-1.2B on a market basis but carried on the balance sheet at lower equity-method value. Activist investors have repeatedly pressed ASMI to either consolidate or divest the stake; either path is value-accretive: divestiture would unlock cash for buybacks at a ~39x multiple, consolidation would add hybrid bonding (a structural HBM growth vector) to the front-end-equipment story. Separately, the December 2024 Axus Technology acquisition put ASMI into chemical-mechanical polishing (CMP), historically a Lam/AMAT/Ebara market. Axus is small (~$50M revenue) but ASMI is now positioned to bundle CMP with adjacent ALD process modules, a competitive vector that has not been priced in. Both options are out-of-the-money calls the market is pricing at zero.
+**Hidden book value in ASMPT stake and Axus acquisition optionality.** ASMI owns ~25% of ASMPT (HK: 0522), the back-end packaging and surface-mount equipment company, currently worth ~$1.0-1.2B on a market basis but carried on the balance sheet at lower equity-method value. Activist investors have repeatedly pressed ASMI to either consolidate or divest the stake; either path is value-accretive: divestiture would unlock cash for buybacks at a ~26x multiple, consolidation would add hybrid bonding (a structural HBM growth vector) to the front-end-equipment story. Separately, the December 2024 Axus Technology acquisition put ASMI into chemical-mechanical polishing (CMP), historically a Lam/AMAT/Ebara market. Axus is small (~$50M revenue) but ASMI is now positioned to bundle CMP with adjacent ALD process modules, a competitive vector that has not been priced in. Both options are out-of-the-money calls the market is pricing at zero.
 
 **The "Lam ALTUS Halo / AMAT Trillium will steal ASMI's share" narrative attacks adjacencies, not the core franchise.** The bear case repeated in sell-side notes is that Lam's ALTUS Halo Mo (molybdenum) ALD tool and AMAT's Trillium platform will erode ASMI's ALD position at advanced nodes. Reading the actual product positioning shows these tools target Mo replacement of W (tungsten) in NAND wordlines and DRAM bitlines, both domains where ASMI was already a smaller player and where conductor-fill applications differ chemically from ASMI's high-k metal gate (HKMG) stack. ASMI's deepest moat is in the gate stack itself: HfO2 high-k, dipole engineering layers (lanthanum, aluminum), work-function metals (TiN, TiAl), and channel cap layers, chemistries Lam and AMAT have not productized at HVM scale. Treating ALD as monolithic when it is actually 8+ chemically distinct sub-markets is the core analytical error in the bear thesis.
 
-**Complexity-driven cycle dynamics support a process-control-style multiple, not a deposition-tool multiple.** Process-control vendor KLAC trades at ~30x forward earnings on a thesis that complexity at advanced nodes drives metrology intensity per wafer non-linearly (more layers = exponentially more inspection). ASMI's economics are structurally similar: layer count at N2 vs N5 is up ~40%, and ALD-deposited layers specifically rise faster than overall layer count because new architecture features (GAA inner spacers, backside power vias, dipole stacks) all require ALD. ASMI gets paid per process step, and process steps per wafer at advanced nodes are growing faster than wafer counts. The market still applies a deposition-tool multiple (~25x consensus) which prices in the cyclical capex pattern; the complexity-cycle reframe argues for KLAC-like 30-35x as a structural ceiling. NTM ~39x now sits at the top of that band (4-9 turns, not the prior 10-15): the process-control re-rate is half-done, not a 45x premium that still needs justifying.
+**Complexity-driven cycle dynamics support a process-control-style multiple, not a deposition-tool multiple.** Process-control vendor KLAC trades at ~30x forward earnings on a thesis that complexity at advanced nodes drives metrology intensity per wafer non-linearly (more layers = exponentially more inspection). ASMI's economics are structurally similar: layer count at N2 vs N5 is up ~40%, and ALD-deposited layers specifically rise faster than overall layer count because new architecture features (GAA inner spacers, backside power vias, dipole stacks) all require ALD. ASMI gets paid per process step, and process steps per wafer at advanced nodes are growing faster than wafer counts. The market still applies a deposition-tool multiple (~25x consensus) which prices in the cyclical capex pattern; the complexity-cycle reframe argues for KLAC-like 30-35x as a structural ceiling. NTM ~26x now sits 4-9 turns below that band, at the ~25x deposition-tool multiple the reframe argues against: the process-control re-rate has reversed rather than stalled half-done, so the tape no longer pays for the complexity argument at all.
 
 ## Outstanding Questions
 
@@ -38,9 +38,9 @@ ASMI is mispriced as an "ALD pure-play with cyclical capex exposure" when it is 
 
 **What is the actual scope of MATCH Act servicing-ban exposure, and how much overlaps with ASMI's installed base?** The proposed MATCH Act extends US export controls to include service and software for restricted equipment: already shipped tools could become unservicable for Chinese customers. ASMI's China revenue (>30% of FY25; Q2 2026 still a solid mature-LF contributor, H2 mix shifting to memory/power as mature LF fades) is concentrated in trailing-edge ALD for analog/power applications at SMIC, Hua Hong, and Yangtze Memory. The question is whether existing tools fall under the servicing ban or whether the ban is forward-looking only. Bear case: a 2026-2027 enforcement adds a 5-8%+ revenue cliff. MATCH Act sensitivity is higher at >30% mix than the prior ~20% fade tape. Bull case: the ban is grandfathered and only restricts new shipments, which were already declining. Watching: BIS final rule publication, ASMI Q2/Q3 2026 commentary on China shipping pattern.
 
-**Does the ASMPT stake monetization (consolidation, divestiture, or activist resolution) crystallize in 2026, and at what multiple?** Activist pressure on the ASMPT relationship has built since 2023 (Petrus Advisers, others) and the stake is not strategic to ASMI's front-end equipment franchise. ASMPT trades on Hong Kong at ~3.5x book, ~25x earnings, well below ASMI's ~39x NTM but above hypothetical liquidation. Divestiture proceeds (~$1.0-1.2B) could fund a buyback that retires ~2% of ASMI shares at €43.8B. Watching: ASMI AGM (May 11, 2026) for capital allocation commentary; activist 13D filings or open letters.
+**Does the ASMPT stake monetization (consolidation, divestiture, or activist resolution) crystallize in 2026, and at what multiple?** Activist pressure on the ASMPT relationship has built since 2023 (Petrus Advisers, others) and the stake is not strategic to ASMI's front-end equipment franchise. ASMPT trades on Hong Kong at ~3.5x book, ~25x earnings, now close to ASMI's ~26x NTM rather than well below it, but above hypothetical liquidation. Divestiture proceeds (~$1.0-1.2B) could fund a buyback that retires ~3% of ASMI shares at €31.0B. Watching: ASMI AGM (May 11, 2026) for capital allocation commentary; activist 13D filings or open letters.
 
-**Is ~39x NTM on €23.1 2026E EPS (Street +29%, €4.11B) sustainable through a 2027 capex normalization, or does an EPS miss dominate now that the multiple already de-rated 45x→39x on the upgrade?** Company H2 guide is >+20% vs H1 (Q3 €1,100M ±5%), so 2026 is an acceleration year, not the +8-12% decel the April guide priced. If hyperscaler capex contracts in 2027, bookings slow against a higher earnings bar. Historical equipment cycles still compress multiples 30-50% in downturns; 39x→25x is ~35% downside before any EPS cut. Watching: Hyperscaler capex guidance (Microsoft, Meta, Google, Amazon Q4 2026 commentary), TSMC capex guidance for 2027.
+**Is ~26x NTM on €23.1 2026E EPS (Street +29%, €4.11B) sustainable through a 2027 capex normalization, or does an EPS miss dominate now that the multiple has already de-rated 45x→26x, with the stock ~29% below its August spot?** Company H2 guide is >+20% vs H1 (Q3 €1,100M ±5%), so 2026 is an acceleration year, not the +8-12% decel the April guide priced. If hyperscaler capex contracts in 2027, bookings slow against a higher earnings bar. Historical equipment cycles still compress multiples 30-50% in downturns; from ~26x that implies 13-18x, so the residual downside now sits more in the EPS line than in the multiple. Watching: Hyperscaler capex guidance (Microsoft, Meta, Google, Amazon Q4 2026 commentary), TSMC capex guidance for 2027.
 
 **Has the Axus CMP acquisition produced any product-revenue synergy, or is it still a strategic option?** Axus brought ~$50M revenue and was positioned as enabling integrated CMP-ALD process modules, a thesis that depends on customer willingness to bundle. As of Q1 2026, ASMI has not disclosed CMP-specific revenue traction. The acquisition is either a quietly successful tuck-in or a nascent strategic option that may or may not pay off. Watching: ASMI Capital Markets Day (rumored Q4 2026) for CMP product disclosure.
 
@@ -60,7 +60,7 @@ Q: Why do fans still use single wafer equipment for ALD instead of relying on mo
 
 **Geographic mix:** Q4 2025: Korea ~35%, Taiwan ~25%, China ~20%, US/Europe ~15%, Japan ~5%. FY25 China was >30%; Q2 2026 China mature LF remained solid (H2 guided below H1 as mix shifts to memory/power): not a completed fade from a 30% peak.
 
-**Financial profile:** Q2 2026 revenue €1,003M (+20% YoY / +24% cc; beat €980M guide), GM 51.9%, adj. OM 33.0%, record FCF €355M; net cash ~€1.1B. TTM GM 51.8%, OM 30.3%. Street 2026E €4.11B (+29%) after H2 guide >+20% vs H1 and Q3 €1,100M ±5%: April's ~12% cc 2026 guide is stale. FY22-25 CAGR ~25%; FY25 +8.2%.
+**Financial profile:** Q2 2026 revenue €1,003M (+20% YoY / +24% cc; beat €980M guide), GM 51.9%, adj. OM 33.0%, record FCF €355M; net cash ~€1.1B. TTM GM 51.9%, OM 31.1%. Street 2026E €4.11B (+29%) after H2 guide >+20% vs H1 and Q3 €1,100M ±5%: April's ~12% cc 2026 guide is stale. FY22-25 CAGR ~25%; FY25 +8.2%.
 
 ## Industry Context
 
@@ -78,7 +78,7 @@ ASMI competes in deposition (~$22B WFE segment in 2024, growing to $30B+ by 2030
 
 **Customer concentration:** TSMC + Samsung + Intel together account for roughly 65-70% of ASMI revenue. The relationship with TSMC is the deepest: ASMI tools have been embedded in every node from N7 forward, and TSMC's ~$60B+ annual capex feeds the bookings cycle. Samsung is the swing customer: any Samsung capex acceleration or pause moves ASMI bookings 5-10% in the relevant quarter. Intel's foundry ramp (Intel 18A, ~2026 HVM) is a smaller incremental line but adds optionality.
 
-**Pricing power and margin trajectory:** ASMI gross margin has expanded from ~45% in 2018 to 51.8% TTM / 51.9% Q2 2026, driven by mix shift to advanced-node logic (higher-priced tools, more chemistries per node) and operational leverage as installed-base service revenue grows. Adj. operating margin holds 33.0% in Q2 2026 (vs 25% in 2018); TTM OM is 30.3%: print runs ahead of the TTM until H2 2025 annualizes. Management still guides 35% medium-term. The pricing dynamic is asymmetric: customers cannot negotiate aggressively on POR-qualified tools without risking a re-qualification cycle, so ASMI captures most of the value created by node-over-node intensity expansion.
+**Pricing power and margin trajectory:** ASMI gross margin has expanded from ~45% in 2018 to 51.9% TTM / 51.9% Q2 2026, driven by mix shift to advanced-node logic (higher-priced tools, more chemistries per node) and operational leverage as installed-base service revenue grows. Adj. operating margin holds 33.0% in Q2 2026 (vs 25% in 2018); TTM OM is 31.1%: the Q2 print still runs ~2pp ahead of the TTM. Management still guides 35% medium-term. The pricing dynamic is asymmetric: customers cannot negotiate aggressively on POR-qualified tools without risking a re-qualification cycle, so ASMI captures most of the value created by node-over-node intensity expansion.
 
 **Value chain position:** ASMI sits in the "essential but invisible" layer of the chip supply chain. The end customer (Apple, NVIDIA, AMD, hyperscaler) sees TSMC; TSMC sees ASMI as one of ~12 critical equipment vendors whose tools must qualify. The leverage point is the foundry's own switching cost: each node transition requires hundreds of tools to qualify, and the foundry has no incentive to displace incumbent vendors mid-cycle without strong reason. This structural dynamic favors incumbents broadly and ASMI specifically given the depth of qualification work at HKMG.
 
@@ -86,13 +86,13 @@ ASMI competes in deposition (~$22B WFE segment in 2024, growing to $30B+ by 2030
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | €37.3B | Spot €893.80 (15 Aug 2026); ~49.0M shares; €/$ ~1.16 |
-| EV/Revenue | ~12.6x | TTM (FMP EV €42.7B); 2026E €4.11B → ~10.4x |
-| Forward P/E | ~32.3x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
+| Market Cap | €31.0B | Spot ~€634 (2 Dec 2026); ~49.0M shares; €/$ ~1.16 |
+| EV/Revenue | ~8.0x | TTM (FMP EV €42.7B); 2026E €4.11B → ~10.4x |
+| Forward P/E | ~26.2x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
 | Revenue Growth | +8.2% YoY | FY25 LFY; Street 2026E +29.4% on €4.11B after H2 guide >+20% vs H1 (Q2 €1,003M / Q3 €1,100M ±5%) |
-| Gross Margin | 51.8% | TTM (Q2 51.9%; Q1 53.3%); up from ~45% in 2018; mgmt target 50-55% |
-| Operating Margin | 30.3% | TTM; Q2 adj 33.0% / Q1 33.1%; mgmt medium-term target 35% |
-| FCF Yield | ~1.8% | TTM; Q2 FCF record €355M; FCF/NI ~64%; net cash ~€1.1B |
+| Gross Margin | 51.9% | TTM (Q2 51.9%; Q1 53.3%); up from ~45% in 2018; mgmt target 50-55% |
+| Operating Margin | 31.1% | TTM; Q2 adj 33.0% / Q1 33.1%; mgmt medium-term target 35% |
+| FCF Yield | ~2.5% | TTM; Q2 FCF record €355M; FCF/NI ~64%; net cash ~€1.1B |
 | China Revenue Mix | >30% (FY25) | Q2 China still solid mature-LF; H2 mix shifts to memory/power: MATCH Act sensitivity higher than the old ~20% fade tape |
 | ALD Market Share | ~55% (single-wafer) | TEL/Kokusai dominate batch |
 | Patents | ~3,395 | Defensive moat in process chemistry |
@@ -132,7 +132,7 @@ Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 fo
 
 **China escalation / MATCH Act.** FY25 China was >30% (not the old ~20% fade). A servicing ban on already-shipped tools could create a 5-8%+ revenue cliff and force impairment of installed-base service contracts. Forward-looking only ban is a smaller hit.
 
-**Valuation risk.** ~39x NTM (on €23.1 2026E EPS, Street +29%) already de-rated from 45x via the earnings upgrade, not a POR downgrade. Compression to 25-30x is ~22-35% downside (was 30-50% at 45x). The residual risk is the higher earnings bar: a 2027 capex air-pocket hits €23 EPS, not €16.
+**Valuation risk.** ~26x NTM (on €23.1 2026E EPS, Street +29%) has de-rated from 45x via the earnings upgrade and a ~29% price fall since August, not a POR downgrade. The stock already sits at the bottom of the 25-30x band (~4% to 25x), so the compression downside that read ~22-35% at ~39x now rests on the earnings line: a 2027 capex air-pocket hits €23 EPS, not €16, and a 30-50% cycle compression from ~26x implies 13-18x.
 
 **Hyperscaler capex normalization.** AI training infrastructure capex is the proximate driver of 2025-2026 acceleration. A normalization or contraction in 2027 cycles back through TSMC/Samsung capex into ASMI bookings.
 
@@ -192,7 +192,24 @@ Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 fo
 - [[Research/2026-10-05 - AMAT LRCX KLAC - China 343 DUV Stockpile Export Ban Push - news]] — CTS ask narrower than MATCH Act (DUVi only; servicing ban only at advanced fabs)
 - [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: 3D DRAM needs lateral chemical etch and film formation inside the stack — a conformal-ALD use case [VB read]
 - [[Research/2026-10-27 - ASMI AMAT LRCX KLAC 000660 - ASM Reports Third Quarter 2026 Record 1p16B Revenue 2027 Above 5p7B First 1p4nm Sales - earnings]] — ASM Q3 2026: record ~€1.16B revenue; 2027 revenue guided above €5.7B; first solid 1.4nm sales; 1.4nm SAM up 'solid double-digit' vs 2nm with 'higher market share'; supply chains, not orders, the constraint
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]] — Semi Doped 28 Oct roundup: Broadcom $63B Anthropic XPU RVS reframed as collateral quality (custom-XPU resale market is a handful of buyers vs merchant GPU); CXMT HBM3E at 20–30% yield, China-only, 4F² vs SK hynix EUV 6F²; SK hynix $75B return programme (Bloomberg $45B, unreconciled); Oracle adds TPU/Cerebras/SambaNova for 2027 plus expanded Vera Rubin; SEMCO 8x AI MLCC demand and ABF pricing lever; ASMI 2027 target +~24% [1×: Semi Doped]
+- [[Research/2026-11-12 - MU 000660 DRAM LRCX AMAT KLAC ASML - Damnang When Will Next Generation DRAM Make Economic Sense - deep-dive]] — Damnang expert call: 3D DRAM needs a low-leakage crystalline channel on every layer; slow single-crystal Si epi × hundreds of layers is the cost gate — an epi-franchise lever [1×: Damnang]
 ## Log
+### 2026-12-02
+- Numbers refresh: 4 metrics updated (all FMP), 1 material. EV/Revenue ~12.6x→~8.0x (-37%, from key-metrics-ttm evToSales; prior cell was stale); Market Cap €29.8B→€31.0B (+3.9%). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap €33.0B→€29.8B (Δ-9.6). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~29.9x→~28.0x (Δ-6.4). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap €33.5B→€35.2B (Δ5.1). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: FCF Yield ~1.8%→~2.3% (Δ0.53). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~1.9%→~1.8% (Δ-0.06). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261029-013328)]]
 
@@ -267,3 +284,12 @@ Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 fo
 
 ### 2026-10-28
 - [[Research/2026-10-27 - ASMI AMAT LRCX KLAC 000660 - ASM Reports Third Quarter 2026 Record 1p16B Revenue 2027 Above 5p7B First 1p4nm Sales - earnings]]: Q3 record ~€1.16B; 2027 >€5.7B makes the Bull Case 2030 €6.5–7B look conservative; HIGH trigger (1.4nm POR incremental, SAM ≥$500M/100K WSPM) touched, not fired ('solid double-digit' over $400M <25%); frontmatter conviction high vs Summary 'Conviction medium' flagged for /lint — conviction unchanged.
+
+### 2026-10-31
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]]: ~24% raise to the 2027 target restates the €5.7B guide already in the vault; neither HIGH leg (1.4nm SAM; ASMPT divestment + ALD bookings) tested — low-signal — conviction unchanged (high).
+
+### 2026-11-12
+- [[Research/2026-11-12 - MU 000660 DRAM LRCX AMAT KLAC ASML - Damnang When Will Next Generation DRAM Make Economic Sense - deep-dive]]: Adjacent support for the two-engine (ALD + Epi) insight from the DRAM side (insight framed on CFET logic); ~2030+ timing; no logic-POR/capex leg touched — conviction unchanged (high).
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 12 locations in 7 sections (all via refreshed Key Metrics table). Largest: Forward P/E reconciled across 7 locations. Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-deepen-metrics-sync 2026-12-02-215119)]]

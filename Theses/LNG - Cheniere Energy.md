@@ -7,7 +7,7 @@ conviction: medium
 sector: LNG & Natural Gas Infrastructure
 ticker: LNG
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # LNG — Cheniere Energy
@@ -141,8 +141,8 @@ Asian demand provides the structural growth driver. Japan and South Korea (combi
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $299.77 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
-| Market Cap | ~$61.9B | ~210M diluted shares |
+| Stock Price | $295.53 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
+| Market Cap | ~$60.3B | ~210M diluted shares |
 | Enterprise Value | ~$83B | Including ~$26.5B debt |
 | Trailing EV/EBITDA | 10.0x | In line with 5-year avg ~9.8x |
 | FY2025 Revenue | $19.6B | +26% YoY |
@@ -192,6 +192,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 - **Post-crisis SPA signings**: new long-term contracts at elevated fixed fees reflecting the supply security premium would provide concrete evidence of franchise value enhancement
 - **Ceasefire outcome**: resolution or collapse of US-Iran negotiations will determine whether the geopolitical premium compresses or re-expands
 - **CCL Trains 8&9 construction milestones** (substantial completion 2028): on-schedule execution would reinforce the execution credibility premium
+- **Europe winter 2026–27 storage exit, spring 2027 (added 2026-11-25):** a Fed FEDS Note cited by Doomberg shows EU gas storage 'nearly empty by the spring' under a notable LNG import decline, so Europe's balance hinges on LNG import volume, the role contracted U.S. supply fills [1×: FEDS Note via Doomberg]. Supports the contracted-volume floor; does not test the supply-wave bear (Golden Pass, Plaquemines, Qatar restart) ([[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]).
 
 ## Risks
 
@@ -226,8 +227,22 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 - [[Research/2026-03-28 - Iran Weapons Supply Routes to Lebanon - deep-dive]]: Hezbollah rearmament dynamics post-Assad: Iran transferred >$1B to Hezbollah in 2025, pivoted to maritime/cash/tech-transfer smuggling, rebuilt ~1/3 of pre-war capability within a year, structurally supports sustained Iran scenario even through ceasefire episodes
 - [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: Scenario: kinetic conflict extends Ras Laffan supply gap beyond any prior scenario; structural beneficiary with contracted revenue floor
 - [[Research/2026-08-13 - BE VRT - US Grid Constraints 40GW BTM Datacenter 2028 - deep-dive]]
+- [[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]] — Shanaka: EIA says US export terminals run near full capacity; Henry Hub forecast −38% vs February
+- [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]] — Doomberg 24 Nov: FEDS Note — EU storage nearly empty by spring under an LNG import decline; Hormuz still disrupted
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$61.7B→~$60.3B (Δ-2.2). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $293.49→$301.97 (Δ2.9). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $311.17→$293.49 (Δ-5.7). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $299.77→$311.17 (Δ3.8). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $283.36→$299.77 (Δ5.8). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261029-013328)]]
 
@@ -311,3 +326,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 
 ### 2026-08-27
 - Status change: active → draft — watchlist coverage-tier review; conviction unchanged (medium).
+
+### 2026-11-17
+- [[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]]: Supports the liquefaction-bottleneck framing (wide US-to-international spread); context only — unchanged.
+
+### 2026-11-25
+- [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]: European winter balance hinges on LNG import volume — Catalysts — strengthened (mild, confirms priors more than tests them); conviction unchanged (medium).

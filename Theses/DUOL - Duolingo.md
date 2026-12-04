@@ -7,7 +7,7 @@ conviction: medium
 sector: Consumer Edtech
 ticker: DUOL
 source: Consolidated from Claude, ChatGPT, Gemini conversation exports; Quartr article; web research April 2026
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 6477
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 6477
 
 ## Summary
 
-52.7M DAU, 133M MAU, FY2025 revenue $1.04B (+39% YoY), 73% gross margins, trailing P/E ~10.5x, and the stock is at ~$125, down 77% from May 2025 ATH of $540 after a 34% rebound off the ~$93 level. Management deliberately guided to sharply slower 2026 growth (10-12% bookings, 15-18% revenue) to invest in teaching quality, free-tier expansion, and multi-subject scaling. The market prices this as permanent impairment. The thesis: Duolingo is a **behavioral architecture company** whose moat (habit formation, identity reinforcement, gamification infrastructure) transfers across learning domains and is structurally insulated from AI commoditization at the platform layer (use-case substitution at Max is real but bounded to a 0.7% MAU minor product). Chess became the fastest-growing subject ever upon launch (~7M DAU in <1 year); non-language DAU exceeded 3M; five frontier-funded AI-native voice tutors collectively haven't crossed 10% of DUOL's DAU after 18 months of capital deployment, empirically validating that conversation practice is a feature, not a habit. DET (5,500+ institutions, 40%+ YoY volume growth) plus Duolingo Score on LinkedIn (Sep 2025) form a hidden credentialing-SaaS layer valued at zero in the current multiple. The question is whether the market gives management enough runway to prove the platform thesis before sentiment permanently impairs the multiple.
+52.7M DAU, 133M MAU, FY2025 revenue $1.04B (+39% YoY), 73% gross margins, trailing P/E ~16.1x, and the stock is at ~$159, down 71% from May 2025 ATH of $540 after a 70% rebound off the ~$93 level. Management deliberately guided to sharply slower 2026 growth (10-12% bookings, 15-18% revenue) to invest in teaching quality, free-tier expansion, and multi-subject scaling. The market prices this as a lasting impairment to the multiple, with the forward P/E still ~32x after the 70% recovery. The thesis: Duolingo is a **behavioral architecture company** whose moat (habit formation, identity reinforcement, gamification infrastructure) transfers across learning domains and is structurally insulated from AI commoditization at the platform layer (use-case substitution at Max is real but bounded to a 0.7% MAU minor product). Chess became the fastest-growing subject ever upon launch (~7M DAU in <1 year); non-language DAU exceeded 3M; five frontier-funded AI-native voice tutors collectively haven't crossed 10% of DUOL's DAU after 18 months of capital deployment, empirically validating that conversation practice is a feature, not a habit. DET (5,500+ institutions, 40%+ YoY volume growth) plus Duolingo Score on LinkedIn (Sep 2025) form a hidden credentialing-SaaS layer valued at zero in the current multiple. The question is whether the market gives management enough runway to prove the platform thesis before sentiment permanently impairs the multiple.
 
 ## Key Non-consensus Insights
 
@@ -23,7 +23,7 @@ quartr_id: 6477
 
 - **"Deliberate deceleration" is being mispriced as deterioration.** 2026 guidance (10-12% bookings vs. 33% in 2025, EBITDA margin 29.5% to ~25%) is a chosen investment phase. Internal LTV framework forbids improving teaching efficacy, engagement, or monetization at the expense of the other two. Free tier expansion targets 100M DAU by 2028; founder-CEO von Ahn built/sold CAPTCHA and reCAPTCHA to Google and chose mission over wealth.
 
-- **Multi-subject expansion validates the platform hypothesis and changes the TAM, but only within-engine, not horizontal.** Chess became the fastest-growing subject ever at launch (2025), surpassing math and music in adoption speed; non-language DAU exceeded 3M in Q1 2025. Gamification infrastructure transfers across learning domains where progression is finite and drill-able (vocabulary tokens, music notes, chess positions, math problem types). The most plausible incremental verticals are within-engine extensions (finance literacy, coding fundamentals, history/geography, civics), NOT horizontal STEM (sciences resist drill-based gamification; Khan Academy + Brilliant occupy the space) or institutional school SaaS (Duolingo for Schools is free-since-2015 with no monetization push; von Ahn's "schools as childcare" stance opposes the Chinese-edtech-government-partnership model) or non-formal adjacencies à la Pluralsight/Brilliant/Blinkist (B2B inversion, AI-vulnerable content, head-start respectively). The 100M DAU 2028 target does NOT require horizontal expansion: chess + math + music + emerging-market language conversion is sufficient. Market prices DUOL at ~$5.8B as a language app with zero credit for any expansion vector; the +35% move since the ~$93 trough tracks the broader stock recovery, not a re-rating of chess/math/music optionality specifically. Bull case requires only one within-engine vertical to repeat the chess datapoint to validate. See [[Sectors/Consumer Edtech]] §Investor heuristics → Platform extensibility ceiling.
+- **Multi-subject expansion validates the platform hypothesis and changes the TAM, but only within-engine, not horizontal.** Chess became the fastest-growing subject ever at launch (2025), surpassing math and music in adoption speed; non-language DAU exceeded 3M in Q1 2025. Gamification infrastructure transfers across learning domains where progression is finite and drill-able (vocabulary tokens, music notes, chess positions, math problem types). The most plausible incremental verticals are within-engine extensions (finance literacy, coding fundamentals, history/geography, civics), NOT horizontal STEM (sciences resist drill-based gamification; Khan Academy + Brilliant occupy the space) or institutional school SaaS (Duolingo for Schools is free-since-2015 with no monetization push; von Ahn's "schools as childcare" stance opposes the Chinese-edtech-government-partnership model) or non-formal adjacencies à la Pluralsight/Brilliant/Blinkist (B2B inversion, AI-vulnerable content, head-start respectively). The 100M DAU 2028 target does NOT require horizontal expansion: chess + math + music + emerging-market language conversion is sufficient. Market prices DUOL at ~$7.5B as a language app with zero credit for any expansion vector; the +70% move since the ~$93 trough is a rebound from the guidance-shock low, not a re-rating of chess/math/music optionality specifically. Bull case requires only one within-engine vertical to repeat the chess datapoint to validate. See [[Sectors/Consumer Edtech]] §Investor heuristics → Platform extensibility ceiling.
 
 - **Geographic monetization gap embeds upside optionality requiring no product innovation.** North America converts at 9.8% vs. Asia at 5.2% (Q2 2025), and Asia is the fastest-growing region. Conversion rate convergence alone represents embedded monetization upside. Brazil, Mexico, and the UK are already material markets behind the US.
 
@@ -92,8 +92,8 @@ DAU/MAU ratio of 37.3%, extraordinary for a consumer app, reflecting genuine dai
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $139.64 | Down 77% from ATH of $540 (May 2025); up 34% from the ~$93 prior level |
-| Market Cap | ~$6.5B |  |
+| Stock Price | $158.54 | Down 71% from ATH of $540 (May 2025); up 70% from the ~$93 prior level |
+| Market Cap | ~$7.5B |  |
 | P/E (TTM) | 16.1x | Based on $414M net income in FY2025 |
 | P/E (Fwd NTM) | 32.1x | Reflects expected margin compression in 2026 |
 | EPS (TTM) | $8.48 | |
@@ -101,7 +101,7 @@ DAU/MAU ratio of 37.3%, extraordinary for a consumer app, reflecting genuine dai
 | Q4 2025 Revenue | $282.9M | Beat consensus of $275.7M |
 | 2026 Revenue Guidance | +15-18% YoY | Deliberate deceleration from 39% |
 | 2026 Bookings Guidance | +10-12% YoY | Down from 33% bookings growth in 2025 |
-| Gross Margin | ~72.3% | Among highest in edtech |
+| Gross Margin | ~72.7% | Among highest in edtech |
 | Adj. EBITDA Margin (2025) | 29.5% | Guided to ~25% for 2026 |
 | FCF Margin | ~35.0% | Expanded from 6% at IPO |
 | DAU (Q4 2025) | 52.7M | +30% YoY |
@@ -177,6 +177,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI tutors
 - [[Sectors/Consumer Edtech]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $160.08→$145.74 (Δ-9.0). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $156.67→$160.08 (Δ2.2). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $128.00→$156.67 (Δ22.4). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $139.64→$128.00 (Δ-8.3). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $139.73→$139.64 (Δ-0.1). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261029-013328)]]
 
@@ -244,3 +256,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI tutors
 
 ### 2026-08-27
 - Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (medium).
+
+### 2026-12-02
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~$5.9B→~$7.5B (+26.8%); Stock Price $145.74→$158.54. Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 5 locations in 3 sections (all via refreshed Key Metrics table). Largest: Stock Price / drawdown from ATH / rebound off ~$93 reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-deepen-metrics-sync 2026-12-02-215119)]]

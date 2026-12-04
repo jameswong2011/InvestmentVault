@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: ARM
 source: FY2026 full-year + Q4 FYE26 results (May 2026) + AGI CPU "Phoenix" launch (Mar 24, 2026) + FTC antitrust investigation opened (May 15, 2026) + Qualcomm/Nuvia litigation final judgment (2025) + sell-side coverage + vault sector/research context
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # ARM — Arm Holdings plc
@@ -44,7 +44,7 @@ The market is celebrating ARM crossing ~50% hyperscaler CPU share and launching 
 
 **7. Can any reasonable DCF support ~200x forward / ~80x EV/sales, or is the stock dependent on continued multiple expansion plus float scarcity?** Resolution: back-solve the royalty CAGR and terminal operating margin required to justify $412 at a normal discount rate, and stress how much downside exists if growth normalizes to the guided ~20%.
 
-**8. Does SoftBank monetize any of its ~90% stake in the next 12–24 months to fund OpenAI/Stargate/Ampere?** A secondary expands the float and removes the scarcity premium embedded in the current price. Resolution: SoftBank capital-allocation disclosures; any registered secondary or block sale.
+**8. Does SoftBank monetize any of its ~90% stake in the next 12–24 months to fund OpenAI/Stargate/Ampere?** A secondary expands the float and removes the scarcity premium embedded in the current price. Resolution: SoftBank capital-allocation disclosures; any registered secondary or block sale. → Data point 2026-11-22: Son shopped financing for a ~$1T SK hynix buyout (~29x SoftBank's standalone cash of ~$34B [est.]) in a month SoftBank stock fell 31%, and SoftBank has raised its Arm-share-backed loan limit to $25B [1×: Chosunbiz]. Arm is the obvious collateral for any future large move (margin loan, block or secondary), nudging the monetisation-overhang probability up; the deal itself is dead ([[Research/2026-11-22 - 000660 ARM - SoftBank Son Explored 1 Trillion Buyout of SK Hynix Information Reports - news]]).
 
 ## Business Model & Product Description
 
@@ -100,14 +100,14 @@ See [[Sectors/Compute & AI Compute Accelerators]] for the full CPU-layer competi
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$249B | At ~$412/share (early Jun 2026); 52-wk high $427.99 (Jun 2); +277% YTD. companiesmarketcap cited ~$373.5B at an earlier-June price |
+| Market Cap | ~$173B | At ~$412/share (early Jun 2026); 52-wk high $427.99 (Jun 2); +277% YTD. companiesmarketcap cited ~$373.5B at an earlier-June price |
 | EV/Revenue | ~58.7x | On FY26 $4.92B; minimal net debt (~$3B net cash): extreme vs any semi peer |
 | Revenue Growth | +22.8% | Third straight year >20%; Q1 FY27 guide $1.26B ±$50M |
-| Gross Margin | 95.3% | Pure-IP economics; AGI CPU silicon will dilute blended GM toward 40–50% on that revenue |
-| FCF Yield | ~0.6% | $882M non-GAAP FCF on ~$410B+ cap |
-| Fwd P/E | ~105.7x | Trailing P/E ~480x; priced for perfection + a successful pivot |
+| Gross Margin | 95.4% | Pure-IP economics; AGI CPU silicon will dilute blended GM toward 40–50% on that revenue |
+| FCF Yield | ~0.7% | $882M non-GAAP FCF on ~$410B+ cap |
+| Fwd P/E | ~72.2x | Trailing P/E ~480x; priced for perfection + a successful pivot |
 | Royalty / Licensing | $2.61B (+21%) / $2.31B (+25%) | Datacenter royalty >2x YoY |
-| Operating Margin | 17.3% | Declining: 33% opex growth (R&D hiring for AGI CPU) |
+| Operating Margin | 17.0% | Declining: 33% opex growth (R&D hiring for AGI CPU) |
 | Mean Analyst PT | ~$245 (range $120–$500) | ~38% below the ~$412 price; 28 buy / 10 hold / 2 sell (~40 analysts); Mizuho high $360→$500 |
 | Armv9 mix | ~31% of royalties | Passed v7; v8 still 44%: rate-mix runway remains |
 | CSS | ~19 licenses / ~11 companies; 5 shipping | >10% royalty rate; >1B Neoverse cores deployed |
@@ -159,6 +159,8 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 7. **SoftBank ~90% / 10% float.** Monetization overhang plus momentum-driven volatility; the price is partly a float-scarcity artifact that reverses on any supply event.
 8. **Arm China.** ~24% of revenue inside an entity ARM owns only 48% of and does not control: geopolitical/governance impairment risk on a quarter of the top line.
 9. **Smartphone unit declines.** DRAM scarcity pressures the largest royalty base; if the rate-mix offset under-delivers, royalty growth disappoints.
+10. **Key-person: Rene Haas as a reported Nvidia CEO candidate (added 2026-11-15).** The FT (via Tom's Hardware) reports Nvidia's board approached Haas, 'among several candidates', with no formal offer and no comment from Arm or Nvidia [1×: FT]. Haas executes the CSS / AGI-CPU pivot (OQ #2, the ~$15B proprietary-chip ambition) and is part-time CEO of SoftBank Group International; a live approach is distraction or departure risk for the person the Son-duration swing depends on, and the thesis had no key-person line. ARM fell 4.63% to $190.53 on the day [1×: Fox Business], a position-risk datapoint given the ~10% float, not a thesis input. Second-order (speculative): an Nvidia led by Arm's former CEO would be Arm's largest ALA licensee run by the architect of its compete-with-customers strategy ([[Research/2026-11-13 - NVDA ARM - Nvidia Board Reportedly Approached Arm CEO Rene Haas During Replacement Search - news]]).
+- **Captive Arm head nodes can be displaced SKU by SKU (added 2026-11-18):** Google replaced its own Axion with AMD EPYC as the TPU 8TX host because tenants need SEV-class confidential computing with 'flight history'; Arm CCA exists but lacks it [1×: Semi Doped hosts]. Mild challenge to §Business 'hyperscaler vertical integration runs on Arm'. Offsets: Arm's social team says 8i Max stays on Axion, head-node volume rides TPU volume, and a secure Axion variant is plausible. Triggers (royalty/chip, AGI CPU endorsements, RISC-V shift) not touched. See [[Research/2026-11-17 - AMD ARM 2454 NVDA INTC - Semi Doped Google Built Two New TPUs 8i Max 8TX - video-transcript]].
 
 ## Conviction Triggers
 
@@ -200,12 +202,33 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 - [[Research/2026-10-18 - NVDA 000660 AMD INTC ARM - Nvidia Vera Team Monolithic CPU Agentic Reversal - news]] — Nvidia Vera (Armv9.2 custom cores) sold standalone as "the agentic CPU"; competes with Arm's AGI CPU for the orchestration socket
 - [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 - [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]] — Oracle AI World: multi-gigawatt OCI Vera Rubin superclusters plus GA of standalone Vera CPU instances (first hyperscaler standalone Vera); HGX NVL8 Rubin clusters on dual Xeon 6 hosts; in-house Acceleron networking replaces 'some' Nvidia networking chips; no units [Tom's Hardware]
+- [[Research/2026-11-05 - MU ARM 000660 COHR NBIS - Semi Doped Daily Update November 5 - news]]
+- [[Research/2026-11-12 - NVDA AMD ARM INTC - Semi Doped Jensen Huang Resigns - video-transcript]] — Semi Doped podcast: Huang resigns, Kress interim; near-term demand intact, medium-term entropy risk; succession list (Buck, Haas; Su/Tan/Cook ruled out) [opinion]
+- [[Research/2026-11-13 - NVDA ARM - Nvidia Board Reportedly Approached Arm CEO Rene Haas During Replacement Search - news]] — Tom's Hardware relaying the FT: Nvidia board approached Rene Haas as a possible Huang successor, 'among several candidates', no formal offer; ARM −4.63% on the day [1×]
+- [[Research/2026-11-17 - AMD ARM 2454 NVDA INTC - Semi Doped Google Built Two New TPUs 8i Max 8TX - video-transcript]] — Semi Doped episode: TPU 8TX swaps Axion for AMD EPYC (SEV); 8i Max keeps Axion per Arm.
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]] — Semi Doped 19 Nov: Micron 75% of 2027 production sold, customers negotiating 2028, 26 supply/collaboration agreements backed by $32B of upfront cash and commitments with take-or-pay terms and pricing bands, 2027–28 'even tighter' than 2026; Intel's first (unnamed) 18A-P customer and Microsoft's EMIB/Xeon deal; remote-access rule hitting Alibaba, Tencent and Datasection (forecast −89%); Anthropic's $107.3B raise and its risk factor on providers' third-party chip financing; unconfirmed chatter: Heidrick & Struggles approached Arm's Rene Haas, Anthropic renting another 10 GW from SpaceX.
+- [[Research/2026-11-22 - 000660 ARM - SoftBank Son Explored 1 Trillion Buyout of SK Hynix Information Reports - news]] — SoftBank's ~$1T SK hynix idea (dropped); Arm-backed loan limit raised to $25B; SoftBank −31% in November; overhang data point
+- [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]] — Semi Doped 23 Nov: Haas committed to Arm through 2033 (Nvidia CEO speculation); SoftBank's memory-layer interest (SK hynix sounding)
+- [[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]] — Semi Doped 24 Nov roundup: Arm CEO Rene Haas agreement runs to 2033 with a SoftBank role (low signal)
+- [[Research/2026-11-29 - ARM - Semi Doped TIL The First ARM Chip Ran With Its Power Disconnected - deep-dive]]: ARM1 (1985) history: power efficiency came from design style under a 1 W plastic-package cost budget, not the ISA; Apple/VLSI and TI/Nokia (Thumb) pulled the architecture into products
 
 ## Legacy Callouts
 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$196B→~$173B (Δ-11.8). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$194B→~$196B (Δ1.1). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 5 metrics updated, 0 material. Largest Δ: Fwd P/E ~91.7x→~81.2x (Δ-11.5). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Fwd P/E ~105.7x→~91.7x (Δ-13.3). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Fwd P/E ~99.8x→~105.7x (Δ5.9). Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261029-013328)]]
 
@@ -255,3 +278,29 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 ### 2026-10-29
 - [[Research/2026-10-28 - NVDA ORCL INTC - Nvidia and Oracle Bring Vera CPU Instances Online Multi-Gigawatt OCI Superclusters Rubin HGX NVL8 Dual Xeon 6 Hosts Acceleron - news]]: weak match — standalone Vera at OCI adds an Arm data-centre socket (no volume disclosed) — conviction unchanged.
 
+### 2026-11-07
+- [[Research/2026-11-05 - MU ARM 000660 COHR NBIS - Semi Doped Daily Update November 5 - news]]: rev +27% / royalties +8% miss on phones; data-center royalties doubled; hyperscaler server share >50%→>60% by end-2026; AGI CPU ~$2B FY27–28 POs — HIGH not fired (no blended $/socket / new named hyperscaler) — conviction unchanged.
+
+### 2026-11-13
+- [[Research/2026-11-12 - NVDA AMD ARM INTC - Semi Doped Jensen Huang Resigns - video-transcript]]: Rene Haas named a credible external Nvidia CEO candidate [opinion]; matters only via ARM key-person risk if he were actually approached; no trigger touched — weak, conviction unchanged (low).
+
+### 2026-11-15
+- [[Research/2026-11-13 - NVDA ARM - Nvidia Board Reportedly Approached Arm CEO Rene Haas During Replacement Search - news]]: FT-reported Nvidia approach to Haas is a new, unregistered key-person risk for the CSS/AGI-CPU pivot; added as Risk #10; Conviction Triggers (royalty/chip, AGI CPU endorsements, FTC, RISC-V) not touched — headwind, conviction unchanged (low).
+
+### 2026-11-18
+- [[Research/2026-11-17 - AMD ARM 2454 NVDA INTC - Semi Doped Google Built Two New TPUs 8i Max 8TX - video-transcript]]: x86-for-Arm substitution on one TPU SKU for confidential compute; Risks bullet — weakened (mild), triggers untouched.
+
+### 2026-11-20
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]: Unconfirmed chatter names Heidrick & Struggles (Nvidia's search firm) as the party that approached Rene Haas, repeating the 13 Nov FT report already carried as Risk #10; no trigger touched — headwind (key-person, unconfirmed), conviction unchanged (low).
+
+### 2026-11-22
+- [[Research/2026-11-22 - 000660 ARM - SoftBank Son Explored 1 Trillion Buyout of SK Hynix Information Reports - news]]: Son's appetite for deals far beyond SoftBank's liquidity, with a $25B Arm-backed loan limit, raises the odds that Arm funds the next move — OQ #8 data point — weakened (mild, float overhang); conviction unchanged (low).
+
+### 2026-11-24
+- [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]]: CEO-retention and SoftBank context — Related Research only — unchanged.
+
+### 2026-11-25
+- [[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]]: CEO continuity through 2033 plus SoftBank role — Related Research only — unchanged; conviction unchanged (low).
+
+### 2026-11-29
+- [[Research/2026-11-29 - ARM - Semi Doped TIL The First ARM Chip Ran With Its Power Disconnected - deep-dive]]: ARM1 history: 1985 efficiency was a design-style outcome under a hard cost budget, not an ISA trait; the durable asset is the customer-pulled ecosystem (Apple/VLSI, TI/Nokia Thumb) — supports Insight #4 (neutrality/ecosystem trust), mild support for Risk #3 (RISC-V and ALA custom cores can match efficiency); no Conviction Trigger touched, low signal — Related Research only — conviction unchanged (low).

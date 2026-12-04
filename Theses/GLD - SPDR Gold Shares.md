@@ -43,6 +43,7 @@ Physical gold is in the early innings of a structural regime change, not a late-
 **5. Instrument selection.** GLD's 0.40% expense is 4× IAU (0.25%) and 4× GLDM (0.10%); PHYS and CEF trade at premium/discount to NAV; allocated bullion is tax-inefficient but avoids counterparty risk. [Corrected 2026-07-10: the original question rested on the struck Basel III HQLA premise: no "HQLA-eligibility spread" exists under current rules. Residual question: do allocated-physical vehicles earn a sustained premium to unallocated claims on paper-physical dislocation stress alone (LBMA delivery squeezes), independent of any regulatory bid? Research gap: no vault analysis on vehicle spread dynamics.]
 
 **6. Portfolio construction: gold vs miners vs royalty under regime-change scenario.** Current vault portfolio has gold/silver exposure explicitly flagged as a hedge gap (see [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]). If regime-change thesis is correct, miners (GDX) give 2–3× beta to gold with operational leverage, but royalty models (FNV, WPM) offer better risk-adjusted returns without mine-specific operational risk. What's the right mix: 60% GLD / 25% GDX / 15% FNV? Question is more urgent than vehicle selection because portfolio weighting has higher alpha impact.
+- **Is a Gulf sovereign a forced gold seller (added 2026-11-25)?** Test via SAMA reserve prints, Saudi CDS and KSA ETF flows before treating the Doomberg/PauloMacro read as evidence ([[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]).
 
 ## Instrument Mechanics & Gold's Monetary Role
 
@@ -140,7 +141,7 @@ BRICS share of global CB gold reserves: 17.4% (2025) vs 11.2% (2019). G7 share: 
 | Mine production 2026E | 72.8M oz | +7% YoY |
 | Industry AISC 2025 | $1,400–1,900/oz | NEM $1,680, AEM $1,475 best-in-class, Barrick $1,760–1,950 |
 | Gold/silver ratio | ~60 | Forward fair value 40–50; silver GSR-implied $80 vs spot $62–70 |
-| 10Y real yield | ~2.1% | Historically gold struggles >2.5%; current proximity is why gold retraced from ATH |
+| 10Y real yield | ~2.66% (Nov 2026) [1×: TSCSW 2026-11-12] | Historically gold struggles >2.5%; breached in Oct–Nov 2026 with gold still >$4,000 (prior ~2.1%) |
 | DXY | ~104 | Sub-106 supports gold; sustained >108 is bear-case trigger |
 | Brent crude | ~$89 | Elevated on Iran; sub-$70 weakens stagflation narrative |
 
@@ -215,6 +216,7 @@ Path: $4,708 → $4,200 (Warsh confirmation) → $3,800 (real yields break 2.5%)
 5. **ETF-specific tracking issues.** GLD's 0.40% expense vs GLDM's 0.10% creates a 30bp/yr drag on long-term holders; switching to GLDM/IAU mid-thesis has capital-gains friction.
 6. **Tax treatment (US).** Gold ETFs classified as collectibles: 28% long-term cap gains rate (vs 20% equities). In a 100% gain scenario, after-tax return is 72% (gold) vs 80% (equity at same gross return). Partially mitigated by holding in tax-advantaged accounts.
 7. **Dollar strength on global shock.** Acute deflationary shock (China banking crisis, EU sovereign stress) drives safe-haven into USD, not gold. Temporary but can be 10–15% drawdown.
+- **Forced Gulf selling as an unmodelled driver of the retrace (added 2026-11-25, hypothesis):** Doomberg, endorsing PauloMacro, argues the drawdown is forced liquidation by a cash-short Saudi state/banking system ('gold holders need cash instead, and urgently so') while Hormuz stays disrupted and the war widens into Saudi Arabia via the Houthis [1×: Doomberg opinion, no flow data]. If true, the retrace has a supply driver the thesis does not model and the Saudi/UAE new-buyer leg of Bull path #2 weakens. No LOW trigger touched ([[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]).
 
 ## Conviction Triggers
 
@@ -255,6 +257,8 @@ Path: $4,708 → $4,200 (Warsh confirmation) → $3,800 (real yields break 2.5%)
 - [[Research/2026-01-12 - Macro - Gemini Iran Investment Strategy Canvas]]: "Gold: The Imperfect Hedge": gold works best as pre-conflict hedge
 - [[Theses/BTC-CRYPTO - Bitcoin & Digital Assets]]: digital-gold analog; cross-thesis consideration for monetary-alternative allocation
 - [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]] — TSCSW: platinum −41% from Jan high as investors sold and 10Y real rose to 2.73%; gold has a CB floor, platinum none (~10% vs ~7% off per +50 bp)
+- [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]] — TSCSW: 10Y real yield 2.66% with gold still >$4,000 (Oct low $3,869.85), record ETF holdings 4,275t, Q3 central-bank buying 321t (+42% YoY, ~2/3 unreported); miners discount ~$3,000 gold vs ~$4,050 spot [1×: TSCSW]
+- [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]] — Doomberg 24 Nov: gold drawdown framed as forced Saudi liquidation, not Fed tightening (hypothesis, no flow data)
 
 ## Log
 
@@ -289,3 +293,9 @@ Path: $4,708 → $4,200 (Warsh confirmation) → $3,800 (real yields break 2.5%)
 
 ### 2026-10-19
 - [[Research/2026-10-16 - PGM VAL IMP SSW NPH - TSCSW Everyone Likes Platinum Nobody Owns It - deep-dive]]: Trigger touch: LOW barrel '10Y real yield breaches 2.5%' met (2.73%, peak 2.94% [1×: TSCSW]) but Brent <$70 (~$105) and DXY >108 barrels unmet → not fired; gold-has-a-CB-floor read supports Insight #1 and [G-13]; Sept Fed hike contradicts Insight #5 (<1.5% real-yield cap) — conviction unchanged (medium).
+
+### 2026-11-12
+- [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]]: Challenges Bear Case #1 mechanism (2.5% real-yield breaker crossed without collapse); LOW conjunct: real-yield leg met, Brent not <$70, DXY not given → not fired; Insight #3 drawdown band stale; Key Metrics real yield refreshed ~2.1%→2.66% — conviction unchanged (medium).
+
+### 2026-11-25
+- [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]: forced-Gulf-seller hypothesis challenges the Fed/dollar retrace attribution and the Saudi buyer leg; low-quality, no trigger touched — Risks, Outstanding Questions — weakened (mild, hypothesis); conviction unchanged (medium).

@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: NVT
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # NVT - nVent Electric
@@ -104,14 +104,14 @@ Versus the live book: [[Theses/VRT - Vertiv Holdings]] is the vault's system-lev
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$22.5B | $148.48 close 28 Aug 2026; 161.86m shares; 52-wk $87.16–$184.64; −19% from 22 Jun ATH $184.10; +61% 1-yr |
+| Market Cap | ~$15.7B | $148.48 close 28 Aug 2026; 161.86m shares; 52-wk $87.16–$184.64; −19% from 22 Jun ATH $184.10; +61% 1-yr |
 | Enterprise Value | ~$25.4bn | Net debt ~$1.24bn at 30 Jun (LT debt $1.479bn + current $14m − cash $256m) before Maverick cash-and-debt funding |
 | EV/Revenue | ~5.6x | FY26 sales guide $5.333–5.411bn; TTM sales $4.83bn |
 | P/E | ~43.2x | Adj EPS $5.00–$5.10; TTM GAAP EPS ~$3.60–3.65; vault macro 23× 2027E (FMP 30 Aug 2026) |
 | Revenue Growth | +29.5% | Q2 $1.471bn, +53% / +47% organic; Q3 guide +32–35% organic |
-| Gross Margin | 37.0% | −70bp YoY Q2; mix and inflation; TTM ~37% |
+| Gross Margin | 36.5% | −70bp YoY Q2; mix and inflation; TTM ~37% |
 | Adj. operating ROS | 21.9% Q2 (+110bp) | Systems Protection 23.2% (+150bp); Electrical Connections 27.3% (−140bp); GAAP op. margin 20.4% |
-| FCF Yield | ~2.6% | TTM FCF ~$577m; Q2 FCF $167m (+125%); FY26 conversion guided 90–95% of adj. net income |
+| FCF Yield | ~4.1% | TTM FCF ~$577m; Q2 FCF $167m (+125%); FY26 conversion guided 90–95% of adj. net income |
 | Backlog | $2.5bn | Mostly ≤12 months; sequential tick-down on Q2 shipments; $2.3bn at YE2025 (tripled YoY); organic orders Q2 'low double digits' |
 | Data-centre sales | >$2bn FY26E | $600m (2024) → >$1bn (2025) → >$2bn (2026E); ~37% of FY26 sales, not the sector table's 45% infrastructure mix |
 | Analyst set | Strong Buy (17) | Median PT ~$204 (~37% upside); the consensus this note is written against |
@@ -194,8 +194,21 @@ The density transition is early, not late: liquid cooling is 10–15% of data-ce
 - [[Theses/JCI - Johnson Controls]]
 - [[Theses/HPS.A - Hammond Power Solutions]]
 - [[Theses/PRY.MI - Prysmian]]
+- [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]] — Vik's: 600 kW–1 MW racks need advanced liquid cooling; row-level DC busways in the medium-term 800VDC stage
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~3.6%→~4.1% (Δ0.48). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~3.5%→~3.6% (Δ0.14). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$20.9B→~$18.2B (Δ-13.0). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~2.6%→~3.1% (Δ0.47). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$23.2B→~$22.5B (Δ-3.1). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261029-013328)]]
 
@@ -217,3 +230,6 @@ The density transition is early, not late: liquid cooling is 10–15% of data-ce
 - Numbers refresh: 6 metrics updated, 1 material. Largest Δ: P/E ~29× 2026E adj / ~41× TTM GAAP→~40.5x. Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — H1 47% organic and >$2bn DC sales are real, but 23× 2027E already pays the inside-the-fence scarcity rent, backlog is ≤12 months, and the X 'Cooling' tag misidentifies a manifold/cabinet/Deschutes-compliant CDU vendor as the 15 GW 2027 bind.
+
+### 2026-11-11
+- [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]]: Liquid cooling at 600 kW–1 MW racks and row-level DC busways support nVent's cooling and power-distribution content directionally; no data or name — conviction unchanged (low).

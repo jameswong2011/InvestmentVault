@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 2383
 fmp_symbol: 2383.TW
 source: Web research 2026-06-10 (Digitimes, TrendForce, TSPA Semiconductor, Tom's Hardware, sell-side via stockanalysis/Simply Wall St); see Related Research
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 > [!question] 2026-06-10 → Addressed 2026-06-10
 > **Prompt:** *What is the engineering / physics capabilities that differentiates EMC's high grade product from its competitors. How easily are competitors able to catch up in this area. Where does the engineering requirement for high grade CCL products come from and how is the intensity rising in high end AI chips and switch boards to date and where is this projected to go.*
@@ -153,10 +153,10 @@ The conclusion is the calibration the thesis hangs on: EMC's durability comes le
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$1.80T | 358.3M shares; price ~NT$5,050; **+542% in 52 weeks** |
+| Market Cap | ~NT$1.20T | 358.3M shares; price ~NT$5,050; **+542% in 52 weeks** |
 | EV/Revenue | ~13.6x | On FY25 rev ~NT$94B; FY26E run-rate ~NT$140–150B (Q1'26 ~NT$33B, Q2'26E ~NT$39B). EV≈mkt cap (approx; net-cash balance sheet) |
 | Revenue Growth | +46.4% | 10M-2025 +49.9%; recent monthly +38–40% YoY |
-| Gross Margin | ~30.8% | 30.1% Q3'25 (+3.1pp YoY); TTM ~29%; OpM ~20%, net margin ~15.8% |
+| Gross Margin | ~33.4% | 30.1% Q3'25 (+3.1pp YoY); TTM ~29%; OpM ~20%, net margin ~15.8% |
 | FCF Yield | -0.1% | Peak capex cycle: NT$12.4B Guanyin plant + NT$2.8B factory + broader Taiwan/China/SE-Asia build; not an FCF story at this multiple |
 
 Earnings anchor: 9M-2025 EPS NT$31.23; Q1'26 EPS NT$14.89 (−0.85% vs consensus). Trailing P/E ~62–110x depending on source; forward P/E ~47x. Consensus target ~NT$4,750–5,224 (≈ current).
@@ -234,8 +234,24 @@ This is a +542%-in-a-year laminate stock at ~47x forward / ~90x trailing in an i
 - Stress test (adversarial, 2026-06-27): [[Research/2026-06-27 - 2383 - Stress Test]]
 - M9 node contest (2026-06-27): [[Research/2026-06-27 - M9 Quartz vs Low-Dk Glass - deep-dive]]: quartz at M9 erodes EMC's scarce-glass allocation moat; EMC's own M9 CCL lead contested (Doosan early leader)
 - [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]] — ITEQ CCL ~+30% in 3Q26 with a further +20–30% expected in 4Q26; EMC sold out, more long-term contract requests, seventh straight record; broker frames the ITEQ hike as glass-cloth pass-through
-
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]
+- [[Research/2026-11-05 - MU ARM 000660 COHR NBIS - Semi Doped Daily Update November 5 - news]]
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]] — SEMIVISION (TE-aligned): industry shortening the electrical channel rather than extending long PCB traces with better laminates/retimers
+- [[Research/2026-11-11 - NVDA CRWV TSM AMD NBIS - Semi Doped Daily Update November 11 - news]] — Semi Doped 11 Nov: SemiAnalysis Kessel rack chatter — SpaceX custom Vera Rubin NVL72 with passive 84-layer PCB midplane; single-source
+- [[Research/2026-11-11 - SPCX NVDA - SpaceX Kessel Rack 72 Rubin GPUs 84-Layer PCB Midplane Replaces NVLink Cables - news]] — Kessel 84-layer M10 CCL midplane (vs Kyber 156-layer M9) — additional top-grade high-layer CCL demand [1×]
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$1.24T→~NT$1.20T (Δ-3.1). Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$1.61T→~NT$1.24T (Δ-22.9). Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$1.63T→~NT$1.61T (Δ-1.1). Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Gross Margin ~30.8%→~33.4% (Δ2.64). Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$1.79T→~NT$1.80T (Δ0.6). Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261029-013328)]]
 
@@ -291,3 +307,14 @@ This is a +542%-in-a-year laminate stock at ~47x forward / ~90x trailing in an i
 
 ### 2026-10-08
 - [[Research/2026-10-08 - 000660 NVDA DRAM 2383 3110 - Foxconn NT1tn Month Nanya 612pct CCL Price Hikes - news]]: supports the "30%+ GM survives" OQ near-term (sold out, LTA requests, seventh straight record) with the 2027 fade risk restated; the CCL step outrunning the T-Glass monopolist's price (Nittobo: no further T-Glass hike) supports "mostly pricing power, not pass-through"; trigger touch: → LOW (high-end CCL ASP down two consecutive quarters in 2027) evidence-touched, dir=away from LOW (window is 2027) — conviction unchanged (medium).
+
+### 2026-11-07
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]: weak adjacency — CCL makers say glass cloth (not own presses) caps output; not an M8/M9 design-win event — conviction unchanged (medium).
+- [[Research/2026-11-05 - MU ARM 000660 COHR NBIS - Semi Doped Daily Update November 5 - news]]: Panasonic Hukou MEGTRON blast (~20% Panasonic MEGTRON / ~4% global high-end multilayer; months repairs) — qualification-gate test not free ASP gift; EMC/TUC/ITEQ fell risk-off — HIGH/LOW not fired — conviction unchanged (medium).
+
+### 2026-11-11
+- Cross-thesis signal via [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]]: Insight #4 (content per server compounding on material grade) mildly contradicted — NPO removes the long switch-board ASIC→front-panel trace that justifies M8/M9-grade laminate; bounded (ASIC board, power delivery, rest of rack still high-grade CCL). Review §Risks/§Bear Case — conviction unchanged (medium).
+
+### 2026-11-12
+- [[Research/2026-11-11 - NVDA CRWV TSM AMD NBIS - Semi Doped Daily Update November 11 - news]]: High-layer-count PCB content of the kind tied to Kyber midplane difficulty (Industry-Semis #8 bottleneck remap); single-source chatter, colour only — conviction unchanged (medium).
+- [[Research/2026-11-11 - SPCX NVDA - SpaceX Kessel Rack 72 Rubin GPUs 84-Layer PCB Midplane Replaces NVLink Cables - news]]: 84-layer M10 midplane adds top-grade, high-layer CCL demand beyond Kyber (fewer layers, less area per rack); supports Insight #4 material-grade compounding; single-source colour — conviction unchanged (medium).

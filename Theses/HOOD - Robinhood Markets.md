@@ -7,7 +7,7 @@ conviction: medium
 sector: Retail Brokerage & Fintech Platforms
 ticker: HOOD
 source: Robinhood Q2 2026 earnings (reported 2026-07-29, investors.robinhood.com) + Q1 2026 / FY2025 releases, sell-side coverage, and web research 2026-08-04
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # Robinhood Markets (HOOD): A Cyclical Trading App Repricing as a Platform-Asset Compounder
@@ -101,11 +101,11 @@ Robinhood is best understood as **a consumer-attention business wearing a broker
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$72.0B | $92.15/sh (Aug 3 2026); ~899M shares (790M Class A + 109M Class B); 52-wk range $63.52–$153.86 |
+| Market Cap | ~$50.0B | $92.15/sh (Aug 3 2026); ~899M shares (790M Class A + 109M Class B); 52-wk range $63.52–$153.86 |
 | EV/Revenue | ~24.4x | EV ~$79.3B (net of $5.4B cash, +$2.17B LT debt); FY25 rev $4.5B, FY26E ~$5.2B |
 | Revenue Growth | +51.6% YoY | FY2025 +53% ($2.95B→$4.5B); Q2'26 transaction +44%, NII +9%, other +54% |
-| Gross Margin | 71.5% | Net margin ~44% Q2'26 ($573M/$1.31B); brokers don't report a gross margin |
-| FCF Yield | ~4.1% | FY25 net income $1.9B / market cap; true FCF noisy from broker balance-sheet flows |
+| Gross Margin | 83.3% | Net margin ~44% Q2'26 ($573M/$1.31B); brokers don't report a gross margin |
+| FCF Yield | ~5.9% | FY25 net income $1.9B / market cap; true FCF noisy from broker balance-sheet flows |
 | P/E (trailing) | ~40x | vs. incumbent brokers/exchanges ~15–25x; prices in continued execution |
 | Funded Customers | 28.4M (+7% YoY) | Investment accounts 29.9M (+9%); ~1M net-new in Q2 (best in 5 yrs); ARPU $187 annualized (+24%) |
 | Total Platform Assets | $369B (+32% YoY) | Net deposits $21.7B Q2 / $75.7B TTM (+27%); Gold 4.8M (+39%), 17% adoption |
@@ -193,6 +193,18 @@ Robinhood is a cyclical financial dressed as a compounder, and the diversificati
 - [[Agentic Internet]]: macro context for Robinhood's Agentic Trading (AI-agent execution) and on-chain 24/7 equities ambition.
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.4%→~5.9% (Δ0.54). Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~4.6%→~5.4% (Δ0.81). Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$68.0B→~$64.5B (Δ-5.1). Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Gross Margin 71.5%→83.3% (Δ11.82). Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 2 material. Largest Δ: FCF Yield ~0.2%→~4.1% (Δ3.94). Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261029-013328)]]
 

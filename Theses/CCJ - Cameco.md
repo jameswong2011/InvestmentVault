@@ -7,7 +7,7 @@ conviction: medium
 sector: Uranium & Nuclear Fuel
 ticker: CCJ
 source: Vault research synthesis + web search (Sprott, WNA, Motley Fool, Nasdaq, Cameco IR, DOE, TrendForce, Zacks)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 3720
 ---
 
@@ -138,9 +138,9 @@ Uranium is ranked #1 most positively impacted commodity by the Iran conflict in 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$36.1B | +169% in 1 year |
-| Share Price | $82.97 | April 13, 2026; 52-wk range $38.98–$135.24 |
-| Uranium Spot Price | ~$78–84/lb | April 2026; peaked ~$101.50 in late Jan; LT contract at $90/lb |
+| Market Cap | ~$25.3B | +169% in 1 year |
+| Share Price | $58.03 | April 13, 2026; 52-wk range $38.98–$135.24 |
+| Uranium Spot Price | ~$78–84/lb | April 2026; peaked ~$101.50 in late Jan; LT contract $99/lb end-Oct 2026, 30-yr high [1×: TSCSW 2026-11-12] (was $90/lb) |
 | 12-Month Price Outlook | $100–150/lb | Citi: $100–125; Sprott survey: $100–120 base, $135 upside |
 | FY2025 Revenue | ~$3.5B | Uranium + Fuel Services + Westinghouse |
 | FY2026E Revenue Guidance | CAD 3.13–3.37B | Midpoint ~7% decline from FY2025 |
@@ -236,8 +236,21 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 - [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: Scenario: kinetic conflict accelerates energy-sovereignty policy response; reactor life extensions + new builds become national security mandate
 - [[Research/2026-08-08 - Oklo SMR Mass Production - news]]: SMR deployment accelerating (5 advanced-reactor types to criticality since June; NRC Part 57 mass-production licensing pending) is counter-evidence to the Bear-Case SMR-slippage risk / OQ#4, but Oklo runs on recycled EBR-II fuel + HALEU, so faster deployment of this design sharpens the Western-enrichment/HALEU bottleneck (OQ#6) more than it pulls Cameco natural-U/conversion
 - [[Research/2026-08-13 - BE VRT - US Grid Constraints 40GW BTM Datacenter 2028 - deep-dive]]
+- [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]] — TSCSW: term price $99/lb (30-yr high, end-Oct) vs URA −46% YTD; ~$31/lb realised-to-contract gap with cheapest legacy contracts expiring by mid-2027; UEC six-year uncapped market-price contracts; Rule: Cameco 'not cheap' [1×: TSCSW]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$28.1B→~$25.3B (Δ-10.1). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price $72.87→$64.51 (Δ-11.5). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$31.6B→~$31.7B (Δ0.4). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$36.1B→~$31.6B (Δ-12.5). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$35.9B→~$36.1B (Δ0.7). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261029-013328)]]
 
@@ -314,3 +327,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 1 fail: lumpy mine/JV optionalities, not MC-style product feed). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-11-12
+- [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]]: Supports Bull Case/Insight #1 re-contracting wave with numbers; disconfirming check (aggregate utility contracting volumes) not addressed; Key Metrics LT contract $90→$99/lb; still no Conviction Triggers section — conviction unchanged (medium).

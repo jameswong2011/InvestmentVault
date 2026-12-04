@@ -7,7 +7,7 @@ conviction: medium
 sector: PropTech & Real Estate Marketplaces
 ticker: OPEN
 source: Multi-source synthesis (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 3932
 ---
 
@@ -104,11 +104,11 @@ Opendoor's ~67% share of the dedicated iBuyer segment sounds commanding, but the
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $1.87 | 52-week range: $0.51 - $10.87 |
-| Market Cap | ~$1.8B | 958M shares outstanding |
+| Stock Price | $1.14 | 52-week range: $0.51 - $10.87 |
+| Market Cap | ~$1.1B | 958M shares outstanding |
 | EV/Revenue (TTM) | ~0.5x | FY2025 revenue $4,371M |
 | Revenue Growth | -15.2% YoY | FY2025 $4,371M vs FY2024 $5,153M |
-| Gross Margin | ~8.3% | Q4 2025: 7.7% (up 50bps QoQ) |
+| Gross Margin | ~7.2% | Q4 2025: 7.7% (up 50bps QoQ) |
 | Contribution Margin | 1-4.8% | Q4 2025: 1% (legacy inventory clearing); target: 5-7% |
 | Adj. EBITDA (Q4 2025) | -$43M | Q2 2025 was +$23M (first positive since 2022) |
 | FCF (Q4 2025) | +$67M | Swung positive from -$83M YoY |
@@ -187,8 +187,21 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (US iBuying
 - [[Research/2025-11-29 - OPEN - Opendoor Progress Assessment]]: 24-month progress assessment covering unit economics improvement, agent partnerships, financial milestones, analyst sentiment, competitive comparison with Offerpad (ChatGPT deep research)
 - [[Research/2026-04-23 - Scenario - Iran Ground Invasion May 2026]]: Scenario: ground invasion drives mortgage rates higher, housing market freezes further; turnaround thesis structurally stressed
 - [[@PropTech & Real Estate Marketplaces]]: Sector MOC: iBuying economics, housing-cycle exposure, PropTech competitive landscape
+- [[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]] — Shanaka: 186,000 first ARM resets in 2027 (median +$645/month), ICE calls it low-impact
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $1.18→$1.14 (Δ-3.4). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $1.31→$1.18 (Δ-9.9). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: Market Cap ~$1.7B→~$1.2B (Δ-28.3). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $1.87→$1.74 (Δ-7.0). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$2.0B→~$1.8B (Δ-9.1). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261029-013328)]]
 
@@ -246,3 +259,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (US iBuying
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 1 fail: housing-cycle machine, not optionality feed). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-11-17
+- [[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]]: Weak housing-stress context; ICE calls the reset wave low-impact — unchanged.

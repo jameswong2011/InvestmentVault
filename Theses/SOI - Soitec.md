@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: SOI
 fmp_symbol: SOI.PA
 source: FY26 full-year results (May 27, 2026) + Q3'26 release (Feb 3, 2026) + Skyworks/POI agreement (Mar 4, 2026) + NSIG/Simgui 10-year extension (Mar 13, 2026) + CEO transition announcements (Oct 2025 / Jan 2026) + sell-side coverage + sector context
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # SOI — Soitec SA
@@ -142,7 +142,7 @@ See [[Sectors/Semiconductor Capital Equipment]] for parent-sector context and [[
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€4.37B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
+| Market Cap | ~€3.14B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
 | EV | ~€6.8B | Net debt minimal; net debt/EBITDA 0.4x |
 | EV/Revenue (FY26) | ~11.5x | On €592M trailing revenue; expensive vs photonics picks-and-shovels basket |
 | EV/EBITDA (FY26) | ~45x | On €151M FY26 EBITDA |
@@ -152,7 +152,7 @@ See [[Sectors/Semiconductor Capital Equipment]] for parent-sector context and [[
 | EBITDA Margin (FY26) | 25.4% | Down from ~40% prior peak; fab underloading + mix shift |
 | Net Income (FY26) | -€222M | Net loss reflects impairments / cycle-related charges |
 | FCF (FY26) | +€63M | Beat expectations; supported the Q4 share rally |
-| Net debt/EBITDA | 1.0x | Robust balance sheet |
+| Net debt/EBITDA | -0.8x | Robust balance sheet |
 | FY27 Capex guide | €100M | Down from €135M FY26; capital discipline signal |
 | Mobile Communications (FY26) | €309M (-41% YoY CC) | RF-SOI inventory correction; Q4 -52% YoY |
 | Edge & Cloud AI (FY26) | €214M (+8% YoY CC) | +19% ex-Imager-SOI phase-out |
@@ -226,6 +226,7 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 - **STMicro defers SmartSiC volume PO**: invalidates one of the three diversification legs
 - **Q1'27 Photonics-SOI growth <15% YoY**: undermines mgmt 20-30% guide credibility
 - **CEO transition disruption**: any high-profile executive departure during Rémont integration
+- **Photonics-SOI capacity deals (added 2026-11-20):** Soitec signed about $1.2B of deposit-backed photonics-SOI capacity deals and expects that business to more than triple this year [1×: Soitec / Tech Times via Semi Doped] ([[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]). The source does not name the counterparties.
 
 ## Risks
 
@@ -299,12 +300,25 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 - [[Research/2026-03-10 - LITE - Gemini Photonics CPO Canvas.md]]: CPO packaging maturation; Photonics-SOI substrate demand
 - [[Research/2026-03-02 - Chinese Silicon Photonics Threat.md]]: Chinese substitution risk asymmetry; substrate vendor exposure
 - [[Research/2026-05-24 - Semiconductor Portfolio Rebalancing - synthesis.md]]: Portfolio context for the photonics picks-and-shovels basket
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]] — Semi Doped 19 Nov: Micron 75% of 2027 production sold, customers negotiating 2028, 26 supply/collaboration agreements backed by $32B of upfront cash and commitments with take-or-pay terms and pricing bands, 2027–28 'even tighter' than 2026; Intel's first (unnamed) 18A-P customer and Microsoft's EMIB/Xeon deal; remote-access rule hitting Alibaba, Tencent and Datasection (forecast −89%); Anthropic's $107.3B raise and its risk factor on providers' third-party chip financing; unconfirmed chatter: Heidrick & Struggles approached Arm's Rene Haas, Anthropic renting another 10 GW from SpaceX.
 
 ## Legacy Callouts
 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: Net debt/EBITDA 1.0x→-0.8x (Δ-1.805). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€3.74B→~€3.56B (Δ-4.9). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.05B→~€3.74B (Δ-7.7). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.37B→~€4.05B (Δ-7.2). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~€4.49B→~€4.37B (Δ-2.6). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261029-013328)]]
 
@@ -342,3 +356,6 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; Gate 1 Photonics/SiC pass, Gate 2 residual, STI Photonics metric vs TSR/low-ownership. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-11-20
+- [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]: ~$1.2B deposit-backed photonics-SOI capacity deals; HIGH (capacity-commitment) trigger touched on size (well above $50M) but not fired — no named hyperscale customer in the source; verify counterparties and the 'more than triple' basis against Soitec's own release — Catalyst — strengthened, conviction unchanged (medium; status draft).

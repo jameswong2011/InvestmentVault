@@ -8,7 +8,7 @@ sector: ABF Substrates & Advanced Packaging Supply Chain
 ticker: 2802
 fmp_symbol: 2802.T
 source: https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2026_05_07_03E.pdf (Ajinomoto Consolidated Financial Results FY2025) + [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]] vault sector primer
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 15806
 ---
 > [!question] 2026-05-16 → Addressed 2026-05-16
@@ -30,11 +30,11 @@ quartr_id: 15806
 
 ## Summary
 
-Ajinomoto is a hidden ~95%-share monopoly on ABF dielectric film (the single material that gates every CoWoS / Foveros / EMIB / SoIC / I-Cube advanced-packaging substrate globally), buried inside a ¥1.6T consumer-staples food + amino-acid conglomerate that the market values on a 40× P/E food multiple rather than a semi-monopoly multiple. The Electronic Materials segment booked FY2025 sales of ¥100.7B (+31% YoY) at >50% operating margin and contributed ~30% of consolidated business profit despite being <7% of consolidated revenue. The segment has gone from invisible to financially material in two years on AI substrate body-size growth, and the inflection is still in inning 3-4. Sell-side already knows ABF exists; the non-consensus angle is that the segment's standalone EBIT is now compounding 35-50% annually inside a parent whose narrative, capital allocation, and equity story are still 75% controlled by the food business, meaning the segment's economics are systematically under-modeled by both food analysts (who treat ABF as a small contributor to a defensive staple) and semi analysts (who can't own Ajinomoto cleanly because 70% of revenue is MSG and broth). Three credible competitive entrants (Hanwha E-ssential's HBF launching 2026, Sekisui Chemical SAP build-up film at ~5% share, glass substrates at TSMC R&D) plus single-facility Kawasaki seismic risk cap the conviction at MEDIUM; the rally to ¥5,269 (vs ¥4,288-4,939 sell-side avg, Morningstar fair value ¥8,178) has already absorbed the easy SOTP arbitrage, so this is a 3-5 year compounder bet on a structurally tightening AI-substrate cycle, not a 12-month re-rating trade.
+Ajinomoto is a hidden ~95%-share monopoly on ABF dielectric film (the single material that gates every CoWoS / Foveros / EMIB / SoIC / I-Cube advanced-packaging substrate globally), buried inside a ¥1.6T consumer-staples food + amino-acid conglomerate that the market values on a ~27× trailing (~30× forward) P/E, a modest premium to the 20-25× Japanese food peer band and well short of a semi-monopoly multiple. The Electronic Materials segment booked FY2025 sales of ¥100.7B (+31% YoY) at >50% operating margin and contributed ~30% of consolidated business profit despite being <7% of consolidated revenue. The segment has gone from invisible to financially material in two years on AI substrate body-size growth, and the inflection is still in inning 3-4. Sell-side already knows ABF exists; the non-consensus angle is that the segment's standalone EBIT is now compounding 35-50% annually inside a parent whose narrative, capital allocation, and equity story are still 75% controlled by the food business, meaning the segment's economics are systematically under-modeled by both food analysts (who treat ABF as a small contributor to a defensive staple) and semi analysts (who can't own Ajinomoto cleanly because 70% of revenue is MSG and broth). Three credible competitive entrants (Hanwha E-ssential's HBF launching 2026, Sekisui Chemical SAP build-up film at ~5% share, glass substrates at TSMC R&D) plus single-facility Kawasaki seismic risk cap the conviction at MEDIUM; the pullback to ~¥4,385 from ¥5,269 in May leaves the stock inside the ¥4,288-4,939 sell-side range (Morningstar fair value ¥8,178) and has partly reopened the SOTP arbitrage the rally had absorbed, so this is a 3-5 year compounder bet on a structurally tightening AI-substrate cycle, not a 12-month re-rating trade.
 
 ## Key Non-consensus Insights
 
-**1. The ABF segment is now the single largest contributor to consolidated business-profit growth, but the equity is still priced on consumer-staples cyclicality.** FY2025 Electronic Materials segment delivered ¥54.6B operating profit (+35% YoY); that single line item contributed roughly half of Ajinomoto's ¥21B (+13%) consolidated business-profit growth, against Food Products' steadier single-digit growth, though the transcripts through Q3 FYE-Mar-2026 show the food side improving, not dragging: Japan and overseas seasonings drove sales and profit growth, frozen foods entered a "profit recovery phase," and management revised the full-year food forecast upward. The relative point stands (ABF compounds far faster), but the "margin-pressure drag" framing is stale. The segment's operating margin (>50%) is structurally 3-4× the food segment (~12-14%) and is widening as AI substrate mix shifts to higher-layer-count premium-priced film. Sell-side models still anchor Ajinomoto's terminal margin to a blended ~12-13% food-weighted average; the actual trajectory is converging toward a 18-22% blended margin by FY2028 if Electronic Materials hits ¥160-200B revenue at sustained 50%+ segment margin. The conglomerate-multiple discount the market applies (~40× consolidated P/E vs ~22× peer Japanese food on the food piece + ~25-30× pure-play semi-materials on the ABF piece) is structurally too high but mechanically requires the ABF segment to reach ~25% of consolidated EBIT before equity analyst frameworks rebase, which is where it lands in FY2026 on current trajectory.
+**1. The ABF segment is now the single largest contributor to consolidated business-profit growth, but the equity is still priced on consumer-staples cyclicality.** FY2025 Electronic Materials segment delivered ¥54.6B operating profit (+35% YoY); that single line item contributed roughly half of Ajinomoto's ¥21B (+13%) consolidated business-profit growth, against Food Products' steadier single-digit growth, though the transcripts through Q3 FYE-Mar-2026 show the food side improving, not dragging: Japan and overseas seasonings drove sales and profit growth, frozen foods entered a "profit recovery phase," and management revised the full-year food forecast upward. The relative point stands (ABF compounds far faster), but the "margin-pressure drag" framing is stale. The segment's operating margin (>50%) is structurally 3-4× the food segment (~12-14%) and is widening as AI substrate mix shifts to higher-layer-count premium-priced film. Sell-side models still anchor Ajinomoto's terminal margin to a blended ~12-13% food-weighted average; the actual trajectory is converging toward a 18-22% blended margin by FY2028 if Electronic Materials hits ¥160-200B revenue at sustained 50%+ segment margin. The conglomerate-multiple discount the market applies (~27× trailing / ~30× forward consolidated P/E vs ~22× peer Japanese food on the food piece + ~25-30× pure-play semi-materials on the ABF piece) has narrowed to a modest premium over that blend but still mechanically requires the ABF segment to reach ~25% of consolidated EBIT before equity analyst frameworks rebase, which is where it lands in FY2026 on current trajectory.
 
 **2. AI substrate body-size growth compounds ABF consumption per package on a curve that is steeper than the substrate-vendor ASP step-up the market has already priced.** Substrate body sizes have grown from ~58×58mm Skylake-EP (2015) to ~80×100mm B300 (2025) to a projected 120×180mm Intel EMIB-T (2026), a ~7× area increase. ABF is consumed in proportion to substrate surface area × layer count, and modern AI substrates use 14-16 build-up layers (vs 8-12 on PC CPU substrates), so ABF consumption per package has grown 10-15× over the same window. The market models ABF as substrate-volume-linked (units × ASP), but the actual demand driver is substrate-AREA × layer-count × yield-adjusted-throughput, a much steeper curve. When the EMIB-T 24-HBM-stack package ramps in H2 2026 at 120×180mm with 16+ layers, single-package ABF consumption steps another 2× from B300 levels. The proportion of ABF going to servers/networks has gone from 40% in FY2017 to 70% in FY2025 and Ajinomoto's own guidance is 75-85% by FY2030. The high-mix shift to AI-substrate film at 50-57% segment margin (vs PC at low-30s%) is the underappreciated mix-shift accelerator that pulls forward the segment-margin re-rating.
 
@@ -232,19 +232,19 @@ This directionally insulates Ajinomoto's ABF franchise from the 2030+ glass-subs
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~¥4.90T | May 15, 2026; stock ¥5,269; ~957M shares outstanding |
+| Market Cap | ~¥4.17T | 2 Dec 2026; stock ~¥4,385; ~957M shares outstanding |
 | EV/Revenue | ~3.2x | ¥5.04T MC + ~¥150B net debt against ¥1,584B FY2025 sales |
 | Revenue Growth (FY2025) | +3% consolidated / +31% Electronic Materials | Electronic Materials segment is the growth engine; food + amino acid grew low single digits |
-| Gross Margin | ~38.2% | Electronic Materials segment >65% gross margin (implied from >50% operating margin); food + amino acid ~30-32% |
-| Operating Margin | ~11.4% | Segment-level Electronic Materials margin is the structural driver |
+| Gross Margin | ~38.1% | Electronic Materials segment >65% gross margin (implied from >50% operating margin); food + amino acid ~30-32% |
+| Operating Margin | ~11.6% | Segment-level Electronic Materials margin is the structural driver |
 | Business Profit (FY2025) | ¥181.1B (+13% YoY) | Of which Electronic Materials ¥54.6B (+35% YoY) ≈ 30% of total |
-| FCF Yield | ~2.6% | Capex elevated 2024-2030 (Gunma + Kawasaki ¥25B + Gifu plant from 2028); FCF compressed during capex cycle |
-| Forward P/E | ~35.3x | EPS guided ~¥140; stock ¥5,269 |
+| FCF Yield | ~2.9% | Capex elevated 2024-2030 (Gunma + Kawasaki ¥25B + Gifu plant from 2028); FCF compressed during capex cycle |
+| Forward P/E | ~29.7x | EPS guided ~¥140; stock ~¥4,385 |
 | Forward EV/Adj. EBITDA | ~16-18× | Conglomerate multiple; Electronic Materials alone at standalone semi-materials multiples would imply 25-30× |
-| Dividend yield | ~1.0% | ¥80/share annual; payout ratio ~55-60% |
+| Dividend yield | ~1.1% | ¥80/share annual; payout ratio ~55-60% |
 | Net cash position | ~¥150B net debt | Modest leverage; ample capacity for ABF capex commitments |
-| Sell-side consensus 12M PT | ¥4,288-4,939 avg (Buy bias; 10 buys / 3 holds / 0 sells across 13 analysts) | Stock trades above most consensus PTs; Morningstar fair value ¥8,178 |
-| ABF segment standalone implied value (SOTP) | ¥1.5-2.5T at 25-30× run-rate EBIT | Consolidated MC ¥5.04T less ¥3-3.5T implied for food + amino + pharma at peer multiples = ¥1.5-2T residual for Electronic Materials franchise |
+| Sell-side consensus 12M PT | ¥4,288-4,939 avg (Buy bias; 10 buys / 3 holds / 0 sells across 13 analysts) | Stock at ~¥4,385 sits inside the consensus PT range; Morningstar fair value ¥8,178 |
+| ABF segment standalone implied value (SOTP) | ¥1.5-2.5T at 25-30× run-rate EBIT | Consolidated MC ¥4.17T less ~¥2.6T implied for food + amino + healthcare at peer multiples (SOTP table below) = ~¥1.6T residual for Electronic Materials franchise |
 
 > [!question] 2026-05-16 → Addressed 2026-05-16
 > **Prompt:** *What is the reason for the large delta between P/E ratio and FCF yield. Is normalised FCF yield closer to its reported FCF yield today or closer to its P/E ratio.*
@@ -464,7 +464,23 @@ A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry
 - [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
 - [[Research/2026-10-15 - TSM 000660 NBIS LRCX AMAT - Semi Doped Daily Update October 15 - news]] — Thintronics targets ABF with a competing film; no qualification disclosed (matches Insight #3 'Low' threat row)
 - [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]
 ## Log
+### 2026-12-02
+- Numbers refresh: 4 metrics updated, 0 material (EV/Revenue fetch_gap, web search inconclusive). Largest Δ: Forward P/E ~27.7x→~29.7x (+7.1%). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~28.7x→~27.7x (Δ-3.6). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Dividend yield ~1.1%→~1.2% (Δ0.07). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 6 metrics updated, 0 material. Largest Δ: Market Cap ~¥4.72T→~¥4.06T (Δ-14.1). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~¥4.90T→~¥4.72T (Δ-3.7). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Dividend yield ~0.9%→~1.0% (Δ0.06). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261029-013328)]]
 
@@ -538,3 +554,9 @@ A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry
 
 ### 2026-10-26
 - [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: More FC-BGA lines at SEMCO/LG Innotek = more ABF film demand → supports the volume leg; triggers (segment margins, Hanwha, glass) untouched — conviction unchanged (medium).
+
+### 2026-11-07
+- [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]: ABF film denied hike / plan covers demand through 2030 — today's choke is build-up lines + Nittobo T-glass; film may become next bottleneck ~2030 if area/layers keep rising — conviction unchanged (medium).
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 7 locations in 3 sections (all via refreshed Key Metrics table). Largest: Stock Price reconciled across 4 locations. Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-deepen-metrics-sync 2026-12-02-215119)]]

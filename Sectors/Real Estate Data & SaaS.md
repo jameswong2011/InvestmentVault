@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-04-22
+date: 2026-12-03
 tags: [sector, moc]
 status: active
 ---
@@ -8,7 +8,7 @@ status: active
 # Real Estate Data & SaaS
 
 ## Active Theses
-- [[Theses/CSGP - CoStar Group]]: CoStar Group (commercial real estate data monopoly / Homes.com D2C expansion / marketplace consolidation)
+- [[Theses/CSGP - CoStar Group]]: CoStar Group (commercial real estate data monopoly / Homes.com D2C expansion / marketplace consolidation); thesis status monitoring, conviction high, not a Live Portfolio holding
 
 ## Sector scope
 
@@ -27,8 +27,9 @@ The sector sits at the intersection of enterprise SaaS economics (subscription r
 
 ## Key industry questions
 
-- Can CoStar's CRE data monopoly (~80% market share, 47% segment EBITDA margins, 92%+ renewals) survive the Crexi antitrust trial on restrictive contracting practices?
-- Does the FTC's Zillow-Redfin case crystallize a multifamily ILS duopoly (Apartments.com + Zillow) with 50% pricing-power uplift, or does judicial unwinding restore three-player competition?
+- Can CoStar's CRE data monopoly (~80% market share, 92% CoStar-product renewal, Commercial segment adjusted EBITDA margin 37% in Q3 2026 against the 43-47% CRE-information read of 2025) survive the Crexi antitrust trial on restrictive contracting practices, and why did CoStar product revenue growth slow to +8% in Q3 2026 while subscribers grew 17%?
+- Does the August 2026 FTC settlement of the Zillow-Redfin case (partnership preserved on a non-exclusive basis through at least June 2030, Redfin required to resume independent rental advertising) crystallise a multifamily ILS duopoly (Apartments.com + Zillow) with 50% pricing-power uplift, or does a re-entering Redfin restore three-player competition at the margin, and inside the duopoly, is Zillow (multifamily revenue +35% in Q3 2026) taking the incremental share rather than Apartments.com (+6%)?
+- Is CoStar's 2026 acquisition cadence (Zonda $815M closed August 2026, Vexcel $730M signed October 2026) building new proprietary data primitives or recycling the Homes.com pattern of buying growth while core net new bookings fell to $37M from $84M a year earlier?
 - Is the DOJ's RealPage settlement (Nov 2025) the high-water mark of algorithmic-pricing enforcement, or the start of broader antitrust scrutiny that reshapes multifamily revenue management?
 - Does AI-native data (CanaryAI, Cherre Agent.STUDIO, Reonomy AI) disrupt incumbent CRE databases built on hand-verified research, or do proprietary datasets compound faster than AI inference improves?
 - Can spatial data (Matterport 3D, LiDAR digital twins) become the next CRE data primitive, or remains a marketing tool with limited enterprise monetization?
@@ -55,6 +56,8 @@ The sector sits at the intersection of enterprise SaaS economics (subscription r
 | 2021 | Homesnap | $250M | Agent-facing residential app |
 | 2025 | Matterport | $1.6B | Spatial data platform |
 | 2025 | Domain Group (Australia) | US$1.92B (A$3B) | International residential market |
+| 2026 | Zonda (closed Aug 21, 2026) | $815M cash | New-home construction data; ~$60M 2026 revenue, ~$10M EBITDA |
+| 2026 | Vexcel (signed Oct 26, 2026; close H1 2027) | $730M cash | Aerial imagery + AI-derived property attributes; ~$140M LTM revenue growing 30%+ |
 
 Throughout the same period, CoStar destroyed Xceligent, its closest CRE marketplace competitor, via a copyright-infringement lawsuit (Dec 2016) targeting offshore data-scraping operations in India and the Philippines. Xceligent filed Chapter 7 bankruptcy in Dec 2017; CoStar won a $500M judgment (Dec 2019), of which Xceligent's insurers paid only $10.75M. The litigation playbook became a template: weaponize copyright/IP law to raise the cost of entry beyond what data depth alone achieves.
 
@@ -71,7 +74,7 @@ Throughout the same period, CoStar destroyed Xceligent, its closest CRE marketpl
 
 **AI PropTech inflection (2024–present).** Venture capital flowed to AI-native CRE applications: $16.7B into PropTech in 2025 (+67.9% YoY), of which AI-PropTech grew at 42% annualized vs 24% for non-AI. Three categories dominated: data aggregation (Cherre's Agent.STUDIO, $3.3T AUM powered), valuations (HouseCanary's CanaryAI on 136M properties, sub-3% AVM error), and spatial capture (CoStar's Matterport integration, forced Zillow exclusivity Oct 2025).
 
-**Regulatory reckoning (2024–2026).** The sector entered a sustained antitrust era on three fronts: DOJ vs RealPage (filed Aug 2024, settled Nov 2025); FTC vs Zillow-Redfin (filed Sept 2025, pending); CoStar vs Crexi (Supreme Court declined review March 2026, proceeding to district court trial). These cases collectively test whether monopoly-grade economics in real estate data and SaaS are legally tolerable.
+**Regulatory reckoning (2024–2026).** The sector entered a sustained antitrust era on three fronts: DOJ vs RealPage (filed Aug 2024, settlement filed Nov 2025, approved by the North Carolina court in May 2026 per Law360 reporting); FTC vs Zillow-Redfin (filed Sept 2025, motion to dismiss denied May 2026, FTC partial summary judgment motion denied July 2026, settled by stipulated final order on August 22, 2026 on the eve of trial, with the Redfin syndication preserved through at least June 30, 2030); CoStar vs Crexi (Supreme Court declined review March 2026, proceeding to district court trial; we have not verified a trial outcome as at December 2026). These cases collectively test whether monopoly-grade economics in real estate data and SaaS are legally tolerable.
 
 ## Competitive dynamics
 
@@ -79,12 +82,12 @@ Throughout the same period, CoStar destroyed Xceligent, its closest CRE marketpl
 
 | Layer | Incumbent economics | Pricing power direction | Key competitive risk |
 |---|---|---|---|
-| CRE data (property-level) | CoStar 47% seg EBITDA, 92% renewals, ~$1.8B rev | **Strengthening** (Domain expansion, AI monetization) | Crexi antitrust trial; open-data mandate |
+| CRE data (property-level) | CoStar product rev $344M Q3 2026 (+8%), 92% renewal, record NPS 70; Commercial segment adj. EBITDA margin 37% | Stable, growth decelerating (subscribers +17% but revenue +8% implies per-seat dilution) | Crexi antitrust trial; open-data mandate |
 | CRE capital markets data | MSCI RCA ($20T+ transactions), Green Street ($5B+ REIT research) | Stable | Fragmentation risk as Cherre/Reonomy commoditize aggregation |
-| CRE marketplaces | LoopNet $312M rev, 83x traffic vs avg competitor | **Strengthening** if Crexi case resolves | Crexi price/UX advantage ($75-99/mo vs $178/mo Silver) |
-| Multifamily rental ILS | Apartments.com $1.46B rev, 99% monthly renewal, 12% TAM pen | **Strengthening toward duopoly** (FTC case dependent) | Zillow-Redfin deal unwind restores 3-player dynamic |
-| Property management SaaS | Yardi $1.6B, RealPage (~$1B+ est), AppFolio $951M | **Weakening** (DOJ settlement, AI-native entrants) | RealPage cooperator status opens customers to discovery |
-| Residential portals (B2B monetization) | Zillow $2.6B rev, 221M MAU, 24% EBITDA | Stable | Rocket-Redfin integration, CoStar Homes.com investment, Google entry |
+| CRE marketplaces | LoopNet $312M FY25 rev, $89M Q3 2026 (+13%), 83x traffic vs avg competitor | **Strengthening** if Crexi case resolves | Crexi price/UX advantage ($75-99/mo vs $178/mo Silver) |
+| Multifamily rental ILS | Apartments.com $320M Q3 2026 (+6%), 91,155 paid properties (+5% YoY, -2% QoQ); Zillow Rentals $220M (+26%), 81K multifamily properties (+17%) | **Duopoly forming, but incremental share flowing to Zillow** | Zillow-Redfin deal unwind restores 3-player dynamic; Zillow pricing pressure inside the duopoly |
+| Property management SaaS | Yardi $1.6B, RealPage (~$1B+ est), AppFolio FY26 guide $1.122-1.127B (+18%) | **Weakening** (DOJ settlement, AI-native entrants) | RealPage cooperator status opens customers to discovery |
+| Residential portals (B2B monetization) | Zillow 9M 2026 rev $2.20B, FY26 guide +10-11%, 215M MAU (-3%), ~24% EBITDA | Stable | Rocket-Redfin integration, CoStar Homes.com investment, Google entry |
 | Spatial data / 3D | Matterport (post-CSGP), 10M+ spaces | Early-stage, fragmenting | iGUIDE (ANSI-compliant), Zillow 3D Home (free), AI-generated tours |
 | Workflow/BuildingOps | VTS $125M, 13B sq ft under management | Compounding via AI integration | Microsoft/Google horizontal platforms |
 
@@ -109,6 +112,8 @@ Pre-2025, three players controlled 85% of national ILS advertising revenue: Zill
 
 The FTC sued in September 2025; five state AGs (Arizona, Connecticut, New York, Virginia, Washington) filed parallel suits in October 2025; courts merged both cases in December 2025. If the deal stands, multifamily ILS becomes a structural duopoly of **Apartments.com + Zillow**, highly favorable for CoStar's residential segment (99% monthly renewal on Apartments.com, only 12% TAM penetration of $9B addressable market). The small-property segment (1-49 units, 22M properties) sits at ~1% penetration, a massive organic runway.
 
+The 2026 prints complicate the 'duopoly favours CoStar' read, because the FTC matter settled on August 22, 2026 without unwinding the deal (syndication of Zillow multifamily listings to Redfin stays through at least June 30, 2030 on a non-exclusive basis, while Redfin must resume independent rental advertising within six months of the order becoming final and stop sharing sensitive business information; the order requires court approval, which we have not verified), Zillow Rentals grew 26% to $220M in Q3 2026 with multifamily +35% and 81,000 advertised multifamily properties (+17%), against Apartments.com at $320M (+6%) and 91,155 paid properties (-2% sequentially), with CoStar itself citing 8% vacancy, 43% of properties on concessions and 'competitor pricing'. The duopoly is thus forming, but incremental share is accruing to the cheaper, traffic-led challenger rather than the 99%-renewal incumbent, and at the current growth differential Zillow would pass Apartments.com on advertised properties within roughly 12-18 months.
+
 ### Property management SaaS: market-share map
 
 | Vendor | Ownership | Revenue est (2024-2025) | Market share | Key differentiation |
@@ -116,7 +121,7 @@ The FTC sued in September 2025; five state AGs (Arizona, Connecticut, New York, 
 | **Yardi** | Private (Yardi family) | $1.6B (2024) | ~15-17% | End-to-end suite; multifamily leader; accounting/procurement/utility billing in-house |
 | **RealPage** | Thoma Bravo ($10.2B, 2021) | ~$1.0-1.2B est | 13.4% (#1 in 2024 per appsruntheworld) | 19M units worldwide; revenue management legacy (now DOJ-restricted) |
 | **CoStar Group** | Public | (Apartments.com + CRE SaaS) | ~#3 | Data-software bundle |
-| **AppFolio** | Public (APPF) | $951M (FY25, +20% YoY) | ~5-7% | Mobile-first; residential/student housing; 9.4M units; $1.1B 2026 guide |
+| **AppFolio** | Public (APPF) | $951M (FY25, +20% YoY); FY26 guide raised to $1.122-1.127B (Oct 2026) | ~5-7% | Mobile-first; residential/student housing; 9.8M units (+8%, Q3 2026); 27% non-GAAP operating margin |
 | **Entrata** | Blackstone minority | ~$500M est | ~3-4% | Multifamily-native single platform |
 | **MRI Software** | PE (GI, Harvest, TA) | ~$500M est | ~3-4% | Flexible cloud ecosystem; commercial tilt |
 
@@ -124,15 +129,17 @@ Top-5 vendors combined hold only ~45% share; fragmentation is significant and cr
 
 ### CRE marketplaces: LoopNet's dominance tested by Crexi
 
-**LoopNet** (CoStar subsidiary) generates $312M FY2025 revenue with 83x the unique visitors of the average CRE-marketplace competitor and 6x the nearest competitor. Pricing: Silver $178+/month per user, enterprise tiers materially higher.
+**LoopNet** (CoStar subsidiary) generated $312M FY2025 revenue (Q3 2026: $89M, +13%) with 83x the unique visitors of the average CRE-marketplace competitor and 6x the nearest competitor. Pricing: Silver $178+/month per user, enterprise tiers materially higher.
 
-**Crexi** is the only credible challenger: founded 2015, estimated $80-100M revenue, 500K+ listings, 445 employees, record Q4 2025 auction volume $496M. Crexi's pricing advantage (Pro at $75-99/month, enterprise auction tech) attracts cost-conscious mid-market brokers. The Crexi antitrust counterclaims, alleging CoStar controls ~80% of CRE listings market and leverages restrictive contract terms to suppress competition, survived SCOTUS review in March 2026 and will proceed to district court trial. If the court mandates open data access or unwinds exclusive-contract provisions, it structurally weakens the moat.
+**Crexi** is the only credible challenger: founded 2015, estimated $80-100M revenue, 500K+ listings, 445 employees, record Q4 2025 auction volume $496M. Crexi's pricing advantage (Pro at $75-99/month, enterprise auction tech) attracts cost-conscious mid-market brokers. The Crexi antitrust counterclaims, alleging CoStar controls ~80% of CRE listings market and leverages restrictive contract terms to suppress competition, survived SCOTUS review in March 2026 and were remanded to district court trial (we have not verified a verdict or settlement as at December 2026, and CoStar's Q3 2026 10-Q search surfaces no Crexi-specific accrual). If the court mandates open data access or unwinds exclusive-contract provisions, it structurally weakens the moat.
 
 ### Spatial data: CoStar's forced exclusivity play
 
 Matterport (acquired Feb 2025, $1.6B) captures buildings as dimensionally accurate 3D digital twins using LiDAR-equipped cameras: 10M+ spaces captured pre-acquisition, 50.7B sq ft spatial data library. Post-acquisition, CoStar **removed Matterport from Zillow listings in October 2025**, forcing platform exclusivity across CoStar marketplaces, with 37% higher renewal rates for 3D-tour subscribers and 194% bookings acceleration. Zillow Rentals later restored limited Matterport integration.
 
 Competing platforms fill specific niches: **iGUIDE** (pay-per-project, ANSI Z765-compliant floor plans accepted by appraisers and insurance; Matterport's auto-generated floor plans do not meet this standard); **Zillow 3D Home** (free smartphone-stitched panoramas, downmarket); AI-generated virtual tours via Midjourney/Runway (emerging but unreliable). The competitive dynamic is fragmenting by use case rather than converging on a single winner.
+
+CoStar's October 26, 2026 agreement to buy Vexcel ($730M cash, ~$140M LTM revenue growing 30%+, close H1 2027, funded from cash and the undrawn $1.1B revolver) moves the spatial play from the building interior to the roof and parcel, with management guiding to AI-derived attributes on hundreds of millions of properties within 24 months, the first CoStar asset that plausibly closes the residential and small-commercial coverage gap without researchers; Matterport subscription revenue grew a modest 11% in Q3 2026. The skeptical read is that aerial imagery is contested (Nearmap, EagleView) and that the deal lands with CoStar's cash at $500M.
 
 ### Workflow & building operations: the underweighted sixth layer
 
@@ -173,7 +180,7 @@ Vendor pricing power varies dramatically by customer segment because switching c
 | **Government / GSEs** (FHFA, HUD, Fannie/Freddie) | Yardi affordable + LIHTC compliance + Apartments.com data | Varied | Mandated reporting | Stable |
 | **Small/regional brokers** (10K+ independent firms) | LoopNet (Silver $178/mo) or Crexi (Pro $75-99/mo) | $2-10K | Marketplace listing volume | Contested (Crexi price advantage; Crexi antitrust ruling pivotal) |
 
-The 92%+ headline renewal rate masks a more meaningful net revenue retention dynamic of 110-115%: seat-and-tier expansion at large brokerages outpaces gross churn. AppFolio reports similar dynamics: 9.4M units growing 12% YoY × 8% pricing escalation = ~21% net revenue retention. Software peers at 110-130% NRR (Snowflake, Datadog, MongoDB) trade at 12-18x sales; CoStar at 4.7x P/S reflects a CRE-cyclicality discount that mechanically misprices retention math which is independent of transaction volumes.
+The 92%+ headline renewal rate masks a more meaningful net revenue retention dynamic of 110-115%: seat-and-tier expansion at large brokerages outpaces gross churn. AppFolio reported similar dynamics at FY25 (9.4M units growing 12% YoY plus ~8% pricing escalation), though unit growth decelerated to 8% (9.8M) by Q3 2026 with existing-customer unit expansion guided below the prior year, so the expansion engine now leans on Value Added Services (+21%, payments, screening and the Realm-X AI 'Performers') rather than unit count. Software peers at 110-130% NRR (Snowflake, Datadog, MongoDB) trade at 12-18x sales; CoStar at ~3.6x trailing P/S (~$33, ~$13.3B market cap on ~$3.67B trailing revenue, late November 2026) reflects a CRE-cyclicality discount that mechanically misprices retention math which is independent of transaction volumes.
 
 ### Data moat math: replication cost and time
 
@@ -183,7 +190,7 @@ Replicating CoStar's CRE dataset from scratch requires:
 - ~10 years of continuous coverage to match historical depth (CoStar's earliest comps date to 1989)
 - $5B+ cumulative investment to reach feature parity
 
-AI does not collapse this cost asymmetrically. The inference layer (search, summarization, NLP) is commoditized: 80% productivity gains achievable. The data acquisition layer is constrained by **non-public information** that AI cannot synthesize: lease terms (executed but not filed), broker comments, owner intent, off-market transactions. Hand-verified accuracy at the property level (CoStar achieves ~94-96% data accuracy vs scraped sources at ~70-80%) requires human researchers calling brokers and owners, a service economy moat rather than a software moat.
+AI does not collapse this cost asymmetrically. The inference layer (search, summarization, NLP) is commoditized: 80% productivity gains achievable. The data acquisition layer is constrained by **non-public information** that AI cannot synthesize: lease terms (executed but not filed), broker comments, owner intent, off-market transactions. Hand-verified accuracy at the property level (CoStar achieves ~94-96% data accuracy vs scraped sources at ~70-80%) requires human researchers calling brokers and owners, a service economy moat rather than a software moat. CoStar's 2026 behaviour cuts both ways: its AI tenant research refreshes 6.7M locations annually at single-digit error versus ~75% on public data alone, while management targets $200M+ of further cost cuts over 12-18 months, so proprietary seed data makes the AI accurate but the researcher cost an entrant must match is falling.
 
 **Historical-comp irreplaceability**: forecasting models require multi-decade history (rate cycles, recessions, secular shifts in office demand). A new entrant in 2026 cannot retroactively populate 1989-2010 leasing comps no matter how much capital is deployed. This compounds CoStar's defensibility every year: the moat literally widens by 365 days of unique history per calendar year.
 
@@ -230,7 +237,7 @@ Six structural barriers explain why this hasn't happened and why the threat is n
 | **CompStak** | CompStak | Lease comps | Value-based; enterprise | Broker-contributed verified comps with exchange economics |
 | **Yardi Voyager / Breeze / Matrix** | Yardi | End-to-end PM platform + multifamily data | Per-unit subscription | Closed ecosystem (accounting, procurement, utility, revenue mgmt all native) |
 | **RealPage AI Revenue Mgmt (YieldStar / LRO)** | RealPage | Algorithmic rent setting | Per-unit subscription | Post-DOJ: restricted to state-level data aggregation; Monitor-supervised 3-7 years |
-| **AppFolio Property Manager** | AppFolio | Residential PM SaaS | Per-unit subscription; tiered Plus/Max | Mobile-first; AI-powered workflows; $1.1B 2026 revenue guide |
+| **AppFolio Property Manager** | AppFolio | Residential PM SaaS | Per-unit subscription; tiered Plus/Max | Mobile-first; Realm-X AI Performers (leasing, accounting, resident messaging); AppFolio Stack 5.6M units across ~100 partners; FY26 guide $1.122-1.127B |
 | **Entrata Platform** | Entrata | Multifamily single platform | Per-unit | Open API; native resident experience |
 | **VTS / Activate / Building Engines** | VTS | Leasing CRM + tenant experience + work orders | Per-sq-ft or subscription | 13B sq ft under mgmt; VTS AI launched 2025 |
 | **JLL Prism AI / Hank** | JLL Technologies | Predictive building ops + HVAC optimization | Enterprise services | AI micro-adjustments; BMS integration |
@@ -239,7 +246,7 @@ Six structural barriers explain why this hasn't happened and why the threat is n
 
 ### Serial consolidation history
 
-**CoStar** is the dominant roll-up strategist: 12+ acquisitions totaling ~$6B+ deployed since 2012. Strategic logic: each acquisition either extends the data flywheel (Apartments.com, STR, Matterport), eliminates a competitor (LoopNet, Homesnap), or enters a new geography (Domain Group Australia 2025 at US$1.92B). Track record: Apartments.com transformed from $75M to $1.46B revenue over ~10 years; Matterport delivered $147M revenue and $120M cost synergies in first 9 months post-close.
+**CoStar** is the dominant roll-up strategist: 14+ acquisitions totaling ~$7.5B+ committed since 2012 once Zonda ($815M, closed August 2026) and Vexcel ($730M, pending) are included. Strategic logic: each acquisition either extends the data flywheel (Apartments.com, STR, Matterport, Zonda, Vexcel), eliminates a competitor (LoopNet, Homesnap), or enters a new geography (Domain Group Australia 2025 at US$1.92B). Track record: Apartments.com transformed from $75M to $1.46B revenue over ~10 years (2025-era sourcing; Q3 2026 Apartments.com revenue annualises nearer $1.3B); Matterport delivered $147M revenue and $120M cost synergies in first 9 months post-close. The 2026 deals were struck after net new bookings fell to $37M in Q3 2026 (from $84M) and with cash down to $500M, which the [[Research/2026-08-15 - CSGP - Stress Test]] reads as the capital-discipline pillar inverting rather than a disciplined data-primitive build.
 
 **Financial-data incumbents** (MSCI, Moody's) have bought existing CRE platforms rather than built, validating that de novo entry is uneconomic given data depth requirements.
 
@@ -284,19 +291,19 @@ Zero successful national-scale CRE data challengers in 38 years. Every credible 
 After two years of contraction (2023–2024), CRE transaction volumes inflected positive in 2025:
 - Full-year 2025: $560.2B total volume (+14.4% YoY), 176,445 properties traded.
 - Q3 2025: +17% YoY; Q4 2025: $179.9B, +20% YoY both sequentially and year-over-year.
-- 2026 outlook: cap rates stabilizing; institutional bidder interest returning to stabilized-income assets; rate cuts (if realized) would accelerate.
+- 2026 outcome to date: the hoped-for rate-cut acceleration did not arrive; by Q3 2026 CoStar was citing higher interest rates, elevated borrowing costs and slower transaction activity across the US and Australia, with US pending home sales at a record low in September 2026, Sydney home sales down 27% in Q3, and Zillow measuring 1% residential industry growth.
 
-Office vacancy moderated to 13.6% Q1 2026 (down 100bps YoY), though institutional-grade vacancy remains near 19% (NCREIF). New office construction hitting **25-year low in 2026** tightens future supply. Industrial and multifamily led the recovery; hospitality rebounded sharply in Q4 2025. This matters for the sector: CRE data subscriptions are secularly stable but transaction-tied products (LoopNet enterprise seats, Ten-X auctions, ARGUS licenses) have operating leverage into recovery.
+Office vacancy moderated to 13.6% Q1 2026 (down 100bps YoY), though institutional-grade vacancy remains near 19% (NCREIF). New office construction hitting **25-year low in 2026** tightens future supply. Industrial and multifamily led the 2025 recovery; hospitality rebounded sharply in Q4 2025. This matters for the sector: CRE data subscriptions are secularly stable but transaction-tied products (LoopNet enterprise seats, Ten-X auctions, ARGUS licenses) have operating leverage into recovery, and in 2026 that leverage ran in reverse on bookings rather than revenue, as CoStar's Commercial revenue still grew 7% in Q3 2026 while annualised net new bookings fell to $37M from $84M (called the low point), with office leasing improving and Ten-X's 60% trade rate (highest since Q2 2022) suggesting the inflection paused rather than reversed.
 
 ### Regulatory & antitrust — the most consequential macro force
 
 Three simultaneous cases structurally reshape the sector:
 
-| Case | Status (Apr 2026) | Stakes |
+| Case | Status (Apr 2026 unless noted) | Stakes |
 |---|---|---|
-| **DOJ v. RealPage** (algorithmic rent-setting) | Proposed settlement filed Nov 24, 2025; awaits court approval | 7-year Final Judgment with Monitor (3-yr); state-level data granularity cap; no market surveys; RealPage becomes "government cooperator" against large landlords. Reshapes multifamily revenue mgmt across entire industry |
-| **FTC/State AG v. Zillow-Redfin** (ILS pay-to-exit) | Merged case; motion to dismiss filed Jan 2026; hearing Feb 25 | If deal unwound: restores 3-player ILS competition (reduces Apartments.com pricing power). If stands: cements CoStar+Zillow duopoly with 50% pricing uplift potential |
-| **CoStar v. Crexi** (counterclaim) | SCOTUS declined review March 2026; district court trial pending | Could mandate open data access, unwind exclusive seller contracts, restructure CRE marketplace economics |
+| **DOJ v. RealPage** (algorithmic rent-setting) | Proposed settlement filed Nov 24, 2025; approved by the North Carolina federal judge in May 2026 per Law360 reporting (Tunney Act comments published May 8, 2026; NC AG case continues) | 7-year Final Judgment with Monitor (3-yr); state-level data granularity cap; no market surveys; RealPage becomes "government cooperator" against large landlords. Reshapes multifamily revenue mgmt across entire industry |
+| **FTC/State AG v. Zillow-Redfin** (ILS pay-to-exit) | Merged case; motion to dismiss filed Jan 2026; hearing Feb 25. Motion to dismiss denied May 6, 2026; FTC partial summary judgment denied July 8, 2026; settled by stipulated final order Aug 22, 2026 (announced Aug 24, day trial was due), court approval not verified; securities-law claims over the partnership sit in a separate complaint, derivative suits stayed Oct 15, 2026 | Settlement kept the deal (no unwind) but forces Redfin back into independent rental advertising within six months of finality, so the duopoly is cemented near term with a possible third-player re-entry; no admission of liability |
+| **CoStar v. Crexi** (counterclaim) | SCOTUS declined review March 2026; district court trial pending (outcome not verified as at December 2026) | Could mandate open data access, unwind exclusive seller contracts, restructure CRE marketplace economics |
 
 DOJ's RealPage settlement is notable for what it does not do: no financial penalty, no admission of liability, allows continued use of algorithmic pricing based on historical internal data. This positions the settlement as a blueprint for "safer" algorithmic pricing rather than a prohibition, reducing existential risk to the broader category while imposing operational costs.
 
@@ -308,6 +315,8 @@ GenAI's impact on the sector is bifurcated:
 
 The investor error is treating GenAI as uniformly disruptive. The actual dynamic: AI accelerates feature velocity but hardens the competitive advantage of incumbents with proprietary data depth, because AI makes their data more valuable (more queryable, more monetizable via conversational interfaces, more differentiated when integrated with spatial/3D).
 
+The 2026 cadence fits that split, as Zillow rolled AI mode to all signed-in users, AppFolio shipped Realm-X Performers (Resident Messenger resolving 30%+ of conversations without escalation in beta) and a Connector for Claude, and CoStar pointed AI research at tenant data and, via Vexcel, imagery, so inference converged within a year while differentiation rested on the data or workflow footprint underneath; PM SaaS is the quieter beneficiary, because agents executing work inside the system of record monetise per unit through Value Added Services (AppFolio VAS +21% in Q3 2026).
+
 ### Capital flow shifts
 
 PropTech VC: $16.7B in 2025 (+67.9% YoY); $1.7B in January 2026 alone (+176% YoY). AI-PropTech growing 42% annualized vs 24% non-AI. The concentration is notable: funding flows to AI-native tools and vertical SaaS rather than data infrastructure, which is why CoStar, MSCI, Moody's, and Altus can acquire these capabilities below build-cost (Matterport at $1.6B for $147M revenue implies 10.9x sales at acquisition, below public comp multiples).
@@ -318,7 +327,7 @@ Aggregate CRE recovery masks wide divergence in 2025-2026 by asset class; vendor
 
 | Asset class | 2025-26 vacancy | Rent growth | Transaction vol YoY | Vendor exposure |
 |---|---|---|---|---|
-| **Multifamily** | 5.4% (4-yr low) | +3.5% national | +18% | Highest (Apartments.com, Yardi, RealPage, AppFolio) |
+| **Multifamily** | 5.4% (2025 source, 4-yr low); 8% per CoStar, Sept 2026 | +3.5% (2025 source); +1% per CoStar, Sept 2026, with 43% of properties offering concessions | +18% (2025) | Highest (Apartments.com, Yardi, RealPage, AppFolio) |
 | **Industrial** | 6.3% | +4.1% | +12% (slowing from 2024) | Moderate (CoStar Suite, Yardi industrial) |
 | **Office** | 13.6% national / 19% institutional / 22% downtown CBD | -2.1% (downtown) / +1.4% (suburban) | +8% | Bifurcated: Class A leasing strong, Class B/C distressed |
 | **Retail** | 4.1% (17-year low) | +3.0% (necessity-anchored) | +14% | Underweighted in CoStar product stack: opportunity for category expansion |
@@ -329,7 +338,7 @@ Aggregate CRE recovery masks wide divergence in 2025-2026 by asset class; vendor
 | **Healthcare / medical office** | 8% vacancy | +2.8% | +11% | Yardi/RealPage healthcare modules |
 
 Vendor implications:
-- CoStar's Apartments.com (multifamily) and STR (hospitality) are leveraged to the strongest sub-segments; operating leverage materializes faster than aggregate CRE recovery suggests
+- CoStar's Apartments.com (multifamily) and STR (hospitality) were leveraged to the strongest sub-segments of 2025, but the multifamily leg turned in 2026 (CoStar's own September 2026 read: 8% vacancy, 1% rent growth, 43% of properties on concessions), and Apartments.com growth slowed to 6% in Q3 2026, so the operating leverage this bullet assumed ran in the opposite direction for the year
 - LoopNet's office-leasing exposure faces cyclical headwind that masks 15-20% growth in industrial/multifamily/data-center marketplace categories
 - The downtown-CBD office collapse (22% vacancy) is a one-time data-quality event for CoStar: distressed asset reclassification, ownership turnover from defaults, and lease-comp re-pricing create more data work, not less, expanding CoStar's research moat
 - RealPage's SFR module (added 2024) was overshadowed by DOJ settlement but is the structural growth lever; 28% YoY SFR transaction volume validates institutional buyer demand
@@ -348,7 +357,7 @@ US CRE data is a $5-7B market; CoStar US revenue (~$2.4B) implies 35-50% market 
 | **India** | $150-200M nascent | Square Yards, PropEquity | Zero presence; high growth |
 | **Brazil / LatAm** | $300M+ fragmented | LWSA, Loft (residential), regional manual platforms | Zero presence |
 
-Domain Group as proof-of-concept: A$3B = US$1.92B for ~$300M ARR business → 6.4x sales, within range of historical CoStar acquisition multiples (Apartments.com $585M / $75M ARR = 7.8x at acquisition). If Domain follows the Apartments.com playbook (10-year revenue 19x growth from $75M to $1.46B), Australia becomes a $3-4B CoStar segment by 2035, material vs current $2.7B revenue.
+Domain Group as proof-of-concept: A$3B = US$1.92B for ~$300M ARR business → 6.4x sales, within range of historical CoStar acquisition multiples (Apartments.com $585M / $75M ARR = 7.8x at acquisition). If Domain follows the Apartments.com playbook (10-year revenue 19x growth from $75M to $1.46B), Australia becomes a $3-4B CoStar segment by 2035, material vs CoStar's FY26 revenue guide of $3.75-3.77B. The first full year is not tracking that path: Domain revenue fell 5% pro forma to $70M in Q3 2026 as Sydney home sales dropped 27%, although CoStar's non-US revenue rose to $142M in Q3 2026 (from $91M), UK revenue grew 22% with Silver-level renewal at 96%, and the CoStar Australia CRE launch was being readied with 93,000+ commercial properties, 45,000 curated listings and 123,000 tenant records ahead of a combined Domain-Homes.com platform targeted for 2027.
 
 Skeptical counter-view: international CRE data has structural barriers the US lacks: multilingual property records, country-specific accounting standards, fragmented regulatory regimes for ownership disclosure, lower research-cost differentials (US researchers $80K loaded; global researchers $40-60K, eroding the advantage of capital-intensive coverage). Domain Group is more residential-portal than CRE-data; it does not directly validate the harder international CRE-data thesis.
 
@@ -367,7 +376,7 @@ Property-level climate and insurance data is becoming a required CRE attribute a
 | **Moody's RMS** | Catastrophe modeling | Subset of Moody's analytics | Re/insurer channel |
 
 Why this is moat-strengthening for incumbents:
-1. CoStar already integrates wildfire/flood/wind scores as supplemental fields: extends per-customer ARPU without proportional cost
+1. CoStar already integrates wildfire/flood/wind scores as supplemental fields: extends per-customer ARPU without proportional cost, and the pending Vexcel imagery (close H1 2027) would add the roof and parcel attributes carriers underwrite on
 2. Yardi/RealPage embed climate scores into operational risk dashboards: emerging premium tier ($5-10/unit/year add-on at multifamily scale)
 3. Insurance differentiation drives 100-300bps NOI swings for climate-exposed properties; climate data becomes mandatory underwriting input
 
@@ -377,17 +386,17 @@ Cotality (née CoreLogic) is the strategic wildcard: privately held by Stone Poi
 
 ### Consensus views (priced in)
 
-- **Real estate data is cyclically sensitive**: markets apply CRE-cyclicality discount to CoStar despite 93% recurring subscription economics. CSGP trading at 4.7x trailing P/S vs 5-year average ~14x and peer software at 8-12x reflects this conflation.
-- **Homes.com is a value-destructive capital allocation**: $3B invested for $100M ARR priced as sunk cost, zero terminal value assumed. Sell-side bear targets ($60-70 PT from BofA, Wells Fargo) essentially zero-value the entire residential segment.
+- **Real estate data is cyclically sensitive**: markets apply CRE-cyclicality discount to CoStar despite 93% recurring subscription economics. CSGP trading at ~3.6x trailing P/S (~$33, late November 2026; it was 4.7x at April 2026) vs 5-year average ~14x and peer software at 8-12x reflects this conflation.
+- **Homes.com is a value-destructive capital allocation**: $3B invested for a revenue line of $31M in Q3 2026 (+50%, ~$124M run-rate) priced as sunk cost, zero terminal value assumed. Sell-side bear targets ($60-70 PT from BofA, Wells Fargo) essentially zero-value the entire residential segment.
 - **Property-management SaaS faces structural margin compression from DOJ settlement**: multifamily operator pushback on revenue-management pricing; RealPage "cooperator" status creates discovery risk for customers.
-- **Zillow-Redfin deal will likely be unwound**: assumption embedded in Zillow's 17% YoY Q4 revenue (decelerating from prior quarters); multifamily 63% growth treated as one-time rather than durable.
+- **Zillow-Redfin deal will likely be unwound**: assumption embedded in Zillow's 17% YoY Q4 2025 revenue (decelerating from prior quarters); multifamily 63% growth treated as one-time rather than durable. The August 2026 FTC settlement left the deal standing (syndication through at least June 2030, Redfin to re-enter independent rental advertising) and Zillow multifamily revenue was still growing 35% in Q3 2026 (Rentals now 30% of Zillow revenue, up from 21% two years earlier), so the 'one-time' framing has not held.
 - **AI disrupts data moats**: recurring analyst question on whether GenAI commoditizes CoStar's dataset; implied in the 50%+ multiple compression vs historical.
 
 ### Where consensus is likely wrong
 
-- **The CRE cycle is turning**: 14.4% transaction volume growth in 2025 and 20% Q4 growth are inflection data, not noise. CoStar's $308M record net new bookings and Apartments.com 20% YoY residential segment growth validate the operating leverage.
+- **The CRE cycle is turning**: 14.4% transaction volume growth in 2025 and 20% Q4 growth are inflection data, not noise. CoStar's $308M record net new bookings and Apartments.com 20% YoY residential segment growth validate the operating leverage. The 2026 data has so far argued against this view rather than for it: annualised net new bookings fell to $37M in Q3 2026 from $84M a year earlier, Commercial revenue growth slowed to 7%, FY26 revenue guidance excluding Zonda ended ~$35M (1%) below the July guide, and the margin gains that lifted FY26 adjusted EBITDA guidance to $820-840M came from opex falling 2% (sales and marketing -12%) rather than from cycle-driven revenue, so this bullet now needs a bookings re-acceleration in Q4 2026 or 1H 2027 to stay alive.
 - **Homes.com option value is underpriced at zero**: Apartments.com analog (acquired $585M, now $1.46B+ revenue) demonstrates CoStar's playbook works with ~10-year patience. Even a 50%-probability outcome at $1B+ Homes.com revenue by 2030 implies $4-5B of undiscounted value vs current zero embedded.
-- **The multifamily ILS duopoly is the base case rather than the bull case**: FTC's enforcement posture under current administration is weaker than the consent-decree demand; Zillow and Redfin have already integrated commercially. Even partial unwind leaves a two-and-a-half-player market favorable for pricing.
+- **The multifamily ILS duopoly is the base case rather than the bull case**: FTC's enforcement posture under current administration is weaker than the consent-decree demand; Zillow and Redfin have already integrated commercially. Even partial unwind leaves a two-and-a-half-player market favorable for pricing. The 2026 caveat is that a duopoly favourable for pricing in aggregate is not the same as one favourable for Apartments.com, given Zillow's 17% growth in advertised multifamily properties against Apartments.com's 5% (see §Competitive dynamics → Multifamily ILS).
 - **Matterport is an emerging data primitive rather than a sunk acquisition cost**: 50.7B sq ft spatial dataset compounds with every scan; forced Zillow exclusivity locks in CoStar's differentiation; 37% higher renewal rates for 3D subscribers validate monetization.
 - **DOJ settlement is a competitive moat for Yardi and AppFolio**: RealPage's 3-year Monitor and 7-year Final Judgment create operational friction (no market surveys, state-level granularity only, cooperator status); competitors without this history gain share.
 - **Crexi antitrust risk is binary but asymmetric**: court-mandated open data access would be structurally negative, but the base-case outcome (narrow remedies on specific contract provisions) is already priced in at CSGP's current multiple compression.
@@ -397,24 +406,28 @@ Cotality (née CoreLogic) is the strategic wildcard: privately held by Stone Poi
 1. **Fragmentation in property-management SaaS creates a decade-long roll-up opportunity**: top-5 vendors hold only 45% share. The next wave of PE-backed consolidation (likely triggered by the DOJ settlement creating strategic uncertainty for RealPage's exit multiple) will reshape the vendor landscape.
 2. **Data aggregators (Cherre) and AI analytics (HouseCanary) create unexpected competitive collateral benefit to incumbents**: by making underlying data more valuable via better inference, they drive incremental subscription demand rather than cannibalizing it. Cherre's $3.3T AUM powered is additive to data-vendor revenue.
 3. **Spatial data is the next data primitive**: 3D-capture datasets will become analogous to CoStar's property database: a unique, compounding, monopolize-able dataset with applications across insurance, underwriting, construction, facilities, and retail (not just marketing). Matterport's 50.7B sq ft is the head-start; the question is whether iGUIDE/Zillow/AI-generated can catch up.
-4. **International expansion is underappreciated**: CoStar's Domain Group (A$3B, Aug 2025) demonstrates the business model is transportable. EG Radius (UK) shutdown validates that CoStar's model is the global endgame, not a US-specific anomaly. Similar opportunities in emerging markets (India, Brazil, Southeast Asia) remain unexplored.
+4. **International expansion is underappreciated**: CoStar's Domain Group (A$3B, Aug 2025) demonstrates the business model is transportable. EG Radius (UK) shutdown validates that CoStar's model is the global endgame, not a US-specific anomaly. Similar opportunities in emerging markets (India, Brazil, Southeast Asia) remain unexplored. The 2026 counter-evidence is that Domain shrank 5% pro forma in Q3 2026 on a 27% fall in Sydney sales, so the residential-portal leg is transaction-cyclical in exactly the way the CRE-data leg is not, and the cleaner test of transportability is now UK revenue (+22%, Silver renewal 96%) and the 2027 CoStar Australia CRE launch.
 5. **The "hostage monopoly" framework applies beyond CoStar**: Yardi, RealPage, and ARGUS Enterprise all exhibit the same dynamic: customers complain about pricing/UX but cannot switch because no alternative has comparable depth or workflow integration. This satisfies the definition of pricing power derived from entrapment rather than delight, structurally more durable than satisfaction-based retention.
 6. **Building-operations IoT compounds at 2x the data-layer rate but takes a decade to lock in**: VTS, JLL Prism, Kastle, and Hank create a building-operating-system primitive (HVAC telemetry + access control + leasing CRM + tenant experience) harder to commoditize than property data because sensor deployment requires multi-year refresh cycles (BMS controllers 7-15 years; access readers 5-10). The category currently fragments at sub-30% share for top-3. When PE consolidates this layer (post-DOJ uncertainty in PM SaaS forces strategic repositioning), the resulting platform becomes the highest-value asset in the sector: sensor-deployed footprint plus AI-driven operating efficiency outscales data subscriptions.
 7. **Cotality is the strategic wildcard nobody is pricing**: privately held since 2021 by Stone Point + Insight Partners ($6B take-private), ~$2B revenue across residential AVMs, climate (First Street), and insurance analytics. Stone Point's typical exit window is 5-7 years, making 2026-2027 IPO or strategic sale plausible. A public re-emergence or acquisition by S&P / Moody's / MSCI creates a CSGP-grade competitor in residential analytics with CRE adjacencies; zero discount priced into incumbent multiples.
 8. **Climate-risk overlay turns CRE data subscriptions from optional into mandatory**: EU SFDR disclosure, SEC climate rule, and state insurance regulators (FL/CA/TX/NC repricing) make property-level climate data a compliance requirement. Pricing power moves from "research tool" to "disclosure infrastructure"; CoStar plus MSCI plus Cotality become quasi-utility, comparable to Bloomberg Terminal in capital markets. The market is treating this as a feature add rather than a category re-rating, which mechanically underprices multiple expansion.
-9. **Net revenue retention (110-115%) is the right moat metric rather than gross renewal (92%)**: CoStar's headline 92%+ renewal masks 18-23 ppt of seat-and-tier expansion driving total NRR to 110-115%. Software peers at 110-130% NRR (Snowflake, Datadog, MongoDB) trade at 12-18x sales; CoStar at 4.7x P/S reflects a CRE-cyclicality discount that mechanically misprices retention math which is independent of CRE transaction volumes.
+9. **Net revenue retention (110-115%) is the right moat metric rather than gross renewal (92%)**: CoStar's headline 92%+ renewal masks 18-23 ppt of seat-and-tier expansion driving total NRR to 110-115%. Software peers at 110-130% NRR (Snowflake, Datadog, MongoDB) trade at 12-18x sales; CoStar at ~3.6x trailing P/S (late November 2026) reflects a CRE-cyclicality discount that mechanically misprices retention math which is independent of CRE transaction volumes. The caveat is that CoStar's trailing-12-month company-wide renewal rate printed 88% in Q3 2026 (customers with five-plus years' tenure at 94%) and subscription revenue fell to 89% of the mix from 92%, so the gross-renewal floor under the NRR arithmetic is softer than the 92% CoStar-product figure implies.
 10. **Asset-class dispersion turns CRE cyclicality into a stealth tailwind for CoStar**: downtown-CBD office collapse (22% vacancy) is treated as a macro headwind, but distressed reclassification, ownership turnover, and lease-comp re-pricing create more research work, not less, expanding the data moat per calendar year. Aggregate CRE cycle metrics conflate vendor exposure across nine asset classes that move on independent cycles; the right exposure framework is segment-weighted, not aggregate.
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
-- **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+- **Models applied**: [[Generalist - Overview]] · [[Lens - Value Layer Monopoly]] (2026-12-03 refresh); not applied: [[Industry - Semiconductors]], [[Lens - Automation & AI Readiness]].
+- **Triggers that fired**:
+	- Generalist [G-7]/[G-8] · ROIIC and capital allocation: ~$1.5B committed to Zonda and Vexcel in 2026 while CoStar bookings halved and cash fell to $500M; test whether these buy data primitives above core returns or repeat the Homes.com pattern.
+	- Generalist [G-6] · marketplace disintermediation: Zillow multifamily properties +17% vs Apartments.com +5% in Q3 2026 tests whether 99% monthly renewal is lock-in or low churn in a market where marginal switching is cheap.
+	- Value Layer Monopoly · AI-era overlay: inference features converged across vendors within a year while CoStar's AI research still needs proprietary seed data, supporting the data-vs-inference split but lowering the researcher-cost barrier.
+- **Disconfirming check**: Generalist [G-10] · base rate of zero national CRE data challengers in 38 years; the falsifier is a Crexi open-access remedy or an imagery/public-records entrant reaching CoStar-grade commercial accuracy, and the cycle-turn view must beat a 2026 where bookings halved.
 
 ## Related Research
 
 - [[Research/2026-03-26 - CSGP - CoStar Group Investment Evaluation]]: Grok investment evaluation (Homes.com monetization, Matterport integration, CRE competitive position)
 - [[Research/2026-08-15 - CSGP - Stress Test]]: Zonda $800M inverted capital-discipline pillar; /status followup
+- [[Daily Intel/2026-11-02 - Event Sweep]]: CSGP Q3 2026 triage (bookings $37M vs $84M, Vexcel $730M, FY26 EBITDA guide raised)
 
 ## Log
 
@@ -432,3 +445,6 @@ Cotality (née CoreLogic) is the strategic wildcard: privately held by Stone Poi
 
 ### 2026-08-20
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-03
+- Refreshed: Q3 2026 prints (CSGP bookings $37M vs $84M, Vexcel $730M; Zillow multifamily +35% vs Apartments.com +6%), FTC-Zillow-Redfin settled Aug 22, 2026 with deal preserved, RealPage settlement approved May 2026 — weakened: 2025 CRE inflection paused and ILS duopoly share accruing to Zillow, not CoStar.

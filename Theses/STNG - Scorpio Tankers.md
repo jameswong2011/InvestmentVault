@@ -6,7 +6,7 @@ status: monitoring
 conviction: medium
 sector: Product Tankers & Maritime Shipping
 ticker: STNG
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 10447
 ---
 
@@ -159,8 +159,8 @@ During the Iran-Iraq Tanker War, 451 attacks were carried out on merchant vessel
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$4.44B | As of April 13, 2026 |
-| Stock Price | $88.59 | 52-week range: $30.63 - $81.85 |
+| Market Cap | ~$4.00B | As of April 13, 2026 |
+| Stock Price | $78.35 | 52-week range: $30.63 - $81.85 |
 | Fleet Size | 90 vessels | 34 LR2, 42 MR, 14 Handymax |
 | Avg Fleet Age | 10.1 years | Industry avg ~12-13yr; 17% of global fleet >20yr |
 | Net Cash | ~$334M | From $3.1B net debt in 2021 |
@@ -224,6 +224,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 - **Fleet age / drydock capex**: STNG has 90 vessels, several of which require periodic drydocking. Scheduling drydocks during elevated rate periods means opportunity cost of ~$3-5M per vessel in foregone revenue
 - **Regulatory / ESG**: tightening emissions regulations (CII ratings, EU ETS for shipping) could disadvantage older vessels in the fleet or require costly retrofits
 - **China demand risk**: a Chinese economic slowdown reduces intra-Asia product flows, which are the largest single demand driver for MR tankers
+- **Distillate crack elevated but already rolling over (added 2026-11-17):** EIA (via Shanaka) attributes about 92¢ of the $2.15/gal heating-oil forecast rise to a wider refining crack, driven by Middle East and Russian refinery damage cutting exports, the displaced-refining mechanism this thesis relies on. But NY Harbor diesel's five-day average fell 58.3¢ in two weeks to 9 Nov and EIA expects Dec–Mar heating oil 8.5% below November, so the dislocation is past its late-October peak ([[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]]).
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -252,8 +253,22 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 - [[Research/2026-05-11 - Private Credit BDC Redemption Gating Wave - news]]: BDC redemption gating wave (Golub joins Blue Owl, BlackRock peers; 8.5–41% redemption requests; TCPC 19% NAV cut); confirms private-credit clockwork + 9.2% systemic-default-rate trajectory referenced in §Risks
 
 - [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]] — Shanaka Issue 01 — Hormuz AIS observability gap (PortWatch 1.1/day vs Kpler ~9.9 mb/d); cargo premium as missing-oil price
+- [[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]] — Shanaka: EIA heating-oil decomposition (~92¢ of +$2.15/gal from the refining crack); diesel −58.3¢ in two weeks
+- [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]] — Doomberg 24 Nov: Iran war ~9 months, Hormuz disrupted, conflict widening into Saudi via Houthis (no shipping data)
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$4.12B→~$4.00B (Δ-2.9). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$4.11B→~$4.12B (Δ0.3). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $87.34→$80.55 (Δ-7.8). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$4.44B→~$4.37B (Δ-1.5). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$4.14B→~$4.44B (Δ7.2). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261029-013328)]]
 
@@ -333,3 +348,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 
 ### 2026-10-13
 - [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]: Shanaka Issue 01 — Hormuz free-AIS PortWatch (~1.1 crossings/day Sep) vs Kpler ~9.9 mb/d crude; cargo premium (Dated−futures) as missing-oil price; Yanbu dark/reroute — tanker-throughput observability colour — conviction unchanged (medium).
+
+### 2026-11-17
+- [[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]]: Supports the distillate-dislocation leg but shows the crack rolling over from the October peak; Risks bullet added — unchanged.
+
+### 2026-11-25
+- [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]: prolonged-disruption framing fits the Iran playbook's extended scenario; nothing quantitative on tankers — Related Research only — unchanged; conviction unchanged (medium).

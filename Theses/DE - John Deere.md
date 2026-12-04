@@ -7,7 +7,7 @@ conviction: medium
 ticker: DE
 sector: Agriculture & Industrial Equipment
 source: Consolidated from Claude, ChatGPT, Gemini, Grok exports + web research
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 5855
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 5855
 
 ## Summary
 
-P/E re-rated from ~16x to 30-36x during declining earnings, unprecedented for a farm equipment company, signaling a structural shift toward platform valuation. Deere's Operations Center (500M engaged acres, 1M+ connected machines) is a de facto "farm ERP" targeting 10% of revenue (~$5-6B) from recurring software by 2030 at ~85% gross margins vs ~25% for equipment. The thesis faces a genuine pincer: AGCO's open-platform counter-strategy narrows the technology gap from below, while FTC right-to-repair litigation and a $99M class action settlement (10-year software access) threaten the closed-ecosystem moat from above. At ~$602 with a $1.2B tariff overhang, risk/reward has improved from the $660 February peak but remains contingent on actual order acceleration, not yet visible in dealer data.
+P/E re-rated from ~16x to 30-36x during declining earnings, unprecedented for a farm equipment company, signaling a structural shift toward platform valuation. Deere's Operations Center (500M engaged acres, 1M+ connected machines) is a de facto "farm ERP" targeting 10% of revenue (~$5-6B) from recurring software by 2030 at ~85% gross margins vs ~25% for equipment. The thesis faces a genuine pincer: AGCO's open-platform counter-strategy narrows the technology gap from below, while FTC right-to-repair litigation and a $99M class action settlement (10-year software access) threaten the closed-ecosystem moat from above. At ~$653 (~$176B market cap) with a $1.2B tariff overhang, the stock sits within 3% of the $674 February peak, so most of the risk/reward improvement from lower levels has been priced and further upside remains contingent on actual order acceleration, not yet visible in dealer data.
 
 ## Key Non-consensus Insights
 
@@ -85,7 +85,7 @@ Equipment financing, operating leases, revolving credit, and crop insurance for 
 
 **Agricultural Cycle Dynamics.** Deere management and AGCO CEO both declared 2025/2026 as the cycle bottom, with equipment fleets at peak age across major markets. FY2026 earnings remain in decline: Deere guided net income of $4.5-5.0B (raised from $4.0-4.75B post-Q1 beat), down from $5.03B in FY2025 and $7.1B in FY2024. US/Canada large ag equipment demand expected down 15-20% in FY2026. March 2026 AEM data showed US tractor sales down 9.1% and combines down 25.3% (Canada worse: combines -60.6%). The trough-bottom call requires these numbers to inflect; they have not yet. USDA forecasts 2026 net farm income at $153.4B (down 0.7% from 2025), with crop cash receipts declining $14.2B (-2.7%). The decline is concentrated in corn (-3.7%), soybeans (-7.2%), and wheat (-9.8%), the exact crops that drive large equipment purchases.
 
-**The iOS vs. Android War for the Farm.** The agricultural technology market is bifurcating into two competing philosophies. Deere runs a closed, vertically integrated ecosystem (hardware + software + data + dealer network) that delivers a seamless user experience but locks farmers into a single brand. AGCO/PTx Trimble runs an open, mixed-fleet platform that works across equipment brands, targeting the reality that most farms operate 3-5 brands. AGCO's FarmENGAGE, launched August 2025, is positioned as "the ag industry's only digital platform that can manage farmers' entire operations of multiple brands." The philosophical divide mirrors Apple vs. Android: Deere extracts higher margins (32.6% gross vs CNH ~21.8% and AGCO ~23-24%) through integration, while AGCO targets the larger addressable market of non-Deere farms. The most probable outcome (40-45% probability) is a 2-3 player oligopoly where each builds semi-closed ecosystems around its machinery base, with ISOBUS/AgIN standards ensuring baseline interoperability.
+**The iOS vs. Android War for the Farm.** The agricultural technology market is bifurcating into two competing philosophies. Deere runs a closed, vertically integrated ecosystem (hardware + software + data + dealer network) that delivers a seamless user experience but locks farmers into a single brand. AGCO/PTx Trimble runs an open, mixed-fleet platform that works across equipment brands, targeting the reality that most farms operate 3-5 brands. AGCO's FarmENGAGE, launched August 2025, is positioned as "the ag industry's only digital platform that can manage farmers' entire operations of multiple brands." The philosophical divide mirrors Apple vs. Android: Deere extracts higher margins (36.4% gross vs CNH ~21.8% and AGCO ~23-24%) through integration, while AGCO targets the larger addressable market of non-Deere farms. The most probable outcome (40-45% probability) is a 2-3 player oligopoly where each builds semi-closed ecosystems around its machinery base, with ISOBUS/AgIN standards ensuring baseline interoperability.
 
 **Right-to-Repair as a Structural Market Force.** The regulatory landscape has intensified beyond what consensus priced 12 months ago. The FTC lawsuit (joined by Illinois, Minnesota, Michigan, Wisconsin, Arizona) is in discovery. The $99M class action settlement (April 7, 2026) commits Deere to 10-year software access parity between farmers and dealers. Iowa's right-to-repair bill passed committee 18-5. Colorado already enacted farm right-to-repair law. 11+ states have legislation advancing. The Bayer Climate FieldView data layer (250M+ subscribed acres across 23 countries) and AEF's AgIN dataspace framework are pushing interoperability from the standards side. Right-to-repair has moved from tail risk to an active, multi-front force reshaping the competitive landscape.
 
@@ -99,10 +99,10 @@ Equipment financing, operating leases, revolving credit, and crop insurance for 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $641.47 | Down from ATH $674.19 (Feb 19 intraday) |
-| Market Cap | ~$173B |  |
+| Stock Price | $653.14 | Down from ATH $674.19 (Feb 19 intraday) |
+| Market Cap | ~$176B |  |
 | 52-Week Range | $433 - $674.19 | |
-| Trailing P/E | ~37.8x | At trough earnings |
+| Trailing P/E | ~36.3x | At trough earnings |
 | Forward P/E (FY2026) | ~28-33x | On $4.5-5.0B net income guidance |
 | Q1 FY2026 EPS | $2.42 actual | vs $2.02 consensus (18% beat) |
 | Q1 FY2026 Revenue | $9.611B actual | vs $7.59B consensus (27% beat) |
@@ -114,7 +114,7 @@ Equipment financing, operating leases, revolving credit, and crop insurance for 
 | See & Spray Acres | 5M+ (2025) | Saved 31M gallons herbicide mix |
 | Automation Attach Rate | 80%+ | On new combine "ultimate" packages |
 | R&D Spend | ~$2.3B/yr | ~5-6% of revenue; +45% from 2021 |
-| Gross Margin | 35.7% | vs CNH ~21.8%, AGCO ~23-24% |
+| Gross Margin | 36.4% | vs CNH ~21.8%, AGCO ~23-24% |
 | Consensus Price Target | ~$665 | 13 Buy, 0 Sell (Stock Analysis, Apr 2026) |
 
 ## Management and culture
@@ -189,6 +189,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang: See & Spray >5M acres 2025 season, ~50% herbicide cut (company claim); Komatsu 1,000th autonomous haul truck Apr 2026 [1×: Damnang]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $649.23→$587.09 (Δ-9.6). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $687.64→$649.23 (Δ-5.6). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $665.83→$687.64 (Δ3.3). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $641.47→$665.83 (Δ3.8). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $628.70→$641.47 (Δ2.0). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261029-013328)]]
 
@@ -212,3 +224,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 
 ### 2026-10-25 (/sync)
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: See & Spray supports precision-ag premium; Komatsu 1,000 vs thesis '700+' widens the construction-autonomy gap (Insight #4 / Bear 'construction autonomy gap ignored') — stale figure flagged, not edited — conviction unchanged.
+
+### 2026-12-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$158B→~$176B (+11.5%). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 2 clusters updated across 2 locations in 2 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap reconciled across 1 locations. Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-deepen-metrics-sync 2026-12-02-215119)]]

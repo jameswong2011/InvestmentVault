@@ -7,7 +7,7 @@ conviction: medium
 sector: Batteries & Energy Storage
 ticker: CATL
 source: Web research 2026-08-08 — CATL FY2025 annual report, H1 2026 interim results, SNE Research market-share data, company product disclosures, sell-side (UBS) notes; cross-read against vault Mental Models
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 > [!question] 2026-08-08 → Addressed 2026-08-08
 > **Prompt:** *What is the current share of revenues going to overseas customers? What is the tariff rates in each geography for CATL's products. What is the outlook on exports and tariffs going forward.*
@@ -157,11 +157,11 @@ The gap decomposes into three different moats: vs **Chinese tier-2**, 300–1,30
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.01T | H-share 3750 trades ~+38% premium; blended ~US$271bn; peaked ~US$290bn Apr 2026 |
+| Market Cap | ~$918.91B | H-share 3750 trades ~+38% premium; blended ~US$271bn; peaked ~US$290bn Apr 2026 |
 | EV/Revenue | ~2.3x | Net-cash balance sheet, so EV/Rev sits below the 4.25x P/S; forward on ~RMB 555bn run-rate |
 | Revenue Growth | +17.0% | H1 reaccel on ESS surge + lithium-price base effect; Q2 slightly missed on soft China EV |
 | Gross Margin | ~24.0% | Power 23.8% / ESS 26.7% / materials 27.3%; net margin ~17%; op margin 18% (up from 10–15% 2020–24) |
-| FCF Yield | ~6.2% | Heavy growth capex masks strong operating cash generation; net cash + new H1'26 buyback |
+| FCF Yield | ~6.9% | Heavy growth capex masks strong operating cash generation; net cash + new H1'26 buyback |
 | P/E | ~15.6x | vs peer avg 45.7x; FY25 net profit RMB 72.2bn (+42%); H1'26 NP RMB 43.28bn (+42%) |
 
 ## Management and culture
@@ -225,6 +225,18 @@ CATL is a commoditizing hardware maker levered to a maturing home market behind 
 - [[Macro & Technology/Humanoid Robotics Supply Chain]]: humanoid component-stack tracker; flags CATL's zero robot-battery content vs Samsung SDI/EVE solid-state robot-first moves (see Outstanding Questions)
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.9%→~6.9% (Δ0.97). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.8%→~5.9% (Δ0.14). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.7%→~5.8% (Δ0.11). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~6.2%→~5.7% (Δ-0.54). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield ~8.9%→~6.2% (Δ-2.65). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261029-013328)]]
 

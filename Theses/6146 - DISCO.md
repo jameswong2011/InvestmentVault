@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: 6146
 source: vault synthesis — [[Sectors/Semiconductor Capital Equipment]] + [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]] + [[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]] + DISCO Q1 (Apr–Jun 2026) results (reported 2026-07-23) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # 6146 — DISCO
@@ -113,11 +113,11 @@ DISCO Corporation (founded 1937 as a grinding-wheel maker; Tokyo Stock Exchange:
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥5.68T | Price ¥65,470 (Aug 14, 2026); 52-wk range ¥37,260–¥91,680 (~60% peak-to-trough) |
+| Market Cap | ~¥4.40T | Price ¥65,470 (Aug 14, 2026); 52-wk range ¥37,260–¥91,680 (~60% peak-to-trough) |
 | EV/Revenue | ~12.9x | Net cash (large cash/securities, negligible debt) → EV ≈ market cap − net cash |
 | Revenue Growth | +11.1% YoY | Accelerating on HBM/AI; Q2 shipment guide ¥141B (+4% q/q) |
 | Gross Margin | ~71.2% | Among the highest in semicap; consumables mix lifts the blend (op margin ~38–40%) |
-| FCF Yield | ~0.0% | ~31% net margin, low capex intensity; growth-stage, not a cash-return story |
+| FCF Yield | ~2.2% | ~31% net margin, low capex intensity; growth-stage, not a cash-return story |
 | Trailing / Forward P/E | ~48.8x / ~34.1x | Forward < trailing = consensus expects strong EPS growth; sector median ~30–45x |
 | Consumables % of revenue | ~30–35% | The annuity leg; beat forecast in Q1 while equipment missed |
 | Customer concentration | Diversified (whole chip industry) | The anti-ALAB: no single-anchor binary; China OSAT ~35% of Q1 mix |
@@ -212,6 +212,18 @@ The world where this loses money is paying a compounder multiple for a business 
 - [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: W2W bonding for DRAM cell/peripheral separation, possibly as early as next year in the expert's framing — thinning/grinding exposure [VB read]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~¥4.82T→~¥4.40T (Δ-8.6). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~¥5.16T→~¥4.82T (Δ-6.7). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥5.14T→~¥5.16T (Δ0.4). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF Yield ~0.0%→~1.9% (Δ1.92). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Gross Margin ~70.6%→~71.2% (Δ0.57). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261029-013328)]]
 

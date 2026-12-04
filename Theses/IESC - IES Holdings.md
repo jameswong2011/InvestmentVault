@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: IESC
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # IESC - IES Holdings
@@ -99,14 +99,14 @@ The vault's power-chain note already scored this layer on 30 August 2026: Quanta
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market cap | $9.04B | 28 Aug 2026 close $309.80 × ~39.85M shares post 2-for-1 split announced with Q3; 52-week $166.63–$408.26 |
+| Market cap | $6.41B | 28 Aug 2026 close $309.80 × ~39.85M shares post 2-for-1 split announced with Q3; 52-week $166.63–$408.26 |
 | Enterprise value | $12.03B | Net cash: $77M cash + $311M marketable securities − $0 debt − $77M operating leases as reported; stockanalysis EV $12.03B |
 | EV / TTM revenue | 3.02× | TTM revenue $3.99B (stockanalysis, period to 30 Jun 2026) |
 | EV / TTM EBITDA | 21.8× | TTM EBITDA $551M |
 | Trailing P/E | 27.9x | TTM EPS $11.26 split-adjusted; forward P/E 24.7×. Nine-month GAAP earnings include $80.4M securities gains |
-| Revenue growth | +16.9% | Q3 $1,243M vs $890M; 9M $3,088M vs $2,474M; FY25 $3.371B +16.9%. Consensus FY26 sales $4.24B / FY27 $6.28B (Koyfin 28 Aug; FY27 likely includes DBM) |
-| Gross margin | 25.9% | Q3 mix: Comm 26.2%, Res 22.2%, Infra 34.0%, C&I 30.5%. FY25 25.5%, FY23 18.7% |
-| Operating margin | 12.4% | Segment Q3: Comm 18.5%, Res 5.0%, Infra 23.8%, C&I 22.5%; corporate cost $29M. FY25 operating income $385M |
+| Revenue growth | +32.8% | Q3 $1,243M vs $890M; 9M $3,088M vs $2,474M; FY25 $3.371B +16.9%. Consensus FY26 sales $4.24B / FY27 $6.28B (Koyfin 28 Aug; FY27 likely includes DBM) |
+| Gross margin | 26.2% | Q3 mix: Comm 26.2%, Res 22.2%, Infra 34.0%, C&I 30.5%. FY25 25.5%, FY23 18.7% |
+| Operating margin | 13.5% | Segment Q3: Comm 18.5%, Res 5.0%, Infra 23.8%, C&I 22.5%; corporate cost $29M. FY25 operating income $385M |
 | FCF / FCF yield | $228M TTM / 1.85% | FCF margin 5.7%; EV/FCF 52.7×. 9M OCF $239M − capex $123M ≈ $116M. WC: AR $723M, billings-in-excess $358M |
 | Backlog / RPO | $4.53B / $2.80B | Backlog +91% vs 30 Sep 2025; $1.72B (38%) unenforceable. Comm $1.61B, C&I $1.40B, Infra $1.13B, Res $0.38B |
 | Employees / Tontine | ~11,000 / ~52% | 10,283 at FY25; <30 on CBAs. Controlling holder Tontine (Gendell Executive Chairman) |
@@ -179,6 +179,18 @@ The bear case is the base rate. Electrical contractors do not own layers; they r
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Revenue growth +16.9%→+32.8% (Δ15.92). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $6.95B→$6.78B (Δ-2.4). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $8.19B→$6.95B (Δ-15.2). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $9.04B→$8.19B (Δ-9.4). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market cap $9.62B→$9.04B (Δ-6.0). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261029-013328)]]
 

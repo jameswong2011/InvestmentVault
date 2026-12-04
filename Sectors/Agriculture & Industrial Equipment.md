@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-04-15
+date: 2026-12-02
 tags: [sector, moc, agriculture, industrial-equipment, precision-ag, autonomy]
 status: active
 ---
@@ -17,8 +17,8 @@ status: active
 
 ## Key Dynamics
 
-- **The sector is at a confirmed cyclical trough, but the recovery is not yet visible in the data.** Both Deere management and AGCO CEO Hansotia declared 2025/2026 as the cycle bottom, with equipment fleets at peak age across major markets. March 2026 AEM data shows US tractor sales down 9.1%, combines down 25.3% (Canada worse: combines -60.6%). Full-year 2025 saw 4WD tractor sales decline 41.6% and combine sales fall 35.6%, placing the industry near the bottom of its 20-year sales range. USDA forecasts 2026 net farm income at $153.4B (down 0.7% from 2025), with crop cash receipts declining $14.2B (-2.7%). The trough-bottom call is consensus; the inflection is not.
-- **A structural re-rating is underway, led by Deere, that is redefining how the market prices farm equipment companies.** Deere's P/E expanded from ~16x to 30-36x at the cycle trough, unprecedented for a farm equipment company. Peer-relative attribution (Deere 30-36x vs AGCO ~21x vs CNH ~17x, with ~19x peer midpoint serving as the "pure cyclical-trough" reference) implies 75-90% of Deere's re-rating is a platform/tech premium and only 10-25% is industry-cyclical; the 70/30 heuristic previously used here was conservative. This creates a potential bifurcation where Deere trades on software multiples while AGCO and CNH remain tethered to cyclical industrials frameworks. The question is whether AGCO and CNH can close the tech gap enough to earn their own re-ratings, or whether the premium remains Deere-exclusive.
+- **The trough has held through 2026 retail and the first inflection evidence is in North American large-ag order books, not in retail units or in the rest of the world.** US retail through October 2026 was still down (AEM: tractors -11.6% YTD, 4WD -19%, combines -9.1%), after a 2025 in which 4WD sales fell 41.6% and combines 35.6%, yet Deere's Q4 FY2026 call (25 November 2026) reported spring Early Order Programs up double digits, combine orders already flat against the whole prior-year programme, new large-ag dealer inventory down a further 10% and used high-horsepower tractors 25% off peak, which is why its FY2027 outlook calls US & Canada large ag up 5-15% while Europe (flat to -5%), South America (flat to +5%) and small ag (flat) stay at the bottom; AGCO (2026 sales guide cut to $9.8-10.0B on 29 October, Hansotia calling it the weakest global demand in more than a decade) and CNH (ag sales flat for 2026, North American MY27 orders 'modestly positive') confirm the same shape, so the recovery is a North American row-crop replacement trade first and a global cycle only later, helped by November 2026 WASDE prices of $4.60/bu corn and $12.10 soybeans (see §Macro Shifts → Agricultural Cycle).
+- **A structural re-rating is underway, led by Deere, that is redefining how the market prices farm equipment companies.** Deere's P/E expanded from ~16x to 30-36x at the cycle trough, unprecedented for a farm equipment company, and the premium survived a flat FY2026 (EPS $17.95 against $18.50) and a FY2027 net income guide of $4.50-5.25B that is roughly flat at the midpoint: at ~$653 on 2 December 2026 Deere trades on ~36x trailing earnings against AGCO at ~20x its 2026 estimate (~$111, mid-November). Peer-relative attribution (Deere 30-36x vs AGCO ~21x vs CNH ~17x at April 2026, with ~19x peer midpoint serving as the "pure cyclical-trough" reference) implies 75-90% of Deere's re-rating is a platform/tech premium and only 10-25% is industry-cyclical; the 70/30 heuristic previously used here was conservative. This creates a potential bifurcation where Deere trades on software multiples while AGCO and CNH remain tethered to cyclical industrials frameworks. The question is whether AGCO and CNH can close the tech gap enough to earn their own re-ratings, or whether the premium remains Deere-exclusive.
 
 > [!error] 2026-04-24 → Addressed 2026-04-24
 > **Prompt:** *How did you arrive at 70/30 tech vs. cyclical recovery breakdown? What events and signals 'raised the alarm' so to speak as to alert investors towards a product initiative that has generated very limited revenue. Is there any indication that a farm OS long term upside that integrates all products into a central command tower has been priced in*
@@ -32,15 +32,15 @@ status: active
 >
 > **Response:** Closed wins on quality within its walls; open wins on reach across mixed fleets (87%+ of US farms run 3-5 brands). The closed moat is time, not topology — regulation is actively eroding the ecosystem advantage. Full 10-dimension comparison table, product-quality verdict, integration-incentive paradox, and non-consensus conclusion in §Competitive Dynamics → Closed vs Open Ecosystem — Capability Tradeoffs.
 
-- **Right-to-repair has shifted from tail risk to active, multi-front structural force.** Deere's $99M class action settlement (April 7, 2026) requires 10-year software access parity and offline diagnostic tools by December 31, 2026. The FTC lawsuit (with IL, MN, MI, WI, AZ) remains in discovery. Iowa's right-to-repair bill passed committee 18-5; Colorado already enacted; 11+ states advancing. If the Iowa bill passes, it would compel all large OEMs to release repair resources, not just Deere. This reshapes the entire sector's aftermarket economics, not just one company's.
+- **Right-to-repair has moved from litigation to two binding Deere orders, while the sector-wide legislative front stalled at the Iowa Senate.** Deere's $99M class action settlement (April 7, 2026) requires 10-year software access parity and offline diagnostic tools by December 31, 2026, and the FTC case (with IL, MN, MI, WI, AZ) settled on 8 July 2026 without trial in a 10-year stipulated order obliging Deere to give farmers and independent shops dealer-equivalent repair resources (reprogramming, parts pairing, 'limp mode' restart) on 'fair and reasonable terms' and barring dealer retaliation against self-repair (detail in §Macro Shifts → Right-to-Repair). Iowa's HF 2763 passed the House 70-18 on 27 April 2026 with no Senate companion, and we found no record of Senate passage before the session closed, so Colorado remains the only enacted farm-equipment statute; the order binds Deere alone, which leaves CNH and AGCO aftermarkets legally untouched for now even as Deere's dealer-density advantage is narrowed by decree.
 
 > [!question] 2026-04-24 → Addressed 2026-04-24
 > **Prompt:** *How much economic upside does in-sourcing repair and parts functionality provide Deere. Is this a case of legacy auto that generates substantial profitability from selling overpriced parts through their service network. What would you estimate its current FCF cut to be if right to repair became prominent over the long term and Deere was no longer able to price its parts and service business at a premium*
 >
 > **Response:** Aftermarket is ~$6.9-9.1B revenue generating 40-60% of Deere OP (~$2.3-3.5B). Partial legacy-auto analogue; R2R scenarios compress $150M-$1.5B annual FCF depending on Iowa/FTC outcomes (central ~$300-500M, ~5-8% FCF). Not Deere-specific — sector-wide. Sizing and analogue in §Value Chain → Aftermarket; FCF scenarios and sector-wide read in §Macro Shifts → Right-to-Repair.
 
-- **$44.3B in government payments are masking genuine weakness in crop economics and may create a demand cliff.** The One Big Beautiful Bill Act delivers $23.9B disaster assistance, $15.2B commodity payments, and $23B enhanced crop insurance. The $11B FBA program specifically targets row crop producers. But corn receipts are down 3.7%, soybeans -7.2%, wheat -9.8% YoY. If payments inflate 2026 equipment demand, they shorten the subsequent upcycle and create a 2027-2028 demand cliff. The farm economy is sustained by fiscal policy, not organic crop economics. 31% of producers cite carryover of unpaid operating debt, up from 5% in 2023.
-- **Tariffs are a structural headwind reshaping supply chains and compressing margins.** Deere faces $1.2B in pre-tax tariff costs for FY2026 ($250M absorbed in Q1 alone). The universal 10% tariff (potentially rising to 15% under Section 122) adds pressure after the Supreme Court's February 2026 ruling struck down emergency-based tariffs. Steel/aluminum tariffs at 50% and Chinese component tariffs up to 60% affect all OEMs. AEM data shows tariff relief on steel and components, stable interest rates, and permanent R&D tax credits would be needed to reduce cost pressures across the industry.
+- **$44.3B in government payments (USDA February 2026 forecast) are masking genuine weakness in crop economics and may create a demand cliff.** The One Big Beautiful Bill Act delivers $23.9B disaster assistance, $15.2B commodity payments, and $23B enhanced crop insurance. The $11B FBA program specifically targets row crop producers. But corn receipts are down 3.7%, soybeans -7.2%, wheat -9.8% YoY. If payments inflate 2026 equipment demand, they shorten the subsequent upcycle and create a 2027-2028 demand cliff. The farm economy is sustained by fiscal policy, not organic crop economics. 31% of producers cite carryover of unpaid operating debt, up from 5% in 2023. The pull-forward half of this argument has weakened, because 2026 retail units fell through October despite the FBA cheques landing February-April, which suggests the money went to debt service and working capital rather than iron; the cliff risk therefore migrates to FY2027, where the question is whether the North American order recovery is funded by crop margins (corn at $4.60 is now inside the $4.50-4.80 breakeven band) or by a second round of payments.
+- **Tariffs are a structural headwind reshaping supply chains and compressing margins.** Deere's FY2026 direct tariff cost came in slightly above $1.1B gross (against the $1.2B guided in spring), offset by $383M of recoveries after the Supreme Court's February 2026 ruling struck down the emergency-based tariffs; for FY2027 the run-rate falls to roughly $1B but, with the refunds not recurring, the net year-on-year headwind is about $300M. The Section 122 stopgap expired on 24 July 2026 and was replaced by Section 301 duties of 10-12.5% (see §Macro Shifts → Trade Policy). Steel/aluminum tariffs at 50% and Chinese component tariffs up to 60% (at April 2026) affect all OEMs. AEM data shows tariff relief on steel and components, stable interest rates, and permanent R&D tax credits would be needed to reduce cost pressures across the industry.
 
 ---
 
@@ -121,17 +121,17 @@ The global agricultural equipment market is a **tight oligopoly** dominated by t
 
 ### Market Share & Revenue Scale
 
-| Company | FY2025 Revenue | NA Large Tractors (>200hp) | NA Combines | Key Brands | Market Cap (Apr 2026) |
+| Company | FY2025 Revenue | NA Large Tractors (>200hp) | NA Combines | Key Brands | Market Cap |
 |---------|---------------|---------------------------|-------------|------------|---------------------|
-| **Deere & Company** | $45.7B | ~55% | ~50% | John Deere | ~$168B |
-| **CNH Industrial** | ~$22.5B | ~25% | ~30% | Case IH, New Holland | ~$20B |
-| **AGCO Corporation** | ~$14-15B | ~7% | ~10% | Fendt, Massey Ferguson, Valtra, Challenger | ~$8B |
-| **Kubota Corporation** | ~$21.3B* | <5% | Minimal | Kubota | ~$20B |
+| **Deere & Company** | $45.7B (FY2026: $47.7B) | ~55% | ~50% | John Deere | ~$176B (2 Dec 2026) |
+| **CNH Industrial** | $18.1B | ~25% | ~30% | Case IH, New Holland | ~$20B (Apr 2026) |
+| **AGCO Corporation** | $10.1B (2026 guide $9.8-10.0B) | ~7% | ~10% | Fendt, Massey Ferguson, Valtra, Challenger | ~$7.9B (13 Nov 2026) |
+| **Kubota Corporation** | ~$21.3B* | <5% | Minimal | Kubota | ~$20B (Apr 2026) |
 | **CLAAS** | ~$5.5B | Minimal (NA) | ~10% (EU) | CLAAS | Private |
 
-*Kubota revenue includes non-ag segments (water/environment, engines). Ag represents approximately 60%.
+*Kubota revenue includes non-ag segments (water/environment, engines). Ag represents approximately 60%. CNH and AGCO revenue per FY2025 filings (CNH down from $19.8B in 2024 and $24.5B in 2023; AGCO down from $11.7B and $14.4B), which shows the peers absorbed a 26-30% two-year revenue drawdown against Deere's ~25% from its $61.3B FY2023 peak, a smaller gap than the margin divergence below would suggest.
 
-Deere's revenue is **2.5x the nearest agricultural pure-play competitor** (CNH) and its market capitalisation is **8-20x** that of AGCO and CNH. This scale advantage translates directly into R&D dominance: Deere spends ~$2.5B annually on R&D (~5-6% of revenue), which is 2-3x the absolute spending of any competitor.
+Deere's revenue is **2.5x the nearest agricultural pure-play competitor** (CNH) and its market capitalisation is **~9-22x** that of CNH and AGCO. This scale advantage translates directly into R&D dominance: Deere spends ~$2.5B annually on R&D (~5-6% of revenue), which is 2-3x the absolute spending of any competitor.
 
 ### The Three Competing Philosophies
 
@@ -139,14 +139,14 @@ Deere's revenue is **2.5x the nearest agricultural pure-play competitor** (CNH) 
 
 Deere operates a vertically integrated, closed ecosystem where hardware, software, data, and the dealer network form a self-reinforcing loop:
 
-- **Operations Center** on 500M+ engaged acres with 1M+ connected machines functions as a "farm ERP"
+- **Operations Center** on 530M+ engaged acres (200M+ 'highly engaged') with 1.2M+ connected machines at FY2026 year-end functions as a "farm ERP"
 - **200+ third-party apps** integrate via a controlled Developer Portal (REST APIs, OAuth)
 - **80%+ automation attach rate** on new combines demonstrates demand for the technology tier
 - Proprietary satellite correction network, edge computing on NVIDIA Jetson Orin GPUs
 - **10-20% price premium** over comparable CNH and AGCO equipment
 - **32.6% gross margin** vs CNH ~21.8% and AGCO ~23-24%, a ~10 percentage point advantage that has been expanding
 
-The risk: regulatory pressure (FTC, right-to-repair) is actively eroding the closed ecosystem. The $99M settlement forces 10-year software access parity by December 31, 2026. The moat depends on whether forced openness commoditises the aftermarket or whether the data flywheel remains defensible even with open repair tools.
+The risk: regulatory pressure (FTC, right-to-repair) is actively eroding the closed ecosystem. The $99M settlement forces 10-year software access parity by December 31, 2026, and the July 2026 FTC consent order layers a second, FTC-supervised 10-year repair-parity obligation on top. Neither order mandates data portability or open APIs into Operations Center, so the repair layer has been opened while the data layer has not. The moat depends on whether forced openness commoditises the aftermarket or whether the data flywheel remains defensible even with open repair tools.
 
 **2. The Open Platform: AGCO/PTx Trimble ("Android of Agriculture")**
 
@@ -156,7 +156,7 @@ AGCO has built the philosophical opposite of Deere's approach, explicitly target
 - **OutRun** autonomous system, which won the Davidson Prize two consecutive years (2025, 2026), delivers retrofit autonomy that works on competitor equipment, including John Deere 8R tractors
 - **PTx Trimble** generated ~$860M revenue (flat to modestly up expected in 2026), targeting $2B by 2029
 - Precision Planting is the undisputed leader in retrofit planter technology, allowing farmers to achieve "Deere-quality" agronomic outcomes at a fraction of the cost
-- Targeting 14-15% operating margins at mid-cycle levels
+- Targeting 14-15% operating margins at mid-cycle levels, against an adjusted operating margin of ~7% guided for 2026 after the October cut; Q3 2026 North American sales rose 35.1% in constant currency while Europe (-18.1%) and Latin America (-19.1%) fell, so the region where the mixed-fleet pitch meets Deere head-on is currently AGCO's only growing one
 
 The risk: AGCO's open model sacrifices margin for reach. If Deere's ecosystem creates insurmountable switching costs, AGCO's "Android" strategy captures the tail of the market but not the profitable core.
 
@@ -171,7 +171,7 @@ CNH occupies a middle ground, building an increasingly integrated technology sta
 - Targeting to nearly double Precision Tech sales as a share of Agriculture Net Sales by 2030
 - **Starlink connectivity agreement** for rural coverage over 12-36 months
 
-The risk: CNH is "squeezed in the middle"; JPMorgan downgraded to Underweight in early 2026, citing higher inventory risk and less capability to manage the down cycle than Deere. Trading at ~17x forward earnings vs Deere's ~30x reflects the market's verdict on relative execution quality.
+The risk: CNH is "squeezed in the middle"; JPMorgan downgraded to Underweight in early 2026, citing higher inventory risk and less capability to manage the down cycle than Deere. Trading at ~17x forward earnings vs Deere's ~30x (April 2026) reflects the market's verdict on relative execution quality. The 2026 print has been better than that verdict implied: Q3 agriculture adjusted EBIT margin rose to 6.0% from 4.6% on 2% lower sales and full-year agriculture sales guidance moved up to about flat (from -5% to flat) with a 5.1-5.4% margin range, though a $156M Brazilian deferred-tax charge flags how exposed the South American book remains.
 
 ### Closed vs Open Ecosystem — Capability Tradeoffs
 
@@ -188,13 +188,13 @@ The iOS/Android framing is useful shorthand but hides the actual engineering and
 | **Reliability / security** | Lower attack surface, OEM-controlled OTAs | Larger attack surface; each integration = new failure mode |
 | **Switching costs for farmer** | High; equipment value tied to ecosystem | Low; retrofit-friendly, brand-agnostic |
 | **Margin structure** | 32.6% GM vs ~22% peers; 10-20% equipment price premium | AGCO ~10% OM vs Deere ~23% |
-| **Regulatory exposure** | FTC, right-to-repair (active); $99M settlement forced openness | Favoured by same regulatory pressure |
+| **Regulatory exposure** | $99M settlement + FTC consent order (July 2026) force 10-year repair parity; data layer not mandated open | Favoured by same regulatory pressure |
 
 **Product quality verdict:** Closed produces superior quality within its own walls: feature cadence, latency, UX polish all favour Deere for a Deere-only farm. Open produces superior quality across heterogeneous fleets, and 87%+ of US farms operate multiple brands (AEM surveys), which is the actual buyer reality.
 
 **Integration incentive paradox:** Open systems create stronger third-party incentive to integrate (no gatekeeper) but weaker resource alignment (no one party coordinates UX); net result: broader coverage, rougher edges. Closed systems have deeper integration but narrower coverage. The unresolved question the Apple analogy hides: iPhone buyers are individuals buying one phone; farmers buy 3-5 pieces of capital equipment that must interoperate. The farm-equipment parallel to iOS is more constrained than mobile suggests, which is why PTx Trimble's Android bet is more defensible than analogous Android ventures in mobile.
 
-**Non-consensus conclusion:** closed wins on quality, open wins on reach, and regulation is actively shifting the playing field toward open. If the FTC case forces genuine platform openness OR Iowa's bill passes (see §Macro Shifts → Right-to-Repair), Deere's closed-ecosystem advantage converts from structural to temporal: **the moat is time, not topology**.
+**Non-consensus conclusion:** closed wins on quality, open wins on reach, and regulation is actively shifting the playing field toward open. If the FTC case forces genuine platform openness OR Iowa's bill passes (see §Macro Shifts → Right-to-Repair), Deere's closed-ecosystem advantage converts from structural to temporal: **the moat is time, not topology**. The July 2026 FTC settlement resolved the first condition narrowly, opening repair tooling but not the data and API layer that carries the platform premium, and the Iowa bill has not cleared the Senate, so the clock is running on the aftermarket but has not yet started on the farm-OS layer.
 
 ### Pricing Power & Margin Structure
 
@@ -202,13 +202,13 @@ The margin differential is the clearest measure of competitive advantage in this
 
 | Company | Peak Operating Margin | Trough Operating Margin | Gross Margin (Recent) | R&D % of Sales |
 |---------|---------------------|----------------------|---------------------|---------------|
-| **Deere** | ~22.8% | 12.6% (FY2025) | 32.6% | ~5-6% |
+| **Deere** | ~22.8% | 12.2% (FY2026); 12.6% (FY2025) | 32.6% | ~5-6% |
 | **Caterpillar** | ~24% | ~12% | ~37% | ~4% |
-| **CNH Industrial** | ~12% | ~6% | ~21.8% | ~4.5% |
+| **CNH Industrial** | ~12% | ~5% (2026 ag adj. EBIT guide 5.1-5.4%) | ~21.8% | ~4.5% |
 | **AGCO** | ~10% | ~5% | ~23-24% | ~3.6% |
 | **Kubota** | ~14% | ~8% | ~28% | ~3% |
 
-Deere's **500-900 bps margin differential** vs agricultural peers translates to $2.5-4B additional annual operating profit on comparable revenue. Critically, Deere's trough margin in FY2025 (12.6%) was **450 bps above its comparable 2016 trough**: evidence that the precision ag technology layer has structurally improved earnings quality even through the cycle.
+Deere's **500-900 bps margin differential** vs agricultural peers translates to $2.5-4B additional annual operating profit on comparable revenue. Deere's trough margin in FY2025 (12.6%) was **450 bps above its comparable 2016 trough**, and FY2026 held it at 12.2% (segment operating profit $5.02B on $41.3B equipment sales) through a second trough year carrying ~$1.1B of gross tariff cost, which is the stronger evidence that the precision ag layer has structurally improved earnings quality, though the mix underneath rotated sharply: Production & Precision Ag fell to 11.3% (from 15.4%) while Small Ag & Turf rose to 15.1% and Construction & Forestry to 10.6%, so the segment that carries the platform narrative is the one that compressed.
 
 Deere implements **consistent 3-5% annual price increases** even during downturns. Competitors are forced to offer discounting and sales incentives to clear inventory (AGCO's SAT segment saw operating profit collapse from $234M to $25M in a single quarter due to $85M in warranty costs and heavy discounting).
 
@@ -219,8 +219,8 @@ In construction and forestry equipment, the competitive dynamics are fundamental
 | Company | Construction Revenue | Autonomous Deployment | Key Advantage |
 |---------|---------------------|---------------------|--------------|
 | **Caterpillar** | ~$28B (total) | 500+ autonomous haul trucks, 9.3B+ tonnes | Mining scale, dealer network, MineStar platform |
-| **Komatsu** | ~$20B | 700+ autonomous trucks, 10B+ metric tons | iMC 2.0 intelligence, Smart Construction |
-| **Deere** | $11.65B (C&F) | "Dusty" autonomous dump truck (prototype, CES 2025) | SmartGrade precision, Trimble Earthworks integration |
+| **Komatsu** | ~$20B | 1,000th autonomous haul truck in service April 2026; 10B+ metric tons | iMC 2.0 intelligence, Smart Construction |
+| **Deere** | $13.87B (C&F, FY2026, +22%) | "Dusty" autonomous dump truck (prototype, CES 2025) | SmartGrade precision, Trimble Earthworks integration |
 
 Caterpillar and Komatsu are **years ahead** of Deere in construction autonomy, particularly in mining. Deere's competitive advantage in construction is concentrated in the "utility" contractor market (road building, site development, commercial construction) through its mastless SmartGrade technology and the pragmatic Trimble partnership. The market may be over-extrapolating Deere's agricultural technology premium into construction, where Deere has no structural edge.
 
@@ -234,8 +234,8 @@ The highest-margin, most technology-dense segment of the market, where autonomou
 
 **John Deere 7R/8R/9R Series & 9RX:**
 - 8R: First commercially available fully autonomous tractor (2022); 16 cameras in pods providing 360-degree visibility, sub-inch GPS precision, NVIDIA Jetson Orin GPUs for edge inference (~100ms decision latency)
-- 9RX: Four-track articulated tractors, autonomy-ready with Gen 2 autonomous kit for tillage; retrofit kits for 2016+ model years available for order Summer 2026
-- Autonomous tillage: Full commercial launch 2026 with ~20 US farmers outfitted for initial deployment, scaling to retrofit kits for the installed base
+- 9RX: Four-track articulated tractors, autonomy-ready with Gen 2 autonomous kit for tillage; the autonomy Precision Upgrade covers MY2022+ 9R/9RX and MY2020.5+ 8R/8RX, with tillage retrofit kits for select 2017+ Deere implements (Deere-only for now) and combination-ripper kits scheduled for summer 2026
+- Autonomous tillage: commercial launch in 2026 began with ~20 US farmers outfitted for initial deployment, scaling to retrofit kits for the installed base; we found no take-rate disclosure through the Q4 FY2026 call, which led on See & Spray and Operations Center metrics instead, so the first scaled autonomy datapoint the April catalyst list anticipated has not yet arrived
 - "Autonomy Ready" strategy: Base configurations include wiring harnesses and controllers, allowing software-unlock path
 
 **AGCO Fendt 1000 Vario / 900 Vario:**
@@ -267,7 +267,9 @@ The battleground for AI-powered weed detection and chemical reduction, where the
 | **Green-on-Green** | Commercial (corn, soybeans, cotton) | 2027 NA launch planned | Limited |
 | **Business Model** | Subscription (per-acre fee, ~$3-5/acre) | Hardware sale + subscription | Hardware sale (capex) |
 | **Herbicide Reduction** | 43.9-90.6% (avg 76%, Iowa State validated) | Up to 60% claimed | Variable by implementation |
-| **Deployed Scale** | 5M+ acres (2025), saved 31M gallons | Early commercial | Growing retrofit installed base |
+| **Deployed Scale** | 5M+ acres (2025), saved 31M gallons; ~12M acres globally in 2026 incl. Brazil and Australia (>50% avg herbicide savings) | Early commercial | Growing retrofit installed base |
+
+The 2026 season more than doubled See & Spray coverage, though the composition matters: US/Canada acres grew only ~30% on the prior 5M, so most of the increment came from Brazil and Australia, while about one-third of orders in Deere's latest sprayer Early Order Program specified the feature, which is the cleaner leading indicator of North American attach than acreage.
 
 **Deere's Dual Tank feature** is the critical differentiator. It enables simultaneous broadcast of residual herbicide (weed prevention) from one tank while spot-spraying high-efficacy contact herbicide from the second tank, the only system addressing herbicide resistance through multi-mode-of-action application in a single pass.
 
@@ -312,7 +314,7 @@ Cross-OEM view of the precision ag technology stack, the acquired/partner assets
 | **Perception** | Blue River CV (36 cameras, See & Spray); StarFire satellite correction; Sentera drone/aerial | Raven sensors; Augmenta vision; SenseApply (spectral + vision + radar) | Trimble GNSS/GPS; Precision Planting SmartFirmer; OutRun perception (Intinsic) |
 | **Edge compute** | NVIDIA Jetson Orin (~100ms inference); proprietary ECUs | Raven CR7 controllers; TruSet ECUs | Fendt Varioterminal; Trimble NAV-900; PP 20\|20 monitor |
 | **Connectivity** | JDLink telematics (cellular + satellite); SpaceX Starlink pilot | AFS Connect + Starlink agreement (12-36 month rollout) | Trimble DCM-300; AgCommand |
-| **Cloud / data platform** | Operations Center (AWS-backed, 500M+ acres, 1M+ machines) | FieldOps (unified across Case IH / New Holland / STEYR) | FarmENGAGE (launched Aug 2025, integrated on all MY2026) |
+| **Cloud / data platform** | Operations Center (AWS-backed, 530M+ engaged acres, 1.2M+ machines at FY2026) | FieldOps (unified across Case IH / New Holland / STEYR) | FarmENGAGE (launched Aug 2025, integrated on all MY2026) |
 | **UX / farm mgmt** | Operations Center web/mobile; MyJohnDeere portal | FieldOps mobile + web; MyCNHi parts portal | FarmENGAGE + Climate FieldView integration |
 | **Partner ecosystem** | 200+ apps via Developer Portal; Microsoft Azure dealer systems (Jan 2025) | Microsoft Azure Data Manager for Agriculture partnership | Trimble Ag Software partners; AgCommand developer API |
 | **Autonomy** | 8R / 9RX autonomy; retrofit kits Summer 2026; GUSS (orchard) | OMNiDRIVE (grain cart); OMNiPOWER (cabless concept); R4 robot prototype | OutRun retrofit (multi-brand, works on Deere 8R); Davidson Prize 2025 + 2026 |
@@ -322,19 +324,19 @@ Cross-OEM view of the precision ag technology stack, the acquired/partner assets
 | Use case | #1 | #2 | #3 | Ranking basis |
 |---|---|---|---|---|
 | Row-crop planting | **AGCO** (Precision Planting vSet / DeltaForce / SmartFirmer) | Deere ExactEmerge | CNH (via PP retrofit) | PP retrofit dominance on mixed fleets; university trials show PP singulation advantage |
-| Row-crop spraying | **Deere** See & Spray Ultimate (Dual Tank) | CNH SenseApply | AGCO Symphony | 5M+ acres deployed; Iowa State 76% avg herbicide reduction; only multi-mode-of-action system |
+| Row-crop spraying | **Deere** See & Spray Ultimate (Dual Tank) | CNH SenseApply | AGCO Symphony | ~12M acres (2026); Iowa State 76% avg herbicide reduction; only multi-mode-of-action system |
 | Large combines | **Deere** X9 (class 12, 7,200+ bu/hr) | CNH AF/CR Series | AGCO IDEAL | Capacity, 80%+ attach rate, Operations Center integration |
 | Autonomous tillage (new) | **Deere** 8R / 9RX | AGCO OutRun (retrofit) | CNH Magnum w/ Raven | Commercial 2026; scale + installed-base retrofit path |
 | Retrofit autonomy (installed base) | **AGCO** OutRun | Sabanto (3rd party) | Deere (Summer 2026 kits) | Davidson Prize two years running; works on competitor tractors |
 | Specialty / orchard | **Deere** (GUSS) | Kubota M7004 | — | Deployed orchard sprayers; M7004 in European trials |
 | Mixed-fleet ops (3-5 brands) | **AGCO** FarmENGAGE | CNH FieldOps | Deere Operations Center | Only true multi-brand platform; Deere's ecosystem strongest inside own fleet |
-| Construction autonomy | **Caterpillar** (500+ haul trucks, 9.3B+ tonnes) | Komatsu (700+ trucks, 10B+ tonnes) | Deere ("Dusty" prototype) | Years of deployed mining data vs early prototype |
+| Construction autonomy | **Caterpillar** (500+ haul trucks, 9.3B+ tonnes) | Komatsu (1,000+ trucks by April 2026, 10B+ tonnes) | Deere ("Dusty" prototype) | Years of deployed mining data vs early prototype |
 
 **Autonomous machinery quality scorecard:**
 
 | Dimension | Deere 8R/9RX | AGCO OutRun | CNH OMNiDRIVE/R4 | Source |
 |---|---|---|---|---|
-| Commercial deployment scale | Leading (80%+ combine attach; 5M+ See & Spray acres) | Limited (early pilot orders in high hundreds) | Limited (grain-cart commercial only) | OEM disclosures, AEM data |
+| Commercial deployment scale | Leading (80%+ combine attach; ~12M See & Spray acres in 2026) | Limited (early pilot orders in high hundreds) | Limited (grain-cart commercial only) | OEM disclosures, AEM data |
 | Autonomy maturity | Commercial (2022 8R; tillage 2026) | Commercial retrofit | Commercial niche (grain cart) + prototypes | Agritechnica demos; CES disclosures |
 | Third-party recognition | None comparable | Davidson Prize 2025 + 2026 (consecutive) | None comparable | Davidson Prize announcements |
 | Operator feedback: reliability | Strong in grain harvest; mixed in tillage (dust, edge cases) | Strong for retrofit simplicity | Strong in grain-cart handoff | University extension reports; Progressive Farmer, Successful Farming reviews |
@@ -384,7 +386,7 @@ The aftermarket is the **highest-margin segment** of the value chain and the bat
 - Parts & service typically represent 15-20% of OEM revenue but a **much higher share of profit** (estimated 40-60% of operating profit for Deere)
 - Dealers report 53.2% expect aftermarket service revenues up 2-7% in 2026, with another 8.9% anticipating 8%+ growth: the aftermarket is the bright spot during the equipment downturn
 - Deere's closed diagnostic system historically forced all complex repairs through authorised dealers at premium rates
-- The $99M settlement's requirement for diagnostic tool parity by December 31, 2026 threatens this high-margin revenue stream
+- The $99M settlement's requirement for diagnostic tool parity by December 31, 2026 threatens this high-margin revenue stream, and the July 2026 FTC order adds an anti-retaliation clause that stops dealers steering or penalising customers who self-repair, which removes the soft enforcement that tool parity alone would have left in place
 
 **Aftermarket P&L sizing (Deere FY2025 base: $45.7B revenue, 12.6% OP margin, ~$5.76B operating income):**
 
@@ -403,12 +405,12 @@ The most significant structural change in the value chain is the insertion of a 
 
 | Platform | Acres/Devices | Revenue Model | Margin Profile |
 |----------|--------------|---------------|---------------|
-| Deere Operations Center | 500M+ acres, 1M+ machines | Evolving to subscription (~$3-5/acre for See & Spray) | Target ~85% gross margins |
+| Deere Operations Center | 530M+ engaged acres, 1.2M+ machines, 500k+ monthly active users (FY2026) | Evolving to subscription (~$3-5/acre for See & Spray) | Target ~85% gross margins |
 | Bayer Climate FieldView | 250M+ subscribed acres, 23 countries | SaaS subscription | High-margin software |
 | AGCO PTx Trimble | ~$860M revenue (FY2025) | Hardware + subscription blend | ~30% EBITDA margins |
 | CNH FieldOps | Growing (not disclosed) | Bundled + subscription | Not separately reported |
 
-Deere's target of **10% of revenue from recurring software by 2030 (~$5-6B at ~85% gross margins)** would fundamentally alter the industry's earnings quality if achieved. However, actual subscription revenue dollar run-rates remain undisclosed: Deere reports acreage and attach rates but not revenue, which is a significant information gap.
+Deere's target of **10% of revenue from recurring software by 2030 (~$5-6B at ~85% gross margins)** would fundamentally alter the industry's earnings quality if achieved. However, actual subscription revenue dollar run-rates remain undisclosed: Deere reports acreage and attach rates but not revenue, which is a significant information gap that the Q4 FY2026 call did not close, with management describing the recurring component only qualitatively alongside higher hardware ASPs.
 
 ---
 
@@ -514,12 +516,12 @@ The "farm OS" category extends well beyond the three OEM-native platforms (Deere
 
 The agricultural equipment cycle is driven by a chain: **commodity prices → farm income → farmer cash flow → equipment demand**. Each link is under pressure:
 
-- **Crop economics**: Corn -3.7%, soybeans -7.2%, wheat -9.8% YoY in receipts. Corn season-average forecast $4.20/bu, near breakeven for many producers ($4.50-4.80/bu cost of production)
-- **Farm income composition**: USDA 2026 net farm income at $153.4B appears stable but is sustained by livestock strength and **$44.3B in government payments** (up 45% YoY). Crop cash receipts are declining $14.2B (-2.7%)
-- **Farm balance sheets**: Farmland values at record highs (collateral), but operating costs rising 2.6% and farm operating loan rates at 8%+. 31% of producers cite carryover unpaid operating debt. The Purdue/CME Ag Economy Barometer fell 23 points in January 2026. The Farm Capital Investment Index hit its lowest since October 2024, with only 4% of producers planning to increase machinery purchases
-- **Equipment fleet age**: At peak age across major markets, the fundamental bull case for a replacement cycle. Historical patterns suggest 2-3 year recovery phases with earnings exceeding prior peaks
+- **Crop economics**: Corn -3.7%, soybeans -7.2%, wheat -9.8% YoY in receipts (USDA February 2026). The early-2026 corn season-average forecast of $4.20/bu has since been lifted to $4.60 for 2026/27 in the November 2026 WASDE (yield cut to 179.6 bu/ac), putting price inside the $4.50-4.80/bu cost-of-production band rather than below it, while soybeans at $12.10 sit near two-year highs on a 300M-bushel ending-stocks forecast
+- **Farm income composition**: USDA's February 2026 forecast of $153.4B net farm income was sustained by livestock strength and **$44.3B in government payments** (up 45% YoY), with crop cash receipts declining $14.2B (-2.7%); the September 2026 update raised 2026 net farm income to $158.4B, still -2.6% on a revised 2025, and we have not verified whether the payments line moved
+- **Farm balance sheets**: Farmland values at record highs (collateral), but operating costs rising 2.6% and farm operating loan rates at 8%+. 31% of producers cite carryover unpaid operating debt. The Purdue/CME Ag Economy Barometer fell 23 points in January 2026. The Farm Capital Investment Index hit its lowest since October 2024, with only 4% of producers planning to increase machinery purchases (early-2026 readings)
+- **Equipment fleet age**: At peak age across major markets, the fundamental bull case for a replacement cycle, now showing up in the used market rather than only in surveys: Deere reports used high-horsepower tractor inventory 25% off peak and used combines ~30% off, with very few large combines or high-horsepower tractors on dealer lots. Historical patterns suggest 2-3 year recovery phases with earnings exceeding prior peaks
 
-The cycle trough is consensus. The timing and shape of recovery (V-shaped vs U-shaped) is the key debate. Historical precedent suggests U-shaped is more likely.
+The cycle trough is consensus. The timing and shape of recovery (V-shaped vs U-shaped) is the key debate, and the FY2027 guides have answered it as U-shaped and regionally staggered: Deere's net income guide of $4.50-5.25B (including a $250-400M non-cash pension settlement charge) brackets FY2026's $4.86B, with only US & Canada large ag forecast to grow meaningfully, which is the opposite of the ~30% FY2027 earnings rebound the sell side was modelling in April 2026.
 
 ### 2. Trade Policy & Tariffs
 
@@ -527,8 +529,8 @@ Tariffs are the most immediate and quantifiable macro headwind:
 
 - **Steel/aluminium**: 50% tariffs directly increase manufacturing costs
 - **Chinese components**: Up to 60% tariffs affect electronics, sensors, and subcomponents
-- **Universal tariff**: 10% (potentially rising to 15% under Section 122) after Supreme Court struck down emergency-based tariffs (February 2026)
-- **Impact on OEMs**: Deere absorbing $1.2B in FY2026 (~3% of revenue); competitor exposure varies but all are affected
+- **Universal tariff**: the Section 122 10% stopgap that followed the Supreme Court's February 2026 ruling against emergency-based tariffs expired on 24 July 2026 and was replaced by Section 301 duties of 10% or 12.5% on 60 trading partners (EU and Taiwan capped at 10% all-in, Japan/Korea/Switzerland at 12.5%), themselves now under challenge at the Court of International Trade
+- **Impact on OEMs**: Deere's FY2026 direct tariff cost was slightly above $1.1B gross (~2.3% of revenue), with $383M recovered through refunds; FY2027 run-rate ~$1B, ~$300M net incremental headwind as refunds lapse; competitor exposure varies but all are affected
 - **Impact on farmers**: Tariff uncertainty has triggered a spending freeze; AEM data shows significant declines in tractor and combine sales, with farmers prioritising repairs over new purchases
 - **Strategic response**: Deere reshoring production to US (excavators from Japan, new distribution centres); this provides a political hedge but increases fixed cost structure
 
@@ -536,7 +538,7 @@ Tariffs are the most immediate and quantifiable macro headwind:
 
 The intersection of farm policy and equipment demand is unusually high in 2026:
 
-- **FBA ($11B)**: Direct payments to row crop producers, disbursed February-April 2026. Channel checks on whether this translates to equipment orders are the key near-term data point
+- **FBA ($11B)**: Direct payments to row crop producers, disbursed February-April 2026. The channel-check test resolved negatively for 2026 retail (US tractors -11.6% and combines -9.1% YTD through October) and only turned positive in the MY2027 early order programmes, so the payments appear to have repaired balance sheets first and reached equipment with a two-to-three-quarter lag
 - **ECAP ($10B)**: Emergency payments for 2024 crop losses, $8B+ already disbursed
 - **Farm Bill Extension**: One-year extension provides regulatory certainty but delays structural reform
 - **Enhanced Crop Insurance ($23B)**: De-risks farmer planting decisions but doesn't directly stimulate equipment purchasing
@@ -547,16 +549,16 @@ The "Deere put": Government payments create a floor under farm income, preventin
 
 This has moved from risk to an active force reshaping the industry's business model:
 
-| Front | Status (April 2026) | Impact |
+| Front | Status (December 2026) | Impact |
 |-------|-------------------|--------|
-| FTC Lawsuit (federal) | Discovery phase; IL, MN, MI, WI, AZ joined | Could force broad platform openness across industry |
-| Class Action Settlement | $99M; 10-year software access, offline diag by Dec 31, 2026 | Farmers/independents get dealer-equivalent tools |
-| Iowa Bill | Passed committee 18-5 | Would apply to ALL OEMs, not just Deere |
-| Colorado | Enacted | First state farm right-to-repair law |
-| 11+ Other States | Advancing | Creating a patchwork regulatory environment |
+| FTC Lawsuit (federal) | Settled 8 July 2026 (with IL, MN, MI, WI, AZ); 10-year stipulated order, $1M to each state, CEO-verified compliance reports every 60 days | Dealer-equivalent repair resources incl. reprogramming and parts pairing on 'fair and reasonable terms'; Deere-only, no data/API mandate |
+| Class Action Settlement | $99M; 10-year software access, offline diag deadline Dec 31, 2026 (pending) | Farmers/independents get dealer-equivalent tools |
+| Iowa Bill (HF 2763) | Passed House 70-18 on 27 Apr 2026; no Senate companion, no Senate passage found | Would apply to ALL OEMs and assign equipment data ownership to farmers |
+| Colorado | Enacted | Still the only enacted state farm right-to-repair law |
+| 11+ Other States | Advancing (at April 2026) | Creating a patchwork regulatory environment |
 | AEF AgIN Framework | Industry standardisation initiative | Pushing interoperability from standards side |
 
-If the Iowa bill passes, it creates a **sector-wide** event, not just a Deere risk. The long-term implication is that the high-margin aftermarket economics that have supported premium dealer networks for decades may face structural compression across all OEMs.
+If the Iowa bill passes, it creates a **sector-wide** event, not just a Deere risk; its data-ownership clause would also reach the Operations Center layer that the FTC order left untouched. The long-term implication is that the high-margin aftermarket economics that have supported premium dealer networks for decades may face structural compression across all OEMs.
 
 **FCF-compression scenarios** (applied to Deere's aftermarket base sized in §Value Chain → Aftermarket):
 
@@ -566,9 +568,11 @@ If the Iowa bill passes, it creates a **sector-wide** event, not just a Deere ri
 | **Iowa + 5 states pass** | Compels ALL OEMs to release repair resources | 15-25% of aftermarket = $1.0-2.3B | 300-500 bps on remainder | $500M-$1.0B |
 | **Full federal FTC win** | Platform openness mandate | 25-35% of aftermarket = $1.7-3.2B | 500-700 bps | $800M-$1.5B |
 
-**Conservative central estimate:** 5-8% FCF compression at equilibrium (~$300-500M annual FCF loss, ~$0.50-$1.00 EPS hit on $16-17 normalised). Small relative to Deere's ~$168B market cap but meaningful for a stock priced at 30-36x trough earnings: a full scenario clips 5-8% off intrinsic value before any multiple impact. The April 2026 $99M settlement is a transfer payment, not a run-rate loss; the structural economics play out 2027-2030 as Iowa and similar bills compound.
+The realised federal outcome sits between the first two rows rather than in the third: the July 2026 consent order converts the settlement's tool parity into an FTC-supervised, anti-retaliation regime (worse for Deere than 'settlement only'), but it carries no platform-openness mandate and no price cap beyond 'fair and reasonable', and it does not touch CNH or AGCO.
 
-**Sector-wide read:** AGCO and CNH derive similar 40-60% of OP from aftermarket. If Iowa compels all OEMs, the entire sector's aftermarket economics compress, narrowing Deere's relative dealer-density advantage while also eroding the absolute margin base for peers.
+**Conservative central estimate:** 5-8% FCF compression at equilibrium (~$300-500M annual FCF loss, ~$0.50-$1.00 EPS hit on $16-17 normalised). Small relative to Deere's ~$176B market cap (December 2026) but meaningful for a stock priced at 30-36x trough earnings: a full scenario clips 5-8% off intrinsic value before any multiple impact. The April 2026 $99M settlement is a transfer payment, not a run-rate loss; the structural economics play out 2027-2030 as Iowa and similar bills compound.
+
+**Sector-wide read:** AGCO and CNH derive similar 40-60% of OP from aftermarket. With the federal remedy confined to Deere, the near-term effect is relative rather than absolute: Deere's dealer-captive service premium is regulated while peers' is not, which marginally favours CNH and AGCO aftermarkets until a state law generalises the obligation. If Iowa compels all OEMs, the entire sector's aftermarket economics compress, narrowing Deere's relative dealer-density advantage while also eroding the absolute margin base for peers.
 
 ### 5. Precision Agriculture & Autonomy Adoption
 
@@ -579,7 +583,7 @@ The technology wave is both a growth driver and a disruptive force:
 - **Adoption rates**: 65%+ of global farms expected to use precision ag technologies by 2026; 89.3% of respondents already utilise some form of autonomous machinery; 40% projected AI-vision adoption by 2026
 - **Replacement cycle driver**: Obsolescence of non-connected machinery is increasingly driving replacements, not just equipment age; farmers retrofitting with AI-enabled components creates recurring revenue streams
 
-The most important metric for the adoption curve: **Deere's 80%+ automation attach rate on new combines** demonstrates that when technology delivers measurable ROI, farmer adoption is not a bottleneck.
+The most important metric for the adoption curve: **Deere's 80%+ automation attach rate on new combines** demonstrates that when technology delivers measurable ROI, farmer adoption is not a bottleneck. The 2026 data split along that same line, with features that pay back inside a season (See & Spray, harvest automation) scaling through a trough year while autonomy, whose payback depends on labour substitution over several seasons, has produced no disclosed volume beyond the initial cohort.
 
 **Regional adoption breakdown** (directional; disclosure is fragmented):
 
@@ -597,8 +601,9 @@ The most important metric for the adoption curve: **Deere's 80%+ automation atta
 | OEM | Metric | Value | Notes |
 |---|---|---|---|
 | **Deere** | Combine automation attach (NA new orders) | 80%+ | "Ultimate" package; Active Yield, Combine Advisor, ActiveVision |
-| **Deere** | See & Spray deployed acres | 5M+ (2025) | Saved 31M gal herbicide; primarily US corn/soy/cotton |
-| **Deere** | Autonomous 8R / tillage | ~20 US farmers initial 2026 | Commercial launch 2026; retrofit kits Summer 2026 |
+| **Deere** | See & Spray deployed acres | 5M+ (2025) → ~12M (2026) | US/Canada +~30%; increment led by Brazil and Australia; ~1/3 of latest sprayer EOP orders include it |
+| **Deere** | Harvest Settings Automation | 11M acres (2026) | Disclosed on Q4 FY2026 call |
+| **Deere** | Autonomous 8R / tillage | ~20 US farmers initial 2026 | Commercial launch 2026; retrofit kit take-rate not disclosed |
 | **AGCO** | FarmENGAGE attach on new MY2026 | Effectively 100% | Integrated on all new AGCO machines from Aug 2025 |
 | **AGCO** | OutRun retrofit orders | "High hundreds" per earnings | Davidson Prize winner 2025 + 2026 |
 | **AGCO** | PTx Trimble revenue | ~$860M FY25 | Target $2B by 2029; mostly NA + EU |
@@ -630,17 +635,17 @@ The Iran/Hormuz crisis ([[Macro & Technology/Iran War Trading Playbook]]) create
 
 ### What the Market Believes (Consensus)
 
-1. **"The cycle trough is here; buy the bottom."** All three major OEMs, AEM data, and sell-side analysts have called 2025/2026 as the trough. Consensus expects FY2027 to deliver ~30% earnings recovery for Deere. The question is not whether a recovery happens, but when, and the market has already priced significant recovery into Deere's multiple.
+1. **"The cycle trough is here; buy the bottom."** All three major OEMs, AEM data, and sell-side analysts have called 2025/2026 as the trough. In April 2026 consensus expected FY2027 to deliver ~30% earnings recovery for Deere; the November guide ($4.50-5.25B net income against $4.86B in FY2026, including a $250-400M pension charge) implies roughly -7% to +8%, or -2% to +16% excluding the charge, yet the stock traded ~3% higher pre-market on the print and sits at ~$653 against $602 in April. The market has looked through a flat earnings year to the North American order book, which means the multiple now discounts FY2028 rather than FY2027.
 
-2. **"Deere is a tech company now."** The P/E expansion from ~16x to 30-36x reflects institutional acceptance of the "farm ERP" / vertical SaaS narrative. 13 Buy, 0 Sell analyst consensus with ~$665 average target. The "backdoor AI" framing allows generalist investors to gain automation exposure through a profitable, dividend-paying industrial. See *Tech-Premium Attribution Mechanics* below for the derivation behind the 75-90% tech / 10-25% cyclical split.
+2. **"Deere is a tech company now."** The P/E expansion from ~16x to 30-36x reflects institutional acceptance of the "farm ERP" / vertical SaaS narrative. 13 Buy, 0 Sell analyst consensus with ~$665 average target (April 2026). The "backdoor AI" framing allows generalist investors to gain automation exposure through a profitable, dividend-paying industrial. See *Tech-Premium Attribution Mechanics* below for the derivation behind the 75-90% tech / 10-25% cyclical split.
 
-3. **"AGCO and CNH are discounted cyclicals."** AGCO (~21x) and CNH (~17x) trade at traditional industrial multiples. The market views their technology stacks as credible but insufficient to justify a Deere-like re-rating. JPMorgan downgraded CNH to Underweight; the "squeezed middle" narrative persists.
+3. **"AGCO and CNH are discounted cyclicals."** AGCO (~21x) and CNH (~17x) traded at traditional industrial multiples in April 2026, and AGCO was still ~20x its trimmed ~$5.50 2026 EPS estimate in mid-November. The market views their technology stacks as credible but insufficient to justify a Deere-like re-rating. JPMorgan downgraded CNH to Underweight; the "squeezed middle" narrative persists.
 
-4. **"Government payments backstop the cycle."** $44.3B in payments is viewed as a floor under demand, preventing a 2008-style equipment liquidation. The market treats the FBA as a known positive rather than a pull-forward risk.
+4. **"Government payments backstop the cycle."** $44.3B in payments is viewed as a floor under demand, preventing a 2008-style equipment liquidation. The market treats the FBA as a known positive rather than a pull-forward risk, and 2026 retail data (no payment-driven buying wave) has so far vindicated the floor reading over the pull-forward one.
 
 ### Tech-Premium Attribution Mechanics
 
-**Peer-relative derivation of the tech vs cyclical split:** take AGCO (~21x) and CNH (~17x), both at cycle trough with credible but weaker precision-ag stacks, as the "pure cyclical-anticipation" multiple for farm equipment. Peer midpoint ~19x. Deere's 30-36x trough multiple sits ~13-17 turns above peers. Against Deere's own 17-turn re-rating from ~16x → ~33x, the peer-relative premium implies **75-100% of the re-rating is Deere-specific (platform/tech)**, not industry-cyclical. Conservative central estimate: 75-90% tech, 10-25% cyclical. The 70/30 heuristic previously used here was biased toward cyclical; the true tech share is materially higher.
+**Peer-relative derivation of the tech vs cyclical split (April 2026 multiples; at December 2026 Deere sits at ~36x FY2026 EPS of $17.95 and ~34-39x the FY2027 guide, against AGCO ~20x, so the gap has held or widened):** take AGCO (~21x) and CNH (~17x), both at cycle trough with credible but weaker precision-ag stacks, as the "pure cyclical-anticipation" multiple for farm equipment. Peer midpoint ~19x. Deere's 30-36x trough multiple sits ~13-17 turns above peers. Against Deere's own 17-turn re-rating from ~16x → ~33x, the peer-relative premium implies **75-100% of the re-rating is Deere-specific (platform/tech)**, not industry-cyclical. Conservative central estimate: 75-90% tech, 10-25% cyclical. The 70/30 heuristic previously used here was biased toward cyclical; the true tech share is materially higher.
 
 | Component | Attribution | Basis |
 |---|---|---|
@@ -658,8 +663,9 @@ The Iran/Hormuz crisis ([[Macro & Technology/Iran War Trading Playbook]]) create
 | 2024-2025 | Operations Center crosses 500M engaged acres, 1M connected machines | Network-effect narrative at scale |
 | 2024-2025 | Morgan Stanley / Goldman / JPM re-frame DE as "backdoor AI" / "vertical SaaS" | Generalist AI capital inflow |
 | 2026 | Autonomous tillage commercial launch (~20 farmers initial) | Autonomy moves from hero product to addressable market |
+| Nov 2026 (Q4 FY2026) | See & Spray ~12M acres; 530M+ engaged acres; JD AI assistant launch; stock up on a flat FY2027 guide | Platform metrics, not earnings, carried the print |
 
-The limited-revenue paradox is real: software/autonomy revenue is not separately disclosed, and the ~$3-5/acre See & Spray subscription × 5M deployed acres ≈ ~$15-25M annualised (<0.1% of revenue). **The market is paying for the slope, not the intercept**; the question is whether the slope holds.
+The limited-revenue paradox is real: software/autonomy revenue is not separately disclosed, and the ~$3-5/acre See & Spray subscription × 5M deployed acres ≈ ~$15-25M annualised (<0.1% of revenue); even applying that fee to the ~12M acres of 2026 (international pricing undisclosed) gives ~$36-60M, still ~0.1% of $47.7B. **The market is paying for the slope, not the intercept**; the question is whether the slope holds.
 
 **Is farm-OS "command-tower" upside priced in?** Partially:
 
@@ -673,11 +679,11 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 
 ### Where Consensus Could Be Wrong (Non-Consensus Opportunities)
 
-1. **The "tech premium" may be fragile: a $1 earnings miss could trigger a 40-50% de-rating.** At 30-36x trough earnings, Deere has no margin for error. If the FTC forces genuine platform openness, or if autonomous tillage adoption disappoints (only ~20 farmers in initial deployment), or if AGCO's open platform gains traction with mixed-fleet operations, the market could abruptly re-classify Deere as a cyclical industrial. A re-rating to 15x on $16 EPS implies ~$240, massive downside from $602. The market is pricing flawless execution of a strategy that has significant regulatory, competitive, and adoption risks.
+1. **The "tech premium" may be fragile: a $1 earnings miss could trigger a 40-50% de-rating.** At 30-36x trough earnings, Deere has no margin for error. If the FTC forces genuine platform openness, or if autonomous tillage adoption disappoints (only ~20 farmers in initial deployment), or if AGCO's open platform gains traction with mixed-fleet operations, the market could abruptly re-classify Deere as a cyclical industrial. A re-rating to 15x on $16 EPS implies ~$240, massive downside from ~$653 (2 December 2026; $602 in April), and the FY2027 guide's low end (~$16.6 EPS) makes the $16 anchor a live number rather than a stress case. The market is pricing flawless execution of a strategy that has significant regulatory, competitive, and adoption risks.
 
-2. **Right-to-repair is being priced as a Deere-specific risk, but it is a sector-wide transformation.** If Iowa's bill passes, it compels ALL OEMs to open repair resources. This could compress aftermarket margins across the industry, not just for Deere. Paradoxically, this could narrow Deere's competitive advantage in dealer density (because the advantage of <50 mile coverage matters less if farmers can self-repair) while also eroding the margin base for the entire sector.
+2. **Right-to-repair is being priced as a Deere-specific risk, but it is a sector-wide transformation.** If Iowa's bill passes, it compels ALL OEMs to open repair resources. This could compress aftermarket margins across the industry, not just for Deere. Paradoxically, this could narrow Deere's competitive advantage in dealer density (because the advantage of <50 mile coverage matters less if farmers can self-repair) while also eroding the margin base for the entire sector. The July 2026 FTC order inverted the sequencing: the federal remedy landed on Deere alone while the Iowa bill stalled, so for now right-to-repair is a Deere-specific cost after all, and the sector-wide version depends on a state legislature reviving the bill in 2027.
 
-3. **Government payments are demand pull-forward creating a cliff, not a floor.** If $44.3B in payments inflate 2026 equipment demand, they shorten the 2027-2028 upcycle. The actual organic farm economy (crop receipts declining, 31% of producers carrying unpaid debt) is weaker than headline net farm income suggests. When payments end, the "false floor" disappears.
+3. **Government payments are demand pull-forward creating a cliff, not a floor.** If $44.3B in payments inflate 2026 equipment demand, they shorten the 2027-2028 upcycle. The actual organic farm economy (crop receipts declining, 31% of producers carrying unpaid debt) is weaker than headline net farm income suggests. When payments end, the "false floor" disappears. The 2026 evidence cuts against the pull-forward mechanism (retail fell through the payment window) but leaves the cliff intact in a different form: if the MY2027 order rebound is financed by repaired balance sheets rather than by $4.60 corn, the upcycle still rests on a political floor.
 
 4. **AGCO's open platform may be the better long-term bet if interoperability regulation forces ecosystem openness.** If right-to-repair and data portability regulations force Deere to open its ecosystem (which the $99M settlement begins), the structural advantage of a closed ecosystem erodes. In an open-ecosystem world, AGCO's mixed-fleet, retrofit-first, and brand-agnostic platform strategy becomes the natural beneficiary. PTx Trimble at $860M revenue with $2B target by 2029, at ~30% EBITDA margins, is a credible challenger that the market is pricing at a significant discount to Deere's equivalent technology assets.
 
@@ -688,9 +694,9 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 >
 > **Response:** ~50 alternatives across 8 categories; Bayer FieldView is the largest independent (250M+ subscribed acres). If Deere's walled garden is forced open by regulation, Bayer FieldView benefits most on reach, PTx Trimble benefits most structurally (mixed-fleet data). Full landscape in §Acquisitions and New Entrants → Farm ERP Alternatives Landscape.
 
-6. **Insider selling at the top contradicts the trough narrative.** Deere CEO May sold $20.8M and CIO Kalathur sold $12.3M ahead of the stock's largest rally. Fidelity reduced its position by 19%. 32 insider sells vs 25 buys over the trailing 12 months. The people with the best visibility into the precision ag subscription revenue ramp and autonomous adoption trajectory are reducing exposure, which may signal that the market's enthusiasm exceeds internal confidence in near-term execution.
+6. **Insider selling at the top contradicts the trough narrative.** Deere CEO May sold $20.8M (8 January 2026 10b5-1 sale) and CIO Kalathur sold $12.3M ahead of the stock's largest rally. Fidelity reduced its position by 19%. 32 insider sells vs 25 buys over the trailing 12 months (at April 2026). The people with the best visibility into the precision ag subscription revenue ramp and autonomous adoption trajectory are reducing exposure, which may signal that the market's enthusiasm exceeds internal confidence in near-term execution.
 
-7. **Construction autonomy is priced into Deere's multiple but Deere has no structural edge.** Caterpillar (500+ autonomous trucks, 9.3B+ tonnes) and Komatsu (700+ trucks, 10B+ metric tons) are years ahead. Deere's "Dusty" autonomous dump truck remains early-stage. Investors may be over-extrapolating the ag tech premium across all segments, including one where Deere trails decisively.
+7. **Construction autonomy is priced into Deere's multiple but Deere has no structural edge.** Caterpillar (500+ autonomous trucks, 9.3B+ tonnes) and Komatsu (1,000th autonomous haul truck in service April 2026, 10B+ metric tons) are years ahead. Deere's "Dusty" autonomous dump truck remains early-stage, even as C&F grew 22% to $13.87B in FY2026 and lifted its margin to 10.6%, which shows the segment can earn without autonomy and weakens the case that autonomy is what the market is paying for there. Investors may be over-extrapolating the ag tech premium across all segments, including one where Deere trails decisively.
 
 ---
 
@@ -698,8 +704,8 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 
 | Company | Ticker | Thesis | Status |
 |---------|--------|--------|--------|
-| AGCO Corporation | AGCO | Open-platform strategy as right-to-repair beneficiary; PTx Trimble $2B target | Monitoring: entry on further weakness below $90 |
-| CNH Industrial | CNH | Squeezed middle or undervalued turnaround; Raven integration maturing | Monitoring: JPM downgrade; await execution proof |
+| AGCO Corporation | AGCO | Open-platform strategy as right-to-repair beneficiary; PTx Trimble $2B target | Monitoring: entry on further weakness below $90 (~$111 mid-Nov 2026; 2026 sales guide cut to $9.8-10.0B) |
+| CNH Industrial | CNH | Squeezed middle or undervalued turnaround; Raven integration maturing | Monitoring: JPM downgrade; Q3 2026 ag margin 6.0% (+140bps) is first execution proof |
 | Caterpillar | CAT | Construction/mining autonomy leader; infrastructure cycle play | Adjacent sector |
 | Kubota | KUBTY | Compact/specialty segment leader; M7004 Autonomous in European trials | Monitoring: limited NA large-ag exposure |
 | Trimble | TRMB | Residual ag exposure post-PTx JV; construction technology platform | Monitoring |
@@ -743,3 +749,6 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 
 ### 2026-10-25 (/sync)
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: bounded-environment autonomy (ag, mining) is where Physical AI revenue already runs; Komatsu count supersedes the '700+' figure used in DE construction-gap text.
+
+### 2026-12-02
+- Refreshed: Deere FY2026 actuals (EPS $17.95, 12.2% segment margin) and flat FY2027 guide ($4.50-5.25B, NA large ag +5-15%) replace the ~30% rebound consensus; FTC case settled July 2026 (Deere-only repair parity), Iowa bill stalled; See & Spray ~12M acres; CNH/AGCO revenue corrected to $18.1B/$10.1B — sector view unchanged: trough confirmed but recovery is NA-only and U-shaped while the Deere premium now discounts FY2028.

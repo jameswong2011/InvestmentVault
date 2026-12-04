@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: MOD
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-19
 ---
 
 # MOD - Modine Manufacturing
@@ -95,14 +95,14 @@ Live-book implication ([[Theses/NVDA - Nvidia]], [[Theses/VICR - Vicor Corporati
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share price | $141.05 | 28 Aug 2026 close (stockanalysis); printed near $280 in the weeks after the 26 May LTA, so the handle is a post-re-rate drawdown rather than a pre-discovery print |
-| Market Cap | $7.50B | ~52.8m shares outstanding at 22 May 2026; 54.0m diluted weighted-average in Q1 FY27 |
+| Share price | $129.73 | 28 Aug 2026 close (stockanalysis); printed near $280 in the weeks after the 26 May LTA, so the handle is a post-re-rate drawdown rather than a pre-discovery print |
+| Market Cap | $6.90B | ~52.8m shares outstanding at 22 May 2026; 54.0m diluted weighted-average in Q1 FY27 |
 | Enterprise Value | $10.01bn | Net debt $433m at 30 Jun 2026 (cash $95m, total debt $528m); leverage 0.9× |
 | EV/Revenue | 3.06x | TTM ~$3.4bn implied; FY27 sales guide $3.82–4.29bn still includes PT |
 | EV/EBITDA | ~34.1x | TTM 22.26× (stockanalysis 28 Aug); vault macro table 23×. FY27 $650–680m adj. EBITDA includes PT. Vertiv TTM EV/EBITDA ~38× on the same date |
 | P/E | 68.7x | FY26 GAAP EPS $2.26 after a $116m pension-termination charge; adjusted EPS $5.02. Forward 21.4× |
 | Revenue Growth | +23.1% | DC +73% to $1.1bn FY26; +90% to $349m in Q1. Organic company +24% in Q1 after stripping $20m of HVAC acquisitions |
-| Gross Margin | 22.2% | Q1 −340 bps YoY. DC gross 20.2% (−960 bps); HVAC 24.4%; PT 17.6% |
+| Gross Margin | 21.7% | Q1 −340 bps YoY. DC gross 20.2% (−960 bps); HVAC 24.4%; PT 17.6% |
 | Adj. EBITDA | $471m FY26 (14.8% margin) / $106.5m Q1 (12.2%) | Q1 +5% on +28% sales. DC adj. EBITDA $51.7m, 14.8% margin vs 22.1% prior year. FY27 guide $650–680m |
 | FCF / FCF yield | $105m FY26 (1.1%) / −$5m Q1 FY27 | FY26 OCF $249m − capex $143m; Q4 FCF +$153m included the $165m LTA prepay. Q1 capex $46.4m. P/FCF ~94× |
 | Data Centers mix | 35% FY26 sales / 40% Q1 FY27 | PT 36% FY26 / 32% Q1; HVAC the residual. Post-spin RemainCo would be ~62–66% DC on FY27 midpoint maths |
@@ -131,6 +131,7 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 - **NVIDIA / OCP 2H26–2027:** any named Airedale CDU reference; silence is information.
 - **Peer prints:** Vertiv RPO, nVent Data Solutions, AAON/JCI/Carrier chiller lead times. If HVAC peers guide DC cooling up as fast as Modine, the 'overlooked' claim is dead.
 - **Second LTA or a named customer:** the diversification event the 11% footnote is waiting for.
+- **Samsung–Modine talks (added 2026-11-14):** Bloomberg reports Samsung in talks to acquire Modine; a deal could come within weeks or still fall apart; shares +28% after hours from ~$5.6B [1×: Bloomberg via Semi Doped] ([[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]]). Sequencing against the Gentherm RMT close is the open question. Positive skew on price, but a takeout would cap the thesis.
 
 ## Risks
 
@@ -193,8 +194,18 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 - [[Theses/JCI - Johnson Controls]]
 - [[Theses/HPS.A - Hammond Power Solutions]]
 - [[Theses/PRY.MI - Prysmian]]
+- [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]] — Semi Doped Daily 13 Nov: DOJ probes incl. an antitrust probe aimed at Nvidia itself [1×: Semafor]; ≥4 export bills (overseas GPU-rental ban, allied tool pressure) aimed at the NDAA; SemiAnalysis >1.5GW restricted Nvidia chips in China [1×]; Huang testimony expected before Thanksgiving; AMAT 2027 WFE >+30% vs bullwhip caveat; Cisco FQ1 $18.5B, hyperscaler AI target $9B; Nebius/Cerebras both blame land/power/construction; Advantest 10,000 testers/yr pulled to end-2027 [Nikkei; Digitimes]; Samsung in talks to buy Modine [1×: Bloomberg]; Marvell adds Lam CFO Bettinger to board
 
 ## Log
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 2 material. Largest Δ: Share price $103.07→$129.73 (Δ25.9). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $125.50→$103.07 (Δ-17.9). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Share price $141.05→$125.50 (Δ-11.0). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $150.70→$141.05 (Δ-6.4). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261029-013328)]]
 
@@ -216,3 +227,7 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 - Numbers refresh: 7 metrics updated, 1 material. Largest Δ: EV/EBITDA ~22.3× TTM / ~15.1× FY27E midpoint→~34.1x. Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Musk/X idea-gen on 2027 chiller scarcity meets a name the vault already tagged at 23× as re-rated hard; Q1 DC margins 14.8%, FCF yield ~1%, LTA is reserved capacity not backlog, and facility chillers are not the GW-binding layer, so the multiple is the story and it does not survive the bear case without a 19–20% DC margin print.
+
+### 2026-11-14
+- [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]]: Augmented target (not in the note's tags): Samsung reported in talks to buy Modine [1×: Bloomberg via Semi Doped] — could come within weeks or fall apart; ~$5.6B pre-report, +28% after hours; DC revenue ~$440M last quarter (+95%) [1×], directionally above the FY27 ≥+60% HIGH leg (no margin figure) — takeover catalyst added; interacts with the pending Gentherm RMT — conviction unchanged (low, draft).
+

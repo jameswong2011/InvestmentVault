@@ -7,7 +7,7 @@ conviction: high
 sector: Accounting & ERP Software
 ticker: INTU
 source: Q2 FY2026 earnings (Feb 2026), Anthropic partnership announcement (Feb 2026), IRS Direct File shutdown announcement (Apr 2026), IES launch tracking
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 4652
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 4652
 
 ## Summary
 
-INTU is the dominant consumer-and-SMB financial software franchise (TurboTax 60%+ DIY-prep share, QuickBooks ~62% U.S. SMB accounting share, Credit Karma 130M+ MAU) being mispriced as an *AI casualty* when the data substrate behind those franchises makes it the most defensible vertical-AI training set in finance. Sell-side has compressed the multiple from ~30x to ~12.6x forward earnings, a modest repair from the ~11.5x June-trough print on the $75B→$95B rebound, still through the 14-16x band this thesis flagged, on the assumption that ChatGPT/Claude collapse switching costs in tax prep and bookkeeping. The non-consensus read is that two recent data points, (i) Intuit's own AI products are monetizing as paid SKUs (QuickBooks AI, Intuit Assist) rather than being given away to defend ARR, and (ii) the IRS Direct File program was shut down in April 2026, removing the regulatory overhang that bear cases were pricing, suggest the franchise has more pricing power, not less, in the AI era. Mid-market expansion via Intuit Enterprise Suite (IES, $89B TAM) and Credit Karma's Lightbox embedded-finance evolution add two distinct growth options the current multiple does not reflect.
+INTU is the dominant consumer-and-SMB financial software franchise (TurboTax 60%+ DIY-prep share, QuickBooks ~62% U.S. SMB accounting share, Credit Karma 130M+ MAU) being mispriced as an *AI casualty* when the data substrate behind those franchises makes it the most defensible vertical-AI training set in finance. Sell-side has compressed the multiple from ~30x to ~11.9x forward earnings, back within reach of the ~11.5x June-trough print now that the $95B rebound has retraced to a ~$72B market cap, still through the 14-16x band this thesis flagged, on the assumption that ChatGPT/Claude collapse switching costs in tax prep and bookkeeping. The non-consensus read is that two recent data points, (i) Intuit's own AI products are monetizing as paid SKUs (QuickBooks AI, Intuit Assist) rather than being given away to defend ARR, and (ii) the IRS Direct File program was shut down in April 2026, removing the regulatory overhang that bear cases were pricing, suggest the franchise has more pricing power, not less, in the AI era. Mid-market expansion via Intuit Enterprise Suite (IES, $89B TAM) and Credit Karma's Lightbox embedded-finance evolution add two distinct growth options the current multiple does not reflect.
 
 ## Key Non-consensus Insights
 
@@ -77,12 +77,12 @@ The Accounting & ERP Software category, at the SMB / consumer-tax tier, sits at 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$88.9B | ~$346/share (16 Aug 2026) |
-| EV/Revenue | ~3.7x | TTM EV/S; TTM rev ~$20.9B (FY26 cons. $21.4B) |
+| Market Cap | ~$72.1B | ~$346/share (16 Aug 2026) |
+| EV/Revenue | ~3.5x | TTM EV/S; TTM rev ~$20.9B (FY26 cons. $21.4B) |
 | Revenue Growth | +13.9% | Q2 FY2026 +17%, Credit Karma +27% |
-| Gross Margin | ~80.9% | Stable; AI compute costs not yet materially impacting |
-| FCF Yield | ~9.7% | Yield down on $75B→$95B rebound, not FCF; TTM FCF margin ~36%; AI spend in opex |
-| Forward P/E | ~14.5x | Compressed from ~30x peak (2024); sell-side mean target ~$451 (Buy consensus) |
+| Gross Margin | ~80.3% | Stable; AI compute costs not yet materially impacting |
+| FCF Yield | ~12.6% | Yield back up as market cap retraced from the $95B rebound to ~$72.1B, not on FCF; TTM FCF margin ~36%; AI spend in opex |
+| Forward P/E | ~11.9x | Compressed from ~30x peak (2024); sell-side mean target ~$451 (Buy consensus) |
 | Net Retention (QBO Online) | ~115%+ | Best-in-class SaaS net retention |
 | QuickBooks U.S. SMB Share | ~62% | Dominant; long tail of competitors |
 | Credit Karma MAU | ~130M+ | ~50% of U.S. adult population |
@@ -160,7 +160,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 
 **Position risks (thesis is right but stock goes down)**:
 
-5. **Multiple compression continues**: even with operationally good results, the market has pushed INTU through the 14-16x band this thesis once flagged as the risk case, to ~12.6x forward (a $75B→$95B rebound from the ~11.5x trough, not a quality re-rate), as growth normalizes from high-teens to low-teens. Compression risk remains until growth re-accelerates or AI optionality is empirically validated.
+5. **Multiple compression continues**: even with operationally good results, the market has pushed INTU through the 14-16x band this thesis once flagged as the risk case, to ~11.9x forward (the $75B→$95B rebound from the ~11.5x trough has retraced to ~$72B, confirming it was a bounce rather than a quality re-rate), as growth normalizes from high-teens to low-teens. Compression risk remains until growth re-accelerates or AI optionality is empirically validated.
 6. **Tax-season disappointment**: Q3 fiscal results are 40% of annual revenue concentrated in a 10-week window. Any operational hiccup (system outage, ARPC weakness, unit decline) creates outsized stock-move risk.
 7. **Sell-side mean reversion to negative**: consensus has already cut from Strong Buy / $603 to Buy / ~$451 (~30% implied upside at ~$346). The "slow to cut" gap is half-closed; remaining downside is further cuts toward the $250–276 sell floor, not the first $603 collapse.
 8. **Macro/credit cycle**: Credit Karma is procyclical; a 2026-27 recession cuts lender marketing budgets and slows the segment regardless of Lightbox progress.
@@ -216,6 +216,21 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 - [[Research/2026-08-15 - INTU - Stress Test]]: portfolio sweep reconfirm of 07-13; HIGH unearned; 5/6 🔴; Aug 25 print; /status followup
 
 ## Log
+### 2026-12-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: EV/Revenue ~3.7x→~3.5x (-6.5%). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: FCF Yield ~10.1%→~12.3% (Δ2.25). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~9.5%→~10.1% (Δ0.61). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~9.3%→~9.5% (Δ0.17). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: FCF Yield ~9.7%→~9.3% (Δ-0.35). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$89.2B→~$88.9B (Δ-0.4). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261029-013328)]]
 
@@ -281,3 +296,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit (Gate 1 pass / Gate 2 fail: quality-compounder already priced; Mailchimp is the fiefdom anti-signal). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-03
+- Metrics synced: 2 clusters updated across 3 locations in 3 sections (all via refreshed Key Metrics table). Largest: Forward P/E reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-deepen-metrics-sync 2026-12-02-215119)]]

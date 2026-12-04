@@ -25,6 +25,8 @@ The breadth layer `/transcript` lacks: one pass over every active-thesis earning
 
 ## Step 1: Find the reporters
 
+**Ledger first.** Read `.data/quartr/ledger.json` per `_shared/quartr.md` § Cache. If `generated` is under 36 hours old and `TODAY-N` is on or after `windowStart`, the reporters are the ledger's `events[]` with `upcoming: false` inside the window, restricted to active theses as Step 0.4 defines the universe: no `list_events` call. Otherwise, or for the days before `windowStart`:
+
 ```
 mcp__quartr__list_events {watchlistId, startDate: TODAY-N, endDate: TOMORROW, expand: ["transcript"], limit: 200, order: "desc"}
 ```
@@ -39,7 +41,7 @@ Per reporter, check whether the vault already ingested this print: glob `Researc
 
 Per uncovered reporter:
 
-1. `get_event_summary {eventId}` — render at **full detail** into the digest (every substantive bullet; only legal boilerplate cut — same contract as `/event-sweep` Step 3). Null summary + transcript available → `read_transcript {section: "qna"}` fallback capped at **3 per run**; beyond the cap, tag `summary pending — deep-read directly`.
+1. The ledger's `summary` for the event when it has one, else `get_event_summary {eventId}` — render at **full detail** into the digest (every substantive bullet; only legal boilerplate cut — same contract as `/event-sweep` Step 3). Null summary + transcript available → `read_transcript {section: "qna"}` fallback capped at **3 per run**; beyond the cap, tag `summary pending — deep-read directly`.
 2. Targeted section reads of the thesis: `## Conviction Triggers` + `## Outstanding Questions` (+ `## Key Metrics` table row for the guidance comparison). Flag every summary bullet that bears on a trigger variable, an open question, or moves a guided figure the thesis quotes. Record direction it *appears* to point + the deep link.
 
 ## Step 4: Rank the deep-read queue

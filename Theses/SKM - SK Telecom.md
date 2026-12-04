@@ -7,7 +7,7 @@ conviction: medium
 sector: Telecommunications Services
 ticker: SKM
 source: https://www.anthropic.com/news/skt-partnership-announcement
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 14887
 ---
 
@@ -143,7 +143,7 @@ Korean telecom trio collectively trades at a 50%+ EV/EBITDA discount to global c
 | Capex (FY25) | ₩2.13T (-11.1%) | AIDC-weighted; declining wireless capex |
 | Cash (year-end 2025) | ₩772B (~$580M) | Heavy capital outlay + debt repayment |
 | Net Debt | ~₩5.5T (~$3.9B) | Total liab ₩13.16T less cash; modest leverage |
-| Dividend Yield | 2.1% | $0.85/ADR; ₩1,660/common share 2025 |
+| Dividend Yield | 2.5% | $0.85/ADR; ₩1,660/common share 2025 |
 | Dividend Payout Ratio | 86.6% (2025) | Inflated by depressed denominator; normalizes ~50% on FY26 OP |
 | Shareholder Return Policy | ≥50% adj. profit (FY24-26) | Cash + buyback combined |
 | Anthropic Stake | ~0.3% diluted | Cost basis ₩~1.3T; Yuanta mark ₩3.5T ($2.4B) |
@@ -279,6 +279,18 @@ Specific drivers:
 - [[Research/2026-08-14 - 000660 - SK Group Governance and Minority Cashflow Risk - deep-dive]]: SK Group control-pyramid (Chey→SK Inc→SK Square→Hynix) deep-dive; the ₩738.4B SKT→SK hynix transfer already flagged in Risk #8 / Mental Models is one instance of the shared minority-cashflow-diversion vector both SK-Group theses now carry
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Dividend Yield 2.0%→2.5% (Δ0.5). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Dividend Yield 2.0%→2.0% (Δ0.01). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Dividend Yield 2.1%→2.0% (Δ-0.09). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Dividend Yield 2.1%→2.1% (Δ0.04). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Dividend Yield 2.1%→2.1% (Δ0.03). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261029-013328)]]
 

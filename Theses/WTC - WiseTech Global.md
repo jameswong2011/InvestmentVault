@@ -8,7 +8,7 @@ sector: Logistics & Supply Chain Software
 ticker: WTC
 fmp_symbol: WTC.AX
 source: Multi-source synthesis (ChatGPT deep research, Grok analysis, WiseTech investor presentations, web research April 2026)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 5832
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
@@ -25,13 +25,13 @@ quartr_id: 5832
 
 ## Summary
 
-CargoWise: 24 of 25 top freight forwarders, 43 of 50 top 3PLs, 18,000+ organizations across 170+ countries, processing ~75% of global customs transaction data: the closest thing to a natural monopoly in enterprise software. The $2.1B E2open acquisition (closed August 2025) extends the monopoly upstream into shipper-side planning, adding 500,000+ trading partners. H1 FY2026: integration 18 months ahead of schedule, US$50M annualized synergies achieved, E2open at A$249.4M revenue and 34% EBITDA margins (+6pp vs. pro forma). The market is pricing the governance crisis, not the business: founder Richard White's October 2024 ouster, February 2025 forced return (four directors resigned), and October 2025 ASIC/AFP insider trading raid have driven the stock from ~A$100 to ~A$37, trading at ~7.5x EV/Revenue vs. Descartes at ~15x on a smaller, less dominant asset. The market has conflated a governance discount (resolvable, non-operational) with business impairment (not occurring): a rare opportunity to acquire a monopoly at cyclical-low valuation while the business accelerates through AI automation and E2open integration.
+CargoWise: 24 of 25 top freight forwarders, 43 of 50 top 3PLs, 18,000+ organizations across 170+ countries, processing ~75% of global customs transaction data: the closest thing to a natural monopoly in enterprise software. The $2.1B E2open acquisition (closed August 2025) extends the monopoly upstream into shipper-side planning, adding 500,000+ trading partners. H1 FY2026: integration 18 months ahead of schedule, US$50M annualized synergies achieved, E2open at A$249.4M revenue and 34% EBITDA margins (+6pp vs. pro forma). The market is pricing the governance crisis, not the business: founder Richard White's October 2024 ouster, February 2025 forced return (four directors resigned), and October 2025 ASIC/AFP insider trading raid have driven the stock from ~A$100 to a ~A$37 trough, since rebounded to ~A$61.10 (~A$20.4B market cap), trading at ~11x EV/Revenue vs. Descartes at ~15x on a smaller, less dominant asset. The market has conflated a governance discount (resolvable, non-operational) with business impairment (not occurring): an opportunity to acquire a monopoly at a valuation still below its closest peer while the business accelerates through AI automation and E2open integration.
 
 ## Key Non-consensus Insights
 
-- **The governance crisis has created a historic valuation dislocation on a monopoly asset: the market is pricing scandal risk into a business that is operationally accelerating.** Stock down ~60% from 2024 highs at ~A$37 (A$13.3B) vs. unanimous Strong Buy consensus targets of A$80-90, 100%+ implied upside. H1 FY2026 showed 76% revenue growth, 38% EBITDA margins, and E2open integration 18 months ahead of schedule despite White's ouster, forced return via 37% stake, and ASIC/AFP raid. Civil penalty resolution + White's blocking stake = governance discount compresses over 12-18 months while the business compounds.
+- **The governance crisis has created a historic valuation dislocation on a monopoly asset: the market is pricing scandal risk into a business that is operationally accelerating.** Stock down ~40% from 2024 highs at ~A$61 (A$20.4B), after a ~65% rebound from the ~A$37 trough, vs. unanimous Strong Buy consensus targets of A$80-90, ~30-47% implied upside. H1 FY2026 showed 76% revenue growth, 38% EBITDA margins, and E2open integration 18 months ahead of schedule despite White's ouster, forced return via 37% stake, and ASIC/AFP raid. Civil penalty resolution + White's blocking stake = governance discount compresses over 12-18 months while the business compounds.
 
-- **CargoWise is critical trade infrastructure with Bloomberg Terminal-like lock-in, not enterprise software, and the market misprices it against SaaS comparables.** 75% of global customs transaction data, 24 of 25 largest freight forwarders, <1% annual churn. Switching requires rebuilding compliance databases for 160+ countries and retraining thousands of staff; documented 20-40% productivity gains (DHL, Kuehne+Nagel, Fracht, Tigers Logistics) make reversal operationally paralyzing. At ~7.5x EV/Revenue, trades at half of Descartes Systems (~15x), a smaller competitor with a federated point-solution portfolio.
+- **CargoWise is critical trade infrastructure with Bloomberg Terminal-like lock-in, not enterprise software, and the market misprices it against SaaS comparables.** 75% of global customs transaction data, 24 of 25 largest freight forwarders, <1% annual churn. Switching requires rebuilding compliance databases for 160+ countries and retraining thousands of staff; documented 20-40% productivity gains (DHL, Kuehne+Nagel, Fracht, Tigers Logistics) make reversal operationally paralyzing. At ~11x EV/Revenue, trades at roughly three-quarters of Descartes Systems (~15x), a smaller competitor with a federated point-solution portfolio.
 
 - **The forwarder node is the structural chokepoint of global trade, and WiseTech's dominance there creates gravitational pull network effects that are mathematically unreachable by competitors starting from any other node.** ~96% penetration among top 25 forwarders: the only supply chain participant touching every other node (shippers, carriers, customs, warehousing, last-mile). SAP/Oracle serve shippers (one-to-many); carriers have own platforms (one-to-many); only CargoWise occupies the many-to-many intermediation node. E2open adds 500,000+ shipper trading partners, creating a two-node lock-in no competitor can replicate from a single node.
 
@@ -47,7 +47,7 @@ CargoWise: 24 of 25 top freight forwarders, 43 of 50 top 3PLs, 18,000+ organizat
 
 - **Can 2,000 job cuts (~1/3 of workforce) execute without degrading product quality?** Includes up to 50% of product development and customer service teams. The R&D intensity that built the monopoly (34% of revenue, 1,226 enhancements/year) was driven by large engineering teams; cutting 50% of product dev bets AI-augmented teams can maintain output. What H1 evidence exists that cuts haven't impacted product velocity or customer satisfaction?
 
-- **How does the $2.1B acquisition debt affect financial flexibility and risk profile?** E2open was entirely debt-funded via a new syndicated facility. WiseTech went from a fortress balance sheet (net cash ~A$300-350M) to carrying ~A$3.2B in net debt. At current stock prices, that's an EV of ~A$16.5B vs. market cap of A$13.3B: significant leverage. If integration stumbles, revenue disappoints, or interest rates remain elevated, the debt burden could constrain the organic investment and acquisition strategy that built the monopoly. What are the debt covenants, maturity profile, and management's plan for deleveraging?
+- **How does the $2.1B acquisition debt affect financial flexibility and risk profile?** E2open was entirely debt-funded via a new syndicated facility. WiseTech went from a fortress balance sheet (net cash ~A$300-350M) to carrying ~A$3.2B in net debt. At current stock prices, that's an EV of ~A$23.6B vs. market cap of A$20.4B: net debt is now ~14% of EV (~19% at A$37), so the re-rating has diluted the leverage but not the fixed debt service. If integration stumbles, revenue disappoints, or interest rates remain elevated, the debt burden could constrain the organic investment and acquisition strategy that built the monopoly. What are the debt covenants, maturity profile, and management's plan for deleveraging?
 
 - **How defensible is the "platform vs. best-of-breed" position as CargoWise expands beyond its forwarding monopoly?** CargoWise's dominance in freight forwarding is unassailable, but expansion into trucking (vs. specialist TMS providers like MercuryGate, Trimble), warehousing (vs. Manhattan Associates at ~$17B market cap, Blue Yonder), supply chain planning (vs. Kinaxis, o9 Solutions), and visibility (vs. project44, FourKites) puts it against entrenched leaders in each segment. The ERP lesson is instructive: SAP attempted to do everything; Workday, ServiceNow, and Salesforce won by being best-of-breed in specific domains. Are large forwarders actually adopting CargoWise's landside, warehousing, and planning modules at meaningful rates? Or are they using CargoWise for core forwarding and best-of-breed tools for everything else?
 
@@ -206,7 +206,7 @@ Despite CargoWise's dominance among the top 25 forwarders, the industry's digiti
 
 | Competitor | Est. Market Cap | Focus | Competitive Dynamic vs. CargoWise |
 |-----------|----------------|-------|-----------------------------------|
-| **Descartes Systems (DSGX)** | ~US$15B | Customs, compliance, routing, mobile, last-mile | Most credible alternative. Strong in customs/regulatory niche. Acquisition-driven (50+ deals, including 3GTMS for $115M in March 2025 and Sellercloud in Oct 2024). However, Descartes is a portfolio of point solutions, not a unified platform: it lacks CargoWise's single-database architecture and straight-through processing capability. Co-exists more than it competes at the enterprise tier. Descartes trades at ~15x EV/Revenue, roughly 2x WiseTech's current multiple despite smaller scale and narrower moat. |
+| **Descartes Systems (DSGX)** | ~US$15B | Customs, compliance, routing, mobile, last-mile | Most credible alternative. Strong in customs/regulatory niche. Acquisition-driven (50+ deals, including 3GTMS for $115M in March 2025 and Sellercloud in Oct 2024). However, Descartes is a portfolio of point solutions, not a unified platform: it lacks CargoWise's single-database architecture and straight-through processing capability. Co-exists more than it competes at the enterprise tier. Descartes trades at ~15x EV/Revenue, roughly 1.4x WiseTech's current ~11x multiple despite smaller scale and narrower moat; the gap has narrowed as WiseTech re-rated. |
 | **SAP Transportation Management** | Part of SAP | Shipper-side TMS, ERP integration | Fundamentally shipper-focused. Not designed for forwarder workflows. Complex implementation. SAP's logistics module is an afterthought to its ERP core: it will never prioritize forwarder-specific features over its manufacturing/retail ERP customers. |
 | **Oracle Transportation Management** | Part of Oracle | Shipper-side TMS, logistics planning | Similar to SAP TM: serves shippers, not forwarders. No network effects with carriers or customs authorities. OTM is a feature within Oracle's ERP ecosystem, not a standalone logistics platform. |
 | **Magaya** | Private, ~US$50M rev | Mid-market freight forwarding | Competes for smaller forwarders that cannot justify CargoWise's implementation cost. Not a threat at the enterprise level but relevant in the SME segment. |
@@ -274,7 +274,7 @@ DSV remains the **only** top-forwarder defection from CargoWise, and the case is
 | Bull-within-bear | DSV renews post-2028 for AI/compliance modules; residual CargoWise customs retained; execution-only exit | ~US$60–100M | <1pp | ~25% |
 | Tail (thesis-breaker) | A **second top-10 *core* forwarder** (K+N unlikely; a shipping-line integrator, CMA CGM/CEVA or Maersk, the only credible path) publicly evaluates migration | US$200–300M+ (~7–10% group rev) | Structural reset | ~15–20% |
 
-The **tail is the only thesis-breaker; base and bull-within-bear are absorbable** and already discounted at ~6.5x forward EV/Revenue (~half Descartes). **Monitoring trigger (→ LOW conviction):** a second top-10 forwarder that *runs CargoWise One as core* publicly evaluating migration. **Status as of July 2026: UNTRIPPED**: no second core forwarder is evaluating; K+N is deepening on CargoWise customs; CEVA just consolidated onto CargoWise.
+The **tail is the only thesis-breaker; base and bull-within-bear are absorbable** and discounted at ~11x EV/Revenue (~three-quarters of Descartes), a thinner cushion than at the A$37 trough. **Monitoring trigger (→ LOW conviction):** a second top-10 forwarder that *runs CargoWise One as core* publicly evaluating migration. **Status as of July 2026: UNTRIPPED**: no second core forwarder is evaluating; K+N is deepening on CargoWise customs; CEVA just consolidated onto CargoWise.
 
 **7. The revenue-offset arithmetic: new CargoWise vectors outrun DSV attrition through FY2027.**
 The churn question is incomplete without the growth side. Against DSV's ~US$150M phased out over 2027–2030, WiseTech is opening new CargoWise revenue faster than the execution layer erodes:
@@ -326,9 +326,9 @@ Last-Mile / Delivery → Consignee
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $41.05 | As of April 13, 2026; down ~60% from 2024 highs |
+| Stock Price | $61.10 | As of December 2, 2026; down ~40% from 2024 highs |
 | Shares Outstanding | 336.1M | |
-| Market Cap | $13.7B | Governance-driven discount; was ~A$33B pre-scandal |
+| Market Cap | $20.4B | Governance-driven discount; was ~A$33B pre-scandal |
 | Net Debt | ~A$3.2B | E2open acquisition entirely debt-funded |
 | Enterprise Value | ~A$16.5B (~US$10.7B) | |
 | EV/Revenue (FY2026E) | ~7.5x | On guided US$1.39-1.44B; historically traded 20-30x |
@@ -351,10 +351,10 @@ Last-Mile / Delivery → Consignee
 | E2open Trading Partners | 500,000+ | Added via Aug 2025 acquisition |
 | Product Enhancements (FY2025) | 1,226 | 5,700+ over past 5 years |
 | Cost Synergies (E2open) | US$50M annualized | Achieved Jan 2026, 18 months ahead of schedule |
-| FCF (TTM) | A$564.8M | 4.4% FCF yield on market cap |
+| FCF (TTM) | A$564.8M | ~2.8% FCF yield on market cap |
 | FY2025 EBITDA Margin (Organic) | 53% | Pre-E2open; world-class for SaaS |
 | Planned Workforce Reduction | ~2,000 positions | ~1/3 of workforce; FY2026-27, AI-driven restructuring |
-| Analyst Consensus | Strong Buy (11/11) | Average PT A$80-90; implies ~100%+ upside |
+| Analyst Consensus | Strong Buy (11/11) | Average PT A$80-90; implies ~30-47% upside from A$61.10 |
 | Richard White Stake | ~34.6% | Down from 36.6% after >A$200M in share sales; effective control |
 
 ## Management and culture
@@ -411,7 +411,7 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 4. **Workforce reduction risk:** 2,000 job cuts (~1/3 of workforce), including up to 50% of product development and customer service. If AI cannot fully replace human output, product quality and customer experience degrade.
 5. **Debt burden:** ~A$3.2B net debt from E2open acquisition. Balance sheet went from fortress to levered. Constrains flexibility in a downturn.
 6. **Organic growth deceleration:** CargoWise organic growth was 9% in H1 FY2026 vs. 14-21% guidance for the full year. If organic growth settles into single digits, the compounder thesis weakens.
-7. **Premium valuation history:** Even at A$37, any further deterioration in governance or operational metrics could drive additional downside. The stock is cheap relative to history but still trades at ~18-19x EV/EBITDA.
+7. **Premium valuation history:** Even after the rebound to ~A$61, any further deterioration in governance or operational metrics could drive additional downside, now from a price that discounts less of the governance risk. The stock is cheap relative to its 20-30x EV/Revenue history but now trades at ~27-29x EV/EBITDA, so the multiple cushion against a miss is thinner than at A$37.
 8. **Competitive disruption:** SAP, Oracle, or AI-native startups building logistics platforms. Manhattan Associates, Kinaxis, and project44 in adjacent segments. Descartes continuing acquisitive expansion.
 9. **Trade volume cyclicality:** Transaction-based revenue ties to global freight volumes. Recession, decoupling, or reshoring reduces the transaction base.
 10. **Customer concentration:** Top 10 customers ~25% of revenue, top 20 ~33% (FY2024). Less concentrated than feared but trending higher as forwarder consolidation continues. Pricing pressure risk increases as top customers grow.
@@ -471,6 +471,18 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 - [[Research/2026-08-15 - WTC - Stress Test]]: HIGH monitoring; no triggers; ASIC/governance; /status followup
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $15.7B→$15.1B (Δ-3.7). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $47.14→$46.99 (Δ-0.3). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $13.9B→$15.7B (Δ13.1). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $41.05→$41.72 (Δ1.6). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $39.77→$41.05 (Δ3.2). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261029-013328)]]
 
@@ -540,3 +552,9 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 
 ### 2026-08-27
 - Status change: monitoring → active — watchlist coverage-tier review; conviction unchanged (high).
+
+### 2026-12-02
+- Numbers refresh: 2 metrics updated, 2 material. Largest Δ: Market Cap $15.1B→$20.4B (+35.0%); Stock Price $45.31→$61.10 (+34.8%). Native-unit refresh, cell currency symbol kept as written. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 5 clusters updated across 12 locations in 6 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap reconciled across 6 locations. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-deepen-metrics-sync 2026-12-02-215119)]]

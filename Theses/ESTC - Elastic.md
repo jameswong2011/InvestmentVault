@@ -7,7 +7,7 @@ conviction: low
 sector: Cybersecurity
 ticker: ESTC
 source: Elastic Q1 FY27 earnings (27 Aug 2026), https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Reports-First-Quarter-Fiscal-2027-Financial-Results/default.aspx
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # ESTC — Elastic
@@ -113,11 +113,11 @@ Live-book transmission: PANW is a holding, and Elastic is already named in that 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $11.2B | $99.91 close 28 Aug 2026 (+19.3% on the Q1 print); ~105.1M shares out; 52-week $42.05–$108 |
+| Market Cap | $8.5B | $99.91 close 28 Aug 2026 (+19.3% on the Q1 print); ~105.1M shares out; 52-week $42.05–$108 |
 | EV / Revenue | 5.14 | EV $9.64B (cash $1.46B, debt $571M); TTM revenue ~$1.80B; FY27 midpoint $2.004B |
 | Revenue Growth | +17.3% | Q1 FY27 $478M; FY27 guide 15.2% total, 17.4% sales-led; FY26 was $1.739B +17% |
 | Gross Margin | 75.5% | Subscription nGAAP ~81%; GAAP GM −220 bps YoY on cloud mix (subscription COGS +32% vs revenue +15%) |
-| FCF Yield | ~3.1% | Q1 adj. FCF $143M (30% margin, includes $13M restructuring cash); FY27 adj. FCF margin 21.5% ≈ $430M |
+| FCF Yield | ~4.3% | Q1 adj. FCF $143M (30% margin, includes $13M restructuring cash); FY27 adj. FCF margin 21.5% ≈ $430M |
 | nGAAP op. margin | 16.2% Q1 → ~19.4% FY27 | FY29 target ~25%; GAAP OM −5% Q1, guided positive from Q2 |
 | NER | 111% | Four-quarter trailing; 112% prior quarter; $100k+ cohort is 90% of sales-led |
 | cRPO / RPO | $1.15B / $1.85B | +21% / +27% YoY; second consecutive quarter of ~20% CC cRPO |
@@ -194,6 +194,18 @@ The +19% print was a duration re-rate on a 60-basis-point raise, and the stock a
 - [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]] — Cloudflare AI Search: free-tier, self-serve hybrid retrieval aimed at greenfield RAG; 1M files/instance (500K hybrid); keyword engine "has limits" at large stores
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: FCF Yield ~4.1%→~4.3% (Δ0.22). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~3.8%→~4.1% (Δ0.3). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $9.5B→$9.2B (Δ-3.6). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $11.2B→$9.5B (Δ-15.2). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $10.3B→$11.2B (Δ8.7). Snapshot: [[_Archive/Snapshots/ESTC - Elastic (pre-numbers 20261029-013328)]]
 

@@ -7,7 +7,7 @@ conviction: high
 sector: Video Streaming
 ticker: NFLX
 source: Multi-source synthesis (Claude, Gemini Canvas, web research April 2026)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 3477
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 3477
 
 ## Summary
 
-325M subscribers, $45.2B FY2025 revenue (+16% YoY), operating margins expanding from 21% (2023) to 29.5% (2025, 31.5% guided 2026). Netflix now monetizes attention through three engines: subscriptions (March 2026 hikes to $26.99 Premium/$19.99 Standard/$8.99 Ad-tier), advertising ($1.5B in 2025, targeting $3B in 2026 with in-house ad tech and only ~45% fill rate), and live events (WWE Raw $5B/10-year deal, NFL Christmas games, boxing). The WBD walkaway ($82.7B TEV, $2.8B breakup fee pocketed, $8B buyback resumed) signals management focused on organic growth over empire-building. At ~$78 post-split (~$325B market cap, ~22x forward P/E), the ~26% de-rate from ~$106 (a bounce from the July ~$73 print, not a re-rate) has cheapened the same three-engine model, international content moat across 50+ countries, and 2030 targets ($80B revenue, ~38.5% operating margin): strengthening, not weakening, the case that the profitability trajectory (not subscriber counts) is underappreciated.
+325M subscribers, $45.2B FY2025 revenue (+16% YoY), operating margins expanding from 21% (2023) to 29.5% (2025, 31.5% guided 2026). Netflix now monetizes attention through three engines: subscriptions (March 2026 hikes to $26.99 Premium/$19.99 Standard/$8.99 Ad-tier), advertising ($1.5B in 2025, targeting $3B in 2026 with in-house ad tech and only ~45% fill rate), and live events (WWE Raw $5B/10-year deal, NFL Christmas games, boxing). The WBD walkaway ($82.7B TEV, $2.8B breakup fee pocketed, $8B buyback resumed) signals management focused on organic growth over empire-building. At ~$61 post-split (~$251B market cap, ~17x forward P/E), the ~42% de-rate from ~$106 (through the July ~$73 print, so the compression has extended rather than bounced) has cheapened the same three-engine model, international content moat across 50+ countries, and 2030 targets ($80B revenue, ~38.5% operating margin): strengthening, not weakening, the case that the profitability trajectory (not subscriber counts) is underappreciated.
 
 ## Key Non-consensus Insights
 
@@ -178,9 +178,9 @@ Cumulative pricing increases of 30–35% over four years with negligible permane
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $61.72 | Post 10-for-1 split (Nov 2025) |
-| Market Cap | ~$257B |  |
-| Forward P/E | ~17.2x | vs Media industry median 13.7x |
+| Stock Price | $61.02 | Post 10-for-1 split (Nov 2025) |
+| Market Cap | ~$251B |  |
+| Forward P/E | ~17.0x | vs Media industry median 13.7x |
 | EV/Revenue (FY2026E) | ~8.7x | Based on $51.2B midpoint |
 | FY2025 Revenue | $45.2B | +16% YoY (+17% FX-neutral) |
 | FY2026 Revenue Guide | $50.7–51.7B | +12–14% YoY |
@@ -189,7 +189,7 @@ Cumulative pricing increases of 30–35% over four years with negligible permane
 | FY2025 FCF | ~$8B | FY2026 guide: ~$11B |
 | Revenue Growth (FY2026E) | 12–14% | Decelerating from 16% in FY2025 |
 | Gross Margin | ~50.7% | Content spend ~45% of revenue |
-| FCF Yield | ~4.4% | On ~$325B market cap |
+| FCF Yield | ~4.5% | On ~$251B market cap |
 | Subscribers | 325M+ | Milestone reporting only (no quarterly disclosure) |
 | Monthly Churn | ~1.8% | vs industry avg 5.5%; competitors 5–7% |
 | Ad Revenue | $1.5B (FY2025) | Targeting ~$3B in FY2026, $9B by 2030 |
@@ -234,7 +234,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, game
 2. **YouTube and TikTok attention competition**: Video-native platforms with larger, free-tier user bases and superior recommendation/discovery loops for younger demographics.
 3. **Disney bundle threat**: Combined Disney streaming portfolio exceeding Netflix's US market share, with franchise IP and adjacent monetization (parks, merchandise) that Netflix cannot replicate.
 4. **Content cost inflation**: Korean IP pushback, new residual structures, rising talent costs, and management guidance that $20B is "not anywhere near ceiling."
-5. **Valuation compression**: the ~32x→~22x forward P/E de-rate has already delivered much of this correction; at ~22x, further downside requires a genuine miss on margin expansion or 11%+ revenue growth rather than the premium-multiple unwind the thesis feared.
+5. **Valuation compression**: the ~32x→~17x forward P/E de-rate has already delivered most of this correction; at ~17x (against a media industry median of 13.7x), further downside requires a genuine miss on margin expansion or 11%+ revenue growth rather than the premium-multiple unwind the thesis feared.
 6. **Regulatory**: EU content quotas, Korean producer rights campaigns, DOJ antitrust scrutiny (post-WBD review), digital services taxes (Brazil, EU), and data privacy regulations affecting ad targeting.
 7. **Ad business execution**: In-house ad tech is less than one year old; CPM sustainability at scale, DSP integration depth, and fill rate expansion are all unproven at the targeted $9B by 2030 level.
 8. **Live events ROI uncertainty**: WWE Raw ($500M/yr), NFL, and boxing are expensive rights deals whose churn-reduction ROI is unmeasured and undisclosed.
@@ -259,6 +259,18 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, game
 - [[Theses/SPOT - Spotify]]: Parallel "entertainment utility" thesis; audio vs video churn dynamics, ad monetization gap comparison
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: FCF Yield ~4.6%→~4.8% (Δ0.17). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: FCF Yield ~4.4%→~4.6% (Δ0.24). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: FCF Yield ~4.3%→~4.4% (Δ0.08). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~17.2x→~17.7x (Δ2.9). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Stock Price $65.60→$61.72 (Δ-5.9). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261029-013328)]]
 
@@ -324,3 +336,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, game
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: ads/games/live priced; 2009 culture deck is consensus); [MC-7] 16k headcount tests ossification of the keeper-test form. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-02
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~16.2x→~17.0x (+5.1%). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 3 locations in 3 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap / Forward P/E reconciled across 1 locations. Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-deepen-metrics-sync 2026-12-02-215119)]]

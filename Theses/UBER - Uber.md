@@ -7,7 +7,7 @@ conviction: high
 sector: Mobility & Ridesharing
 ticker: UBER
 source: Multi-source synthesis (Claude, ChatGPT, Grok, web research)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 5981
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 5981
 
 ## Summary
 
-Capital-light platform monopoly disguised as a rideshare company. At ~$76 (~$155B market cap), ~25% below the October 2025 ATH and still under the $77.60 200-day, despite record results: $10.1B TTM FCF (6.5% yield), 20%+ gross bookings growth, expanding margins in every segment. At ~23x FY2026E / ~18x NTM earnings and PEG 0.7, the market still prices a mature utility rather than an accelerating multi-sided platform: the $70→$76 bounce repaired the 52-week drawdown (now −16%), it did not re-rate duration. Uber One (46M members), $2.5B+ advertising run-rate, and asset-light AV strategy (25+ partnerships across 10+ live cities, $1.25B Rivian deal for 50,000 exclusive robotaxis) create structural advantages not reflected in the price. Key debate: whether Uber's AV distribution strategy entrenches dominance or vertically integrated players (Waymo, Tesla) bypass the platform.
+Capital-light platform monopoly disguised as a rideshare company. At ~$66 (~$135B market cap), ~34% below the October 2025 ATH ($100 close) and under the $77.60 200-day, despite record results: $10.1B TTM FCF (6.5% yield), 20%+ gross bookings growth, expanding margins in every segment. At ~19.6x FY2026E earnings and a PEG below 1.0, the market still prices a mature utility rather than an accelerating multi-sided platform: the $70→$76 bounce has fully retraced to ~$66, below the $70 Aug-6 print, so the de-rating of duration has resumed rather than been repaired. Uber One (46M members), $2.5B+ advertising run-rate, and asset-light AV strategy (25+ partnerships across 10+ live cities, $1.25B Rivian deal for 50,000 exclusive robotaxis) create structural advantages not reflected in the price. Key debate: whether Uber's AV distribution strategy entrenches dominance or vertically integrated players (Waymo, Tesla) bypass the platform.
 
 ## Key Non-consensus Insights
 
@@ -173,10 +173,10 @@ This orchestration position becomes more valuable, not less, in an AV future, be
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $64.88 | ~25% below Oct 2025 ATH ($100 close / $102 high); −7% YTD; −16% 52w; still under $77.60 200-day |
-| Market Cap | ~$133B | 2.04B shares outstanding |
-| Forward P/E | ~19.3x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x |
-| EV/Revenue | ~2.7x | TTM on $55.2B; ~2.8x on FY2026E $57.9B |
+| Stock Price | $65.96 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
+| Market Cap | ~$135B | 2.04B shares outstanding |
+| Forward P/E | ~19.6x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x was measured at the $76 mid-August print and is not refreshed |
+| EV/Revenue | ~2.6x | TTM on $55.2B; ~2.5x on FY2026E $57.9B |
 | Adj. EBITDA Growth | +35% | FY2025 adj. EBITDA $8.7B |
 | Annual FCF | ~$10.1B | TTM; 6.5% yield; Q2 2026 $2.8B |
 | Q4 2025 Revenue | $14.4B | +20% YoY |
@@ -274,6 +274,18 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang census: Waymo ≥500k paid rides/week in 15 US cities; Tesla paid robotaxi in parts of TX/FL [1×: Damnang]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$141B→~$132B (Δ-6.7). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $70.05→$68.81 (Δ-1.8). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $66.60→$70.05 (Δ5.2). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $64.88→$66.60 (Δ2.7). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~20.4x→~19.3x (Δ-5.4). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261029-013328)]]
 
@@ -346,3 +358,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 
 ### 2026-10-25 (/sync)
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]]: weak match — supports Insight 'Waymo disintermediation evidenced' (autonomy layer commercial and operator-owned) — conviction unchanged.
+
+### 2026-12-02
+- Numbers refresh: 4 metrics updated (3 FMP, 1 web: EV/Revenue via stockanalysis.com), 0 material. Largest Δ: Forward P/E 19.1x→19.6x (+2.7%). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 5 locations in 2 sections (all via refreshed Key Metrics table) (EV/Revenue input via stockanalysis.com, per Numbers refresh). Largest: Stock Price / Market Cap reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-deepen-metrics-sync 2026-12-02-215119)]]

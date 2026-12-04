@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: CBRS
 source: Cerebras Systems S-1 / IPO prospectus (Apr–May 2026); Q1 2026 results (23 Jun 2026); web research 2026-07-09
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 22515
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 22515
 
 ## Summary
 
-Cerebras is a leveraged, binary bet on one proposition: that the reasoning/agentic era shifts AI value from training FLOPS to decode speed, and that its wafer-scale, SRAM-only architecture is the structurally correct, and, after Nvidia absorbed Groq, the last independent, way to win the fast-inference tier. This is not an "Nvidia-killer" thesis, and Cerebras is not one. The non-consensus angle is that the market lumps CBRS with the dead-challenger pile (Graphcore/Nervana/Habana/SambaNova) and caps it at "<1% share forever," while the competitive field just thinned and the architecture's core liability (SRAM capital inefficiency) is precisely what makes it the latency leader where value is migrating. Against that sits a genuinely ugly cap table of risks: 86% of 2025 revenue from two Abu Dhabi entities, a $24.6B backlog that is ~85% a single customer (OpenAI) backend-loaded to 2028+, no ecosystem moat, cash losses, a 75x R&D disadvantage to Nvidia, and ~100x trailing sales into a mid-November 2026 lockup cliff. This is a barbell-convex, venture-stage position in public-market clothing, sized small or not at all; it is not a compounder. SuperNova / CS-4 (August 2026) is a same-silicon clock-and-rack refresh that can double token revenue at similar hardware spend while leaving the 44GB SRAM-capacity wall intact — a manufacturability print, not a WSE-4 capital-efficiency print. Conviction starts **low**.
+Cerebras is a leveraged, binary bet on one proposition: that the reasoning/agentic era shifts AI value from training FLOPS to decode speed, and that its wafer-scale, SRAM-only architecture is the structurally correct, and, after Nvidia absorbed Groq, the last independent, way to win the fast-inference tier. This is not an "Nvidia-killer" thesis, and Cerebras is not one. The non-consensus angle is that the market lumps CBRS with the dead-challenger pile (Graphcore/Nervana/Habana/SambaNova) and caps it at "<1% share forever," while the competitive field just thinned and the architecture's core liability (SRAM capital inefficiency) is precisely what makes it the latency leader where value is migrating. Against that sits a genuinely ugly cap table of risks: 86% of 2025 revenue from two Abu Dhabi entities, a $24.6B backlog that is ~85% a single customer (OpenAI) backend-loaded to 2028+, no ecosystem moat, cash losses, a 75x R&D disadvantage to Nvidia, and ~33x EV/sales (~35x trailing sales) with the mid-November 2026 lockup cliff now behind it. This is a barbell-convex, venture-stage position in public-market clothing, sized small or not at all; it is not a compounder. SuperNova / CS-4 (August 2026) is a same-silicon clock-and-rack refresh that can double token revenue at similar hardware spend while leaving the 44GB SRAM-capacity wall intact — a manufacturability print, not a WSE-4 capital-efficiency print. Conviction starts **low**.
 
 ## Key Non-consensus Insights
 
@@ -31,7 +31,7 @@ Cerebras is a leveraged, binary bet on one proposition: that the reasoning/agent
 
 ## Outstanding Questions
 
-**1. Is the $24.6B backlog revenue or optionality?** Is the OpenAI RPO take-or-pay or capacity-contingent, and what are the off-ramps? Only 15% recognizes inside 24 months: what milestones gate the ~85% sitting in 2028+? *Answered by: OpenAI recognition prints across FY26–27; MRA terms in the first 10-K.*
+**1. Is the $24.6B backlog revenue or optionality?** Is the OpenAI RPO take-or-pay or capacity-contingent, and what are the off-ramps? Only 15% recognizes inside 24 months: what milestones gate the ~85% sitting in 2028+? *Answered by: OpenAI recognition prints across FY26–27; MRA terms in the first 10-K.* *Partly answered 2026-11-15, in the bears' favour:* full deployment of the initial OpenAI cloud capacity slipped from early to mid-2027 (Q4 cloud revenue flat q/q); customers can cancel capacity allocations if delivery delays exceed 90 days; Morgan Stanley estimates delay-related penalty credits cut RPO by a net $600–900M [1×: 456X citing MS] ([[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]]). The backlog is capacity-contingent with off-ramps, not pure take-or-pay.
 
 **2. Are the UAE contracts arm's-length or sovereign-financing arrangements, and do they collect?** MBZUAI is ~78% of AR. What is realized cash-from-customers vs. revenue recognized, and the DSO trend? *Answered by: cash-collection cadence, related-party footnotes.*
 
@@ -168,11 +168,11 @@ The fixed-cost penalty is (F/N) per request. Using the earlier **$0.003405** WSE
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$26.4B | Down ~54% from 14 May 2026 ATH $386 / ~$95B first-day peak; IPO raised ~$6B (largest semiconductor IPO on record) |
-| EV/Revenue | ~54.8x | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
+| Market Cap | ~$26.5B | Down ~70% from 14 May 2026 ATH $386 (~$117 live) and ~72% from ~$95B first-day peak market cap; IPO raised ~$6B (largest semiconductor IPO on record) |
+| EV/Revenue | ~32.9x | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
 | Revenue Growth | +75.7% YoY | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
-| Gross Margin | 34.8% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
-| FCF Yield | -2.9% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
+| Gross Margin | 29.6% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
+| FCF Yield | -5.3% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
 
 Supplemental: RPO $24.6B (≈48x FY25 revenue; 15% ≤24mo / 43% mo25–48 / 42% post-2029). Cash $701.7M (YE25). Analyst avg 12-mo PT ~$291 (range $209–$340), 10 buy / 0 sell.
 
@@ -210,13 +210,14 @@ At ~100x trailing sales into a mid-November 2026 lockup that releases 60M+ (up t
 *Thesis risks (the investment case is wrong):*
 - **Customer concentration / related-party**: 86% UAE, ~78% of AR in MBZUAI; export-control action or sovereign budget shift impairs the majority of revenue.
 - **OpenAI backlog is optionality, not revenue**: slippage, downward renegotiation, or OpenAI in-house silicon collapses the $24.6B anchor.
+  - *2026-11-15 delay mechanics quantified* ([[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]]): OpenAI cloud full deployment early → mid-2027; >90-day delay cancellation right; −$600–900M net RPO from penalty credits [1×: MS via 456X]. Hardware is improving at the same time: Q4 core revenue guide $320M midpoint (+38.6% q/q), core GM 41% → 48%, FY core $940–960M, Oracle shipments begun [1×].
 - **No durable moat**: Nvidia/AWS/Google replicate fast decode; 75x R&D disadvantage; the speed edge commoditizes to a price-competitive tier.
 - **Margins never inflect**: pass-through revenue inflates the top line without economics; cloud GM fails to stabilize; profitability stays out of reach.
 - **TSMC single-source, no LTA**: allocation squeeze behind Apple/Nvidia in the N3/N2 queue directly misses backlog milestones.
 - **Parametric yield gates hardware supply and GM, not demand**: every WSE wafer must pass at all 84 reticles with no discard or down-bin lever and no cheap pre-assembly system test, so shippable CS systems and hardware GM are set by product-level yield; CS-4's enclosure (power delivery, cooling) is the first relief valve, while finer voltage/clock domains (DVFS, decoupled clocks, PVT-tolerant cells) can only arrive with WSE-4. IA puts the hardware revenue/GM inflection at H1 2027 [1×: IA, partly the author's guesses] ([[Research/2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive]]).
 
 *Position risks (thesis right, stock still falls):*
-- **Lockup supply cliff (Nov 2026)** into a stock already −54% from peak; ~100x sales leaves no margin for a miss.
+- **Lockup supply cliff (Nov 2026)** released into a stock now ~70% below its $386 peak; ~33x EV/sales is a third of the stated ~100x but still leaves little margin for a miss.
 - **AI-capex frenzy unwind (Perez turning point)** de-rates all frenzy-phase infrastructure builders regardless of company execution.
 
 *Governance risk:*
@@ -287,8 +288,27 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 
 - [[Research/2026-10-08 - CBRS FORM - Damnang Cerebras Mass Production Challenges - deep-dive]] — Damnang: marketing 164×/spare-PE util ≠ shipment yield; binding metrics = post-repair wafer pass at target bin + repair/test cost/good wafer; cluster/parametric/Turbo tighten timing
 - [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]] — Oracle to offer Google TPUs in OCI from 2027 ('multi-year, multi-gigawatt', unsized) plus Cerebras CS-4 and SambaNova SN50 (GPU prefill / RDU decode); first non-Google hyperscale TPU channel
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]] — Semi Doped 28 Oct roundup: Broadcom $63B Anthropic XPU RVS reframed as collateral quality (custom-XPU resale market is a handful of buyers vs merchant GPU); CXMT HBM3E at 20–30% yield, China-only, 4F² vs SK hynix EUV 6F²; SK hynix $75B return programme (Bloomberg $45B, unreconciled); Oracle adds TPU/Cerebras/SambaNova for 2027 plus expanded Vera Rubin; SEMCO 8x AI MLCC demand and ABF pricing lever; ASMI 2027 target +~24% [1×: Semi Doped]
+- [[Research/2026-10-28 - CBRS NVDA AMD MRVL - Irrational Culper Research vs Cerebras Neutral Engineering View - news]] — Irrational Analysis on Culper's Cerebras short: reliability physics wrong (power draw cannot yield an electromigration lifetime, so the 1.5–2.5yr figure is unsupported), economics largely right (fixed-price OpenAI contract, dummy load destroys inference COGS, 1.5–3→3–5yr useful-life change pre-IPO, manufacturability unproven); CS-4 hardware GM in ~6 months is the test [1×: Culper via IA]
+- [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]] — Vik's: perf/W becomes the axis when power binds (Jalapeño, d-Matrix, Qualcomm, Taalas); Cerebras not named
+- [[Research/2026-11-12 - MU 000660 DRAM LRCX AMAT KLAC ASML - Damnang When Will Next Generation DRAM Make Economic Sense - deep-dive]] — Damnang expert call: wafer-scale SRAM reduces, not removes, external-memory dependence; oversize models still need external memory and cross-system links [1×: Damnang]
+- [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]] — Semi Doped Daily 13 Nov: DOJ probes incl. an antitrust probe aimed at Nvidia itself [1×: Semafor]; ≥4 export bills (overseas GPU-rental ban, allied tool pressure) aimed at the NDAA; SemiAnalysis >1.5GW restricted Nvidia chips in China [1×]; Huang testimony expected before Thanksgiving; AMAT 2027 WFE >+30% vs bullwhip caveat; Cisco FQ1 $18.5B, hyperscaler AI target $9B; Nebius/Cerebras both blame land/power/construction; Advantest 10,000 testers/yr pulled to end-2027 [Nikkei; Digitimes]; Samsung in talks to buy Modine [1×: Bloomberg]; Marvell adds Lam CFO Bettinger to board
+- [[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]] — 456X Evening Brief 13 Nov: Q4 core revenue guide $320M (+38.6% q/q), core GM 41% → 48%; OpenAI cloud full deployment slipped to mid-2027; >90-day cancel clause; MS −$600–900M RPO penalty credits [1×]
+- [[Research/2026-11-18 - NVDA 000660 DRAM SNDK 285A LRCX MRVL - Semi Doped Daily Update November 18 - news]] — Semi Doped 18 Nov: Nvidia FQ3 FY27 $115.8B (vs ~$109B), Q4 guide $130B ±3% ex-China DC, FY28 growth ~75%, GM 74.8% → 71–72% 'bottom'; supply commitments $390B (mainly multiyear memory), inventory $39.7B; licensed Hopper China shipments stopped; TrendForce HBM avg price +122% 2027, no DRAM decline in 2027, NAND contract down from Q2 2027; Credo–Marvell AEC settlement; Lam Taiwan centre.
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$23.6B→~$19.0B (Δ-19.7). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 2 material. Largest Δ: FCF Yield -3.5%→-6.7% (Δ-3.24). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$22.2B→~$21.2B (Δ-4.4). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$26.4B→~$22.2B (Δ-16.1). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$26.8B→~$26.4B (Δ-1.5). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261029-013328)]]
 
@@ -376,3 +396,31 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 
 ### 2026-10-28
 - [[Research/2026-10-28 - NVDA MRVL ORCL CBRS - Oracle Expands OCI Accelerator Options Google TPUs Cerebras SambaNova 2027 - news]]: named 2027 hyperscale channel (OCI CS-4) but no customer or volume → consistent with 'conversion unproven' — conviction unchanged (low).
+
+### 2026-10-31
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]]: OCI channel from 2027 directionally helps the HIGH leg (UAE concentration <50%) but no revenue/capacity disclosed, so not testable; ~10% share move is sentiment — conviction unchanged (low).
+- [[Research/2026-10-28 - CBRS NVDA AMD MRVL - Irrational Culper Research vs Cerebras Neutral Engineering View - news]]: IA splits the Culper short: reliability physics wrong (1.5–2.5yr lifetime from power draw is unsupported — NOT propagated as evidence), economics largely right (fixed-price OpenAI contract, dummy-load inference COGS, 1.5–3→3–5yr useful-life change pre-IPO, manufacturability) → challenges the cloud-GM recovery path in → HIGH; supports the parametric-yield Risk. ⚠️ OpenAI warrant/recognition figures conflict: thesis ~10% / 15% in 24mo vs Culper screenshot 33.4M shares (~12% FD) / ~22% in 24mo to 30 Jun 2028 [1×: Culper via IA] — thesis numbers NOT overwritten pending S-1/10-Q check. Proposal: add useful-life restatement/impairment as a candidate → LOW observable — conviction unchanged (low).
+
+### 2026-11-11
+- [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]]: Weak match — the purpose-built-inference / perf-per-watt argument supports the efficiency-premium framing, but Cerebras is not named and no data is given — conviction unchanged (low).
+
+### 2026-11-12
+- [[Research/2026-11-12 - MU 000660 DRAM LRCX AMAT KLAC ASML - Damnang When Will Next Generation DRAM Make Economic Sense - deep-dive]]: Contests any HBM-replacement reading of CBRS, consistent with Cerebras's own framing; no trigger touched — conviction unchanged (low).
+
+### 2026-11-14
+- [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]]: Q3 core revenue $231M (+70%), a beat; Microsoft added as third hyperscaler (after AWS, Oracle) — directional help for the HIGH UAE-concentration leg (no mix figure). ⚡ Trigger touch (flag only): admits it is behind on OpenAI's first capacity tranches, back on schedule 2H27 → LOW 'OpenAI recognition slips two consecutive quarters' touched, not fired (one admission, no recognition figure) [1×: Cerebras via Semi Doped] — conviction unchanged (low); primary Q3 ingest recommended.
+
+### 2026-11-15
+- [[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]]: OpenAI cloud deployment slips to mid-2027 with a >90-day cancel clause and a $600–900M RPO haircut (OQ #1 partly answered toward 'optionality'; Risks sub-bullet), while core hardware guidance and margin improve; HIGH leg (≥~$300M OpenAI revenue by FY27) pressured and LOW leg (OpenAI recognition slipping two quarters) evidence-touched — headwind, conviction unchanged (low).
+
+### 2026-11-18
+- Cross-thesis signal via [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]]: the assumption that OpenAI's >$20B / 750 MW commitment is firm, incremental demand is contradicted by NVDA-sector evidence — Altman says several new chip companies are booking the same foundry each assuming they win most OpenAI/Anthropic orders, and SemiAnalysis cut 2028/2030 accelerator spend −28%/−40% on slower frontier-lab revenue growth. Review §Risks/§Bear Case (OpenAI concentration, RPO take-or-pay question).
+
+### 2026-11-19
+- [[Research/2026-11-18 - NVDA 000660 DRAM SNDK 285A LRCX MRVL - Semi Doped Daily Update November 18 - news]]: disaggregated inference in production with AMD handling prefill — low signal, conviction unchanged (low).
+
+### 2026-12-02
+- Numbers refresh: 3 metrics updated, 3 material. Market cap ~$19.0B→~$26.5B (+39%); EV/Revenue 54.8x→32.9x (-40%); FCF yield -7.3%→-5.3%. Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 2 clusters updated across 3 locations in 3 sections (all via refreshed Key Metrics table). Largest: EV/Revenue reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-deepen-metrics-sync 2026-12-02-215119)]]

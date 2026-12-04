@@ -8,7 +8,7 @@ sector: Optical Networking & Photonics
 ticker: SIVE
 fmp_symbol: SIVE.ST
 source: Multi-source synthesis (Sivers press releases, semiconductor-today, Morningstar, Stockanalysis, Simply Wall Street, ad-hoc-news, semiconductor-today, GlobalEquityBriefing, semianalysis, web research May 2026)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 4747
 ---
 
@@ -122,11 +122,11 @@ The InP laser source stack stratifies into four tiers, each operating at differe
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $7.1B | SEK 27.32 close 28 Aug 2026 × ~339.4m shares; 24% print-day drop from SEK 36.16. 52-week 2.85–110. [web: stockanalysis.com] |
+| Market Cap | $3.5B | SEK 27.32 close 28 Aug 2026 × ~339.4m shares; 24% print-day drop from SEK 36.16. 52-week 2.85–110. [web: stockanalysis.com] |
 | EV/Revenue (TTM) | ~35.9x | SEK 9.27B mcap / SEK 270.9m TTM sales. FY25 restated in the Q2 report as SEK 302.8m (was 306.6m in the May thesis). Debt-free from August. [web: stockanalysis.com] [IR] |
 | Revenue Growth | +24.7% YoY | Q2 SEK 53.8m (61.4); H1 SEK 115.6m (144.3). Product/HW +13% (+18% FX). Photonics Q2 -8% / H1 -23%; Wireless Q2 -14% / H1 -19%. Pipeline $1.2bn July, +268% vs YE25, non-binding 2026-2030. [IR] |
 | Gross Margin | 41.5% | Gross profit SEK -19.7m on SEK 53.8m (COGS 73.4). Social-security remeasurement SEK 42.9m sits in opex, so this is not just an option-charge artefact. Adj. EBITDA SEK -35.5m (-20.9). [IR] |
-| FCF Yield | -2.3% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
+| FCF Yield | -4.6% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
 
 ## Management and culture
 
@@ -246,7 +246,21 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited pu
 - [[Research/2026-08-15 - SIVE - Stress Test]]: already LOW; three HIGH legs failing; do not promote
 - [[Research/2026-08-31 - SIVE - Q2 Print Catalysts Deep Dive]]: Q2 27 Aug print + X Intel conversion tape; CLOSE (e) fired; Jabil/foundry/six-pluggables are dated IR not hyperscaler POs
 - [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]] — SEMIVISION (TE-aligned): external-laser NPO as the serviceable architecture; no laser die supplier named
+- [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]] — Semi Doped 25 Nov: AOI second hyperscaler deal includes ~$0.7B laser diodes 2028–29, partly for CPO light sources (cross-thesis signal)
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -3.8%→-4.6% (Δ-0.82). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $5.3B→$4.3B (Δ-19.5). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $5.7B→$5.3B (Δ-7.1). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $7.1B→$5.7B (Δ-19.0). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $7.6B→$7.1B (Δ-6.6). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261029-013328)]]
 
@@ -312,3 +326,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited pu
 
 ### 2026-10-21
 - [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]]: IA says Sivers cannot reach 23 dBm per wavelength; Ayar's laser supply squeeze weakens the ELS demand path — conviction unchanged (low).
+
+### 2026-11-11
+- [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]]: Serviceable external-laser NPO is the architecture that needs DFB arrays — mild directional support; no laser die supplier named, so HIGH (hyperscaler-named CPO ELS qualification, Photonics SEK 200M+) is untouched — conviction unchanged (low).
+
+### 2026-11-26
+- Cross-thesis signal via [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]: the 'only listed pure-play on the CPO External Light Source tier / no hyperscaler-named laser PO yet' framing is contradicted at the margin by AAOI evidence — AOI's second Tier-1 hyperscaler deal includes ~$0.7B of laser diodes in 2028–29, some to power co-packaged optics, so another independent US laser maker now holds a contracted hyperscaler CPO light-source seat ahead of Sivers. Review §Risks/§Bear Case.

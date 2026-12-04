@@ -8,14 +8,14 @@ sector: MLCC & Power Semiconductors
 ticker: 6981
 fmp_symbol: 6981.T
 source: Murata IR FY2026 results + multi-source web research 2026-05-15
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 15060
 ---
 
 # 6981 - Murata Manufacturing
 
 ## Summary
-Consensus models Murata as a saturated passive-components supplier with growth pegged to smartphone units and a slow erosion in commodity MLCC share to Chinese suppliers. The non-consensus read: small-form-factor MLCC mix shift (008004, 0201) into AI server boards and EVs is decoupling Murata's volume and ASP trajectory from smartphone units entirely. A GB200 NVL72 rack consumes ~440,000 MLCCs versus ~1,300 per iPhone: one AI rack equals ~340 smartphones of MLCC content, and Murata holds the dominant share precisely in the small-case parts AI boards require. Add 50% Murata share of EV MLCCs at 3-5x ICE content and the structural unit ramp is more durable than the trailing-multiple price implies. At ¥14.99T market cap (~$97B) and ~64x trailing FY2026 earnings, the market has already re-rated Murata well past the smartphone-cycle name it was priced as at thesis inception (¥4.66T, ~20x); the July ¥17.95T/~77x print de-rated on price (¥9,860→¥8,235), not earnings (FY26 NI still ¥234B), so the AI-server/EV durability case remains a premium already capitalised rather than a catalyst to wait for. The live question is whether mid-60s trailing is still too much to pay for a durability that must compound for years to justify the multiple.
+Consensus models Murata as a saturated passive-components supplier with growth pegged to smartphone units and a slow erosion in commodity MLCC share to Chinese suppliers. The non-consensus read: small-form-factor MLCC mix shift (008004, 0201) into AI server boards and EVs is decoupling Murata's volume and ASP trajectory from smartphone units entirely. A GB200 NVL72 rack consumes ~440,000 MLCCs versus ~1,300 per iPhone: one AI rack equals ~340 smartphones of MLCC content, and Murata holds the dominant share precisely in the small-case parts AI boards require. Add 50% Murata share of EV MLCCs at 3-5x ICE content and the structural unit ramp is more durable than the trailing-multiple price implies. At ¥10.31T market cap and ~35.8x trailing earnings (~44x on FY2026 net income of ¥234B), the market has still re-rated Murata well past the smartphone-cycle name it was priced as at thesis inception (¥4.66T, ~20x), though the multiple has more than halved from the July ¥17.95T/~77x print (¥9,860→~¥5,665) on price rather than earnings (FY26 NI unchanged at ¥234B), so the AI-server/EV durability case is now a partly digested premium rather than a fully capitalised one. The live question is whether mid-30s trailing is still too much to pay for a durability that must compound for years to justify the multiple.
 
 ## Key Non-consensus Insights
 - **AI server MLCC volume swamps smartphone weakness: the math is structural rather than cyclical.** Conventional servers used 1,000-3,000 MLCCs per board. GB200 NVL72 uses ~440,000 per rack across 72 GPUs (≈6,100 MLCCs per accelerator socket including power delivery, decoupling, and CoWoS-S substrate filtering). At NVIDIA's projected ~30k-40k Rubin/Blackwell rack shipments through 2027, AI servers alone add ~15-18 billion MLCC units of annual demand, equivalent to ~12-15% of Murata's current annual MLCC volume on top of the smartphone base. Consensus is modeling MLCC growth at 4-6% off smartphone units; AI design-ins suggest 10%+ unit CAGR through 2028 driven by board-content scaling that does not appear in handset shipment forecasts.
@@ -78,7 +78,7 @@ Consensus models Murata as a saturated passive-components supplier with growth p
 - **Does in-package silicon-capacitor substitution erode Murata's highest-ASP near-die MLCC tier, and has Murata ceded the AI silicon-cap socket to Samsung Electro-Mechanics?** Silicon capacitors (deep-trench/MIM on silicon, ESL ~1-2 orders of magnitude below MLCC) absorb the innermost near-die decoupling role as vertical/backside power delivery pulls decoupling into the package: the 008004/01005 tier (~5,000-10,000 of the 440k rack MLCCs but the 3-5× ASP slice). Murata pioneered the category (IPDiA, 2016; 250nF/mm² in production, roadmap to 4µF/mm²) yet anchored it in medical/aerospace/RF; Samsung Electro-Mechanics signed a ~1.5T KRW (~$1.1B) AI silicon-cap contract (2027-28, undisclosed US AI-chip developer), has supplied Marvell since June 2025, and uniquely bundles MLCC + FC-BGA substrate + silicon cap, the substrate leg Murata lacks. Bounding facts: silicon caps are complementary (cannot replace bulk decoupling; ~$2-3B market vs MLCC ~$15-16B) and Murata retains IPDiA optionality, so the exposure is a slow AI-MLCC ASP-mix haircut + bundling spillover into Murata's AI MLCC sockets rather than a core-thesis break. Answered by: Murata silicon-cap / power-module commentary in FY26-27 earnings; Samsung Electro-Mechanics silicon-cap contract cadence; accelerator teardowns quantifying silicon-cap vs near-die MLCC counts per package.
 
 ## Business Model & Product Description
-Murata Manufacturing makes ceramic-based passive electronic components, predominantly multilayer ceramic capacitors (MLCCs), but also inductors, EMI filters, RF SAW/BAW filters, antennas, connectivity modules (Wi-Fi/BT SoCs sourced + packaged), polymer lithium-ion batteries, MEMS sensors, and piezoelectric devices. Total revenue FY2026: ¥1.83T (+5% YoY). TTM operating margin 18.6% and net margin 13.9% have lifted past the FY2026 17.4% / 12.8% print on mix. The simplest analogy: Murata is to passive components what TSMC is to logic fabrication, the volume leader whose process-control IP in a narrow ceramic chemistry niche compounds over decades, leaving newer entrants two generations behind on yield and reliability at the smallest case sizes.
+Murata Manufacturing makes ceramic-based passive electronic components, predominantly multilayer ceramic capacitors (MLCCs), but also inductors, EMI filters, RF SAW/BAW filters, antennas, connectivity modules (Wi-Fi/BT SoCs sourced + packaged), polymer lithium-ion batteries, MEMS sensors, and piezoelectric devices. Total revenue FY2026: ¥1.83T (+5% YoY). TTM operating margin 19.8% and net margin 13.9% have lifted past the FY2026 17.4% / 12.8% print on mix. The simplest analogy: Murata is to passive components what TSMC is to logic fabrication, the volume leader whose process-control IP in a narrow ceramic chemistry niche compounds over decades, leaving newer entrants two generations behind on yield and reliability at the smallest case sizes.
 
 **Product taxonomy by reported segment** (FY2026):
 
@@ -198,7 +198,7 @@ BYD specifically operates an in-house passive components capability via BYD Elec
 
 The thesis implication runs against surface intuition: as Chinese EV mix premiumizes (Yangwang, Zeekr, Nio, Denza gaining share at the expense of sub-¥100k budget cars), Murata's effective content per Chinese EV rises even if total China-domiciled MLCC volume sees modest pressure. The asymmetric risk: Chinese consumer downshift to budget vehicles compresses Murata's auto exposure faster than headline EV-unit data implies. The asymmetric tailwind: continued Chinese EV premiumization is an underappreciated structural support that sell-side auto-MLCC models price as flat-share.
 
-**Pricing power trajectory:** Strengthening in 008004/0201 (Murata gaining share in growth case sizes); weakening in 1206/0805 (Chinese commoditization advancing). Net effect on Murata: gross margin mix-up because growth-case parts carry 1.5-2x the GM of commodity-case parts. Murata TTM GM at 43.4% (FY2026 42.3%) vs ~28% three years prior: the mix shift is still compounding in the P&L (+110bps since the July print), the cleanest confirmation of the small-case ASP-mix argument.
+**Pricing power trajectory:** Strengthening in 008004/0201 (Murata gaining share in growth case sizes); weakening in 1206/0805 (Chinese commoditization advancing). Net effect on Murata: gross margin mix-up because growth-case parts carry 1.5-2x the GM of commodity-case parts. Murata TTM GM at 44.2% (FY2026 42.3%) vs ~28% three years prior: the mix shift is still compounding in the P&L (+190bps since the July print), the cleanest confirmation of the small-case ASP-mix argument.
 
 **Value chain position:** Murata sits between dielectric raw material suppliers (barium titanate from Sakai Chemical, Toda Kogyo) and module/OEM customers. Murata has integrated upstream into its own dielectric slurry production, which is the principal cost and quality differentiator. The merchant BaTiO₃ market it sits above is a three-firm Japanese oligopoly (Sakai Chemical (~25% merchant share), Nippon Chemical Industrial, and Fuji Titanium) that serves the gap between captive supply and total demand; high-spec sub-100 nm AI-grade powder is increasingly merchant-sourced across the industry, underscored by TDK's April 2026 TDK-NCI Advanced Materials JV (TDK 51% / NCI 49%) locking in merchant powder chemistry rather than fully internalising it. Murata's own move runs the other way: it is deepening captive integration through the MF Material JV (Murata 35% / Fuji Titanium 55% / Ishihara 10%, BaTiO₃ capacity expansion at Nobeoka for 2027 commissioning), reinforcing rather than diluting the in-house-powder moat that anchors the cost/chemistry differentiator. Downstream, Murata sells direct to OEMs (Apple, NVIDIA, Tesla, BYD), to EMS (Foxconn, Pegatron), and through distributors (Arrow, Avnet) for long-tail customers. Direct-to-OEM channels are 50%+ of revenue and carry pricing-power advantages.
 
@@ -239,13 +239,13 @@ Because the capex super-cycle brings capacity online ~18-24 months after the FY2
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥12.20T | TSE: 6981; ~1.82B shares × ¥8,235 |
-| EV/Revenue | 7.2x | EV ~¥14.49T; FY2026 revenue ¥1.83T |
+| Market Cap | ¥10.31T | TSE: 6981; ~1.82B shares × ~¥5,665 |
+| EV/Revenue | 4.8x | EV ~¥8.8T; FY2026 revenue ¥1.83T |
 | Revenue Growth | +5.0% YoY | MLCC segment +12.6%; modules +5%; functional devices -2% |
-| Gross Margin | 43.4% | TTM; up from ~28% three years prior on mix shift (FY2026 42.3%) |
-| Operating Margin | 18.6% | TTM; above FY2026 17.4%; mix still lifting through mid-cycle |
-| FCF Yield | 1.5% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
-| P/E | ~54.0x | On ¥234B FY26 net income; still a steep premium to TDK (~18x), Taiyo Yuden (~16x); 77x→64x is price/cap compression rather than an earnings reset; the AI-MLCC re-rating remains in the price |
+| Gross Margin | 44.2% | TTM; up from ~28% three years prior on mix shift (FY2026 42.3%) |
+| Operating Margin | 19.8% | TTM; above FY2026 17.4%; mix still lifting through mid-cycle |
+| FCF Yield | 2.2% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
+| P/E | ~35.8x | TTM basis (~44x on ¥234B FY26 net income); still roughly twice TDK (~18x) and Taiyo Yuden (~16x); 77x→~36x is price/cap compression rather than an earnings reset; part of the AI-MLCC re-rating remains in the price |
 | ROE | ~10% | Capital-intensive but improving on mix shift |
 | Net Cash | ¥800B | Strong balance sheet enables capex flexibility |
 | Capex / Revenue | ~14% | Persistently high; the cost of the moat |
@@ -309,7 +309,8 @@ Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year hori
 - **Position risk: JPY appreciation.** Murata reports in JPY; ~70% of revenue is non-Japan-billed. A 10-yen JPY appreciation against USD shaves ~150-200bps of reported gross margin. BOJ normalization timing is the primary FX risk.
 - **Thesis risk: AI capex cycle digestion.** If hyperscaler AI capex contracts in 2027-2028 after a 2024-2026 buildout cycle, MLCC unit pull from AI servers decelerates from +30% to single digits. The structural-volume thesis was built off projected NVIDIA/AMD accelerator shipment ramps; a digestion year compresses Murata's growth premium.
 - **Execution risk: Murata's own capex super-cycle, plus shortage cyclicality.** The demand-led FY35 forecast (§Key Metrics) requires Murata to roughly double capex to ~¥550-700B/yr through FY28-32 (capex/revenue ~18-20% vs ~14%) to fund 12-15%/yr capacity growth, a three-way capacity fight against simultaneous EV and smartphone demand. This compresses FCF yield to ~1-2% in the build years and front-loads execution risk (fab-ramp timing, yield at new 008004 lines). The same capex lag creates a 2027-29 shortage that lifts FY28-30 pricing/OP but gives back in FY30-31 as capacity lands, a 2018→2019-style margin round-trip; if AI demand digests mid-shortage, Murata is left holding stranded capacity into a price-give-back. Under-build instead cedes incremental AI demand to Samsung Electro-Mechanics/TDK and reverts the trajectory to ~24% of sales. The capex decision is the central swing between the demand-led (~43% of sales) and supply-capped (~24%) outcomes.
-- **Position risk: Japanese equity drawdowns in risk-off scenarios.** Nikkei tends to underperform global indices in USD risk-off; Murata's ~$97B market cap and large foreign-investor base still amplify drawdowns even when fundamentals are intact, though at ~$97B (re-rated from ~$30B; off the July ~$116B print) the deeper index and passive-flow support still cushions versus the smaller-cap name the thesis first modeled.
+  - **Peak dated by a competitor (added 2026-11-05):** Samsung Electro-Mechanics' CEO told investors the high-capacity MLCC shortage peaks in **H1 2027**, alongside a new ₩880B (~$659M) AI-server deal taking cumulative AI contracts past ₩5T [1×: SEMCO CEO via Semi Doped] ([[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]]). If the peak is H1 2027, H2 2027 is the easing phase, which conflicts with the HIGH leg's '95%+ utilisation through FY2027' and with the shortage-premium path in §Key Metrics. It is one supplier's guidance, and SEMCO has an incentive to talk up contract urgency, not to date a peak early; treat it as the falsifiable date to watch in Murata's FY2027 H2 utilisation and lead-time commentary.
+- **Position risk: Japanese equity drawdowns in risk-off scenarios.** Nikkei tends to underperform global indices in USD risk-off; Murata's ¥10.31T market cap and large foreign-investor base still amplify drawdowns even when fundamentals are intact (the cap is down ~43% from the July ¥17.95T print with FY26 NI unchanged), though at ¥10.31T (re-rated from ¥4.66T at inception) the deeper index and passive-flow support still cushions versus the smaller-cap name the thesis first modeled.
 - **Thesis risk: smartphone unit weakness extends.** If Apple iPhone units stagnate through 2028 and Chinese smartphone share gains stall, ~32% of Murata revenue (smartphones) sees prolonged unit pressure that the AI/EV growth cannot fully offset.
 - **Geopolitical risk: Taiwan/China conflict.** Murata operates production facilities in Taiwan (Murata Electronics Taiwan); a Taiwan Strait conflict disrupts both supply and Asian distribution. Long-tail tail risk but consequential.
 - **Customer concentration risk: Apple at ~25%.** Apple is Murata's largest customer; a strategic shift toward Samsung Electro-Mechanics or in-house passive sourcing (unlikely but non-zero) would meaningfully impact Murata's smartphone segment economics.
@@ -355,10 +356,26 @@ Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year hori
 - [[Research/2026-09-14 - NVDA TSM AMAT - TrendForce Weekly Radar 001 GPU Bottleneck - news]]
 - [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 - [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]] — Semi Doped 28 Oct roundup: Broadcom $63B Anthropic XPU RVS reframed as collateral quality (custom-XPU resale market is a handful of buyers vs merchant GPU); CXMT HBM3E at 20–30% yield, China-only, 4F² vs SK hynix EUV 6F²; SK hynix $75B return programme (Bloomberg $45B, unreconciled); Oracle adds TPU/Cerebras/SambaNova for 2027 plus expanded Vera Rubin; SEMCO 8x AI MLCC demand and ABF pricing lever; ASMI 2027 target +~24% [1×: Semi Doped]
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]] — Semi Doped 30 Oct daily: Nvidia credit support on Nscale's $45B Anthropic contract tied to a ~$35B Nscale IPO (FT); Samsung Q3 ₩107.4T OP with device loss; Intel −23% on guide; TSMC buying 2 AUO fabs for CoWoS; SEMCO 8 MLCC LTAs >₩5T, Murata ¥1T; Hanmi ₩90.8B OP at ~50% margin on TC bonders + SK Hynix decade-alliance plaque
+- [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]] — Semi Doped 2 Nov: SEMCO CEO dates high-capacity MLCC shortage peak to H1 2027; ₩880B AI-server deal, cumulative >₩5T
+- [[Research/2026-11-14 - Semis - Semi Doped Radio With a Suction Pump Frequency Hopping - deep-dive]] — Semi Doped TIL (historical explainer): frequency hopping from the 1942 Lamarr–Antheil patent to Bluetooth; connectivity value sits in implementation/integration [1×]
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥9.19T→¥8.43T (Δ-8.2). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥9.93T→¥9.19T (Δ-7.4). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥10.98T→¥9.93T (Δ-9.5). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 4 metrics updated, 0 material. Largest Δ: FCF Yield 1.5%→2.1% (Δ0.61). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥12.30T→¥12.20T (Δ-0.8). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261029-013328)]]
 
@@ -455,3 +472,21 @@ Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year hori
 
 ### 2026-10-26
 - [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: MLCC lead times 35 wks and SEMCO MLCC ASP +13.9% → LOW-trigger 'lead times <10 weeks' leg moves away from firing (flag only); long lead times are the precondition for 2018-style double-ordering — watch LTAs vs distributor inventory — conviction unchanged (medium).
+
+### 2026-10-31
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]]: SEMCO 8x AI MLCC demand guide and +165% OP support the shortage-rent framing; HIGH leg (≥5,000 MLCC per accelerator on Rubin) touched, not fired (no per-unit number); SEMCO's ABF lever makes it a stronger AI-server design-in competitor — conviction unchanged (medium).
+
+### 2026-11-02
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]]: ¥1T ($6.4B) five-year plan to more than double MLCC output for AI DCs directionally supports the HIGH leg (95%+ utilisation through FY2027), not fired; SEMCO's 8 LTAs (>₩5T) show contract share Murata has not matched; the capacity add is long-dated (#17) — conviction unchanged (medium).
+
+### 2026-11-05
+- [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]]: Risks sub-bullet — SEMCO CEO puts the high-capacity MLCC shortage peak in H1 2027, challenging the HIGH leg's tightness 'through FY2027' (touched, not fired; flag only) — conviction unchanged (medium).
+
+### 2026-11-15
+- [[Research/2026-11-14 - Semis - Semi Doped Radio With a Suction Pump Frequency Hopping - deep-dive]]: Historical colour that Wi-Fi/BT connectivity value sits in implementation and integration; no change to insights or Conviction Triggers — low signal, conviction unchanged (medium).
+
+### 2026-12-02
+- Numbers refresh: 7 metrics refreshed (4 changed, FMP; EV/Revenue and P/E via km/ratios TTM fields), 2 material. Largest Δ: P/E ~54.0x→~35.8x (-33.7%); EV/Revenue 7.2x→4.8x, Market Cap ¥8.43T→¥10.31T. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 5 clusters updated across 7 locations in 5 sections (all via refreshed Key Metrics table). Largest: Market Cap reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-deepen-metrics-sync 2026-12-02-215119)]]

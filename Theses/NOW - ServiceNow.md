@@ -7,7 +7,7 @@ conviction: high
 sector: Enterprise Workflow AI & Automation
 ticker: NOW
 source: Consolidated from ChatGPT, Gemini Canvas, Claude deep-dive, web research
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 5954
 ---
 
@@ -15,7 +15,7 @@ quartr_id: 5954
 
 ## Summary
 
-~$124 post-split (~$128B market cap), down 36% from the July 2025 ~$195 peak. FY2025 revenue $13.28B (+21%), $4.6B FCF (35% margin), 98% renewal rate, Now Assist at $600M ACV. ServiceNow spent $12B+ across seven 2025 acquisitions (Moveworks $2.85B, Armis $7.75B, Veza $1B, data.world, Logik.ai, Quality 360, Cuein) to build a See-Think-Act architecture across the full enterprise. The market prices the 36% peak-drawdown as a "SaaS Reset" and AI seat-compression fear; trailing GAAP P/E has re-expanded to ~77x and TTM EV/Sales to ~9.1x on the $106→$124 bounce. The drawdown remains, the July trough multiples (~50x / ~6.5x) have retraced. ServiceNow's CMDB (20+ years of accumulated enterprise relationship data across millions of CIs at 85% of the Fortune 500) is the ideal substrate for enterprise AI agents rather than legacy infrastructure. The company most threatened by AI is simultaneously best-positioned to monetize it as the governance and orchestration layer enterprises need to deploy AI agents safely at scale.
+~$90.58 post-split (~$94.0B market cap), down ~54% from the July 2025 ~$195 peak. FY2025 revenue $13.28B (+21%), $4.6B FCF (35% margin), 98% renewal rate, Now Assist at $600M ACV. ServiceNow spent $12B+ across seven 2025 acquisitions (Moveworks $2.85B, Armis $7.75B, Veza $1B, data.world, Logik.ai, Quality 360, Cuein) to build a See-Think-Act architecture across the full enterprise. The market prices the ~54% peak-drawdown as a 'SaaS Reset' and AI seat-compression fear; trailing GAAP P/E has compressed to ~64.7x and TTM EV/Sales to ~6.5x as the stock fell from $124 to ~$90.58. The drawdown has deepened: EV/Sales is back at the July trough (~6.5x) while P/E (~64.7x) still sits above the ~50x trough. ServiceNow's CMDB (20+ years of accumulated enterprise relationship data across millions of CIs at 85% of the Fortune 500) is the ideal substrate for enterprise AI agents rather than legacy infrastructure. The company most threatened by AI is simultaneously best-positioned to monetize it as the governance and orchestration layer enterprises need to deploy AI agents safely at scale.
 
 ## Key Non-consensus Insights
 
@@ -116,14 +116,14 @@ The dominant industry narrative in 2026 is whether AI productivity gains for cus
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$158B | Post 5-for-1 split (Dec 18, 2025); stock at ~$124, down ~36% from July 2025 ~$195 peak |
-| EV/Revenue | ~9.8x | TTM; ~8.6x on FY2026 guided ~$15.5B sub rev; multiple re-expanded as $106→$124 outran TTM sales |
+| Market Cap | ~$94.0B | Post 5-for-1 split (Dec 18, 2025); stock at ~$90.58, down ~54% from July 2025 ~$195 peak |
+| EV/Revenue | ~6.5x | TTM; multiple compressed as the fall from $124 to ~$90.58 outran TTM sales growth, returning to the July trough level |
 | Revenue (FY2025) | $13.28B (+21% YoY) | $3.466B Q4 subscription revenue (+19.5% YoY) |
 | Revenue Guide (FY2026) | $15.53-15.57B sub rev | 19.5-20% CC growth; includes ~1pt from Moveworks |
-| Gross Margin | 74.8% | FY2025 GAAP was −1.6pp YoY; TTM has compressed further on mix; hyperscaler shift still a headwind, expected to improve at scale |
+| Gross Margin | 73.1% | FY2025 GAAP was −1.6pp YoY; TTM has compressed further on mix; hyperscaler shift still a headwind, expected to improve at scale |
 | Non-GAAP Op Margin | 31% (FY2025) | Guiding 32% FY2026 (+100bps); "Rule of 55" consistently met |
 | FCF | $4.6B / 35% margin | +34% YoY; Q4 peaked at 57%; guiding 36% margin FY2026 |
-| P/E | ~83.2x | Trailing GAAP; re-expanded toward the 80x historical zone as TTM EPS (~$1.61) lagged the $124 bounce; no longer the ~50x trough |
+| P/E | ~64.7x | Trailing GAAP; compressed from ~77x as the price fell back to ~$90.58; still above the ~50x July trough and below the ~80x historical zone |
 | RPO | $24.3B | +24% YoY; cRPO $11.35B (+21% YoY) |
 | Renewal Rate | 98% | Dollar-based net retention >120% |
 | Now Assist ACV | $600M+ | Targeting $1B+ by end 2026; fastest product launch in company history |
@@ -215,6 +215,21 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (workfl
 - [[Research/2026-07-12 - Enterprise AI Adoption - Gating Factors Critique, 2030 Trajectory, Winners-Losers - synthesis]]: Macro synthesis (adversarial-verified Gemini critique): the binding gate on enterprise AI adoption is workforce/process redesign (organizational, decade-scale), not model capability; NOW's governance/orchestration layer is the beneficiary. Gartner $234B agentic-arbitrage (2026-07-01) reframed as "metamorphosis not apocalypse" (spend redirects to orchestration); ranks NOW a Tier-3 consumption-converted winner (~50% of new ACV non-seat, CFO Apr 2026)
 - [[Research/2026-08-12 - NVDA AVGO MRVL NOW - Damodaran Situational Awareness Blow-up - news]]: Conviction/leverage blow-up framework; positioning hygiene
 ## Log
+### 2026-12-02
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: EV/Revenue ~9.8x→~6.5x (-34%); P/E ~83.2x→~64.7x. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$96.4B→~$92.9B (Δ-3.6). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$103B→~$96.4B (Δ-6.4). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$113B→~$103B (Δ-8.5). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: Market Cap ~$158B→~$113B (Δ-28.3). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Gross Margin 74.8%→74.8% (Δ-0.03). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261029-013328)]]
 
@@ -291,3 +306,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (workfl
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit (Gate 2 fail: ~77× / $30B-2030 already prices conversion); Moveworks/Armis standalone is the fiefdom test. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-03
+- Metrics synced: 3 clusters updated across 6 locations in 2 sections (all via refreshed Key Metrics table). Largest: Stock price / Market Cap / drawdown from peak reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-deepen-metrics-sync 2026-12-02-215119)]]

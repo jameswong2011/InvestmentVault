@@ -11,7 +11,7 @@ conviction: medium
 sector: Video Game Publishing
 ticker: TTWO
 source: Multi-source synthesis (Claude conversation export, RockstarINTEL, web research, earnings transcripts)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 4254
 ---
 
@@ -93,8 +93,8 @@ Take-Two Interactive operates as a holding company for three distinct publisher 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $199.77 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
-| Market Cap | ~$37.4B | ~187M shares |
+| Stock Price | $240.78 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
+| Market Cap | ~$45.1B | ~187M shares |
 | EV/Revenue (TTM) | ~6.0x | FMP km evToSales 7.14x (EV ~$47.8B / TTM GAAP ~$6.69B); stockanalysis 7.07x. Pre-GTA-VI: event multiple rather than finished-publisher |
 | FY2026 Net Bookings | $6.72B | FY2026 actual (+19%); beat $6.65-6.7B guide |
 | FY2026 Q3 Net Bookings | $1.76B | +28% YoY; beat guidance |
@@ -222,6 +222,21 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (live-serv
 - [[Research/2026-04-24 - GTA 6 Creator Economy and FiveM Monetization - web-clip]]: Cfx Marketplace live Jan 12, 2026 ($389.99 bundles); Tebex creators average €5K+/mo within 90 days; Claude-Lua removes scripting barrier (AI-assisted creator TAM expansion)
 
 ## Log
+### 2026-12-02
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $218.14→$240.78 (+10.4%). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261202-214057)]]
+
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $203.93→$218.14 (Δ7.0). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $224.64→$203.93 (Δ-9.2). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $194.99→$224.64 (Δ15.2). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$37.4B→~$36.5B (Δ-2.5). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $205.36→$199.77 (Δ-2.7). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261029-013328)]]
 
@@ -242,4 +257,3 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (live-serv
 
 ### 2026-09-24
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price ~$214→~$207.93 (-2.8%). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20260924-012312)]]
-

@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: MTRS
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # MTRS - Munters
@@ -100,8 +100,8 @@ Listing currency SEK (Nasdaq Stockholm: MTRS). USD figures use MarketScreener's 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share price | $142.15 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
-| Market cap | $25.95B | 182.54M shares outstanding; 184.46M registered, 1.92M treasury at YE2025 |
+| Share price | $127.25 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
+| Market cap | $23.23B | 182.54M shares outstanding; 184.46M registered, 1.92M treasury at YE2025 |
 | Enterprise value | SEK 37.35B | Net debt MSEK 6,684 at Q2; leverage 3.2x adj. EBITDA vs 1.5–2.5 ambition |
 | EV/Revenue | 2.08x | TTM sales MSEK 14,777; 2026E consensus ~MSEK 17.2B |
 | P/E | 47.5x | Street prices a 2027 earnings doubling (EPS ~5.5 → ~10); TTM EPS SEK 2.77–2.78 |
@@ -195,6 +195,18 @@ The Q2 pattern is the 2026–27 pattern: orders stay optically huge because colo
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $140.70→$127.25 (Δ-9.6). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $136.05→$140.70 (Δ3.4). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $137.80→$136.05 (Δ-1.3). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share price $142.15→$137.80 (Δ-3.1). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Gross margin 29.6%→28.7% (Δ-0.94). Native-unit refresh, cell currency symbol kept as written: Share price, Market cap. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261029-013328)]]
 

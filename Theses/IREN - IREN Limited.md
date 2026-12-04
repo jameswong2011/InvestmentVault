@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: IREN
 source: "IREN Q3 FY26 business update (quarter ended 2026-03-31); $9.7B Microsoft AI cloud agreement (Nov 2025, https://iren.com/resources/blog/iren-signs97-billion-agreement-with-microsoft-to-deploy-ai-cloud-infrastructure); NVIDIA strategic partnership + $2.1B share-purchase right (2026-05-07, https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure); July 2026 $2.8B new-contract / >$4B ARR update; vault Mental Models + [[Sectors/Neoclouds & GPU-as-a-Service]]"
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # IREN - IREN Limited
@@ -94,11 +94,11 @@ IREN is the only operator that pairs the landlord's durable owned-power base wit
 ## Key Metrics
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$11.0B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
+| Market Cap | ~$5.0B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
 | EV/Revenue | ~23.4x | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
 | Revenue Growth | +41.1% YoY | Total revenue lumpy (BTC wind-down offsets AI ramp): Q2 FY26 $184.7 M → Q3 FY26 $144.8 M |
-| Gross Margin | ~68.9% | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
-| FCF Yield | -18.2% | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
+| Gross Margin | ~73.4% | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
+| FCF Yield | -123.5% | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
 | Balance sheet | $2.6 B cash / $3.7 B converts | Incl. $3.0 B 1.00% converts due 2033 (closed May 2026, ~$73 conversion, capped calls @ $110) |
 
 *(Metrics are Aug-2026 web-sourced estimates on a volatile name; refresh precisely via `/numbers IREN`.)*
@@ -186,8 +186,31 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 - [[Research/2026-10-17 - NBIS NVDA CRWV - CoreWeave 15pct Bond Yield Is the AI Credit Tell - news]] — Firmus (ex-bitcoin miner) pulled $30B IPO at 46 of 912 MW delivered; CRWV unsecured ~15%
 - [[Research/2026-10-16 - NVDA NBIS AVGO - Anthropic Offers Blackstone 10pct Yield in 60B Google TPU Financing - news]] — Anthropic 10%+ first-loss chip debt; AI-credit read-across (weak match)
 - [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]] — Microsoft drops Nscale Loughton on a 2030s grid date; energised MW as the scarce asset (weak match)
+- [[Research/2026-11-05 - MU ARM 000660 COHR NBIS - Semi Doped Daily Update November 5 - news]]
+- [[Research/2026-11-07 - NBIS - Microsoft Design Change Delays IREN Texas 4B ARR - news]] — Microsoft design change delays Texas delivery; >$4B ARR online target slips YE26→Jan/Feb
+- [[Research/2026-11-08 - NBIS - IREN 90pct GPU Capex Prepayment vs Microsoft Filing - deep-dive]] — Cape Fear: IREN advertised 90% GPU-capex prepay is ~32.7% of contract value vs Microsoft 20% of value — percentages do not share a base [Cape Fear]
+- [[Research/2026-11-08 - NBIS NVDA - IREN Recontracts H100s at Double Original Price - news]] — IREN CEO: older H100s recontracted at double the original Prince George contract price [TIKR]
+- [[Research/2026-11-07 - NBIS 000660 SPCX NVDA - AI Daily Roundup Lenders Price AI Risk GPU-Backed Debt - news]] — FourWeekMBA roundup: IREN/Nebius new contracts ~$20–40M annual revenue per MW vs CRWV ~$6.9–8.2M per active MW (definitions differ) [1×: FourWeekMBA]
+- [[Research/2026-11-12 - NVDA CRWV NBIS IREN - Temple 8 Bear Market Rally Now What - deep-dive]] — Temple 8: names IREN among neoclouds to resell; tighter private-credit channel by Q1–Q2 2027; no IREN data
+- [[Research/2026-11-11 - NBIS CRWV - CoreWeave Turns to Customer Prepayments Shorter Contracts to Fund AI Growth - news]] — TechCrunch: IREN named as a Microsoft-prepay peer in the neocloud prepayment shift
+- [[Research/2026-11-12 - NBIS - Nebius Signs 12bn Q3 Deals Prepayments Cover 100pct of Capex Microsoft Vineland Delay - news]] — DCD: Microsoft reportedly increasing oversight of neocloud projects (Nebius, IREN, Nscale); IREN disclosed a 1–2 month delay after a Microsoft networking change
+- [[Research/2026-11-12 - NBIS IREN CRWV - Nebius Tests the Neocloud Playbook with 40 Billion in Planned Spending - news]] — TechCrunch: Microsoft tightened oversight of Nebius, IREN, Nscale; Vineland termination-on-delay terms
+- [[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]] — 456X Evening Brief 13 Nov: anchor customer funds 90% of GPU capex upfront; older H100 clusters re-contracted at 2x original pricing [1×]
+- [[Research/2026-11-14 - NBIS NVDA AVGO 2454 AMAT 285A SPCX - 456X Morning Brief November 14 MediaTek Custom ASIC 2p5B Nebius Shelved Bond ARR Slip - news]] — 456X Morning Brief 14 Nov: IREN CCO — development-to-operation lead times 2–3 yrs → 7+ yrs in most jurisdictions [1×]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 2 material. Largest Δ: FCF Yield -91.7%→-123.5% (Δ-31.79). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF Yield -77.0%→-91.7% (Δ-14.65). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 2 material. Largest Δ: FCF Yield -20.1%→-77.0% (Δ-56.9). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF Yield -18.2%→-20.1% (Δ-1.91). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -18.7%→-18.2% (Δ0.54). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261029-013328)]]
 
@@ -250,3 +273,34 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 
 ### 2026-10-20
 - [[Research/2026-10-18 - NBIS NVDA CRWV - Microsoft Cancels Nscale Loughton on UK Grid Delay IPO Risk - news]]: weak match — an operator with live power is the natural home if Microsoft re-places Loughton's 50–90 MW; UK connection queue 41→125 GW in under a year marks energised MW, which IREN owns, as the scarce input; no IREN figure — conviction unchanged (medium).
+
+### 2026-11-02
+- Cross-thesis signal via [[Research/2026-10-30 - NBIS NVDA CRWV - Microsoft and Alphabet Cap AI Spending Forecasts as Infrastructure Delays Expose Risks for Neoclouds - news]]: Microsoft-counterparty assumption contradicted at the margin by NBIS-sector evidence — Microsoft named IREN among its external GPU providers while blaming late third-party capacity for its capex shortfall (late providers unnamed), and Nadella says Microsoft sells/buys capacity only 'as long as the pricing is right' ([[Research/2026-10-31 - NBIS CRWV ORCL NVDA - Satya Nadella Bashes Neoclouds Renting AI Capacity Not a Business - news]]); the ~9% no-hyperscaler-tenant loan rate matches IREN–Blue Owl ([[Research/2026-11-01 - NBIS SPCX NVDA META - How Big Tech Finances AI Data Centres Off Balance Sheet Alphabet 91.9B Backstops Meta 41.5B RVGs - news]]). Review §Risks/§Bear Case — conviction unchanged (medium, draft).
+
+### 2026-11-07
+- [[Research/2026-11-05 - MU ARM 000660 COHR NBIS - Semi Doped Daily Update November 5 - news]]: Aterio-site imagery chatter only — LOW/CLOSE dilution/counterparty legs not touched — conviction unchanged.
+- [[Research/2026-11-07 - NBIS - Microsoft Design Change Delays IREN Texas 4B ARR - news]]: MS network redesign + supplier timing slips >$4B operating-ARR target YE26→Jan (maybe end-Feb); Horizon 1 handed over; capex immaterial; capital markets more selective — conviction unchanged (medium).
+
+### 2026-11-08
+- [[Research/2026-11-08 - NBIS - IREN 90pct GPU Capex Prepayment vs Microsoft Filing - deep-dive]]: Cape Fear: new-customer "90% of associated GPU capex" is not the same base as Microsoft's 20% of contract value; converted ~32.7% of contract value (~1.64 years of fees vs Microsoft's one). Headline keeps the word and changes the base; CEO: lower credit "tends to go hand in hand with higher prepayments" — funding-quality colour, contract size still undisclosed — conviction unchanged (medium).
+- [[Research/2026-11-08 - NBIS NVDA - IREN Recontracts H100s at Double Original Price - news]]: Older-generation H100s recontracted at double the original Prince George contract price — contracted Hopper re-rent print opposite of Bear "GPU layer melts"; LOW (>30% rate compression) moves the other way and does not fire — conviction unchanged (medium).
+
+### 2026-11-09
+- [[Research/2026-11-07 - NBIS 000660 SPCX NVDA - AI Daily Roundup Lenders Price AI Risk GPU-Backed Debt - news]]: New contracts cited at ~$20–40M annual revenue per MW vs CRWV per-active-MW figures — supports pricing momentum; the gap is mostly definitional, not a 3–5x economic edge — conviction unchanged (medium).
+
+### 2026-11-12
+- [[Research/2026-11-12 - NVDA CRWV NBIS IREN - Temple 8 Bear Market Rally Now What - deep-dive]]: Tighter funding raises the odds of the → LOW (>20% dilution in 6 months) and → CLOSE (liquidity breach) paths; owned-power floor is what a credit selloff would test; no data moves either clause — conviction unchanged (medium).
+- [[Research/2026-11-11 - NBIS CRWV - CoreWeave Turns to Customer Prepayments Shorter Contracts to Fund AI Growth - news]]: Named as Microsoft-prepay peer; consistent with the 2026-11-08 IREN prepay deep-dive, nothing new — conviction unchanged (medium).
+
+### 2026-11-13
+- [[Research/2026-11-12 - NBIS - Nebius Signs 12bn Q3 Deals Prepayments Cover 100pct of Capex Microsoft Vineland Delay - news]]: Direct read: IREN's Microsoft contract carries the same tighter-oversight and change-request delay risk; Nebius' >100% prepay sets a higher bar than IREN's 90% template — headwind, conviction unchanged (medium, draft).
+
+### 2026-11-14
+- [[Research/2026-11-12 - NBIS IREN CRWV - Nebius Tests the Neocloud Playbook with 40 Billion in Planned Spending - news]]: Named in Microsoft's tightened oversight alongside Nebius and Nscale; Nebius's Microsoft contract carries a grace-period termination right on missed dates plus late penalties, so check whether IREN's Microsoft contract has the same language — headwind, conviction unchanged (medium, draft).
+
+### 2026-11-15
+- [[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]]: Anchor 90% prepay and H100 re-contracting at 2x original pricing run opposite to the LOW '>30% re-rent compression' leg (evidence-touched, away from LOW; single-source) — supportive, conviction unchanged (medium).
+- [[Research/2026-11-14 - NBIS NVDA AVGO 2454 AMAT 285A SPCX - 456X Morning Brief November 14 MediaTek Custom ASIC 2p5B Nebius Shelved Bond ARR Slip - news]]: CCO's 7+-year lead-time comment supports the powered-shell scarcity (power floor) argument — supportive, conviction unchanged (medium).
+
+### 2026-11-28
+- Cross-thesis signal via [[Research/2026-11-27 - 000660 NVDA 2454 TSM MU NBIS - Semi Doped Daily Update November 27 - news]]: owned-GPU rental-rate assumption contradicted — Goldman 0.5–0.75 GW China-tied Blackwell capacity to re-lease in 90 days (chatter), plus Trainium3 at ~30% GB300 TCO capping inference pricing ([[Research/2026-11-27 - NVDA ALAB AMZN 000660 MRVL - SemiAnalysis AWS Challenger Trainium3 Inference and Microarchitecture Deep Dive - deep-dive]]). Review §Risks/§Bear Case.

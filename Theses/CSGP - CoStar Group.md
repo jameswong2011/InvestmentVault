@@ -6,7 +6,7 @@ status: monitoring
 conviction: high
 sector: Real Estate Data & SaaS
 ticker: CSGP
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 quartr_id: 3755
 ---
 
@@ -92,8 +92,8 @@ The February 2026 launch of Homes AI (powered by Azure OpenAI, integrated with M
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $27.93 | Down 62% from 52-week high $97; near 52-week low $34.75 |
-| Market Cap | ~$11.3B |  |
+| Stock Price | $33.02 | Down 62% from 52-week high $97; near 52-week low $34.75 |
+| Market Cap | ~$13.3B |  |
 | Trailing P/S | ~4.7x | vs 5-year avg ~14x |
 | Forward EV/EBITDA | ~20x | On 2026E adj. EBITDA $770M midpoint |
 | PEG Ratio | ~0.69 | |
@@ -185,6 +185,18 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 - [[Research/2026-08-15 - CSGP - Stress Test]]: Zonda $800M inverted capital-discipline pillar; /status followup
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$12.3B→~$13.3B (Δ8.0). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $30.33→$30.59 (Δ0.9). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $31.32→$30.33 (Δ-3.2). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $27.93→$31.32 (Δ12.1). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$13.4B→~$11.3B (Δ-15.6). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261029-013328)]]
 

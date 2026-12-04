@@ -8,7 +8,7 @@ sector: MLCC & Power Semiconductors
 ticker: 6976
 fmp_symbol: 6976.T
 source: Taiyo Yuden IR (FY2026 results 8 May 2026 + Q1 FY2027 5 Aug 2026 guidance raise) + multi-source web research 2026-08-14; vault MLCC coverage
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 > [!question] 2026-08-14 → Addressed 2026-08-14
 > **Prompt:** *What is the reason that Taiyo Yuden leads in automotive / 800VDC segments of this market, why can SEMCO or Murata not challenge their leadership. Can Taiyo Yuden catch up in high end server MLCCs?*
@@ -116,12 +116,12 @@ Net: the server path runs through the flank, not the frontier, which is why the 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥1.20T | TSE 6976; ~130M sh × ~¥10,900 (Aug 2026). 52-wk range ¥2,799–¥24,065, an ~8.6x band, extreme momentum volatility (beta 1.57) |
+| Market Cap | ~¥765.11B | TSE 6976; ~130M sh × ~¥10,900 (Aug 2026). 52-wk range ¥2,799–¥24,065, an ~8.6x band, extreme momentum volatility (beta 1.57) |
 | EV/Revenue | ~3.3x | EV ~¥1.49T (incl ~¥71B net debt); TTM revenue ¥364B |
 | Revenue Growth | +4.1% | MLCC ¥282B (+12%); inductors +1%; comms declining |
-| Gross Margin | ~23.3% | Structurally below Murata ~42%: merchant materials, commodity-heavier mix |
+| Gross Margin | ~24.6% | Structurally below Murata ~42%: merchant materials, commodity-heavier mix |
 | FCF Yield | ~0.0% | FY26 OCF ¥58B − capex ¥41B = FCF ¥17B; capex rising on AI capacity |
-| Operating Margin | 5.9% | Doubling on utilization + shortage pricing + FX + restructuring |
+| Operating Margin | 7.5% | Doubling on utilization + shortage pricing + FX + restructuring |
 | Trailing / Forward P/E | ~85x / ~41x | On ¥18B TTM NI / ¥45B FY27 OP guide |
 | Net Debt | ~¥71B | Cash ¥100B, debt ¥171B, NOT net cash (contrast Murata ¥800B net cash) |
 | ROE / ROIC | 4.5% / 3.4% | Below cost of capital; vs own 15% / 10% medium-term targets |
@@ -191,8 +191,23 @@ The earnings spike is 2026-27 shortage rent on a #4 follower, and the 52-week ra
 - [[Macro & Technology/Sustainability of AI Capex]]: the demand-durability macro
 - [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 - [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]] — Semi Doped 28 Oct roundup: Broadcom $63B Anthropic XPU RVS reframed as collateral quality (custom-XPU resale market is a handful of buyers vs merchant GPU); CXMT HBM3E at 20–30% yield, China-only, 4F² vs SK hynix EUV 6F²; SK hynix $75B return programme (Bloomberg $45B, unreconciled); Oracle adds TPU/Cerebras/SambaNova for 2027 plus expanded Vera Rubin; SEMCO 8x AI MLCC demand and ABF pricing lever; ASMI 2027 target +~24% [1×: Semi Doped]
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]] — Semi Doped 30 Oct daily: Nvidia credit support on Nscale's $45B Anthropic contract tied to a ~$35B Nscale IPO (FT); Samsung Q3 ₩107.4T OP with device loss; Intel −23% on guide; TSMC buying 2 AUO fabs for CoWoS; SEMCO 8 MLCC LTAs >₩5T, Murata ¥1T; Hanmi ₩90.8B OP at ~50% margin on TC bonders + SK Hynix decade-alliance plaque
+- [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]] — SEMCO CEO dates MLCC shortage peak to H1 2027
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥841.18B→~¥765.11B (Δ-9.0). Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥973.78B→~¥841.18B (Δ-13.6). Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Operating Margin 5.9%→7.5% (Δ1.61). Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥1.20T→~¥991.24B (Δ-17.4). Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~¥1.21T→~¥1.20T (Δ-1.0). Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261029-013328)]]
 
@@ -229,3 +244,12 @@ The earnings spike is 2026-27 shortage rent on a #4 follower, and the 52-week ra
 
 ### 2026-10-26
 - [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]]: A 35-wk MLCC lead time is the shortage-rent condition the thesis describes; SEMCO vs LG Innotek split (profit follows mix) matches the follower-multiple caution — conviction unchanged (low), status draft.
+
+### 2026-10-31
+- [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]]: SEMCO 8x AI MLCC demand guide moves the LOW leg (book-to-bill <1.0, spot premiums compressing) further away; SEMCO ABF bundling is a competitive risk — conviction unchanged (low).
+
+### 2026-11-02
+- [[Research/2026-10-30 - NVDA 000660 INTC TSM 6981 - Semi Doped Daily Update October 30 - news]]: weak match — SEMCO 8 AI MLCC LTAs >₩5T and 2027 lock-ups ("land-grab") push the LOW leg (book-to-bill <1.0) further away; Murata ¥1T capacity is the long-dated supply response — conviction unchanged (low).
+
+### 2026-11-05
+- [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]]: weak match — SEMCO's H1 2027 peak dating puts a date on when the shortage rent starts giving back, the setup for the LOW leg (book-to-bill <1.0, spot premiums compressing); touched, not fired — conviction unchanged (low).

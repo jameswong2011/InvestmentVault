@@ -7,7 +7,7 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VRT
 source: https://investors.vertiv.com/news/news-details/2025/Vertiv-Reports-Strong-Third-Quarter-Results-including-Organic-Orders-60-Diluted-EPS-122-Adjusted-EPS-63-Raises-2025-Guidance/default.aspx
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-12-02
 quartr_id: 10744
 ---
 
@@ -117,14 +117,14 @@ Vertiv sells capital goods that sit between the utility grid and the data center
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$91.6B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
+| Market Cap | ~$78.0B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
 | Stock Performance | +336% TTM, +59.7% YTD | Down 17% from ATH of $312.46 (Apr 14, 2026) |
 | EV/Revenue (2026E) | ~8.7x | On $13.5B midpoint 2026 guide |
 | P/E (2026E) | ~43x | On $6.02 midpoint adj EPS guide |
 | Revenue Growth (2026 guide) | 27-29% organic | Total ~22-24% (FX drag); 2025 was ~19% |
 | Gross Margin | ~38.1% | Stable; liquid cooling mix-accretive |
 | Operating Margin (2026 guide) | 22.0-23.0% | Up from ~20% in 2025, ~17% in 2024 |
-| FCF Yield | ~3.4% | ~$2.1B FCF on $117.6B cap; working capital drag from backlog |
+| FCF Yield | ~4.0% | ~$3.1B FCF implied by the 4.0% yield on the $78.0B cap (the earlier ~$2.1B figure was struck against the $117.6B cap); working capital drag from backlog |
 | Backlog | $15.0B | +109% YoY; book-to-bill ~2.9x Q4 |
 | Organic Order Growth (Q4 2025) | +252% YoY | Largest single quarter in company history |
 | Adjusted EPS (2026 guide) | $5.97-$6.07 | +42-45% YoY |
@@ -216,8 +216,24 @@ AI capex peaks 2H 2026 as hyperscaler ROI concerns surface (training returns dim
 - [[Research/2026-10-19 - NBIS NVDA 000660 SPCX - SemiAnalysis Datacenters 2027 Year of Acceleration 50GW - deep-dive]] — SemiAnalysis DC Industry Model: +51.2 GW ex-China IT capacity in 2027 (39.4 GW operational/under construction), ~$1.36T leases 1Q–3Q26, −6.6 GW Q1'27 deficit flipping to ~9.7 GW shell surplus by Q4'28; HBM bits +27% 2027 [1×: SemiAnalysis]
 - [[Research/2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive]] — Irrational Analysis OCP 2026 recap: Marvell 400G SerDes demo with no measurable TDECQ, 448G PAM4/PAM6 undecided, slow-and-wide NRZ, integrated-laser NPO reliability trap, LITE cut off Ayar, neocloud convert trading hearsay [1×: IA]
 - [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]] — Memphis council 18-month data-centre moratorium fails 6–6 (one absent) on 20 Oct; mayoral 90-day regulation study; Southaven turbine Clean Air Act suit; sessions to 10 Nov [Yahoo News]
+- [[Research/2026-10-29 - SPCX NBIS PLTR VRT HPS.A - SEMIVISION YC Requests for Startups Winter 2027 Beyond AI Models - news]] — SEMIVISION on YC's Winter 2027 Requests for Startups: venture marginal dollar moving to physical/financial/domain layers (transformers ~3yr lead time, switchgear, cooling, compute-backed lending, space, robotics, small/private models) — narrative diffusion; contrarian read: a bottleneck listed as a startup category is close to being competed [1×: SEMIVISION]
+- [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]] — Vik's: power- vs permit-bound scenarios; near-term 800VDC demand is retrofittable rack-level sidecars; useful compute per m²
+- [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]] — Semi Doped Daily 13 Nov: DOJ probes incl. an antitrust probe aimed at Nvidia itself [1×: Semafor]; ≥4 export bills (overseas GPU-rental ban, allied tool pressure) aimed at the NDAA; SemiAnalysis >1.5GW restricted Nvidia chips in China [1×]; Huang testimony expected before Thanksgiving; AMAT 2027 WFE >+30% vs bullwhip caveat; Cisco FQ1 $18.5B, hyperscaler AI target $9B; Nebius/Cerebras both blame land/power/construction; Advantest 10,000 testers/yr pulled to end-2027 [Nikkei; Digitimes]; Samsung in talks to buy Modine [1×: Bloomberg]; Marvell adds Lam CFO Bettinger to board
+- [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]] — Musk (DealBook/TomorrowX, 18 Nov): Anthropic 'extremely likely' to keep renting and wants an incremental 10 GW, against last week's report of no extension past Q2 2027; exit still on 3–6 months' notice; SpaceX adds ~0.5 GW/month (~220k GB300s), targets ~13 GW by end-2027 at ~$30B/GW; plant-level power is the binding constraint [1×: Musk via Wccftech/Benzinga]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~4.2%→~5.0% (Δ0.79). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$74.8B→~$73.3B (Δ-2.0). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~3.4%→~4.2% (Δ0.77). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$91.6B→~$90.9B (Δ-0.8). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$82.2B→~$91.6B (Δ11.4). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261029-013328)]]
 
@@ -309,3 +325,21 @@ AI capex peaks 2H 2026 as hyperscaler ROI concerns surface (training returns dim
 
 ### 2026-10-24
 - [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]]: weak match — Memphis moratorium failed 6–6; regulate-not-pause path keeps hyperscale build demand intact — conviction unchanged.
+
+### 2026-10-31
+- [[Research/2026-10-29 - SPCX NBIS PLTR VRT HPS.A - SEMIVISION YC Requests for Startups Winter 2027 Beyond AI Models - news]]: ~3yr large-transformer lead time [1×: SEMIVISION citing YC] consistent with vault quotes; YC funding switchgear/cooling/electrical entrants is a new-entrant signal against 'multi-year annuity' multiples over 2–4 years; no named trigger touched — conviction unchanged (medium).
+
+### 2026-11-11
+- [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]]: Both binding-constraint scenarios favour higher density-enabling power/cooling content per MW, and near-term 800VDC demand is framed as retrofittable sidecars in existing halls — supports the 'grid interconnect chokepoint, Vertiv benefits regardless' insight; no order data, so HIGH/LOW (organic orders) untouched — conviction unchanged (medium).
+
+### 2026-11-14
+- Cross-thesis signal via [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]]: thermal-competitor landscape assumption challenged — Samsung (bought FläktGroup for €1.5B last year) reportedly in talks to buy Modine [1×: Bloomberg], which would create a capital-rich North American + European cooling rival; unconfirmed. Review §Risks/§Bear Case — conviction unchanged (medium).
+
+### 2026-11-20
+- [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]]: SpaceX's ~0.5 GW/month build and plant-level power/cooling constraint — thermal and power-train context, no Vertiv mention — unchanged; conviction unchanged (medium).
+
+### 2026-12-02
+- Numbers refresh: 3 metrics checked, 2 updated (FMP), 2 material. Market cap ~$62.4B→~$78.0B (+25.1%), FCF yield 5.0%→4.0% (-1.0pp). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261202-214057)]]
+
+### 2026-12-03
+- Metrics synced: 1 clusters updated across 1 locations in 1 sections (all via refreshed Key Metrics table). Largest: Market Cap reconciled across 1 locations. Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-deepen-metrics-sync 2026-12-02-215119)]]

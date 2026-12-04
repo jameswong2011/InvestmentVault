@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: BE
 source: "Synthesis — [[Website/2026-07-29 - Sustainability of AI Capex]] + BE Q2 2026 earnings/10-Q + Brookfield/Oracle/AEP deal disclosures + Hunterbrook short report (2026-07-08) + web research (2026-07-29)"
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 > [!question] 2026-08-16 → Addressed 2026-08-16
 > **Prompt:** *Who are the main competitors to Bloom Energy. Benchmark the technology / cost and functionality / and manufacturing volume capacity differences between each of these vendors. Also provide valuation and growth benchmark if these companies are listed.*
@@ -216,12 +216,12 @@ Bloom is the only scaled commercial SOFC; that fact is real and is why Rystad co
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$66.9B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
+| Market Cap | ~$42.6B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
 | EV/Revenue | ~27.0x | EV ~$50–54B (net debt roughly neutral); FY26E rev ~$4B; TTM ~$3.1B |
 | Revenue Growth | +37.3% YoY | FY25 $2.02B → FY26E $4.4–4.6B guide (raised again at Q3, Oct-2026 [1×: blockspace.media]; prior $3.9–4.2B) |
 | Gross Margin | ~32.3% | Install segment negative; product margin flattered by PPA deconsolidation |
-| FCF Yield | ~0.7% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
-| Forward P/E | ~73.2x | FY26 non-GAAP EPS guide $3.10–3.40 (raised at Q3, Oct-2026 [1×: blockspace.media]; prior $2.55–2.85; multiple not recomputed); GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
+| FCF Yield | ~1.0% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
+| Forward P/E | ~46.2x | FY26 non-GAAP EPS guide $3.10–3.40 (raised at Q3, Oct-2026 [1×: blockspace.media]; prior $2.55–2.85; multiple not recomputed); GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
 | Price/Book | ~50–55x | Book ~$2.75/sh; ~293M shares (+36% over 3yr — dilution) |
 
 ## Management and culture
@@ -310,8 +310,24 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 - [[Research/2026-10-24 - SPCX - Memphis City Council Rejects 18-Month Data Center Pause - news]] — Memphis council 18-month data-centre moratorium fails 6–6 (one absent) on 20 Oct; mayoral 90-day regulation study; Southaven turbine Clean Air Act suit; sessions to 10 Nov [Yahoo News]
 - [[Research/2026-10-25 - NBIS BE - Bloom First Fuel-Cell Power Block Ready at Nebius Vineland 300MW Microsoft Campus - news]] — Bloom's first fuel-cell power block ready at Nebius Vineland ~5 months after signing (~250 MW guaranteed / ~328 MW installed, three 10-yr phases, up to $2.6B fees, $1.7B third-party project capital); Nebius hall not yet online; Bloom FY26 guide raised to $4.4–4.6B [Blockspace; Simply Wall St]
 - [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]] — Semi Doped 27 Oct: Broadcom residual value support on the $63B Anthropic facility, CoWoS up to +20% capped only by EMIB-T yield, AMAT lifts Besi stake to ~20%
+- [[Research/2026-11-01 - NBIS SPCX NVDA - SemiAnalysis Datacenter Backlash Goes Bipartisan Midterms 2028 Buildout - deep-dive]] — SemiAnalysis: backlash now bipartisan (9 of 20 nominees want a pause); 2027 ~3/4 under construction (+50 GW kept); Texas ~30% of 2028 US net adds (62.2 GW); TCEQ freeze closes the onsite-power route; first checkpoint ERCOT audit 10 Dec
+- [[Research/2026-11-12 - NBIS - Nebius Signs 12bn Q3 Deals Prepayments Cover 100pct of Capex Microsoft Vineland Delay - news]] — DCD: Nebius expediting Bloom fuel-cell generators at Microsoft Vineland after DataOne wound down temporary generation faster than expected
+- [[Research/2026-11-13 - NBIS NVDA CRWV PLTR - MVC Investing Nebius Group NBIS Q3 Earnings Review - deep-dive]] — MVC Investing: Bloom fuel cells as Vineland replacement power, possibly more than originally planned
+- [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]] — Musk (DealBook/TomorrowX, 18 Nov): Anthropic 'extremely likely' to keep renting and wants an incremental 10 GW, against last week's report of no extension past Q2 2027; exit still on 3–6 months' notice; SpaceX adds ~0.5 GW/month (~220k GB300s), targets ~13 GW by end-2027 at ~$30B/GW; plant-level power is the binding constraint [1×: Musk via Wccftech/Benzinga]
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$51.3B→~$42.6B (Δ-17.0). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$54.8B→~$51.3B (Δ-6.4). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~67.1x→~58.1x (Δ-13.4). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Forward P/E ~73.2x→~67.1x (Δ-8.3). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Forward P/E ~86.6x→~73.2x (Δ-15.4). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261029-013328)]]
 
@@ -389,3 +405,15 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 
 ### 2026-10-29
 - [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Q3 revenue +138% YoY on DC fuel-cell deployments supports the demand narrative; HIGH/LOW legs keyed to audited RPO, not given — not testable — conviction unchanged (low).
+
+### 2026-11-04
+- Cross-thesis signal via [[Research/2026-11-01 - NBIS SPCX NVDA - SemiAnalysis Datacenter Backlash Goes Bipartisan Midterms 2028 Buildout - deep-dive]]: the 'simpler air permit / speed-to-power' BTM advantage is contradicted in Texas while the hold lasts — the 21 Sep TCEQ directive freezes data-center air authorizations, so onsite generation is permit-gated, not just equipment-lead-time-gated; if Texas reopens with tighter conditions, a lighter fuel-cell air pathway could become a relative edge vs RICE/turbines. Review §Risks/§Bear Case (OQ #5).
+
+### 2026-11-13
+- [[Research/2026-11-12 - NBIS - Nebius Signs 12bn Q3 Deals Prepayments Cover 100pct of Capex Microsoft Vineland Delay - news]]: Bloom is the bridge power at Vineland and now on the critical path: delivery speed is a visible test of the behind-the-meter thesis, while the delay shows bridge power is not yet a fix — two-sided, conviction unchanged (low, draft).
+
+### 2026-11-14
+- [[Research/2026-11-13 - NBIS NVDA CRWV PLTR - MVC Investing Nebius Group NBIS Q3 Earnings Review - deep-dive]]: Bloom fuel cells are Vineland's replacement power and may 'provide more power than originally planned' [1×: MVC], offset by the ramp lagging DataOne's generator wind-down — two-sided, conviction unchanged (low, draft).
+
+### 2026-11-20
+- [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]]: Musk names plant-level power as the binding constraint and the need to smooth millisecond training-load swings that stress turbines; Starbase permitted for 1,456 MW of on-site gas turbines — on-site power context, no Bloom mention — unchanged; conviction unchanged (low, draft).

@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: 036930
 fmp_symbol: 036930.KQ
 source: Jusung Engineering Q1 2026 earnings; ALG product launch announcement May-18-2026 (Korea Times, The Elec, Businesskorea); cross-referenced against [[Sectors/Semiconductor Capital Equipment]] and Korean tech market context (KOSPI +75% YTD, KOSDAQ retail bubble dynamics)
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # 036930 - Jusung Engineering
@@ -125,14 +125,14 @@ Jusung competes in the deposition sub-segment of semiconductor capital equipment
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~KRW8.48T | At ~243K KRW × 45.69M shares. Was ~3.22T KRW (~$2.4B) at April 2026 (~70K KRW) — +245% in 6 weeks. |
+| Market Cap | ~KRW6.06T | At ~243K KRW × 45.69M shares. Was ~3.22T KRW (~$2.4B) at April 2026 (~70K KRW) — +245% in 6 weeks. |
 | EV/Revenue | ~46.7x | Industry semicap median ~5-7x; ASMI ~10.5x; KLAC ~12x — Jusung at 2-4× peer median |
-| Forward P/E | ~202.9x | Sector median 30-45x; -2-3σ above |
+| Forward P/E | ~145.2x | Sector median 30-45x; -2-3σ above |
 | Trailing P/E | ~1657x | Per ad-hoc-news / getdir; 7× industry 34x average |
 | Revenue Growth | -24.1% YoY | Q1 was 54.9B vs Q1 2025 121.0B; remaining 9 months need ~395B KRW = 2.4× Q1 run rate |
-| Operating margin | -6.6% | FY24 ~30%+ at cycle peak; FY25 ~10%; Q1 2026 negative |
-| Gross Margin | ~52.9% | Likely expands as ALG mix grows |
-| FCF Yield | -0.2% | Net cash position with current ratio 4.73 |
+| Operating margin | -0.2% | FY24 ~30%+ at cycle peak; FY25 ~10%; Q1 2026 negative |
+| Gross Margin | ~51.8% | Likely expands as ALG mix grows |
+| FCF Yield | 0.0% | Net cash position with current ratio 4.73 |
 | Net cash | Positive (current ratio 4.73, D/E 0.08) | Conservative balance sheet protects against speculative volatility |
 | Dividend | 287 KRW annual (yield 0.12% at 243K) | Near-immaterial at current price; was 1% at 70K April price |
 | Analyst PT (stale) | 43,833 KRW average (high 60K / low 38K) | 6 analysts Strong Buy; PTs ~6-8 weeks stale (pre-rally) — disconnect is data quality not directional signal |
@@ -277,6 +277,18 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 <!-- Auto-managed by /archive-callouts. Do NOT hand-edit. -->
 
 ## Log
+### 2026-11-26
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW6.88T→~KRW6.06T (Δ-11.9). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Gross Margin ~33.0%→~51.8% (Δ18.76). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 4 metrics updated, 2 material. Largest Δ: Gross Margin ~52.9%→~33.0% (Δ-19.89). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW8.48T→~KRW7.64T (Δ-10.0). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~KRW9.37T→~KRW8.48T (Δ-9.5). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261029-013328)]]
 

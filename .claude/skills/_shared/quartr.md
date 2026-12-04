@@ -51,6 +51,9 @@ Do not use `fmp_symbol:` as the Quartr query (exchange suffixes are FMP-only).
 | Transcript | `.data/quartr/transcript_{companyId}_{eventId}.json` |
 | Document pages | `.data/quartr/doc_{documentId}_p{startPage}.json` |
 | Event list (watchlist, dated) | `.data/quartr/events_wl{watchlistId}_{startDate}_{endDate}.json` |
+| Daily ledger (every Watchlist name) | `.data/quartr/ledger.json` |
+
+**Ledger first (2026-12-04).** The desk pulls Quartr once a day (n8n, 12:30 Sydney, `desk.py quartr`) for every Watchlist name and writes the result to `.data/quartr/ledger.json`: `generated`, `lastPullOk`, `windowStart`, `companies` (ticker → companyId), `unmatched`, and `events[]` with `id`, `ticker`, `companyId`, `eventType`, `parentEventType`, `title`, `date` (UTC), `sydneyDay`, `url`, `upcoming`, `transcriptAvailable`, `documents[]` and Quartr's `summary` exactly as returned, source links included. Read it before any `list_events` or `get_event_summary` call. When `generated` is under 36 hours old, take events and summaries inside `windowStart..today+30d` from the ledger and do not call Quartr for them; call Quartr only for what the ledger cannot hold: a window that starts before `windowStart`, conferences (`list_conferences`), full transcripts (`read_transcript`), document pages (`read_document`), and any ticker listed in `unmatched`. A ledger older than 36 hours, or absent, means the daily pull has failed: say so in the report and fall back to the MCP calls each skill specifies. The ledger is a scanning surface: its summaries remain pointers, and the citation rule below applies to them unchanged.
 
 Promote to cache only after the payload is non-empty and parseable (same poison-cache rule as `/transcript` FMP cache). Re-runs read cache. Never commit transcript/document bodies.
 

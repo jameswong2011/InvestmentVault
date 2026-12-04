@@ -7,7 +7,7 @@ conviction: low
 sector: Optical Networking & Photonics
 ticker: AAOI
 source: Vault synthesis 2026-05-24 (Semiconductor Portfolio Rebalancing) + AAOI Q1 2026 earnings (2026-05-07) + Culper Research short thesis + sector note positioning
-key_metrics_last_refreshed: 2026-10-29
+key_metrics_last_refreshed: 2026-11-26
 ---
 
 # AAOI — Applied Optoelectronics
@@ -85,13 +85,13 @@ AAOI is best understood as a vertically integrated optical components and module
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$6.6B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
-| Stock Price | $78.20 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
+| Market Cap | ~$3.5B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
+| Stock Price | $38.40 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
 | EV/Revenue | ~12.8x | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
 | Revenue Growth (CFY) | +128.3% | FY25 $455.7M → FY26E $1.1B; +128% YoY |
 | Gross Margin (Q1 2026) | 29.2% non-GAAP | Flat YoY despite 51% revenue growth; margin not scaling |
 | Q2 2026 GM Guide | 29-30% non-GAAP | Persistent flat margin signal |
-| FCF Yield | -6.2% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
+| FCF Yield | -20.0% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
 | ROIC NTM | -22.1% | Highly negative; among worst in vault portfolio |
 | FY26 Revenue Guide | >$1.1B | Raised from prior; assumes Microsoft + Amazon + Oracle ramping |
 | FY26 Non-GAAP OI Guide | >$140M | Implies ~12.5% blended OM; below bull case 18-22% |
@@ -144,6 +144,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 - **Trade policy events**: Section 301 / IEEPA enforcement specifically on Chinese transceivers; Moolenaar-Krishnamoorthi follow-through; Trump administration policy on Chinese photonics; UK / EU equivalent policies. Each would benefit AAOI disproportionately.
 - **Lumentum / Coherent EML supply constraint events**: 200G EML supply is tight through 2027; AAOI is dependent on merchant supply. Any allocation cut would be material.
 - **Equity issuance announcement**: ATM activation or new secondary offering would be near-term price pressure but funds the necessary capacity buildout.
+- **Second Tier-1 hyperscaler supply agreement (added 2026-11-26):** four years, ~$1.5B of 800G transceivers in 2027 and ~$0.7B of laser diodes in 2028–29, some of them to power co-packaged optics from 2028; only the ~$2.2B is committed, the CFO's '>$10B over the term' depends on AOI adding capacity and winning more commitments, and the customer put up no capital [1×: Semi Doped citing AOI release / Fierce Network]. US-made shipments start Q1 2027 with more Texas laser capacity planned, which AOI must fund itself. ⚡ Trigger touch (flag only): HIGH leg #2 (second hyperscaler LPO program ≥$200M run-rate) touched, not met as written — dollars and Microsoft-concentration break clear the bar, but the product is transceivers/lasers, not a named LPO program, and the customer is unnamed. Watch the LOW equity-issuance leg as Texas capex is funded ([[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]).
 
 ## Risks
 
@@ -226,7 +227,24 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 
 - [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]
 - [[Research/2026-09-21 - COHR LITE CBRS - IA Emergency Lunch Coherent Laser Roast - news]]: IA Coherent laser roast — peripheral optics-sleeve color only (no AAOI SKU/1.6T/CPO-share print)
+- [[Research/2026-11-03 - MRVL LITE AVGO CRDO - Irrational Analysis Marvellous Value Destruction - news]] — IA: AAOI among module makers expected to shift DSP sourcing
+- [[Research/2026-11-18 - NVDA 000660 DRAM SNDK 285A LRCX MRVL - Semi Doped Daily Update November 18 - news]] — Semi Doped 18 Nov: Nvidia FQ3 FY27 $115.8B (vs ~$109B), Q4 guide $130B ±3% ex-China DC, FY28 growth ~75%, GM 74.8% → 71–72% 'bottom'; supply commitments $390B (mainly multiyear memory), inventory $39.7B; licensed Hopper China shipments stopped; TrendForce HBM avg price +122% 2027, no DRAM decline in 2027, NAND contract down from Q2 2027; Credo–Marvell AEC settlement; Lam Taiwan centre.
+- [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]] — Semi Doped 25 Nov: Dell AI backlog $132.3B, 2027 tighter than 2026, orders vetted for capital/power; TrendForce cuts 2027 DRAM/NAND revenue (NAND prices fall 2027, DRAM flattens 2H27); HP units −29%, Xiaomi 2027 −25%; AOI second hyperscaler ~$2.2B floor incl. CPO lasers 2028–29; Samsung/SK hynix license YMTC Xtacking
+- [[Research/2026-11-27 - NVDA - SPIL Deep Dive CoWoS Outsourcing to CPO - deep-dive]] — VLSI.kr deep dive: two Nvidia-direct SPIL tracks — multi-year deal to triple SPIL Taiwan advanced-packaging capacity by mid-2029 (18 Nov) and CPO optical-engine assembly, low volume since Q3 2026, 15X by 2027 (21 Oct); no wafer figure
+
 ## Log
+### 2026-11-26
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield -16.9%→-20.0% (Δ-3.07). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261126-013354)]]
+
+### 2026-11-19
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield -15.9%→-16.9% (Δ-1.05). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261119-012659)]]
+
+### 2026-11-12
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield -7.6%→-15.9% (Δ-8.27). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261112-012306)]]
+
+### 2026-11-05
+- Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield -6.2%→-7.6% (Δ-1.41). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261105-012801)]]
+
 ### 2026-10-29
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $77.97→$78.20 (Δ0.3). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261029-013328)]]
 
@@ -297,3 +315,16 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 
 ### 2026-09-17
 - [[Research/2026-09-14 - 000660 NVDA LITE COHR MRVL AVGO - PhotonCap Korea Sovereign AI Optics Blank - deep-dive]]: Korea optics blank — China-exposed module capacity still reshapeable by unsettled FCC transceiver draft; AAOI as module-adjacent colour — conviction unchanged.
+
+### 2026-11-05
+- [[Research/2026-11-03 - MRVL LITE AVGO CRDO - Irrational Analysis Marvellous Value Destruction - news]]: weak match — named among module makers IA expects to move DSP business off Marvell; no thesis impact beyond supplier choice — conviction unchanged (low).
+
+### 2026-11-19
+- [[Research/2026-11-18 - NVDA 000660 DRAM SNDK 285A LRCX MRVL - Semi Doped Daily Update November 18 - news]]: $550M ATM dilution; a Chinese transceiver import ban would help U.S. suppliers if enacted — two-sided, conviction unchanged (low).
+- Cross-thesis signal via [[Research/2026-11-19 - MRVL LITE COHR TSM AVGO NVDA AAPL - PhotonCap Apple Data Center SoC Silicon Photonics Hires - deep-dive]]: pluggable-module demand assumption challenged at the margin by another custom-silicon house (Apple) moving optics to the package level for scale-up (undated). Review §Risks.
+
+### 2026-11-26
+- [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]: second hyperscaler ~$2.2B committed floor (800G + CPO laser diodes 2028–29) — diversifies Microsoft concentration and turns part of the CPO-disintermediation risk into a laser-supply seat; >$10B is uncommitted, customer funds no capacity — Catalysts — strengthened (diversification), ⚡ HIGH leg #2 touched not met; conviction unchanged (low).
+
+### 2026-11-28
+- [[Research/2026-11-27 - NVDA - SPIL Deep Dive CoWoS Outsourcing to CPO - deep-dive]]: Nvidia CPO optical-engine assembly at SPIL in low volume since Q3 2026, 15X by 2027 — CPO earlier than the 2028+ consensus; laser content tailwind, optical-alignment yield at 15X unproven — supportive (mild); conviction unchanged (low).
