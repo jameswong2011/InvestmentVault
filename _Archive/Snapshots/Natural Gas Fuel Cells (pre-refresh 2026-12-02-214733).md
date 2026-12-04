@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-16
 tags: [sector, moc, fuel-cells, natural-gas, SOFC, BE]
 status: draft

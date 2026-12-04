@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-14
 tags: [thesis, mlcc, semiconductors, passives, 6976]
 status: draft

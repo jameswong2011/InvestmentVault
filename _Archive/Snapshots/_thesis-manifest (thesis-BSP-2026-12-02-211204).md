@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-BSP-2026-12-02-211204
 status: completed

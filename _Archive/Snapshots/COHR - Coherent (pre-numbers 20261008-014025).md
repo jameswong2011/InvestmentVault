@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-16
 tags: [thesis, semiconductors, photonics, optics, EML, CPO, COHR]
 status: draft

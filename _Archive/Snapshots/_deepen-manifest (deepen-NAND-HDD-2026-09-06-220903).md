@@ -1,4 +1,5 @@
 ---
+publish: false
 type: deepen-manifest
 batch: deepen-NAND-HDD-2026-09-06-220903
 status: completed

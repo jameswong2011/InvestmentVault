@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/KLA - KLA Corporation]]"
 snapshot_date: 2026-10-18
 snapshot_trigger: sync
 snapshot_batch: sync-2026-10-18-170542
-publish: true
+publish: false
 date: 2026-04-29
 tags: [thesis, semiconductor-capital-equipment, KLA, KLAC]
 status: active

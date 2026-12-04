@@ -3,7 +3,7 @@ snapshot_of: "[[Sectors/Compute & AI Compute Accelerators]]"
 snapshot_date: 2026-11-19
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-19-165435
-publish: true
+publish: false
 date: 2026-04-22
 tags: [sector, moc]
 status: active

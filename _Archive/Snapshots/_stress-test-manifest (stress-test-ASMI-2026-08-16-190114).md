@@ -1,4 +1,5 @@
 ---
+publish: false
 type: stress-test-manifest
 batch: stress-test-ASMI-2026-08-16-190114
 status: completed

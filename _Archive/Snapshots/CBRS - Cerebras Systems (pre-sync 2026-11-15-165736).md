@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/CBRS - Cerebras Systems]]"
 snapshot_date: 2026-11-15
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-15-165736
-publish: true
+publish: false
 date: 2026-07-09
 tags: [thesis, semiconductors, ai-compute, CBRS]
 status: active

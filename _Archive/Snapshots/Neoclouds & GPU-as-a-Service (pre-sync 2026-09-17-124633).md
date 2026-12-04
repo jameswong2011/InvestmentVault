@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-31
 tags: [sector, moc, neoclouds, GPU-as-a-Service, AI-infrastructure]
 status: active

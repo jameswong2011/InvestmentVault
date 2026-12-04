@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-04-15
 tags: [sector, moc, cybersecurity, ai-security, geopolitics]
 status: active

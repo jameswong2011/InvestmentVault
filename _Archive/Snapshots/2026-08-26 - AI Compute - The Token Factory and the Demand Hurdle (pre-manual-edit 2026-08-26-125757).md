@@ -1,4 +1,5 @@
 ---
+publish: false
 snapshot_of: "[[Website/2026-08-26 - AI Compute - The Token Factory and the Demand Hurdle]]"
 snapshot_date: 2026-08-26
 snapshot_trigger: manual-edit

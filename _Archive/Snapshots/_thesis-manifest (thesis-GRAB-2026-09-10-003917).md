@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-GRAB-2026-09-10-003917
 status: completed

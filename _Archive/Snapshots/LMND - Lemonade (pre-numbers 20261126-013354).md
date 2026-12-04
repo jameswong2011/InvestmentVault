@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-11-24
 tags: [thesis, insurtech, LMND]
 status: draft

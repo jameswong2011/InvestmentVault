@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/COHR - Coherent]]"
 snapshot_date: 2026-12-03
 snapshot_trigger: rewrite
 snapshot_batch: rewrite-COHR-2026-12-03-092744
-publish: true
+publish: false
 date: 2026-08-16
 tags: [thesis, semiconductors, photonics, optics, EML, CPO, COHR]
 status: draft

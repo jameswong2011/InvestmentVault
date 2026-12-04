@@ -1,4 +1,5 @@
 ---
+publish: false
 snapshot_of: "[[_catalyst.md]]"
 snapshot_date: 2026-10-18
 snapshot_trigger: catalyst

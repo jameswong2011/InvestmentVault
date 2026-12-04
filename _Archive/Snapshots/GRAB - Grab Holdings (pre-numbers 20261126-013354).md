@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-09-10
 tags: [thesis, mobility, rideshare, delivery, fintech, GRAB]
 status: draft

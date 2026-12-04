@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-COHR-2026-08-16-124616
 status: completed

@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-MTRS-2026-08-31-161210
 status: completed

@@ -3,7 +3,7 @@ snapshot_of: "[[Macro & Technology/800VDC Adoption]]"
 snapshot_date: 2026-11-11
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-11-133834
-publish: true
+publish: false
 date: 2026-05-18
 tags: [macro, technology, power, 800VDC, data-center, AI-infra, NVDA, VICR, VRT]
 status: active

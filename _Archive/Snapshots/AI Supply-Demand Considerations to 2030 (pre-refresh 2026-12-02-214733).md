@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-25
 tags: [macro, technology, ai-compute, token-economics, HBM, power-grid, neoclouds, semiconductors]
 status: active

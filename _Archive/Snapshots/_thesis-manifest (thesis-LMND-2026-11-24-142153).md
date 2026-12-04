@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-LMND-2026-11-24-142153
 status: completed

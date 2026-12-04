@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/APP - AppLovin]]"
 snapshot_date: 2026-09-17
 snapshot_trigger: numbers
 snapshot_batch: numbers-batch-2026-09-17-005936
-publish: true
+publish: false
 date: 2026-02-26
 tags: [thesis, APP, consumer-digital, adtech, AI]
 status: active

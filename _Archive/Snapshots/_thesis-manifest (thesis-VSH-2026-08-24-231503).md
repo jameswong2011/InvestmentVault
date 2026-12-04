@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-VSH-2026-08-24-231503
 status: completed

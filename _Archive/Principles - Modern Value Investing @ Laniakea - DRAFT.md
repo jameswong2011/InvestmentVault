@@ -1,3 +1,7 @@
+---
+publish: false
+---
+
 ## Part One: Introduction to modern value investing
 
 - What is value investing and why does this term exist

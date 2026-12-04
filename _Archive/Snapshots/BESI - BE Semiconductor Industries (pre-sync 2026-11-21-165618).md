@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/BESI - BE Semiconductor Industries]]"
 snapshot_date: 2026-11-21
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-21-165618
-publish: true
+publish: false
 date: 2026-04-14
 tags: [thesis, semiconductors, BESI, hybrid-bonding, HBM, advanced-packaging, CPO]
 status: active

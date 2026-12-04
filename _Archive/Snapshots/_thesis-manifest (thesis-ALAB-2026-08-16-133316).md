@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-ALAB-2026-08-16-133316
 status: completed

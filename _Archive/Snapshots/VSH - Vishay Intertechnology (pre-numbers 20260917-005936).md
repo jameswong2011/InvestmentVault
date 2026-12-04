@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/VSH - Vishay Intertechnology]]"
 snapshot_date: 2026-09-17
 snapshot_trigger: numbers
 snapshot_batch: numbers-batch-2026-09-17-005936
-publish: true
+publish: false
 date: 2026-08-24
 tags: [thesis, semiconductors, passives, power, VSH]
 status: draft

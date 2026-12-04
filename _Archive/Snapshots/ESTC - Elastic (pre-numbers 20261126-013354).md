@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-29
 tags: [thesis, cybersecurity, ESTC]
 status: draft

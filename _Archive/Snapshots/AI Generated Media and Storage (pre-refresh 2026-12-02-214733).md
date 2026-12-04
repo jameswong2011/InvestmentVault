@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-09-08
 tags: [macro, research, NAND, HDD, AI, semiconductors, storage]
 status: active

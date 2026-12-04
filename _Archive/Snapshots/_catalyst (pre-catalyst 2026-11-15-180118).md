@@ -1,4 +1,5 @@
 ---
+publish: false
 date: 2026-11-08
 tags: [meta, catalyst-calendar]
 snapshot_of: "[[_catalyst.md]]"

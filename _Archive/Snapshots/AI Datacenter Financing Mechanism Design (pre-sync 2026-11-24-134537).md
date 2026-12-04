@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-15
 tags: [macro, technology, ai-capex, datacenters, financing, credit, SPV, vendor-financing, prepayments, NVDA, AVGO, META, ORCL, CRWV, NBIS]
 status: active

@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/VICR - Vicor Corporation]]"
 snapshot_date: 2026-09-17
 snapshot_trigger: numbers
 snapshot_batch: numbers-batch-2026-09-17-005936
-publish: true
+publish: false
 date: 2026-04-28
 tags: [thesis, semiconductors, power, VICR]
 status: active

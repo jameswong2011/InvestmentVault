@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-TWLO-2026-08-29-161638
 status: completed

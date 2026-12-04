@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/PLTR - Palantir]]"
 snapshot_date: 2026-10-18
 snapshot_trigger: sync
 snapshot_batch: sync-2026-10-18-170542
-publish: true
+publish: false
 date: 2026-04-15
 tags: [thesis, enterprise-software, AI, defense, PLTR]
 status: active

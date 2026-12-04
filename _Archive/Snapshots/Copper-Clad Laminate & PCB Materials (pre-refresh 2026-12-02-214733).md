@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-06-10
 tags: [sector, moc, copper-clad-laminate]
 status: active

@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-NVT-2026-08-31-161247
 status: completed

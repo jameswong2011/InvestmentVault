@@ -1,4 +1,5 @@
 ---
+publish: false
 type: compare-manifest
 batch: compare-2026-08-26-015403
 status: completed

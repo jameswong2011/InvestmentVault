@@ -1,4 +1,5 @@
 ---
+publish: false
 snapshot_of: "[[Website/2026-08-22 - Neoclouds - The Property Developers of Compute]]"
 snapshot_date: 2026-08-26
 snapshot_trigger: manual-edit

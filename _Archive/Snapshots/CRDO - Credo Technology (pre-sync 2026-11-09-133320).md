@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/CRDO - Credo Technology]]"
 snapshot_date: 2026-11-09
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-09-133320
-publish: true
+publish: false
 date: 2026-08-24
 tags: [thesis, semiconductors, networking, connectivity, CRDO]
 status: draft

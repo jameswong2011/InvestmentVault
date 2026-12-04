@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-CRDO-2026-08-24-225043
 status: completed

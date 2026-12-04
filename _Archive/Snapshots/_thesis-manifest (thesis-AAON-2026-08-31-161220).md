@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-AAON-2026-08-31-161220
 status: completed

@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/INTC - Intel]]"
 snapshot_date: 2026-11-01
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-01-170749
-publish: true
+publish: false
 date: 2026-04-27
 tags: [thesis, semiconductors, INTC]
 status: monitoring

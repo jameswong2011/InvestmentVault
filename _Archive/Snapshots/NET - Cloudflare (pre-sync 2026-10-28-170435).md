@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/NET - Cloudflare]]"
 snapshot_date: 2026-10-28
 snapshot_trigger: sync
 snapshot_batch: sync-2026-10-28-170435
-publish: true
+publish: false
 date: 2026-04-15
 tags: [thesis, net, enterprise-software, edge-computing, cybersecurity, agentic-ai]
 status: active

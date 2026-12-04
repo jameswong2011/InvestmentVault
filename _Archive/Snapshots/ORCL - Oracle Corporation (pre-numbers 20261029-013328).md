@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-07-29
 tags: [thesis, cloud-infrastructure, ORCL]
 status: draft

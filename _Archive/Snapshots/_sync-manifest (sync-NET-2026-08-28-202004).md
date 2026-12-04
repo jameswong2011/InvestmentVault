@@ -1,4 +1,5 @@
 ---
+publish: false
 type: sync-manifest
 batch: sync-NET-2026-08-28-202004
 mode: ticker-scoped

@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/SPCX - SpaceX]]"
 snapshot_date: 2026-11-25
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-25-170558
-publish: true
+publish: false
 date: 2026-08-13
 tags: [thesis, neoclouds, SPCX]
 status: active

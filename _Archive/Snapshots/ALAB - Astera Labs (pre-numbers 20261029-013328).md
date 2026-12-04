@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-16
 tags: [thesis, custom-silicon, networking, ALAB]
 status: draft

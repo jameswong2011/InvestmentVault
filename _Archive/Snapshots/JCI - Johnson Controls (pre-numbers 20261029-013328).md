@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-31
 tags: [thesis, data-center-power-cooling, JCI]
 status: draft

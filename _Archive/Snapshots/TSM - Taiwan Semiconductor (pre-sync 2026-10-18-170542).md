@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/TSM - Taiwan Semiconductor]]"
 snapshot_date: 2026-10-18
 snapshot_trigger: sync
 snapshot_batch: sync-2026-10-18-170542
-publish: true
+publish: false
 date: 2026-04-19
 tags: [thesis, semiconductors, TSM, foundry, Taiwan, AI-infrastructure]
 status: active

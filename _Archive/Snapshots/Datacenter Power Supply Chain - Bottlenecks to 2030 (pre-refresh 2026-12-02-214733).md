@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-30
 tags: [macro, technology, power, datacenter, gas-turbines, transformers, grid, supply-chain, GEV, ENR, VRT, VICR, BE, SPCX, NBIS, LNG]
 status: active

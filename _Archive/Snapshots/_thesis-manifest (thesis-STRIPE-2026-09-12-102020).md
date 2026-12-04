@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-STRIPE-2026-09-12-102020
 status: completed

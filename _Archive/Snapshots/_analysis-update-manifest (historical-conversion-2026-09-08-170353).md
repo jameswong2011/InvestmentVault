@@ -1,4 +1,5 @@
 ---
+publish: false
 type: analysis-update-manifest
 batch: historical-conversion-2026-09-08-170353
 status: completed

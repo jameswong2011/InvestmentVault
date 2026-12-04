@@ -1,4 +1,5 @@
 ---
+publish: false
 type: deepen-manifest
 batch: deepen-STORAGE-2026-09-07-211527
 status: completed

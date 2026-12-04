@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-07-14
 tags: [thesis, semiconductor-foundries, TSEM]
 status: draft

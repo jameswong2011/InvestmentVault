@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-TEM-2026-09-07-215201
 status: completed

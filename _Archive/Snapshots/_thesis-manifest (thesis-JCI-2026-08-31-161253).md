@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-JCI-2026-08-31-161253
 status: completed

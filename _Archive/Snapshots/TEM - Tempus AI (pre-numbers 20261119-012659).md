@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-09-07
 tags: [thesis, healthcare, precision-oncology, diagnostics, AI, TEM]
 status: draft

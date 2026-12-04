@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/AMAT - Applied Materials]]"
 snapshot_date: 2026-09-17
 snapshot_trigger: numbers
 snapshot_batch: numbers-batch-2026-09-17-005712
-publish: true
+publish: false
 date: 2026-04-29
 tags: [thesis, semiconductor-capital-equipment, AMAT, GAA, BSPDN, HBM, advanced-packaging]
 status: active

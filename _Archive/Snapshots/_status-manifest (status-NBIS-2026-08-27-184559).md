@@ -1,4 +1,5 @@
 ---
+publish: false
 type: status-manifest
 batch: status-NBIS-2026-08-27-184559
 status: completed

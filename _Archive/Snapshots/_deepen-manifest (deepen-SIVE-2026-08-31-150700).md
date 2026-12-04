@@ -1,4 +1,5 @@
 ---
+publish: false
 type: deepen-manifest
 batch: deepen-SIVE-2026-08-31-150700
 status: completed

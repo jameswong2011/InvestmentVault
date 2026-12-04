@@ -1,4 +1,5 @@
 ---
+publish: false
 type: sync-manifest
 batch: sync-NBIS-2026-08-30-104815
 mode: ticker-scoped

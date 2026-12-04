@@ -1,3 +1,7 @@
+---
+publish: false
+---
+
 
 **The capital markets rationale underlying importance of culture**
 

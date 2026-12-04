@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-06-10
 tags: [thesis, copper-clad-laminate, 2383]
 status: draft

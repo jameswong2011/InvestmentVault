@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-PRY.MI-2026-08-31-161250
 status: completed

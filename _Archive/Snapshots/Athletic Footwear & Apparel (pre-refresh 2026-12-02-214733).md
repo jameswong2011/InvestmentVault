@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-07-15
 tags: [sector, moc, athletic-footwear-apparel]
 status: draft

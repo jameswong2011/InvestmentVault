@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-IESC-2026-08-31-161219
 status: completed

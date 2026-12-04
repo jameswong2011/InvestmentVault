@@ -1,4 +1,5 @@
 ---
+publish: false
 type: thesis-manifest
 batch: thesis-HPS.A-2026-08-31-161154
 status: completed

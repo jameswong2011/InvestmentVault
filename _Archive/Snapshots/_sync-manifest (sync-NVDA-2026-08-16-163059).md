@@ -1,4 +1,5 @@
 ---
+publish: false
 type: sync-manifest
 batch: sync-NVDA-2026-08-16-163059
 mode: ticker-scoped

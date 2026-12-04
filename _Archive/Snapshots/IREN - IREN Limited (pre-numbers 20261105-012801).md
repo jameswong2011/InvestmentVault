@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-04
 tags: [thesis, neoclouds, AI-infrastructure, bitcoin-mining, IREN]
 status: draft

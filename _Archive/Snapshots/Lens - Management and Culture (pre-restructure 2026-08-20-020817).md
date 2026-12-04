@@ -1,3 +1,7 @@
+---
+publish: false
+---
+
 **The capital markets rationale underlying the importance of culture**
 
 - Companies are a function of an existing business which generally requires little innovation or first-principles thinking to maintain or slightly grow its cashflows, and a pipeline of new optionalities that constantly renew across time. These optionalities are where the market presents an opportunity for management teams to design new products to capture new markets that are adjacent to its competitive advantage, reorient the business model to gain a competitive advantage, or simply to wait and return cash to shareholders when there is not an opportune time to deploy capital.

@@ -1,4 +1,5 @@
 ---
+publish: false
 type: metrics-sync-manifest
 batch: deepen-metrics-sync-batch-2026-12-02-215119
 status: completed

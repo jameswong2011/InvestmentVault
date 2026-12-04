@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 date: 2026-08-24
 tags: [thesis, semiconductors, passives, power, VSH]
 status: draft

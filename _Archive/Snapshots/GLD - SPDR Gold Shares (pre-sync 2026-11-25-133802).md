@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/GLD - SPDR Gold Shares]]"
 snapshot_date: 2026-11-25
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-25-133802
-publish: true
+publish: false
 date: 2026-04-24
 tags: [thesis, precious-metals, GLD, gold, commodity, macro-hedge]
 status: monitoring

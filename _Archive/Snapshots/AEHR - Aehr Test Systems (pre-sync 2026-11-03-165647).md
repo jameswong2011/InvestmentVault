@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/AEHR - Aehr Test Systems]]"
 snapshot_date: 2026-11-03
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-03-165647
-publish: true
+publish: false
 date: 2026-04-29
 tags: [thesis, semiconductors, semiconductor-capital-equipment, AEHR]
 status: active

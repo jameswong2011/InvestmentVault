@@ -3,7 +3,7 @@ snapshot_of: "[[Theses/PCOR - Procore Technologies]]"
 snapshot_date: 2026-09-17
 snapshot_trigger: numbers
 snapshot_batch: numbers-batch-2026-09-17-005936
-publish: true
+publish: false
 date: 2026-05-22
 tags: [thesis, construction-tech, vertical-saas, building-construction-software, PCOR]
 status: draft

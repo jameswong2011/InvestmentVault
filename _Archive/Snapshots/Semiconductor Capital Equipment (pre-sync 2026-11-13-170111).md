@@ -3,7 +3,7 @@ snapshot_of: "[[Sectors/Semiconductor Capital Equipment]]"
 snapshot_date: 2026-11-13
 snapshot_trigger: sync
 snapshot_batch: sync-2026-11-13-170111
-publish: true
+publish: false
 date: 2026-04-22
 last_updated: 2026-04-30
 tags: [sector, moc, semiconductors, WFE, capital-equipment, KLAC, AMAT, LRCX, ASMI, TEL, BESI]
