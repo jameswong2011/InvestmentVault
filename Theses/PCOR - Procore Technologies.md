@@ -2,7 +2,7 @@
 publish: true
 date: 2026-05-22
 tags: [thesis, construction-tech, vertical-saas, building-construction-software, PCOR]
-status: draft
+status: active
 conviction: high
 sector: Building & Construction Software
 ticker: PCOR
@@ -289,3 +289,6 @@ Tail risk: GenAI horizontal agents (OpenAI, Anthropic Claude, Google Gemini) dem
 
 ### 2026-08-27
 - Status change: active → draft — watchlist coverage-tier review; conviction unchanged (high).
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)

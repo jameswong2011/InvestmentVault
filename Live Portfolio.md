@@ -9,7 +9,7 @@ status: active
 ---
 # Live Portfolio Tracker
 
-**Last refreshed:** 2026-10-10 14:22 — 15/15 tickers (FMP)
+**Last refreshed:** 2026-12-05 17:02 — 7/7 tickers (FMP)
 
 > [!tip] How this works
 > Data fetched live from Financial Modeling Prep (FMP) when you click **Refresh**. Weights are user-edited and preserved across refreshes. API key lives in `.data/config.json` (gitignored — safe to flip repo public). All 35 holdings × 15 columns in one API cycle (~3–5 seconds).
@@ -58,6 +58,8 @@ const HOLDINGS = [
   { n: 'Applied Optoelectronics', t: 'AAOI',       ex: 'NASDAQ',        cur: 'USD' },
   { n: 'Cheniere Energy',         t: 'LNG',        ex: 'NYSE',          cur: 'USD' },
   { n: 'Yancoal',                 t: 'YAL.AX',     ex: 'ASX',           cur: 'AUD' },
+  { n: 'Bitcoin',                 t: 'BTCUSD',     ex: 'Crypto',        cur: 'USD' },
+  { n: 'Anthropic',               t: 'ANT',        ex: 'NASDAQ',        cur: 'USD' },
 ];
 
 // ----- Config load -----
@@ -520,23 +522,15 @@ try {
 
 <!--TABLE-START-->
 
-| #   | Stock                | Ticker    | Exchange       | Weight           | Price     | 1W %   | 1M %   | 3M %   | 1Y %     | P/E LTM | P/E NTM | EV/EBIT LTM | EV/EBIT NTM | ROIC LTM | ROIC NTM | Rev Gr LFY | Rev Gr CFY | EPS Gr LFY | EPS Gr CFY |
-| --- | -------------------- | --------- | -------------- | ---------------- | --------- | ------ | ------ | ------ | -------- | ------- | ------- | ----------- | ----------- | -------- | -------- | ---------- | ---------- | ---------- | ---------- |
-| 1   | Palantir             | PLTR      | NASDAQ (USD)   | Full (25%+)      | 209.05    | +10.8% | +26.0% | +60.8% | +19.2%   | 165.9   | 130.8   | 155.7       | 109.5       | +25.6%   | +43.7%   | +56.2%     | +83.4%     | +231.6%    | +131.5%    |
-| 2   | Nebius               | NBIS      | NASDAQ (USD)   | Full (25%+)      | 221.07    | -9.0%  | -3.1%  | +5.0%  | +70.6%   | 850.3   | -110.4  | 315.4       | -113.0      | -2.2%    | -1.8%    | +479.0%    | +530.7%    | +104.8%    | -1919.7%   |
-| 3   | SK Hynix             | 000660.KS | KRX (KRW)      | High (10-25%)    | 1,681,000 | -8.7%  | -9.3%  | -8.9%  | +292.8%  | 7.3     | 4.7     | 8.2         | 3.5         | +34.2%   | +139.1%  | +46.8%     | +254.7%    | +112.5%    | +477.2%    |
-| 4   | Nvidia               | NVDA      | NASDAQ (USD)   | Medium (3.5-10%) | 229.28    | -2.0%  | +5.0%  | +12.7% | +25.2%   | 28.8    | 48.8    | 24.2        | 44.1        | +59.5%   | +53.5%   | +65.5%     | -1.1%      | +66.7%     | -4.8%      |
-| 5   | SpaceX               | SPCX      | NASDAQ (USD)   | Medium (3.5-10%) | 162.57    | +2.3%  | +9.7%  | +16.8% | +1.0%    | -95.6   | 1806    | -5033       | 493.3       | -1.8%    | +2.5%    | +33.2%     | +135.8%    | -93988.9%  | -105.3%    |
-| 6   | Sandisk              | SNDK      | NASDAQ (USD)   | Low<br>(<3.5%)   | 1,581.8   | -8.0%  | -6.5%  | -5.5%  | +1253.0% | 20.3    | 23.7    | 17.5        | 21.3        | +64.4%   | +73.5%   | +175.3%    | -1.4%      | +751.6%    | -14.1%     |
-| 7   | Kioxia               | 285A.T    | TSE (JPY)      | Low<br>(<3.5%)   | 17,505    | -9.3%  | -9.6%  | -21.7% | +752.5%  | 20.8    | 55.2    | 13.5        | 33.0        | +42.6%   | +22.2%   | +37.0%     | -3.7%      | +94.1%     | -7.1%      |
-| 8   | Roundhill Memory ETF | DRAM      | Cboe BZX (USD) | Low<br>(<3.5%)   | 57.19     | -7.4%  | -2.3%  | -0.2%  | +106.0%  | —       | —       | —           | —           | —        | —        | —          | —          | —          | —          |
-| 9   | Cloudflare           | NET       | NYSE (USD)     | Low<br>(<3.5%)   | 361.00    | +3.4%  | +16.0% | +33.9% | +68.8%   | -619.1  | 286.2   | -696.9      | 228.2       | -6.8%    | +16.1%   | +29.8%     | +32.3%     | -26.1%     | -535.0%    |
-| 10  | Advantest            | 6857.T    | TSE (JPY)      | Low (<3.5%)      | 41,610    | +7.7%  | +22.7% | +44.4% | +133.3%  | 65.7    | 89.8    | 51.0        | 69.3        | +34.8%   | +40.9%   | +44.7%     | -4.0%      | +135.4%    | -10.0%     |
-| 11  | Lam Research         | LRCX      | NASDAQ (USD)   | Low<br>(<3.5%)   | 318.84    | -8.2%  | +7.0%  | -3.4%  | +142.7%  | 55.1    | 56.0    | 48.1        | 48.9        | +40.8%   | +49.2%   | +26.0%     | -0.2%      | +38.8%     | -1.6%      |
-| 12  | Applied Materials    | AMAT      | NASDAQ (USD)   | Low<br>(<3.5%)   | 507.03    | -6.1%  | +11.7% | -11.9% | +141.5%  | 43.4    | 39.6    | 36.6        | 30.0        | +23.5%   | +45.7%   | +4.4%      | +21.0%     | +0.6%      | +47.0%     |
-| 13  | KLA Corp             | KLAC      | NASDAQ (USD)   | Low<br>(<3.5%)   | 195.57    | -5.5%  | +10.4% | -12.0% | +99.0%   | 53.1    | 52.7    | 45.9        | 44.8        | +35.6%   | +43.5%   | +11.7%     | -0.4%      | +20.5%     | +0.8%      |
-| 14  | Marvell              | MRVL      | NASDAQ (USD)   | Low<br>(<3.5%)   | 275.28    | +1.1%  | +21.3% | +26.5% | +221.6%  | 90.3    | 96.8    | 69.4        | 69.3        | +5.4%    | +13.1%   | +42.1%     | -0.1%      | +401.0%    | -8.2%      |
-| 15  | Aehr Test Systems    | AEHR      | NASDAQ (USD)   | Low<br>(<3.5%)   | 84.64     | -21.1% | -9.8%  | +24.4% | +260.3%  | -368.0  | -631.6  | -226.2      | -645.1      | -3.7%    | -1.2%    | -15.2%     | -0.3%      | -76.9%     | -41.7%     |
+| #   | Stock              | Ticker    | Exchange     | Weight              | Price     | 1W %   | 1M %   | 3M %   | 1Y %    | P/E LTM | P/E NTM | EV/EBIT LTM | EV/EBIT NTM | ROIC LTM | ROIC NTM | Rev Gr LFY | Rev Gr CFY | EPS Gr LFY | EPS Gr CFY |
+| --- | ------------------ | --------- | ------------ | ------------------- | --------- | ------ | ------ | ------ | ------- | ------- | ------- | ----------- | ----------- | -------- | -------- | ---------- | ---------- | ---------- | ---------- |
+| 1   | SK Hynix           | 000660.KS | KRX (KRW)    | Full (25%+)         | 1,253,000 | +12.9% | -0.9%  | -29.7% | +130.3% | 4.7     | 3.5     | 4.8         | 2.5         | +46.9%   | +111.8%  | +46.8%     | +273.4%    | +112.5%    | +476.5%    |
+| 2   | Nebius             | NBIS      | NASDAQ (USD) | Full (25%+)         | 101.65    | +13.6% | -15.6% | -58.3% | +3.7%   | 195.5   | -88.8   | 100.5       | -125.7      | -1.4%    | -0.8%    | +479.0%    | +494.1%    | +114.5%    | -436.5%    |
+| 3   | Bitcoin            | BTCUSD    | Crypto (USD) | Full - Short (25%+) | 44,315    | -25.3% | -41.7% | -44.8% | -50.4%  | —       | —       | —           | —           | —        | —        | —          | —          | —          | —          |
+| 4   | Anthropic          | ANT       | NASDAQ (USD) | Full (25%+)         | 126.00    | +37.1% | +29.7% | +29.7% | +29.7%  | 0.0     | 212.0   | -14.7       | 1104        | -2.9%    | +1.2%    | +1087.8%   | +1096.5%   | -324.3%    | -102.6%    |
+| 5   | Cloudflare         | NET       | NYSE (USD)   | Medium (3.5-10%)    | 384.01    | +29.4% | +57.1% | +35.1% | +91.1%  | -565.2  | 284.0   | -593.2      | 216.4       | -6.2%    | +10.2%   | +29.8%     | +36.7%     | -26.1%     | -566.3%    |
+| 6   | Palo Alto Networks | PANW      | NASDAQ (USD) | Medium (3.5-10%)    | 466.61    | +27.2% | +48.3% | +38.5% | +134.7% | 740.7   | 123.4   | 2571        | 107.6       | +1.2%    | +13.3%   | +24.5%     | -0.5%      | -75.0%     | +821.9%    |
+| 7   | Marvell            | MRVL      | NASDAQ (USD) | Medium (3.5-10%)    | 151.91    | +8.1%  | +13.7% | -32.6% | +53.6%  | 93.8    | 53.4    | 65.1        | 38.4        | +6.3%    | +13.1%   | +42.1%     | -0.1%      | +401.0%    | -8.2%      |
 
 <!--TABLE-END-->
 
@@ -881,7 +875,7 @@ render();
 
 <!--EARNINGS-START-->
 
-_FMP returned 4,000 earnings records in the next 30 days. Matched 0 portfolio tickers._
+_FMP returned 1,348 earnings records in the next 30 days. Matched 0 portfolio tickers._
 
 _No portfolio ticker reports earnings in the next 30 days._
 
@@ -945,3 +939,4 @@ _No portfolio ticker reports earnings in the next 30 days._
 - 2026-08-25: Refresh returned 0/12 three times with no visible cause, while the identical 85-request burst succeeded from a shell on the same machine (FMP key, plan, symbols, concurrency, TLS chain all cleared). Added failure diagnostics: fetch errors now name endpoint + HTTP status/body snippet or Electron net error, tallied into the Last-refreshed line and button status; earnings-call failure reported on its own line; note resolved via `dv.current()`; one-shot render-triggered refresh via the `FMP-AUTORUN-ONCE` marker (stripped by the run, session-guarded).
 - 2026-08-25: Root cause confirmed via the auto-run diagnostics: every request from Obsidian's own Chromium network stack (`requestUrl`) fails instantly with `net::ERR_FAILED` in this Obsidian session (API 1.13.7, process up since 21:40), while the identical 85-request burst from a shell on the same machine returns 85/85 and the TLS chain (Amazon RSA 2048 M01) validates; FMP key, plan, symbols and concurrency are all fine. Added the Node `https` transport fallback (engages on the `net::ERR_` signature, flagged in the Last-refreshed line); fallback run at 23:13 returned 11/11 tickers, earnings matched 2. A full quit and relaunch of Obsidian restores `requestUrl`. TSMC (TSM) row was absent from the table by 23:10 (12 → 11 rows) and was not touched by these edits: treat as user-deleted per the table-is-source-of-truth rule; re-add by typing `TSM` in the Ticker column of a new row and refreshing.
 - 2026-09-10: Added Roundhill Memory ETF (`DRAM`), Lam Research (`LRCX`), Applied Materials (`AMAT`), KLA Corp (`KLAC`), Aehr Test Systems (`AEHR` — already in HOLDINGS, restored to table). Removed Broadcom (`AVGO`) from the Holdings table (was Medium); HOLDINGS array entry retained for re-add. New rows unweighted (`—`) pending user edit. Active set 11 → 15.
+- 2026-12-05: Holdings table: removed AEHR, DRAM, SNDK, 285A.T, SPCX, NVDA, PLTR (HOLDINGS entries kept for re-add). Added PANW at Medium (3.5-10%), Bitcoin (`BTCUSD`) at Full - Short (25%+), Anthropic (`ANT`) at Full (25%+). Active set 11 → 7. New rows are `—` until Refresh.

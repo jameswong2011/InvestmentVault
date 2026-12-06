@@ -2,7 +2,7 @@
 publish: true
 date: 2026-07-29
 tags: [thesis, data-center-power, BE]
-status: draft
+status: active
 conviction: low
 sector: Data Center Power & Cooling
 ticker: BE
@@ -417,3 +417,6 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 
 ### 2026-11-20
 - [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]]: Musk names plant-level power as the binding constraint and the need to smooth millisecond training-load swings that stress turbines; Starbase permitted for 1,456 MW of on-site gas turbines — on-site power context, no Bloom mention — unchanged; conviction unchanged (low, draft).
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)

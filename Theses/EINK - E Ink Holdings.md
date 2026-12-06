@@ -2,7 +2,7 @@
 publish: true
 date: 2026-04-15
 tags: [thesis, eink, semiconductors, displays, ESL, monopoly]
-status: monitoring
+status: active
 conviction: medium
 sector: Display Technology & E-Paper
 ticker: EINK
@@ -556,3 +556,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (color 
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; both gates pass but YFY-group professional-manager org with 0.1% chair ownership and a 10-week-old President handover does not beat the entropy base rate. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-06
+- Status change: status monitoring→active, set by rule (7 callouts in the note) — conviction unchanged (status only)

@@ -2,7 +2,7 @@
 publish: true
 date: 2026-06-22
 tags: [thesis, semiconductor-capital-equipment, advanced-semi-metrology, advanced-packaging, ONTO]
-status: draft
+status: active
 conviction: medium
 sector: Advanced Semi Metrology
 ticker: ONTO
@@ -293,3 +293,6 @@ The world where ONTO loses money: you buy the vault's "uncovered panel-litho gap
 
 ### 2026-11-15
 - [[Research/2026-11-14 - NBIS AMAT ONTO RKLB ASTS - Analytical Edge Earnings Review November 9-13 2026 11 Watchlist Tickers Q3 - earnings]]: Restates the 9 Nov print; 57.6% GM clears the 56% bar but the +50% is advanced-node, not AP, so the HIGH 'AP >50% with GM ≥56%' leg is not touched until the AP figure is confirmed — low signal, conviction unchanged (medium).
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)

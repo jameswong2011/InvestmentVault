@@ -2,7 +2,7 @@
 publish: true
 date: 2026-06-07
 tags: [thesis, semiconductors, packaging, glass-substrate, LPKF]
-status: draft
+status: active
 conviction: medium
 sector: ABF Substrates & Advanced Packaging Supply Chain
 ticker: LPKF
@@ -460,3 +460,6 @@ Combined: equity falls 60–75% from €25 to €6–10 within 18 months. The �
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; both gates pass but SOG underfilled, Q2 series-order miss, cash €4.0M. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (3 callouts in the note) — conviction unchanged (status only)

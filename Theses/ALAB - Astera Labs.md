@@ -2,7 +2,7 @@
 publish: true
 date: 2026-08-16
 tags: [thesis, custom-silicon, networking, ALAB]
-status: draft
+status: active
 conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: ALAB
@@ -319,3 +319,6 @@ The world where this loses money is a great business bought at a price that alre
 
 ### 2026-11-28
 - [[Research/2026-11-27 - NVDA ALAB AMZN 000660 MRVL - SemiAnalysis AWS Challenger Trainium3 Inference and Microarchitecture Deep Dive - deep-dive]]: Trainium3n is a deployed AWS SKU with eight 320-lane Scorpio X per rack as the single switch plane (all-to-all 2.8x gen1 [1×: SemiAnalysis]) — supports Insight #1, pushes → CLOSE further out for Trainium3, but reinforces the → LOW top-customer concentration leg — conviction unchanged (draft).
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (3 callouts in the note) — conviction unchanged (status only)

@@ -2,7 +2,7 @@
 publish: true
 date: 2026-04-22
 tags: [thesis, cybersecurity, CRWD]
-status: monitoring
+status: active
 conviction: medium
 sector: Cybersecurity
 ticker: CRWD
@@ -366,3 +366,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 
 ### 2026-11-28
 - [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]]: Winbond argues software defence is "fighting fire with fire" and CRA pushes trust into secure NOR — counters the generalised form of Insight #4 but sits outside CRWD's served endpoints (no agents on IoT/BMC/router firmware) — conviction unchanged (low signal).
+
+### 2026-12-06
+- Status change: status monitoring→active, set by rule (2 callouts in the note) — conviction unchanged (status only)

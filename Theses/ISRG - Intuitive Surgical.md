@@ -8,7 +8,7 @@ tags:
   - robotics
   - surgery
   - surgical-AI
-status: monitoring
+status: active
 conviction: medium
 sector: Surgical Robotics
 ticker: ISRG
@@ -514,3 +514,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (dV5, Ion,
 ### 2026-11-29
 - [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: Engineer dialogue: automating da Vinci beats a humanoid on technology; humanoid wedge is price/setup only, 132°C sterilisation a hard barrier — supports Risk #11 (7–15yr) and Insight #1 I&A razor-blade (chip use-count limits; 10→12–18 uses since 2020 is a self-chosen per-procedure headwind; cable-wear link is inference, not disclosure); Insight #3 FF utilisation still undisclosed → Jan 26 2027 Q4 is the test. Conviction unchanged (medium).
 - ⚠️ Stale-fact flag via [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: Hugo general-surgery indication (17 Nov 2026) and Ottava De Novo (Jul 2026) contradict §Competitive Dynamics text (Hugo urology-only; Ottava not cleared) and press on Insight #2's 5–10yr sequential-expansion read — verify with a news ingest, then edit body; not edited by this sync.
+
+### 2026-12-06
+- Status change: status monitoring→active, set by rule (4 callouts in the note) — conviction unchanged (status only)

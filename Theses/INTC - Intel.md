@@ -2,7 +2,7 @@
 publish: true
 date: 2026-04-27
 tags: [thesis, semiconductors, INTC]
-status: monitoring
+status: active
 conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: INTC
@@ -575,3 +575,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 ### 2026-11-29
 - [[Research/2026-11-29 - NVDA TSM MRVL AVGO - DIGITIMES 2027 CoWoS Demand 2p165M Wafers TSMC 85p8pct of AI Accelerator Packaging Broadcom MediaTek 393k - news]]: Dated EMIB-M (Trainium 3, 1H27) and EMIB-T (TPU v9, 1H28) customer roadmaps — stronger than "evaluating"; a packaging release valve from CoWoS — strengthened (mild); conviction unchanged (low).
 - [[Research/2026-11-29 - 000660 MRVL - Google TPU v10t Custom HBM5 512GB MediaTek Base Die TSMC A14 Intel EMIB-T 2028 - news]]: Second-generation Google EMIB-T commitment (v9t→v10t) supports the foundry-packaging leg (2028+, single broker origin) — conviction unchanged (low).
+
+### 2026-12-06
+- Status change: status monitoring→active, set by rule (2 callouts in the note) — conviction unchanged (status only)

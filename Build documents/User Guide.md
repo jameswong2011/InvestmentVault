@@ -1236,8 +1236,10 @@ Two jobs run unattended against your **live local vault** (not cloud, nothing pu
 
 | Job | When (local) | Runs |
 |---|---|---|
-| `com.investmentvault.catalyst` | Sunday 18:00 | `/catalyst` — refresh the event calendar |
-| `com.investmentvault.lint` | Sunday 20:00 | `/lint` — health check |
+| `com.investmentvault.catalyst` | Sunday 09:30 | `/catalyst` — refresh the event calendar |
+| `com.investmentvault.lint` | Sunday 11:30 | `/lint` — health check |
+| `com.investmentvault.git-sync` | Daily 22:00 | Commits the whole vault and syncs it with GitHub (`main`). Dry run: `bash .claude/schedule/vault-git-sync.sh --dry-run` |
+| `com.investmentvault.weekly-sync` | Saturday 05:00 | Weekly sync: the week's newsflow into each thesis with a material week, then its sector note. Dry run: `cd tools/divergence-desk && .venv/bin/python weekly_sync.py --dry-run` |
 
 - **Where output lands**: `/catalyst` rewrites `_catalyst.md` (open it in Obsidian). `/lint` publishes a dated report to `Daily Intel/<date> - Vault Health - lint.md` — it appears in your morning scan, not just a log file. Both are prunable via `/clean daily-intel`.
 - **Logs**: `.claude/schedule/logs/` (raw run output + the captured `lint.last.json`).

@@ -2,7 +2,7 @@
 publish: true
 date: 2026-04-15
 tags: [thesis, crypto, bitcoin, ethereum, stablecoins, quantum-risk, macro, digital-assets]
-status: monitoring
+status: active
 conviction: medium
 sector: Blockchain & Stablecoins
 ticker: BTC-CRYPTO
@@ -401,3 +401,6 @@ The quantum transition creates three investable dynamics:
 
 ### 2026-09-02
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]: UK settlement-finality unfinished conversion (reg 20 system business day vs collateral reg 13 unqualified day) under near-24x7 CHAPS — diligence/catalyst map for settlement-layer temporal buffers, not directional crypto; adjacency only — conviction unchanged.
+
+### 2026-12-06
+- Status change: status monitoring→active, set by rule (1 callout in the note) — conviction unchanged (status only)

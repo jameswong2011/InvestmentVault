@@ -2,7 +2,7 @@
 publish: true
 date: 2026-08-14
 tags: [thesis, mlcc, semiconductors, passives, 6976]
-status: draft
+status: active
 conviction: low
 sector: MLCC & Power Semiconductors
 ticker: 6976
@@ -253,3 +253,6 @@ The earnings spike is 2026-27 shortage rent on a #4 follower, and the 52-week ra
 
 ### 2026-11-05
 - [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]]: weak match — SEMCO's H1 2027 peak dating puts a date on when the shortage rent starts giving back, the setup for the LOW leg (book-to-bill <1.0, spot premiums compressing); touched, not fired — conviction unchanged (low).
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)

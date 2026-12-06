@@ -2,7 +2,7 @@
 publish: true
 date: 2026-06-10
 tags: [thesis, copper-clad-laminate, 2383]
-status: draft
+status: active
 conviction: medium
 sector: Copper-Clad Laminate & PCB Materials
 ticker: 2383
@@ -318,3 +318,6 @@ This is a +542%-in-a-year laminate stock at ~47x forward / ~90x trailing in an i
 ### 2026-11-12
 - [[Research/2026-11-11 - NVDA CRWV TSM AMD NBIS - Semi Doped Daily Update November 11 - news]]: High-layer-count PCB content of the kind tied to Kyber midplane difficulty (Industry-Semis #8 bottleneck remap); single-source chatter, colour only — conviction unchanged (medium).
 - [[Research/2026-11-11 - SPCX NVDA - SpaceX Kessel Rack 72 Rubin GPUs 84-Layer PCB Midplane Replaces NVLink Cables - news]]: 84-layer M10 midplane adds top-grade, high-layer CCL demand beyond Kyber (fewer layers, less area per rack); supports Insight #4 material-grade compounding; single-source colour — conviction unchanged (medium).
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (5 callouts in the note) — conviction unchanged (status only)

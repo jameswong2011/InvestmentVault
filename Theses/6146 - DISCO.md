@@ -2,7 +2,7 @@
 publish: true
 date: 2026-08-16
 tags: [thesis, semiconductors, semicap, advanced-packaging, 6146]
-status: draft
+status: active
 conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: 6146
@@ -254,3 +254,6 @@ The world where this loses money is paying a compounder multiple for a business 
 
 ### 2026-10-08
 - [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: draft — if DRAM POC lands, W2W bonding adds thinning/grinding steps per DRAM wafer [VB read, est.; timing per one engineer's view] — conviction unchanged (medium).
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (2 callouts in the note) — conviction unchanged (status only)

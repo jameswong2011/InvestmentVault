@@ -2,7 +2,7 @@
 publish: true
 date: 2026-08-08
 tags: [thesis, batteries, energy-storage, CATL]
-status: draft
+status: active
 conviction: medium
 sector: Batteries & Energy Storage
 ticker: CATL
@@ -271,3 +271,6 @@ CATL is a commoditizing hardware maker levered to a maturing home market behind 
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; founder 22% duration plus six-lane R&D cadence convert chemistry/ESS/LRS optionalities, but 186k-headcount entropy, revenue-only vesting and frontline-pay compression vs RMB 81bn founder dividend cap the conversion rate. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (4 callouts in the note) — conviction unchanged (status only)

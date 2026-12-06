@@ -2,7 +2,7 @@
 publish: true
 date: 2026-05-16
 tags: [thesis, semiconductors, semiconductor-test-equipment, ATE, AI-compute, robotics, TER]
-status: monitoring
+status: active
 conviction: medium
 sector: Semiconductor Test Equipment
 ticker: TER
@@ -352,3 +352,6 @@ The first merchant GPU win is AMD MI400 (not Nvidia), worth $100-150M and confin
 
 ### 2026-11-29
 - [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: Agility tool-swap design and "grippers first" ordering suggest cobot + end-effector automation keeps winning fixed-object work for longer — mild support for UR cobot incumbency vs humanoids — weak match, Related Research only — conviction unchanged (medium).
+
+### 2026-12-06
+- Status change: status monitoring→active, set by rule (2 callouts in the note) — conviction unchanged (status only)

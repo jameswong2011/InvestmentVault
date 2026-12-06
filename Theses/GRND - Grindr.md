@@ -2,7 +2,7 @@
 publish: true
 date: 2026-08-04
 tags: [thesis, social-platforms, GRND]
-status: draft
+status: active
 conviction: low
 sector: Social Platforms & Digital Advertising
 ticker: GRND
@@ -326,3 +326,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 1+2 fail); dating is a harvest business and MS already prices the pipeline. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (3 callouts in the note) — conviction unchanged (status only)

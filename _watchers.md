@@ -28,9 +28,8 @@ Single source of truth for everything n8n pulls into `_Inbox/`. **Edit this file
 | Outlet Feeds, with its Tuning and Prompts | News Brief (Workflow 3) | daily 05:00 |
 | Price Tripwires | Price Tripwires workflow | on its own schedule |
 | X Watchers, with its Tuning and LLM prompt | X Intel (Workflow 5) | daily 04:30 |
-| Divergence Desk | the desk pass | daily 16:00, chair every third day |
+| Divergence Desk | the desk pass | daily 16:00 |
 | Divergence Desk: Quartr | the Quartr pull (n8n `UC6 - Quartr Brief`, which runs `desk.py quartr`) | daily 12:30 |
-| Appendix: Dormant Divergence Desk dials | the desk pass | daily 16:00, to no effect while the switches stand |
 | Appendix: everything else | nothing | backlog, audit trail, history |
 
 ---
@@ -510,25 +509,24 @@ For each theme below you get MY THESIS (six analytical sections), PRIOR READS (d
 
 ## Divergence Desk
 
-The desk runs one pass every day at 16:00 Sydney: transcripts and calendar, prices, thesis extracts, story labels, the shadow book and the scorecard. The chair runs inside that pass, before the book, only when its last run is at least three days old. One local Grok serves every chat call, so the next step starts only when the previous one has exited. X Intel is 04:30 and News Brief is 05:00, every day, outside that chain.
+The desk runs one pass every day at 16:00 Sydney: transcripts and calendar, prices, thesis extracts, story labels and insider trades, then the narrative screen, the trade recommendations and the Trade Report. The screen reads each name's new news, X, Quartr and insider items against its thesis note and keeps only an exceptional change in the narrative, whatever the price did. A recommendation is written on each change it keeps, and is a trade only when the news changes the odds on the investment case and the price has not yet paid for it. The shadow book, the Divergence note and the Desk Scorecard were retired on 2026-12-05. One local Grok serves every chat call, so the next step starts only when the previous one has exited. X Intel is 04:30 and News Brief is 05:00, every day, outside that chain.
 
-The desk reads this section on every run. Workflow 3 and Workflow 5 do not. Edit the value cell. A missing or broken row keeps the number compiled into `tools/divergence-desk/config.toml`. Every row in this section acts on a label, a score, a chair run or a shadow-book decision as the switches stand today. The rows that move nothing while a switch is where it is are in the Appendix, under `Dormant Divergence Desk dials`; the desk still reads them there.
+The desk reads this section on every run. Workflow 3 and Workflow 5 do not. Edit the value cell. A missing or broken row keeps the number compiled into `tools/divergence-desk/config.toml`. Every row in this section acts on a label, a price row, the narrative screen, a recommendation or the report. The dials of the retired shadow book and chair were removed on 2026-12-05; the last copy that carries them is `.data/desk/_watchers.pre-prune-20261205-1403.md`.
 
 ### Story labelling
 
 | param | value | notes |
 |---|---|---|
 | story_min | 8 | Lowest news score that gets labelled. Raise it and only louder stories enter. |
-| news_norm | off | How the on-claim impulse enters the score. Set to `off` on 2026-10-31: measured composite IC is -0.037 with the raw sum, +0.122 divided per story, and **+0.154 with the news removed entirely, right-signed on 93% of fourteen dates**, against +0.159 for the price term alone. Every quantity of news the formula ingested made it worse, so the formula is now price-only and all fundamental judgement sits with the chair, which reads the corpus itself. `per_story` and `raw` are kept for re-testing when a second regime is in. |
 | token_min_len | 5 | Shortest word that can match the claim. |
 | token_overlap | 2 | Words a story must share with the load-bearing sentence, or with one kill line, for the model's label to survive. The overlap can only veto a label; it can never create one. |
 | token_overlap_wide | 6 | Alternative bar, against the wider mechanism bag (the Key Non-consensus Insights block). A label survives a tight hit on the sentence, or this many against the mechanism provided at least one token also hits the sentence. Two against a 160-token bag vetoes nothing, and without the sentence condition any same-industry story passes. |
 | max_exposures | 4 | Most names one story may tag. |
 | news_window_d | 90 | How far back news and X are loaded, in days. |
-| min_stories | 1 | On-claim stories required before a formula buy and before a shadow entry. Lowered from 8 on 2026-10-31. The floor was selecting toward the names that did worse: coverage is a salience proxy, Workflow 3's admission rule is ticker-matched, and the most-covered names were the crowded trades that gave back most. The count is still reported on the Scorecard; it is no longer a gate. |
 | effort_exposure | low | Reasoning effort for the story-labelling call only. Every other desk call runs at the configured `reasoning_effort`. This is the one job whose answer Python re-checks afterwards by token overlap, so a weaker thinking pass is caught by the veto rather than trusted; it costs $0.16 a batch against $0.37 and takes fifteen seconds against thirteen minutes. |
 | max_tokens_exposure | 12000 | Token budget for that call. |
 | max_unlabelled | 150 | The chair refuses to run if more than this many score>=8 stories are unlabelled, because the dossiers would be incomplete. Daily inflow is 45 to 60, so this trips only when the daily job has been failing. |
+| story_split_gap_d | 14 | A story that goes quiet this many days and returns under a new headline is a new story with its own row, so it is labelled and screened as new. 0: never split. Before 2026-12-06 Credo's December guidance was folded into a September story and never screened. |
 
 ### Price and score
 
@@ -545,15 +543,6 @@ The desk reads this section on every run. Workflow 3 and Workflow 5 do not. Edit
 | beta_prior_mode | cohort | `cohort` shrinks toward the median unshrunk beta of the other names on the same benchmark, computed as of the formation date so it carries no hindsight; `global` shrinks toward `beta_prior`. Cohort medians are nowhere near 1.0 (GRID 2.85, CIBR 1.52, SMH 1.39, XLY 0.51), and the global prior moved HIMS's published residual from -0.50% to -7.70%, a 7.2pp displacement on a 12pp dial. |
 | beta_cohort_min | 2 | Other cohort members required before the cohort median is used as the prior. 2 rather than 4 because GRID and CIBR hold exactly three covered names each, so a higher bar would send every small cohort back to 1.0. |
 | peer_min_n | 3 | Cohort members required before a peer-basket residual is computed. |
-| w_lag_m | 6 | Reward for having lagged over the last month. Applied only when the on-claim slow sum is positive. |
-| w_lag_6 | 0 | Same reward over six months. Zeroed with `str_r126` for the same reason. |
-| w_chase_m | 6 | Penalty for a name that already ran over the last month. |
-| w_chase_6 | 0 | Same penalty over six months. Zeroed with `str_r126`. The one-month chase penalty does the work; the six-month term had no measurable sign. |
-| pen_compounder | 0.5 | Chase penalty for a compounder. |
-| pen_semi_cyclical | 1.0 | Chase penalty for the middle category: WFE primes, HBM at a qualified leader, packaging, test, custom silicon. |
-| pen_unknown | 1.0 | Chase penalty when the regime quotation failed, so an unquoted label cannot bless a dip-buy. |
-| pen_cyclical | 2.0 | Chase penalty for a true cyclical. |
-| cyclical_block | 0.25 | A cyclical whose six-month residual is above this cannot newly enter the book. |
 | min_bars | 66 | Least price history for a name to be scored: the month, the fewest points a beta is fitted on, and slack. A new listing is scored after about three months instead of a year. |
 | max_bar_age_d | 4 | The chair refuses to run if the benchmark series ends more than this many days ago. A Friday close is two days old on a Sunday run, so 4 permits the normal case and blocks a genuinely stale pull. |
 | max_day_move | 0.40 | A one-day price move this large triggers a full history re-pull, which is what repairs an unadjusted split. |
@@ -562,64 +551,212 @@ The desk reads this section on every run. Workflow 3 and Workflow 5 do not. Edit
 
 Benchmarks come from the sector map in `lib/bench.py`, one traded proxy per vault sector, not a substring guess over the sector string. Non-USD closes are converted to USD before any return is taken, and a peer-basket residual is computed from universe members in the same sector.
 
-### Shadow book
+### Narrative screen
+
+One call per name with new material, then one editor call over the day's candidates. Price is not an input. What it keeps is listed in `Daily Intel/YYYY-MM-DD - Trade Report.md` and on the pane's Today page, with every candidate it left out and why.
+
+The same call also files evidence against each numbered point of the case (the note's insights, falsifiers, confirmations and Outstanding Questions, and its sector note's Key industry questions): what the day's items say about each, kept in the `evidence` table and shown on each name page. It has no dial of its own.
 
 | param | value | notes |
 |---|---|---|
-| book_rule | read_led | Which rule runs the book. `read_led` (from 2026-12-05): the chair's read is the signal. A name enters when its price-blind read has turned to improving from something else inside `turn_window_d` days, that read has been said twice, and the price has not already moved (`moved_max`). Having lagged is not required; the lag score only orders candidates for a group's slots. `read_gated` (2026-12-04) required a lag held `enter_days` plus a read that was not deteriorating; `lag_only` is the rule the book opened on. Both are kept so earlier dates replay as they were decided. Exits are the same under both read rules. |
-| turn_window_d | 21 | read_led: days after a read turns to improving during which the name may still enter. |
-| moved_max | 0.05 | read_led: the most a name may be ahead of its benchmark, over the past month and since the turn, and still enter. 0.05 is five per cent. |
-| reread_on_flip | 1 | 1: a price-blind read that differs from the name's last one is taken a second time from the same prompt. If the two takes disagree the read counts as mixed, for entry and for exit. Each second take is about five minutes of model time. |
-| reread_sample_n | 4 | Names a chair run taken twice at random, whether or not their read changed, so the Scorecard can report how often two takes agree. 0 turns the sample off. |
-| book_statuses | active, monitoring, draft | Watchlist statuses the book admits, and on which the chair's accumulate may publish as a buy. `active` alone until 2026-12-04. A hold leaves when its status is no longer in this list. Low conviction still cannot enter, and a thesis whose direction is avoid still cannot. |
-| signal_validated | 1 | **Opened 2026-11-16 on an explicit decision, not because the signal was validated.** While 0 the composite cannot open a new shadow-book position. The nine-month portfolio simulation (`tools/divergence-desk/backtest_portfolio.py`) found the entry rule returned +45.9% against +46.6% for equal-weighting the universe, with vol 45.5% against 34.4% and drawdown -27.7% against -21.8%, and its long/short form lost 13% and was matched or beaten by 147 of 200 permutations (p = 0.735). Cross-sectional IC over 56 formation dates is +0.024 with a wrong-signed quintile spread, against +0.163 measured on the Aug-Sep window alone; by month it is -0.197 (Apr, SMH +53%) and -0.217 (May, SMH +24%) against +0.187 (Aug) and +0.255 (Oct, SMH -15%). The rule is a counter-trend bet and this is a paid experiment to build the forward record, with `mode = shadow` so no order is ever sent. Write it as the DIGIT 1: the value is read through `bool(_num_cfg(...))`, so `true`, `yes` and `on` all evaluate to False and would silently leave the book shut. |
-| enter_score | 0.48 | Shadow score that counts as a good morning. Rescaled from 1.5 on 2026-11-01. With `news_norm = off` the score is `w_lag_m x max(-R_21,0) - pen x w_chase_m x max(R_21,0)`, so 1.5 implied a one-month residual of -25% and only 5 of 91 names could ever post a good morning. 0.48 is `w_lag_m` (6) x `r21_upgrade` (0.08), i.e. 'has lagged its benchmark by 8% over the month', which is derived from dials already in this file rather than fitted to a cross-section. |
-| max_per_bench | 4 | Most shadow holds allowed on one benchmark cohort. Nothing else stops the book filling with names that are one trade: roughly half the universe is levered to the same AI-capex cycle, and a residual against a sector proxy removes the sector factor from the number without removing it from the risk. Set 0 to disable. |
-| exit_reads | 2 | read_gated: bearish reads in a row that end a hold. Bearish is a deteriorating price-blind read or an avoid stance. A trim is not bearish: it can mean only that the price has run. A named falsifier the chair reads as FIRED ends the hold at once; one read as partial counts through this dial like any other bearish read. |
-| exit_read_gap_d | 2 | Chair memos closer together than this many days count as one read toward `exit_reads`, so a failed chair run retried the next day cannot supply both. |
-| kill_window_d | 10 | How recent a kill label must be to govern. `_claim_label` previously had no date predicate at all, so a 90-day-old wire story emitted a forced sell every morning forever, locked the name out of the book permanently and pinned `kill_pending_cap` on for life. Sec 2.2's eligibility rule has always read 'no kill_hit in the last ten days'; this is that rule, implemented. |
-| kill_patience_d | 8 | read_gated: days an unconfirmed kill may sit on a hold before it leaves. Keep it under `kill_window_d` (10), which resets the clock; at 15 it could never fire. |
-| review_d | 90 | Review date set on entry. It does not drift on a quiet run. Under read_gated the THESIS must still qualify when the date arrives (active, uncontested, not killed, read not deteriorating); the hold is not asked to be lagging again, so a hold that worked is not ejected for working. Under lag_only it must re-qualify under the enter rule. |
-| rotate_margin | 0.24 | read_gated: above 0, a fully qualified candidate may take the slot of the hold with the WORST read in a full cohort (improving beats mixed, which beats deteriorating), once that hold has been in `rotate_min_hold_d` days. It is an on/off switch now, not a score lead: displacing on score sold the hold that had run most. 0 turns rotation off. |
-| rotate_min_hold_d | 14 | Days a hold is safe from displacement after entry. |
-| tier_high_score | 0.72 | Score a high-conviction name needs to be *upgraded* to High. Rescaled from 3 on 2026-11-01: 3 implied a residual of -50% against a book minimum of -38%, so no tier upgrade of any kind could occur and this dial, `tier_mid_score`, `r21_upgrade` and `tier_freeze_d` were all dead behind it. 0.72 is `w_lag_m` x `r21_full_at`. The starting tier on entry follows conviction alone: high starts High, medium Medium, low cannot enter. |
-| tier_mid_score | 0.48 | Score required to be upgraded to Medium. Rescaled with `tier_high_score`. A low-conviction name cannot enter at all. |
-| upgrade_score | 0.72 | Shadow score required for a tier upgrade. Rescaled from 3, which implied -50%. |
-| r21_upgrade | 0.08 | The one-month residual must be at or below minus this for an upgrade. |
-| tier_freeze_d | 7 | Minimum days between tier moves on one name. |
-| streak_gap_d | 5 | A previous shadow row older than this cannot carry a streak forward. `seed()` deletes the instrument row when a ticker leaves the Watchlist while `shadow` rows persist, so a ticker removed and re-added weeks later would enter on ONE good morning carrying a two-morning streak from before the gap. |
+| events_max_day | 5 | The most narrative changes one day's report carries. This is the dial for fewer or more. |
+| event_min_mat | 4 | Materiality, 1 to 5, a change needs to reach the report. 5 is a named falsifier happening, or a key insight confirmed or broken by a primary disclosure. 4 is a material primary fact bearing on one: a sized contract, a guidance beat or miss, a major product or collaboration announcement, a governance event, a large discretionary insider trade. 3 is on the claim but incremental. |
+| editor_pass | 1 | 1: after every name is screened, one call looks at the day's candidates together, removes repeats and weak ones, and ranks the rest. 0: rank on each screen's own score. |
+| event_memory_d | 30 | Days a reported change is remembered, so the same fact is not reported twice. |
+| screen_lookback_d | 3 | An item older than this many days is never treated as new. Three covers a weekend and a failed pass. |
+| screen_event_age_d | 10 | A Quartr event must have happened within this many days for its summary to count as new. |
+| screen_context_d | 21 | Days of older items shown to the screen by title, so it can judge what is new. |
+| screen_on_mat | 2 | An on-claim story sends its name to the screen at this labelled materiality (1 to 3) or above. 1 is commentary, 3 is guidance, capacity, pricing, a primary disclosure or a named contract. A kill-labelled story always does. |
+| screen_story_mat | 3 | A story off the claim sends its name to the screen only at this materiality or above. |
+| screen_x_min | 2 | A crowd row sends its name to the screen at this absolute score (0 to 2) or above. The score sits at 0 or 1 on most days, so 2 is a strong crowd move; 3 stops X alone from triggering a screen. |
+| insider_min_usd | 500000 | An open-market insider purchase or sale under this value, in dollars, is not shown to the screen. Form 4 data, so US listings only. |
+| screen_max_names | 60 | Names screened in one pass, heaviest new material first. The rest wait for the next pass. |
+| screen_items_max | 24 | New items shown to one screen call. |
+| screen_quartr_chars | 6000 | Characters of a Quartr summary shown to the screen. |
+| screen_insight_chars | 9000 | Characters of the thesis's key non-consensus insights and summary shown to the screen. |
+| effort_screen | high | Reasoning effort for the screen call. |
+| effort_editor | high | Reasoning effort for the editor call. |
+| readthrough | 1 | 1: each change kept is carried across to the other covered names it bears on. One call names up to three, using the vault graph's cross-thesis links as a hint, and each is screened with that change as its one new item, to the same bar. 0: each name is screened alone. |
+| readthrough_max | 6 | Other names screened this way in one pass. |
+| effort_readthrough | high | Reasoning effort for the call that names them. |
 
-### Chair
+### Trade recommendations
+
+Two passes on each name the screen kept. The first is price-blind: it compares the newsflow with the investment case, states what consensus believes, applies the mental models with the base rate run against them, and says what the price should have done since the news. The second is shown what the price did since the news and decides whether the change is paid for. The rows below the first two set what the first pass is given to read.
 
 | param | value | notes |
 |---|---|---|
-| chair_on_evidence | 1 | 1: the chair reads a name when it has a new on-claim story, a re-extracted thesis, a moved X score, a new call note, a failed last attempt, or a memo `chair_refresh_d` old. 0: every name older than `fresh_d` is read every run. |
-| chair_refresh_d | 8 | Oldest a memo may get before it is re-read with no new evidence. At 8 a memo is re-read on the chair day nine days on; at 9 it waited until day 12, a day after `memo_max_age_d` (10) had expired it. |
-| chair_refresh_other_d | 0 | 0: the chair reads every Watchlist name on the same clock, which is the setting since 2026-12-04 when the book was opened to every status. A number N makes it re-read names that are neither active nor held only every N days, with no evidence trigger: that roughly halves a chair run. |
-| fresh_d | 2 | A chair memo younger than this is reused rather than recomputed. Set to 2 for the three-day chain: a memo from the previous cycle is stale, a memo from a manual run the day before is kept. |
-| memo_max_age_d | 10 | Oldest memo the daily `compute` may still publish. Separate from `fresh_d`, which is the bar for re-reading a name: one dial cannot be both stale enough to refresh and fresh enough to print. At a weekly chair a Sunday memo is six days old by Saturday, so this must exceed 7 and 10 leaves slack for a missed Sunday. |
-| synthesize_cap | 110 | Names the chair may process in one run. Raised from 72 to 110 on 2026-12-04 so the whole Watchlist (96 names) fits in one run. Earlier note: Names the chair may process in one run. Raised from 64 on 2026-11-01. `active` + `monitoring` is exactly 64 and `rotate_slots` is carved OUT of this cap rather than added to it, so at 64 eight active or monitoring names were bumped every Sunday and, with `memo_max_age_d` at 10, a bumped active name went dark for about four days. 72 = 64 + 8, so the full covered book is read weekly and the reserve still cycles the 32 drafts through. Two passes per name over the full dossier at a dossier-weighted mean near $0.22, so roughly $16 a run. |
-| rotate_slots | 8 | Slots in each chair run reserved for the names with the oldest memo regardless of band. Every name is dirty most weeks and the queue orders active before monitoring before draft, so with a cap at the active-plus-monitoring count the drafts would never be read at all rather than occasionally. Eight slots cycle them through over about four weeks. |
-| chair_passes | 2 | 2 runs a price-blind analysis pass then a price-aware verdict pass; 1 runs a single pass that sees everything at once. Two is the only version where the fundamental read is on the record before the chart can influence it, and the verdict prompt reconciles the two explicitly. |
+| recs_max_day | 5 | The most recommendations written in one day. |
+| trade_quartr_chars | 9000 | Characters of a Quartr summary shown to the first pass, for the events a flagged change rests on. |
+| model_trade_fundamental | claude-opus-5-5 | Model for the price-blind pass. A name starting `claude` runs through Claude Code on the subscription login, with no tools; anything else runs on grok. |
+| model_trade | claude-opus-5-5 | Model for the price pass. |
+| effort_trade_fundamental | xhigh | Reasoning effort for the price-blind pass. |
+| effort_trade | xhigh | Reasoning effort for the price pass. |
+| model_fallback | grok-4.7 | If a Claude call cannot be had (a plan limit reached, a lapsed login, a timeout) the same request goes here once, so a pass never stalls. The pane's Recommendations line says when that happened. |
+| trade_second_take | 1 | 1: the price-blind pass behind any trade is made a second time from the same prompt and the two verdicts on the case compared. One or two extra calls on a day with a trade, none otherwise. |
+| trade_min_conviction | medium | A call under this conviction (low, medium, high) is listed under Watch, not as a trade. |
+| short_min_mcap_usd | 2000000000 | A short in a name with a market value under this, in dollars, is listed under Watch. |
+| short_min_adv_usd | 20000000 | And so is one that trades less than this a day, in dollars. |
+| watch_days | 30 | Days a change the price had already paid for is watched for the move being given back. The re-test is from prices, with no model call; the price pass runs again only if the move falls back past the edge of what the first pass expected. |
+| desk_followups | 1 | 1: when the recommendation pass reads a named falsifier as happened, or the case as broken, one line is added to `_followups.md` for `/conviction-audit` or `/status`. The desk edits no thesis. |
 | dossier_char_budget | 220000 | Characters of raw dossier handed to the chair before the lowest-relevance tail of attributed stories is dropped: on-claim before side, body-verified before headline-only, recent before old. Deliberately generous: the thesis and sector notes are passed as written and story summaries are not truncated, because the judgement we want is the one that needs the whole corpus in view. |
 | chair_prompt_max | 520000 | Characters. Pass one of the chair is trimmed to this (oldest stories first) so that pass two, which resends it, fits the local model's request limit. |
 | transcript_notes | 1 | 1: Thesis Delta sections of the vault's own earnings, transcript, filing and slides notes in /Research from the last `transcript_note_d` days go into the chair's call block and count as the call being read. |
 | transcript_note_d | 120 | How far back those notes are read, in days. |
 | transcript_cap | 8 | New transcript deltas processed per run. |
-| transcript_led_min | 2 | Agreeing on-claim deltas required before the chair may open a name the news called thin. |
+| blackout_d | 3 | An earnings event inside this many days blocks a buy. Read from the Quartr calendar, with `_catalyst.md` as the fallback. |
 
-### Chair gates
+### Themes and connections
+
+After the report, each pass sorts the new stories into themes (a subject several stories share) and states what pairs of themes imply together and for which covered names. This feeds the pane's Connections page and nothing else: no recommendation reads it.
 
 | param | value | notes |
 |---|---|---|
-| disagree_cap | 45 | When the chair's side differs from the formula's, strength cannot exceed this. |
-| gap_avg | 101 | When the chair and the prior agree on side and their strengths differ by more than this, the published figure is the average. Effectively disabled on 2026-10-31 (101 can never be exceeded). With the news and six-month terms zeroed, `formula_strength` reduces to `|R_21|` magnitude, which is a volatility proxy with a measured IC of -0.054 and t of -3.09, so averaging a considered conviction against it conflates 'the stock has not moved much' with 'the analyst is unsure'. On the Marvell test it dragged a chair strength of 40 down to 22 because `R_21` was only -1.8%. `disagree_cap` is kept, because the prior's *direction* carries IC +0.154 and a chair fighting it should be capped; its *magnitude* carries nothing. || prior_veto | 0 | Whether `disagree_cap` actually binds. Split from `signal_validated` on 2026-11-16: opening the book is a decision about whether the price rule may take positions, while capping the chair is a decision about whether that rule's DIRECTION may overrule a considered read. The nine-month backtest answered the second no, so the disagreement is tagged on every row and the cap stays off. Set to 1 only if the forward record shows the chair is worse than the prior when the two conflict. |
-| avoid_floor | 80 | A thesis that says avoid forces an avoid at or above this strength. |
-| side_cap | 40 | A side-only or thin evidence state cannot score above this. |
-| kill_pending_cap | 70 | A kill seen only in news, with no primary document behind it. |
-| primary_unread_cap | 50 | A buy whose latest earnings call has no stored delta. |
-| kill_hit_strength | 90 | A document-confirmed kill. Forces a sell when held, an avoid when not. |
-| blackout_d | 3 | An earnings event inside this many days blocks a buy. Read from the Quartr calendar, with `_catalyst.md` as the fallback. |
+| themes | 1 | 1: the step runs. 0: the Connections page keeps what it has. |
+| theme_window_d | 14 | Days of stories a theme is counted over, and themes are related over. |
+| theme_min_stories | 3 | Stories a theme needs in the window before it is related to others. |
+| theme_links_max | 8 | The most relationships between themes written in one day. |
+| theme_story_min | 8 | Lowest news score a story needs to be sorted into a theme. |
+| effort_theme_assign | medium | Reasoning effort for the call that sorts stories into themes. |
+| effort_theme_links | medium | Reasoning effort for the call that relates themes. At high, twelve themes took 582 of the 840 seconds one call has; a call that times out is tried once more at low. |
+| theme_acc_x | 2.0 | A theme is accelerating when its last three days run at this multiple of the rate of the eleven days before. Each theme is given a stage from its stories a day, with no model call: new (first seen in the last three days), accelerating, steady, peaked (half its busiest three days or less) or fading (nothing in five days, or a quarter of its busiest). |
+| theme_acc_min | 5 | Stories in three days a theme needs before it can be called accelerating, or be said to have peaked. |
+| theme_alert_min | 4 | Stories in three days a new theme needs before Telegram is told of it. An accelerating theme is always sent. |
+| theme_acc_min_age | 5 | Days old a theme must be before it can read as accelerating. Its rate is measured over the days it existed, so a theme born with nine stories does not read as accelerating on day four. |
+| theme_new_tell_d | 4 | A theme this many days old or less is announced as new on the first pass that finds enough stories in it. |
+| theme_brief | 1 | 1: each pass writes one account of every theme whose stories changed, shown at the top of the theme's page in Connections with its articles folded beneath. 0: off. |
+| model_theme_brief | claude-fable-5-2 | Model that writes the accounts. A name starting `claude` runs through Claude Code from the desk itself, three at a time; if a call cannot be had the desk's own model writes it. |
+| effort_theme_brief | low | Reasoning effort for an account. |
+| theme_brief_d | 30 | Days of a theme's stories an account is written from. |
+| theme_brief_cap | 60 | Most stories given to one account (the newest). |
+| theme_brief_min | 2 | Stories a theme needs before it gets an account. |
+| theme_brief_max_day | 40 | Most accounts written in one pass; the rest wait for the next. |
+
+### Website copy
+
+After each pass a read-only copy of the pane's own pages (Today, History, Timeline, Connections and the name pages, without Dials, Ask or the health section) is pushed to the `desk-data` branch of the vault's GitHub repository. GitHub Pages serves that branch and the Laniakea website shows it inside its Desk section. The repository is public, so the copy is public whatever login the site puts in front of it. Setup and the Lovable prompt: `Build documents/Desk on the website.md`.
+
+| param | value | notes |
+|---|---|---|
+| site_publish | 1 | 1: the copy is pushed after each pass. 0: the website keeps the last one. |
+| site_branch | desk-data | The branch it is pushed to. The desk owns this branch and replaces it with one commit each time; `main` is never touched. |
+| site_days | 30 | Days of reports kept in the copy. |
+
+### Report extras
+
+Three lists that ask no model, printed at the foot of the Trade Report and on the pane.
+
+| param | value | notes |
+|---|---|---|
+| moved_min | 0.10 | A one-week move against the benchmark of this size (0.10 is ten per cent), with nothing kept by the screen, is listed under Moved without flagged news. |
+| moved_days | 7 | Days back that "nothing kept" looks. |
+| pre_event_d | 4 | Days ahead a held name's earnings call gets its checklist: the thesis's own confirm and kill conditions. |
+| insider_sell_pct | 10 | An insider sale of this percentage of the person's holding or more is marked as large: listed on the report, shown in bold on the name page, and shown to the screen even under `insider_min_usd`. The holding is the account the filing reports, which may not be everything the person owns. |
+| insider_buy_pct | 5 | An insider purchase that adds this percentage to the holding or more is marked as large. A first holding always is. |
+| insider_big_min_usd | 100000 | A large-share trade under this value, in dollars, is still ignored. |
+| insider_report_d | 7 | Days of filings the report's list of large-share insider trades covers. |
+
+### Management language
+
+After the report, the pass compares management's words on each name's latest earnings call with the call before, topic by topic: a topic dropped or new, a claim softened or hardened, a figure walked back, a reframing, hedging that appears or goes. One model call reads both transcripts (fetched from Quartr once and kept in `.data/desk/transcripts/`). Every quotation is checked word for word against the transcript and a shift whose quote is not found is dropped; the label and the reading are the model's. Shown on each name page, and on Today and in the Trade Report at significance 4 and 5.
+
+| param | value | notes |
+|---|---|---|
+| language | 1 | 1: the step runs. 0: the name pages keep the last comparison. |
+| language_max_day | 8 | Most comparisons a day. A name with a new earnings call goes first, then names never compared, so the first pass over every name takes about two weeks. One call took six and a half minutes on trial. |
+| effort_language | medium | Reasoning effort for the comparison. |
+| language_retry_d | 7 | Days a name with no usable transcript is left out before it is tried again, at the back of the queue, so it cannot hold the daily cap. |
+
+### Weekly sync of the vault
+
+Once a week `weekly_sync.py` carries the week's newsflow into the vault, one agent per name so each thesis gets its own line of thought, then one agent per sector touched. A name is synced only when its week held something material: a change the screen kept or scored 3 or more, evidence that a falsifier fired, a question was answered or an insight was undermined, an earnings call, a recommendation, or a large-share insider trade. Each name agent reads the mental models, the thesis and a dossier of the week's items, writes one research note (`Research/YYYY-MM-DD - TICKER - Weekly Newsflow - synthesis.md`), edits the thesis sections the week changes and appends one Log entry. It never edits a callout, an existing Log entry, or `conviction:`, `status:` or `source:`. A script snapshots each note first, checks those rules afterwards and restores the note if any is broken. The run ends with `_hot.md`, the graph, a Daily Intel note listing every file changed, and one Telegram message.
+
+| param | value | notes |
+|---|---|---|
+| weekly_max_names | 40 | Most names synced in one run, the heaviest week first. |
+| weekly_concurrency | 2 | Name agents running at once. |
+| weekly_engine | claude | `claude`: Claude Code, headless, on the subscription login. `grok`: the grok command-line tool. |
+| weekly_effort | high | Reasoning effort for a name or sector agent. |
+| weekly_stop_at | 15:00 | Sydney time after which no new agent starts, so the 16:00 pass is not held up; what was left is listed in the Daily Intel note. A Claude usage-limit refusal is waited out until its reset, up to this time. |
+| weekly_agent_timeout_min | 45 | One agent is stopped after this long and its note restored. |
+| weekly_kill_grace_s | 10 | Seconds between asking a stopped agent to end and ending it. |
+| weekly_stale_lock_h | 0 | Hours past its timeout after which a vault lock with no process on record is taken over. 0: never, as the vault's lock contract says. A lock whose holder has died is always taken over. |
+
+### Unexplained moves and consensus shifts
+
+Two steps after the report, a few model calls each. The first says what most likely moved each name listed under "Moved without flagged news", from what the desk has on file: its sector's and its themes' moves, the week's stories, X, filings and insider trades; "unknown" is a normal answer. The second looks for names whose X sentiment or story flow moved between the last two weeks and the six before, and reads whether the market's view has shifted towards the thesis (the edge is closing) or away from it.
+
+| param | value | notes |
+|---|---|---|
+| explain | 1 | 1: the step runs. |
+| explain_max_day | 5 | Most names explained a day, held names first, then the biggest move. |
+| consensus | 1 | 1: the step runs. |
+| consensus_max_day | 6 | Most names read a day, held names first. A name is not read again within 14 days unless its numbers turn the other way. |
+| consensus_x_delta | 0.5 | Change in a name's mean X score between the two windows that flags it, together with `consensus_x_share`. Set between the 75th and 90th percentile of what the names showed on 2026-12-06, when 12 of 96 were flagged. |
+| consensus_news_delta | 0.5 | Change in the stories' for-or-against-the-thesis score that flags a name on news alone. |
+
+### Companies not covered, and the weekly themes digest
+
+After the themes step, a few calls a day read the new stories for companies that are named in them and are not covered (no thesis note, archived note or Watchlist row). They are ranked by how persistently they appear: distinct days first, then how many themes and covered names they sit beside. The list is at the foot of the Connections page. On Sundays the pass also writes `Daily Intel/YYYY-MM-DD - Themes Weekly.md`: themes born that week, stage changes, risers and fallers, relationships new that week and the top uncovered companies, with a short reading by the model (the tables are written even if that call fails), and one Telegram message.
+
+| param | value | notes |
+|---|---|---|
+| uncovered | 1 | 1: the step runs. |
+| uncovered_max_calls | 3 | Most calls a day; each reads about a hundred stories. `desk.py uncovered --back N` reads N calls' worth of older stories for the history. |
+| uncovered_window_d | 30 | Days a company's appearances are counted over. |
+| uncovered_min_days | 2 | Distinct days a company must appear on to be listed. |
+| themes_weekly | 1 | 1: the Sunday digest is written. |
+
+### Status and conviction tags
+
+Each pass sets every thesis note's `status:` and `conviction:` by rule, in place of confirming each change (asked for on 2026-12-06). Status: active when the name is held, was asked about in Ask within `tags_active_d` days, or the note carries a callout; monitoring when asked about within `tags_monitor_d` days; draft otherwise. A closed note is never touched. Conviction: low when a named falsifier is read as happened and confirmed (filed on two separate days, or the recommendation pass reads the case as broken); up one step when a named confirmation is confirmed and no falsifier is moving closer; otherwise one step up or down when the evidence filed against the note's own points leans `tags_drift` or more one way, on at least two separate days. Each change is one frontmatter line and one `Status change:` line in the note's Log, with a snapshot first unless it is a promotion out of draft, and a Telegram message. `desk.py tags` lists what the rules call for without making it.
+
+| param | value | notes |
+|---|---|---|
+| tags | 1 | 1: the pass sets the tags. 0: it leaves them alone. |
+| tags_active_d | 30 | Asked about in Ask within this many days: active. |
+| tags_monitor_d | 90 | Asked about within this many days: monitoring. |
+| tags_demote_from | 2027-01-05 | No note is demoted before this date. The record of what is asked in Ask began on 2026-12-06; judged on an empty record, 29 active notes would have dropped on the first day. |
+| tags_drift | 4 | Points for the case less points against it that move conviction one step. A point counts once a week. |
+| tags_drift_d | 60 | Days of evidence counted, or since the last conviction change if that is later. |
+| tags_min_gap_d | 14 | Days between two drift moves on one note. |
+| tags_drift_min_days | 2 | Separate days the evidence must come from. One day is one screen call, and one call does not move conviction. |
+
+### Theme tracker dials
+
+The keyword rows themselves are in `## Theme Tracker`, below this section. These set what counts as a post worth keeping.
+
+| param | value | notes |
+|---|---|---|
+| tracker_vis_views | 50000 | Very high reach: a post with this many views or more, |
+| tracker_vis_likes | 500 | or this many likes or more, |
+| tracker_vis_reposts | 100 | or this many reposts or more. Set from the first run on 2026-12-06: on five semiconductor keywords the most-viewed post in two days had 59,000 views and 659 likes, so floors sized for mainstream topics kept nothing. Raise them for a broad keyword. |
+| tracker_ratio_min | 0.02 | High information content: likes and reposts for every view at or over this (0.02 is two in a hundred; on the first run the middle post had one in a hundred and the top tenth two), |
+| tracker_ratio_min_views | 2000 | on a post with at least this many views, |
+| tracker_ratio_min_likes | 20 | and at least this many likes. |
+| tracker_top_faves | 100 | Likes a post needs to be returned by the search for reach. |
+| tracker_min_faves | 20 | Likes a post needs to be returned by the search for high-ratio posts. |
+| tracker_since_d | 2 | Days back each X and news search looks. |
+| tracker_show | 8 | Posts shown per keyword in each list. |
+
+### Telegram alerts
+
+The desk queues a message when the report carries a trade or a watch call, when a watch fires, when the recommendation pass reads a falsifier as happened, and when a theme turns new or accelerating. The n8n workflow "UC7 - Desk Alerts" collects the queue every five minutes (`desk.py alerts`) and sends it to the same chat as the other alerts. A message is queued once and handed over once; the pane's health line "Telegram alerts" shows any left waiting. Links in the messages point at the website copy (`site_url` in `config.toml`).
+
+| param | value | notes |
+|---|---|---|
+| alerts | 1 | 1: messages are queued and sent. 0: nothing is queued. |
+
+### Ask
+
+Ask on the pane answers from the desk's record of news and X posts first, then the web, then the model's own knowledge; the thesis notes are not the basis of an answer, and the desk's own readings are used only when a question asks for them. It runs on Claude through Claude Code on this Mac (the subscription login), called by the pane itself, so a question does not wait behind the daily pass or the backfill.
+
+| param | value | notes |
+|---|---|---|
+| model_ask | claude-fable-5-2 | Model for Ask. A name starting `claude` runs through Claude Code from the pane; anything else goes through the model server, without the web, and waits its turn there. |
+| effort_ask | medium | Reasoning effort for the answer call. The first look at the record always runs at low. |
+| ask_web | 1 | 1: the answer call may search the web and open pages, and lists the pages it used. 0: record and own knowledge only. |
+| ask_timeout | 420 | Seconds the answer call may take. |
 
 ### Quartr
 
@@ -637,80 +774,41 @@ One pull a day, at 12:30 Sydney, lists every Watchlist name's events on Quartr t
 | quartr_dossier_d | 120 | How far back those summaries go, in days. Longer than a quarter, so the latest earnings call is always in the window; it is shown first even when newer conference appearances exist. |
 | quartr_dossier_n | 3 | How many events at most. |
 | quartr_dossier_chars | 1800 | Characters of each. |
-
-### Backtest
-
-`desk backtest` scores the formula over the labelled news history with no model calls, so the premise can be read before a month of live publication has accumulated. It is the control on everything above.
-
-| param | value | notes |
-|---|---|---|
-| backtest_warm_d | 21 | Days of story history required before a formation date is eligible. The corpus is only about three months deep, so a 45-day warm-up leaves barely four usable formation dates at the 21-session horizon. |
-| backtest_step | 2 | Sessions between formation dates. Lower means more observations and more overlap between them, not more independent evidence. |
+| quartr_read | 1 | 1: each newly summarised event in the brief carries one line from the desk model on what it means for the thesis (supports, undermines, mixed or neutral), printed above Quartr's summary and shown on the pane's timeline. One call per name with a new event, stored once. 0: summaries only. |
+| effort_quartr_read | low | Reasoning effort for that call. |
+| quartr_read_chars | 7000 | Characters of each Quartr summary the read is given. |
 
 ---
+## Theme Tracker
+
+Your own keyword searches. Each row is run every morning on X and in Google News by the n8n workflow "UC8 - Theme Tracker", and the results land in one note (`Daily Intel/YYYY-MM-DD - Theme Tracker.md`), one page of the desk pane (Tracker) and one Telegram message. Two kinds of post are kept, by counts alone: very high reach, and high information content (many likes and reposts for every view). The floors are in `### Theme tracker dials` above.
+
+The Tracker page of the desk pane shows every row as a pill. A click hides or shows that keyword's results on the page (the keyword is still searched; the browser remembers the choice). A right-click takes the keyword out of the daily searches, or puts it back: that sets the `on` cell of this table. A form under the pills adds a row.
+
+How to write a row:
+- `id`: a short name, letters, digits and hyphens. It is the heading the results appear under.
+- `X search`: X's own search syntax. Quotes for a phrase, `OR` between alternatives, `$NVDA` for a cashtag, `from:handle` for one account, a leading `-` to exclude a word. Do not add `since:`, `min_faves:` or `lang:`; the desk adds them.
+- `news search`: leave empty to use the same words in Google News, or write a different search.
+- `on`: `1` runs the row, `0` keeps it without running it.
+- Two searches are sent to the X provider for each live row each day, so thirty rows are sixty searches a day.
+
+| id | X search | news search | on | notes |
+|---|---|---|---|---|
+| hbm4 | HBM4 OR HBM4E OR "HBM 4" | HBM4 memory | 1 | starter row: edit, replace or switch off |
+| cpo | "co-packaged optics" OR "photonic fabric" OR "optical engine" | co-packaged optics | 1 | starter row |
+| trainium | Trainium OR "Trainium 3" OR "Trainium 4" | AWS Trainium | 0 | starter row |
+| 800vdc | "800VDC" OR "800V DC" OR "800 VDC" | 800VDC data center power | 1 | starter row |
+| custom-silicon | "custom silicon" OR XPU OR "custom ASIC" | custom AI ASIC hyperscaler | 1 | starter row |
+| mlcc | MLCC |  | 1 | added on the pane |
+| ai-capex | AI capex |  | 1 | added on the pane |
+| datacenter-capex | datacenter capex |  | 1 | added on the pane |
+| iran-war | iran war |  | 1 | added on the pane |
+| cyberattack | cyberattack |  | 1 | added on the pane |
+| neocloud | neocloud |  | 1 | added on the pane |
 
 ## Appendix
 
-Nothing below needs a daily edit. Only the first block is read by anything; the rest is backlog, audit trail and history, kept so the sections above stay short.
-
-### Dormant Divergence Desk dials
-
-The desk still reads these rows on every run. Each moves nothing while the switch named above its table stays where it is. Flip the switch and the rows act from here, so there is no need to move them back. The Dials page folds the same rows away.
-
-**While `news_norm` is `off`: the news impulse.** No news term enters a score, so the weights, the decay windows and the transcript weights that shape that term are idle.
-
-| param | value | notes |
-|---|---|---|
-| w_pri | 1.0 | Weight when the story is about the company itself. |
-| w_thru | 0.4 | Weight when the company is a named read-through. |
-| w_on | 1.0 | Weight of an on-claim story. |
-| w_side | 0.25 | Weight of a side story, whatever its role. Side stories never count toward min_stories and never earn the lag reward. |
-| w_px | 0.25 | Extra cut when the story is the share-price move itself. |
-| w_headline_only | 0.5 | Cut applied when no member of the cluster returned a body. The news workflow calls these items unverified by definition. |
-| w_news_near_event | 0.25 | Cut applied to news dated within `event_shadow_d` sessions of a transcript-bearing event, because the call has replaced the wires. |
-| event_shadow_d | 2 | Sessions either side of an event over which that cut applies. |
-| provenance_weighting | 1 | Set 0 to ignore body_ok and source count and weigh every story alike. |
-| score_normalise | 1 | Set 0 to use the raw 0–10 score. The triage model changed three times and a score of 8 does not mean the same thing across dates, so the impulse normalises by era. |
-| half_life_fast_d | 7 | Fast fade. A story is half gone after exactly this many days (true half-life, not an e-folding time). |
-| fast_window_d | 21 | Fast sum ignores anything older than this. |
-| half_life_slow_d | 45 | Slow fade. The shadow score uses this sum. |
-| slow_window_d | 100 | Slow sum ignores anything older than this. |
-| transcripts_in_impulse | 1 | Call deltas enter the same decayed impulse as news. Set 0 to store them without scoring them. |
-| transcript_window_d | 730 | Age limit on a delta entering the impulse, in days. |
-| earnings_w | 1.0 | Type weight for an earnings call, CMD, or investor day. |
-| fireside_w | 0.7 | Fireside, investor update, presentation. |
-| conference_w | 0.4 | Conference, AGM. A conference remark cannot outrank the print it repeats. |
-
-**While `news_norm` is `off`: formula thresholds and strength.** With no impulse the formula returns flat for every name, so the bars it must clear and the points it awards are never reached.
-
-| param | value | notes |
-|---|---|---|
-| f_slow_min | 0.75 | Buy needs the on-claim slow sum at least this high, both residuals negative, and min_stories met. Rescaled from 2.0 on 2026-10-31 because the impulse is now divided by the on-claim count: the units are an average story rather than a sum, median 0.39 and p90 1.62 across the book. 0.75 reads as 'the average on-claim story is mildly positive and material'. |
-| f_fast_min | 0.5 | Buy also needs the on-claim fast sum at least this high. A sell flips both signs. Rescaled with `f_slow_min`. |
-| str_slow | 0 | Strength points from the on-claim slow sum. Set to 0 on 2026-11-01 to make the dial honest rather than silently inert: `news_norm = off` zeroes `f_slow_on` inside `impulse`, so this term already contributed nothing, and leaving it at 40 made `formula_strength` read as a 0-100 quantity when its attainable maximum was 20. |
-| str_slow_full_at | 4 | Slow-sum level that maxes those points. |
-| str_r21 | 20 | Strength points from the one-month residual. This is now the whole of `formula_strength`, which makes that quantity an absolute-move magnitude rather than a conviction measure; see `gap_avg`. |
-| r21_full_at | 0.12 | A residual this size maxes those points. 0.12 is 12 per cent. |
-| str_r126 | 0 | Strength points from the six-month residual. Set to 0 on 2026-10-31: measured cross-sectional IC -0.004, so the term was adding ten points of noise. `R_126` is still computed, still shown to the chair, and still gates a cyclical via `cyclical_block`. |
-| r126_full_at | 0.20 | A residual this size maxes those points. |
-| str_on_claim | 0 | Points from on-claim coverage. Set to 0 on 2026-10-31: the on-claim story count had the worst record of any variable tested, a quintile spread of -6.34% with the wrong sign on thirteen of fourteen dates. Rewarding coverage was rewarding crowding. |
-| str_sector | 0 | Points when the story tokens hit the sector binding question. Set to 0 on 2026-11-01: the note claiming this was 'now actually evaluated' was wrong. Both call sites of `score.formula` pass `sector_hit` as a literal `False` and nothing in the repo tokenises `sector_binding`, so the term was unreachable. Restore it only together with the overlap test it needs. |
-
-**While `book_rule` is `read_gated`: the lag-only rule.** These belong to the rule the book opened on. They still decide how dates before 2026-12-04 replay in the pane's sandbox.
-
-| param | value | notes |
-|---|---|---|
-| enter_mornings | 3 | Consecutive good mornings before a name can enter. |
-| exit_score | -0.48 | Shadow score that counts as a weak morning. Rescaled with `enter_score`; -1.0 implied a residual of +16.7%. Note the score is non-negative for every name that has FALLEN, so a negative threshold can only ever be reached by a name that has RUN: from 2026-11-01 a weak morning is ALSO recorded when the chair's own side is sell or avoid, which is the only channel by which a hold whose claim has deteriorated on a falling price can leave the book. |
-| exit_mornings | 5 | Consecutive weak mornings before a hold leaves. Also the patience on an unconfirmed kill. |
-| downgrade_score | -0.72 | Shadow score that steps the tier down one level. Rescaled from -1.5, which needed a residual of +25% at pen 1.0 and +50% for a compounder, i.e. was unreachable for the 27 compounders in the book. |
-
-**While `book_rule` is `read_led`: the read-gated rule.** The lag-plus-read gate of 2026-12-04. These still decide how that one date replays in the pane's sandbox.
-
-| param | value | notes |
-|---|---|---|
-| enter_days | 6 | read_gated: days the score must have stayed at or above `enter_score`, on at least two runs. Replaces a count of mornings, which meant 3 days on a daily run and 9 on a three-day one. |
-| entry_read | not_deteriorating | read_gated: what the price-blind read must be for entry. `not_deteriorating` admits improving, mixed and unchanged reads; `improving` admits only improving. Over the memos to 2026-11-29 improving and mixed reads were followed by the same five-session residual (+0.4% and +0.5%) and only deteriorating separated (-2.8%). |
+Nothing below needs a daily edit, and nothing below is read by any job: it is backlog, audit trail and history, kept so the sections above stay short.
 
 ### Alt-Data Pollers (backlog)
 
@@ -761,6 +859,7 @@ Move rows here instead of deleting when you want a record of what you used to tr
 | pltr-nhs | news | 2026-07-26 | redundant — every NHS story names Palantir, so the auto ticker query already covers it; was windowed to 2027-03-31 |
 | iqe-bid | news | 2026-08-27 | stale — strategic review concluded with no bid on 2026-04-27 (per the 2026-08-15 IQE stress test); thesis re-framed to MACOM LTSAs / InP epi; replaced by iqe-inp ⚠ |
 | _example_ | news | 2026-07-17 | thesis closed |
+| x-canary | n8n | 2026-12-06 | retired at the owner's request: the weekly "is the X provider still answering" check (UC4 - X Canary) told him nothing he acted on. The workflow is switched off in n8n, not deleted, and is no longer on the desk pane's health list |
 | mrvl-fabric | news | 2026-10-31 | expired: the window closed on 2026-10-31 and the row was not re-dated; it was "UALink" OR "NVLink Fusion" OR "ESUN" for [[MRVL - Marvell Technology]] |
 
 ### Revision history

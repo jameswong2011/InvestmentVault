@@ -1,20 +1,19 @@
 ---
 publish: false
-date: 2026-11-30
+date: 2026-12-06
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-11-30
+# Hot Cache — 2026-12-06
 
 ## Active Research Thread
 
-2026-12-03: `/numbers --all-active` (44 theses, batch numbers-batch-2026-12-02-214057) then metric-sync batch (deepen-metrics-sync-batch-2026-12-02-215119): 228 stale price/multiple clauses re-derived across 41 theses, Key Metrics Value cells untouched. Open data issues: SNDK prose/EPS on pre-8:1-split basis (rewrites withdrew figures; rebase via `/deepen SNDK`); 6857 CLOSE >¥10,000 still breached at ¥27,860 and LRCX fwd P/E ~21.5x under the <22x CLOSE leg (both in _followups); stale custom EV rows on 000660, 6857, 2802, WTC, IQE.
+2026-12-06: refreshed catalyst calendar — next 2 weeks = FOMC 9 Dec, AVGO Q4, PANW AGM, NET at Barclays, ANT unlock 15 Dec; book prints are [[000660 - SK Hynix]] 28 Jan and [[NBIS - Nebius Group]] 12 Feb; 2 no-catalyst names (IQE, EINK), both already in Open Questions.
+*Previous 2026-12-05:* $thesis ANT — draft, medium, Full weight, 15 Dec unlock
+*Previous 2026-12-03:* `/numbers --all-active` + metric-sync — 228 stale clauses re-derived across 41 theses
 *Previous 2026-12-02:* $thesis STX — draft, medium; next Wells Fargo/Barclays 8–9 Dec, `/graph last`
 *Previous 2026-12-02:* $thesis BSP — draft, medium; next `$stress-test BSP`, `/graph last`
 *Previous 2026-11-30:* $surface — 000660 2028 hinges on LTA shape (no Trigger covers it); NVDA Washington week lacks Triggers; no conviction change
-*Previous 2026-11-30:* $sync 17:10 — USTR levers, Goldman 2028 deck, Nvidia allocation terms, GPU used market, Colossus 2 TVA; no conviction change
-*Previous 2026-11-30:* event sweep — 3 highlights, top flag WTC
-*Previous 2026-11-29:* catalyst calendar — 1 Dec cluster, Jan concentration, Feb full-weight prints
 
 
 ## Latest Sync
@@ -30,13 +29,14 @@ tags: [meta, hot-cache]
 
 ## Sync Archive
 
+<!-- 2026-12-05 ($thesis ANT): ART new-topic compression (outgoing 12-03 numbers thread → *Previous*, two oldest *Previous* dropped at cap 5); hot-md-contract step 1 (no Sync Archive entries; dropped the oldest provenance comment), step 3 (merged the 2026-11-19 surface SpaceX-minimums question into the ANT entry), step 4 (pointer-compressed the 11-18, 11-19 and 11-20 OQ cohorts, 15–17d) and step 5 (roster-compressed the 11-02 and 11-03 RCC entries, >30d); still above the 8,000 soft cap, under the 10,000 hard cap. -->
 <!-- 2026-12-02 ($thesis STX): ART new-topic compression (outgoing BSP thread → *Previous*, oldest *Previous* dropped at cap 5); hot-md-contract step 1 (no Sync Archive entries; dropped the oldest provenance comment), step 3 (merged the 2026-11-22 $catalyst reignition questions into one [theses: …] entry) and step 4 (pointer-compressed the 2026-08-30 $catalyst cohort, 94d); still above the 8,000 soft cap, under the 10,000 hard cap. -->
 <!-- 2026-11-30 ($surface): ART new-topic compression (outgoing sync thread → *Previous*, oldest *Previous* dropped at cap 5); dropped the oldest provenance comment; 1 surface OQ added. -->
 <!-- 2026-11-30 (sync-2026-11-30-171003): hot-md-contract step 1 (outgoing Latest Sync sync-2026-11-29-170104 already summarised in ART *Previous*; no Sync Archive entry kept, mirroring prior runs), step 2 (outgoing event-sweep ART compressed to *Previous*, oldest *Previous* dropped at cap 5) and step 4 (pointer-compressed the 2026-11-15 sync OQ cohort, 15d); dropped the oldest provenance comment. -->
 <!-- 2026-11-29 (sync-2026-11-29-170104): hot-md-contract step 1 (outgoing Latest Sync sync-2026-11-29-133841 summarised in ART *Previous*; no Sync Archive entry kept, mirroring prior runs), step 2 (outgoing ART compressed to *Previous*, oldest *Previous* dropped at cap 5) and step 4 (pointer-compressed the two 2026-11-14 sync OQ cohorts, 15d); dropped the oldest provenance comment. -->
-<!-- 2026-11-29 (sync-2026-11-29-133841): hot-md-contract step 1 (outgoing Latest Sync sync-2026-11-28-170059 summarised in ART *Previous*; no Sync Archive entry kept, mirroring prior runs) and step 2 (outgoing ART compressed to *Previous*, oldest *Previous* dropped at cap 5); dropped the oldest provenance comment. -->
 
 ## Recent Conviction Changes
+- **2026-12-05 ($thesis ANT): new thesis, initial conviction medium, status draft:** Anthropic (Nasdaq: ANT, $126.00, ~$1.68T basic / ~$2.2–2.3T fully diluted), already Full (25%+) in the Live Portfolio since 5 Dec. Medium rather than high because the frontier premium is contested (GPT-6 Astra leads GDPx at lower cost per task, the open-weight lag is ~4 months and halving, ~$600M of Q3 price concessions), 303M shares unlock on 15 Dec with up to ~1.6B by 2 Feb, and the open-weight-ban catalyst behind the entry runs against a White House vetting framework that exempts open weights; rather than low because the S-1/A barbells the $900.9B book ($186.2B contingent or terminable, SpaceXAI cancellable on 90 days after Q1 2027) and compute fell from 160% to 57% of revenue with +$6.6B of 9M26 operating cash flow. Sizing flag: a Full weight sits above what medium conviction normally supports. New sector note [[Sectors/Frontier AI Model Labs]] (user chose option (a)). [theses: ANT]
 - **2026-12-02 ($thesis STX): new thesis, initial conviction medium, status draft:** Seagate Technology (Nasdaq: STX, $593.65, ~$136B). Medium rather than high because calendar-2028 pricing is unresolved: TrendForce has 2028 supply +27.6% against demand +16.2%, Toshiba is doubling data-centre output (¥60B, 30% share goal), WD's HAMR lands in H1 2027 and NAND's 2027 roll-over lowers the flash ceiling; rather than low because density-gated supply, twelve-month build-to-order price locks and unplanned exabytes clearing above purchase-order prices mean a glut needs a demand shock, and 9.0x FY28 / 6.7x FY29 EPS already discounts much of the bear. New companion sector note [[Sectors/Hard Disk Drives]] (user-requested). [theses: STX]
 - **2026-12-02 ($thesis BSP): new thesis, initial conviction medium, status draft:** Bending Spoons (Nasdaq: BSP, $43.63, ~$39B EV pro forma for Mailchimp). Medium rather than high because ~$7.1B pro forma net debt sits on $922M of like-for-like EBITDA before savings (2.3x only on the company's $2.26B adjusted figure), marginal debt costs 8.6-9.6%, and Value Layer Monopoly returns NO FIT, so the case rests on a process edge with no moat beneath it; rather than low because the price embeds roughly zero for an engine with Tier 1-2 delivery evidence (59% opex cut, +32% revenue six quarters after close). No sector note (user chose none). [theses: BSP]
 - **2026-11-25 17:05 flags (not crossed, sync-2026-11-25-170558):** NVDA ⚠️ conviction drift persists — 3/5 recent Log entries headwinds (Megaspeed listing, Schumer allegation, CRWV-credit read; base threshold 3/5, would be 4/5 if the 15 Nov stress-test entry counts). Contradictions surfaced, not merged: NVDA TCO table "Unservable >300 tok/s/user except Rubin" and the 1.5–3× Rubin step challenged by best-engine GB300 data; 000660 Summary "Micron ~25% HBM share" vs Counterpoint 18% 2Q26; NVDA 1 Dec/2 Dec (AP) vs 1 Dec/3 Dec (Reuters) testimony formats. Touches, not fired: 000660 HIGH leg 1 (60–70% on market talk, not Nvidia disclosure), away from LOW; MU HIGH legs 1 and 3, LOW leg; NBIS CLOSE leg 3 context, LOW dilution pressure; SPCX LOW (Connectivity margin); CRWV LOW/CLOSE unfired. To acknowledge: `$status NVDA reaffirm`. [theses: NVDA, 000660, MU, NBIS, SPCX, CRWV]
@@ -72,9 +72,9 @@ tags: [meta, hot-cache]
 - **2026-11-09 flags (not crossed):** CRDO 📈 positive drift 4/5 supportive since 1 Nov (DSP-share read-across plus Avicena two-sided) — reassess or `/status CRDO reaffirm`; CRDO → LOW (optical GM <64%) evidence-touched by the uLED 5–10 m challenger, not fired.
 
 - **2026-11-05 flags (not crossed):** 6981 HIGH leg (95%+ utilisation through FY2027) challenged by SEMCO's H1 2027 peak date, not fired; MRVL no leg fires (LOW #3 names LPO, IA names rival DSPs; suggest a trigger for Innolight/Eoptolink qualifying a non-Marvell 1.6T DSP as primary); 000660 HIGH (≥60% Rubin) context-touched, no allocation. ⚠️ LITE drift persists (deal-driven headwinds; `$status LITE reaffirm` to acknowledge). No conviction/status change.
-- **2026-11-03 flags (not crossed):** AEHR HIGH (a/b/c) 2 of 3 met, binding leg (a) not met; AEHR CLOSE (Q1 bookings/backlog) decisively not fired; MRVL LOW leg 3 touched by the deck's DSP-'(optional)' diagram, not fired; SPCX HIGH duration leg checked, not met; NBIS CLOSE (Meta flexible tranche) indirect pressure only; ORCL HIGH (junk notch) unfired. ⚠️ Conviction drift (flag-only, no `$status`): LITE 4/5 recent updates headwinds (deal-driven), META 3/5 (S&P/lease leverage) — to acknowledge: `$status LITE reaffirm` / `$status META reaffirm`. No conviction/status change.
-- **2026-11-02 (eve) flags (not crossed):** NBIS LOW active-power leg touched indirectly (hyperscaler late-capacity disclosures, providers unnamed); CRWV LOW Microsoft-renewal leg touched in tone (Nadella pricing patience); 000660 HIGH leg 1 (≥60% Rubin) not evidenced — unattributed 70% not adopted; 000660 CLOSE (CXMT HBM) not touched. No conviction/status change.
-- **2026-11-02 flags (not crossed):** MRVL LOW leg 3 touched by analogy (second DSP-cannibalisation trade if LITE deal closes), not fired; 000660 LOW leg (Samsung HBM4 >35% Rubin) context-touched, untested; INTC LOW (EPYC >50%) touched, not fired; 6981 HIGH (95%+ utilisation) directionally supported, not fired; NBIS CLOSE not touched; LITE/NVDA/BESI have no `## Conviction Triggers` section. No conviction/status change.
+- **2026-11-03 — flags only (AEHR, MRVL, SPCX, NBIS, ORCL touched; LITE/META drift flagged; none fired)** → roster-compressed 2026-12-05; see thesis §Log + body.
+- **2026-11-02 (eve) — flags only (NBIS, CRWV, 000660 touched; none fired)** → roster-compressed 2026-12-05; see thesis §Log + body.
+- **2026-11-02 — flags only (MRVL, 000660, INTC, 6981 touched; none fired)** → roster-compressed 2026-12-05; see thesis §Log + body.
 - **2026-11-01 — flags only (000660, MRVL, INTC touched; none fired)** → roster-compressed; see thesis §Log + body.
 - **2026-09-12 — STRIPE (Stripe) initial MEDIUM** → roster-compressed; see thesis §Log + body.
 - **2026-09-10 — GRAB (Grab Holdings) initial MEDIUM** → roster-compressed; see thesis §Log + body.
@@ -177,6 +177,9 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
 ## Open Questions
+- 2026-12-05 ($thesis ANT): Does revenue per compute dollar keep rising? 1.77x in 9M26 against 0.63x in FY2025, with Q3 compute at 58% of revenue on $5.0B of short-term premium capacity; the FY2026 10-K (by end-March 2027) is the first test, and ~2.5x is needed by 2029–30 for the price to work [est.]. Ties to ANT → LOW (compute >60% of revenue in two consecutive 2027 quarters with q/q growth <15%). [theses: ANT]
+- 2026-12-05 ($thesis ANT; merged from surface 2026-11-19 Q3): Does Anthropic exit, reprice or renew SpaceXAI's up-to-$120.5B once the Jan/Mar 2027 non-cancellable windows lapse (90-day notice thereafter), and does Lambda's terminable $34.9B cure? Shows whether the flexible Nvidia-GPU tier is the cost lever the S-1/A implies; lands first in GPU spot rents. [theses: ANT, SPCX, NVDA, NBIS, 000660]
+- 2026-12-05 ($thesis ANT): Does any rule restrict open-weight deployment in regulated industries beyond PRC models in federal systems (House Homeland/China Select bills, 20 Nov), or does the White House vetting framework load cost on closed labs only? Decides whether the 5 Dec open-weight-ban hedge has a live strike. [theses: ANT, NET, PANW, BTC-CRYPTO]
 - 2026-12-02 ($thesis STX): Which 2028 slope is right? TrendForce has HDD supply +27.6% against demand +16.2% (sufficiency −0.3%), while Seagate says the gap is widening and customers are asking for 2029–30 allocations; calendar-2028 contract pricing (locked in H2 2027, first visible in the October 2027 print) settles it. [theses: STX, SNDK, 285A, PSTG]
 - 2026-12-02 ($thesis STX): Does Toshiba's ¥60B capacity doubling (by March 2028, 30% share goal) break duopoly pricing, and does any top-three hyperscaler sponsor it with prepayments or volume commitments? [theses: STX]
 - 2026-12-02 ($thesis STX): Do Seagate's unplanned exabytes keep clearing above purchase-order prices (UBS, 30 Nov) at Wells Fargo/Barclays (8–9 Dec) and FQ2 FY27 (26 Jan)? The first at-or-below-contract print is the earliest turn signal. [theses: STX]
@@ -223,14 +226,10 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - 2026-11-21 (sync): SPCX — reconcile the financing size (~$44B notes / FT $43B vs 20 Nov $32B bonds in a $40B+ package for ~$47.3B of equipment) and check the AI-revenue claims ($7.6B of $14.6B) against the Q3 filing. [theses: SPCX]
 - 2026-11-21 (sync): LRCX drift 3/5 — reassess whether 2027 NAND WFE and China enforcement are one theme or two. [theses: LRCX]
 
-- **[surface 2026-11-20] Contract terms and supply caps**: (1) Do SK Hynix's 2027 HBM4 contracts carry price bands like Micron's, or float with the TrendForce $3–5.5/Gb path? (2) Are Sandisk NBM ≥80%-GM terms enforceable in a 2027 NAND surplus (MS supply +30% vs demand +23%)? (3) Is MS's WFE supply cap binding (delivery misses persist into 2027) or sell-side framing? (4) What realised Hopper renewal pricing does any neocloud disclose against Kress's 'up to 2×'? [theses: 000660, SNDK, 285A, LRCX, AMAT, KLA, NBIS]
-
-- **[surface 2026-11-19] Post-print NVDA**: (1) Does the 10-Q reconcile Singapore billing, and what is the SEC probe's scope? (2) Why were licensed China Hopper shipments halted? (3) Does Anthropic–SpaceX up-to-$120.5B carry minimums past the Jan/Mar 2027 CSA windows? (4) What replaces 000660's expired Rubin ≥60% leg? [theses: NVDA, SPCX, 000660]
-
-- 2026-11-19 (sync): NVDA — what disclosures is the SEC examining, and is the unexplained China Hopper halt connected? Reconcile the call's FY28 ~75% / 72–73% GM with SemiAnalysis's Feynman ASP cut. (Merged: the 2026-11-17 financing-pullback question is partly answered — guarantees are completion-contingent and customer financing ranks behind buybacks and suppliers; the 10-Q still has to show the commitment lines.) [theses: NVDA]
-- 2026-11-19 (sync): SNDK/285A — reconcile the Bull 'pricing through 2027' claims with TrendForce + BofA NAND price turn (Q1–Q2 2027). [theses: SNDK, 285A]
-- 2026-11-18 (surface): Is the Germany PLTR shortlist exclusion real (single outlet), and is any revenue behind it? Decides PLTR MEDIUM (d) re-key.
-- 2026-11-18 (surface): NVDA Q3 — Singapore/APAC billing share after the FT $104B gap; do obligations/guarantees move with Aolani-style freezes?
+- **[surface 2026-11-20] Contract terms and supply caps (4 items)** → pointer only (compressed 2026-12-05, 15d); see [[Research/2026-11-20 - Insight Surface Scan]] and [[Theses/000660 - SK Hynix]] / [[Theses/SNDK - SanDisk]] / [[Theses/LRCX - Lam Research]] / [[Theses/NBIS - Nebius Group]] §Outstanding Questions.
+- **[surface 2026-11-19] Post-print NVDA (4 items; Q3 SpaceX minimums merged into the 2026-12-05 ANT entry)** → pointer only (compressed 2026-12-05, 16d); see [[Theses/NVDA - Nvidia]] + [[Theses/000660 - SK Hynix]] §Outstanding Questions.
+- **2026-11-19 sync cohort (2 items: NVDA SEC scope and GM reconciliation; SNDK/285A pricing-through-2027)** → pointer only (compressed 2026-12-05, 16d); see [[Theses/NVDA - Nvidia]] + [[Theses/SNDK - SanDisk]] + [[Theses/285A - Kioxia]] §Outstanding Questions.
+- **2026-11-18 surface cohort (2 items: PLTR Germany shortlist; NVDA Singapore/APAC billing)** → pointer only (compressed 2026-12-05, 17d); see [[Theses/PLTR - Palantir]] + [[Theses/NVDA - Nvidia]] §Outstanding Questions.
 
 - **2026-11-17 OQ cohort (3 items: surface trigger hygiene, PLTR/NBIS trigger re-specs, Rubin timing partly resolved)** → pointer only (compressed 2026-12-02, 15d); see [[Theses/000660 - SK Hynix]] + [[Theses/NVDA - Nvidia]] + [[Theses/PLTR - Palantir]] + [[Theses/NBIS - Nebius Group]] §Outstanding Questions.
 

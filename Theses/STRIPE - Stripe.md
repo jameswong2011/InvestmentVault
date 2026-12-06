@@ -2,7 +2,7 @@
 publish: true
 date: 2026-09-12
 tags: [thesis, payments, fintech, STRIPE, agentic-commerce, stablecoins]
-status: draft
+status: active
 conviction: medium
 sector: E-commerce Infrastructure
 ticker: STRIPE
@@ -268,3 +268,6 @@ The $159B mark already capitalises the Collison premium, the AI story, and the s
 ### 2026-09-12
 - Initial thesis created. Conviction: medium — existing OS at 33% net-revenue growth and $3.2B FCF compounds even if Tempo/ACP print zero, while 23× versus Adyen already capitalises the Collison/AI/stablecoin premium the bull draft wanted to underwrite; HIGH waits on mix-shift and Tempo numbers, not Sessions slides.
 - Addressed user callouts: STRIPE — 100% crypto-rail scenario: Stripe does not inherit interchange; terminal take 15–25 bp domestic / 30–80 bp FX / 50–150 bp only on agent micropayments (1.5% is land-grab, not terminal); body in §Business Model → Terminal take if crypto rails replace cards. Conviction unchanged.
+
+### 2026-12-06
+- Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)
