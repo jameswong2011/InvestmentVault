@@ -1124,7 +1124,9 @@ def callouts(v, scoped_theses):
         heads = [h for h, *_ in sections(t)]
         entry_re = re.compile(r"^-\s+\*\*\d{4}-\d{2}-\d{2}\*\*\s+·\s+(question|warning|tip|todo)\s+·\s+.+·\s+raised \d{4}-\d{2}-\d{2}\s+→\s+.+")
         if legacy is not None:
-            bullets = [l for l in legacy.split("\n") if l.strip().startswith("- ")]
+            # top-level bullets only: the indented "  - **Response:** …" sub-bullet under each
+            # entry is part of the entry, not an entry, and must not be tested against entry_re
+            bullets = [l for l in legacy.split("\n") if l.startswith("- ")]
             for i, b in enumerate(bullets):
                 if not entry_re.match(b.strip()):
                     add("IMPORTANT", "#52", f"{p.relative_to(VAULT)}: malformed Legacy Callouts entry: \"{b.strip()[:70]}\"")

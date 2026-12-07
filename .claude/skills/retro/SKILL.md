@@ -3,7 +3,7 @@ name: retro
 description: Generate a backward-looking retrospective of vault activity (addressed callouts + Log entries) over a time window (1w / 1m / 1q), overlay with newsflow + earnings transcripts + price action, and rank trade ideas by the gap between official narrative and market reaction. Output is an immutable Research note. Use when user says "retro", "retrospective", "what did I do this week/month/quarter", "review activity against market", or "recommend trades from recent research".
 model: opus
 effort: max
-allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch Bash(date * find * awk * defuddle * grep * mkdir * cat * printf * test *)
+allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date *) Bash(find *) Bash(awk *) Bash(defuddle *) Bash(grep *) Bash(mkdir *) Bash(cat *) Bash(printf *) Bash(test *) Bash(python3 .claude/skills/*)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -47,11 +47,13 @@ The vault-wide lock is retained even in scoped mode (Invariant 7 — retro still
 
 ## Step 0: Pre-flight (MANDATORY — runs before Phase 1)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 
 Acquire a `vault-wide` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: **10 minutes** (parallel reads across ~60 files + N parallel WebSearches).
 
-Capture the token at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block via `rm -f "$LOCK_FILE"`.
+Capture the token at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block via `vault_lock.py release --token <TOKEN>`.
 
 ### 0.2: Rename-marker pre-flight (warn-only)
 
@@ -650,13 +652,7 @@ Retro note write is unconditional; `_hot.md` update is best-effort.
 Final Bash block verifies ownership and releases:
 
 ```bash
-LOCK_FILE=".vault-lock"
-EXPECTED_TOKEN="<paste-token-captured-from-Step-0.1>"
-if [ -f "$LOCK_FILE" ] && grep -q "token: $EXPECTED_TOKEN" "$LOCK_FILE"; then
-  rm -f "$LOCK_FILE" && echo "=== LOCK RELEASED ==="
-else
-  echo "⚠️ Lock ownership check failed at release — skipping rm to avoid stealing another skill's lock."
-fi
+python3 .claude/skills/_shared/vault_lock.py release --token "<TOKEN from Step 0.1>"
 ```
 
 Runs unconditionally — success, empty-window, WebSearch failures, Log-append failures all reach this step.

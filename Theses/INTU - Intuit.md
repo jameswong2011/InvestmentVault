@@ -3,7 +3,7 @@ publish: true
 date: 2026-05-01
 tags: [thesis, accounting-erp, INTU]
 status: active
-conviction: high
+conviction: medium
 sector: Accounting & ERP Software
 ticker: INTU
 source: Q2 FY2026 earnings (Feb 2026), Anthropic partnership announcement (Feb 2026), IRS Direct File shutdown announcement (Apr 2026), IES launch tracking
@@ -299,3 +299,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 
 ### 2026-12-03
 - Metrics synced: 2 clusters updated across 3 locations in 3 sections (all via refreshed Key Metrics table). Largest: Forward P/E reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-07
+- Status change: conviction high→medium, set by rule (evidence since 2026-10-08 runs -7 against the case across 5 of the note's points) — conviction weakened (the desk's evidence against the note's own points)

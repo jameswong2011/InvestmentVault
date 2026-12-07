@@ -69,7 +69,7 @@ Violating any of these produces silent corruption.
 
 ### 0.4 Skill landscape
 
-26 skills — 21 state/analysis skills plus **5 read-only analytical skills** (`dependency-map`, `macro-exposure`, `value-chain`, `assumptions`, `conviction-audit`) added 2026-07-22. The extractors report analysis, take no lock / manifest / snapshot, and each pairs with a portfolio workflow that fans its `## Method` out (§14.3). Lock scope, `_hot.md` writes, and manifests determine each skill's pre-flight and cleanup contract; **model** and **context** are the runtime-performance axes.
+26 skills — 21 state/analysis skills plus **3 read-only analytical skills** (`exposure`, `assumptions`, `conviction-audit`; `exposure` replaced `dependency-map` + `macro-exposure` + `value-chain` on 2026-12-06). The extractors report analysis, take no lock / manifest / snapshot, and each pairs with a portfolio workflow that fans its `## Method` out (§14.3). Lock scope, `_hot.md` writes, and manifests determine each skill's pre-flight and cleanup contract; **model** and **context** are the runtime-performance axes.
 
 | Skill | Lock scope | `_hot.md`? | Manifest? | Snapshot? | Model | Context | Role |
 |---|---|---|---|---|---|---|---|
@@ -94,9 +94,7 @@ Violating any of these produces silent corruption.
 | `/lint` | vault-wide (full) / read-only (scoped) | No | No | No | opus | **fork** | ~64 health checks (§10) |
 | `/numbers` | ticker / vault-wide (`--all`) | No | No | Per-thesis pre-edit | **sonnet** | main | Refresh Key Metrics from FMP |
 | `/transcript` | ticker (read-only for `--list`) | Yes (ART + OQ) | No | No (Log-append + immutable note) | opus | main | Earnings-transcript signal extraction |
-| `/dependency-map` | none (read-only) | No | No | No | opus | main | Extract a thesis's dependency fingerprint (pairs → `portfolio-correlation`) |
-| `/macro-exposure` | none (read-only) | No | No | No | opus | main | Tag a thesis's implicit macro bets (pairs → `portfolio-macro-exposure`) |
-| `/value-chain` | none (read-only) | No | No | No | opus | main | Map a thesis's value-chain position (pairs → `portfolio-supply-chain`) |
+| `/exposure` | none (read-only) | No | No | No | opus | main | Value-chain position + implicit macro bets + load-bearing dependencies in one fingerprint (pairs → `portfolio-exposure`) |
 | `/assumptions` | none (read-only) | No | No | No | opus | main | Load-bearing assumptions + internal-contradiction scan (pairs → `vault-contradictions`) |
 | `/conviction-audit` | none (read-only) | No | No | No | opus | main | Conviction-evidence mismatch + silently-fired-trigger scan (pairs → `portfolio-conviction-audit`) |
 
@@ -119,7 +117,7 @@ Design principles: **Opus max** for analytical work; **Sonnet** for mechanical w
 | **Manifest** | `_Archive/Snapshots/_<type>-manifest (<type>-*).md` sidecar tracking a multi-file transaction |
 | **Producer / consumer** | Skill that writes interpreted content (Log entries, `propagated_to:`, wikilinks) / skill that reads it to decide behavior |
 | **Pre-flight** | `_shared/preflight.md` Procedures 1–4: lock, rename-marker, name sanitization, section probe |
-| **Read-only lock** | `.vault-lock.readonly` — multi-reader, blocks vault-wide writers |
+| **Read-only lock** | `.vault-lock.readonly.<token>` — one file per reader, blocks vault-wide writers |
 | **Regret-recovery window** | 30 days during which `/rollback TICKER` of a closure remains possible |
 | **Run token** | Random ID written to the lockfile at Step 0.1 and carried by the LLM for ownership verification |
 | **Skill-origin Log prefix** | Registry prefix meaning the producer already propagated; `/sync` skips re-propagation |
@@ -220,7 +218,7 @@ Append-only log of archival events (`/status`, `/prune`): `TICKER|archived_filen
 
 ### 2.6 `.vault-lock*` — Concurrency locks
 
-Three patterns: `.vault-lock` (vault-wide), `.vault-lock.TICKER` (per-ticker; `/compare` acquires N), `.vault-lock.readonly` (multi-reader, blocks writers). Full contract in §6.
+Three patterns: `.vault-lock` (vault-wide), `.vault-lock.TICKER` (per-ticker; `/compare` acquires N), `.vault-lock.readonly.<token>` (one per reader, blocks vault-wide writers). All three are created, verified and released by `.claude/skills/_shared/vault_lock.py` (`acquire` / `verify` / `release` / `status`), the implementation of `_shared/preflight.md` Procedure 1 since 2026-12-06; skills no longer transcribe bash lock blocks. Full contract in §6.
 
 ### 2.7 `.drift-config.md` (optional) — Drift tuning
 
@@ -651,9 +649,7 @@ Deterministic multi-agent orchestration scripts (the `Workflow` tool) for expens
 | Workflow | File | Shape |
 |---|---|---|
 | `portfolio-stress-test` | `portfolio-stress-test.js` | Enumerate → per-thesis run of `stress-test/SKILL.md` **Phases 1-3, read-only** (pipelined) → 3 skeptics refute each flagged weakness → rank into one report → **sequential** skill-faithful persist when `persist:true` |
-| `portfolio-correlation` | `portfolio-correlation.js` | Fan out `dependency-map` → cluster shared load-bearing dependencies into correlated-bet groups → synthesis note (`persist`) |
-| `portfolio-macro-exposure` | `portfolio-macro-exposure.js` | Fan out `macro-exposure` → conviction-weighted concentration by macro variable → note |
-| `portfolio-supply-chain` | `portfolio-supply-chain.js` | Fan out `value-chain` → stitch shared suppliers/customers + cross-thesis SPOFs → note + optional Canvas |
+| `portfolio-exposure` | `portfolio-exposure.js` | Fan out `exposure` once per thesis → up to three views from the same fingerprints (`args.views`: `correlation` correlated-bet clusters · `supply-chain` shared suppliers/customers + cross-thesis SPOFs · `macro` conviction-weighted concentration) → one Research synthesis note per view + optional Canvas (`persist`). Replaced `portfolio-correlation` / `portfolio-macro-exposure` / `portfolio-supply-chain` 2026-12-06 (one extraction pass instead of three) |
 | `vault-contradictions` | `vault-contradictions.js` | Fan out `assumptions` → pair opposing industry-level assumptions → adversarially verify each → note |
 | `portfolio-scenario` | `portfolio-scenario.js` | Fan out `scenario` impact method per thesis (needs `args.event`) → winners/losers + Major/Minor/Neutral → Major Logs + scenario note (`persist`) |
 | `portfolio-retro` | `portfolio-retro.js` | Fan out `retro` per-ticker overlay, throttled (fixes the ~126-query rate-limit) → ranked trade ideas → immutable note (`persist`) |
@@ -664,7 +660,7 @@ Deterministic multi-agent orchestration scripts (the `Workflow` tool) for expens
 - **find→verify pattern** — the stress pass is the finder; the 3-skeptic majority-refute pass is the adversarial verifier (majority CANNOT refute → weakness confirmed → full severity kept; else severity −2). Mirrors single-name `/stress-test` but adds a verification gate at portfolio scale.
 - **Skill reuse (analysis) + write split** — each Stress agent reads `stress-test/SKILL.md` and runs its **Phases 1-3 only** (analysis), so the sweep uses the real skill method and tracks its future edits. It explicitly does NOT run the skill's Step 0 lock or Phase 4 writes: ~1 agent/thesis each writing a manifest / Research note / thesis Log / `_followups.md` / `_hot.md` in parallel would race the shared files (`_followups.md`, `_hot.md` especially). All writes defer to the **Persist phase — a single writer, one thesis at a time** (`await` in a `for` loop over the at-risk names), replaying the skill's Phase 4 from each agent's pre-computed `shortCaseMarkdown`. **Analysis fans out; writes serialize** — the general rule for any write-capable fan-out (§14.3 is the reference implementation).
 - **Relation to `/stress-test`** — same analytical method now (shared SKILL.md). `/stress-test TICKER` is the interactive single-name tool; the workflow is the batch sweep — read-only unless `persist:true`, which writes skill-faithful notes for the at-risk names only (not all N).
-- **Skill/workflow pairing (Tier-1, 2026-07-22)** — the four cross-portfolio workflows each fan out a **read-only extraction skill's `## Method`**: `portfolio-correlation`←`dependency-map`, `portfolio-macro-exposure`←`macro-exposure`, `portfolio-supply-chain`←`value-chain`, `vault-contradictions`←`assumptions`. The skill is the single-name tool AND the single source of truth; the workflow is the portfolio sweep. Same invariant as stress-test: **analysis fans out (read-only), writes serialize** (a single-writer Persist phase when `persist:true`; `vault-contradictions` adds a find→verify pass since a claimed contradiction can be a framing difference).
+- **Skill/workflow pairing (Tier-1, 2026-07-22)** — the cross-portfolio workflows each fan out a **read-only extraction skill's `## Method`**: `portfolio-exposure`←`exposure`, `vault-contradictions`←`assumptions`. The skill is the single-name tool AND the single source of truth; the workflow is the portfolio sweep. Same invariant as stress-test: **analysis fans out (read-only), writes serialize** (a single-writer Persist phase when `persist:true`; `vault-contradictions` adds a find→verify pass since a claimed contradiction can be a framing difference).
 - **Tier-2 pairing (parallelize existing skills)** — `portfolio-scenario`←`scenario` and `portfolio-retro`←`retro` fan out skills you already had: each agent runs the skill's per-thesis **analysis** phases and explicitly skips its Step-0 lock, approval gate, and write phases (which the workflow's sequential Persist owns). `portfolio-conviction-audit`←the new `conviction-audit` skill. Two specifics: `portfolio-scenario` requires `args.event`; `portfolio-retro` exists precisely to fix retro's ~126-query WebSearch rate-limit — the per-ticker fan-out is throttled by the workflow concurrency cap (~10-16), so no burst.
 - **Registry / discoverability** — `_workflows.md` (vault root) is the generated catalog of every workflow, built from each script's `meta` block by `.claude/workflows/_generate_registry.mjs` (mirrors how `/graph` generates `_graph.md`). **Re-run the generator after adding or editing a workflow.** Skills self-list in the `/` menu; workflows do not, so this file is how the user sees what's at hand.
 

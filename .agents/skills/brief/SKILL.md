@@ -16,6 +16,8 @@ SKILL_ARGS should be a ticker (e.g., "NVDA") or thesis name. If empty, ask the u
 
 ## Step 0: Pre-flight (MANDATORY)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 Acquire a `ticker:TICKER` scope lock per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout budget: 3 minutes. Capture the token, verify ownership (Procedure 1.5) at every subsequent shell block, release in the final reporting shell block. **Batch mode**: acquire N `ticker:TICKER` locks (one per brief target, same partial-acquisition-rollback discipline as `$compare` §1.2 — release any acquired locks in reverse order if one fails); brief is read-only on theses so a `read-only` vault lock is an acceptable lighter alternative for a large batch.
 

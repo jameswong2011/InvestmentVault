@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trigger Monitor"
+  short_description: "Reconcile Quartr keyword alerts with thesis triggers"
+  default_prompt: "Use $monitor to reconcile keyword alerts against the book's Conviction Triggers."

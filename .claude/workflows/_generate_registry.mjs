@@ -45,6 +45,7 @@ for (const f of files) {
 
 const today = new Date().toISOString().slice(0, 10)
 let md = `---
+publish: false
 date: ${today}
 tags: [meta, workflows, registry]
 ---

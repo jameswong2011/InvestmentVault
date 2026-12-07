@@ -1,4 +1,4 @@
 interface:
   display_name: "Company Filing"
-  short_description: "Ingest a 10-K, 10-Q or 8-K from Quartr"
+  short_description: "Ingest a filing or slide deck from Quartr"
   default_prompt: "Use $filing to pull NVDA's latest 10-K from Quartr."

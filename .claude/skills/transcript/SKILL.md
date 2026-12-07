@@ -3,7 +3,8 @@ name: transcript
 description: Pull an earnings-call, fireside, CMD, or keynote transcript from Quartr (FMP fallback), extract qualitative signal (management commentary deltas, hedging shifts, Q&A tone), and produce a thesis-delta-first Research note. Use when user says "transcript", "pull earnings call", "transcript diff", "ingest [TICKER] earnings", or `/transcript TICKER --event ID`.
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write Bash(date * cp * mkdir * ls * curl * grep * cat * jq * printf * awk * sed * wc * python3 *)
+allowed-tools: Read Grep Glob Edit Write ToolSearch mcp__quartr Bash(date *) Bash(cp *) Bash(mkdir *) Bash(ls *) Bash(find *) Bash(grep *) Bash(cat *) Bash(jq *) Bash(printf *) Bash(awk *) Bash(sed *) Bash(wc *) Bash(tr *) Bash(cut *) Bash(rm -f /tmp/transcript_*) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): curl
 ---
 
 Convert a Quartr (or FMP-fallback) transcript into a thesis-delta-first Research note. Default source is Quartr `read_transcript` (speaker-tagged, timestamped, Q&A-split, covers firesides/CMDs/keynotes/non-US/private SpaceX). FMP remains the fallback when Quartr has no transcript. Pulls the target event plus the prior 2 earnings calls for delta analysis. Extracts qualitative signals — new/dropped management language, hedging shifts, Q&A skepticism, specificity changes — then cross-references against the thesis's Bull Case, Bear Case, and Conviction Triggers. Writes a Research note, appends a Log entry, and suggests `/sync` for propagation.
@@ -30,9 +31,9 @@ Ambiguous / empty → ask user to clarify ticker.
 
 ### 0.1: Acquire vault lock
 
-`ticker:TICKER` scope per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout: 10 minutes (transcript pulls + analysis + post-write verification + sector resolution can be slow on long calls). Capture token at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release explicitly in the final block (Step 12).
+`ticker:TICKER` scope per `.claude/skills/_shared/preflight.md` Procedure 1: `python3 .claude/skills/_shared/vault_lock.py acquire --scope ticker --tickers TICKER --skill /transcript --minutes 15` (transcript pulls, analysis, post-write verification and sector resolution are slow on long calls). Capture the token; `vault_lock.py verify --token <TOKEN>` before each mutating Bash block; `vault_lock.py release --token <TOKEN>` in Step 12 **and on every earlier abort** (rename marker, no thesis, ambiguous ticker, event mismatch, no transcript on either source, a blocked verification).
 
-**`--list` mode**: acquire `read-only` lock instead (Procedure 1.2 read-only scope). Skip Steps 5-12; only fetch + display.
+**`--list` mode**: `... acquire --scope read-only --skill "/transcript --list" --minutes 2` instead. Skip Steps 5–11 (fetch and display only), then release the lock as in Step 12.
 
 ### 0.2: Rename-marker pre-flight
 
@@ -108,7 +109,9 @@ Quartr transcripts cache to `.data/quartr/transcript_{companyId}_{eventId}.json`
 - `--type` → first event whose `eventTypes` matches the requested type (`earnings_call` / `q_1`–`q_4` / `h_1` / `h_2` for `earnings`; `fireside_chat`; `cmd` / `capital_markets_day`; `investor_day` / `analyst_day`; keynote/conference as `conference`).
 - Default (`TICKER` only) → first event that has a transcript document or for which `read_transcript` will succeed; prefer `earnings_call` in the last 130 days, else the latest transcript-bearing event.
 
-Cache-first: `.data/quartr/transcript_{companyId}_{eventId}.json`. On miss, `read_transcript` with `eventId` (`section: full`). Promote to cache only when paragraphs/content are non-empty.
+Cache-first: `.data/quartr/transcript_{companyId}_{eventId}.json`. On miss, pull two sections with `read_transcript` and write ONE combined cache object: `{"eventId", "companyId", "ticker", "date", "eventType", "url", "full": [paragraphs of section: full], "qna": [paragraphs of section: qna]}`. That is the shape `extract_transcript_signals.py` reads for an exact prepared-remarks / Q&A split (by `paragraphId`); a cache holding only `paragraphs` still works but falls back to the heuristic split. `read_transcript` is windowed: while a response carries `nextFromTimestamp`, call again with `fromTimestamp` set to it and append, for each section. Promote to cache only when `full` is non-empty and complete; never cache a partial pull.
+
+**Already ingested?** Before fetching, grep `Research/` frontmatter for `quartr_event_id: <eventId>`. A hit → release the lock and report the existing note; a second run would overwrite it (same day) or duplicate it (later day).
 
 **Prior 2 comparators**: the two immediately preceding **earnings** events with transcripts (not firesides). Fireside/CMD/keynote targets still delta against the prior two earnings calls — language-delta is earnings-to-earnings; the target event's new phrases vs last earnings is the signal.
 
@@ -245,7 +248,8 @@ python3 .claude/skills/transcript/extract_transcript_signals.py \
   --prior   .data/quartr/transcript_${COMPANY_ID}_${PRIOR1_EVENT_ID}.json \
   --prior   .data/quartr/transcript_${COMPANY_ID}_${PRIOR2_EVENT_ID}.json
 # FMP-fallback runs keep the old --current .data/transcripts/${TICKER}_${TARGET_QY}.json paths.
-# The script accepts both FMP `{content}` JSON and Quartr `{paragraphs: [{speaker, text, start, url}]}`.
+# The script accepts FMP `{content}` JSON, the combined Quartr cache `{full: [...], qna: [...]}` (exact split) and a
+# single-section Quartr cache `{paragraphs: [...]}` (heuristic split). With no --prior it reports no "new language".
 ```
 
 It emits one JSON object with `new_language`, `dropped_language`, `hedging`, `specificity`, `qa_skeptical`, `evasiveness`, `guidance` — each already carrying the current/prior-2-avg values, deltas, and the ±25% / ≥20% / +50% flags that Steps 6/7/10/11/12 consume. `priors_used`/`degraded_single_prior` mark the 1-prior degradation case; `qa_detected: false` marks the no-Q&A fallback (4.5/4.6 → N/A). Exit 3 (self-validation: unreadable/empty current transcript) → surface the error, do not fabricate signals.
@@ -619,7 +623,7 @@ If Step 6 surfaced any of:
 - **A conviction trigger fired toward LOW or CLOSE** → suggest `/status [TICKER] [field] [current]→[new]` with the rationale phrased from the trigger
 - **A conviction trigger fired toward HIGH** → suggest `/status [TICKER] conviction [current]→high`
 - **Bear-case risk strengthened by ≥2 evidence vectors** → suggest `/stress-test [TICKER]`
-- **Bull-case driver weakened by ≥2 evidence vectors** → suggest `/deepen [TICKER] --section "Bull Case"`
+- **Bull-case driver weakened by ≥2 evidence vectors** → suggest `/deepen [TICKER] "Bull Case"`
 - **Q&A skepticism +50% vs. prior 2-Q avg** → suggest `/stress-test [TICKER]` (analyst skepticism leading official conviction is a real edge)
 
 These print as `→ Consider: [command]` lines in the Step 12 report. Never auto-run.
@@ -629,15 +633,8 @@ These print as `→ Consider: [command]` lines in the Step 12 report. Never auto
 Final Bash block — lock release per preflight §1.7.
 
 ```bash
-LOCK_FILE="<paste-from-Step-0.1>"
-EXPECTED_TOKEN="<paste-token-captured-from-Step-0.1>"
-if [ -f "$LOCK_FILE" ] && grep -q "token: $EXPECTED_TOKEN" "$LOCK_FILE"; then
-  rm -f "$LOCK_FILE" && echo "=== LOCK RELEASED ($LOCK_FILE) ==="
-else
-  echo "⚠️ Lock ownership check failed at release — skipping rm."
-fi
-# Keep cache (.data/transcripts/*) — useful for diff mode re-runs
-# Only clear /tmp scratch
+python3 .claude/skills/_shared/vault_lock.py release --token "<TOKEN from Step 0.1>"
+# Keep the caches (.data/quartr/transcript_*, .data/transcripts/*) for diff-mode re-runs; clear only /tmp scratch
 rm -f /tmp/transcript_*.json /tmp/transcript_dates_*.json
 ```
 

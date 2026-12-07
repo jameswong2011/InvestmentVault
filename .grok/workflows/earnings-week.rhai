@@ -58,7 +58,7 @@ fn scan_prompt(e, as_of) {
     s += " covering Summary, Key Non-consensus Insights, Outstanding Questions, Bull, Bear, Conviction Triggers, last 8 Log entries. Skip Legacy Callouts.\n";
     s += "4. Quartr MCP: search_tool then use_tool. read_transcript for eventId ";
     s += e.event_id.to_string();
-    s += ". If the payload is a deck or 10-K rather than a call, say so and set next_skill to /slides or /filing. Cite paragraph URLs. Tag [Quartr]. Event Sweep Q&A extracts are triage, never evidence: you must hit the transcript yourself.\n";
+    s += ". If the payload is a deck or 10-K rather than a call, say so and set next_skill to /filing (a deck is /filing TICKER slides). Cite paragraph URLs. Tag [Quartr]. Event Sweep Q&A extracts are triage, never evidence: you must hit the transcript yourself.\n";
     s += "5. Do not ingest Quartr Edge. Do not guess companyId.\n\n";
     s += "EVENT\nTicker: ";
     s += e.ticker;

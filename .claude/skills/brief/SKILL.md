@@ -3,7 +3,7 @@ name: brief
 description: Generate a concise 1-page investment brief from a thesis — the elevator pitch version. Use when user says "brief", "summarise thesis", "pitch me [TICKER]", "one-pager", or "investment memo".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write Bash(date *)
+allowed-tools: Read Grep Glob Edit Write Bash(date *) Bash(python3 .claude/skills/*)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -16,6 +16,8 @@ $ARGUMENTS should be a ticker (e.g., "NVDA") or thesis name. If empty, ask the u
 **Batch mode (2026-07-08):** multiple tickers (`/brief NVDA AMD AVGO`) or a sector (`/brief [sector]` → every active thesis in that sector, resolved via `_graph.md` Sector reverse index) generates one brief per ticker in a single run — for pre-IC prep. Batch mode reads `_graph.md` ONCE up front (shared across all briefs — Phase 1.5's cluster-peer footnote data is a single read, not re-fetched per ticker) and runs each ticker through Phases 1–4. Emit each brief as its own clearly-delimited section; do not merge them. Per-ticker failures (missing thesis, rename marker) are reported and skipped, not fatal to the batch.
 
 ## Step 0: Pre-flight (MANDATORY)
+
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
 
 ### 0.1: Acquire vault lock
 Acquire a `ticker:TICKER` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: 3 minutes. Capture the token, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block. **Batch mode**: acquire N `ticker:TICKER` locks (one per brief target, same partial-acquisition-rollback discipline as `/compare` §1.2 — release any acquired locks in reverse order if one fails); brief is read-only on theses so a `read-only` vault lock is an acceptable lighter alternative for a large batch.

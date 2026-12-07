@@ -344,7 +344,7 @@ def main():
             # whole word, else "[[Theses/6857 - Advant`est`]]" false-matches on "est" and
             # "[[Sectors/…]]" on "SEC", masking a genuinely untagged Evidence section.
             prov_tag = re.search(
-                r"(?<!\[)\[(?!\[)[^\]]*?\b(FMP|10-[KQ]|8-K|filing|SEC|IR|transcript|web|est|"
+                r"(?<!\[)\[(?!\[)[^\]]*?\b(FMP|Quartr|10-[KQ]|8-K|filing|SEC|IR|transcript|web|est|"
                 r"\d+\s*sources?|\d+\s*×|source)\b[^\]]*?\](?!\])", ev, re.I)
             if high_prec and not prov_tag:
                 soft_fail.append(

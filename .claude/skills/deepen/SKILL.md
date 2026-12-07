@@ -3,7 +3,8 @@ name: deepen
 description: Targeted deep research to fill a specific gap in an existing thesis. Use when user says "deepen", "flesh out", "expand on", "fill in", or specifies a thesis section to improve. Also supports --sync-metrics mode — detects stale financial metrics across every in-scope analytical section of a thesis (not just Key Metrics or Summary) and coherently updates every sentence that depends on them, using a Key-Metrics-table / FMP / web-search waterfall. Use when user says "sync metrics", "update the numbers throughout the note", or "fix stale figures across the whole thesis". The batch form `--sync-metrics --all-flagged` syncs every thesis flagged by the latest `/numbers --all-open` in one operation — detection fanned out to capped READ-ONLY agents, one consolidated confirmation gate, direct sequential writes (agents never write).
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Task ToolSearch mcp__quartr Bash(date * cp * mkdir * defuddle * curl * jq *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Agent ToolSearch mcp__quartr Bash(date *) Bash(cp *) Bash(mkdir *) Bash(defuddle *) Bash(jq *) Bash(awk *) Bash(grep *) Bash(sed *) Bash(tr *) Bash(printf *) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): curl
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -18,6 +19,8 @@ $ARGUMENTS should be: `[TICKER] [optional: section name]` OR `[TICKER] --sync-me
 - **`--sync-metrics --all-flagged`** is the **batch** form — see `## Metric-Sync Batch Mode` below. It syncs the whole set of theses flagged by the most recent `/numbers --all-open` Step 10b run in one operation. It does NOT weaken MS-D4: the mandatory confirmation is preserved as exactly ONE consolidated review across the batch, writes are snapshotted under a single rollback batch, and agents are used for detection ONLY — never writes.
 
 ## Phase 0: Pre-flight (MANDATORY — runs before Phase 1)
+
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
 
 ### 0.1: Acquire vault lock
 Acquire a `ticker:TICKER` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: 10 minutes (deep research may be long-running). Capture the token, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block.
@@ -196,7 +199,7 @@ date: YYYY-MM-DD
 > is a plain content restore, which is sufficient since no companion research note exists to also undo).
 
 ## Thesis snapshot
-- [[_Archive/Snapshots/TICKER - Company Name (pre-deepen-metrics-sync-YYYY-MM-DD-HHMMSS)]]
+- [[_Archive/Snapshots/TICKER - Company Name (pre-deepen-metrics-sync YYYY-MM-DD-HHMMSS)]]
 
 ## Clusters applied
 *(filled in after MS-7: metric_type, location count, old→new, source tier, per cluster)*

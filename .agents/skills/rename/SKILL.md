@@ -22,6 +22,8 @@ Missing quoted name, no ticker, or extra args → ask user to clarify.
 
 ## Step 0: Pre-flight
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 
 `ticker:TICKER` scope per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout 5 min. Capture token, verify (Procedure 1.5) every subsequent block, release in final reporting block.

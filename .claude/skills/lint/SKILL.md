@@ -3,14 +3,14 @@ name: lint
 description: Run health checks on the vault for inconsistencies, stale data, orphaned notes, and missing connections. Use periodically or when user says "lint", "health check", or "audit".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Bash(find * wc * date * grep * sed * cat * printf * rm * mkdir * ls * python3 *)
+allowed-tools: Read Grep Glob Bash(find *) Bash(wc *) Bash(date *) Bash(grep *) Bash(sed *) Bash(cat *) Bash(printf *) Bash(mkdir *) Bash(ls *) Bash(python3 .claude/skills/*)
 ---
 
 Comprehensive vault health audit. Read-only — never deletes, never edits. Report only.
 
 Design rationale in `.claude/skills/lint/RATIONALE.md` (§N.M anchors).
 
-**Architecture (2026-07-08, script-first)**: the deterministic majority of the check registry (~45 of the registry's #1–#61, with #31 and #40 retired/unused — set-diffs, date arithmetic, regex, schema probes) is implemented in `.claude/skills/lint/lint.py`, following the `generate_graph.py` precedent. The script is the authoritative spec for those checks; this file specifies only the LLM-judgment checks and the merge procedure. Main-context cost drops from a full-vault read to one script call + targeted reads of flagged files.
+**Architecture (script-first)**: the deterministic majority of the check registry (#1–#70, with #31 and #40 retired — set-diffs, date arithmetic, regex, schema probes) is implemented in `.claude/skills/lint/lint.py`, following the `generate_graph.py` precedent. The script is the authoritative spec for those checks; this file specifies only the LLM-judgment checks and the merge procedure. Main-context cost drops from a full-vault read to one script call + targeted reads of flagged files.
 
 ## Step 0: Pre-flight (MANDATORY — runs before Scope Resolution)
 
@@ -18,10 +18,10 @@ Design rationale in `.claude/skills/lint/RATIONALE.md` (§N.M anchors).
 
 Per `.claude/skills/_shared/preflight.md` Procedure 1. Even though `/lint` never writes to vault content files, a lock is still acquired so that concurrent writers (e.g., a mid-flip `/sync` manifest, an in-flight `/prune` sector edit) do not cause `/lint` to see transient inconsistent state and raise false-positive flags.
 
-- **Full mode** (`/lint` with no arguments): acquire a `vault-wide` scope lock. Timeout budget: 5 minutes.
-- **Scoped mode** (`/lint TICKER`): acquire a `.vault-lock.readonly` lock. Timeout budget: 2 minutes.
+- **Full mode** (`/lint` with no arguments): `python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /lint --minutes 5`
+- **Scoped mode** (`/lint TICKER`): `python3 .claude/skills/_shared/vault_lock.py acquire --scope read-only --skill "/lint TICKER" --minutes 2`
 
-Capture the token emitted at Step 0.1. Verify ownership (Procedure 1.5) before subsequent Bash blocks. Release the lock explicitly in the final reporting Bash block via `rm -f "$LOCK_FILE"`.
+Capture the token. Release in the final reporting Bash block with `vault_lock.py release --token <TOKEN>`, and on the exit-3 path of Step 1.
 
 ### 0.2: No rename-marker check
 
@@ -34,7 +34,7 @@ python3 .claude/skills/lint/lint.py              # full mode
 python3 .claude/skills/lint/lint.py --ticker $T  # scoped mode
 ```
 
-- **Covers** (authoritative in-script): #1–#6 (empty-only for #5), #8, #10, #11, #12/#13 (mechanical flags), #14 (heading presence), #15, #16, #17–#27, #28 (candidates), #29 (presence checks a/b/c), #30, #32–#39, #41–#70 (#31, #40 retired/unused). New 2026-09-09: **#68** active/monitoring thesis missing `quartr_id:`; **#69** Vault Active vs `.data/quartr_watchlists.json` set-diff; **#70** Event Sweep older than 8 days. New 2026-07-09: **#57** watermark-collapse alarm (pending-sync > 20% of vault notes → CRITICAL with sync-all-vs-advance guidance — the bulk-mtime failure class that silently breaks /sync default/all, /prune Phase 0.B, and /clean's safety-net); **#58** snapshot-integrity (snapshot .md lacking `snapshot_of:`/`snapshot_date:` frontmatter + any non-.md artifact in Snapshots/ — the class invisible to /clean and unrestorable-by-spec for /rollback); **#59** template-drift-at-birth (thesis <7d old already missing template sections → IMPORTANT immediately, split out of the #14 backlog — signals /thesis drifted from the template on that run). New 2026-07-14: **#60** conviction-trigger falsifiability (active/monitoring thesis whose `## Conviction Triggers` is a present-but-unfilled scaffold → IMPORTANT, or filled-but-carries-no-numeric/dated/named-observable-threshold → NICE; section-absent stays #14's job — the precondition `_shared/trigger-touch.md` depends on); **#61** Key Metrics staleness (`key_metrics_last_refreshed` missing or >90d — IMPORTANT on high-conviction active, NICE elsewhere; consumes the field `/numbers` Step 11 writes). New 2026-07-15 (CHG-15, analytical tier): **#62** non-consensus-names-consensus (candidate — active/monitoring thesis whose `## Key Non-consensus Insights` states no consensus it opposes; LLM Step 2 confirms); **#63** Mental-Models stable-ID aggregate (ONE NICE listing populated `## Mental Models` sections lacking `[G-#]`/`§` citations — a convention-adoption backlog, not per-thesis defects; hypothesis-vs-verdict framing judged in Step 2); **#64** hedge-word ban (NICE — CLAUDE.md Writing Standards filler words in thesis/sector/macro spines, "significantly" excluded as often-quantitative, capped 3/file); **#65** Summary-vs-frontmatter conviction consistency (candidate — Summary conviction word ≠ frontmatter; LLM confirms genuine stale statement vs conditional/negative prose); **#66** weakly-sourced spine figures (NICE — `[1×: …]`/`[est.]` provenance tags that reached a thesis body, pairs with CHG-10). New 2026-07-29: **#67** publish-flag coverage (thesis/sector/macro note missing the `publish:` frontmatter key → IMPORTANT — the GitHub→website sync silently skips it; `publish: false` passes as intentional unpublish; Research/ and Website/ out of scope by design).
+- **Covers** (authoritative in-script): #1–#6 (empty-only for #5), #8, #10, #11, #12/#13 (mechanical flags), #14 (heading presence), #15, #16, #17–#27, #28 (candidates), #29 (presence checks a/b/c), #30, #32–#39, #41–#70 (#31, #40 retired/unused). Each check's rule and severity is specified in `lint.py` (docstring `COVERED` list and the check's own comment); the dated change history is in `RATIONALE.md` § Check changelog.
 - **Exit codes**: 0 = pass/nice-to-have · 1 = Important found · 2 = Critical found · 3 = self-validation failed (do NOT report partial results — fix the script invocation or escalate; the script's stderr states the cause).
 - The script's report contains three severity sections plus a **Judgment candidates** section — those candidates are *inputs to Step 2*, not confirmed findings. Never copy candidates into the final report unreviewed.
 

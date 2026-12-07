@@ -3,7 +3,7 @@ name: conviction-audit
 description: Audit whether a thesis's stated conviction matches its evidence, and whether any Conviction Trigger has silently fired without being actioned. Use when user says "conviction audit", "is my conviction right on [TICKER]", "did a trigger fire", or "should I re-rate [TICKER]".
 model: opus
 effort: high
-allowed-tools: Read Grep Glob WebSearch WebFetch Bash(date * defuddle *)
+allowed-tools: Read Grep Glob WebSearch WebFetch ToolSearch mcp__quartr Bash(date *) Bash(defuddle *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** Lead with the verdict and the fired trigger, no hedge words, tables over prose.
@@ -22,10 +22,10 @@ Read `[[Mental Models/Generalist - Overview]]` + matching `Industry -`/`Lens -` 
 ## Method  (single source of truth — the `portfolio-conviction-audit` workflow reads this section)
 1. **Read the thesis**: `conviction:` frontmatter, Summary, Key Non-consensus Insights, `## Conviction Triggers`, Key Metrics, and the last ~10 `## Log` entries. Count and date the `## Related Research` links (evidence weight + recency).
 2. **Evidence-support check** — does the STATED conviction match the WEIGHT and RECENCY of evidence?
-   - **Over-convicted**: `high` on thin (≤2 supporting notes) or stale (no conviction-relevant Log entry in >60–90d) evidence — the `/lint #60`/drift concern.
+   - **Over-convicted**: `high` on thin (≤2 supporting notes) or stale (no conviction-relevant Log entry in >60–90d) evidence — the pattern `/lint #12` raises as a candidate.
    - **Under-convicted**: `low`/`medium` while recent research strongly supports the case.
    - **Supported**: conviction is earned.
-3. **Trigger-status check (highest-value)** — for each `## Conviction Triggers` line (`→ HIGH if`, `→ LOW if`, `→ CLOSE if`), evaluate its condition against current data (Key Metrics table + recent research). For each named observable, one Quartr `search_documents` query scoped to this `companyId` (per `_shared/quartr.md`) since the last conviction-relevant Log date. A hit with a paragraph URL → flag `fired-in-source` (still flag-only; `/status` remains Tier 3). Scoped WebSearch only if Quartr MCP is unavailable **and** a numeric value is missing. Flag any trigger whose condition is **already met but conviction/status unchanged** — a *silently fired trigger*. Also flag triggers too vague to evaluate (hidden vulnerability per stress-test Phase 2).
+3. **Trigger-status check (highest-value)** — for each `## Conviction Triggers` line (`→ HIGH if`, `→ LOW if`, `→ CLOSE if`), evaluate its condition against current data (Key Metrics table + recent research). For each named observable, one Quartr `search_documents` query scoped to this `companyId` (per `_shared/quartr.md`) since the last conviction-relevant Log date. A hit with a paragraph URL → flag `fired-in-source` (still flag-only; `/status` remains Tier 3). Scoped WebSearch only if Quartr MCP is unavailable **and** a numeric value is missing. Flag any trigger whose condition is **already met but conviction/status unchanged** — a *silently fired trigger*. Also flag triggers too vague to evaluate (no numeric, dated or named-observable threshold — the `/lint #60` class; an unfalsifiable trigger is a hidden vulnerability).
 4. **Decay check**: days since the last conviction-relevant Log entry; is the thesis coasting on old conviction?
 5. **Verdict**: `supported` | `over-convicted` | `under-convicted`, plus the list of fired/near-fired triggers, plus the recommended `/status` action (e.g. `conviction high→medium`, `reaffirm`, or `none`).
 

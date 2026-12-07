@@ -3,7 +3,8 @@ name: catalyst
 description: Extract and maintain a cross-portfolio catalyst calendar from all thesis notes. Use when user says "catalyst", "calendar", "what's coming up", "upcoming events", or "what could move the portfolio".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * defuddle * cp * mkdir * curl * grep * sed * cat * jq * printf * awk * rm * ls *)
+allowed-tools: Read Grep Glob Edit Write WebSearch ToolSearch mcp__quartr Bash(date *) Bash(cp *) Bash(mkdir *) Bash(grep *) Bash(sed *) Bash(cat *) Bash(jq *) Bash(printf *) Bash(awk *) Bash(ls *) Bash(sleep *) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): curl, rm
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -31,11 +32,11 @@ Build a comprehensive catalyst calendar aggregating every upcoming event across 
 ## Phase 0: Pre-flight (MANDATORY — runs before Phase 1)
 
 ### 0.1: Acquire vault lock
-Acquire a `vault-wide` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: 5 minutes. Capture the token, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block.
+Acquire a `vault-wide` lock per `.claude/skills/_shared/preflight.md` Procedure 1: `python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /catalyst --minutes 25` (logged runs take 11–15 minutes; a 5-minute budget left the lock stale for most of every run). Capture the token; `vault_lock.py verify --token <TOKEN>` before each mutating Bash block; `vault_lock.py release --token <TOKEN>` in Phase 6.1 **and on every earlier abort**, including the Phase 0.2 snapshot hard-abort. On `LOCK_HELD` / `STALE_LOCK`: relay the helper's message and stop. Never break, wait out or remove another run's lock (preflight §1.6).
 
 📍 **Emit before**: `📍 Phase 0.1: acquiring vault-wide lock`
 ✅ **Emit after**: `✅ Phase 0.1: lock acquired (token <token>)`
-⚠️ **Emit on stale-lock break-in or contention**: `⚠️ Phase 0.1: existing lock found — [stale (broken) | active (waiting Xs)]`
+⚠️ **Emit on contention**: `⚠️ Phase 0.1: lock held or stale — [helper's first line]; stopping`
 
 ### 0.2: Snapshot existing `_catalyst.md` (mandatory pre-regenerate snapshot — H2 fix: hard-abort on failure)
 
@@ -114,7 +115,7 @@ fi
 
 Record `FMP_OK` and `API_KEY` for Phase 2. The skill's primary deliverable (the calendar) is functional in either mode — FMP is a speed/precision upgrade, not a correctness gate.
 
-**Quartr probe (soft, same discipline)**: per `_shared/quartr.md` §1–§2, ToolSearch-load `mcp__quartr__search_companies,mcp__quartr__list_events`; set `QUARTR_OK=1` on success, `0` otherwise (emit `⚠️ no Quartr — Phase 2a-bis skipped, WebSearch fallback takes the full miss queue`). Quartr feeds Phase 2a-bis (structured earnings dates for FMP-miss tickers — precisely the non-US listings FMP's universe calendar drops — plus non-earnings catalyst events FMP cannot see at all).
+**Quartr probe (soft, same discipline)**: per `_shared/quartr.md` § Loading the tools, ToolSearch-load `mcp__quartr__search_companies,mcp__quartr__list_events`; set `QUARTR_OK=1` on success, `0` otherwise (emit `⚠️ no Quartr — Phase 2a-bis skipped, WebSearch fallback takes the full miss queue`). Quartr feeds Phase 2a-bis (structured earnings dates for FMP-miss tickers — precisely the non-US listings FMP's universe calendar drops — plus non-earnings catalyst events FMP cannot see at all).
 
 ## Phase 1: Load the Portfolio (Parallel Full Reads)
 
@@ -122,18 +123,19 @@ Record `FMP_OK` and `API_KEY` for Phase 2. The skill's primary deliverable (the 
 ✅ **Emit after**: `✅ Phase 1: <N+M> files loaded — moving to extraction`
 ⚠️ **Emit if any Read fails**: `⚠️ Phase 1: <K>/<N+M> reads failed (<filenames>) — continuing with available files`
 
-**Issue all thesis Reads AND all macro Reads in a single parallel tool-call batch** — one message with ~71 Read invocations (65 theses + 6 macros at current scale; scales with vault), not serial loops. This collapses the I/O into one round-trip while preserving full-file context: the LLM sees every thesis body in full so cross-section catalyst signal (e.g., a regulatory date mentioned in Bull Case, a product launch referenced in Business Model) isn't lost to over-aggressive section pre-filtering.
+**Section-targeted read, plus a dated-line sweep.** The vault is past the size where every thesis and macro note can be read in full in one run (a full read no longer fits, and recent runs improvised around it), so Phase 1 reads the event-dense sections deterministically and recovers cross-section signal with a grep, in one round-trip.
 
 ### 1.1 Parallel batch composition
 
-- **Read** every `Theses/*.md` in full (all files — draft, active, monitoring; every thesis can carry catalysts).
-- **Read** every `Macro & Technology/*.md` in full (bounded set, ~6 files — rate decisions, geopolitical deadlines, commodity contract expirations, AI bubble risk, stablecoin regulation, etc.).
+- **Theses** (all files — draft, active, monitoring; every thesis can carry catalysts): `python3 .claude/skills/_shared/extract_sections.py --sections "Catalysts,Conviction Triggers,Risks" --log-tail 5 Theses/*.md` (batch the file list if the output is truncated).
+- **Macro notes**: frontmatter and headings of every `Macro & Technology/*.md`, then full reads only of the notes that carry dated events (rate decisions, geopolitical deadlines, commodity contract expirations, regulatory dates).
+- **Dated-line sweep** (the cross-section safety net): grep `Theses/*.md` and `Macro & Technology/*.md` for the month-year, quarter and ISO-month tokens of the next 90 days (e.g. `Dec(ember)? 2026`, `Jan(uary)? 2027`, `Q1 2027`, `1Q27`, `2027-01`), dropping hits inside `## Log` and `## Key Metrics`. A hit outside the sections already extracted is a catalyst the author did not copy into `## Catalysts`: read ±3 lines around it.
 
-All reads land in one round-trip. Do NOT serialize per-file.
+All three land in one round-trip. Do NOT serialize per-file.
 
 ### 1.2 Extract from the pulled content
 
-Within each thesis, prioritize **Catalysts**, **Risks**, and the last 5 **Log** entries (highest-density sections for event extraction) but **maintain peripheral awareness of other sections** — a catalyst may surface in Bull/Bear Case, Summary, or Business Model when the author didn't duplicate it into the Catalysts list. Full-file context is kept intentionally; `/catalyst` favors completeness over narrow extraction.
+Within each thesis, prioritize **Catalysts**, **Risks**, and the last 5 **Log** entries (highest-density sections for event extraction) and use the dated-line sweep for the rest — a catalyst may surface in Bull/Bear Case, Summary, or Business Model when the author didn't duplicate it into the Catalysts list.
 
 Per thesis:
 - **Catalysts** section: event description, approximate date or date range (if stated), expected impact direction (positive / negative / uncertain), magnitude estimate (major / minor).
@@ -158,7 +160,7 @@ Per thesis:
   ✅ **Emit after**: `✅ Phase 2a0: Quartr returned <N> events across <M> tickers`
   ⚠️ **Emit on MCP miss**: `⚠️ Phase 2a0: Quartr MCP unavailable — downshifting to FMP universe calendar`
 
-  Per `_shared/quartr.md`. `list_events` with `watchlistId: 30182` (and monitoring_id from `.data/quartr_watchlists.json` if set), `startDate=TODAY`, `endDate=+90d`, `order: asc`, `expand: ["documents", "expectedContent", "transcript"]`. Also `list_conferences` for the same window; conferences that list a book ticker become calendar rows (this is how GS Communacopia / Citi TMT show up).
+  Per `_shared/quartr.md`. Ledger first (`_shared/quartr.md` § Cache): when `.data/quartr/ledger.json` is under 36 hours old, take events from today to +30 days from it. For the rest of the window, `list_events` once per watchlist id in `.data/quartr_watchlists.json` (`active_id`, and `monitoring_id` when set), `startDate` = window start − 1 day, `endDate` = +90d + 1 day (the tool's bounds are exclusive), `order: asc`, `limit: 200`, `expand: []`; page by date when a response returns 200 rows, and say so rather than work from a truncated list. Also `list_conferences` for the same window; a conference becomes a calendar row only under the cluster rule below (two or more book names presenting), never for a single appearance.
 
   Map each event to a thesis via `quartr_id:` / watchlist JSON. Record date, event type, eventId, whether a transcript is expected/available. Source label: `Quartr`.
 
@@ -223,7 +225,7 @@ Per thesis:
   📍 **Emit before**: `📍 Phase 2a-bis: Quartr event lookup for <queue_size> FMP-miss tickers`
   ✅ **Emit after**: `✅ Phase 2a-bis: <hits> earnings dates resolved via Quartr, <extras> non-earnings events captured, <remainder> tickers → WebSearch queue`
 
-  Runs on the Phase 2a **miss queue** (or the full active+monitoring list when `FMP_OK=0`) BEFORE any WebSearch. Per queued ticker, per `_shared/quartr.md` §3: resolve companyId (`quartr_id:` frontmatter → `.data/quartr_ids.json` cache → `search_companies` by company name with verification; cache verified hits), then:
+  Runs on the Phase 2a **miss queue** (or the full active+monitoring list when `FMP_OK=0`) BEFORE any WebSearch. Per queued ticker, resolve companyId per the `quartr_id:` resolver in `_shared/quartr.md` (thesis frontmatter → `ids[TICKER]` in `.data/quartr_watchlists.json` → `search_companies` with verification), then:
 
   ```
   mcp__quartr__list_events {companyId: ID, expand: [], startDate: TODAY, order: "asc", limit: 10}
@@ -235,12 +237,12 @@ Per thesis:
 
   Cost profile: resolution is one `search_companies` per ticker ONCE ever (the ID cache persists); steady-state is one `list_events` per queued ticker (~5-9 international names on a healthy FMP run). No retry loops — a failed call sends the ticker to the WebSearch queue. This phase typically empties the queue that previously consumed the WebSearch cap: coverage confirmed 2026-09-09 for the hard cases (KOSDAQ 036930, TWSE 2383/8069, `.NS`, `.ST`, `.L` listings).
 
-  ### 2a-ter. Conference clustering (when `QUARTR_OK=1` and `.data/quartr_watchlist.json` exists)
+  ### 2a-ter. Conference clustering (when `QUARTR_OK=1` and `.data/quartr_watchlists.json` exists)
 
   📍 **Emit before**: `📍 Phase 2a-ter: clustering upcoming conference appearances (watchlist <id>)`
   ✅ **Emit after**: `✅ Phase 2a-ter: <N> conference events grouped into <M> conferences, <K> multi-name clusters`
 
-  A conference where several portfolio names present in the same week is a catalyst in its own right (management access, cross-company signal, sector-wide narrative moves) — and no other source sees it. One call against the `/event-sweep`-maintained watchlist (read-only per that skill's constraint #3; state file absent → skip with `ℹ️ no Quartr watchlist — run /event-sweep --setup`, no per-ticker fan-out substitute):
+  A conference where several portfolio names present in the same week is a catalyst in its own right (management access, cross-company signal, sector-wide narrative moves) — and no other source sees it. One call per watchlist id (`active_id`, and `monitoring_id` when set) from the `/watchlist-sync`-maintained state file, read-only; state file absent → skip with `ℹ️ no Quartr watchlist state — run /watchlist-sync --seed`, no per-ticker fan-out substitute:
 
   ```
   mcp__quartr__list_events {watchlistId, startDate: TODAY, endDate: TODAY+90d, eventTypes: ["conference", "fireside_chat", "capital_markets_day", "investor_day", "analyst_day", "r_and_d_day"], expand: [], limit: 200, order: "asc"}
@@ -256,7 +258,7 @@ Per thesis:
 
   For the ticker set still uncovered after Phases 2a + 2a-bis (with `QUARTR_OK=0` and `FMP_OK=0` this is the full active+monitoring list) — send WebSearch invocations in parallel: up to 25 invocations per message, then the next batch, never serialized.
 
-  Query pattern: `"[Company name] next earnings date 2026"`.
+  Query pattern: `"[Company name] next earnings date [YYYY]"`, with `YYYY` the calendar year the 90-day window ends in (and a second query for the start year when the window spans a year boundary).
 
   **Hard cap: 20 WebSearches per run, prioritized by conviction.** Empirically (2026-05-23 incident) an uncapped 64-ticker fallback storm took >9 minutes and exceeded the host kill budget, leaving Phase 4 unreached and a stale `.vault-lock` orphaned at vault root. The cap bounds worst-case Phase 2b runtime at ~3 minutes (20 calls × ~10s each, internally rate-limited by the WebSearch backend) so total `/catalyst` runtime stays under the 5-minute lock budget even in full-fallback mode.
 
@@ -365,34 +367,21 @@ Read `_hot.md` then edit (do NOT touch Latest Sync or Sync Archive — those are
 
 4. **Portfolio Snapshot**: not touched by `/catalyst`.
 
-**Word cap**: After edits, check total word count. If over 4,000 words (soft cap per `_shared/hot-md-contract.md`), prune `## Sync Archive` entries (oldest first), then `*Previous:*` lines in Active Research Thread (oldest first), until under cap. If over 5,000 (hard cap), abort `_hot.md` update per contract.
+**Word cap**: after edits, apply `_shared/hot-md-contract.md` in full: soft cap 8,000 words → run its compression trigger order (all steps, in order); still over the 10,000 hard cap → abort the `_hot.md` update and say so in the report. The calendar write itself is unaffected.
 
 ## Phase 6: Report + lock release
 
 📍 **Emit at Phase 6 start**: `📍 Phase 6: releasing lock and composing final report`
 ✅ **Emit after lock release**: `✅ Phase 6: lock released cleanly (token <token>)` — or `⚠️ Phase 6: lock token mismatch — leaving lock in place` if §6.1 found a mismatch.
 
-**Runs in the main conversation** (no fork) — the Phase 6 report renders directly in chat. The ~71 full thesis + macro reads (~400K tokens at current vault scale) consume main-session context, so run `/catalyst` in a fresh conversation when context budget matters; `_catalyst.md` persists to disk as the authoritative calendar for later reading.
+**Runs in the main conversation** (no fork) — the Phase 6 report renders directly in chat. The Phase 1 section extracts and the calendar enrichment consume main-session context, so run `/catalyst` in a fresh conversation when context budget matters; `_catalyst.md` persists to disk as the authoritative calendar for later reading.
 
 ### 6.1 Lock release (MUST run before the report, even if Phases 1–5 had non-fatal errors)
 
 Issue the lock-release Bash block FIRST in Phase 6 — before composing the report. The trap-on-INT/TERM cleanup from Phase 0.1 only fires on signal-based termination; if the run is killed via SIGKILL (host timeout enforcement) or exits cleanly, the trap never runs. Explicit release here is the primary cleanup path; trap is the fallback.
 
 ```bash
-# Verify token ownership before deletion (Procedure 1.5 — never delete a lock you don't own)
-LOCK_FILE=".vault-lock"
-EXPECTED_TOKEN="<token captured from Phase 0.1>"
-if [ -f "$LOCK_FILE" ]; then
-  ACTUAL_TOKEN=$(grep '^token:' "$LOCK_FILE" | sed 's/token: //')
-  if [ "$ACTUAL_TOKEN" = "$EXPECTED_TOKEN" ]; then
-    rm -f "$LOCK_FILE"
-    echo "✅ Released vault-wide lock (token $EXPECTED_TOKEN)"
-  else
-    echo "⚠️ Lock token mismatch (expected $EXPECTED_TOKEN, found $ACTUAL_TOKEN). NOT releasing — another skill owns this lock now (likely because timeout_at passed and another skill broke in). Leaving in place."
-  fi
-else
-  echo "ℹ️ Lock file already removed (trap may have fired, or skill ran past timeout_at and was reaped)."
-fi
+python3 .claude/skills/_shared/vault_lock.py release --token "<TOKEN from Phase 0.1>"
 ```
 
 **Why this matters**: empirically (2026-05-23 incident) when the `/catalyst` subagent was killed at 9 min by host timeout, the trap-on-INT/TERM cleanup did not fire and `.vault-lock` was left orphaned at vault root for ~10 minutes until manually removed. While the orphaned lock's `timeout_at` had already passed (so other skills would treat it as stale via §1.3a's expiry check), it remained as clutter and a source of operator confusion. Explicit release closes the gap between "skill ran successfully" and "lock is gone".

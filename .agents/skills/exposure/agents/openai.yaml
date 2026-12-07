@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Exposure"
+  short_description: "Map a thesis's value chain, macro bets and dependencies"
+  default_prompt: "Use $exposure to map what NVDA's bull case depends on."

@@ -27,7 +27,7 @@ Ambiguous/incomplete → ask user to clarify ticker, field, direction, rationale
 
 ### 0.1: Acquire vault lock
 
-`ticker:TICKER` scope per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout: 3 min (extend to 5 min for `status: active→closed` — cascade may take longer). Capture token, verify (Procedure 1.5) every subsequent block, release in final block.
+`ticker:TICKER` scope per `.agents/skills/_shared/preflight.md` Procedure 1: `python3 .agents/skills/_shared/vault_lock.py acquire --scope ticker --tickers TICKER --skill $status --minutes 10` (the budget covers the Step 2 confirmation wait; a shorter one goes stale while the user reads the prompt). Capture the token; `vault_lock.py verify --token <TOKEN>` before the first mutation and at each later mutating shell block. **`vault_lock.py release --token <TOKEN>` runs on every exit path**: Step 8, and every earlier stop (thesis not found, value mismatch the user does not confirm, the reaffirm route's "Stop here", a declined Step 2 confirmation, a failed snapshot, an archive collision).
 
 ### 0.2: Rename-marker pre-flight
 
@@ -171,11 +171,11 @@ This converts every Tier-3 decision into a hypothesis test against the thesis's 
 ### 3.0: Generate batch ID (always — §2.2)
 
 ```bash
-HHMMSS=$(date +%H%M%S)
 mkdir -p _Archive/Snapshots
+date +%H%M%S
 ```
 
-Batch ID format: `status-TICKER-YYYY-MM-DD-$HHMMSS` (§2.1 — ticker qualifier prevents concurrent-run collisions). **Capture the echoed `HHMMSS` value and reuse it LITERALLY** in every later block (manifest 3.0.5, thesis snapshot 3.1, sector snapshot 5a, report Step 8) — shell blocks are stateless subshells (preflight §Design note), so `$HHMMSS` is empty when re-referenced in a later block; paste the captured digits, exactly as the lock token is carried. Used across all snapshots in this run for atomic cascade restore.
+Batch ID format: `status-TICKER-YYYY-MM-DD-HHMMSS` (§2.1 — ticker qualifier prevents concurrent-run collisions). **Capture the printed `HHMMSS` value and reuse it LITERALLY (type the digits; `$HHMMSS` is unset in every later block)** in every later block (manifest 3.0.5, thesis snapshot 3.1, sector snapshot 5a, report Step 8) — shell blocks are stateless subshells (preflight §Design note), so `$HHMMSS` is empty when re-referenced in a later block; paste the captured digits, exactly as the lock token is carried. Used across all snapshots in this run for atomic cascade restore.
 
 ### 3.0.5: Write status transaction manifest skeleton (T2.2 — §3)
 
@@ -251,16 +251,11 @@ Exit. Reaffirm flow (Step 2R) does NOT need a manifest (§3.2).
 ### 3.1: Thesis snapshot
 
 ```bash
-cp "Theses/TICKER - Company Name.md" "_Archive/Snapshots/TICKER - Company Name (pre-status YYYY-MM-DD-$HHMMSS).md"
+python3 .agents/skills/_shared/snapshot.py --trigger status --label "pre-status YYYY-MM-DD-HHMMSS" \
+  --batch status-TICKER-YYYY-MM-DD-HHMMSS "Theses/TICKER - Company Name.md"
 ```
 
-Read snapshot, add frontmatter:
-```yaml
-snapshot_of: "[[Theses/TICKER - Company Name]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: status
-snapshot_batch: status-TICKER-YYYY-MM-DD-HHMMSS
-```
+The helper copies the file, writes the `snapshot_of` / `snapshot_date` / `snapshot_trigger` / `snapshot_batch` frontmatter and verifies it. Anything other than `SNAPSHOT_OK` → release the lock and stop before Step 4; nothing has been changed.
 
 **Exception**: skip thesis snapshot for `status: draft→active` (no analytical content change, only frontmatter `status:` flip). Sector snapshot in Step 5a still runs because Step 5b modifies the sector note for this transition.
 
@@ -331,16 +326,11 @@ Detection indicators (§5.3):
 ### 5a: Pre-edit snapshot (conditional)
 
 ```bash
-cp "Sectors/Sector Name.md" "_Archive/Snapshots/Sector Name (pre-status YYYY-MM-DD-$HHMMSS).md"
+python3 .agents/skills/_shared/snapshot.py --trigger status --label "pre-status YYYY-MM-DD-HHMMSS" \
+  --batch status-TICKER-YYYY-MM-DD-HHMMSS "Sectors/Sector Name.md"
 ```
 
-Read snapshot, add frontmatter (reuse Step 3.0 batch ID):
-```yaml
-snapshot_of: "[[Sectors/Sector Name]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: status
-snapshot_batch: status-TICKER-YYYY-MM-DD-HHMMSS
-```
+Same helper, same batch ID as Step 3.0, and it must return `SNAPSHOT_OK` before 5b's first Edit is issued (the snapshot is the pre-edit state; never dispatch it in the same tool-call block as the Edit).
 
 Runs for every transition where Step 5.1 set `edit_planned: true` — including `draft→active` (where thesis snapshot was skipped but sector note IS being modified). Without this snapshot, a corrupted Edit would leave no recovery path.
 
@@ -353,7 +343,7 @@ Runs for every transition where Step 5.1 set `edit_planned: true` — including 
 
 **Batching guidance — §10**: when a single transition requires multiple edits to the same sector note (e.g., `draft→active` for a thesis currently on the Watchlist: add-to-Active + remove-from-Watchlist + append-Log), emit all three `Edit` tool calls as **independent invocations in a single tool-call block**. The harness serializes same-file Edits on the server side (each Edit validates unique `old_string` against the current file state), so this is one LLM round-trip instead of three. Do NOT wait for each Edit's response before firing the next.
 
-**Cross-file parallelism**: Step 5a sector snapshot `cp` (Bash) can fan out in parallel with Step 5b's first Edit on the sector note — the snapshot reads the pre-edit state, the Edit writes the post-edit state; `cp` completes first even if dispatched in the same block because Bash is synchronous on the tool-result boundary.
+
 
 ## Step 5.5: Advisory peer-assumption sweep (downgrade/close only)
 
@@ -382,11 +372,11 @@ The assumption that just sank a thesis often underpins its sector peers, yet not
 Follow `.agents/skills/_shared/hot-md-contract.md`. Read first, then edit. Do NOT touch Latest Sync / Sync Archive.
 
 1. **Active Research Thread**: follow contract's same-ticker-continuation rule.
-2. **Recent Conviction Changes**: add `- **[TICKER]**: [field] [old] → [new] — [rationale]`. **Never compressed** per contract.
+2. **Recent Conviction Changes**: add `- **[TICKER]**: [field] [old] → [new] — [rationale]`. Entries older than 30 days are roster-compressed per the contract's section budget; apply that compression on this write when the section is over budget.
 3. **Open Questions**: if closing, remove open questions specific to this ticker. Dedupe by merging duplicates.
 4. **Portfolio Snapshot**: update conviction-level counts (if conviction changed) or active/monitoring/closed counts (if status changed). Regenerated fresh per contract.
 
-**Cap enforcement**: after all edits, run compression trigger order. Over soft cap → apply drops per contract. Over hard cap → abort `_hot.md` update per contract §Compression trigger order step 5. Do NOT block the primary `$status` operation.
+**Cap enforcement**: after all edits, run compression trigger order. Over soft cap → apply drops per contract. Over hard cap after the full compression trigger order → abort the `_hot.md` update per the contract. Do NOT block the primary `$status` operation.
 
 ## Step 7.5: Archive Move (closure only)
 
@@ -419,12 +409,12 @@ Wait for selection. (c) → report metadata updates (sector, `_hot.md`, invalida
 
 ### 7.5b: Move + update archive-ticker registry (fused shell block)
 
-Chain `mv`, registry append, and post-move verification into ONE shell block via `&&` — each step conditional on prior success. Replaces three separate shell tool calls with one round-trip; `&&` preserves the "each step only if prior succeeds" semantics the prior serialized form enforced implicitly:
+One shell block: move, verify the move, then append the registry row. The registry append is deliberately outside the move's success chain, so a failed append can never be mistaken for a failed move. Substitute literal values for the four placeholders (shell variables set in earlier blocks do not exist here):
 
 ```bash
-# Atomic fused block: mv → registry append → verify. Each step guarded by &&.
-mv "Theses/TICKER - Company Name.md" "_Archive/TICKER - Company Name.md" && \
-{
+if mv "Theses/TICKER - Company Name.md" "_Archive/TICKER - Company Name.md" \
+   && [ -e "_Archive/TICKER - Company Name.md" ] && [ ! -e "Theses/TICKER - Company Name.md" ]; then
+  echo "MOVE_OK"
   REGISTRY=".archive_ticker_registry.md"
   if [ ! -f "$REGISTRY" ]; then
     cat > "$REGISTRY" <<'HEADER'
@@ -437,28 +427,22 @@ purpose: Flat append-only log of thesis archival events. Consumed by $thesis Ste
 
 HEADER
   fi
-  printf '%s|%s|%s|%s|%s\n' \
-    "$TICKER" \
-    "$ARCHIVED_FILENAME" \
-    "$(date +%Y-%m-%d)" \
-    "$CONVICTION_AT_CLOSURE" \
-    "$CLOSURE_RATIONALE_LINE" \
-    >> "$REGISTRY"
-} && \
-[ -e "_Archive/TICKER - Company Name.md" ] && \
-[ ! -e "Theses/TICKER - Company Name.md" ]
+  printf '%s|%s|%s|%s|%s\n' "TICKER" "TICKER - Company Name.md" "$(date +%Y-%m-%d)" \
+    "<conviction at closure>" "<closure rationale, one line, no pipe characters>" >> "$REGISTRY" \
+    && echo "REGISTRY_OK" || echo "REGISTRY_FAILED"
+else
+  echo "MOVE_FAILED"
+fi
 ```
 
-The final two `ls` probes serve as the Step 7.5b verification mentioned below — if the `mv` landed, the archive file exists AND the Theses file does not. Exit code 0 = all four stages succeeded. Non-zero exit surfaces the specific failing stage via `set -e`-like semantics inside the fused block.
-
-Registry append failure (extremely unlikely — single-line append): `⚠️ Archive registry append failed: [reason]. Signal C in future $thesis [TICKER] may miss this entry. $lint #46 will flag on next run.` Does NOT abort closure — archival succeeded; only the lookup aid is missing. Signals A/B/D still cover common cases.
-
-**Verification**: confirmed inline in the fused shell block above (`ls` checks land in the same round-trip as the `mv` and registry append).
+- `MOVE_OK` + `REGISTRY_OK` → continue to Step 7.6.
+- `MOVE_OK` + `REGISTRY_FAILED` → closure stands; report `⚠️ Archive registry append failed: [reason]. Signal C in future $thesis [TICKER] may miss this entry. $lint #46 will flag on next run.` and continue (Signals A/B/D still cover the common cases).
+- `MOVE_FAILED` → the block below.
 
 **If move fails** (§4.3): all metadata already succeeded. Do NOT attempt to undo. Report:
 ```
 ⚠️ Archive move failed — thesis remains in Theses/ with status: closed.
-Metadata (sector note, graph, _hot.md) already updated.
+Metadata (sector note, _hot.md) already updated; the graph invalidation step is skipped.
 To complete manually: mv "Theses/TICKER - Company Name.md" "_Archive/TICKER - Company Name.md"
 ```
 
@@ -535,7 +519,9 @@ Do NOT rollback — all stages already succeeded.
 
 Manifest retained. `$clean` handles aging via 90-day threshold (§8 — no regret-recovery window like `$prune`).
 
-## Step 8: Report
+## Step 8: Release and report
+
+Release the lock first: `python3 .agents/skills/_shared/vault_lock.py release --token <TOKEN>`. Then report:
 
 - **Quartr watchlist**: if this was `status: active→monitoring`, `monitoring→active`, `draft→active`, or any closure — print `→ $watchlist-sync` (this skill does not call Quartr; Claude sessions may lack the MCP server). No reminder on conviction-only changes.
 - **Change applied**: [TICKER] [field] [old] → [new]

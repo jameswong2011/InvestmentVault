@@ -3,7 +3,7 @@ name: scenario
 description: Propagate a hypothetical macro scenario through the entire portfolio. Use when user says "what if", "scenario", "what happens to my portfolio if", or describes a macro event to model.
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Bash(date * defuddle *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch Bash(date *) Bash(defuddle *) Bash(python3 .claude/skills/*)
 ---
 
 Map the impact of a macro scenario across every thesis, sector, and position in the vault.
@@ -31,6 +31,8 @@ Reverse mode appends `Scenario REVERSED` Log entry (registry §14) to every thes
 Matches `reverse` → jump to **Reverse Mode Flow**. Otherwise → Phase 1 (carry the resolved scope, if any, into Phase 2).
 
 ## Phase 0: Pre-flight
+
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
 
 ### 0.1: Acquire vault lock
 
@@ -63,7 +65,7 @@ Union of two source-of-truth sets:
 
 #### R2.1: Resolve current location (single parallel Glob batch)
 
-**Issue ALL Globs in ONE parallel tool-call batch** — for every candidate ticker, fire BOTH `Glob Theses/TICKER - *.md` and `Glob _Archive/TICKER - *.md` in the same message. For N candidates this is 2N Globs in one round-trip instead of 2N serial rounds.
+**Issue ALL Globs in ONE parallel tool-call batch** — for every candidate ticker, fire BOTH `Glob Theses/TICKER - *.md` and `Glob _Archive/**/TICKER - *.md` (archived theses sit at `_Archive/` root or under `_Archive/Theses/`; ignore hits under `_Archive/Snapshots/`) in the same message. For N candidates this is 2N Globs in one round-trip instead of 2N serial rounds.
 
 After the batch returns, classify each ticker from the Glob results alone (no file reads yet):
 - Theses match → `location = "theses"`, capture live path.

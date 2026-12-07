@@ -23,10 +23,13 @@ If ambiguous or no match → report what's available and ask user to clarify.
 ## Step 0: Pre-flight
 
 ### 0.1: Acquire vault lock (mode-dependent)
-- **List mode** (no args OR ticker without snapshot name): `read-only` scope. Timeout 2 min.
-- **Restore mode** (specific snapshot filename → will cp + possibly cascade): `vault-wide` scope. Timeout 10 min.
+Per `.agents/skills/_shared/preflight.md` Procedure 1, through the helper:
+- **List mode** (no args OR ticker without snapshot name): `python3 .agents/skills/_shared/vault_lock.py acquire --scope read-only --skill "$rollback list" --minutes 5`
+- **Restore mode** (specific snapshot filename → restore + possibly cascade): `... acquire --scope vault-wide --skill $rollback --minutes 15`
 
-Per `.agents/skills/_shared/preflight.md` Procedure 1. Capture token, verify ownership (Procedure 1.5) at every subsequent shell block, release via `rm -f "$LOCK_FILE"` in final reporting block.
+**Lock upgrade — a restore never runs under the reader lock.** The usual entry is ticker → list → the user picks a snapshot. As soon as a snapshot is selected (end of Step 1), release the read-only lock and acquire the `vault-wide` lock before Step 2; if that acquire returns `LOCK_HELD` / `STALE_LOCK`, relay the message and stop. A read-only lock blocks only vault-wide writers, so restoring under it would let ticker-scoped skills write into files mid-cascade.
+
+`vault_lock.py verify --token <TOKEN>` before each mutating shell block. `vault_lock.py release --token <TOKEN>` on every exit path: the Step 7 report, a declined confirmation, a cancelled cascade prompt, a failed safety snapshot, and the partial-cascade stop.
 
 ### 0.2: Rename-marker check
 - **List mode**: skip.
@@ -58,7 +61,7 @@ Multiple matches → present in a table and wait for selection:
 | 1 | `NVDA - Nvidia (pre-sync 2026-04-16-2115).md` | 2026-04-16 | sync | [[Theses/NVDA - Nvidia]] |
 | 2 | `NVDA - Nvidia (pre-deepen 2026-04-14-0930).md` | 2026-04-14 | deepen | [[Theses/NVDA - Nvidia]] |
 
-**Wait for user selection before proceeding.**
+**Wait for user selection before proceeding.** Then perform the lock upgrade (Step 0.1) before Step 2.
 
 ## Step 2: Read and Compare
 
@@ -248,46 +251,13 @@ Stages that landed:
 
 Cascade options:
   (a) Restore thesis frontmatter only (from thesis snapshot).
-  (b) Restore full transaction (thesis + sector + un-archive + clear invalidations).
+  (b) Restore full transaction (thesis + sector + archived copy to Snapshots + clear invalidations).
   (c) Cancel.
 ```
 
-Option (b) execution: restore thesis → restore sector → if closure: **un-archive with collision check (C5)** → remove matching rows from `.archive_ticker_registry.md` (Step 6.2a — H1 fix) → clear matching entries from `.graph_invalidations` (Step 6.2b — H2 fix) → revert `_hot.md` Recent Conviction Changes. On any sub-step failure → abort remaining, report. Pre-rollback safety snapshot (Step 4) covers worst case.
+Option (b) execution: restore thesis → restore sector → if closure: the archived copy is moved into Snapshots by Step 6.2 (the restore has already recreated the live file, so nothing is moved back out of `_Archive/`) → remove matching rows from `.archive_ticker_registry.md` (Step 6.2a — H1 fix) → clear matching entries from `.graph_invalidations` (Step 6.2b — H2 fix) → revert `_hot.md` Recent Conviction Changes. On any sub-step failure → abort remaining, report. Pre-rollback safety snapshot (Step 4) covers worst case.
 
-**Un-archive collision check (C5)**: before `mv _Archive/TICKER - Name.md Theses/TICKER - Name.md`, probe the destination:
-
-```bash
-if [ -e "Theses/TICKER - Name.md" ]; then
-    # Collision — a replacement thesis was created post-closure (e.g., via
-    # $thesis TICKER → "proceed accepting dual files" option in Step 1.2).
-    # Default mv would silently overwrite on BSD/Linux, destroying the replacement.
-    echo "collision"
-fi
-```
-
-On collision, pause the cascade and present:
-
-```
-⚠️ Un-archive collision — destination already exists:
-  Existing file: Theses/TICKER - Name.md (replacement thesis created post-closure)
-  Archive source: _Archive/TICKER - Name.md (what rollback wants to restore)
-
-Silently overwriting destroys the replacement. Options:
-
-  (a) Save collision to snapshot, then un-archive.
-      - cp Theses/TICKER - Name.md → _Archive/Snapshots/TICKER - Name (rollback-collision-YYYY-MM-DD-HHMMSS).md
-      - then mv _Archive/TICKER - Name.md → Theses/TICKER - Name.md
-      - replacement's snapshot available for later inspection
-  (b) Un-archive with suffix.
-      - mv _Archive/TICKER - Name.md → Theses/TICKER - Name (reopened YYYY-MM-DD).md
-      - both files coexist in Theses/; user reconciles manually
-  (c) Cancel un-archive sub-step only (keep earlier thesis + sector + invalidations
-      restorations). Archive file stays in _Archive/. User reconciles manually.
-
-Confirm (a/b/c):
-```
-
-Proceed with the selected sub-step only after explicit user confirmation. Option (a) is the default recommendation — preserves both states without creating a dual-file vault. For standard rollbacks with no post-closure replacement, destination is absent and the mv runs directly without this prompt.
+**Replacement thesis at the original path.** If a new thesis was created at `Theses/TICKER - Name.md` after the closure, Step 2 sees the original path as existing: say so in the Step 3 confirmation (`⚠️ a replacement thesis created after the closure occupies this path; it will be saved as the pre-rollback safety snapshot and overwritten`). Step 4 snapshots it before Step 5 restores over it, so nothing is lost and no separate un-archive move exists.
 
 ### 2.5f: Thesis manifest cascade (H1)
 
@@ -318,7 +288,7 @@ Confirm (a/b/c):
 ```
 
 **Option (b) execution**:
-1. `rm "Theses/TICKER - [proposed_name].md"` (if exists)
+1. If `Theses/TICKER - [proposed_name].md` exists, snapshot it first (`python3 .agents/skills/_shared/snapshot.py --trigger rollback --label "pre-rollback YYYY-MM-DD-HHMMSS" --batch rollback-YYYY-MM-DD-HHMMSS "Theses/TICKER - [proposed_name].md"`), then remove the live file. Archive, don't delete: the content stays recoverable.
 2. Remove `- [[Theses/TICKER - [proposed_name]]]` line from sector note Active Theses (exact-match Edit)
 3. Revert `_hot.md`:
    - Active Research Thread: strike/remove thesis-creation entry
@@ -328,7 +298,7 @@ Confirm (a/b/c):
 
 **Edit failures during cascade**: continue remaining steps; report per-step outcome. Users complete partial cascade manually via manifest body.
 
-**Preservation**: thesis file content NOT preserved in `_Archive/Snapshots/` unless user chose (a) and archived manually. Before accepting (b), consider saving thesis content elsewhere.
+**Preservation**: step 1 leaves the thesis content in `_Archive/Snapshots/` as a `(pre-rollback …)` snapshot.
 
 ### 2.5g: Deepen manifest cascade (M3 — 2026-04-21)
 
@@ -405,48 +375,27 @@ Confirm? (y/n)
 
 ## Step 4: Create Pre-Rollback Safety Snapshot
 
-**If original file exists**:
+Print the batch stamp once (`date +%H%M%S`) and reuse the digits literally; the same `snapshot_batch:` is reused for Step 6 cleanup snapshots (§1.1).
+
+**If original file exists** — one call for the whole restore set (single file or cascade), completed BEFORE Step 5 begins (§7.1):
+
 ```bash
-mkdir -p _Archive/Snapshots
-cp "[original file path]" "_Archive/Snapshots/[Name] (pre-rollback YYYY-MM-DD-HHMMSS).md"
+python3 .agents/skills/_shared/snapshot.py --trigger rollback --label "pre-rollback YYYY-MM-DD-HHMMSS" \
+  --batch rollback-YYYY-MM-DD-HHMMSS "Theses/TICKER1 - Name.md" "Theses/TICKER2 - Name.md" "Sectors/Foo.md"
 ```
 
-Read the new safety snapshot, add frontmatter:
-```yaml
-snapshot_of: "[[original file path]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: rollback
-snapshot_batch: rollback-YYYY-MM-DD-HHMMSS
-```
-
-Generate `HHMMSS` once via `date +%H%M%S`. Reuse this `snapshot_batch:` for Step 6 cleanup snapshots (§1.1).
+The helper copies each file, writes and verifies the snapshot frontmatter, and is all-or-nothing. Anything other than `SNAPSHOT_OK` → release the lock and abort; Step 5 is NOT run.
 
 **If original file does not exist** (archived/closed): skip safety snapshot. Log: `Safety snapshot skipped — original file does not exist at [path].`
 
-**Cascade batch mode**: complete Step 4 for ALL files in restore set BEFORE Step 5 begins (§7.1). Issue all `cp` calls in ONE shell block using background shell jobs + `wait`:
-
-```bash
-mkdir -p _Archive/Snapshots
-HHMMSS=$(date +%H%M%S)
-pids=()
-cp "Theses/TICKER1 - Name.md" "_Archive/Snapshots/TICKER1 - Name (pre-rollback YYYY-MM-DD-$HHMMSS).md" & pids+=($!)
-cp "Theses/TICKER2 - Name.md" "_Archive/Snapshots/TICKER2 - Name (pre-rollback YYYY-MM-DD-$HHMMSS).md" & pids+=($!)
-cp "Sectors/Foo.md" "_Archive/Snapshots/Foo (pre-rollback YYYY-MM-DD-$HHMMSS).md" & pids+=($!)
-# Wait on each PID individually — bare `wait` returns 0 even when a background cp
-# failed, so the abort-on-failure guarantee below would never fire.
-snap_fail=0
-for pid in "${pids[@]}"; do wait "$pid" || snap_fail=1; done
-[ "$snap_fail" -ne 0 ] && { echo "❌ pre-rollback safety snapshot failed — aborting; Step 5 NOT run"; exit 1; }
-```
-
-If any safety snapshot fails, abort — do NOT proceed to Step 5. Same `snapshot_batch:` across all safety snapshots in batch. Then issue all frontmatter-addition Edits in one parallel tool-call batch (one Edit per snapshot, all in the same message).
-
 ## Step 5: Restore
 
-1. Read snapshot content.
-2. Remove snapshot-specific frontmatter (`snapshot_of`, `snapshot_date`, `snapshot_trigger`, `snapshot_batch`) — they belong to snapshot, not live note.
-3. Write cleaned content to original file path, fully replacing current.
-4. Append Log entry to restored note:
+1. Restore by file copy, one call per file in the restore set; never Read the snapshot and Write it back (a thesis runs to tens of thousands of words and a retyped restore is neither exact nor affordable):
+   ```bash
+   python3 .agents/skills/_shared/snapshot.py restore "_Archive/Snapshots/[snapshot filename].md"
+   ```
+   The target is the snapshot's `snapshot_of:` path (`--to "<path>"` for the 4a content-only restore to the pre-rename path). The helper strips the snapshot-only keys (`snapshot_*`, `rename_target`) and keeps the live note's current `publish:` value, since a snapshot's own `publish:` is forced to `false` and must not unpublish the restored note. `RESTORE_FAIL` → treat as a cascade failure (below).
+2. Append Log entry to restored note:
    ```
    ### YYYY-MM-DD
    - ROLLBACK to snapshot (YYYY-MM-DD, pre-[trigger]). [N] log entries from [date range] lost. Safety snapshot: [[_Archive/Snapshots/Name (pre-rollback YYYY-MM-DD-HHMMSS)]]
@@ -546,9 +495,9 @@ Any fail: `⚠️ Sector note may contain a partial edit in [section]. Snapshot 
 
 ### 6.2: Archived file cleanup
 
-If original file recreated (detected Step 2), check for archived copy:
+If the original file was recreated (detected Step 2), or the rollback reverses a closure, check for an archived copy (archived theses sit at `_Archive/` root or under `_Archive/Theses/`):
 ```bash
-find _Archive/ -maxdepth 1 -name "TICKER - *.md" -type f
+find _Archive -name "TICKER - *.md" -type f -not -path "*/Snapshots/*"
 ```
 (Glob includes ` - ` and `.md` to avoid false positives on short tickers like `A`, `T`, `U`.)
 
@@ -754,6 +703,8 @@ Read `_hot.md` then edit (do NOT touch Latest Sync / Sync Archive — owned by `
 **Atomicity / failure**: if Grep fails or any cross-check Read fails, log warning, skip the caveat section, but do NOT abort the rollback (the rollback content already landed; the caveat is informational telemetry). Surface the failure in Step 7 with a fallback recommendation: `⚠️ Propagated-research scan failed — manually run: grep -l 'propagated_to:.*\b[TICKER]\b' Research/*.md to identify stale claims.`
 
 ## Step 7: Report
+
+Release the lock first: `python3 .agents/skills/_shared/vault_lock.py release --token <TOKEN>`.
 
 ### Normal rollbacks (Steps 4-6 executed)
 

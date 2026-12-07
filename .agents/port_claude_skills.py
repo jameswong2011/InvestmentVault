@@ -68,10 +68,10 @@ SKILL_UI = {
         "Deepen thesis sections and synchronize metrics",
         "Use $deepen to strengthen NVDA's Industry Context section.",
     ),
-    "dependency-map": (
-        "Dependency Map",
-        "Map the external variables a thesis depends on",
-        "Use $dependency-map to map what NVDA's bull case depends on.",
+    "exposure": (
+        "Thesis Exposure",
+        "Map a thesis's value chain, macro bets and dependencies",
+        "Use $exposure to map what NVDA's bull case depends on.",
     ),
     "event-sweep": (
         "Event Sweep",
@@ -80,7 +80,7 @@ SKILL_UI = {
     ),
     "filing": (
         "Company Filing",
-        "Ingest a 10-K, 10-Q or 8-K from Quartr",
+        "Ingest a filing or slide deck from Quartr",
         "Use $filing to pull NVDA's latest 10-K from Quartr.",
     ),
     "graph": (
@@ -98,10 +98,10 @@ SKILL_UI = {
         "Audit vault structure, freshness, and links",
         "Use $lint to run a full vault health audit.",
     ),
-    "macro-exposure": (
-        "Macro Exposure",
-        "Tag a thesis's implicit macro bets",
-        "Use $macro-exposure to tag what macro bets NVDA is levered to.",
+    "monitor": (
+        "Trigger Monitor",
+        "Reconcile Quartr keyword alerts with thesis triggers",
+        "Use $monitor to reconcile keyword alerts against the book's Conviction Triggers.",
     ),
     "numbers": (
         "Refresh Numbers",
@@ -138,11 +138,6 @@ SKILL_UI = {
         "Model macro scenarios across the portfolio",
         "Use $scenario to model an oil-price spike across the portfolio.",
     ),
-    "slides": (
-        "Investor Slides",
-        "Ingest investor decks from Quartr",
-        "Use $slides to pull NVDA's latest earnings deck from Quartr.",
-    ),
     "status": (
         "Thesis Status",
         "Change thesis conviction or lifecycle status",
@@ -158,6 +153,11 @@ SKILL_UI = {
         "Find portfolio insights and research gaps",
         "Use $surface to find overlooked portfolio insights and research gaps.",
     ),
+    "sweep": (
+        "Language Sweep",
+        "Date a term's adoption curve across filings and calls",
+        "Use $sweep to date the adoption curve for \"capacity auction\".",
+    ),
     "sync": (
         "Sync Research",
         "Propagate research across portfolio notes",
@@ -172,11 +172,6 @@ SKILL_UI = {
         "Earnings Transcript",
         "Analyze earnings calls for thesis deltas",
         "Use $transcript to analyze NVDA's latest earnings call.",
-    ),
-    "value-chain": (
-        "Value Chain Map",
-        "Map a thesis's position in its value chain",
-        "Use $value-chain to map NVDA's position in its value chain.",
     ),
     "watchlist-sync": (
         "Watchlist Sync",

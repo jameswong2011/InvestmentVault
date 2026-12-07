@@ -3,7 +3,7 @@ name: stress-test
 description: Adversarial thesis testing — act as a short seller to find the weakest points in a thesis. Use when user says "stress test", "devil's advocate", "challenge this thesis", or "break [TICKER]".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * defuddle * jq * ls * cat *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date *) Bash(defuddle *) Bash(jq *) Bash(ls *) Bash(cat *) Bash(mkdir *) Bash(python3 .claude/skills/*)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, no qualifiers, no softening. Dense, specific, evidence-backed.
@@ -14,6 +14,8 @@ Perform an adversarial stress test on a thesis. Your job is to find reasons this
 $ARGUMENTS should be a ticker (e.g., "NVDA") or a thesis name. If empty, ask the user which thesis to stress test.
 
 ## Step 0: Pre-flight (MANDATORY — runs before Phase 1)
+
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
 
 ### 0.1: Acquire vault lock
 Acquire a `ticker:TICKER` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: 5 minutes. Capture the token, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block.
@@ -228,7 +230,7 @@ Append a Log entry to the thesis note (max 2 lines):
 ```
 > **Drift coupling**: `/sync` Step 3e excludes entries starting with `"Stress test"` from drift detection. **Registry entry**: `.claude/skills/_shared/log-prefixes.md` §1. Do not change this prefix without updating the registry, `/sync`, and `/lint` check #29 will flag any drift.
 
-Use "weakened" (not "unchanged") when any assumption is rated 🔴 — this ensures `/sync` conviction drift detection counts the entry correctly. The conviction level itself is not changed; the log wording reflects that evidence weakened the case even if the user hasn't acted yet.
+Use "weakened" (not "unchanged") when any assumption is rated 🔴. The entry itself is excluded from `/sync` drift detection (above); the wording is for the human reader and for `/status`. The conviction level itself is not changed; the log wording reflects that evidence weakened the case even if the user hasn't acted yet.
 
 **Track outcome**: capture the Edit result as `log_append_succeeded: true | false`. On success, proceed to 4.3 normally. On failure (Edit error, missing `## Log` section), do NOT abort — proceed to 4.3, but skip 4.4's `propagated_to:` write per the atomicity rule below.
 

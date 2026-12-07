@@ -133,6 +133,9 @@ def _paragraphs_to_content(data):
         else:
             name = speaker.get("name") or ""
             role = speaker.get("role") or ""
+        # read_transcript paragraphs carry flat speakerName / speakerRole keys
+        name = name or p.get("speakerName") or ""
+        role = role or p.get("speakerRole") or ""
         text = p.get("text") or p.get("content") or p.get("paragraph") or ""
         if not text:
             continue
@@ -203,9 +206,15 @@ def load_doc(path):
     if isinstance(data, list):
         data = data[0] if data else {}
     content = (data.get("content") or "").strip()
+    source = "fmp"
+    if not content and isinstance(data, dict):
+        # Quartr single-section cache ({paragraphs: [...]}, no separate qna pull):
+        # usable, with the heuristic prepared/Q&A split instead of the exact one.
+        content = _paragraphs_to_content(data)
+        source = "quartr" if content else "fmp"
     prepared, qa = split_qa(content)
     return {"content": content, "prepared": prepared, "qa": qa, "turns": None,
-            "meta": data, "exact_split": False, "source": "fmp"}
+            "meta": data, "exact_split": False, "source": source}
 
 
 # forward-looking preambles that precede the boilerplate "…a Q&A session" mention
@@ -439,7 +448,9 @@ def main():
                 for g, ct in cur_ph.items()
                 if ct >= 2 and g not in EXCLUDE_PHRASES and prior_ph_union.get(g, 0) == 0]
     new_lang.sort(key=lambda x: -x["count_current"])
-    new_lang = new_lang[:10]
+    # "New" is relative to prior calls. With no prior there is no baseline, and the
+    # most frequent phrases of this call (speaker titles, boilerplate) are not signal.
+    new_lang = new_lang[:10] if n_priors else []
 
     # 4.2 dropped language (phrase ≥2 in BOTH priors, 0 in current)
     dropped = []

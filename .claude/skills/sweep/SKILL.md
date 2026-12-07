@@ -3,7 +3,7 @@ name: sweep
 description: Cross-company language sweep via Quartr full-text search — date the adoption curve of a term/phrase across the global transcript+filing corpus, identify which companies (and which speaker roles) use it and when they started, and cross-reference against vault theses and graph adjacency to flag terms propagating through supply chains the book owns. Use when user says "sweep", "who is talking about X", "language scan", "adoption curve for X", or "is X inflecting".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write ToolSearch mcp__quartr Bash(date * jq * ls * cat * grep * printf * wc *)
+allowed-tools: Read Grep Glob Edit Write ToolSearch mcp__quartr Bash(date *) Bash(jq *) Bash(ls *) Bash(cat *) Bash(grep *) Bash(printf *) Bash(wc *) Bash(python3 .claude/skills/*)
 ---
 
 The mechanised version of the vault's core mandate: connect optically insignificant datapoints to macro-level shifts. Corporate language is a leading indicator — managements adopt a term (`capacity auction`, `asset light`, `inventory digestion`, `agentic`) before the economics it names show up in reported numbers, and when several companies along one value chain adopt it within a few months, a schelling point is forming ([G-3]). This skill dates that curve from primary sources and names the adopters, producing an immutable Research note.
@@ -22,16 +22,16 @@ The mechanised version of the vault's core mandate: connect optically insignific
 - `--country XX` — ISO country filter
 - `--role CEO|CFO|Analyst` — transcript speaker-role filter (who says it matters: CEO adoption ≠ analyst questioning)
 - `--types transcripts,slides,reports` — default `transcripts,slides`
-- `--portfolio` — restrict to the Vault Active watchlist companyIds (from `.data/quartr_watchlist.json`)
+- `--portfolio` — restrict to the active book's companyIds (the `ids` map in `.data/quartr_watchlists.json`, filtered to `status: active` theses)
 
 Multi-word input without quotes → treat as an exact phrase. Multiple unrelated terms → ask the user to run separate sweeps (comparability of one curve is the product; blended queries are uninterpretable).
 
 ## Step 0: Pre-flight
 
-1. **Lock**: `vault-wide` per `_shared/preflight.md` Procedure 1, timeout 10 min (writes one Research note; reads theses + graph).
-2. **Quartr probe** (hard): per `_shared/quartr.md` §1 load `search_documents,get_document_summary,get_event_summary,list_companies`. Unavailable → abort (`❌ /sweep has no fallback source`).
+1. **Lock**: `vault-wide`, 10 minutes, per `_shared/preflight.md` Procedure 1 (`python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /sweep --minutes 10`); capture the token and `release` on every exit path. The run writes one Research note and reads theses + graph.
+2. **Quartr probe** (hard): load via ToolSearch `select:mcp__quartr__search_documents,mcp__quartr__get_document_summary,mcp__quartr__get_event_summary,mcp__quartr__list_companies`. Unavailable → release and abort (`❌ /sweep has no fallback source`).
 3. **Mental models (analytical tier — this skill renders judgements)**: read `[[Generalist - Overview]]` always; the matching `Industry -` / `Lens -` file(s) when `--gics`/the term's obvious domain puts a covered sector in play. Apply the READING PROTOCOL: an adoption curve that flatters an existing thesis is a disconfirmation trigger, not a victory lap.
-4. Read `_graph.md` (adjacency primer per `_shared/graph-primer.md`) and `.data/quartr_ids.json` (build the reverse map companyId→vault ticker) in the same batch.
+4. Read `_graph.md` (adjacency primer per `_shared/graph-primer.md`) and `.data/quartr_watchlists.json` (invert its `ids` map to companyId → vault ticker; a thesis's own `quartr_id:` frontmatter covers any ticker the map lacks) in the same batch.
 
 ## Step 1: Adoption curve (bounded window scan)
 

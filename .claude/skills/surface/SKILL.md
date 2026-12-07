@@ -3,7 +3,7 @@ name: surface
 description: Surface new insights, potential trades, and research opportunities from existing vault content. Use when user says "surface", "what am I missing", "find opportunities", or "what should I research next".
 model: opus
 effort: max
-allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * find * defuddle * python3 * jq *)
+allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date *) Bash(find *) Bash(defuddle *) Bash(python3 .claude/skills/*) Bash(jq *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** No hedge words, lead with insights/numbers, tables over prose, every sentence must earn its place.
@@ -24,12 +24,14 @@ Why delegation, not frontmatter fork: `context: fork` was reverted 2026-06-07 (f
 
 ## Step 0: Pre-flight (MANDATORY — runs before Scope Resolution)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 - **Unscoped `/surface`** (full vault): acquire a `vault-wide` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: 10 minutes.
 - **Scoped `/surface TICKER`**: acquire a `ticker:TICKER` scope lock. Timeout budget: 5 minutes.
 - **Scoped `/surface [sector]`**: acquire a `vault-wide` scope lock (the sector set spans multiple tickers; concurrent ticker-scoped writers would race on sector note edits). Timeout budget: 10 minutes.
 
-Capture the token emitted at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block via `rm -f "$LOCK_FILE"`.
+Capture the token emitted at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release in the final reporting Bash block via `vault_lock.py release --token <TOKEN>`.
 
 ### 0.2: Rename-marker pre-flight (ticker-scoped mode only)
 For `/surface TICKER`, run `.claude/skills/_shared/preflight.md` Procedure 2. If `.rename_incomplete.TICKER` exists, hard-block per contract 2.3. For unscoped and sector-scoped modes, check `.rename_incomplete.*` at vault root; if any marker exists, emit a warning but DO NOT abort (surface is read-mostly for these modes — it writes a research note but does not edit thesis wikilinks). Warning text: `⚠️ In-flight rename repair(s) detected: [list markers]. Surface scan will proceed but its research note's wikilinks to the affected ticker(s) use current filenames. Complete rename repair before running downstream /sync.`

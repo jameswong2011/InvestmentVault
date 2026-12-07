@@ -46,11 +46,13 @@ The vault-wide lock is retained even in scoped mode (Invariant 7 — retro still
 
 ## Step 0: Pre-flight (MANDATORY — runs before Phase 1)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 
 Acquire a `vault-wide` scope lock per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout budget: **10 minutes** (parallel reads across ~60 files + N parallel web searches).
 
-Capture the token at Step 0.1, verify ownership (Procedure 1.5) at every subsequent shell block, release in the final reporting shell block via `rm -f "$LOCK_FILE"`.
+Capture the token at Step 0.1, verify ownership (Procedure 1.5) at every subsequent shell block, release in the final reporting shell block via `vault_lock.py release --token <TOKEN>`.
 
 ### 0.2: Rename-marker pre-flight (warn-only)
 
@@ -649,13 +651,7 @@ Retro note write is unconditional; `_hot.md` update is best-effort.
 Final shell block verifies ownership and releases:
 
 ```bash
-LOCK_FILE=".vault-lock"
-EXPECTED_TOKEN="<paste-token-captured-from-Step-0.1>"
-if [ -f "$LOCK_FILE" ] && grep -q "token: $EXPECTED_TOKEN" "$LOCK_FILE"; then
-  rm -f "$LOCK_FILE" && echo "=== LOCK RELEASED ==="
-else
-  echo "⚠️ Lock ownership check failed at release — skipping rm to avoid stealing another skill's lock."
-fi
+python3 .agents/skills/_shared/vault_lock.py release --token "<TOKEN from Step 0.1>"
 ```
 
 Runs unconditionally — success, empty-window, web search failures, Log-append failures all reach this step.

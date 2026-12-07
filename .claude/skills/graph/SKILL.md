@@ -3,7 +3,7 @@ name: graph
 description: Rebuild the vault dependency graph (_graph.md) via the deterministic generator script. /graph forces a full rebuild; /graph last (run after every /sync) rebuilds only if the vault changed; /graph [N] is treated as last. The generator reads the vault and writes _graph.md directly, so the file never streams through a model response.
 model: sonnet
 effort: low
-allowed-tools: Read Grep Glob Edit Write Bash(python3 * find * wc * date * grep * sed * rm * cat * sort * head * ls * printf *)
+allowed-tools: Read Grep Glob Edit Write Bash(python3 .claude/skills/*) Bash(find *) Bash(wc *) Bash(date *) Bash(grep *) Bash(sed *) Bash(cat *) Bash(sort *) Bash(head *) Bash(ls *) Bash(printf *)
 ---
 
 Rebuild `_graph.md` from vault state. Structural metadata only — no content files modified, no snapshots, no `_hot.md` changes.
@@ -17,52 +17,13 @@ Design rationale for the (now-superseded) incremental design: `.claude/skills/gr
 ## Step 0: Pre-flight
 
 ### 0.1 Acquire vault lock
-`vault-wide` scope per `.claude/skills/_shared/preflight.md` Procedure 1 (§1.3a) — `/graph` reads every thesis file, so a concurrent writer could produce inconsistent extraction. Capture the token; release in the final Bash block (ownership-checked).
-
-Use the **standard §1.3a block verbatim** (with `skill: /graph`) — do NOT hand-roll a lock. The prior inline form omitted `timeout_at:`, the `.vault-lock.*` collision scan, and `set -C` noclobber, so (a) any preflight-conformant skill's collision loop read graph's lock as `timeout_at:`-empty → `[[ "" > "$NOW" ]]` false → classified a LIVE graph run STALE and invited a force-unlock, and (b) graph did not detect concurrent ticker locks at all.
+`vault-wide`, 10 minutes, per `.claude/skills/_shared/preflight.md` Procedure 1 — `/graph` reads every thesis file, so a concurrent writer could produce inconsistent extraction:
 
 ```bash
-LOCK_FILE=".vault-lock"
-NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-TOKEN="$(printf '%08x' $RANDOM$RANDOM)-$(date -u +%s)"
-TIMEOUT_AT=$(date -u -v+10M +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || date -u -d '+10 minutes' +%Y-%m-%dT%H:%M:%SZ)
-setopt NULL_GLOB 2>/dev/null || shopt -s nullglob 2>/dev/null || true
-
-for existing in .vault-lock .vault-lock.* ; do
-  [ -f "$existing" ] || continue
-  EX_TIMEOUT=$(grep '^timeout_at:' "$existing" | sed 's/timeout_at: //')
-  EX_SKILL=$(grep '^skill:' "$existing" | sed 's/skill: //')
-  EX_TOKEN=$(grep '^token:' "$existing" | sed 's/token: //')
-  if [[ "$EX_TIMEOUT" > "$NOW" ]]; then
-    echo "LOCK_HELD|$existing|$EX_SKILL|$EX_TOKEN|$EX_TIMEOUT"; exit 1
-  else
-    echo "STALE_LOCK|$existing|$EX_SKILL|$EX_TOKEN|timeout_exceeded_at|$EX_TIMEOUT"; exit 2
-  fi
-done
-
-set -C
-if ! cat > "$LOCK_FILE" <<EOF
----
-token: $TOKEN
-skill: /graph
-scope: vault-wide
-started_at: $NOW
-timeout_at: $TIMEOUT_AT
-session_id: ${CLAUDE_SESSION_ID:-unknown}
----
-
-# Vault lock
-
-Held by /graph (token $TOKEN) since $NOW.
-EOF
-then
-  set +C; echo "LOCK_RACE|$LOCK_FILE|created by a concurrent run between check and write — re-run"; exit 1
-fi
-set +C
-trap "rm -f '$LOCK_FILE'" INT TERM
-echo "ACQUIRED|$LOCK_FILE|$TOKEN"
+python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /graph --minutes 10
 ```
-Reclaim a stale lock (`STALE_LOCK`) only per §1.6 — never auto-steal. Release in the final Bash block with the ownership-verified form (`grep '^token:' .vault-lock` == `$TOKEN` before `rm -f`).
+
+Capture the token from `ACQUIRED|.vault-lock|<token>`. Exit 1 (`LOCK_HELD`) or 2 (`STALE_LOCK`) → relay the helper's message and stop; never remove another run's lock (§1.6).
 
 ### 0.2 No rename-marker check
 `/graph` is read-only for theses; the graph faithfully reflects current filenames + wikilinks. `/lint #37` surfaces pending rename markers separately.
@@ -88,7 +49,7 @@ What the generator does (so the report is faithful):
 - **Self-validates** the written file (5 sections present; `###` / `status` / `log_tail` counts all equal the thesis count). Exit **0** = written or up-to-date, **2** = validation failed, **1** = runtime error.
 - On a successful write, deletes the `.sync_all_fresh` and `.graph_invalidations` force-markers (their presence forces a write even when the body is unchanged, so closures/sync-all always reconcile).
 
-**If the generator exits non-zero**: do NOT leave a half-written graph. Surface its stdout/stderr verbatim and use the Fallback section. Exit 2 means the file was written but failed structural checks — re-run `full`; if it persists, the schema contract or the vault is the problem.
+**If the generator exits non-zero**: do NOT leave a half-written graph, and release the lock before stopping if the Fallback is not attempted. Surface its stdout/stderr verbatim and use the Fallback section. Exit 2 means the file was written but failed structural checks — re-run `full`; if it persists, the schema contract or the vault is the problem.
 
 ## Step 2: Validate & report
 
@@ -100,10 +61,8 @@ echo "=== sections (expect 5) ==="; grep -cE '^## ' _graph.md
 echo "=== entries vs cache (three numbers must be equal) ==="
 printf '### %s | status %s | log_tail %s\n' \
   "$(grep -cE '^### ' _graph.md)" "$(grep -c '\*\*status:\*\*' _graph.md)" "$(grep -c '\*\*log_tail:\*\*' _graph.md)"
-# lock release — ownership-checked (substitute LOCK_TOKEN captured at Step 0.1)
-EXPECTED="<LOCK_TOKEN>"
-if [ -f .vault-lock ] && grep -q "token: $EXPECTED" .vault-lock; then rm -f .vault-lock && echo "LOCK RELEASED";
-else echo "⚠️ lock token mismatch — not removing"; fi
+# lock release — removes only this run's lock (substitute the token captured at Step 0.1)
+python3 .claude/skills/_shared/vault_lock.py release --token "<LOCK_TOKEN>"
 ```
 
 Report to the user:

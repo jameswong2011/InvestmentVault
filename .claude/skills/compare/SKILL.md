@@ -3,7 +3,7 @@ name: compare
 description: Side-by-side competitive comparison of two or more companies. Use when user says "compare", "X vs Y", "which is better", or asks about competitive dynamics between specific companies.
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date * cp * mkdir * defuddle * jq * ls * cat *)
+allowed-tools: Read Grep Glob Edit Write WebSearch WebFetch ToolSearch mcp__quartr Bash(date *) Bash(cp *) Bash(mkdir *) Bash(defuddle *) Bash(jq *) Bash(ls *) Bash(cat *) Bash(python3 .claude/skills/*)
 ---
 
 Build a rigorous side-by-side comparison focused on competitive dynamics and investment merit.
@@ -15,6 +15,8 @@ Design rationale in `.claude/skills/compare/RATIONALE.md` (§N.M anchors).
 `$ARGUMENTS` = 2+ tickers or company names (e.g., "BESI vs AMAT", "PANW NET CRWD"). Only one ticker provided → identify closest competitors from Sector Note, ask user to confirm before proceeding. **Any competitor added by this expansion that has a thesis and will receive a Phase 5 Log append MUST be locked + rename-checked (Step 0.-1.3) before Phase 5 — the initial acquisition only covered the supplied ticker.**
 
 ## Phase 0.-1: Pre-flight
+
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
 
 ### 0.-1.1: Acquire per-ticker locks (C4 — §1)
 
@@ -308,7 +310,8 @@ Before any sector note write, snapshot every target sector. Any snapshot fails �
 
 ```bash
 mkdir -p _Archive/Snapshots
-HHMMSS=$(date +%H%M%S)
+# HHMMSS: reuse the value generated ONCE at the start of Phase 5 — type its digits here; do not regenerate (a second
+# timestamp breaks the shared batch prefix every later step matches on).
 # For each (thesis_list, sector_note_path, _) in target_sectors, fire cp in background:
 pids=()
 cp "Sectors/Sector A.md" "_Archive/Snapshots/Sector A (pre-compare YYYY-MM-DD-$HHMMSS).md" & pids+=($!)

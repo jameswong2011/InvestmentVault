@@ -3,7 +3,7 @@ name: assumptions
 description: Extract a thesis's load-bearing assumptions and scan for internal contradictions — the falsifiable claims the bull case requires, what would falsify each, and where the thesis's own Risks / Bear Case / research already argue against it. Use when user says "assumptions", "what must be true", "load-bearing assumptions", or "does [TICKER] contradict itself".
 model: opus
 effort: high
-allowed-tools: Read Grep Glob WebSearch WebFetch Bash(date * defuddle *)
+allowed-tools: Read Grep Glob WebSearch WebFetch ToolSearch mcp__quartr Bash(date *) Bash(defuddle *)
 ---
 
 **Follow CLAUDE.md Writing Standards strictly.** Lead with the assumption and what falsifies it, no hedge words, tables over prose.

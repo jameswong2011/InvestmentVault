@@ -11,6 +11,8 @@ Design rationale in `.agents/skills/thesis/references/rationale.md` (§N.M ancho
 
 ## Step 0: Pre-flight
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 
 `ticker:TICKER` scope per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout 10 min (vault + web research can be slow). Capture token, verify (Procedure 1.5) every subsequent block, release in final.
@@ -290,6 +292,8 @@ Initial status `draft` (§8 — excluded from $catalyst, $prune flags, convictio
 `publish: true` is mandatory — the website-sync flag (an external GitHub→website pipeline pulls notes marked `publish: true`; see AGENTS.md § Conventions → Note Format). Omitting it makes the thesis invisible to the site: this exact spec-vs-template drift produced a 1-of-83 outlier, fixed 2026-07-29.
 
 ### Required Sections (all 14, in order — §7)
+
+**The Template is authoritative.** Read the `##` headings of `Templates/Thesis Template.md` at run time and write every one of them, in template order, except `## Legacy Callouts`. The numbered list below describes what goes in each; where it omits a heading the Template has (currently `## Management and culture`, between Key Metrics and Bull Case — founder / management quality, incentives, capital-allocation record, culture as a competitive variable), write that section too, following the Template's own prompt for it. A thesis created without a template section is the `$lint #59` template-drift-at-birth failure.
 
 > `## Legacy Callouts` (template section 14, between Related Research and Log) is **auto-created on demand by `$archive-callouts`** on the first sweep — do NOT scaffold it at creation (`$lint #14` exempts its absence). The 14 sections below are everything `$thesis` writes.
 

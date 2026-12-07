@@ -18,6 +18,8 @@ SKILL_ARGS should be: `[TICKER] [optional: section name]` OR `[TICKER] --sync-me
 
 ## Phase 0: Pre-flight (MANDATORY — runs before Phase 1)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 Acquire a `ticker:TICKER` scope lock per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout budget: 10 minutes (deep research may be long-running). Capture the token, verify ownership (Procedure 1.5) at every subsequent shell block, release in the final reporting shell block.
 
@@ -195,7 +197,7 @@ date: YYYY-MM-DD
 > is a plain content restore, which is sufficient since no companion research note exists to also undo).
 
 ## Thesis snapshot
-- [[_Archive/Snapshots/TICKER - Company Name (pre-deepen-metrics-sync-YYYY-MM-DD-HHMMSS)]]
+- [[_Archive/Snapshots/TICKER - Company Name (pre-deepen-metrics-sync YYYY-MM-DD-HHMMSS)]]
 
 ## Clusters applied
 *(filled in after MS-7: metric_type, location count, old→new, source tier, per cluster)*
@@ -391,6 +393,7 @@ Peer-section comparative primer (graph primer):
 
 ## Phase 3: Deep Research
 1. **Vault research first**: Extract every relevant data point from existing research notes, sector notes, and macro notes. Do not duplicate what's already captured.
+1.5. **Primary sources via Quartr, before generic web search** (2026-09-09; per `.agents/skills/_shared/quartr.md` — soft-skip if unavailable). For claims a primary source settles better than commentary: `search_documents` / `list_documents` for filings, reports, slides (segment splits, capacity numbers, risk-factor language); `read_transcript {section: "qna"}` on recent earnings/CMD events for management's own framing of the target section's question (the analyst Q&A frequently contains the exact bear-case pushback Phase 3's web search hunts for); `get_event_summary` as the cheap scout before a full read. Quartr-sourced figures tag `[Quartr]` and cite the returned deep-link URLs (claim-level provenance rule #4 below applies). Sell-side consensus, market-share estimates, and news remain web-search territory — Quartr replaces the primary-source leg, not the commentary leg.
 2. **Web research**: Search for recent developments specific to the target section:
    - For Key Non-consensus Insights: search for sell-side consensus, then find evidence that contradicts it
    - For Outstanding Questions: search for answers to existing questions AND identify new questions a skeptical investor would ask

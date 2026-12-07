@@ -72,7 +72,7 @@ fn search_prompt(q, as_of, start_date, id_map) {
     s += ". Vault /Users/alexcohen/InvestmentVault.\n\n";
     s += "MANDATORY TOOL USE.\n";
     s += "1. Read /Users/alexcohen/InvestmentVault/.claude/skills/_shared/quartr.md (citation, watchlist 30182).\n";
-    s += "2. Read /Users/alexcohen/InvestmentVault/.claude/skills/dependency-map/SKILL.md Method (fingerprint buckets) so you know what a hit is for.\n";
+    s += "2. Read /Users/alexcohen/InvestmentVault/.claude/skills/exposure/SKILL.md Method (chain position, macro bets, load-bearing dependencies: the fingerprint buckets) so you know what a hit is for.\n";
     s += "3. Quartr MCP search_documents. query is the exact phrase (quoted if multi-word). documentTypes [\"transcripts\",\"reports\",\"slides\"]. startDate ";
     s += start_date;
     s += ". Prefer watchlist 30182 via filter if the tool accepts it; otherwise search then keep only companies on Vault Active. Phrase: ";
@@ -119,7 +119,7 @@ synth += "Map fingerprint-search hits onto vault theses. Date ";
 synth += as_of;
 synth += ". Vault /Users/alexcohen/InvestmentVault.\n";
 synth += "Read Mental Models/Writing Standards.md and Generalist - Overview.md READING PROTOCOL.\n";
-synth += "Hits are opportunity seeds, not evidence. Point at /transcript, /filing, or /slides. Do not /sync. Do not edit theses.\n";
+synth += "Hits are opportunity seeds, not evidence. Point at /transcript or /filing (decks: /filing TICKER slides). Do not /sync. Do not edit theses.\n";
 synth += "If .data/quartr_watchlists.json exists, read it to map company ids to filename tickers. Glob Theses/*.md frontmatter only if needed.\n\n";
 synth += "BUNDLES: ";
 synth += json_encode(bundles);

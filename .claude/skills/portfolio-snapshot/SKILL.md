@@ -3,7 +3,7 @@ name: portfolio-snapshot
 description: Export/publish the live portfolio tracker as a static, stripped snapshot into the "Portfolio Snapshot" folder — an empty Trades section (first), the holdings table, and the 1-month-return bar chart baked to static SVG (scatter chart opt-in), with a Publish_Snapshot property. Strips all instruction/engine/log elements (refresh dataviewjs, tip callouts, Upcoming Earnings, Column Legend, Notes, Log). Use when the user says "snapshot the portfolio", "publish the portfolio", "export Live Portfolio", or "portfolio snapshot".
 model: sonnet
 effort: low
-allowed-tools: Read Glob Bash(python3 * date * ls * mkdir * find * cat * head * wc *)
+allowed-tools: Read Glob Bash(python3 .claude/skills/*) Bash(date *) Bash(ls *) Bash(mkdir *) Bash(find *) Bash(cat *) Bash(head *) Bash(wc *)
 ---
 
 Export the live portfolio tracker (`Live Portfolio.md`) as a **static, publishable snapshot** in the `Portfolio Snapshot/` folder. The snapshot keeps only the deliverable content; every instruction/engine/log element is stripped.
@@ -50,7 +50,7 @@ test -f "Live Portfolio.md" && grep -q "TABLE-START" "Live Portfolio.md" \
 Pass today's date explicitly so the filename tracks the vault clock (do not rely on the machine clock):
 
 ```bash
-python3 ".claude/skills/portfolio-snapshot/build_snapshot.py" \
+python3 .claude/skills/portfolio-snapshot/build_snapshot.py \
   --date "$(date +%F)" --time "$(date +%H:%M)"
 ```
 

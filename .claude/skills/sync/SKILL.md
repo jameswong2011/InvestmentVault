@@ -3,7 +3,7 @@ name: sync
 description: Synchronize recent research learnings across all affected theses, sector notes, and macro documents. Use after a research session or when user says "sync", "propagate", or "update everything".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write Bash(date * find * cp * mkdir * touch * awk * sed * grep * git diff *)
+allowed-tools: Read Grep Glob Edit Write Bash(date *) Bash(find *) Bash(cp *) Bash(mkdir *) Bash(touch *) Bash(awk *) Bash(sed *) Bash(grep *) Bash(git diff *) Bash(git rev-list *) Bash(python3 .claude/skills/*)
 ---
 
 Propagate recent research insights across all affected vault documents. **For each affected note, think through the full implications of new research on every substantive section — not just append links.**
@@ -21,10 +21,12 @@ Design rationale in `.claude/skills/sync/RATIONALE.md` (§N.M anchors).
 ## Step 0: Pre-flight (MANDATORY — runs before Step 1)
 
 ### 0.1: Acquire vault lock
-- **`/sync` (default) and `/sync all`**: acquire `vault-wide` scope lock per preflight Procedure 1. Timeout: 15 min (`/sync all`), 5 min (default).
-- **`/sync TICKER`**: acquire `ticker:TICKER` scope lock. Timeout: 5 min.
+Per `_shared/preflight.md` Procedure 1, via the lock helper:
+- **`/sync` (default)**: `python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /sync --minutes 5`
+- **`/sync all`**: same with `--skill "/sync all" --minutes 15`
+- **`/sync TICKER`**: `... acquire --scope ticker --tickers TICKER --skill "/sync TICKER" --minutes 5`
 
-Capture the token at Step 0.1, verify ownership (Procedure 1.5) at every Bash block, release via `rm -f "$LOCK_FILE"` in the final reporting Bash block.
+Capture the token. `vault_lock.py verify --token <TOKEN>` before the first mutation and at the start of each later mutating Bash block. **`vault_lock.py release --token <TOKEN>` runs on every exit path after this point**: the final reporting block, the Step 0.2 hard-block, the Step 1.1 nothing-changed stop, and any abort.
 
 ### 0/1 Parallel Probe Directive
 
@@ -67,7 +69,7 @@ If `$ARGUMENTS` specifies files, use those. Otherwise:
 find Research/ Theses/ "Macro & Technology/" Sectors/ -newer .last_sync -name '*.md'
 ```
 
-If no changed files AND no files specified → report "Nothing changed since last sync" and stop (skip Step 2.9 manifest — no-op runs are pure read).
+If no changed files AND no files specified → release the lock, report "Nothing changed since last sync" and stop (skip Step 2.9 manifest — no-op runs are pure read).
 
 ### 1.2: Resolve propagation targets per changed research note
 
@@ -155,19 +157,7 @@ For each changed research note, run ONE Grep pass to find every thesis that migh
 Grep pattern='\[\[(Research/)?<base-escaped>(\.md)?(#[^\]|]+)?(\|[^\]]+)?\]\]' path='Theses/' glob='*.md' output_mode='files_with_matches'
 ```
 
-**Log-section confirmation** (semantics preservation): the primary grep matches the wikilink ANYWHERE in the thesis file, but idempotency is defined by prior Log entries, NOT by wikilinks in `## Related Research` (the user may have manually wikilinked without a Log entry, in which case /sync should still write the Log entry). Confirm in-Log presence via one Bash block across the primary match set:
-
-```bash
-# ESC_PATTERN is the same regex as the primary grep, escaped for awk.
-for f in <files-returned-by-primary-grep>; do
-  awk '/^## Log/{in_log=1; next}
-       in_log && /^## /{exit}
-       in_log && ENVIRON["ESC_PATTERN_MATCH"] ~ $0{found=1}
-       END{if(found) print FILENAME}' "$f"
-done
-```
-
-Alternatively (cleaner): use `grep -n` to get the line number of each primary-grep match, then intersect with the `## Log` section's line range (extractable via `grep -n '^## ' "$f"` once per file). Either approach confirms "is match line within `## Log` section" — files where the only match lies in `## Related Research` or elsewhere are NOT in the confirmed-Log set.
+**Log-section confirmation** (semantics preservation): the primary grep matches the wikilink ANYWHERE in the thesis file, but idempotency is defined by prior Log entries, NOT by wikilinks in `## Related Research` (the user may have manually wikilinked without a Log entry, in which case /sync should still write the Log entry). Confirm in-Log presence per file in the primary match set: `grep -n '^## ' "$f"` gives the line range of `## Log` (its heading line to the next `## ` heading, or end of file), and `grep -n -F '<base name>' "$f"` gives the match lines; the file is confirmed only when a match line falls inside that range. Files where the only match lies in `## Related Research` or elsewhere are NOT in the confirmed-Log set.
 
 The result — `wikilink_match_set` — is the set of thesis files with confirmed in-Log references to this research note. These are the already-propagated targets.
 
@@ -218,7 +208,7 @@ Atomicity scope: ONE research note. Partial success across multiple research not
 
 **Pass 1 — graph-cached triage** (no thesis file reads):
 1. Read `_graph.md` ONCE. Parse the Adjacency Index with `status:` and `log_tail:` fields.
-2. Read ALL macro notes in full (bounded set, ~6 files).
+2. Read every macro note's frontmatter and headings; read in full only the macro notes present in `macro_targets_per_research_note` or matched by a grep for the changed tickers and research-note names (the folder has grown past the size at which reading every macro note in full is affordable).
 3. For each thesis, classify using graph data alone:
    - **High delta** (any of):
      - **Self-modified**: thesis file mtime newer than `.last_sync`. Captures manual edits with no Log entry (§3.1). Always escalates; read full thesis in Pass 2.
@@ -240,7 +230,7 @@ Atomicity scope: ONE research note. Partial success across multiple research not
 - For sectors containing at least one High-delta thesis: read in full (parallel Read inside the same batch as the thesis Reads).
 - Macro notes: already read in Pass 1 — do NOT re-read.
 
-This typically reduces deep reads from ~58 files to 15-25 AND collapses those 15-25 into one round-trip. Combined with Pass 1 being a single batch, total Phase 1 cost is ~2 round-trips regardless of vault size.
+This typically reduces deep reads to a minority of the theses AND collapses them into one round-trip. Combined with Pass 1 being a single batch, total Phase 1 cost is ~2 round-trips regardless of vault size.
 
 #### Ticker-scoped mode
 
@@ -283,9 +273,9 @@ Propagation quality depends on this step's depth.
 
 Gates Step 4 / Step 5 — a thesis-only change driven by a skill that already handled downstream sector/macro state should not trigger redundant `/sync` re-edits.
 
-### Classification method (T7.3 — graph-cached)
+### Classification method
 
-For each changed thesis, read the most recent Log entry from `_graph.md`'s `log_tail:` field (single-line lookup, zero file reads). If `log_tail:` is missing (pre-T7.3 graph) OR the thesis isn't in the graph, fall back to one bounded Bash call:
+For each changed thesis, read the most recent Log entry from the file itself, in one bounded Bash call across all changed theses. The `log_tail:` cache in `_graph.md` is not used for this: the theses being classified are exactly the ones edited since the graph was last written, so the cache is stale for them by construction (graph-primer contract: validate against current file state).
 
 ```bash
 # Batch-extract most-recent Log bullet for up to N theses.
@@ -297,7 +287,7 @@ For each changed thesis, read the most recent Log entry from `_graph.md`'s `log_
 # skill-origin prefix (e.g., "Initial thesis created") but have since had
 # research-driven entries appended (the AVGO/MRVL/CRWD/PANW failure mode
 # observed 2026-04-26).
-for f in Theses/TICKER1 - Name.md Theses/TICKER2 - Name.md; do
+for f in "Theses/TICKER1 - Name.md" "Theses/TICKER2 - Name.md"; do
   echo "=== $f ==="
   awk '/^## Log/{in_log=1; next}
        in_log && /^## /{exit}
@@ -320,7 +310,7 @@ The skill-origin classification keys purely on the *most-recent Log prefix*. Its
 
 For each thesis about to be classified **skill-origin**, detect whether its body changed **outside `## Log`** since the last sync:
 
-- **Primary (git)**: `git diff --unified=0 HEAD -- "Theses/TICKER - Name.md"` (the vault is a git repo). Determine whether any changed hunk falls outside the `## Log` section — parse hunk line ranges against the `## Log` start line (awk: line number of `^## Log`). Changes only within `## Log` → genuinely skill-origin (skill Log-append). Any change above `## Log` (or to a non-Log section) → **body edit**.
+- **Primary (git)**: diff the working file against the last commit made at or before the previous sync, not against `HEAD` (the nightly vault-sync commit means a file edited since the last sync is usually already committed, so a `HEAD` diff is empty and the override never fires): `BASE=$(git rev-list -1 --before="$(date -r .last_sync +%Y-%m-%dT%H:%M:%S)" HEAD)`, then `git diff --unified=0 "$BASE" -- "Theses/TICKER - Name.md"` (empty `BASE` → use the fallback below). Commits are at most daily, so `BASE` can predate the last sync and the diff can include an edit that sync already propagated; that errs toward the prompt below, never toward a silent skip. Determine whether any changed hunk falls outside the `## Log` section — parse hunk line ranges against the `## Log` start line (awk: line number of `^## Log`). Changes only within `## Log` → genuinely skill-origin (skill Log-append). Any change above `## Log` (or to a non-Log section) → **body edit**.
 - **Fallback (no git / not a repo / `git` unavailable)**: diff the current body-outside-`## Log` against the most-recent prior `(pre-sync …)` snapshot for this thesis in `_Archive/Snapshots/` (awk-extract everything before `^## Log` from both, compare). No prior snapshot → cannot determine; retain skill-origin classification and rely on the Step 8 report (current behavior — no regression).
 
 **On body-edit detection**, do NOT silently reclassify and do NOT silently skip. Surface an inline prompt:
@@ -439,19 +429,12 @@ Read the thesis with scope driven by Step 3b's impact map. Procedure:
 3. If predicted updates touch **<5 sections**, read targeted sections via Bash extract:
 
 ```bash
-# Example: read frontmatter + Summary + Bull Case + Risks for one thesis
-awk '
-  /^---$/ && !fm_done { in_fm=!in_fm; print; if(!in_fm) fm_done=1; next }
-  in_fm { print; next }
-  /^## Summary/,/^## /{if($0!~/^## /||$0~/^## Summary/) print}
-  /^## Bull Case/,/^## /{if($0!~/^## /||$0~/^## Bull Case/) print}
-  /^## Risks/,/^## /{if($0!~/^## /||$0~/^## Risks/) print}
-  /^## Log/{in_log=1}
-  in_log{print}
-' "Theses/TICKER - Name.md"
+# frontmatter + the named sections + the last 12 dated Log entries, for one or many theses
+python3 .claude/skills/_shared/extract_sections.py --sections "Summary,Bull Case,Risks" --log-tail 12 \
+  "Theses/TICKER - Name.md"
 ```
 
-Always include frontmatter (for conviction/status) and full `## Log` section (for drift detection in Step 3e). The Log is the expensive part — its tail is what drift analysis needs.
+The helper always emits frontmatter (for conviction/status). Raise `--log-tail` when Step 3e's drift window needs to look further back than 12 entries; drift analysis needs the Log's tail, never its full history.
 
 **When section-scoping is skipped** (read full):
 - `/sync TICKER` mode — always read in full (ticker-scoped cost is already bounded).
@@ -484,30 +467,17 @@ Map Step 2's insights against each thesis section. Be selective.
 ### 3c: Pre-Edit Safety — Snapshot
 
 Classify edits by tier:
-- **Tier A — snapshot required**: editing or rewriting existing text in Summary, Non-consensus Insights, Outstanding Questions, Business Model, Industry Context, Bull Case, Bear Case, Conviction Triggers, Mental Models (rewriting or striking through existing entries).
+- **Tier A — snapshot required**: editing or rewriting existing text in Summary, Non-consensus Insights, Outstanding Questions, Business Model, Industry Context, Bull Case, Bear Case, Conviction Triggers, Mental Models (rewriting or striking through existing entries), and rewriting, marking the outcome of, or removing an existing Catalysts or Risks entry.
 - **Tier B — no snapshot**: appending new Catalysts, Risks, Conviction Triggers, or Mental Models trigger lines; appending to Log / Related Research; updating Key Metrics numbers.
 
-If any Tier A edits planned, snapshot ALL Tier A theses in one Bash block using background shell jobs + `wait` (mirrors `/compare` 5.5a and `/rollback` Step 4 patterns — each `cp` is independent; sequential execution over N theses wastes N-1 round-trips):
+If any Tier A edits are planned, snapshot ALL Tier A theses in one call, before the first edit, from the list of theses the Step 3a/3b plan marked Tier A (decide the tier of every planned edit first; the 3g accumulator records what landed, it is not the input here):
 
 ```bash
-mkdir -p _Archive/Snapshots
-# For each thesis T in tier_a_thesis_snapshots (from 3g accumulator), fire cp in background:
-cp "Theses/TICKER1 - Name1.md" "_Archive/Snapshots/TICKER1 - Name1 (pre-sync YYYY-MM-DD-HHMMSS).md" &
-cp "Theses/TICKER2 - Name2.md" "_Archive/Snapshots/TICKER2 - Name2 (pre-sync YYYY-MM-DD-HHMMSS).md" &
-cp "Theses/TICKER3 - Name3.md" "_Archive/Snapshots/TICKER3 - Name3 (pre-sync YYYY-MM-DD-HHMMSS).md" &
-wait
-# Check exit status of background jobs before proceeding
+python3 .claude/skills/_shared/snapshot.py --trigger sync --label "pre-sync YYYY-MM-DD-HHMMSS" \
+  --batch sync-YYYY-MM-DD-HHMMSS "Theses/TICKER1 - Name1.md" "Theses/TICKER2 - Name2.md"
 ```
 
-For single-thesis Tier A (`/sync TICKER` or default sync with one affected thesis), this collapses to a single foreground `cp`. The batch form only matters for multi-thesis `/sync all` runs.
-
-Then issue all frontmatter-addition Edits as a **single parallel tool-call batch** (one Edit per snapshot, all in the same message):
-```yaml
-snapshot_of: "[[Theses/TICKER - Company Name]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: sync
-snapshot_batch: sync-YYYY-MM-DD-HHMMSS
-```
+The helper copies each file to `_Archive/Snapshots/<name> (pre-sync …).md`, writes the `snapshot_of` / `snapshot_date` / `snapshot_trigger` / `snapshot_batch` frontmatter and verifies it, all-or-nothing. Anything other than `SNAPSHOT_OK` (exit 0) → stop before editing: release the lock and report; the manifest stays `in-progress` with no edits landed.
 
 Batch ID reused from Step 2.9. Proceed with edits to the ORIGINAL.
 
@@ -524,8 +494,8 @@ Batch ID reused from Step 2.9. Proceed with edits to the ORIGINAL.
 ### 3e: Mechanical Updates (every time)
 
 - **Key Metrics**: update table if new numbers.
-- **Related Research**: add wikilink to new research note.
-- **Conviction trigger check**: if new data satisfies a predefined trigger: `⚡ Trigger hit: [quote the trigger] — [what happened]`. This is the shared `_shared/trigger-touch.md` check applied to propagated research — a touched or crossed trigger is FLAG-ONLY: surface it, never auto-execute `/status` (conviction change is Tier-3, human-gated). Distinct from drift detection below — a trigger touch is a single-datapoint event; drift is the aggregate Log-sentiment window.
+- **Related Research**: add wikilink to new research note, as the last bullet INSIDE `## Related Research` (immediately above the next `## ` heading, which is `## Legacy Callouts` where that section exists). Never insert it directly above `## Log`: on a note that has `## Legacy Callouts` that position is inside the callout archive, where `/lint #52` reports it as a malformed entry and `/archive-callouts` owns the section.
+- **Conviction trigger check**: if new data satisfies or crosses a predefined trigger, emit the contract's report line: `Trigger touch: [TICKER] → "[trigger text]" — [what happened]. Consider /status.` This is the shared `_shared/trigger-touch.md` check applied to propagated research — a touched or crossed trigger is FLAG-ONLY: surface it, never auto-execute `/status` (conviction change is Tier-3, human-gated). Distinct from drift detection below — a trigger touch is a single-datapoint event; drift is the aggregate Log-sentiment window.
 - **Conviction drift detection** — see `_shared/log-prefixes.md` for authoritative prefix list. `/lint #29` verifies consistency. Scan Log backward from most recent, excluding entries that begin with (unconditional exclusions):
   - `"Stress test"` (registry §1)
   - `"Deepening"` (registry §2)
@@ -598,23 +568,11 @@ Before snapshotting, check if this sector already received propagation for the s
 
 ### 4a: Pre-Edit Snapshot
 
-If edits modify existing analytical text (competitive dynamics, value chain, sector observations, comparison narratives), snapshot ALL Tier A sectors in one Bash block using background shell jobs + `wait`:
+If edits modify existing analytical text (competitive dynamics, value chain, sector observations, comparison narratives), snapshot ALL Tier A sectors in one call before the first sector edit (same helper and failure rule as Step 3c):
 
 ```bash
-# For each sector in tier_a_sector_snapshots, fire cp in background:
-cp "Sectors/Sector A.md" "_Archive/Snapshots/Sector A (pre-sync YYYY-MM-DD-HHMMSS).md" &
-cp "Sectors/Sector B.md" "_Archive/Snapshots/Sector B (pre-sync YYYY-MM-DD-HHMMSS).md" &
-wait
-```
-
-Then issue all frontmatter-addition Edits as a **single parallel tool-call batch**.
-
-Add to each snapshot's frontmatter:
-```yaml
-snapshot_of: "[[Sectors/Sector Name]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: sync
-snapshot_batch: sync-YYYY-MM-DD-HHMMSS
+python3 .claude/skills/_shared/snapshot.py --trigger sync --label "pre-sync YYYY-MM-DD-HHMMSS" \
+  --batch sync-YYYY-MM-DD-HHMMSS "Sectors/Sector A.md" "Sectors/Sector B.md"
 ```
 
 Skip snapshot if only adding wikilinks.
@@ -685,23 +643,11 @@ See §1.10 for mtime fallback trade-offs.
 
 ### 5a: Pre-Edit Snapshot
 
-If edits modify existing analytical text (scenario analysis, probability weightings, trading/allocation implications), snapshot ALL Tier A macro notes in one Bash block using background shell jobs + `wait`:
+If edits modify existing analytical text (scenario analysis, probability weightings, trading/allocation implications), snapshot ALL Tier A macro notes in one call before the first macro edit (same helper and failure rule as Step 3c):
 
 ```bash
-# For each macro in tier_a_macro_snapshots, fire cp in background:
-cp "Macro & Technology/Note A.md" "_Archive/Snapshots/Note A (pre-sync YYYY-MM-DD-HHMMSS).md" &
-cp "Macro & Technology/Note B.md" "_Archive/Snapshots/Note B (pre-sync YYYY-MM-DD-HHMMSS).md" &
-wait
-```
-
-Then issue all frontmatter-addition Edits as a **single parallel tool-call batch**.
-
-Add frontmatter to each snapshot:
-```yaml
-snapshot_of: "[[Macro & Technology/Note Name]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: sync
-snapshot_batch: sync-YYYY-MM-DD-HHMMSS
+python3 .claude/skills/_shared/snapshot.py --trigger sync --label "pre-sync YYYY-MM-DD-HHMMSS" \
+  --batch sync-YYYY-MM-DD-HHMMSS "Macro & Technology/Note A.md" "Macro & Technology/Note B.md"
 ```
 
 Skip snapshot if only adding wikilinks.
@@ -775,7 +721,7 @@ Compute `projected_total = sum(staged section word counts) + frontmatter + headi
 
 - `projected_total ≤ soft_cap (8000)`: proceed to 6.4 direct commit.
 - `soft_cap < projected_total ≤ hard_cap (10000)`: proceed to 6.3 staged compression.
-- `projected_total > hard_cap (10000)`: attempt 6.3 staged compression. If still over hard cap after full compression trigger order, **ABORT all `_hot.md` writes for this run** (§6.5) before any Edit lands. `/hot.md` retains its pre-run state. Report the abort in Step 8.
+- `projected_total > hard_cap (10000)`: attempt 6.3 staged compression. If still over hard cap after full compression trigger order, **ABORT all `_hot.md` writes for this run** (§6.5) before any Edit lands. `_hot.md` retains its pre-run state. Report the abort in Step 8.
 
 ### 6.3: Staged compression (applied to staged text, not to the file)
 
@@ -842,7 +788,7 @@ Skip for `/sync` (default) and `/sync TICKER`. For `/sync all`:
 touch .sync_all_fresh
 ```
 
-`/graph` reads this marker at Watermark Resolution and forces full rebuild regardless of mode, then deletes the marker after a successful write. See §5.4.
+`/graph` treats the marker's presence as a force-write signal in every mode and deletes it after a successful write. See §5.4.
 
 ### Mode-conditional watermark (writes AFTER marker per C4 ordering)
 
@@ -915,7 +861,7 @@ Throughout Steps 3-5, maintain in-memory accumulators flushed at phase checkpoin
 | `tier_a_macro_snapshots: [(path, snapshot_path)]` | Step 5a snapshot | Checkpoint C |
 | `tier_b_macro_appends: [(path)]` | Step 5b wikilink-only | Checkpoint C |
 
-If the run completes with all accumulators empty (pure no-op reached Step 3 but no edits landed): skip Step 7.5 entirely. In practice this is rare since Step 1 catches the pure no-op earlier.
+If the run completes with all accumulators empty (a no-op that reached Step 3 with no edits landed), still flip the Step 2.9 skeleton to `status: completed` with empty lists: a skeleton left `in-progress` is indistinguishable from a crash and `/lint #41` reports it as one.
 
 ### 7.5e: Lifecycle
 

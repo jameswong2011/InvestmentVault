@@ -8,9 +8,9 @@ extractor. Emits frontmatter + named `##` sections + last-N Log entries, and
 reports which requested sections were missing so the caller can flag template
 drift (the exact failure `/lint #14` guards).
 
-NOT for `/catalyst` — that skill deliberately full-reads for cross-section
-signal (R7 rejected section-targeting there). Use only where a skill has
-opted into section-targeted reads.
+`/catalyst` uses it too since 2026-12-06: the vault outgrew its full-read design
+(R7), so it pairs this extractor with a dated-line grep to keep cross-section
+signal. Use only where a skill has opted into section-targeted reads.
 
 Usage:
   python3 extract_sections.py FILE [FILE ...] \

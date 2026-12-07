@@ -49,7 +49,7 @@ test -f "Live Portfolio.md" && grep -q "TABLE-START" "Live Portfolio.md" \
 Pass today's date explicitly so the filename tracks the vault clock (do not rely on the machine clock):
 
 ```bash
-python3 ".agents/skills/portfolio-snapshot/scripts/build_snapshot.py" \
+python3 .agents/skills/portfolio-snapshot/scripts/build_snapshot.py \
   --date "$(date +%F)" --time "$(date +%H:%M)"
 ```
 

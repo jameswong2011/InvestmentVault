@@ -1,0 +1,4 @@
+interface:
+  display_name: "Language Sweep"
+  short_description: "Date a term's adoption curve across filings and calls"
+  default_prompt: "Use $sweep to date the adoption curve for \"capacity auction\"."

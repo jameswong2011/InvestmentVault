@@ -3,7 +3,8 @@ name: prune
 description: Systematically evaluate weak, stale, or low-conviction theses for upgrade, monitoring, or closure. Use when user says "prune", "kill list", "clean up theses", "what should I close", or "reduce portfolio".
 model: opus
 effort: max
-allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch Bash(date * find * wc * mv * cp * mkdir * rm * grep * cat * sort * printf *)
+allowed-tools: Agent Read Grep Glob Edit Write WebSearch WebFetch Bash(date *) Bash(find *) Bash(wc *) Bash(cp *) Bash(mkdir *) Bash(grep *) Bash(cat *) Bash(sort *) Bash(printf *) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): mv, rm
 # WebSearch/WebFetch: Phase 3 CLOSE-rationale verification only (≤1 search per CLOSE candidate) — not open-ended research; the read-only analysis subagent inherits these.
 ---
 
@@ -15,7 +16,7 @@ Design rationale in `.claude/skills/prune/RATIONALE.md` (§N.M anchors).
 
 `/prune` splits across the subagent boundary because it has a read-heavy analysis half (~42 full-thesis reads) and a mutation half gated by mandatory user approval. A subagent cannot obtain mid-run user confirmation, and destructive edits must stay in the main thread. So:
 
-**ANALYSIS HALF — delegate to ONE `Agent` subagent** (`subagent_type: general-purpose`, `run_in_background: false`). The subagent runs **Phase 0.0.2 (rename-marker check) + Phase 0 (unsynced-research scan) + Phase 1–4** under a `read-only` lock (`.vault-lock.readonly` per preflight Procedure 1; it performs no writes). It reads every candidate thesis, does the two-pass triage and per-candidate assessment, and its final message returns EXACTLY:
+**ANALYSIS HALF — delegate to ONE `Agent` subagent** (`subagent_type: general-purpose`, `run_in_background: false`). The subagent runs **Phase 0.0.2 (rename-marker check) + Phase 0 (unsynced-research scan) + Phase 1–4** while the main thread holds a `read-only` lock for it (preflight Procedure 1; the subagent takes no lock and performs no writes). It reads every candidate thesis, does the two-pass triage and per-candidate assessment, and its final message returns EXACTLY:
 
 > **Mental Models reading gate MUST cross the delegation boundary (MANDATORY — CLAUDE.md; `_shared/mental-models-section.md`).** The subagent does NOT inherit CLAUDE.md, so the agent prompt MUST embed this gate verbatim: *"Before judging any thesis for upgrade/monitor/close, read `Mental Models/Generalist - Overview.md` + the matching `Mental Models/Industry - X.md`/`Lens - X.md` for the candidates' sectors. Apply the READING PROTOCOL — a kill/keep call is a hypothesis; run the base-rate adversarially (stale ≠ wrong; a quiet thesis may still be right); read each candidate's own `## Mental Models` disconfirming check before recommending closure."*
 
@@ -27,13 +28,13 @@ Design rationale in `.claude/skills/prune/RATIONALE.md` (§N.M anchors).
    - `closures:` list of `(ticker, filename, conviction_at_closure, one-line rationale)`
    - `upgrades:` list of `(ticker, filename, old→new conviction, justification, Log line)`
    - `affected_sectors:` list of `(sector_note_path, match_confidence, log_message)` from `_shared/sector-resolution.md`
-   The subagent releases its read-only lock before returning.
+   The main thread releases the read-only lock as soon as the subagent returns.
 
 **MUTATION HALF — main thread only.** The main thread:
 - If the subagent returned `PREFLIGHT-BLOCKED`, surface the corresponding Phase 0.0.2 / Phase 0.A / Phase 0.B prompt and get user resolution. **On "proceed anyway" approval for `unsynced-research` or `first-run`**: re-invoke the analysis subagent with the SAME prompt plus the line `PREFLIGHT_OVERRIDE: <condition> approved YYYY-MM-DD` — the override crosses the delegation boundary and the fresh subagent proceeds past that gate (this closes the dead end where approval changed no vault state and the re-invoked subagent re-blocked on the same condition forever). For `rename-marker`, there is no override — the user must finish/repair the rename first, then re-invoke normally.
 - Render the Phase 4 report verbatim, then run the **Phase 5 approval gate** and the entire Phase 5 Atomic Batch (Stages 1–5) **exactly as specified below — unchanged**. Acquire the `vault-wide` write lock here (Phase 0.0.1), at the start of Phase 5, not before. Re-read only the approved-for-mutation theses + affected sector notes (bounded set — never the full portfolio) before editing them, per the read-before-write rule.
 
-**Why the lock moves**: the long read phase now runs under a read-only lock inside the subagent (narrower, non-blocking to other readers); the vault-wide write lock is held only for the short mutation window in the main thread. All Phase 5 snapshot/manifest/graph-invalidation/`_hot.md` machinery is untouched. **Why not full delegation**: the Phase 5 approval gate and destructive edits require the main thread. **Why not frontmatter `context: fork`**: that mechanism was reverted 2026-06-07 (unrendered-stdout blank panel); Agent-tool delegation returns the report as a tool result the main thread re-emits. Revert path: delete this section; the skill then runs entirely inline (report renders, ~42 reads land in main context).
+**Why the lock moves**: the long read phase runs under a read-only lock held by the main thread on the subagent's behalf (narrower, non-blocking to other readers, and never stranded by a subagent that dies before releasing); the vault-wide write lock is held only for the short mutation window in the main thread. All Phase 5 snapshot/manifest/graph-invalidation/`_hot.md` machinery is untouched. **Why not full delegation**: the Phase 5 approval gate and destructive edits require the main thread. **Why not frontmatter `context: fork`**: that mechanism was reverted 2026-06-07 (unrendered-stdout blank panel); Agent-tool delegation returns the report as a tool result the main thread re-emits. Revert path: delete this section; the skill then runs entirely inline (report renders, ~42 reads land in main context).
 
 ## Scope Resolution
 
@@ -41,7 +42,7 @@ Parse `$ARGUMENTS`. Arguments can combine (e.g., `/prune semiconductors stale`):
 
 - **Sector** (e.g., `semiconductors`): evaluate theses with matching `sector:` frontmatter only.
 - **Flag filter** (pre-filters before full reads):
-  - `stale` → last Log entry >60 days old
+  - `stale` → last **substantive** Log entry >60 days old (see the staleness rule under Phase 1)
   - `low` → `conviction: low`
   - `draft` → `status: draft`
   - `monitoring` → `status: monitoring`
@@ -53,9 +54,12 @@ Pre-filtering grep on frontmatter avoids loading 39+ files when only a subset ma
 
 ### 0.0.1: Acquire vault lock
 
-**Under split delegation (see Execution context):** the analysis subagent holds a `read-only` lock (`.vault-lock.readonly`) for Phase 0.0.2 + Phase 0 + Phase 1–4; the **main thread** acquires the `vault-wide` write lock here at the **start of Phase 5**, immediately before the first destructive stage, and releases it in the final Phase 5 block. (Inline-fallback mode without delegation: acquire the `vault-wide` lock at the very start as the original single-lock flow.)
+The main thread owns both locks, through the helper (`_shared/preflight.md` Procedure 1); the analysis subagent never takes one.
 
-`vault-wide` scope per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout 15 min (large portfolios are slow). Capture token, verify (Procedure 1.5) every block, release in final.
+1. **Read lock for the analysis half** — before dispatching the subagent: `python3 .claude/skills/_shared/vault_lock.py acquire --scope read-only --skill /prune --minutes 15`. Release it (`vault_lock.py release --token <TOKEN>`) when the subagent returns, including on `PREFLIGHT-BLOCKED`.
+2. **Write lock for the mutation half** — Phase 5 Stage 0, after the user approves the table and before the manifest skeleton: `python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /prune --minutes 15`. `verify --token` at each mutating Bash block; `release --token` in the Final Report and on every Phase 5 abort (snapshot failure, collision, manifest failure).
+
+No lock is held while the user reads the Phase 4 report: a declined or abandoned approval leaves nothing to clean up. Inline-fallback mode (no delegation) uses the same two locks in the same order.
 
 ### 0.0.2: Vault-wide rename marker check (§8)
 
@@ -149,14 +153,16 @@ Apply flag criteria:
 |------|----------|--------|
 | 🟡 Low conviction | `conviction: low` | frontmatter |
 | 🟡 Monitoring | `status: monitoring` | frontmatter |
-| 🔴 Stale | Last Log >60 days old | Log dates |
-| 🔴 Very stale | Last Log >120 days old | Log dates |
+| 🔴 Stale | Last substantive Log >60 days old | Log dates |
+| 🔴 Very stale | Last substantive Log >120 days old | Log dates |
 | 🟡 Thin research | <3 research notes linked | Related Research |
 | 🟡 Draft limbo | `status: draft` with only 1 Log entry | frontmatter + Log count |
 | 🟡 Orphaned from sector | Not in Sector Note | deferred to Pass 2 |
 | 🔴 No catalyst | Catalysts empty or all dates past | Catalysts section |
 
-Also flag: high-conviction theses with stale research (last Log >90 days despite `conviction: high`).
+Also flag: high-conviction theses with stale research (last substantive Log >90 days despite `conviction: high`).
+
+**Staleness rule.** Date the last *substantive* Log entry, skipping hygiene entries that every refresh or sweep appends and that carry no research: `Numbers refresh:`, `Metrics synced:`, `Callout sweep:`, `Renamed file:`, `Voice pass:`, `Wikilink cleanup:`, `Reordered sections:`, `Lens backfill:`, `Mental models pass:`, and any other prefix `_shared/log-prefixes.md` marks drift-exclusion. A thesis whose only recent entries are weekly `Numbers refresh:` stamps is stale, not fresh; without this rule the stale flag cannot fire on any thesis `/numbers --all` touches.
 
 **Pass 2 — deep read flagged candidates**:
 - Each flagged → proceed to Phase 2 (full note read).
@@ -225,7 +231,11 @@ Per candidate, recommend ONE:
 
 **Do NOT auto-execute. Present table; wait for user confirmation.**
 
-Atomic batch pattern (§1): all safety snapshots created BEFORE any destructive modifications. Five sequential stages — each completes fully before the next begins.
+Atomic batch pattern (§1): all safety snapshots created BEFORE any destructive modifications. The stages below run in order; each completes fully before the next begins.
+
+### Stage 0: Acquire the write lock (after approval)
+
+Once the user has approved the table, acquire the `vault-wide` lock per Phase 0.0.1 item 2 and capture the token. `LOCK_HELD` / `STALE_LOCK` → relay the helper's message and stop; nothing has been written.
 
 ### Stage 1: Write Batch Manifest Skeleton (C2 — manifest BEFORE any snapshot/destructive op; §2)
 
@@ -233,11 +243,13 @@ Atomic batch pattern (§1): all safety snapshots created BEFORE any destructive 
 
 Generate single batch ID for entire prune run:
 ```bash
-HHMMSS=$(date +%H%M%S)
 mkdir -p _Archive/Snapshots
+date +%H%M%S
 ```
 
-`prune-YYYY-MM-DD-$HHMMSS` = `snapshot_batch` for ALL snapshots (written in Stage 1.5) and matching `batch:` field in the manifest.
+Reuse the printed digits literally in every later block (shell variables do not persist between Bash calls).
+
+`prune-YYYY-MM-DD-HHMMSS` = `snapshot_batch` for ALL snapshots (written in Stage 1.5) and matching `batch:` field in the manifest.
 
 **Pre-resolve affected sector notes** (read-only, destructive-safe): for each approved thesis `sector:`, resolve via `.claude/skills/_shared/sector-resolution.md`. Dedup. Collect the list of `(sector_note_path, match_confidence, log_message)` tuples. This resolution is needed for the skeleton's `## Affected Sector Notes` section and reused by Stage 1.5 snapshots + Stage 4 edits. `match_confidence: none` skipped from sector updates (Stage 4) and sector snapshots (Stage 1.5).
 
@@ -286,32 +298,19 @@ Flipped to `completed` then retained at Stage 5 (§3). Body's Downstream Content
 
 Reuse HHMMSS from Stage 1. All snapshots bound to the already-existing manifest via `snapshot_batch: prune-YYYY-MM-DD-HHMMSS` — they inherit the 30-day closure-floor protection from Stage 1's manifest even if Stage 1.5 crashes mid-snapshot (invariant #11).
 
-**Thesis snapshots** — one per approved closure AND per approved upgrade. Issue ALL `cp` calls in ONE Bash block using background shell jobs + `wait` (mirrors `/compare` Phase 5.5a and `/rollback` Step 4 patterns — a 5-closure batch is 5 sequential `cp` rounds without this; one round-trip with it):
+**Thesis and sector snapshots** — one per approved closure, one per approved upgrade, and one per unique sector note from the `(sector_note_path, match_confidence, log_message)` tuples resolved in Stage 1, all in ONE call:
 
 ```bash
-mkdir -p _Archive/Snapshots
-# Per approved closure/upgrade, fire cp in background:
-cp "Theses/TICKER1 - Name1.md" "_Archive/Snapshots/TICKER1 - Name1 (pre-prune YYYY-MM-DD-HHMMSS).md" &
-cp "Theses/TICKER2 - Name2.md" "_Archive/Snapshots/TICKER2 - Name2 (pre-prune YYYY-MM-DD-HHMMSS).md" &
-cp "Theses/TICKER3 - Name3.md" "_Archive/Snapshots/TICKER3 - Name3 (pre-prune YYYY-MM-DD-HHMMSS).md" &
-wait
-# Check exit status of all background jobs before proceeding to frontmatter Edits
+python3 .claude/skills/_shared/snapshot.py --trigger prune --label "pre-prune YYYY-MM-DD-HHMMSS" \
+  --batch prune-YYYY-MM-DD-HHMMSS \
+  "Theses/TICKER1 - Name1.md" "Theses/TICKER2 - Name2.md" "Sectors/Sector Name.md"
 ```
 
-Then issue all frontmatter-addition Edits as a **single parallel tool-call batch** (one Edit per snapshot, all in the same message):
-
-```yaml
-snapshot_of: "[[Theses/TICKER - Company Name]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: prune
-snapshot_batch: prune-YYYY-MM-DD-HHMMSS
-```
-
-**Sector note snapshots** — use the `(sector_note_path, match_confidence, log_message)` tuples resolved in Stage 1. Dedup, then snapshot each unique sector note in the SAME background-jobs Bash block as the thesis snapshots above (one `wait` for all snapshots across both categories). Frontmatter (`snapshot_trigger: prune`, same batch ID).
+The helper copies each file, writes and verifies the `snapshot_of` / `snapshot_date` / `snapshot_trigger` / `snapshot_batch` frontmatter, and is all-or-nothing: on any failure no snapshot from this call remains.
 
 `match_confidence: none` → skipped from snapshot and from Stage 4 sector update per Stage 1 resolution. `normalized`/`substring` → `log_message` collected for final report.
 
-**Abort gate** (§1.3): snapshot creation fails → STOP immediately. Report `❌ Snapshot failed for [file]. Prune aborted — no downstream mutations. Fix the issue and re-run /prune.` Manifest skeleton persists with `status: in-progress`; `/lint #36` surfaces. User can `rm` the manifest manually after resolving the failure.
+**Abort gate** (§1.3): anything other than `SNAPSHOT_OK` → release the lock and STOP immediately. Report `❌ Snapshot failed for [file]. Prune aborted — no downstream mutations. Fix the issue and re-run /prune.` Manifest skeleton persists with `status: in-progress`; `/lint #36` surfaces. User can `rm` the manifest manually after resolving the failure.
 
 ### Stage 2: Process ALL Thesis Closures
 
@@ -333,8 +332,10 @@ For each approved closure:
    Dedup per closure → that closure's neighbor set.
 4. Move file:
    ```bash
-   mv "Theses/TICKER - Company Name.md" "_Archive/TICKER - Company Name.md"
+   [ -e "_Archive/TICKER - Company Name.md" ] && echo "ARCHIVE_COLLISION" \
+     || { mv "Theses/TICKER - Company Name.md" "_Archive/TICKER - Company Name.md" && echo "MOVE_OK" || echo "MOVE_FAILED"; }
    ```
+   `ARCHIVE_COLLISION` → do not overwrite: skip this closure's move, leave the thesis in `Theses/` with `status: closed`, record it in the Final Report, and continue with the remaining closures (same guard as `/status` Step 7.5a).
 5. **Archive-ticker registry** (supports `/thesis` Signal C): append to `.archive_ticker_registry.md` at vault root. Create with header on first write:
 
    ```bash
@@ -350,9 +351,10 @@ For each approved closure:
    
    HEADER
    fi
+   # substitute literal values — shell variables from earlier blocks do not exist here
    printf '%s|%s|%s|%s|%s\n' \
-     "$TICKER" "$ARCHIVED_FILENAME" "$(date +%Y-%m-%d)" \
-     "$CONVICTION_AT_CLOSURE" "$CLOSURE_RATIONALE_LINE" \
+     "TICKER" "TICKER - Company Name.md" "$(date +%Y-%m-%d)" \
+     "<conviction at closure>" "<closure rationale, one line, no pipe characters>" \
      >> "$REGISTRY"
    ```
    
@@ -533,6 +535,8 @@ If `completed_date:` within 30 days:
 
 ## Stage 5 Final Report
 
+Release the write lock first: `python3 .claude/skills/_shared/vault_lock.py release --token <TOKEN>`.
+
 - **Closures completed**: [N] (list with rationales)
 - **Upgrades completed**: [N] (list with old → new)
 - **Sector notes updated**: [list]
@@ -541,5 +545,5 @@ If `completed_date:` within 30 days:
 - **Graph invalidation**: `[N] neighbors queued in .graph_invalidations` | `no neighbors` | `write failed — recommend /graph (full)`
 - **Manifest state**: `completed — retained for 30-day regret-recovery window` | `⚠️ flip verification failed — do NOT /rollback, resolve manually per warning above`
 - **Graph reminder**: `→ Run /graph last to update the dependency map.` (Closure runs require this to clear stale cross-thesis refs.)
-- **Quartr watchlist**: if any closure, upgrade-to-monitoring, or draft-to-active landed — print `→ /watchlist-sync` (this skill does not call Quartr; Claude sessions may lack the MCP server). Skip the reminder when the batch was conviction-only upgrades with no status change.
+- **Quartr watchlist**: if any closure landed — print `→ /watchlist-sync` (this skill does not call Quartr; Claude sessions may lack the MCP server). Skip the reminder when the batch was conviction-only upgrades with no status change.
 - **Sector resolution logs** (if `normalized` or `substring`): list contract's `log_message` entries.

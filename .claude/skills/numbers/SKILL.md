@@ -3,7 +3,8 @@ name: numbers
 description: Refresh the Key Metrics table in a thesis with current data from Financial Modeling Prep, with a scoped web-search fallback (Step 4b) when FMP has no data or resolved the wrong company, and Quartr filing financials (Step 4c) for P&L/FCF/capex gaps. Use when user says "numbers", "refresh metrics", "update key metrics", or "refresh [TICKER]" with no other action implied. Surgical edit only — does NOT create research notes or propagate via /sync. Also flags (never auto-edits) stale price/valuation framing in the thesis Summary — see Step 10b.
 model: sonnet
 effort: medium
-allowed-tools: Read Grep Glob Edit WebSearch WebFetch Bash(date * cp * mkdir * ls * curl * grep * cat * jq * printf * awk * sed * python3 *)
+allowed-tools: Read Grep Glob Edit WebSearch WebFetch ToolSearch mcp__quartr Bash(date *) Bash(cp *) Bash(mkdir *) Bash(ls *) Bash(grep *) Bash(cat *) Bash(jq *) Bash(printf *) Bash(awk *) Bash(sed *) Bash(tr *) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): curl, rm
 ---
 
 Refresh the **`## Key Metrics`** table in a thesis using live FMP data, with a narrow, provenance-tagged web-search fallback for specific FMP gaps (Step 4b). Hygiene operation, not analysis — the skill changes only numeric cells, never the Notes column, never section text, never frontmatter analytical fields. Solves the staleness problem where every thesis's metrics are wrong 90 days after creation. It also *flags* (read-only, single-ticker mode) stale price/valuation language in the thesis Summary via Step 10b — detection only, prose is never auto-edited (Design constraint #8).
@@ -25,11 +26,11 @@ Ambiguous / empty → ask user to clarify ticker or batch scope.
 
 ### 0.1: Acquire vault lock
 
-Per `.claude/skills/_shared/preflight.md` Procedure 1:
-- **Single ticker**: `ticker:TICKER` scope. Timeout 3 minutes.
-- **`--all` / `--all-active` / `--all-open`**: `vault-wide` scope. Timeout 10 minutes (one API cycle per ticker × N tickers, even at FMP wholesale tier). `--all-open` covers the largest N — pad timeout expectations accordingly if the vault has grown.
+Per `.claude/skills/_shared/preflight.md` Procedure 1, through the helper (`python3 .claude/skills/_shared/vault_lock.py acquire --scope ticker --tickers TICKER --skill /numbers --minutes 10`, or `--scope vault-wide --skill "/numbers --all" --minutes 30` for the batch forms; the budgets cover the Step 6 confirmation wait and a full-book API cycle):
+- **Single ticker**: `ticker:TICKER` scope.
+- **`--all` / `--all-active` / `--all-open`**: `vault-wide` scope.
 
-Capture token at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release explicitly in the final block (Step 12).
+Capture the token; `vault_lock.py verify --token <TOKEN>` before each mutating Bash block; `vault_lock.py release --token <TOKEN>` in the final block (Step 12) **and on every earlier abort** (missing API key, thesis or section not found, FMP failure in single mode, a declined confirmation, a failed snapshot).
 
 ### 0.2: Rename-marker pre-flight
 
@@ -145,6 +146,8 @@ python3 .claude/skills/numbers/numbers_compute.py \
 | `Net Debt / EBITDA`, `Leverage` | `/stable/key-metrics-ttm` → `netDebtToEBITDATTM` | `X.Xx` |
 | `Dividend Yield` | `/stable/ratios-ttm` → `dividendYieldTTM` | `X.X%` |
 | `FY[YYYY] Revenue`, `[YYYY] Revenue` | `/stable/income-statement?period=annual` → matching FY's `revenue` | `$X.XB` |
+
+**Composite cells are skipped.** A Value cell that carries more than one figure (a range such as `~$185-195B`, a split such as `basic / fully diluted`, or several periods such as `+70% YoY (Q4); +61% guided FY2026`) comes back from the helper as `status: skipped` with reason `composite cell`; leave it untouched and list it in the report for a hand edit. Swapping the leading number in such a cell destroys the rest of it. Dates and period labels (`(Q3 FY27)`, `(1 Dec 2026)`) do not make a cell composite.
 
 **Anything not in this table is skipped.** Custom user-defined metrics (e.g., `Q1 FY2027 Guidance`, `Data Center Revenue`, `Sovereign AI Bookings`) have no FMP mapping — leave them untouched and report in the per-thesis output: `⏭ Skipped: [N] custom metrics with no FMP mapping — refresh manually if needed: [list of labels]`.
 
@@ -310,19 +313,12 @@ Wait for explicit y/n. (n) → abort cleanly (release lock; no edits).
 For every thesis the skill is about to edit, take a snapshot:
 
 ```bash
-HHMMSS=$(date +%H%M%S)
-mkdir -p _Archive/Snapshots
-cp "Theses/$TICKER - $NAME.md" "_Archive/Snapshots/$TICKER - $NAME (pre-numbers $YYYYMMDD-$HHMMSS).md"
+STAMP=$(date +%Y%m%d-%H%M%S); echo "$STAMP"     # print once; reuse the digits literally afterwards
+python3 .claude/skills/_shared/snapshot.py --trigger numbers --label "pre-numbers $STAMP" \
+  --batch "numbers-TICKER-$(date +%Y-%m-%d-%H%M%S)" "Theses/TICKER - Name.md"
 ```
 
-Add snapshot frontmatter on the copy:
-
-```yaml
-snapshot_of: "[[Theses/TICKER - Name]]"
-snapshot_date: YYYY-MM-DD
-snapshot_trigger: numbers
-snapshot_batch: numbers-YYYY-MM-DD-HHMMSS
-```
+In batch mode pass every thesis about to be edited in ONE call with the shared batch ID. The helper copies each file to `_Archive/Snapshots/<name> (pre-numbers YYYYMMDD-HHMMSS).md`, writes and verifies the `snapshot_of` / `snapshot_date` / `snapshot_trigger` / `snapshot_batch` frontmatter, and is all-or-nothing. Anything other than `SNAPSHOT_OK` → no edit is made to those theses (single mode: release the lock and stop). The copy-then-Edit form this replaces left a large share of `pre-numbers` snapshots without provenance frontmatter, which `/rollback` cannot cascade and `/clean` cannot see.
 
 Batch ID format (single-ticker): `numbers-TICKER-YYYY-MM-DD-HHMMSS`.
 Batch ID format (`--all` / `--all-active` / `--all-open`): `numbers-batch-YYYY-MM-DD-HHMMSS` (shared across all theses in the batch — atomic cascade rollback via `/rollback`).
@@ -381,11 +377,11 @@ After the Log entry lands, if `material_count ≥ 1`, surface targeted suggestio
 
 | Material delta | Suggested follow-up |
 |---|---|
-| Revenue Growth dropped >10pp | `/deepen [TICKER] --section "Bull Case"` (growth slowdown reframes the bull case) |
-| Gross Margin dropped >3pp | `/deepen [TICKER] --section "Industry Context"` (pricing power inflection) |
+| Revenue Growth dropped >10pp | `/deepen [TICKER] "Bull Case"` (growth slowdown reframes the bull case) |
+| Gross Margin dropped >3pp | `/deepen [TICKER] "Industry Context"` (pricing power inflection) |
 | Operating Margin or FCF Margin dropped >3pp | `/stress-test [TICKER]` (operating leverage thesis at risk) |
 | EV/Revenue or P/E compressed >25% | `/brief [TICKER]` (re-evaluate vs. consensus) — possible market disagreement signal |
-| Net Debt/EBITDA crossed >2.0x or up >0.5x | `/deepen [TICKER] --section "Risks"` (leverage shift) |
+| Net Debt/EBITDA crossed >2.0x or up >0.5x | `/deepen [TICKER] "Risks"` (leverage shift) |
 | Forward P/E expanded >25% | `/stress-test [TICKER]` (multiple expansion thesis vulnerable to consensus revision) |
 
 Output these as `→ Consider: [suggestion]` lines in the final report. Never auto-run.
@@ -489,15 +485,8 @@ Rollback:           /rollback numbers-batch-YYYY-MM-DD-HHMMSS (cascade across al
 ### Final Bash block (lock release)
 
 ```bash
-LOCK_FILE="<paste-from-Step-0.1>"
-EXPECTED_TOKEN="<paste-token-captured-from-Step-0.1>"
-if [ -f "$LOCK_FILE" ] && grep -q "token: $EXPECTED_TOKEN" "$LOCK_FILE"; then
-  rm -f "$LOCK_FILE" && echo "=== LOCK RELEASED ($LOCK_FILE) ==="
-else
-  echo "⚠️ Lock ownership check failed at release — skipping rm."
-fi
-# Clean up FMP temp files — the per-ticker DIRECTORY (/tmp/numbers_TICKER/) and
-# the rows file, not just flat *.json (which the dir layout no longer produces).
+python3 .claude/skills/_shared/vault_lock.py release --token "<TOKEN from Step 0.1>"
+# Clean up FMP temp files — the per-ticker DIRECTORY (/tmp/numbers_TICKER/) and the rows file.
 rm -rf /tmp/numbers_*
 ```
 

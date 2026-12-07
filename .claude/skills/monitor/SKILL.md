@@ -3,7 +3,7 @@ name: monitor
 description: Conviction-trigger surveillance via Quartr keyword alerts — parse every active thesis's Conviction Triggers for named observables, propose keyword alerts scoped to the Vault Active watchlist (or market-wide for macro observables), create them ONLY on explicit user confirmation, and reconcile the alert set against the book as theses open/close. Use when user says "monitor", "set up alerts", "keyword alerts", "watch for X", or "reconcile alerts".
 model: opus
 effort: medium
-allowed-tools: Read Grep Glob Edit Write ToolSearch mcp__quartr Bash(date * jq * ls * cat * grep * printf * wc *)
+allowed-tools: Read Grep Glob Edit Write ToolSearch mcp__quartr Bash(date *) Bash(jq *) Bash(ls *) Bash(cat *) Bash(grep *) Bash(printf *) Bash(wc *) Bash(python3 .claude/skills/*)
 ---
 
 Operationalises [G-13]: every thesis names the datapoint that would confirm or kill it first — this skill puts a standing tripwire on that datapoint in the primary-source stream. Alerts live in the Quartr app (that is where they fire — there is NO vault-side push); the loop is: alert fires in Quartr → user inspects → `/transcript TICKER --event <id>` or `/ingest` the hit → normal vault propagation. This skill's job is keeping the alert set faithful to the book: proposing alerts from trigger language, creating them only with consent, and pruning them when theses close.
@@ -16,12 +16,13 @@ Operationalises [G-13]: every thesis names the datapoint that would confirm or k
 - `/monitor --list` — read-only: current alerts vs current trigger set, with provenance
 - `/monitor --prune` — deletions only (closed/downgraded theses, retired triggers)
 - `/monitor "<term>" TICKER` — single ad-hoc proposal (e.g. a `/sweep` finding worth a standing alert)
+- `/monitor --seed` — propose the starter set below for any term with no live alert (first run on an account with no managed alerts)
 
 ## Step 0: Pre-flight
 
-1. **Lock**: `vault-wide` per `_shared/preflight.md` Procedure 1, timeout 5 min (writes only `.data/quartr_keywords.json`; reads theses).
-2. **Quartr probe** (hard): per `_shared/quartr.md` §1 load `list_keywords,create_keyword,update_keyword,delete_keyword,list_watchlists`. Unavailable → abort.
-3. **State**: read `.data/quartr_watchlist.json` (watchlistId — alerts scope to it) and `.data/quartr_keywords.json` (the provenance registry, schema below; absent → empty). Watchlist state missing → abort with `run /event-sweep --setup first` (market-wide-only alerts without a watchlist scope are a noise machine).
+1. **Lock**: `vault-wide`, 5 minutes, per `_shared/preflight.md` Procedure 1 (`python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /monitor --minutes 5`); capture the token and `release` on every exit path. The run writes only `.data/quartr_keywords.json` and reads theses.
+2. **Quartr probe** (hard): load via ToolSearch `select:mcp__quartr__list_keywords,mcp__quartr__create_keyword,mcp__quartr__update_keyword,mcp__quartr__delete_keyword,mcp__quartr__list_watchlists`. Unavailable → release and abort.
+3. **State**: read `.data/quartr_watchlists.json` (`active_id` = Vault Active, `monitoring_id` = Vault Monitoring, `ids` = filename ticker → companyId; written by `/watchlist-sync`) and `.data/quartr_keywords.json` (the provenance registry, schema below; absent → empty, created on the first confirmed mutation). Watchlist state missing → release and abort with `run /watchlist-sync --seed first` (market-wide-only alerts without a watchlist scope are a noise machine).
 4. **Mental models**: skipped — mechanical extraction + scoping judgement, no investment conclusions (load-tiering).
 
 Registry schema (`.data/quartr_keywords.json`) — the vault-side memory of WHY each alert exists:
@@ -30,6 +31,18 @@ Registry schema (`.data/quartr_keywords.json`) — the vault-side memory of WHY 
 {"<quartr keyword id>": {"name": "<term>", "ticker": "TICKER", "trigger": "<the →HIGH/LOW/CLOSE clause it watches, first ~80 chars>",
   "scope": "watchlist|all", "documentTypes": ["transcript","report"], "created": "YYYY-MM-DD"}}
 ```
+
+**Starter set (`--seed`)** — hand-picked observables carried over from the retired `/watchlist-sync --keywords`. They are proposals like any other: shown in the Step 4 table, created only on confirmation, and written to the registry with `trigger: "seed"` until a thesis trigger adopts them.
+
+| Term | Scope |
+|---|---|
+| `cRPO`, `Anthropic`, `gigawatt`, `prepayment` | Vault Active |
+| `megawatt` | companies: NBIS, CRWV |
+| `energisation` | companies: NBIS |
+| `dual source` | companies: 000660 |
+| `Waymo` | companies: UBER |
+| `hybrid bonding` | companies: BESI, ASMI, TSM |
+| `Photonics` | Vault Monitoring |
 
 ## Step 1: Extract observables from Conviction Triggers
 
@@ -43,7 +56,7 @@ Cap the proposal set at **15 per run** (alert fatigue destroys the channel); pri
 
 ## Step 2: Scope each candidate
 
-- **Default `watchlist`** (`companySetting: "watchlists"`, `watchlistIds: [Vault Active]`): the observable matters when any book name discusses it — including the cross-company case (a supplier saying `CoWoS allocation` matters for AMD; the watchlist scope catches it because both are members).
+- **Default `watchlist`** (`companySetting: "watchlists"`, `watchlistIds: [active_id]`; add `monitoring_id` when the observable belongs to a `status: monitoring` thesis): the observable matters when any book name discusses it — including the cross-company case (a supplier saying `CoWoS allocation` matters for AMD; the watchlist scope catches it because both are members).
 - **`all` (market-wide)** only for observables whose signal source is structurally OUTSIDE the book (macro/regulatory terms, an uncovered competitor's product name). Flag these in the proposal table — market-wide alerts are the noisy tier and each must justify itself.
 - `documentTypes`: default `["transcript", "report"]` (spoken + filed; slides add noise). Note in the proposal when a candidate warrants slides too (product-launch terms).
 
@@ -71,4 +84,5 @@ Alert census (live count, managed vs unmanaged, coverage: how many active theses
 2. **The registry is the contract.** An alert without provenance (which thesis, which trigger) cannot be reconciled and becomes permanent noise — every skill-created alert gets a registry entry atomically with creation.
 3. **Specificity bar over coverage.** Ten sharp alerts beat forty vague ones; the generic-vocabulary ban is absolute. A trigger that yields no utterable specific keyword is reported as not-alertable, not force-fitted.
 4. **This skill never touches theses.** Trigger text is read-only input; rewriting a trigger to make it alertable is `/deepen`'s decision with the user, not this skill's.
-5. **Watchlist scope is read-only.** Membership belongs to `/event-sweep` (contract §3 of that skill); `/monitor` scopes alerts to the watchlist but never edits it.
+5. **Watchlist scope is read-only.** Membership belongs to `/watchlist-sync`; `/monitor` scopes alerts to the watchlists but never edits them.
+6. **Sole owner of keyword alerts.** No other skill calls `create_keyword` / `update_keyword` / `delete_keyword`.

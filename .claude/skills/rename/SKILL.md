@@ -3,7 +3,8 @@ name: rename
 description: Rename a thesis file when company name changes. Atomically updates filename, all inbound wikilinks across the vault, graph adjacency entry header, sector note Active Theses entry, snapshot snapshot_of references, and _hot.md mentions. Use when company changes name (FB → META, Square → Block, etc.), or when correcting a typo in a thesis filename.
 model: sonnet
 effort: max
-allowed-tools: Read Grep Glob Edit Write Bash(date * mv * cp * mkdir * find * grep *)
+allowed-tools: Read Grep Glob Edit Write Bash(date *) Bash(cp *) Bash(mkdir *) Bash(find *) Bash(grep *) Bash(ls *) Bash(awk *) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): mv
 ---
 
 Rename a thesis file when the company name portion changes. **TICKER does NOT change** — only the segment after ` - `. Example: `Theses/META - Meta.md` → `Theses/META - Meta Platforms.md`.
@@ -22,6 +23,8 @@ Design rationale in `.claude/skills/rename/RATIONALE.md` (§N.M anchors).
 Missing quoted name, no ticker, or extra args → ask user to clarify.
 
 ## Step 0: Pre-flight
+
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
 
 ### 0.1: Acquire vault lock
 

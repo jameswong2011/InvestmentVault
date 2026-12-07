@@ -1,19 +1,19 @@
 ---
 publish: false
-date: 2026-12-06
+date: 2026-12-07
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-06
+# Hot Cache — 2026-12-07
 
 ## Active Research Thread
 
-2026-12-06: refreshed catalyst calendar — next 2 weeks = FOMC 9 Dec, AVGO Q4, PANW AGM, NET at Barclays, ANT unlock 15 Dec; book prints are [[000660 - SK Hynix]] 28 Jan and [[NBIS - Nebius Group]] 12 Feb; 2 no-catalyst names (IQE, EINK), both already in Open Questions.
+2026-12-07: event sweep — 6 highlights, top flag [[NBIS - Nebius Group]]
+*Previous 2026-12-06:* catalyst calendar — FOMC 9 Dec, AVGO Q4, book prints 000660 28 Jan and NBIS 12 Feb
 *Previous 2026-12-05:* $thesis ANT — draft, medium, Full weight, 15 Dec unlock
 *Previous 2026-12-03:* `/numbers --all-active` + metric-sync — 228 stale clauses re-derived across 41 theses
 *Previous 2026-12-02:* $thesis STX — draft, medium; next Wells Fargo/Barclays 8–9 Dec, `/graph last`
 *Previous 2026-12-02:* $thesis BSP — draft, medium; next `$stress-test BSP`, `/graph last`
-*Previous 2026-11-30:* $surface — 000660 2028 hinges on LTA shape (no Trigger covers it); NVDA Washington week lacks Triggers; no conviction change
 
 
 ## Latest Sync
@@ -29,12 +29,9 @@ tags: [meta, hot-cache]
 
 ## Sync Archive
 
+<!-- 2026-12-07 ($event-sweep): ART different-topic compression (outgoing catalyst thread → *Previous*, oldest *Previous* dropped at cap 5); hot-md-contract step 1 (Sync Archive cut to the 3 newest provenance comments); 3 trigger-touch OQs added (NBIS, MRVL, CRWV). Still above the 8,000 soft cap, under the 10,000 hard cap. Steps 3–6 not re-run: the file was already over the soft cap after prior runs that had applied them, and a further OQ sweep would drop live November questions. -->
 <!-- 2026-12-05 ($thesis ANT): ART new-topic compression (outgoing 12-03 numbers thread → *Previous*, two oldest *Previous* dropped at cap 5); hot-md-contract step 1 (no Sync Archive entries; dropped the oldest provenance comment), step 3 (merged the 2026-11-19 surface SpaceX-minimums question into the ANT entry), step 4 (pointer-compressed the 11-18, 11-19 and 11-20 OQ cohorts, 15–17d) and step 5 (roster-compressed the 11-02 and 11-03 RCC entries, >30d); still above the 8,000 soft cap, under the 10,000 hard cap. -->
 <!-- 2026-12-02 ($thesis STX): ART new-topic compression (outgoing BSP thread → *Previous*, oldest *Previous* dropped at cap 5); hot-md-contract step 1 (no Sync Archive entries; dropped the oldest provenance comment), step 3 (merged the 2026-11-22 $catalyst reignition questions into one [theses: …] entry) and step 4 (pointer-compressed the 2026-08-30 $catalyst cohort, 94d); still above the 8,000 soft cap, under the 10,000 hard cap. -->
-<!-- 2026-11-30 ($surface): ART new-topic compression (outgoing sync thread → *Previous*, oldest *Previous* dropped at cap 5); dropped the oldest provenance comment; 1 surface OQ added. -->
-<!-- 2026-11-30 (sync-2026-11-30-171003): hot-md-contract step 1 (outgoing Latest Sync sync-2026-11-29-170104 already summarised in ART *Previous*; no Sync Archive entry kept, mirroring prior runs), step 2 (outgoing event-sweep ART compressed to *Previous*, oldest *Previous* dropped at cap 5) and step 4 (pointer-compressed the 2026-11-15 sync OQ cohort, 15d); dropped the oldest provenance comment. -->
-<!-- 2026-11-29 (sync-2026-11-29-170104): hot-md-contract step 1 (outgoing Latest Sync sync-2026-11-29-133841 summarised in ART *Previous*; no Sync Archive entry kept, mirroring prior runs), step 2 (outgoing ART compressed to *Previous*, oldest *Previous* dropped at cap 5) and step 4 (pointer-compressed the two 2026-11-14 sync OQ cohorts, 15d); dropped the oldest provenance comment. -->
-
 ## Recent Conviction Changes
 - **2026-12-05 ($thesis ANT): new thesis, initial conviction medium, status draft:** Anthropic (Nasdaq: ANT, $126.00, ~$1.68T basic / ~$2.2–2.3T fully diluted), already Full (25%+) in the Live Portfolio since 5 Dec. Medium rather than high because the frontier premium is contested (GPT-6 Astra leads GDPx at lower cost per task, the open-weight lag is ~4 months and halving, ~$600M of Q3 price concessions), 303M shares unlock on 15 Dec with up to ~1.6B by 2 Feb, and the open-weight-ban catalyst behind the entry runs against a White House vetting framework that exempts open weights; rather than low because the S-1/A barbells the $900.9B book ($186.2B contingent or terminable, SpaceXAI cancellable on 90 days after Q1 2027) and compute fell from 160% to 57% of revenue with +$6.6B of 9M26 operating cash flow. Sizing flag: a Full weight sits above what medium conviction normally supports. New sector note [[Sectors/Frontier AI Model Labs]] (user chose option (a)). [theses: ANT]
 - **2026-12-02 ($thesis STX): new thesis, initial conviction medium, status draft:** Seagate Technology (Nasdaq: STX, $593.65, ~$136B). Medium rather than high because calendar-2028 pricing is unresolved: TrendForce has 2028 supply +27.6% against demand +16.2%, Toshiba is doubling data-centre output (¥60B, 30% share goal), WD's HAMR lands in H1 2027 and NAND's 2027 roll-over lowers the flash ceiling; rather than low because density-gated supply, twelve-month build-to-order price locks and unplanned exabytes clearing above purchase-order prices mean a glut needs a demand shock, and 9.0x FY28 / 6.7x FY29 EPS already discounts much of the bear. New companion sector note [[Sectors/Hard Disk Drives]] (user-requested). [theses: STX]
@@ -177,6 +174,9 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
 ## Open Questions
+- **NBIS event sweep (2026-12-07):** Gili says the Q3 slips are not structural and the path is months or weeks, with no active-MW figure against the LOW >20% and CLOSE >30% power legs. Nick restates Meta's up-to-$15B purchase commitment at pre-agreed prices (CLOSE is an amendment down or a failure to draw) and describes 2027 funding as prepayments plus asset-backed financing of the Microsoft and Meta contracts, not as GPU-collateral debt. UBS the next day: no NVIDIA guarantees, backstops or revenue share. Test = `$transcript NBIS --event 821452` and `$transcript NBIS --event 821453`. [theses: NBIS, CRWV, NVDA]
+- **MRVL event sweep (2026-12-07):** Murphy is moving dedicated UALink switch silicon onto Ethernet and says UALink may persist as a protocol over Ethernet (CLOSE leg 4 is UALink winning ≥50% of CY28 rack commitments and the XConn/ESUN hedge failing). The Google warrant is unvested at quarter-end; Trainium units and a Celestial tape-out date are absent; Celestial CPO is described with orders and a path to a $1B run-rate next year. Lumentum exchange is 4.5 shares, close targeted by end-2027. Test = `$transcript MRVL --event 740045`. [theses: MRVL, LITE]
+- **CRWV event sweep (2026-12-07):** Agrawal says the 2025 interruptible $6B NVIDIA capacity contract was fully interrupted and reallocated, and that there are no current data-center capacity backstops. Hopper and Ampere re-contracting is described at 30–50% higher ASP than the first contracts (HIGH re-rent leg is a named Hopper cluster at >70% of the original rate). Test = `$transcript CRWV --event 808358`. [theses: CRWV, NBIS, NVDA]
 - 2026-12-05 ($thesis ANT): Does revenue per compute dollar keep rising? 1.77x in 9M26 against 0.63x in FY2025, with Q3 compute at 58% of revenue on $5.0B of short-term premium capacity; the FY2026 10-K (by end-March 2027) is the first test, and ~2.5x is needed by 2029–30 for the price to work [est.]. Ties to ANT → LOW (compute >60% of revenue in two consecutive 2027 quarters with q/q growth <15%). [theses: ANT]
 - 2026-12-05 ($thesis ANT; merged from surface 2026-11-19 Q3): Does Anthropic exit, reprice or renew SpaceXAI's up-to-$120.5B once the Jan/Mar 2027 non-cancellable windows lapse (90-day notice thereafter), and does Lambda's terminable $34.9B cure? Shows whether the flexible Nvidia-GPU tier is the cost lever the S-1/A implies; lands first in GPU spot rents. [theses: ANT, SPCX, NVDA, NBIS, 000660]
 - 2026-12-05 ($thesis ANT): Does any rule restrict open-weight deployment in regulated industries beyond PRC models in federal systems (House Homeland/China Select bills, 20 Nov), or does the White House vetting framework load cost on closed labs only? Decides whether the 5 Dec open-weight-ban hedge has a live strike. [theses: ANT, NET, PANW, BTC-CRYPTO]

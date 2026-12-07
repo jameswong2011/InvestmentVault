@@ -21,12 +21,14 @@ Delegation keeps the large read set out of the main context. If delegation is un
 
 ## Step 0: Pre-flight (MANDATORY — delegated run; scope already resolved)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 - **Unscoped `$surface`** (full vault): acquire a `vault-wide` scope lock per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout budget: 10 minutes.
 - **Scoped `$surface TICKER`**: acquire a `ticker:TICKER` scope lock. Timeout budget: 5 minutes.
 - **Scoped `$surface [sector]`**: acquire a `vault-wide` scope lock (the sector set spans multiple tickers; concurrent ticker-scoped writers would race on sector note edits). Timeout budget: 10 minutes.
 
-Capture the token emitted at Step 0.1, verify ownership (Procedure 1.5) at every subsequent shell block, release in the final reporting shell block via `rm -f "$LOCK_FILE"`.
+Capture the token emitted at Step 0.1, verify ownership (Procedure 1.5) at every subsequent shell block, release in the final reporting shell block via `vault_lock.py release --token <TOKEN>`.
 
 ### 0.2: Rename-marker pre-flight (ticker-scoped mode only)
 For `$surface TICKER`, run `.agents/skills/_shared/preflight.md` Procedure 2. If `.rename_incomplete.TICKER` exists, hard-block per contract 2.3. For unscoped and sector-scoped modes, check `.rename_incomplete.*` at vault root; if any marker exists, emit a warning but DO NOT abort (surface is read-mostly for these modes — it writes a research note but does not edit thesis wikilinks). Warning text: `⚠️ In-flight rename repair(s) detected: [list markers]. Surface scan will proceed but its research note's wikilinks to the affected ticker(s) use current filenames. Complete rename repair before running downstream $sync.`
@@ -214,6 +216,15 @@ The n8n Workflow 3 news sweep writes one machine-readable story log per run to `
 4. **Output**: add a `### Registry drift` section to the Phase 4 report listing proposed row additions/retirements — proposals only, the user edits `_watchers.md` (or asks Claude to). Registry drift findings do NOT go to `_followups.md` (they are config hygiene, not research opportunities) — EXCEPT when a missing-watcher subject also generates a Phase 3 opportunity, in which case the opportunity entry carries it.
 
 This phase feeds Phase 3: a recurring high-score subject with no thesis anchor anywhere in the vault is itself a candidate opportunity (new-thesis or macro-note gap).
+
+## Phase 2.7: Coverage blind-spot screen (Quartr GICS census — unscoped, `all`, and sector-scoped modes; 2026-09-09)
+
+The vault's blind spots include companies it has never SEEN, which no amount of re-reading existing notes surfaces. Census the universe against coverage — per `.agents/skills/_shared/quartr.md` (§1 loading; degrade with a `⚠️ Quartr unavailable — blind-spot screen skipped` if the server is down):
+
+1. Pick the 1-3 **densest sectors in scope** (by active+monitoring thesis count — unscoped modes; sector-scoped mode uses its sector). Map each to Quartr GICS industry name(s) (e.g. vault `semiconductors` → "Semiconductor Materials and Equipment" + "Semiconductors").
+2. `list_companies {gics, countries, marketCaps}` — countries chosen from where the vault's edge in that sector actually lives (the book's semicap coverage is KR/TW/JP/EU-heavy; a US-only census misses the point), market caps from the tier the vault hunts in (typically Small/Micro for new ideas, since Mega-caps are rarely blind spots). **Cap: ≤3 GICS queries per run, ≤2 pages each.**
+3. Diff the returned companies against vault coverage: thesis tickers (any status) + `Watchlist.md` tickers. The residue is the **coverage gap**: names in the vault's densest hunting ground that it has never looked at (validated live 2026-09-09: the KR/TW/JP semicap small-cap census returned 13 names of which the vault covered ~4 — Tazmo, Wonik QnC, Techwing, Tri Chemical, AIMECHATEC et al. were unexamined).
+4. Output: a `### Coverage gaps` subsection in the Phase 4 note — company, country, market-cap tier, Quartr link — as raw census. A gap name is NOT automatically an opportunity: to be promoted into Phase 3 it must still clear the ≥2-cross-note-datapoint bar (e.g. a gap company that is a named supplier/customer in an existing thesis's value chain, or sits on a fired mental-model trigger). Unpromoted names stay in the census list for the user to eyeball — the census's value is making the unexamined visible, not manufacturing theses.
 
 ## Phase 3: Opportunity Generation
 

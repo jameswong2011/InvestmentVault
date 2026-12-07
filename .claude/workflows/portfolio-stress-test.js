@@ -172,14 +172,17 @@ const report = await agent(synthPrompt, { phase: 'Synthesize', model: cfg.model 
 const persisted = []
 if (cfg.persist) {
   phase('Persist')
-  const toWrite = atRisk.length ? atRisk : ranked.slice(0, 1)
+  // Persist only names with a confirmed weakness. A thesis that survived gets no note, Log entry or followup
+  // (stress-test SKILL.md Phase 4.2a); writing one for the top-ranked survivor manufactured a finding.
+  const toWrite = atRisk
+  if (!toWrite.length) log('Persist: no thesis has a confirmed weakness at or above the threshold — nothing written')
   for (const r of toWrite) {                     // SEQUENTIAL await — do NOT parallelize writes
     const res = await agent(
       `You are the SOLE writer running right now, so writing vault files is safe. Persist the stress-test result for ${r.ticker} following .claude/skills/stress-test/SKILL.md Phase 4 ("Update the Vault") EXACTLY, using the PRE-COMPUTED short case below (do NOT re-run the analysis):
 
 ${r.shortCaseMarkdown || '(no short case captured — reconstruct a brief one from the thesis + ranking)'}
 
-Per the skill's Phase 4: (1) write the stress-test Research note (Phase 4.1 format + its propagated_to atomicity); (2) append the thesis "## Log" entry (Phase 4.2, "Stress test:" prefix, <=2 lines); (3) add one _followups.md "## Open" entry per the followups contract. SKIP the per-thesis manifest and snapshot — this is a single batch run. Report the exact vault paths written.`,
+Per the skill's Phase 4: (1) write the stress-test Research note (Phase 4.1 format + its propagated_to atomicity); (2) append the thesis "## Log" entry exactly as Phase 4.2 specifies: under a "### YYYY-MM-DD" heading for TODAY (create the heading at the END of the Log if today has none; never file the bullet under an older date), one bullet that BEGINS with the registry prefix and the note wikilink, i.e. "- Stress test [[Research/<note name>]]: <top vulnerability> — conviction <impact>" (<=2 lines). The bullet must start with "- Stress test [[" — no leading date, no "|" separator, no colon after "Stress test" — because /sync's drift exclusion and /lint match that prefix literally; (3) add one _followups.md "## Open" entry per the followups contract. SKIP the per-thesis manifest and snapshot — this is a single batch run. Report the exact vault paths written.`,
       { label: `persist:${r.ticker}`, phase: 'Persist', model: cfg.model || 'opus' },
     )
     persisted.push({ ticker: r.ticker, result: res })

@@ -1,6 +1,6 @@
 ---
 name: watchlist-sync
-description: Sync vault thesis status to Quartr watchlists, backfill quartr_id frontmatter, and optionally seed keyword alerts. Use when user says "watchlist sync", "seed quartr ids", or after a batch of $status changes. The only skill that mutates Quartr watchlists.
+description: Sync vault thesis status to Quartr watchlists and backfill quartr_id frontmatter. Use when user says "watchlist sync", "seed quartr ids", or after a batch of $status changes. The only skill that mutates Quartr watchlists (keyword alerts belong to $monitor).
 ---
 
 **Codex execution:** Read `.agents/skills/_shared/codex-compat.md` first. Treat `SKILL_ARGS` as the arguments supplied with `$watchlist-sync`, or infer them from the user's request when this skill is invoked implicitly.
@@ -13,14 +13,13 @@ Mechanical set-diff of `Theses/` vs Quartr watchlists. No investment judgement. 
 
 - empty / `--sync` — diff and apply membership; write missing `quartr_id:`
 - `--seed` — first-run: create Vault Monitoring if absent, backfill all `quartr_id:`, sync both lists
-- `--keywords` — create the seed keyword alerts in `.agents/skills/_shared/quartr.md`'s spirit (named observables, not "AI"). Idempotent against `list_keywords`
 - `--dry-run` — report the diff, write nothing (Quartr or vault)
 
 ## Step 0: Pre-flight
 
-Vault-wide lock. Timeout 10 minutes. Rename-marker glob: hard-block on any marker (would write `quartr_id:` onto a mid-rename filename).
+Vault-wide lock, 10 minutes, per `.agents/skills/_shared/preflight.md` Procedure 1 (`python3 .agents/skills/_shared/vault_lock.py acquire --scope vault-wide --skill $watchlist-sync --minutes 10`); capture the token and `release` on every exit path, including the aborts below. Rename-marker glob: hard-block on any marker (would write `quartr_id:` onto a mid-rename filename).
 
-MCP required. If Quartr tools are unavailable: abort with `❌ Quartr MCP not connected. Run this skill in a Grok session (or any session with the quartr server). Weekly launchd uses grok for this reason.`
+MCP required: load via ToolSearch `select:mcp__quartr__list_watchlists,mcp__quartr__get_watchlist,mcp__quartr__add_to_watchlist,mcp__quartr__remove_from_watchlist,mcp__quartr__create_watchlist,mcp__quartr__search_companies`. If Quartr tools are unavailable: abort with `❌ Quartr MCP not connected. Run this skill in a Grok session (or any session with the quartr server). Weekly launchd uses grok for this reason.`
 
 ## Step 1: Load vault membership
 
@@ -74,28 +73,7 @@ Write `.data/quartr_watchlists.json`:
 
 Keys are filename tickers (`ASMI`, `KLA`, `000660`), not Quartr tickers.
 
-## Step 5: `--keywords` (optional)
-
-`list_keywords`. Create only names that do not already exist (match on `name`).
-
-Default seed (companySetting `watchlists`, watchlistIds = [30182] unless noted):
-
-| name | Scope override |
-|---|---|
-| `cRPO` | 30182 |
-| `megawatt` | companies: NBIS, CRWV if resolved |
-| `energisation` | companies: NBIS |
-| `dual source` | companies: 000660 |
-| `Waymo` | companies: UBER |
-| `Photonics` | Vault Monitoring (SIVE) if monitoring_id set |
-| `hybrid bonding` | companies: BESI, ASMI, TSM |
-| `Anthropic` | 30182 |
-| `gigawatt` | 30182 |
-| `prepayment` | 30182 |
-
-Do not alert on `AI` or `capex`. Name length 3–40.
-
-## Step 6: Report + lock release
+## Step 5: Report + lock release
 
 ```
 ✓ $watchlist-sync complete
@@ -104,11 +82,12 @@ Vault Monitoring ([id]):  +[n] / −[m]  (now [N] companies)
 quartr_id written:        [K] theses
 unresolved:               [list]
 skipped-non-company:      [list]
-keywords created:         [list or skipped]
 State file:               .data/quartr_watchlists.json
 ```
 
-`--dry-run` prefixes every line with `DRY`. Release lock.
+`--dry-run` prefixes every line with `DRY`. Release the lock (`vault_lock.py release --token <TOKEN>`).
+
+Status transitions also change which keyword alerts are warranted: when membership changed, end the report with `→ $monitor --prune` (interactive; this skill never touches alerts).
 
 ## Design constraints
 

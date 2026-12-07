@@ -87,6 +87,25 @@ def get_field(obj, field):
     return obj.get(field)
 
 
+_NOT_A_FIGURE = re.compile(
+    r"(?:\b\d{4}-\d{2}-\d{2}\b"                                   # ISO date
+    r"|\b\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\b"
+    r"|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2}\b"
+    r"|\b(?:Q[1-4]|[1-4]Q|H[12]|[12]H|9M|6M)(?:\s?'?\d{2,4})?\b"        # period labels
+    r"|\b(?:FY|CY|F|C)\s?'?\d{2,4}E?\b|\b(?:19|20)\d{2}E?\b"
+    r"|\b(?:TTM|NTM|LTM)\b)", re.I)
+
+
+def is_composite(value_raw):
+    """True when a Value cell carries more than one figure (a range, a split such as
+    "basic / fully diluted", or several periods). Swapping the leading number in such a
+    cell destroys the rest, so the row is left for a hand edit. Dates and period labels
+    are not figures."""
+    v = re.sub(r"(?<=\d),(?=\d)", "", value_raw or "")
+    v = _NOT_A_FIGURE.sub(" ", v)
+    return len(re.findall(r"\d+(?:\.\d+)?", v)) >= 2
+
+
 def parse_old_numeric(value_raw):
     """Extract the leading numeric magnitude from a formatted cell for delta math."""
     # Strip thousands-commas between digits FIRST — otherwise the regex stops at the
@@ -161,6 +180,12 @@ def main():
         nl = norm_label(label)
         rec = {"label": label.strip(), "value_raw": value_raw.strip()}
 
+        if is_composite(value_raw):
+            rec["status"] = "skipped"
+            rec["reason"] = "composite cell (more than one figure) — not auto-edited; update by hand"
+            out.append(rec)
+            continue
+
         # derived metrics
         if nl in ("forward p/e", "p/e (forward)", "ntm p/e", "fwd p/e"):
             price = get_field(objs["quote"], "price")
@@ -187,7 +212,11 @@ def main():
             stem, field, dtype, thr = FIELD_MAP[nl]
             new = get_field(objs[stem], field)
             fname = field[0] if isinstance(field, list) else field
-            if new is not None and fname in FRACTION_FIELDS and abs(new) <= 1.5:
+            # FMP returns these as fractions. Margins and yields keep the <=1.5 guard
+            # against an already-percent payload; growth must convert unconditionally,
+            # because a fraction of 4.79 is +479% and the guard wrote it as "+4.8%".
+            if new is not None and fname in FRACTION_FIELDS and (
+                    fname == "growthRevenue" or abs(new) <= 1.5):
                 new = round(new * 100, 2)  # fraction -> percent
             _map(rec, new, value_raw, dtype, thr)
         else:

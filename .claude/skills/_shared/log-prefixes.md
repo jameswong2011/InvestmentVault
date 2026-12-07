@@ -499,7 +499,7 @@ consumers:
   - skill: audit-only (human-readable record: cluster count, location count, section count, data-source mix across Key Metrics table / FMP direct / web search, single most-significant cluster, safety snapshot path)
 example: |
   ### 2026-07-15
-  - Metrics synced: 1 cluster updated across 4 locations in 4 sections (0 via Key Metrics table, 4 via FMP direct). Forward P/E 30x→22x, reconciled across Summary/Insights/Questions/Risks. Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-deepen-metrics-sync-2026-07-15-101500)]]
+  - Metrics synced: 1 cluster updated across 4 locations in 4 sections (0 via Key Metrics table, 4 via FMP direct). Forward P/E 30x→22x, reconciled across Summary/Insights/Questions/Risks. Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-deepen-metrics-sync 2026-07-15-101500)]]
 breakage_if_changed: "/sync Step 2.5 stops classifying post-sync theses as skill-origin → every /deepen --sync-metrics run triggers full /sync propagation citing no actual research delta, flooding sector/macro notes with reconciliation noise carrying no investment signal. /sync Step 3e drift detection stops excluding sync entries → the drift window fills with mechanical reconciliation bookkeeping, biasing drift signal toward false positives on frequently-synced theses."
 ```
 
@@ -523,5 +523,5 @@ These prefixes appear in vault content but are NOT contracts:
 - `Deepened [Section Name]: [findings]` — the `[Section Name]` part is freeform and NOT load-bearing. Only the `Deepened` prefix matters.
 - `Transcript ingested:` / `Transcript diff:` — **produced by `/transcript`** but deliberately **NON-skill-origin**: a transcript delta IS a research finding that must reach sector/macro notes, so `/sync` treats it like manual research and propagates normally. Do NOT add it to the skill-origin classification list (that would silently suppress transcript-driven propagation). Listed here so its omission from the skill-origin set reads as intentional, not drift. Firesides, CMDs, and keynotes use the same prefix (the event type lives in the rest of the bullet).
 - `Filing ingested:` — **produced by `/filing`**. NON-skill-origin for the same reason: a 10-K/10-Q/8-K delta is research.
-- `Deck ingested:` — **produced by `/slides`**. NON-skill-origin.
+- `Deck ingested:` — **produced by `/filing`** (deck mode, `/filing TICKER slides`). NON-skill-origin.
 - Any text produced by manual edits — users can write arbitrary Log entries. Consumers must tolerate unknown prefixes (treat as audit-only, not anchors/exclusions).

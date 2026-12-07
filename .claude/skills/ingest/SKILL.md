@@ -3,7 +3,8 @@ name: ingest
 description: Ingest content into the vault as structured research notes. Accepts a URL, a local file path, `--from-brief [date]` (pick stories from an n8n Daily Intel news brief), `--from-sweep [date]` (pick Event Sweep highlights), or no arguments (batch-processes _Inbox/). Use when user shares a URL, says "clip this", "ingest", "ingest from the brief", "ingest from the sweep", or "process inbox".
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write WebFetch Bash(date * mv * mkdir * ls * find * defuddle * python3 *)
+allowed-tools: Read Grep Glob Edit Write WebFetch ToolSearch mcp__quartr Skill Bash(date *) Bash(mkdir *) Bash(ls *) Bash(find *) Bash(grep *) Bash(sort *) Bash(defuddle *) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): mv, rm
 ---
 
 Ingest raw content into the vault as structured research notes. **This skill creates research notes only — it does NOT propagate insights to theses, sector notes, or macro notes. Run `/sync` after ingesting to propagate.**
@@ -11,8 +12,13 @@ Ingest raw content into the vault as structured research notes. **This skill cre
 ## Step 0: Pre-flight (MANDATORY)
 
 ### 0.1: Acquire vault lock
-- **URL or single-file mode**: acquire a `vault-wide` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: 5 minutes. (Locks vault-wide because the research note's wikilink targeting may touch multiple tickers before `/sync` runs.)
-- **Batch inbox mode**: acquire a `vault-wide` scope lock. Timeout budget: 15 minutes (batch can be slow). All modes: capture the token at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release explicitly in the final reporting Bash block.
+**Hand-offs take no lock.** Decide the input mode first (see Input Mode Detection). A Quartr transcript / report / slides URL (Mode A) and every picked highlight in `--from-sweep` (Mode E) are executed by `/transcript` or `/filing`, which take their own `ticker:TICKER` lock; a ticker lock cannot be acquired while this skill holds `.vault-lock`, so for those paths do NOT acquire here (and release first if already held). Mode E holds no lock at all: it only reads the sweep note and dispatches.
+
+All other paths, through the helper (`.claude/skills/_shared/preflight.md` Procedure 1):
+- **URL or single-file mode**: `python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /ingest --minutes 10` (vault-wide because the research note's wikilink targeting may touch multiple tickers before `/sync` runs).
+- **Batch inbox mode**: same with `--minutes 30`.
+
+Capture the token; `vault_lock.py verify --token <TOKEN>` before each mutating Bash block; `vault_lock.py release --token <TOKEN>` in Step 5 **and on every earlier exit** (a dedup hit the user does not override, an empty inbox, a refused Quartr Edge URL, a missing sweep or brief note, a blocked verification).
 
 ### 0.2: Rename-marker advisory check
 Glob `.rename_incomplete.*` at vault root. If any marker exists, emit a non-blocking advisory: `⚠️ In-flight rename repair(s) detected: [markers]. New research notes will wikilink to current thesis filenames. If an ingested note targets a still-mid-rename ticker, run /rename TICKER "[new_name]" to resolve before /sync.` Ingest proceeds — the research note creation itself is safe; the split-name risk materializes only at `/sync` time.
@@ -90,10 +96,10 @@ Parse $ARGUMENTS to determine mode:
 ## Mode A: URL Ingest
 
 1. **Fetch and extract** the content from the URL.
-   - **Quartr URL** (`web.quartr.com` or `quartr.com/insights` **except Edge editorials**): do **not** defuddle. Parse `companyId` / `eventId` / `documentId` / `documentType` from the URL. Transcripts → hand off to `/transcript TICKER --event ID` (this skill does not re-implement call analysis). Reports → `/filing TICKER --document ID`. Slides → `/slides TICKER --document ID`. If the user insisted on `/ingest` for a Quartr document URL, still use `read_transcript` / `read_document` via MCP (per `_shared/quartr.md`) rather than defuddle; set `source:` to the Quartr URL.
+   - **Quartr URL** (`web.quartr.com` or `quartr.com/insights` **except Edge editorials**): do **not** defuddle. Parse `companyId` / `eventId` / `documentId` / `documentType` from the URL. Transcripts → hand off to `/transcript TICKER --event ID` (this skill does not re-implement call analysis). Reports and slide decks → `/filing TICKER --document ID` (it infers filing vs deck from the document type). Release this skill's lock before the hand-off (Step 0.1). If the user insisted on `/ingest` for a Quartr document URL, still use `read_transcript` / `read_document` via MCP (per `_shared/quartr.md`) rather than defuddle; set `source:` to the Quartr URL.
    - **Quartr Edge** (`quartr.com/insights/edge/…`): refuse. Report `❌ Quartr Edge editorials are an inside-view engine (_followups.md 2026-07-15). Not ingested as thesis evidence.`
    - **Other web URLs**: `defuddle` when available, otherwise WebFetch.
-2. Proceed to **Processing Pipeline** (Step 1) with the extracted content (skip this step when the URL was handed off to `/transcript` / `/filing` / `/slides`).
+2. Proceed to **Processing Pipeline** (Step 1) with the extracted content (skip this step when the URL was handed off to `/transcript` or `/filing`).
 3. **Post-write verification gate** (mandatory): after Processing Pipeline writes the research note, re-read it and apply the verification checks listed under `Post-write verification` below. URL ingest is HIGH-RISK for silent content corruption (paywalls, CAPTCHAs, anti-bot pages return non-error content that looks valid until you read it) — content-quality checks block on failure for this mode.
 
 ## Mode B: Local File Ingest
@@ -271,10 +277,10 @@ Lock scope: vault-wide, same as every `/ingest` mode. The brief file itself is N
 
 Closes the hand-off from `/event-sweep` (triage) to the research pipeline. Curation stays human — this mode never auto-selects.
 
-1. **Locate the sweep**: with a date, glob `Daily Intel/<date>*Event Sweep.md`; without, take the newest matching file. None found → report and stop (suggest `/event-sweep`).
-2. **Parse highlights**: the numbered `## Thesis-touching highlights` list. Each item already ends with `→ /transcript TICKER --event ID` (or `/filing` / `/slides`).
+1. **Locate the sweep**: with a date, glob `Daily Intel/<date>*Event Sweep.md` and `Daily Intel/<date>*Earnings Sweep.md`; without, take the newest file of either kind. None found → report and stop (suggest `/event-sweep`).
+2. **Parse highlights**: the numbered `## Thesis-touching highlights` list of an Event Sweep, or the numbered `## Deep-read queue (ranked)` of an Earnings Sweep. Each item already carries its command (`/transcript TICKER --event ID`, or `/filing TICKER …` for a filing or deck).
 3. **Present a numbered pick list** of highlights (plus optionally the `## By company` transcript-bearing events not already in the highlight list). Ask which to ingest (numbers, ranges, `all`).
-4. **Per picked highlight**: run the printed command — `/transcript TICKER --event ID` is the default path (produces the earnings research note + Log). Do not re-summarise the Event Sweep Q&A into a second research note. If the highlight is a document, `/filing` or `/slides` instead.
+4. **Per picked highlight**: run the printed command — `/transcript TICKER --event ID` is the default path (produces the earnings research note + Log). Do not re-summarise the Event Sweep Q&A into a second research note. If the highlight is a filing or a deck, `/filing` instead.
 5. **Dedup**: if `Research/` already has a note whose frontmatter `quartr_event_id:` matches, skip and report the existing note.
 6. **Report** per the batch pattern: one line per highlight — created note or skipped/failed.
 
@@ -371,19 +377,4 @@ If batch mode, end with:
 
 ### Step 5: Release lock
 
-After Step 4's report is complete, release the vault lock per `.claude/skills/_shared/preflight.md` §1.7 as the skill's FINAL Bash block. Lock scope depends on mode acquired in Step 0.1:
-- Batch mode → `.vault-lock`
-- Single URL/file mode → `.vault-lock` (current implementation) or `.vault-lock.TICKER` if single-file resolution bound the ticker
-
-Runs unconditionally — whether all inbox items processed cleanly, some were rejected by content-quality gates, or the skill hit a non-fatal error.
-
-```bash
-# Lock release — verify ownership before rm (preflight §1.5)
-LOCK_FILE="<paste-from-Step-0.1>"                # e.g., .vault-lock
-EXPECTED_TOKEN="<paste-token-captured-from-Step-0.1>"
-if [ -f "$LOCK_FILE" ] && grep -q "token: $EXPECTED_TOKEN" "$LOCK_FILE"; then
-  rm -f "$LOCK_FILE" && echo "=== LOCK RELEASED ($LOCK_FILE) ==="
-else
-  echo "⚠️ Lock ownership check failed at release ($LOCK_FILE) — skipping rm to avoid stealing another skill's lock."
-fi
-```
+After Step 4's report is complete, release the vault lock as the skill's FINAL Bash block (unconditional: clean run, items rejected by the content-quality gates, or a non-fatal error): `python3 .claude/skills/_shared/vault_lock.py release --token <TOKEN>`. It removes only this run's lock and is a no-op for the hand-off paths that never took one.

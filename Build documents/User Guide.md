@@ -529,14 +529,8 @@ One entry per skill: arguments, creates, modifies, follow-up. Model + context as
 
 Analytical skills that report on ONE thesis and take no lock/snapshot — usable solo, and each is the single source of truth for a portfolio workflow that fans its `## Method` out (§15).
 
-#### `/dependency-map TICKER`
-Extracts the thesis's **dependency fingerprint** — the customers, inputs, tech transitions, and macro drivers the bull case actually rests on, with the 2–3 load-bearing ones named. Read-only. Portfolio sweep: `portfolio-correlation`.
-
-#### `/macro-exposure TICKER`
-Tags the thesis's **implicit macro bets** (AI capex, rates, FX, China, memory cycle…) with direction + magnitude, flagging the biggest *unstated* one. Read-only. Portfolio sweep: `portfolio-macro-exposure`.
-
-#### `/value-chain TICKER`
-Maps the thesis's **value-chain position** — suppliers, its own layer, customers, competitors — and where pricing power sits. Read-only. Portfolio sweep: `portfolio-supply-chain`.
+#### `/exposure TICKER [chain|macro]`
+One pass over what the thesis is really exposed to: its **value-chain position** (named suppliers, its own layer, customers, competitors, who holds the bottleneck and pricing power), its **implicit macro bets** (AI capex, rates, FX, China, memory cycle…) with direction, magnitude and the biggest *unstated* one, and the 2–3 **load-bearing dependencies** that break the thesis. A focus argument prints only the chain map or the macro table. Read-only. Replaces `/dependency-map`, `/value-chain` and `/macro-exposure` (merged 2026-12-06). Portfolio sweep: `portfolio-exposure`.
 
 #### `/assumptions TICKER`
 Extracts the **load-bearing, falsifiable assumptions** the bull case needs and flags where the thesis contradicts itself. Read-only. Portfolio sweep: `vault-contradictions`.
@@ -1203,7 +1197,7 @@ Short reference; deep mechanics in [[INFRASTRUCTURE]].
 | `/lint` | Opus max | Main — mechanical sweep by `lint.py` (most of the ~64 checks); judgment pass reads only flagged files |
 | `/graph`, `/rename`, `/rollback`, `/status`, `/clean`, `/archive-callouts` | Sonnet max | Main |
 | `/numbers` | Sonnet (effort medium) | Main — arithmetic delegated to `numbers_compute.py` |
-| `/dependency-map`, `/macro-exposure`, `/value-chain`, `/assumptions`, `/conviction-audit` | Opus (high) | Main — read-only analytical extractors; each pairs with a portfolio workflow (§15) |
+| `/exposure`, `/assumptions`, `/conviction-audit` | Opus (high) | Main — read-only analytical extractors; each pairs with a portfolio workflow (§15) |
 
 **Execution mechanism (2026-07-08)**: "Delegated" / "Split" skills use **Agent-tool delegation**, not frontmatter `context: fork` — the latter was reverted 2026-06-07 (it returned the report as unrendered stdout, leaving the chat panel blank). Under delegation the subagent does the heavy reads and returns the report as a tool result, which the main thread re-emits verbatim; rendering is preserved and main-context cost is just the returned report. `/catalyst` still runs inline (its mandatory live-progress contract conflicts with delegation — pending a decision). Each skill's own SKILL.md "Execution context" section is the source of truth.
 
@@ -1256,9 +1250,7 @@ Workflows fan an analysis across the **whole portfolio at once** — heavier tha
 | Workflow | Pairs with | Does |
 |---|---|---|
 | `portfolio-stress-test` | `/stress-test` | Short-seller sweep + skeptic verification → ranked downside risk |
-| `portfolio-correlation` | `/dependency-map` | Correlated bets — names that secretly ride the same variable |
-| `portfolio-macro-exposure` | `/macro-exposure` | Macro concentration — the variable the book is really betting on |
-| `portfolio-supply-chain` | `/value-chain` | Shared suppliers/customers + cross-thesis single points of failure |
+| `portfolio-exposure` | `/exposure` | One fingerprint pass per thesis, three views (`views:` correlation · supply-chain · macro, default all): correlated bets, shared suppliers/customers + cross-thesis single points of failure, macro concentration |
 | `vault-contradictions` | `/assumptions` | Where two theses bet opposite ways on the same industry claim |
 | `portfolio-scenario` | `/scenario` | Model a macro event across the book (needs the event) → winners/losers + Major/Minor/Neutral |
 | `portfolio-retro` | `/retro` | Portfolio retro without the rate-limit → trade ideas ranked by narrative-price gap |

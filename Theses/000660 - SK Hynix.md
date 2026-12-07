@@ -3,7 +3,7 @@ publish: true
 date: 2026-04-23
 tags: [thesis, semiconductors, DRAM, HBM, memory, 000660]
 status: active
-conviction: medium
+conviction: low
 sector: DRAM & HBM Memory
 ticker: 000660.KS
 source: vault synthesis + Q1 2026 earnings (SK Hynix filings, 2026-04-23) + sell-side consensus (Mirae, Samsung Securities, IBK, UBS, BofA, Goldman)
@@ -1287,3 +1287,6 @@ SK Hynix is the cash engine at the bottom of a control pyramid whose controlling
 
 ### 2026-12-03
 - Metrics synced: 1 clusters updated across 3 locations in 3 sections (all via refreshed Key Metrics table). Largest: Market Cap reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/000660 - SK Hynix (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-07
+- Status change: conviction medium→low, set by rule (evidence since 2026-10-08 runs -5 against the case across 4 of the note's points) — conviction weakened (the desk's evidence against the note's own points)

@@ -1,95 +1,119 @@
 ---
 name: event-sweep
-description: Sweep Quartr events for active (and monitoring) theses into a Daily Intel triage note. Use when user says "event sweep", "what's on the calendar this week", "Monday sweep", or after a conference week. Triage only — figures destined for a thesis go through /transcript, /filing, or /slides.
+description: Triage Quartr events for the book into a Daily Intel scanning note. Default mode sweeps every event type for active and monitoring theses over the past and coming week (the Monday sweep). `--earnings [N]` is earnings-season triage across all active theses over the last N days — coverage dedupe against existing research plus a ranked deep-read queue for /transcript. Use when user says "event sweep", "what's on the calendar this week", "Monday sweep", "earnings sweep", "who reported", "triage earnings", or after a conference or earnings-heavy stretch. Triage only — figures destined for a thesis go through /transcript or /filing.
 model: opus
 effort: max
-allowed-tools: Read Grep Glob Edit Write Bash(date * mkdir * ls * cp *)
+allowed-tools: Read Grep Glob Edit Write ToolSearch mcp__quartr Bash(date *) Bash(mkdir *) Bash(ls *) Bash(find *) Bash(grep *) Bash(jq *) Bash(cat *) Bash(wc *) Bash(python3 .claude/skills/*)
 ---
 
-**Follow CLAUDE.md Writing Standards strictly.** Lead with the count and the thesis-touching flags. Event Sweep is a scanning surface, not a research note.
+**Follow CLAUDE.md Writing Standards strictly.** Lead with the count and the thesis-touching flags.
 
-Codify the 2026-09-09 first-run artefact. Writes `Daily Intel/YYYY-MM-DD - Event Sweep.md`. Does **not** create Research notes, does **not** `/sync`, does **not** edit theses. Highlights end with `→ /transcript TICKER --event ID` (or `/filing` / `/slides`).
+A sweep is a scanning surface in `Daily Intel/` (regenerated, pruned by `/clean daily-intel`), never a Research note. It creates no Research notes, appends no thesis Logs and never runs `/sync`: the paper trail starts when a recommended `/transcript` or `/filing` runs. Per `_shared/quartr.md`, Quartr-generated summaries and Q&A extracts are pointers and triage, never evidence.
 
-Per `_shared/quartr.md`: summaries are Quartr-generated pointers and Q&A extracts are triage, never evidence.
+## Modes
 
-## Arguments
+| Invocation | Mode | Window | Universe | Output |
+|---|---|---|---|---|
+| `/event-sweep` · `week` | **calendar** | 7 days back + 7 days forward | active + monitoring | `Daily Intel/YYYY-MM-DD - Event Sweep.md` |
+| `--from YYYY-MM-DD --to YYYY-MM-DD` | calendar | explicit | active + monitoring | same |
+| `--conference` (modifier) | calendar | as above | adds `list_conferences` for the window, expanding conferences that intersect the book | same |
+| `--earnings [N]` | **earnings** | last N days (default 14, clamp 1–120; a season is ~90) | **active theses only**, earnings calls only | `Daily Intel/YYYY-MM-DD - Earnings Sweep.md` |
 
-`$ARGUMENTS`:
-- empty / `week` — lookback 7d + forward 7d (default; Monday morning)
-- `--from YYYY-MM-DD --to YYYY-MM-DD` — explicit window
-- `--conference` — also `list_conferences` in the window and expand named conferences that intersect the book
+Calendar mode is the scheduled weekly surveillance of all event types (`com.investmentvault.event-sweep`, Monday 07:30, headless). Earnings mode is on demand: during a season the weekly sweep says which names reported, and earnings mode says in what order to read them and which are already covered. The earnings universe is every `status: active` thesis, not the Live Portfolio holdings table, since a thesis under research deserves earnings triage before it is owned.
 
 ## Step 0: Pre-flight
 
-Vault-wide lock per `_shared/preflight.md` Procedure 1. Timeout 10 minutes. Rename-marker glob: warn-only (this skill does not edit theses).
+1. **Lock** — `vault-wide`, 10 minutes, per `_shared/preflight.md` Procedure 1: `python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill /event-sweep --minutes 10`. Capture the token; release on every exit path.
+2. **Rename markers** — glob `.rename_incomplete.*`: warn only (no thesis is edited).
+3. **Quartr** — load tools via ToolSearch (`select:mcp__quartr__list_events,mcp__quartr__get_event_summary,mcp__quartr__read_transcript,mcp__quartr__list_conferences`). Unavailable **and** the ledger (Step 1) cannot cover the window → release and abort; there is no other source for event summaries.
+4. **State** — read `.data/quartr_watchlists.json` (`active_id` = Vault Active 30182, `monitoring_id`, `ids` = filename ticker → companyId). Missing file → derive the universe from thesis frontmatter (`grep -l '^status: active' Theses/*.md`, and `monitoring` in calendar mode), resolve ids from each thesis's `quartr_id:`, and open the report with `ℹ️ Quartr watchlist state missing — run /watchlist-sync`. `monitoring_id` 0 or absent → calendar mode sweeps Vault Active only and reports `ℹ️ Vault Monitoring watchlist not seeded — run /watchlist-sync --seed`.
+5. **Mental models** — calendar mode: none (mechanical triage). Earnings mode: `[[Generalist - Overview]]` only, because it ranks attention; touches are hypotheses under the READING PROTOCOL, and the words "confirms" and "fires" are banned from the digest.
 
-Read `_shared/quartr.md`. Read `.data/quartr_watchlists.json` if present. If `monitoring_id` is 0 or missing, sweep Vault Active (30182) only and report `ℹ️ Vault Monitoring watchlist not seeded — run /watchlist-sync`.
+## Step 1: Universe of events
 
-## Step 1: Universe
+**Ledger first.** Read `.data/quartr/ledger.json` per `_shared/quartr.md` § Cache. When `generated` is under 36 hours old and the window starts on or after `windowStart`, take events from the ledger's `events[]` filtered to the window and universe, with no `list_events` call, and use each event's `summary` in place of `get_event_summary`. The ledger covers every Watchlist name including drafts: keep draft-status names out of highlights unless they cross-reference a covered thesis, and report its `unmatched` tickers in the hygiene line.
 
-**Ledger first.** Read `.data/quartr/ledger.json` per `_shared/quartr.md` § Cache. If `generated` is under 36 hours old and the window starts on or after `windowStart`, the universe is the ledger's `events[]` filtered to the window: no `list_events` call, and Step 2 uses each event's `summary` field instead of `get_event_summary`. The ledger covers every Watchlist name (active, monitoring and draft); keep draft-status names out of the highlights unless they cross-reference a covered thesis. Report the ledger's `unmatched` tickers in the hygiene line.
+Otherwise, or for the part of the window before `windowStart`: `list_events` on watchlist `active_id` (plus `monitoring_id` in calendar mode), `startDate` = window start − 1 day, `endDate` = window end + 1 day, `order: desc`, `limit: 200`, `expand: ["documents", "expectedContent", "transcript"]`. On hitting `limit`, page by date and say so; never drop events silently. Cache at `.data/quartr/events_wl{watchlistId}_{startDate}_{endDate}.json`. Open the report with `⚠️ Quartr ledger stale (generated …)` when this branch ran because the ledger was stale or absent.
 
-Otherwise (ledger stale, absent, or the window reaches back past `windowStart`): `list_events` on watchlist 30182 (and monitoring_id if set) with `startDate` = window start minus 1 day, `endDate` = window end plus 1 day, `order: desc`, `expand: ["documents", "expectedContent", "transcript"]`, for the part of the window the ledger does not cover. Cache per the contract. Open the report with `⚠️ Quartr ledger stale (generated …)` when this branch ran because the ledger was stale or absent.
+Classify each event: **transcript-bearing** (a transcript document exists), **happened-no-transcript** (date ≤ today, none yet), **upcoming** (date > today). Earnings mode keeps only `parentEventType: "earnings_call"` (`q_1`…`q_4`, `h_1`, `h_2`) with date ≤ today.
 
-Classify each event:
-- **transcript-bearing** — a transcript document or `read_transcript` succeeds
-- **happened-no-transcript** — event date ≤ today, no transcript yet
-- **upcoming** — event date > today
+## Step 2: Coverage dedupe (earnings mode only, before any summary call)
 
-Do not call `read_transcript` on every event. For transcript-bearing events, prefer the ledger's `summary` (or `get_event_summary` for an event the ledger does not hold or whose `summary` is null); pull `read_transcript section: qna` only for the events that survive Step 2 (cap 8 Q&A extracts per run).
+Per reporter, check whether the print is already ingested: glob `Research/*[TICKER]*` for notes dated on or after the event date with `source_type: earnings` or a `transcript_quarter` matching the event's quarter, and grep the thesis `## Log` for `Transcript ingested: [QN-YYYY]`. Covered reporters go to **Already ingested** with the note's wikilink and leave the queue, so a season-length re-run costs close to nothing and recommends nothing already read.
 
-## Step 2: Thesis-touching highlights
+## Step 3: Summaries and thesis cross-reference
 
-For each transcript-bearing or summary-bearing event, grep the matching thesis (via `quartr_id:` / watchlist JSON) for Outstanding Questions, Conviction Triggers, and the last 5 Log entries. Flag when the summary/Q&A names a variable those sections already wrote.
+For each transcript-bearing event still in play, take the ledger `summary`, else `get_event_summary`. Then read the matching thesis's `## Conviction Triggers`, `## Outstanding Questions` and last 5 Log entries (earnings mode: also the Key Metrics rows a guided figure maps to), and flag every summary point that names a variable those sections already wrote, with the direction it appears to point and the deep link.
 
-Cap **6 highlights**. Rank: live-book Full/High first, then named trigger/OQ hits, then cross-thesis signals (one event that names another vault ticker).
+`read_transcript section: qna` is the expensive call and is capped: **calendar mode 8 events per run**, only for events that produce a highlight; **earnings mode 3 per run**, only when the summary is null, tagging the remainder `summary pending — deep-read directly`.
 
-Each highlight is 2–4 sentences + `→ /transcript TICKER --event ID` (or `/filing` / `/slides` when the payload is a document, not a call). Cross-thesis flags name both tickers.
+## Step 4: Rank
 
-## Step 3: Write the Daily Intel note
+**Calendar mode — up to 6 highlights.** Order: live-book Full/High names, then named trigger or Outstanding-Question hits, then cross-thesis signals (one event naming another vault ticker; name both). Each highlight is 2–4 sentences ending `→ /transcript TICKER --event ID`, or `→ /filing TICKER slides --event ID` / `→ /filing TICKER --document ID` when the payload is a deck or a filing.
 
-Filename: `Daily Intel/YYYY-MM-DD - Event Sweep.md`. If a file for today exists, overwrite (regenerated scanning surface, like a news brief — not an immutable research note).
+**Earnings mode — a scored deep-read queue.** Per uncovered reporter: +3 per trigger-variable touch, +2 per Outstanding-Question touch, +1 for a guidance change against what the thesis carries, +1 if `conviction: high`, −1 if the summary is an in-line quarter with no framing change. Sort descending; ties break by conviction, then recency. The queue is an ordered list of `/transcript TICKER --event ID` commands for the user or a later session to run; this skill never runs them, and the score is an attention ranking, the only opinion the digest carries.
 
-```yaml
----
-date: YYYY-MM-DD
-tags: [meta, daily-intel, event-sweep]
-window: YYYY-MM-DD..YYYY-MM-DD
----
+## Step 5: Write the note
+
+Overwrite a same-day file of the same kind. No `publish:` key.
+
+**Calendar** — `Daily Intel/YYYY-MM-DD - Event Sweep.md`, frontmatter `date`, `tags: [meta, daily-intel, event-sweep]`, `window: YYYY-MM-DD..YYYY-MM-DD`:
+
+1. Count line: `N events across M names · T transcript-bearing · H happened-no-transcript · U upcoming · watchlist drift: +X/−Y`
+2. The triage disclaimer, verbatim: summaries are Quartr-generated pointers and Q&A extracts are triage, never evidence; any figure destined for a thesis goes through `/transcript`.
+3. `## Thesis-touching highlights` — numbered, each ending in its command
+4. `## By company` — one `### TICKER — event title (date)` per transcript-bearing event: event URL, then 3–8 Q&A bullets citing paragraph URLs, or the summary when no Q&A was pulled
+5. `## Appearances without transcripts` — bullets; the next Monday sweep picks up late conference transcripts
+6. `## Upcoming week` — day by day, live-book names in bold
+7. `## Coverage gaps` — `status: active` vs watchlist set-diff (none after `/watchlist-sync`); monitoring names missing from the Monitoring list
+
+**Earnings** — `Daily Intel/YYYY-MM-DD - Earnings Sweep.md`, frontmatter `date`, `tags: [meta, daily-intel, earnings-sweep]`, `window`:
+
+```markdown
+# Earnings Sweep — [window]
+
+[M active names · R reported in window · C already ingested · U triaged · Q queued for deep reads]
+
+## Deep-read queue (ranked)
+[1. /transcript TICKER --event ID — score N — the strongest touch in one line · event link]
+
+## Trigger/question touches
+[table: TICKER · summary point · trigger or question touched · apparent direction · deep link]
+
+## By reporter (full summaries)
+### TICKER — QN FYYY (date) — [event URL]
+[the full summary, every substantive point, legal boilerplate cut · guidance-vs-thesis note · queue position or "no thesis touch — skim only"]
+
+## Already ingested
+[TICKER · quarter · [[existing research note]]]
+
+## Pending transcripts
+[TICKER · reported date · "re-run in a few days"]
 ```
 
-Body skeleton (match the 2026-09-09 note):
-1. One-line count: `N events across M names · T transcript-bearing · H happened-no-transcript · U upcoming · watchlist drift: +X/−Y`
-2. Triage disclaimer (verbatim): summaries are Quartr-generated pointers and Q&A extracts are triage, never evidence. Any figure destined for a thesis goes through `/transcript`.
-3. `## Thesis-touching highlights` — numbered, with `/transcript --event` commands
-4. `## By company` — one `### TICKER — event title (date)` per transcript-bearing event, with event URL, 3–8 Q&A bullets citing paragraph URLs, or a short summary if no Q&A
-5. `## Appearances without transcripts` — bullets; note that the next Monday sweep catches late conference transcripts
-6. `## Upcoming week` — day-by-day, bold live-book names
-7. `## Coverage gaps` — watchlist vs `status: active` set-diff (should be none after `/watchlist-sync`); list monitoring names not on the Monitoring list
+## Step 6: `_hot.md` (calendar mode only)
 
-Do not `/sync`. Do not append thesis Logs.
+Per `_shared/hot-md-contract.md`: one dated Active Research Thread line, `YYYY-MM-DD: event sweep — [N] highlights, top flag [TICKER]`, and an Open Question only for a highlight that touches a Conviction Trigger (dedupe on ticker + `event sweep`). Earnings mode writes nothing outside its digest.
 
-## Step 4: `_hot.md`
+## Step 7: Release and report
 
-Per `_shared/hot-md-contract.md`. Active Research Thread: one dated line `YYYY-MM-DD: event sweep — [N] highlights, top flag [TICKER]`. Open Questions: only for highlights that touch a Conviction Trigger (dedupe by ticker + `event sweep`).
-
-## Step 5: Report + lock release
+`python3 .claude/skills/_shared/vault_lock.py release --token <TOKEN>`, then:
 
 ```
-✓ /event-sweep complete
+✓ /event-sweep [--earnings N] complete
 Window:     [start] → [end]
-Events:     [N] ([T] transcript-bearing)
-Highlights: [list of TICKER — one-liner]
-Note:       [[Daily Intel/YYYY-MM-DD - Event Sweep]]
-Next:       pick highlights via /ingest --from-sweep  OR  run the printed /transcript --event commands
+Events:     [N] ([T] transcript-bearing)            # earnings: Reported [R] · already ingested [C] · queued [Q]
+Highlights: [TICKER — one-liner, …]                 # earnings: top 3 of the queue with their one-line reasons
+Note:       [[Daily Intel/YYYY-MM-DD - Event Sweep]] | [[Daily Intel/YYYY-MM-DD - Earnings Sweep]]
+Next:       /ingest --from-sweep, or run the printed /transcript --event commands
 ```
-
-Release lock per preflight §1.7.
 
 ## Design constraints
 
-1. **Triage, never evidence.** Q&A extracts stay in Daily Intel. The thesis spine is written by `/transcript` / `/filing` / `/slides`.
-2. **No auto-sync.** A sweep that `/sync`s would launder Quartr summaries into sector notes.
-3. **Cap Q&A extracts at 8 events.** Unbounded `read_transcript` blows context; the rest wait for a picked `/transcript`.
-4. **Do not ingest Quartr Edge.** Editorial profiles are an inside-view engine.
-5. **Monday launchd runs this skill via grok** (`com.investmentvault.event-sweep`). All weekly jobs share that runner.
+1. **Triage, never evidence.** Extracts and summaries stay in Daily Intel; the thesis spine is written by `/transcript` and `/filing`.
+2. **No sync, no thesis writes.** A sweep that propagated would launder Quartr summaries into sector notes.
+3. **Flag, never conclude.** The earnings queue score is the only ranking; no touch is described as confirming or firing a trigger.
+4. **Dedupe before spend** (earnings mode): Step 2 runs before any summary call.
+5. **Bounded cost.** One events source, one summary per event in play, and the Q&A caps in Step 3.
+6. **Quartr Edge editorials are never ingested** (inside-view engine).
+7. **Headless-safe.** Calendar mode takes no input and asks no question; the Monday launchd job depends on that.

@@ -84,7 +84,7 @@ The repo started 2026-04-17 with 17 skills and no automation. Skills grew 17 →
 
 ### 2 · Cross-thesis synthesis
 
-No one holds 88 theses in their head. Five read-only diagnostic skills (`/assumptions`, `/conviction-audit`, `/dependency-map`, `/macro-exposure`, `/value-chain`) extract structured summaries from any thesis, and eight workflows (§10) run them across the whole book in parallel: which bull cases share one macro bet, where one thesis contradicts another, which conviction labels no longer match their evidence. ~35 manual prompt equivalents are in `User Guide §11`.
+No one holds 88 theses in their head. Three read-only diagnostic skills (`/assumptions`, `/conviction-audit`, `/exposure`) extract structured summaries from any thesis, and six workflows (§10) run them across the whole book in parallel: which bull cases share one macro bet, where one thesis contradicts another, which conviction labels no longer match their evidence. ~35 manual prompt equivalents are in `User Guide §11`.
 
 ### 3 · Stress test
 
@@ -126,7 +126,7 @@ LLMs forget everything between sessions. The vault stores memory as Markdown tha
 | `_catalyst.md` | Forward calendar: earnings, rulings, launches; catalyst gaps; clustered events ("20 of 34 earnings + FOMC inside 4 days"). | `/catalyst` |
 | `_followups.md` | Open-findings register: stress-test weaknesses, crossed triggers, surfaced opportunities. `/status` and `/sync` resolve items; nothing auto-evicts. | Shared |
 | `_watchers.md` | Control surface for the n8n layer: queries, RSS outlets, tripwire levels, X terms, model/prompt knobs — all editable tables. | You |
-| `_workflows.md` | Auto-generated registry of the 8 workflows. | Generator |
+| `_workflows.md` | Auto-generated registry of the 6 workflows. | Generator |
 | `.last_sync` + markers | Watermarks and flags: locks, `.graph_dirty`, rename markers, archive registry. | Skills/hooks |
 | `_Archive/Snapshots/` | 394 pre-edit copies. `/rollback` restores, including multi-file batches. | Mutating skills |
 
@@ -243,8 +243,8 @@ Model assignment is per-skill: Opus for analytical work, Sonnet for mechanical w
 - `/retro` — narrative-vs-price review with self-calibration (§3).
 - `/transcript` — pull earnings call from FMP; hedging/specificity deltas vs prior quarters; delta-first note.
 
-**◇ Diagnostic (5)** — read-only, no locks, no writes
-- `/assumptions` · `/conviction-audit` · `/dependency-map` · `/macro-exposure` · `/value-chain`
+**◇ Diagnostic (3)** — read-only, no locks, no writes
+- `/assumptions` · `/conviction-audit` · `/exposure` (value chain + macro bets + load-bearing dependencies)
 Each one's `## Method` section is the exact spec its portfolio workflow (§10) fans out.
 
 **◐ Maintenance (6)**
@@ -264,14 +264,12 @@ Each one's `## Method` section is the exact spec its portfolio workflow (§10) f
 
 "Is my book coherent?" needs every thesis analyzed the same way at once. 88 sequential skill runs would take days; a workflow does it in one run.
 
-Eight scripts in `.claude/workflows/` (registry: `_workflows.md`). All share one shape: enumerate theses → one read-only agent per thesis, each following the matching skill's `## Method` → aggregate and rank → optionally persist through a single writer agent.
+Six scripts in `.claude/workflows/` (registry: `_workflows.md`). All share one shape: enumerate theses → one read-only agent per thesis, each following the matching skill's `## Method` → aggregate and rank → optionally persist through a single writer agent.
 
 | Workflow                     | Question                                                                                   |
 | ---------------------------- | ------------------------------------------------------------------------------------------ |
 | `portfolio-conviction-audit` | Which names are over-convicted; which triggers fired unactioned                            |
-| `portfolio-correlation`      | Which bull cases rest on the same variable                                                 |
-| `portfolio-macro-exposure`   | Where the book is concentrated in one macro bet                                            |
-| `portfolio-supply-chain`     | Shared suppliers/customers; cross-thesis single points of failure                          |
+| `portfolio-exposure`         | Which bull cases rest on the same variable; shared suppliers/customers and single points of failure; where the book is concentrated in one macro bet (three views, one pass) |
 | `vault-contradictions`       | Where one thesis's bull premise is another's bear premise, adversarially verified          |
 | `portfolio-scenario`         | A named macro event assessed across all theses                                             |
 | `portfolio-stress-test`      | Every thesis short-sold, findings verified by up to 3 skeptics. Heaviest; run deliberately |

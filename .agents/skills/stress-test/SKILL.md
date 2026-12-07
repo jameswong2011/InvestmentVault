@@ -14,6 +14,8 @@ SKILL_ARGS should be a ticker (e.g., "NVDA") or a thesis name. If empty, ask the
 
 ## Step 0: Pre-flight (MANDATORY — runs before Phase 1)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 Acquire a `ticker:TICKER` scope lock per `.agents/skills/_shared/preflight.md` Procedure 1. Timeout budget: 5 minutes. Capture the token, verify ownership (Procedure 1.5) at every subsequent shell block, release in the final reporting shell block.
 
@@ -89,6 +91,17 @@ Cluster-peer stress signals (graph primer):
 **Confirmation-bias mitigation** (contract §Confirmation-bias mitigations): if cluster peers are all showing parallel stress, explicitly surface the idiosyncratic failure modes FIRST in Phase 3 output, cluster-wide SECOND. This counters the primer's natural bias toward cluster framing.
 
 **Missing-graph fallback**: per `.agents/skills/_shared/graph-primer.md` §Missing-graph fallback. Phase 3 proceeds target-only.
+
+## Phase 2.45: Sell-side pushback from the tape (Quartr — 2026-09-09)
+
+The prosecutor's best ammunition is usually already on the record: the questions analysts actually pressed management on, and the answers that deflected. Before inventing pushback, harvest the real thing — per `.agents/skills/_shared/quartr.md` (§1 tool loading, §3 companyId resolution via the shared ID cache):
+
+1. `list_events {companyId, expand: ["transcript"]}` → the last 2 transcript-bearing **earnings** events + up to 1 recent transcript-bearing **non-earnings** event (fireside/CMD/investor update — often blunter than earnings calls).
+2. Cache-first (`.data/transcripts/TICKER_QN-YYYY[.quartr].json`), then `read_transcript {eventId, section: "qna"}` for the rest — **cap 3 transcript reads per run**; large results persist to a file, jq-extract `(speakerName, speakerRole, text, url)` from disk.
+3. Extract every exchange where an analyst (exact `speakerRole`) challenged a load-bearing claim: guidance credibility, margin trajectory, competition, customer concentration, capex/financing, or any Conviction-Trigger variable. Note management's answer quality — a number, a mechanism, or a deflection (deflection is itself evidence).
+4. Feed these into Phase 2.6's independent hypothesis and Phase 3's attack vectors as **named, deep-linked exhibits** (`[Analyst, Firm](paragraph-url)` timestamped links in the research note's Evidence). Sell-side skepticism that management failed to neutralise on the record is stronger short-case material than any synthesised objection — and its absence is also a finding (a Q&A with zero hard questions on a claim the vault doubts means the Street has not yet probed it: genuinely non-consensus territory, flag it).
+
+Quartr unavailable or no coverage → emit `⚠️ Quartr unavailable — Phase 2.45 skipped, short case lacks tape-sourced pushback` and proceed; this phase complements Phase 2.5 (short interest, downgrades, litigation are not on Quartr) and never substitutes for it in the high-conviction mandate.
 
 ## Phase 2.5: External Evidence (parallel batch — MANDATORY-unless-waived for high conviction)
 
@@ -216,7 +229,7 @@ Append a Log entry to the thesis note (max 2 lines):
 ```
 > **Drift coupling**: `$sync` Step 3e excludes entries starting with `"Stress test"` from drift detection. **Registry entry**: `.agents/skills/_shared/log-prefixes.md` §1. Do not change this prefix without updating the registry, `$sync`, and `$lint` check #29 will flag any drift.
 
-Use "weakened" (not "unchanged") when any assumption is rated 🔴 — this ensures `$sync` conviction drift detection counts the entry correctly. The conviction level itself is not changed; the log wording reflects that evidence weakened the case even if the user hasn't acted yet.
+Use "weakened" (not "unchanged") when any assumption is rated 🔴. The entry itself is excluded from `$sync` drift detection (above); the wording is for the human reader and for `$status`. The conviction level itself is not changed; the log wording reflects that evidence weakened the case even if the user hasn't acted yet.
 
 **Track outcome**: capture the Edit result as `log_append_succeeded: true | false`. On success, proceed to 4.3 normally. On failure (Edit error, missing `## Log` section), do NOT abort — proceed to 4.3, but skip 4.4's `propagated_to:` write per the atomicity rule below.
 

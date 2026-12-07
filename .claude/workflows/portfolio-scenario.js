@@ -49,7 +49,7 @@ const impacts = (await parallel(theses.map((t) => () =>
     `You are ONE of many parallel, READ-ONLY analysts modeling a macro scenario across a portfolio.
 SCENARIO / EVENT: ${EVENT}
 Assess this event's impact on a single thesis: ${t.ticker} (${t.company || ''}), file ${t.file}.
-Read the skill spec at .claude/skills/scenario/SKILL.md and apply its FORWARD-MODE per-thesis impact method (transmission channel, first- and second-order effects on THIS thesis), honoring its Mental Models gate. You are READ-ONLY: do NOT run its Phase 0 lock, its classification-approval gate, or any Phase 4+ writes (no Log entry, no research note, no _hot.md). RETURN the impact as data.
+Read the skill spec at .claude/skills/scenario/SKILL.md and apply its FORWARD-MODE per-thesis impact method (transmission channel, first- and second-order effects on THIS thesis), honoring its Mental Models gate. You are READ-ONLY: do NOT run its Phase 0 lock, its Phase 6.1.5 classification-approval gate, or any of its Phase 6 writes (no Log entry, no research note, no _hot.md). Its Phases 1–5 are analysis and apply. RETURN the impact as data.
 Classify impact major|minor|neutral, direction positive|negative|mixed, magnitude, the transmission channel, and the biggest second-order effect.`,
     { label: `scen:${t.ticker}`, phase: 'Assess', schema: IMPACT_SCHEMA, model: MODEL },
   ),
@@ -75,9 +75,9 @@ if (cfg.persist) {
   phase('Persist')
   const majors = impacts.filter((m) => (m.impact || '').toLowerCase() === 'major')
   const res = await agent(
-    `You are the SOLE writer (no other agent is running), so vault writes are safe. Persist this scenario per .claude/skills/scenario/SKILL.md Phase 4-6 output format, using the pre-computed results (do NOT re-run analysis). SCENARIO: ${EVENT}
+    `You are the SOLE writer (no other agent is running), so vault writes are safe. Persist this scenario per the note and Log formats in .claude/skills/scenario/SKILL.md Phase 6, using the pre-computed results (do NOT re-run analysis). SCENARIO: ${EVENT}
 1. Write ONE scenario Research note (source_type: scenario; get date via \`date +%F\`; path "Research/<date> - Scenario - <short label>.md") containing the classification + winners/losers below.
-2. For each MAJOR-impact thesis, append a "## Log" entry (Scenario prefix per log-prefixes.md, <=2 lines) — do these ONE AT A TIME.
+2. For each MAJOR-impact thesis, append a "## Log" entry under today's "### YYYY-MM-DD" heading, in the skill's exact form "- Scenario [[Research/<note name>]]: <impact direction via transmission channel> — conviction <unchanged/strengthened/weakened + reason>" (<=2 lines; the bullet must begin "- Scenario [[" so /scenario reverse and /lint #44 can find it) — do these ONE AT A TIME.
 Majors: ${JSON.stringify(majors.map((m) => m.ticker))}
 Report content:
 ${report}

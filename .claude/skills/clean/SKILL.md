@@ -3,7 +3,8 @@ name: clean
 description: Delete old snapshots from _Archive/Snapshots/. Accepts a day threshold (default 180). Also `daily-intel [days]` mode — prune auto-generated n8n scanning surfaces (news briefs, X dashboards) and Quartr Event Sweeps from Daily Intel/ older than 90 days. Use when user says "clean", "clean snapshots", "delete old snapshots", "clean daily intel", or when /lint flags stale snapshots.
 model: sonnet
 effort: max
-allowed-tools: Read Grep Glob Bash(find * rm * date * wc * ls *)
+allowed-tools: Read Grep Glob Bash(find *) Bash(date *) Bash(wc *) Bash(ls *) Bash(python3 .claude/skills/*)
+# not pre-approved (prompts as before): rm
 ---
 
 Delete snapshots older than a given threshold from `_Archive/Snapshots/`.
@@ -16,14 +17,14 @@ Delete snapshots older than a given threshold from `_Archive/Snapshots/`.
 - **Number of days + `--include-orphans`** (e.g., `180 --include-orphans`): standard age-based cleanup PLUS delete orphans. Explicit opt-in.
 - **`inbox`** (literal word): delete files in `_Inbox/processed/` older than 180 days (the default). Skips snapshot cleanup entirely. The source URL/path is preserved in the corresponding `Research/*.md`'s `source:` frontmatter, so processed inbox files are recoverable in principle. Per-file safety net: skip if no corresponding Research note exists (means the original `/ingest` did not complete cleanly — the source is still authoritative). See Step 2e.
 - **`inbox [days]`** (e.g., `inbox 90`, `inbox 30`): same as `inbox` mode with custom age threshold.
-- **`daily-intel [days]`** (e.g., `daily-intel`, `daily-intel 60`) — 2026-07-20: delete auto-generated scanning surfaces in `Daily Intel/` (n8n news briefs + X dashboards + Quartr Event Sweeps) older than the threshold (default **90**). Skips snapshot cleanup entirely. These files are regenerable machine output (n8n Workflows 3 + 5, `/event-sweep`), never hand-edited, and never referenced by `propagated_to:` chains — deletion is safe by construction. Safety nets: (a) filename must match the output patterns (`* - Daily intel - n8n.md`, `* - News digest - n8n.md`, `* - X Dashboard.md`, `* - Event Sweep.md`) — anything else in the folder is user-created and PROTECTED (report, never delete); (b) `.data/news_stories/*.json` is NEVER touched by this mode — it is the `/retro` backtest corpus, not a scanning surface. Execution: enumerate matching files with date-prefix older than threshold → report the list + count + protected non-matching files → delete on the standard report-before-delete flow (Step 3's pattern) → release lock.
+- **`daily-intel [days]`** (e.g., `daily-intel`, `daily-intel 60`) — 2026-07-20: delete auto-generated scanning surfaces in `Daily Intel/` (n8n news briefs + X dashboards + Quartr Event Sweeps) older than the threshold (default **90**). Skips snapshot cleanup entirely. These files are regenerable machine output (n8n Workflows 3 + 5, `/event-sweep`), never hand-edited, and never referenced by `propagated_to:` chains — deletion is low-risk, subject to these safety nets: (a) filename must match a generated-surface pattern: `* - News Brief.md`, `* - X Intel.md`, `* - Event Sweep.md`, `* - Earnings Sweep.md` (current names), or the retired `* - Daily intel - n8n.md`, `* - News digest - n8n.md`, `* - X Dashboard.md`; (a2) skip, and list as protected, any matching file that is wikilinked from a note outside `Daily Intel/` or named in a Research note's `source:` (grep the basename before listing it for deletion) — anything else in the folder is user-created and PROTECTED (report, never delete); (b) `.data/news_stories/*.json` is NEVER touched by this mode — it is the `/retro` backtest corpus, not a scanning surface. Execution: enumerate matching files with date-prefix older than threshold → report the list + count + protected non-matching files → delete on the standard report-before-delete flow (Step 3's pattern) → release lock.
 
-**Universal closure-snapshot floor** (applies to ALL modes including `orphans` and `--include-orphans`): pre-closure thesis snapshots from `/prune` Stage 1 or `/status active→closed` Step 3.1 whose matching manifest's `completed_date:` is within 30 days are PROTECTED. No `/clean` argument override — the only path to delete is to wait for the floor to expire OR `rm` the snapshot manually with full awareness of the consequence (closure becomes unrecoverable via `/rollback`). See Step 2d for detection and Step 3 for reporting.
+**Universal closure-snapshot floor** (applies to ALL modes including `orphans` and `--include-orphans`): pre-closure thesis snapshots from `/prune` Stage 1.5 or `/status active→closed` Step 3.1 whose matching manifest's `completed_date:` is within 30 days are PROTECTED. No `/clean` argument override — the only path to delete is to wait for the floor to expire OR `rm` the snapshot manually with full awareness of the consequence (closure becomes unrecoverable via `/rollback`). See Step 2d for detection and Step 3 for reporting.
 
 Parse patterns in this order:
 ```
-if $ARGUMENTS first token == "inbox" → inbox-cleanup mode; second token (optional integer) overrides 180-day default; skip Steps 1-4 entirely (snapshots untouched), execute Step 2e + Step 3.5 + Step 4.5 instead
-elif $ARGUMENTS first token == "daily-intel" → daily-intel mode; second token (optional integer) overrides 90-day default; skip Steps 1-4 entirely (snapshots untouched), execute per the daily-intel argument spec above
+if $ARGUMENTS first token == "inbox" → inbox-cleanup mode; second token (optional integer) overrides 180-day default; skip Steps 1–2d (snapshots untouched); run Step 2e, then the inbox sections of the Step 3 report, the Step 4 confirmation and delete, and Step 5
+elif $ARGUMENTS first token == "daily-intel" → daily-intel mode; second token (optional integer) overrides 90-day default; skip Steps 1–2 (snapshots untouched); enumerate per the daily-intel argument spec above, then the Step 3 report-before-delete pattern, the Step 4 confirmation and delete, and Step 5
 elif $ARGUMENTS == "orphans" → orphans-only mode
 elif $ARGUMENTS ends with "--include-orphans" → age + orphans mode; strip flag to get days
 elif $ARGUMENTS is integer → age-only mode (default orphans PROTECTED)
@@ -31,6 +32,8 @@ else → default age-only mode (180 days; orphans PROTECTED)
 ```
 
 ## Step 0: Pre-flight
+
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .claude/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating Bash block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
 
 Acquire a `vault-wide` scope lock per `.claude/skills/_shared/preflight.md` Procedure 1. Timeout budget: 5 minutes. Capture the token emitted at Step 0.1, verify ownership (Procedure 1.5) at every subsequent Bash block, release explicitly in the final reporting Bash block.
 
@@ -85,7 +88,7 @@ For each file in `_Archive/Snapshots/`, classify using the extracted data (`type
 
 Some files in `_Archive/Snapshots/` are NOT snapshots — they are operational artifacts that other skills store there to survive across sessions:
 
-- **`_prune-manifest`** files — written by `/prune` Stage 1.5 as a crash-recovery breadcrumb. Frontmatter has `type: prune-manifest` and carries no `snapshot_date:`. While a prune is in progress (or the prune crashed mid-run), this file is the user's only pointer to the batch that needs cascade-rollback.
+- **`_prune-manifest`** files — written by `/prune` Stage 1 as a crash-recovery breadcrumb. Frontmatter has `type: prune-manifest` and carries no `snapshot_date:`. While a prune is in progress (or the prune crashed mid-run), this file is the user's only pointer to the batch that needs cascade-rollback.
 - **`_sync-manifest`** files — written by `/sync` Step 2.9 (skeleton) then flipped by Step 7.5. Frontmatter has `type: sync-manifest` and carries no `snapshot_date:` (it carries `date:` and `completed_date:` instead). Consumed by `/rollback` Step 2.5b cascade detection. Aged by `/lint #41`.
 - **`_compare-manifest`** files — written by `/compare` Phase 5.5c as a cross-sector atomicity record. Frontmatter has `type: compare-manifest`. Aged by `/lint #45`.
 - **`_stress-test-manifest`** files (T3.1) — written by `/stress-test` Phase 4.6 to enable `/rollback` cascade-detection for append-only Log entries. Frontmatter has `type: stress-test-manifest`. Aged by `/lint #47`.
@@ -118,7 +121,8 @@ For each snapshot classified as Expired:
 1. Extract `snapshot_of:` to identify the source file path
 2. Check if the source file still exists at its original path
 3. If source exists: check whether it was modified after `snapshot_date:` (compare file mtime against snapshot_date)
-   - Modified after snapshot → reclassify as **🛡️ Active safety net** — this snapshot captures a pre-modification state that cannot be recovered otherwise. Exclude from deletion.
+   - Modified after snapshot **and this is the newest snapshot of that source** (group expired + retained snapshots by `snapshot_of:`, compare `snapshot_date:` and the timestamp in the filename) → reclassify as **🛡️ Active safety net** — it is the only restore point for the source's current state. Exclude from deletion.
+   - Modified after snapshot but a newer snapshot of the same source exists → stays **Expired**. Every pre-edit snapshot is by construction older than its source, so protecting all of them (the previous rule) left nothing deletable at any threshold; the newest one is the safety net, the older ones are history the age threshold is meant to expire.
    - Not modified after snapshot → keep as **Expired** — snapshot is redundant (source unchanged since snapshot was taken)
 4. If source file no longer exists (archived/deleted) → reclassify as **👻 Orphan** (6.9 fix). Handling depends on mode:
    - **Default age mode** (no `orphans` keyword, no `--include-orphans`): PROTECT — do NOT delete. List in Step 3 report under "Orphan snapshots (source file missing)" so the user can review. The snapshot may be the only recovery path if the source file was mistakenly deleted. **This is a deliberate fail-safe reversal from the legacy behavior where orphans were treated as "Expired" alongside stale-but-redundant snapshots.**
@@ -138,7 +142,7 @@ If the resolved path does not exist, the snapshot is an orphan.
 
 ### 2d: Closure-snapshot 30-day regret-recovery floor (universal — applies to age, orphans, and --include-orphans modes)
 
-The pre-closure thesis snapshots created by `/status active→closed` (Step 3.1) and `/prune` Stage 1 become orphans the moment the source thesis file moves to `_Archive/` (the snapshot's `snapshot_of: "[[Theses/TICKER - Name]]"` target is now missing). Without protection, `/clean orphans` and `/clean N --include-orphans` silently destroy the recovery path for any recent closure within seconds of the closure landing. `/lint` cannot retroactively recreate deleted snapshots; `git restore` only helps if the snapshot was committed before deletion. This 30-day floor universally protects closure snapshots regardless of `/clean` mode.
+The pre-closure thesis snapshots created by `/status active→closed` (Step 3.1) and `/prune` Stage 1.5 become orphans the moment the source thesis file moves to `_Archive/` (the snapshot's `snapshot_of: "[[Theses/TICKER - Name]]"` target is now missing). Without protection, `/clean orphans` and `/clean N --include-orphans` silently destroy the recovery path for any recent closure within seconds of the closure landing. `/lint` cannot retroactively recreate deleted snapshots; `git restore` only helps if the snapshot was committed before deletion. This 30-day floor universally protects closure snapshots regardless of `/clean` mode.
 
 **Detection procedure** — runs for every snapshot classified as 👻 Orphan in 2c:
 
@@ -309,12 +313,5 @@ Inbox mode never touches `_Archive/Snapshots/`. Snapshot modes never touch `_Inb
 After Step 4's deletion and report, release the vault lock per `.claude/skills/_shared/preflight.md` §1.7 as the skill's FINAL Bash block. Runs unconditionally — whether deletions proceeded, user declined confirmation, or there was nothing to delete.
 
 ```bash
-# Lock release — verify ownership before rm (preflight §1.5)
-LOCK_FILE=".vault-lock"
-EXPECTED_TOKEN="<paste-token-captured-from-Step-0.1>"
-if [ -f "$LOCK_FILE" ] && grep -q "token: $EXPECTED_TOKEN" "$LOCK_FILE"; then
-  rm -f "$LOCK_FILE" && echo "=== LOCK RELEASED ==="
-else
-  echo "⚠️ Lock ownership check failed at release — skipping rm to avoid stealing another skill's lock."
-fi
+python3 .claude/skills/_shared/vault_lock.py release --token "<TOKEN from Step 0.1>"
 ```

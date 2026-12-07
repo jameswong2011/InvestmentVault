@@ -43,6 +43,8 @@ No numeric threshold AND no explicit execute intent → dry-run mode.
 
 ## Step 0: Pre-flight (MANDATORY)
 
+**Lock protocol (overrides any older wording below).** Take, check and release the vault lock only through the helper, `python3 .agents/skills/_shared/vault_lock.py` (`acquire --scope … --skill … --minutes …` / `verify --token <TOKEN>` / `release --token <TOKEN>`; `.agents/skills/_shared/preflight.md` Procedure 1), with the scope and budget this pre-flight names. Never write or `rm` a lock file by hand. Capture the token at acquisition, `verify` before each mutating shell block, and run `release --token <TOKEN>` on EVERY exit path after acquisition: the final report, and every stop, refusal, declined confirmation or abort.
+
 ### 0.1: Acquire vault lock
 
 Per `.agents/skills/_shared/preflight.md` Procedure 1.
@@ -90,7 +92,7 @@ For each target file, issue ONE Read. Parse the body for callout blocks. Execute
 
 ### 2.1: Parallel batch Read
 
-Issue a single parallel batch of Read calls for ALL resolved target files. Wait for all to land. Do not serialize.
+**Grep-gate first.** Only files that hold an addressed callout can have anything to sweep: `grep -l -E '^> \[!(question|error|tip|todo)\].*→ Addressed' <resolved target files>`. Issue a single parallel batch of Read calls for the files that list returns (a minority of the vault; reading every thesis, sector and macro note in full does not fit in one run). Files with no hit are reported as `no addressed callouts` without being read.
 
 ### 2.2: Per-file callout parsing
 
@@ -110,7 +112,7 @@ Where:
 - `<type>` is one of `question | error | tip | todo` (exactly — any other value → log `ℹ️ Skipped unrecognized callout type "[X]" in [file]` and ignore)
 - `<fresh_date>` is `YYYY-MM-DD`
 - `<addressed_date>` is optional. Absent → callout is **fresh** → SKIP (never sweep fresh)
-- `<markers>` may include `[[pinned]]` — opt-out marker, applies to fresh OR addressed callouts → SKIP. (Note: `[[preserve]]` is **deprecated** as of 2026-04-29 — `[[pinned]]` replaces it. The skill still treats `[[preserve]]` as a skip during a transition window for safety, but `$lint #56` flags any remaining occurrences for migration.)
+- `<markers>` may include `[[pinned]]` — opt-out marker, applies to fresh OR addressed callouts → SKIP. Match `[[pinned]]` anywhere on the header line: notes in the vault carry it both after the `→ Addressed` date and before it (`> [!question] 2026-05-01 [[pinned]] → Addressed 2026-05-03`). (Note: `[[preserve]]` is **deprecated** as of 2026-04-29 — `[[pinned]]` replaces it. The skill still treats `[[preserve]]` as a skip during a transition window for safety, but `$lint #56` flags any remaining occurrences for migration.)
 - `**Response:**` block must be present for a callout to qualify as addressed
 
 **Parent section detection**: walk backward from the callout's opening line to the nearest preceding `## <section_name>` heading. This is the callout's origin section — captured for the Legacy entry. If the callout sits above all `## ` headings (shouldn't happen in theses, unusual in sector notes), label section as `<unknown>`.
@@ -142,7 +144,7 @@ For each sweep candidate, build the Legacy entry text:
 ```
 
 Where:
-- `<body_joined>` = all body lines joined with a single space. Preserve inline formatting (bold, italics, wikilinks). Strip the leading `> ` quote prefix from each line.
+- `<body_joined>` = all body lines joined with a single space. Preserve inline formatting (bold, italics, wikilinks). Strip the leading `> ` quote prefix from each line. Addressed callouts carry the user's text as `**Prompt:** *<original text>*` (the AGENTS.md addressed-callout format): strip the `**Prompt:** ` label and the one pair of wrapping `*…*` so the entry holds the original text itself, not `→ **Prompt:** *text*`.
 - `<response_joined>` = Response block content joined the same way. Strip the `**Response:** ` prefix from the first line; the constructed sub-bullet re-adds `**Response:**` cleanly.
 - Multi-line body / response → single-line each in the Legacy entry (callout formatting is deliberately lost per the spec).
 
@@ -401,16 +403,7 @@ Verification: all passed | [list failures]
 Final shell block verifies ownership and releases:
 
 ```bash
-# LOCK_FILE MUST match the scope acquired at 0.1: `.vault-lock` for vault-wide,
-# `.vault-lock.TICKER` for scoped. Hardcoding `.vault-lock` stranded every scoped
-# run's `.vault-lock.TICKER` until its timeout (blocking follow-on ticker skills).
-LOCK_FILE="<paste-lockfile-path-captured-from-Step-0.1>"   # .vault-lock OR .vault-lock.TICKER
-EXPECTED_TOKEN="<paste-token-captured-from-Step-0.1>"
-if [ -f "$LOCK_FILE" ] && grep -q "token: $EXPECTED_TOKEN" "$LOCK_FILE"; then
-  rm -f "$LOCK_FILE" && echo "=== LOCK RELEASED ($LOCK_FILE) ==="
-else
-  echo "⚠️ Lock ownership check failed at release — skipping rm to avoid stealing another skill's lock."
-fi
+python3 .agents/skills/_shared/vault_lock.py release --token "<TOKEN from Step 0.1>"
 ```
 
 Runs unconditionally (same pattern as `$clean`, `$deepen`) — dry-run, execute, and abort paths all release.

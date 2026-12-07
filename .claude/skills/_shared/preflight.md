@@ -1,7 +1,7 @@
 ---
 type: shared-contract
 purpose: Canonical pre-flight checks every skill runs before modifying vault state. Covers vault locking (concurrency), rename-marker awareness, and name normalization.
-last_reviewed: 2026-09-09
+last_reviewed: 2026-12-06
 ---
 
 <!--
@@ -12,11 +12,11 @@ Consumers: every skill except pure-read skills (`/lint` read path, `/rollback` l
 
 # Pre-flight Safety Contract
 
-> **Why this exists**: Without shared pre-flight logic, every skill would duplicate concurrency checks, marker-awareness checks, and input sanitization. Each duplicate is a drift point. Centralizing the contract here — with every skill calling by reference — eliminates silent divergence across 21 skills.
+> **Why this exists**: Without shared pre-flight logic, every skill would duplicate concurrency checks, marker-awareness checks, and input sanitization. Each duplicate is a drift point. Centralizing the contract here — with every skill calling by reference — eliminates silent divergence across skills.
 
 ## Procedures defined in this contract
 
-1. **Vault lock acquisition / release** — prevents concurrent skill invocations from racing on shared files (`_hot.md`, `.last_sync`, thesis Logs, `_graph.md`, `.graph_invalidations`).
+1. **Vault lock acquisition / release** — prevents concurrent skill invocations from racing on shared files (`_hot.md`, `.last_sync`, thesis Logs, `_graph.md`, `.graph_invalidations`). Implemented by `vault_lock.py`.
 2. **Rename-marker pre-flight check** — blocks ticker-scoped skills from running on a thesis mid-rename repair.
 3. **Name sanitization** — whitelist/NFC validator for any user-supplied name that becomes a filename (currently only `/rename`, but reusable).
 4. **Section existence probe** — verify a `## Heading` exists in a target file before editing.
@@ -25,376 +25,81 @@ Consumers: every skill except pure-read skills (`/lint` read path, `/rollback` l
 
 ## Procedure 1 — Vault lock
 
-> **Design note**: Claude Code's Bash tool is stateless — shell state (including `trap` handlers) does NOT persist across Bash tool invocations. Each Bash block runs in a fresh subshell. The lock scheme must therefore be stateless at the shell level and durable across multiple tool calls (Bash / Read / Edit / Write) within a single skill run. The LLM running the skill carries lock identity in its conversation context between tool calls.
+**Implementation of record: `.claude/skills/_shared/vault_lock.py`.** Skills call the helper; they do not hand-write lock files or transcribe bash lock blocks. The helper is stateless across Bash tool calls (shell state and `trap` handlers do not persist between them), so lock identity is the **token** it prints, which the skill carries in conversation context for the rest of the run.
 
-### 1.1 Lock file format
+### 1.1 Lock files
 
-Locks live at vault root as markdown files with YAML frontmatter:
-- **Vault-wide lock**: `.vault-lock` (only one skill can hold this)
-- **Ticker lock**: `.vault-lock.TICKER` (one per ticker; concurrent distinct tickers allowed)
-- **Read-only lock**: `.vault-lock.readonly` (multiple readers allowed, blocks vault-wide writers)
+Vault root, git-ignored (`.vault-lock*`), markdown with YAML frontmatter (`token`, `skill`, `scope`, `started_at`, `timeout_at`, `session_id`, and `multi_scope` on multi-ticker runs):
 
-**Multi-ticker scope** (`/compare A vs B [vs C]`): acquires N **separate per-ticker locks**, not one joint lock. Prevents delimiter-collision bugs with hyphen-containing tickers (`BRK-B`, `BF-A`, `PBR-A`). See §1.3c.
-
-Lock frontmatter:
-
-```yaml
----
-token: a7f3b2e8-1729432842                # skill-run identity (unique per skill invocation)
-skill: /sync                              # skill name (exactly as invoked)
-scope: vault-wide                         # vault-wide | ticker:TICKER | read-only
-started_at: 2026-04-19T15:30:42Z          # ISO 8601 UTC
-timeout_at: 2026-04-19T15:40:42Z          # started_at + skill timeout budget
-session_id: <claude-session-id or "unknown">
----
-
-# Vault lock
-
-Held by /sync (token a7f3b2e8-1729432842) since 2026-04-19T15:30:42Z. Scope: vault-wide.
-```
-
-**`token` replaces the prior `pid:` field** (rationale: shell PID at `$$` is only valid within one Bash block; subsequent blocks have different PIDs; PID-based ownership was unreliable). The token is a skill-run-unique identifier generated at acquisition (Step 0.1) and carried by the LLM through all subsequent tool calls as a literal string. The `session_id` remains as auxiliary info but ownership is keyed on `token`.
+| File | Scope | Conflicts with |
+|---|---|---|
+| `.vault-lock` | `vault-wide` | every other lock |
+| `.vault-lock.TICKER` | `ticker:TICKER` | `.vault-lock` and itself (distinct tickers run concurrently) |
+| `.vault-lock.readonly.<token>` | `read-only` | `.vault-lock` only; one file per reader, and any live reader blocks a vault-wide acquire |
 
 ### 1.2 Scope taxonomy
 
-| Skill | Lock scope | Typical timeout |
+Timeout budgets live in each skill's Step 0 (single source); this table fixes scope only.
+
+| Scope | Skills |
+|---|---|
+| `vault-wide` | `/sync` (default and `all`), `/graph`, `/prune`, `/lint` (full), `/clean`, `/catalyst`, `/ingest` (any mode), `/scenario`, `/surface` (unscoped or sector), `/rollback` (restore), `/numbers --all`, `/event-sweep`, `/watchlist-sync`, `/monitor`, `/sweep`, `/retro`, `/archive-callouts` (vault or sector scope) |
+| `ticker:TICKER` | `/sync TICKER`, `/status`, `/deepen`, `/stress-test`, `/brief`, `/thesis`, `/rename`, `/surface TICKER`, `/transcript`, `/numbers TICKER`, `/filing`, `/archive-callouts TICKER` |
+| N × `ticker:TICKER` | `/compare A vs B [vs C]`, `/brief` batch mode — one lock per ticker, all-or-nothing |
+| `read-only` | `/lint TICKER`, `/rollback` (list), `/transcript --list` |
+| none | `/exposure`, `/assumptions`, `/conviction-audit`, `/portfolio-snapshot` (report-only or isolated output; no shared file is written) |
+
+### 1.3 Acquisition (Step 0.1 — one Bash call)
+
+```bash
+python3 .claude/skills/_shared/vault_lock.py acquire --scope vault-wide --skill "/sync all" --minutes 10
+python3 .claude/skills/_shared/vault_lock.py acquire --scope ticker --tickers NVDA --skill /deepen --minutes 10
+python3 .claude/skills/_shared/vault_lock.py acquire --scope ticker --tickers NVDA AAPL BRK-B --skill /compare --minutes 10
+python3 .claude/skills/_shared/vault_lock.py acquire --scope read-only --skill "/lint NVDA" --minutes 2
+```
+
+- **1.3a vault-wide** — fails on any existing lock file.
+- **1.3b ticker** — fails on `.vault-lock` or the same ticker's lock.
+- **1.3c multi-ticker** — one lock file per ticker (hyphenated tickers such as `BRK-B` are safe), acquired all-or-nothing: on any collision the helper removes the locks it already took, so a run never holds a proper subset.
+
+First stdout line and exit code:
+
+| Line | Exit | Action |
 |---|---|---|
-| `/sync all`, `/graph` (any mode), `/prune` (full or sector), `/lint` (full), `/clean`, `/catalyst`, `/ingest` (any mode — URL, single file, or batch all lock vault-wide per ingest SKILL.md 0.1), `/scenario` (forward or reverse), `/surface` (unscoped or sector-scoped), `/rollback` (cascade), `/event-sweep`, `/watchlist-sync` | `vault-wide` | 10m (`/sync all`, `/graph`), 15m (`/prune`), 5m (others) |
-| `/sync TICKER`, `/deepen`, `/stress-test`, `/status TICKER`, `/brief`, `/rename`, `/thesis`, `/surface TICKER`, `/transcript`, `/numbers TICKER`, `/filing`, `/slides` | `ticker:TICKER` | 3–10m per skill (see individual SKILL.md) |
-| `/compare A vs B [vs C]` | N × `ticker:TICKER` (one lock per ticker in the compare set) | 10m |
-| `/rollback` (list mode), `/lint TICKER`, `/transcript --list` | `read-only` | 2m |
+| `ACQUIRED\|<lockfile>\|<token>` or `ACQUIRED_MULTI\|<token>\|<lockfiles>` | 0 | capture the token; proceed |
+| `LOCK_HELD\|…` / `LOCK_RACE\|…` | 1 | hard block (§1.4) |
+| `STALE_LOCK\|…` | 2 | hard block pending user decision (§1.6) |
+| `USAGE\|…` | 64 | fix the call |
 
-### 1.3 Acquisition (Step 0.1 — single Bash block)
+### 1.4 Collision (hard block)
 
-Step 0.1 emits one Bash block that:
-1. Generates a run-token.
-2. Checks for conflicting locks per the taxonomy.
-3. On collision → aborts with the collision message (§1.4).
-4. On no collision → writes the lockfile(s).
-5. Echoes the token on stdout for the LLM to capture.
-6. Installs `trap "rm -f '$LOCK_FILE'" INT TERM` only (NOT `EXIT`) — handles Ctrl-C / kill signals; does NOT remove lock on normal block exit.
+On exit 1 or 2 the helper prints the holder's skill, token, scope, start and timeout after the machine line. Relay that message verbatim and stop: no writes, no retry loop, no removing the lock on the user's behalf.
 
-The LLM MUST capture the echoed token and carry it in working memory through every subsequent tool call. Step 0 instructions in each skill remind the LLM of this explicitly.
+### 1.5 Ownership verification
 
-#### 1.3a — Vault-wide acquisition
+Before the first mutation, and again at the start of every later Bash block that mutates vault state:
 
 ```bash
-LOCK_FILE=".vault-lock"
-NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-TOKEN="$(printf '%08x' $RANDOM$RANDOM)-$(date -u +%s)"
-TIMEOUT_AT=$(date -u -v+10M +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || date -u -d '+10 minutes' +%Y-%m-%dT%H:%M:%SZ)
-
-# Enable null-glob so unmatched .vault-lock.* expands to nothing.
-# Portable across zsh (macOS default) and bash — one of these two will succeed.
-# Without this, zsh throws "no matches found: .vault-lock.*" on a clean vault
-# and the acquisition block exits non-zero on first attempt every time.
-setopt NULL_GLOB 2>/dev/null || shopt -s nullglob 2>/dev/null || true
-
-# Collision check: vault-wide OR any existing ticker lock OR read-only lock
-for existing in .vault-lock .vault-lock.* ; do
-  [ -f "$existing" ] || continue
-  # Read timeout_at; if expired → stale; if future → live collision
-  EX_TIMEOUT=$(grep '^timeout_at:' "$existing" | sed 's/timeout_at: //')
-  EX_SKILL=$(grep '^skill:' "$existing" | sed 's/skill: //')
-  EX_TOKEN=$(grep '^token:' "$existing" | sed 's/token: //')
-  if [[ "$EX_TIMEOUT" > "$NOW" ]]; then
-    echo "LOCK_HELD|$existing|$EX_SKILL|$EX_TOKEN|$EX_TIMEOUT"
-    exit 1
-  else
-    echo "STALE_LOCK|$existing|$EX_SKILL|$EX_TOKEN|timeout_exceeded_at|$EX_TIMEOUT"
-    # Do NOT auto-steal (see §1.6). Surface for user confirmation.
-    exit 2
-  fi
-done
-
-# No conflicts — write the lock atomically. `set -C` (noclobber) closes the
-# check-then-write race: if a concurrent run created the lock in the window
-# between the collision loop above and this write, the `>` redirect fails
-# instead of clobbering the other run's lock.
-set -C
-if ! cat > "$LOCK_FILE" <<EOF
----
-token: $TOKEN
-skill: /sync all
-scope: vault-wide
-started_at: $NOW
-timeout_at: $TIMEOUT_AT
-session_id: ${CLAUDE_SESSION_ID:-unknown}
----
-
-# Vault lock
-
-Held by /sync all (token $TOKEN) since $NOW.
-EOF
-then
-  set +C
-  echo "LOCK_RACE|$LOCK_FILE|created by a concurrent run between check and write — re-run"
-  exit 1
-fi
-set +C
-
-trap "rm -f '$LOCK_FILE'" INT TERM
-echo "ACQUIRED|$LOCK_FILE|$TOKEN"
+python3 .claude/skills/_shared/vault_lock.py verify --token <TOKEN>
 ```
 
-#### 1.3b — Ticker-scoped acquisition
+`LOCK_OK` (exit 0) → continue. `LOCK_LOST` (3) or `LOCK_STOLEN` (4) → abort immediately; any in-progress transaction manifest stays `status: in-progress` for `/rollback`; report what landed before the loss. Read / Edit / Write calls between Bash blocks need no verification (they cannot release or replace a lock). Multi-ticker runs are verified across every peer lock in one call.
+
+### 1.6 Stale locks — no auto-steal
+
+A lock is stale once `timeout_at` has passed. The helper never removes another run's lock: long web research, large PDF ingests or a slow model response can legitimately outlive the budget, and stealing would race a live writer. Recovery is the user's decision: wait and re-run, or confirm the prior run is abandoned and `rm` the named lock file. `/lint #43` lists stale and malformed locks; `vault_lock.py status` prints every lock with `LIVE` / `STALE`.
+
+### 1.7 Release (final Bash block, unconditional)
 
 ```bash
-TICKER="NVDA"
-LOCK_FILE=".vault-lock.$TICKER"
-VAULT_WIDE_LOCK=".vault-lock"
-NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-TOKEN="$(printf '%08x' $RANDOM$RANDOM)-$(date -u +%s)"
-TIMEOUT_AT=$(date -u -v+3M +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || date -u -d '+3 minutes' +%Y-%m-%dT%H:%M:%SZ)
-
-# Collision checks
-for existing in "$VAULT_WIDE_LOCK" "$LOCK_FILE" ; do
-  [ -f "$existing" ] || continue
-  EX_TIMEOUT=$(grep '^timeout_at:' "$existing" | sed 's/timeout_at: //')
-  EX_SKILL=$(grep '^skill:' "$existing" | sed 's/skill: //')
-  EX_TOKEN=$(grep '^token:' "$existing" | sed 's/token: //')
-  if [[ "$EX_TIMEOUT" > "$NOW" ]]; then
-    echo "LOCK_HELD|$existing|$EX_SKILL|$EX_TOKEN|$EX_TIMEOUT"
-    exit 1
-  else
-    echo "STALE_LOCK|$existing|$EX_SKILL|$EX_TOKEN|timeout_exceeded_at|$EX_TIMEOUT"
-    exit 2
-  fi
-done
-
-set -C  # noclobber — atomic create; fails instead of clobbering a concurrent run's lock
-if ! cat > "$LOCK_FILE" <<EOF
----
-token: $TOKEN
-skill: /stress-test
-scope: ticker:$TICKER
-started_at: $NOW
-timeout_at: $TIMEOUT_AT
-session_id: ${CLAUDE_SESSION_ID:-unknown}
----
-
-# Vault lock
-
-Held by /stress-test $TICKER (token $TOKEN) since $NOW.
-EOF
-then
-  set +C
-  echo "LOCK_RACE|$LOCK_FILE|created by a concurrent run between check and write — re-run"
-  exit 1
-fi
-set +C
-
-trap "rm -f '$LOCK_FILE'" INT TERM
-echo "ACQUIRED|$LOCK_FILE|$TOKEN"
+python3 .claude/skills/_shared/vault_lock.py release --token <TOKEN>
 ```
 
-#### 1.3c — Multi-ticker acquisition (per-ticker individual locks)
-
-`/compare A vs B vs C` acquires THREE separate ticker locks, not one joint lock. Handles hyphen-containing tickers (`BRK-B`) correctly because each lock file uses only ONE ticker in its name.
-
-Acquisition is ordered + rollback-on-failure:
-
-```bash
-TICKERS="NVDA AAPL BRK-B"
-VAULT_WIDE_LOCK=".vault-lock"
-NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-TOKEN="$(printf '%08x' $RANDOM$RANDOM)-$(date -u +%s)"
-TIMEOUT_AT=$(date -u -v+10M +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || date -u -d '+10 minutes' +%Y-%m-%dT%H:%M:%SZ)
-
-# Enable bash-default word splitting on zsh (no-op in bash). Required so that
-# `for T in $TICKERS` and `for LF in $ACQUIRED` iterate per-token rather than
-# once over the whole string (zsh's default). Without this, the per-ticker
-# lock loop below creates a single file named literally `.vault-lock.T1 T2`
-# instead of distinct `.vault-lock.T1`, `.vault-lock.T2` — silently defeating
-# concurrency control for `/compare`. Also fixes the §1.3c rollback loop
-# (line ~232) and the `trap "rm -f $ACQUIRED"` (line ~237). Scoped to this
-# subshell only; does not leak to any other skill's Bash blocks.
-setopt SH_WORD_SPLIT 2>/dev/null || true
-
-# Pre-flight: vault-wide lock?
-if [ -f "$VAULT_WIDE_LOCK" ]; then
-  EX_TIMEOUT=$(grep '^timeout_at:' "$VAULT_WIDE_LOCK" | sed 's/timeout_at: //')
-  if [[ "$EX_TIMEOUT" > "$NOW" ]]; then
-    echo "LOCK_HELD|$VAULT_WIDE_LOCK"
-    exit 1
-  fi
-  echo "STALE_LOCK|$VAULT_WIDE_LOCK"
-  exit 2
-fi
-
-# Attempt per-ticker acquisition with rollback on failure
-ACQUIRED=""
-FAILED=""
-for T in $TICKERS; do
-  LF=".vault-lock.$T"
-  if [ -f "$LF" ]; then
-    EX_TIMEOUT=$(grep '^timeout_at:' "$LF" | sed 's/timeout_at: //')
-    if [[ "$EX_TIMEOUT" > "$NOW" ]]; then
-      FAILED="$LF"
-      break
-    fi
-    # Stale lock mid-loop: release the locks already acquired this run before
-    # aborting, so a mid-acquisition stale collision never leaks a partial set
-    # (the §1.3c "never holds a proper subset" guarantee must hold on the stale
-    # path too, not just the live-collision `FAILED` path handled below).
-    for ACQ in $ACQUIRED; do rm -f "$ACQ"; done
-    echo "STALE_LOCK|$LF"
-    exit 2
-  fi
-  set -C  # noclobber — a concurrent run that created $LF in the race window trips FAILED → rollback
-  if ! cat > "$LF" <<EOF
----
-token: $TOKEN
-skill: /compare
-scope: ticker:$T
-started_at: $NOW
-timeout_at: $TIMEOUT_AT
-session_id: ${CLAUDE_SESSION_ID:-unknown}
-multi_scope: $TICKERS
----
-
-# Vault lock
-
-Held by /compare (token $TOKEN) since $NOW. Part of multi-ticker scope: $TICKERS.
-EOF
-  then
-    set +C
-    FAILED="$LF"
-    break
-  fi
-  set +C
-  ACQUIRED="$ACQUIRED $LF"
-done
-
-# Rollback on partial acquisition
-if [ -n "$FAILED" ]; then
-  for LF in $ACQUIRED; do rm -f "$LF"; done
-  echo "LOCK_HELD|$FAILED"
-  exit 1
-fi
-
-trap "rm -f $ACQUIRED" INT TERM
-echo "ACQUIRED_MULTI|$TOKEN|$ACQUIRED"
-```
-
-The `multi_scope:` frontmatter field records all peer tickers in the same run — used by `/rollback` and `/lint` for audit. Rollback on partial acquisition guarantees the skill never ends up holding a proper subset of its intended ticker set.
-
-### 1.4 Collision message (hard block)
-
-When Step 0.1 Bash echoes `LOCK_HELD|...`:
-
-```
-❌ Another skill is running — vault lock held.
-   Skill:       [skill from existing lock]
-   Token:       [token from existing lock]
-   Scope:       [scope from existing lock]
-   Started:     [started_at] ([X] minutes ago)
-   Times out:   [timeout_at] (in [Y] minutes)
-
-Wait for the other skill to finish. If you are certain the holder has crashed
-(terminal closed, session killed) and the timeout hasn't yet expired, you can
-manually force-unlock:
-   rm [lockfile_path]
-
-If the holder's timeout has expired, /lint #43 surfaces stale locks; run /lint
-to confirm staleness before removing.
-```
-
-When Step 0.1 Bash echoes `STALE_LOCK|...`:
-
-```
-⚠️ Stale lock detected — timeout exceeded.
-   Skill:       [skill from existing lock]
-   Token:       [token]
-   Scope:       [scope]
-   Started:     [started_at] ([X] minutes ago)
-   Timeout at:  [timeout_at] ([Y] minutes ago)
-
-The lock has exceeded its timeout budget. The prior run may have crashed, OR
-may still be legitimately running (long web-research runs, large PDF ingests,
-slow LLM responses).
-
-This skill does NOT auto-steal. Choose:
-  (a) Wait — the prior skill may still complete. Re-run this skill later.
-  (b) Force-unlock if you can confirm the prior run is truly abandoned:
-        rm [lockfile_path]
-      Then re-run this skill.
-  (c) Inspect the lock's manifest (if any — sync/status/prune manifests in
-      _Archive/Snapshots/ expose in-progress state): /lint surfaces them.
-
-Timeout-based auto-steal was removed intentionally (prior behavior risked
-racing a legitimately long-running skill). Staleness recovery is a user
-confirmation, not an automatic action.
-```
-
-### 1.5 Ownership verification (mandatory at start of every subsequent Bash block)
-
-After Step 0.1 succeeds with `ACQUIRED|...`, the LLM has captured `$TOKEN`. Every subsequent Bash block in the skill MUST begin with:
-
-```bash
-EXPECTED_TOKEN="<paste-token-captured-from-step-0.1>"
-LOCK_FILE="<paste-lockfile-path-from-step-0.1>"
-
-if [ ! -f "$LOCK_FILE" ]; then
-  echo "❌ LOCK_LOST: $LOCK_FILE no longer exists. Another skill may have force-unlocked."
-  exit 3
-fi
-
-ACTUAL_TOKEN=$(grep '^token:' "$LOCK_FILE" | sed 's/token: //')
-if [ "$ACTUAL_TOKEN" != "$EXPECTED_TOKEN" ]; then
-  echo "❌ LOCK_STOLEN: $LOCK_FILE has token $ACTUAL_TOKEN (expected $EXPECTED_TOKEN)."
-  echo "   Another skill has overwritten the lock since Step 0.1."
-  exit 4
-fi
-
-# Lock ownership confirmed. Proceed with skill work.
-```
-
-**Multi-ticker case**: verification runs once per ticker lock held.
-
-**If verification fails** (`LOCK_LOST` or `LOCK_STOLEN`): abort the skill immediately. Any in-progress transaction manifest remains in `status: in-progress` for `/rollback` recovery. Write a final report noting the lock-loss and what work landed before the loss was detected.
-
-Between-block tool calls (Read / Edit / Write without Bash) do NOT need verification — they cannot release or overwrite the lockfile. The lock persists until either (a) an explicit release in the skill's final Bash block, (b) a user `rm`, or (c) the INT/TERM trap fires on signal.
-
-### 1.6 Stale detection (NO auto-steal)
-
-A lock is **stale** if `timeout_at` < now. Staleness does NOT trigger automatic removal. Recovery is always a user decision:
-
-1. On collision with a stale lock, Step 0.1 Bash exits with `STALE_LOCK|...` status.
-2. The skill surfaces the `⚠️ Stale lock detected` message (§1.4) with recovery options.
-3. User either waits, manually `rm`s, or inspects the prior run's manifest before acting.
-4. `/lint #43` globs `.vault-lock*` and surfaces all stale locks (timeout exceeded) as Important — this is the canonical discovery path for abandoned locks.
-
-**Why no auto-steal**: the original design stole locks when `timeout_at < now` regardless of whether the prior skill was still running. Long LLM stalls, slow web research, or large batch operations could legitimately exceed the timeout while the skill was still making progress — auto-steal raced the legitimate worker. User-confirmed recovery eliminates this race at the cost of slightly more manual intervention on true crashes.
-
-### 1.7 Release (explicit final Bash block)
-
-The skill's FINAL Bash block (typically in the reporting phase) runs:
-
-```bash
-# Ticker-scoped or vault-wide release
-rm -f "$LOCK_FILE"
-echo "RELEASED|$LOCK_FILE"
-```
-
-For multi-ticker (compare):
-```bash
-setopt SH_WORD_SPLIT 2>/dev/null || true  # zsh: enable bash-default word splitting (see §1.3c comment); no-op in bash
-for LF in $ACQUIRED; do rm -f "$LF"; done
-echo "RELEASED_MULTI|$ACQUIRED"
-```
-
-The release Bash block is unconditional — it runs whether the skill succeeded or hit a non-fatal error. If the skill aborts before reaching the release step (crash, hard abort on section missing, etc.), the lock persists and appears stale on the next collision / `/lint` run.
-
-Trap on INT/TERM handles Ctrl-C and kill signals within the acquisition Bash block only — subsequent blocks don't inherit the trap (by design; the LLM's explicit final-release block is the primary cleanup path).
+Removes only lock files carrying this run's token (a lock that was force-removed and re-taken by another run is left alone) and always exits 0. Run it on every exit path the skill controls: success, non-fatal error, and each abort branch reached after Step 0.1. A lock left behind by a crash shows up as stale on the next collision or `/lint` run.
 
 ### 1.8 `/lint` enforcement
 
-`/lint #43` globs `.vault-lock*` files and surfaces:
-- **Stale** (timeout_at < now): Important — `⚠️ Stale vault lock: [lockfile]. Skill [X] (token [T]) started [started_at], timeout [timeout_at]. Recovery: rm the lockfile if you can confirm the holder is truly abandoned.`
-- **Active** (timeout_at > now): Pass (lock is legitimately held).
-
-No PID check anymore — the token + timeout model is the authoritative signal.
+`/lint #43` globs `.vault-lock*` and reports malformed locks (missing a required field) and stale locks as Important. Live locks pass.
 
 ---
 
@@ -402,7 +107,7 @@ No PID check anymore — the token + timeout model is the authoritative signal.
 
 ### 2.1 When this check runs
 
-At Step 0 of every **ticker-scoped** skill. Applies to: `/status`, `/sync TICKER`, `/stress-test`, `/compare` (per-ticker iteration), `/deepen`, `/brief`, `/surface TICKER`, `/thesis` (defined at Step 0.2, executed as part of the Step 1.0 parallel probe batch — hard-block priority beats active-thesis and archive-collision results), `/transcript`, `/numbers TICKER`, `/filing`, `/slides`.
+At Step 0 of every **ticker-scoped** skill. Applies to: `/status`, `/sync TICKER`, `/stress-test`, `/compare` (per-ticker iteration), `/deepen`, `/brief`, `/surface TICKER`, `/thesis` (defined at Step 0.2, executed as part of the Step 1.0 parallel probe batch — hard-block priority beats active-thesis and archive-collision results), `/transcript`, `/numbers TICKER`, `/filing`.
 
 **Exceptions** (skill proceeds regardless of marker):
 - `/lint` — read-only; marker already surfaced via `/lint #37`
