@@ -292,8 +292,11 @@ Our assessment is that the [[Lens - Management and Culture]] lens fails Gate 2 a
 
 **Related theses**
 - [[Theses/NVDA - Nvidia]] · [[Theses/AVGO - Broadcom]] · [[Theses/NBIS - Nebius Group]] · [[Theses/SPCX - SpaceX]] · [[Theses/000660 - SK Hynix]] · [[Theses/PLTR - Palantir]] · [[Theses/NET - Cloudflare]] · [[Theses/MRVL - Marvell Technology]] · [[Theses/CRWV - CoreWeave]] · [[Theses/AMD - Advanced Micro Devices]] · [[Theses/NOW - ServiceNow]] · [[Theses/TSM - Taiwan Semiconductor]] · [[Theses/ORCL - Oracle Corporation]]
+- [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]] — DCD 8 Dec: BI neocloud spend −40%; Anthropic listed among neocloud customers 'beginning to tighten their belts'
 
 ## Log
 
 ### 2026-12-05
 - Initial thesis created. Conviction: medium — the barbelled compute book (rigid custom-silicon base load, ~79% of Nvidia-GPU legs on options) and compute falling to 57% of revenue blunt the $900.9B-leverage bear, but GDPx and open-weight pressure on the frontier premium, the 15 Dec unlock and an open-weight-ban catalyst running against the vetting framework hold it below high.
+### 2026-12-08
+- [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]]: Named as a neocloud customer tightening compute spend — cost discipline, and a looser neocloud market may improve Anthropic's pricing on capacity; single-source — neutral — conviction unchanged (medium).

@@ -338,6 +338,9 @@ The quantum transition creates three investable dynamics:
 - [[Sectors/Blockchain & Stablecoins]]: Primary sector: stablecoin regulatory infrastructure, USDC/Tether competitive dynamics, blockchain rails
 - [[Sectors/Precious Metals]]: Precious metals macro context; digital gold comparison; commodity market structure parallels
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
+- [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]] — SemiAnalysis 30 Nov: CVE volume 4x in ten months, RSA re-signing risk; neoclouds the 'densest concentration of booty' with security now the top ClusterMAX line item; Fireworks breach churn (Cursor, Notion); lab cyber-defence $50B+ 2027 estimate
+- [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]] — Damnang 3 Dec: PQC money sits in silicon (secure elements, TPM, RoT, HSM) not already-hybrid software; Cloudflare >65% hybrid ML-KEM already shipped; Marvell in OCP server-HSM working group; NSA AI-cryptanalysis premise undisclosed
+- [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]] — Damnang 5 Dec: P=NP / P=BQP explainer — no machine can run Shor yet, P=BQP believed false; RSA/ECC deprecation dates 2030/2035 (secondhand); quantum risk on an engineering timeline
 
 ## Log
 ### 2026-11-26
@@ -404,3 +407,8 @@ The quantum transition creates three investable dynamics:
 
 ### 2026-12-06
 - Status change: status monitoring→active, set by rule (1 callout in the note) — conviction unchanged (status only)
+
+### 2026-12-08
+- [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]]: Post concerns RSA/lattice, not ECC, but expects migration RSA→ECC first; any later ECC result bears directly on the quantum-threat note — watch item, no claim today — conviction unchanged (medium).
+- [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]]: Bitcoin wallets use ECC and NSA has not said which cryptography the AI-reported discovery affects — new mechanism (AI cryptanalysis, not qubit scale) for the tail risk; unquantified, single source — conviction unchanged (medium).
+- [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]]: ECC named among quantum-vulnerable schemes, but no machine can run Shor and P=BQP is believed false — keeps the risk on an engineering timeline; flag only — conviction unchanged (medium).

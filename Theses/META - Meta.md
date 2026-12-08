@@ -315,6 +315,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 - [[Research/2026-11-16 - NVDA AVGO MRVL AMD 2454 000660 - Damnang The ASIC Era Is Coming NVIDIA and Its Rivals After Jensen - deep-dive]] — Damnang: three-way GPU/TPU/MTIA sourcing; ASIC deployment expands more in 2028
 - [[Research/2026-11-23 - NBIS NVDA CRWV - Asymmetrical Bets We Asked CoreWeave Co-Founder About Bonds Nvidia Elon Musk - deep-dive]] — Asymmetrical Bets: Meta contract collateralises CoreWeave's pending ≥$4B IG GPU loan
 - [[Research/2026-11-30 - 000660 SNDK 285A DRAM MU - Goldman Sees Memory Taking Nearly 40pct of Hyperscaler Capex in 2028 Good News for Micron - news]] — TIKR on Goldman: 2028 conventional DRAM −19% (was −5%), NAND −21% (was −14%); memory ~40% of $1.2–1.3T 2028 hyperscaler capex; SK hynix and Sandisk hit hardest `[1×: Goldman via TIKR]`
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]] — TrendForce DC Tracker 003: 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030
+- [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]] — Blockspace 8 Dec: Nebius describes Meta's $15B as a purchase commitment (buy unsold capacity at pre-agreed prices) it plans to lever against with >$10B ABF
 
 ## Log
 ### 2026-11-26
@@ -484,3 +486,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 
 ### 2026-12-03
 - Metrics synced: 4 clusters updated across 9 locations in 5 sections (all via refreshed Key Metrics table). Largest: Operating Margin reconciled across 4 locations. Snapshot: [[_Archive/Snapshots/META - Meta (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-08
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]]: TrendForce books only ~3.3 GW of Hyperion's 5 GW by 2030 — haircut worth carrying in capex models — conviction unchanged (high).
+- [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]]: Meta's $15B Nebius tranche described as take-or-pay — an off-balance-sheet capacity commitment worth carrying in obligations analysis — neutral — conviction unchanged (high).

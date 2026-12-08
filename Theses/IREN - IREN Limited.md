@@ -197,6 +197,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 - [[Research/2026-11-12 - NBIS IREN CRWV - Nebius Tests the Neocloud Playbook with 40 Billion in Planned Spending - news]] — TechCrunch: Microsoft tightened oversight of Nebius, IREN, Nscale; Vineland termination-on-delay terms
 - [[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]] — 456X Evening Brief 13 Nov: anchor customer funds 90% of GPU capex upfront; older H100 clusters re-contracted at 2x original pricing [1×]
 - [[Research/2026-11-14 - NBIS NVDA AVGO 2454 AMAT 285A SPCX - 456X Morning Brief November 14 MediaTek Custom ASIC 2p5B Nebius Shelved Bond ARR Slip - news]] — 456X Morning Brief 14 Nov: IREN CCO — development-to-operation lead times 2–3 yrs → 7+ yrs in most jurisdictions [1×]
+- [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
+- [[Research/2026-12-08 - CRWV NBIS - CoreWeave Slides After 3B Jane Street Rescue Financing Premium Really Discount - news]] — ZeroHedge 8 Dec: CRWV Jane Street equity at an effective discount; IREN fell >11% in the same NeoClouds basket
+- [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]] — DCD 8 Dec: BI cuts 2027–30 neocloud spend ~40% on financing/permitting; IREN in BI's universe
 
 ## Log
 ### 2026-11-26
@@ -304,3 +307,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 
 ### 2026-11-28
 - Cross-thesis signal via [[Research/2026-11-27 - 000660 NVDA 2454 TSM MU NBIS - Semi Doped Daily Update November 27 - news]]: owned-GPU rental-rate assumption contradicted — Goldman 0.5–0.75 GW China-tied Blackwell capacity to re-lease in 90 days (chatter), plus Trainium3 at ~30% GB300 TCO capping inference pricing ([[Research/2026-11-27 - NVDA ALAB AMZN 000660 MRVL - SemiAnalysis AWS Challenger Trainium3 Inference and Microarchitecture Deep Dive - deep-dive]]). Review §Risks/§Bear Case.
+
+### 2026-12-08
+- [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]]: Named in BI's financing-led neocloud cut cohort — challenges funding assumptions — conviction unchanged (medium).
+- [[Research/2026-12-08 - CRWV NBIS - CoreWeave Slides After 3B Jane Street Rescue Financing Premium Really Discount - news]]: Same basket read-through as NBIS; peer dilution terms transmit to the multiple — challenges — conviction unchanged (medium).
+- [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]]: In BI's financing-led cut universe; Microsoft neocloud reassessment a concentration risk — challenges — conviction unchanged (medium).

@@ -283,3 +283,7 @@ The widely-discussed glass-substrate names (Intel as customer, NVIDIA via reticl
 
 ### 2026-12-03
 - Refreshed: Intel Chandler downgraded from 'Q1 2026 HVM' to pilot (unverified), Absolics slipped to 2027, TSMC glass core reported after 2030, LPKF 2026 equipment leg late (9M revenue -28%, mcap ~€590M → ~€173M), organic ABF is today's binding layer (Nvidia reservation advances) — equipment-lead and Intel first-mover legs weakened, organic-durability leg strengthened; transition S-curve shifts right, direction unchanged.
+
+### 2026-12-08
+- [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]]: Log only (note has no Related Research section). Macro framework unchanged. SK hynix Ohio DRAM fab timed to the 31 Dec 35% US credit deadline (plan, unapproved); HBM4 base die >20% of HBM4 cost at TSMC `[1×: 36Kr chatter]`; Gigabyte GB300 rack traced to Shanghai; PMC Solutions spin-off; Ibiden ¥2T substrate plan
+- [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]]: Log only (note has no Related Research section). Macro framework unchanged. GC Teter testimony — no real owner of export compliance, undisclosed Mellanox China commitment; >10M RTX PRO 5500 orders; TPU7x 2.3x per-token cost gap, Meta ~375 MW TPU lease; IDC device cuts; Terafab first EUV slips to early 2027

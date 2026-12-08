@@ -211,6 +211,7 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 - [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]] — Semi Doped 23 Nov: Haas committed to Arm through 2033 (Nvidia CEO speculation); SoftBank's memory-layer interest (SK hynix sounding)
 - [[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]] — Semi Doped 24 Nov roundup: Arm CEO Rene Haas agreement runs to 2033 with a SoftBank role (low signal)
 - [[Research/2026-11-29 - ARM - Semi Doped TIL The First ARM Chip Ran With Its Power Disconnected - deep-dive]]: ARM1 (1985) history: power efficiency came from design style under a 1 W plastic-package cost budget, not the ISA; Apple/VLSI and TI/Nokia (Thumb) pulled the architecture into products
+- [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]] — SemiAnalysis 3 Dec: Amazon to sell Annapurna silicon — Trn3SR SRAM decode 'no longer needs Cerebras', Graviton vs Vera/x86 cost-per-core, Trainium4 8x HBM4 12-Hi, Astera Scorpio/Leo/Aries content; NVLink Fusion option on Trainium4
 
 ## Legacy Callouts
 
@@ -304,3 +305,6 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 
 ### 2026-11-29
 - [[Research/2026-11-29 - ARM - Semi Doped TIL The First ARM Chip Ran With Its Power Disconnected - deep-dive]]: ARM1 history: 1985 efficiency was a design-style outcome under a hard cost budget, not an ISA trait; the durable asset is the customer-pulled ecosystem (Apple/VLSI, TI/Nokia Thumb) — supports Insight #4 (neutrality/ecosystem trust), mild support for Risk #3 (RISC-V and ALA custom cores can match efficiency); no Conviction Trigger touched, low signal — Related Research only — conviction unchanged (low).
+
+### 2026-12-08
+- [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]]: Graviton's main IP cost is Arm royalties (supportive), but Arm's own AGI CPU described as weak on cost — mixed — conviction unchanged (low).

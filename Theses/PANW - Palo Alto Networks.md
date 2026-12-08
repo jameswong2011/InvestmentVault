@@ -430,6 +430,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (cybersecu
 - [[Research/2026-08-07 - Citrini Protection Matters Cybersecurity Winners - deep-dive]]
 - [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]] — Semi Doped 23 Nov: CrowdStrike–Zscaler ($43.9B) puts CRWD on the mega-deal side with PANW; competitor gains SSE scale
 - [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]] — Semi Doped 27 Nov (Winbond guest Nir Tasher): AI-lowered attack cost + EU Cyber Resilience Act push root of trust into monolithic hardware-only secure NOR; vendor-sourced, no financials
+- [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]] — SemiAnalysis 30 Nov: CVE volume 4x in ten months, RSA re-signing risk; neoclouds the 'densest concentration of booty' with security now the top ClusterMAX line item; Fireworks breach churn (Cursor, Notion); lab cyber-defence $50B+ 2027 estimate
+- [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
+- [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
 
 ## Log
 ### 2026-11-26
@@ -539,3 +542,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (cybersecu
 
 ### 2026-12-03
 - Metrics synced: 3 clusters updated across 5 locations in 2 sections (all via refreshed Key Metrics table). Largest: Market Cap reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-08
+- [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]]: Labs move into incremental defence budgets ($50B+ 2027 est.); PANW positioning via continuous frontier-AI testing — challenge to incumbent budget capture, unresolved — conviction unchanged (medium).
+- [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]]: Named LPX security partner — sector context, no economics — conviction unchanged (medium).
+- [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]]: Possible crypto-agility/PQC migration services demand, unquantified — advisory — conviction unchanged (medium).

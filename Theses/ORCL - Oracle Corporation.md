@@ -206,6 +206,8 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 - [[Research/2026-11-20 - MRVL NVDA LITE COHR AVGO - PhotonCap Wiring of the Inference War 72 on Copper 1000 on Light - deep-dive]] — PhotonCap: inference competition is moving to domain size (NVL72 72 GPUs on copper vs TPU 8i up to 1,152 chips via OCS, not a like-for-like 10x); Marvell–Lumentum read as a light-source/InP grab (AXT 6-yr reservation) as much as OCS; author puts ~60% (qualitative) on NVL576 not in meaningful customer volume by end-2027; NVL576 absent from 17 Nov call; Coherent InP capacity doubling again by end-2027, Guangzhi ≥$600M InP LOI cancellable on China licence.
 - [[Research/2026-11-23 - NBIS NVDA CRWV - Asymmetrical Bets We Asked CoreWeave Co-Founder About Bonds Nvidia Elon Musk - deep-dive]] — Asymmetrical Bets: ORCL −9% on the 14 Oct neocloud-bond chart day
 - [[Research/2026-11-27 - NVDA - Nvidia B300 Chip Exporters Have to Find New Buyers as US Curbs AI Computing Rentals to China - news]] — CNBC via WinBuzzer: thousands of B300s meant for China-renting DCs being resold; some suppliers refuse neoclouds with any China renters; Liquid Compute B300 index $7.72→$7.19/GPU-hr (end-Oct→24 Nov) [1×]
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]] — TrendForce DC Tracker 003: 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030
+- [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: Oracle flagged as the NA CSP most likely to cut 2027 capex given reliance on debt and equity financing
 
 ## Log
 ### 2026-11-26
@@ -318,3 +320,7 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 
 ### 2026-11-28
 - [[Research/2026-11-27 - NVDA - Nvidia B300 Chip Exporters Have to Find New Buyers as US Curbs AI Computing Rentals to China - news]]: Cited only as the ByteDance-via-Oracle rental example; article does not say Oracle's business is covered — no delta; conviction unchanged (medium).
+
+### 2026-12-08
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]]: Project Jupiter carried as delayed — adds to financing and force-majeure concerns; challenges delivery timing — conviction unchanged (medium).
+- Cross-thesis signal via [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]]: capex-delivery assumption contradicted — TrendForce flags Oracle as the NA CSP most likely to cut 2027 capex on debt/equity reliance; bears on the 15 Dec call. Review §Risks/§Bear Case — conviction unchanged (medium).

@@ -313,6 +313,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 - [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]] — SEMIVISION ficonTEC/HTSI: production photonic test moving to Taiwan; pluggable 800G/1.6T and ELS test lines
 - [[Research/2026-11-27 - 000660 NVDA 2454 TSM MU NBIS - Semi Doped Daily Update November 27 - news]] — Semi Doped 27 Nov: ASE no cancellations (LEAP+test >$4B → ~$8B 2027), KYEC 2nd Singapore site; TrendForce DRAM declines from 1Q28 (bear 4Q27), demand-led; Google custom HBM5 base die via MediaTek for TPU v10; Goldman 0.5–0.75 GW China-tied capacity to re-lease (chatter); MATCH Act; InP squeeze
 - [[Research/2026-11-27 - NVDA - SPIL Deep Dive CoWoS Outsourcing to CPO - deep-dive]] — VLSI.kr deep dive: two Nvidia-direct SPIL tracks — multi-year deal to triple SPIL Taiwan advanced-packaging capacity by mid-2029 (18 Nov) and CPO optical-engine assembly, low volume since Q3 2026, 15X by 2027 (21 Oct); no wafer figure
+- [[Research/2026-11-30 - COHR MRVL LITE NVDA AAOI - Damnang If I Have to Pick Only One Optical Company - deep-dive]] — Damnang 30 Nov: Coherent as the one optical pick — PhotonLink >$100M Mar-27 qtr, $250M/qtr by end-27, $20B scale-up contract ramp from early 2028; ~$868M Sep-qtr FCF burn vs $333M contract liabilities; Lumentum-under-Marvell supplier-neutrality risk
+- [[Research/2026-12-02 - NVDA MRVL MU 000660 AMD 285A - Semi Doped Daily Update December 2 - news]] — Semi Doped 2 Dec: Tencent/Alibaba/ByteDance shift 2027 compute budgets home; Huang sworn diversion concession; MRVL beat (DC +75%, FY28 >$22B) then −6% AH; Micron low-20% supply growth to 2028; Kioxia price-floor LTAs >50% of 2028 `[chatter]`; 512Gb TLC spot −8.18% w/w
+- [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Marvell $1B optics claim names no customer; confirms 4.500 ratio, >$1B synergies, close by end CY2027; LITE −4.19% AH 7 Dec
 
 ## Log
 ### 2026-11-26
@@ -531,3 +534,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 
 ### 2026-12-03
 - Metrics synced: 1 clusters updated across 8 locations in 5 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap / Forward P/E reconciled across 8 locations. Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-08
+- [[Research/2026-11-30 - COHR MRVL LITE NVDA AAOI - Damnang If I Have to Pick Only One Optical Company - deep-dive]]: Still one of two high-power CW laser suppliers to CPO (> $5B CPO/NPO commitment); stock framed as a MRVL deal-terms proxy, supplier neutrality favours Coherent — neutral to slightly adverse — conviction unchanged (high).
+- [[Research/2026-12-02 - NVDA MRVL MU 000660 AMD 285A - Semi Doped Daily Update December 2 - news]]: Marvell's post-beat drop ties LITE's tape to deal dilution and regulatory risk — conviction unchanged (high).
+- [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]]: Confirms merger terms; Marvell's optics visibility is unattributed and equity-funded, which ties LITE holders' value to an unproven Celestial ramp — neutral to slightly adverse — conviction unchanged (high).

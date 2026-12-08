@@ -7,6 +7,8 @@ status: active
 
 # n8n Automations — Build & Operations
 
+**8 December 2026, deployed:** Morning News (UC3) verifies batch completeness at triage, rescore and summarisation; a missing item is not a zero. Desk Alerts (UC7) links a successful Telegram message ID to its specific outbox handoff. Handoffs without such a receipt remain unconfirmed. The News draft was preserved separately from the published version. For a maintenance window, exclude rows with non-null `deletedAt` when counting running n8n executions: completed quiet polls can remain soft-deleted with their last persisted status still `running`. See [[Build documents/Divergence Desk]] for the private desk cycle.
+
 **The basic architecture** — Workflow 3 (the news pipeline) runs this sequence on each scheduled morning run:
 
 1. **Read the config from the vault** — the LLM prompts, the tickers and themes to search, and the filtering / analysis-sensitivity settings — from the vault's `.md` files.

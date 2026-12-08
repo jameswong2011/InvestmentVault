@@ -213,6 +213,7 @@ Three portfolio-construction reads follow. The slot economy's rent has largely b
 - [[Research/2026-10-30 - NBIS NVDA CRWV - Microsoft and Alphabet Cap AI Spending Forecasts as Infrastructure Delays Expose Risks for Neoclouds - news]] — Microsoft and Alphabet capex held or trimmed on late third-party capacity
 - [[Research/2026-11-09 - NBIS CRWV - Norway Halts Grid Connection Applications for New Data Centers - news]] — Norway grid-reservation halt, 0.8 GW connected vs 31.3 GW queued
 - [[Research/2026-11-09 - SPCX - SpaceX Plans 24B Gas Power Plant Data Center Project Starbase Texas - news]] and [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]] — Starbase turbine permits; 'power at the power plant level' as the constraint
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]] — TrendForce DC Tracker 003: 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030
 
 ## Log
 
@@ -251,3 +252,6 @@ Three portfolio-construction reads follow. The slot economy's rent has largely b
 
 ### 2026-12-03
 - Refreshed: Q3 prints reset the slot picture (GEV 116 → 122 GW on 11 GW of signings vs 20 GW in June, Siemens Energy 104 GW commitments, big-3 ~260 GW vs 220 GW) and PJM backstop auction suspended by FERC 29 Sep, re-timed to Mar–May 2027, target 6.8 GW → possibly ~630 MW; market multiples stay at 30 Aug — first flattening in signing pace, no exits; ceiling and rotation unchanged, glut observable sharper, grid-side relief later.
+
+### 2026-12-08
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]]: Related Research + Log. Macro framework unchanged. 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030

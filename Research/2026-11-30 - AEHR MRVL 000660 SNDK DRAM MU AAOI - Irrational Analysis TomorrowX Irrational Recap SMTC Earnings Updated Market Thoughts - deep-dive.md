@@ -1,0 +1,112 @@
+---
+date: 2026-11-30
+tags: [research, deep-dive, opinion, DRAM-HBM-Memory, Optical-Networking-Photonics, Semiconductor-Test-Equipment, Custom-Silicon-Networking, LTA, price-to-book, training-oversupply, Anthropic-IPO, positioning, AEHR, MRVL, 000660, SNDK, DRAM, MU, AAOI, CBRS, INTC, AMD, COHR]
+sector: DRAM & HBM Memory
+ticker: 000660
+source: 'https://irrationalanalysis.substack.com/p/tomorrowx-irrational-recap-smtc-earnings'
+source_type: deep-dive
+title: 'TomorrowX Irrational Recap + SMTC Earnings + Updated Market Thoughts'
+publication: Irrational Analysis
+email_date_utc: '2026-11-30T02:43:33Z'
+source_words_basis: '5,788 words on the full post body as emailed (disclaimers through the closing Thank You section); email header lines, View-on-web line and Unsubscribe footer excluded'
+capture_note: 'Full post captured from the email (Gmail id 1a22a565443757d6). Inline images and slides (Altimeter slides, Substack growth chart, Semtech call screenshots) carry no text in the email, so only claims stated in prose are used; image content is not guessed. Author self-describes this as a low-effort filler post ahead of a 2027 ideas megapost due 31 December.'
+---
+
+# TomorrowX Irrational Recap + SMTC Earnings + Updated Market Thoughts (Irrational Analysis)
+
+## Thesis Delta
+
+Consensus prices DRAM on the traditional cycle (LTAs fold in the next downturn, gross margin goes to roughly -20%), so Samsung and SK Hynix sit near 1x street forward price/book; the author argues that you do not need to believe Gavin Baker's 'LTAs hold' view for the stocks to be cheap, only that LTAs partially hold or are renegotiated amicably, which is a supportive valuation read for [[Theses/000660 - SK Hynix]] and DRAM even as he names Samsung (not Hynix) his preferred DRAM play because Hynix's N12 logic base die has failed repeatedly. On the rest of the book the post is contrarian against consensus AI-capex optimism: he is worried about training-induced compute oversupply, now discloses longs in Aehr (a held name, [[Theses/AEHR - Aehr Test Systems]]) and Applied Optoelectronics, and shorts in Marvell ([[Theses/MRVL - Marvell Technology]], a held name) and Sandisk ([[Theses/SNDK - SanDisk]], a held name, via a long-MU/short-SNDK pair), which directly contradicts the market view that MRVL's custom-silicon pipeline and SNDK's datacenter NAND ramp are safe.
+
+## Summary
+
+The post is a self-described rushed filler piece ahead of a 2027 "irrational ideas" megapost due 31 December, in four parts: a recap of Gavin Baker's TomorrowX conference (hosted with iConnections), a defence of Semtech (SMTC) after it sold off on earnings, updated market thoughts with explicit positioning, and a long personal thank-you section. The conference recap is mostly colour, with three investable threads. First, the Micron session with Baker: Micron argued memory is less commoditised now because of HBM and hybrid bonding / 3D stacking, and that the new long-term agreements (Sanjay Mehrotra calls them SCAs) will hold this time. The author mocks the "this cycle is different, the LTAs will hold" argument but says the near-term positioning question (#2, whether LTAs hold) matters far more than the complexity argument. He reads Micron's complexity point as unwitting support for his Samsung thesis: Samsung has an in-house logic foundry and logic design team, while SK Hynix and Micron are, in his words, clueless on logic design and process nodes, building an "innovative internal base die on half-assed modified DRAM process node". He paraphrases Baker's exchange: a traditional sceptic expects that in a 2029 downturn (AI/semis demand down 15–20% and not absorbed by phones and PCs) customers would ask Micron to break take-or-pay deals and the CEO would fold; Baker's counter is that memory is now too important and a Korean CEO might tell a customer that breaking its word ends the relationship the next time memory is tight.
+
+Second, the Cerebras session: Baker asked financially motivated leading questions of CEO Andrew Feldman, who explained disaggregated inference (Cerebras on decode, GPUs on prefill). The author says the market should already be all-in on disaggregation. He recounts that Cerebras' first earnings call drew pings from at least 20 buyside contacts criticising it ("letter grade was F"), that at least five large institutional investors routinely ask him about Cerebras wanting to go long, and that his best current answer is that CS-4 looks a lot better, the Cluper short report is "half wrong, half correct", and investors must wait about six months for CS-4 yield improvements to reach hardware gross margins. He wants to talk to the technical team on CS-4 power delivery, cooling, reliability and IO rather than to Feldman, and cites his earlier reversal on Avicena micro-LED as proof he can be persuaded. Other sessions: Valor's neuroscience/psychology talk was his favourite; David Sachs is praised for intellectual honesty; Apollo and Blackstone spoke better than he expected though he still thinks private equity is wrong; Druckenmiller is "mostly cash"; and Altimeter's Brad Gerstner is criticised for pumping his book and saying he would hedge part of his Anthropic position if it overshoots, which the author uses to warn that 13F filings omit shorts and a fund can be effectively market-neutral without disclosing sales.
+
+The Semtech section is the most technical. Semtech fell on earnings, which the author attributes to "pod" positioning and an argument that next quarter's extra week is consumer-heavy and dilutes gross margin; he takes the other side. His bull points: Semtech gets substantial NPO (near-packaged optics) content, which management called "additive" and he calls a large opportunity; a second signal-integrity customer is likely Meta, which he believes moved from re-timers to on-PCB CTLE (linear equalisation); a 250mW laser (he calls it upper mid-power) and a public admission that a 400mW laser will be a MOPA design, which he flags for mode-hop risk. His core argument is that pin-compatible linear equalisers that can replace re-timers are much bigger than the market understands, because many practical links need only another 5–10 dB of equalisation, re-timers add power, cost and latency that inference workloads hate, and pin-level compatibility removes program risk and PCB redesign effort (in IBIS-AMI simulation "you just swap one block"). On lasers, running a 250mW-class part at 100–150mW gives roughly 5–10% better wall-plug efficiency, and a better beam profile can cut coupling loss and the number of lenses and active alignments into a silicon-photonics PIC, which he reads as a credible path from product quality to gross-margin expansion.
+
+The market section is the thesis that matters for the book. The author remains "very concerned" about the overall market and frames the concern as training-induced oversupply: if OpenAI, the bellwether pure-play train-plus-inference provider, is in financial distress (he says nobody claims it is in a good position and its latest round was a disaster), the 20+ VC-backed neolabs below it (Thinking Machines, SSI and others) and the circularly financed neoclouds that host them are economically unproductive buyers, and inference demand cannot absorb all of that training compute, which creates a duration mismatch. He uses Anthropic's IPO as evidence: Anthropic could have temporarily moved 5–10% of compute from training to inference for under three months to juice financials but chose not to, which he reads as Anthropic knowing real inference demand is not there, rather than the "cultist" recursive-self-improvement explanation. He rejects the 80–90% inference gross margins he attributes to SemiAnalysis and Anthropic's compute-margin framing as using inference-only compute as the denominator. He has dropped his old view that the next cyclical downturn would come in H2 2028 from token-inflationary Feynman-class hardware, TPU v10 and Trainium 5, because more immediate forms of token inflation now exist. He also partly concedes on seasonality: he thinks heavy agentic coders keep running through December, but some respected contacts say consumption SaaS seasonality is real, so he has reduced the weight on that bear point.
+
+Positioning follows. Long-only: GEV fully liquidated, about 70% cash, and the only semis adds under consideration are Samsung and Intel (Intel at 2.5x price/book, a buy-and-forget under 2x). Trading account: moved from about $1M cash to a long/short book with net exposure capped at plus or minus $500K. Longs are Semtech (he broke his rule of not committing more than $200K to open or add a position), AAOI (building large US transceiver capacity in Texas while Coherent expands about 5x in mainland China; AAOI at 1.6x present price/book, management widely disliked after repeated secondary raises) and Aehr (asymmetric because normal semiconductor reliability testing "might not be good enough in the era of large systolic arrays", to be expanded in a month). Shorts and hedges are Qualcomm (ByteDance backend design wins dead or dying on politics; CPU program a mess per sources), Marvell (hedge against Semtech; he says the Ara product is ridiculed and Broadcom and Credo will take share as soon as N3 wafer allocation softens), Coherent (hedge against AAOI), a long Micron / short Sandisk pair at varying ratios up to 1:2 because he is bearish or neutral NAND and cautiously bullish DRAM, AMD as the only obvious logic funding short (high OpenAI exposure, hurt by ASIC proliferation), possibly a small $100–150K Nvidia short on a spike (he calls shorting Nvidia now that Jensen is back "suicidal"), and a planned Anthropic short of $150K, up to $300K, once borrow opens on real exchanges, because he expects heavy insider selling and says Morgan Stanley failed to hold the price above issue with the greenshoe in week one. The closing section is personal (mental health, the newsletter's role in his life, a refusal to ever charge) and has no investment content.
+
+## Framework / Mental Model
+
+**Forward price/book as an implied-cycle gauge for DRAM ('the burger restaurant test').** The author offers a simple way to read memory valuations as an implied view of the downcycle rather than as a point estimate.
+
+| Component | Definition (per the author) |
+|---|---|
+| Metric | Street-estimate forward price/book (book value at end-December 2027) |
+| Reading at 1x | Market value equals the value of assets (cash, fabs, IP) at end-2027: operating cash flow from 2028 onward is valued at zero, or 2027 estimates are disbelieved |
+| Traditional cycle view | DRAM gross margin falls to -20% to -40% in a downcycle; LTAs are broken in the usual 'backstab and cutthroat' way; this is what prices reflect |
+| Baker view (author's extrapolation, not Baker's numbers) | LTAs hold; DRAM gross margins persist for years and fall only to about 50–60% in a downturn |
+| Middle view | LTAs partially hold or are renegotiated amicably; stocks are still cheap |
+
+Methodology: place the current forward P/B on the spectrum between the traditional and Baker scenarios. If the multiple sits at or near the traditional-cycle level (about 1x for Samsung and SK Hynix), any outcome better than a full traditional bust is upside, so you can call the Baker view delusional and still bid DRAM. The author applies the same asset-floor logic elsewhere: Intel is a buy below 2x P/B and AAOI is asymmetric at 1.6x present P/B. Micron's historical 'America premium' is the exception that makes MU the less clean expression.
+
+**Training-oversupply chain.** A second, looser framework: (1) OpenAI is the threshold financial case for pure-play model providers; (2) if it struggles, neolabs and neoclouds below it are economically unproductive compute buyers; (3) inference demand cannot absorb the training capacity they hold; (4) the result is a duration mismatch and an earlier cycle risk than the H2 2028 hardware-inflation downturn he previously expected. Tells he uses: whether frontier labs shift compute from training to inference to boost reported margins (Anthropic did not), and whether economic metrics use inference-only compute as a denominator.
+
+## Evidence
+
+| Claim | Figure / fact | Provenance |
+|---|---|---|
+| Samsung and SK Hynix valuation | ~1x street forward price/book | [1×: Irrational Analysis] |
+| Traditional DRAM downcycle gross margin | -20% to -40% | [1×: IA] |
+| Baker-implied downturn DRAM gross margin | ~50–60% (author's extrapolation; Baker gave no numbers) | [1×: IA, est.] |
+| Sceptic downturn scenario cited at TomorrowX | 2029, AI/semis demand down 15–20% | [1×: IA paraphrasing Baker] |
+| SK Hynix N12 logic base die | Failed 'at least 6 times' per the author | [1×: IA, unverified] |
+| Highest-performing HBM4 on the market | Samsung, per the author | [1×: IA, opinion] |
+| Intel price/book | 2.5x; author buys under 2x | [1×: IA] |
+| AAOI price/book | 1.6x present (not forward) | [1×: IA] |
+| Coherent transceiver capacity in mainland China | ~5x expansion | [1×: IA] |
+| Long-only book | ~70% cash; GEV fully liquidated | [1×: IA] |
+| Trading book | From ~$1M cash to long/short, net exposure ±$500K | [1×: IA] |
+| Position-size rule broken for Semtech | Normally no more than $200K to open or add | [1×: IA] |
+| MU/SNDK pair ratio when most bearish | 1:2 long MU / short SNDK | [1×: IA] |
+| Possible Nvidia hedge short | ~$100–150K on a spike | [1×: IA] |
+| Planned Anthropic short | $150K start, up to $300K | [1×: IA] |
+| Foregone Cerebras short | 2,000 shares at ~$160, covered ~$100 = ~$120K | [1×: IA, hypothetical] |
+| Anthropic IPO, per the author | 3 delays; issuance ~$0.5T (25%) below initial goal; lost IPO pop in under 3 days; greenshoe failed to hold issue price in week one | [1×: IA] |
+| Compute Anthropic could have shifted to inference | 5–10% for under 3 months | [1×: IA, est.] |
+| Inference gross margin claim he rejects | 80–90% (attributed to SemiAnalysis) | [1×: IA] |
+| Previous downturn call, now dropped | H2 2028, Feynman-class / TPU v10 / Trainium 5 token inflation | [1×: IA] |
+| Neolabs questioned | 20+ (Thinking Machines, SSI, Flapping Airplanes, Discovery Loop named) | [1×: IA] |
+| Cerebras CS-4 margin lag | ~6 months for yield gains to reach hardware gross margin | [1×: IA, est.] |
+| Buyside asking about Cerebras | At least 5 large institutions; at least 20 pinged after first earnings call | [1×: IA, anecdote] |
+| Semtech laser classes | 250mW (upper mid-power); 400mW to be MOPA | [1×: IA citing Semtech call] |
+| Laser efficiency | 250mW-class at 100–150mW → ~5–10% higher wall-plug efficiency; noise issues under ~30–50mW | [1×: IA, engineering view] |
+| Extra equalisation many links need | ~5–10 dB | [1×: IA, engineering view] |
+| Likely second Semtech signal-integrity customer | Meta (author inference) | [1×: IA, unverified] |
+| Newsletter readership | ~20–30K regular readers | [1×: IA] |
+| Quantitative company financials | None given for Semtech's quarter (no revenue, margin or guide figures in text) | [est. absence] |
+
+## Contradiction Check
+
+**[[Theses/000660 - SK Hynix]] (Live Portfolio holding, High weight).** Mixed. The valuation framework supports the thesis's cheapness case: if Hynix sits near 1x forward P/B and the market is pricing a traditional -20% gross-margin bust, then partial LTA survival is enough for upside, which lines up with the vault's LTA and 2027-28 sold-out evidence ([[Research/2026-11-20 - MU 000660 SNDK DRAM - Micron Stocks Jump 6p63pct as 75% of 2027 Capacity Sells Out - news]], [[Research/2026-11-22 - 000660 DRAM SNDK 285A MU - Samsung Memory Production Reportedly Almost Fully Booked Through 2029 Customers Seek Supply Deals Until 2031 - news]], [[Research/2026-11-25 - 000660 DRAM MU - Apple Nears 4-5 Year DRAM Deal With Samsung a Break From Short Contracts - news]]). It challenges the HBM-leadership assumption in the thesis: the author claims Samsung has the best HBM4 and that Hynix's N12 logic base die has failed at least six times. That conflicts with [[Research/2026-11-12 - 000660 NVDA - SK hynix Tops 70pct HBM4 Yield Race With Samsung and Micron - news]]; the author gives no source for the six failures, so we log it as an unverified bear claim on HBM4 base-die execution, not as evidence. It also bears on the vault's DRAM cycle work ([[Macro & Technology/DRAM Memory Cycle - Duration, Peak Timing and Second-Order Effects]]): the author agrees that the market is pricing a full traditional cycle, which is the core non-consensus point of the memory book. Read alongside [[Research/2026-11-28 - 000660 MU NVDA - Damnang Is the Memory Industry Done - deep-dive]]. No conviction change implied.
+
+**[[Theses/SNDK - SanDisk]] and [[Theses/285A - Kioxia]] (holdings).** Challenge. The author is bearish-to-neutral NAND and runs short SNDK against long MU at up to 1:2. He gives no NAND-specific argument in this post ("many reasons", unstated), so it is positioning evidence only. It adds to the NAND price-decline risk already logged in [[Research/2026-11-19 - 000660 DRAM SNDK 285A MU - TrendForce HBM Prices to Double in 2027 NAND May Decline From Q2 - news]].
+
+**[[Theses/MRVL - Marvell Technology]] (holding, Low weight).** Direct challenge to the custom-silicon pipeline leg. The author shorts MRVL as a Semtech hedge, says sources universally ridicule the Ara product, and expects Broadcom ([[Theses/AVGO - Broadcom]]) and Credo ([[Theses/CRDO - Credo Technology]]) to take share once N3 wafer allocation softens. That is a specific, falsifiable claim about the N3 allocation tailwind propping up MRVL's custom wins; useful as a watch item into MRVL's next print. The Semtech linear-equaliser argument also cuts against re-timer-heavy designs, relevant to Credo and Marvell's signal-integrity products. See [[Research/2026-11-21 - MRVL LITE - Lumentum CEO on 115 Billion Marvell Deal - news]].
+
+**[[Theses/AEHR - Aehr Test Systems]] (holding, Low weight).** Supportive, low data. The author is long and calls it asymmetric on the claim that normal reliability testing may be inadequate for large systolic arrays (an argument for wafer-level and package-level burn-in demand from AI ASICs). No numbers; he defers detail to the 31 December megapost. Related: [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]].
+
+**[[Theses/NVDA - Nvidia]], [[Theses/NBIS - Nebius Group]], [[Theses/CRWV - CoreWeave]] (NVDA and NBIS holdings).** Challenge at the demand-durability level. The training-oversupply chain argues neolab and neocloud compute is partly economically unproductive and that inference cannot absorb it, which bears on the neocloud utilisation and pricing assumptions in NBIS and CRWV and on [[Macro & Technology/Sustainability of AI Capex]]. It follows the GPU rental-price softening already in the vault ([[Research/2026-11-26 - SPCX NVDA NBIS - SpaceX Reportedly Slashes Blackwell GPU Spot Rental Prices to 10-12 per Hour as Anthropic Dithers on Renewing 50000 H200s - news]]). The author declines to short NVDA, which tempers the read for Nvidia specifically. NBIS registered Conviction Triggers (power ramp, funding) are not directly touched; flag only.
+
+**[[Theses/AAOI - Applied Optoelectronics]], [[Theses/COHR - Coherent]], [[Theses/CBRS - Cerebras Systems]], [[Theses/INTC - Intel]], [[Theses/AMD - Advanced Micro Devices]], [[Theses/MU - Micron Technology]] (not held).** AAOI long on US capacity and 1.6x P/B versus COHR short on China capacity; CBRS neutral pending CS-4 yields (about six months); INTC a buy under 2x P/B; AMD a funding short on OpenAI exposure and ASIC proliferation; MU long only as the DRAM leg of a NAND pair. Sectors for $sync: [[Sectors/DRAM & HBM Memory]], [[Sectors/NAND Memory & Storage]], [[Sectors/Optical Networking & Photonics]], [[Sectors/Custom Silicon & Networking Semiconductors]], [[Sectors/Semiconductor Test Equipment]], [[Sectors/Neoclouds & GPU-as-a-Service]].
+
+**Mental-model triggers fired.** [[Industry - Semiconductors]]: cycle and inventory logic (the LTA-break question is the classic downturn mechanism) and technology-complexity de-commoditisation (HBM / hybrid bonding). [[Generalist - Overview]]: expectations investing; the price/book framework is an explicit reverse-engineering of what is priced. [[Lens - Management and Culture]]: the author's management-quality calls (Semtech CEO credible; AAOI, Cerebras and Qualcomm management criticised) are opinion, not evidence.
+
+**Honest read.** Medium signal. The most useful content for the book is the DRAM price/book framework (supports the memory overweight), a disclosed short on two held names (MRVL, SNDK) with a specific MRVL mechanism, and the training-oversupply bear case for neocloud demand. Positions belong to a single author who says he trades in and out; none of it is data-driven, and the Semtech section has no quarter figures.
+
+## Source Excerpts
+
+- 'If you (like Gavin) believe the LTAs hold, all the DRAM players are comically cheap. But the thing is, you don't need to believe that. As long as the LTAs partially hold or are re-negotiated in an amicable (not the traditional backstab + cutthroat way), the stocks are still cheap.'
+- 'On a street-estimate based forward price/book, Samsung and SK Hynix are both at 1x basically. Micron historically has an America-premium.'
+- 'The stock prices are reflecting traditional view. If you are somewhere in the middle, DRAM might still make sense.'
+- 'The garbage summary is that I am concerned about training-induced oversupply.'
+- 'Inference compute demand cannot absorb all the economically unproductive training compute.'
+- 'Anthropic could have juiced their IPO with a very small amount (5-10%) of total compute temporarily re-allocated for less than 3 months. They chose not to.'
+- 'The moment N3 wafer allocation softens just a little, Broadcom and Credo are going to vaporize Marvell.'
+- 'I enjoy going long Micron, short Sandisk as a pair trade. There are many reasons I am bearish NAND flash (or at least neutral) and cautiously bullish DRAM.'
+- 'Let's just say the normal forms of semiconductor reliability testing might not be good enough in the era of large systolic arrays.'
+- 'From personal experience (remember I have engineering dayjob) there are many practical links that need only another 5-10 dB of EQ. A re-timer is massive overkill with heavy latency and power penalty.'

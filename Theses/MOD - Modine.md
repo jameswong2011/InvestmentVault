@@ -195,6 +195,8 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 - [[Theses/HPS.A - Hammond Power Solutions]]
 - [[Theses/PRY.MI - Prysmian]]
 - [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]] — Semi Doped Daily 13 Nov: DOJ probes incl. an antitrust probe aimed at Nvidia itself [1×: Semafor]; ≥4 export bills (overseas GPU-rental ban, allied tool pressure) aimed at the NDAA; SemiAnalysis >1.5GW restricted Nvidia chips in China [1×]; Huang testimony expected before Thanksgiving; AMAT 2027 WFE >+30% vs bullwhip caveat; Cisco FQ1 $18.5B, hyperscaler AI target $9B; Nebius/Cerebras both blame land/power/construction; Advantest 10,000 testers/yr pulled to end-2027 [Nikkei; Digitimes]; Samsung in talks to buy Modine [1×: Bloomberg]; Marvell adds Lam CFO Bettinger to board
+- [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
+- [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]] — Chip Briefing 8 Dec: reported ~$15B Samsung cash takeover of Modexus Solutions (ex-Modine) — unverified
 
 ## Log
 ### 2026-11-19
@@ -231,3 +233,6 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 ### 2026-11-14
 - [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]]: Augmented target (not in the note's tags): Samsung reported in talks to buy Modine [1×: Bloomberg via Semi Doped] — could come within weeks or fall apart; ~$5.6B pre-report, +28% after hours; DC revenue ~$440M last quarter (+95%) [1×], directionally above the FY27 ≥+60% HIGH leg (no margin figure) — takeover catalyst added; interacts with the pending Gentherm RMT — conviction unchanged (low, draft).
 
+### 2026-12-08
+- [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]]: Samsung in advanced talks to buy Modexus (ex-Modine) for ~$15B (DC cooling +95% y/y) — would crystallise DC cooling value; unconfirmed, any status decision waits for a definitive agreement — conviction unchanged (low).
+- [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]]: Repeats the reported ~$15B Samsung bid for Modexus (ex-Modine); rename and deal status still unverified, status decision waits for a definitive agreement — conviction unchanged (low).

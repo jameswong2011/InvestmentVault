@@ -290,6 +290,7 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 - [[Research/2026-10-16 - 6857 - Advantest Readies Silicon Photonics Test for Volume Production - news]] — Advantest V93000 + FormFactor TRITON SiPh cell in 300 mm foundry volume
 - [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]] — SEMIVISION (TE-aligned): NPO as a distinct multi-year category with separately qualified engines
 - [[Research/2026-11-19 - MRVL LITE COHR TSM AVGO NVDA AAPL - PhotonCap Apple Data Center SoC Silicon Photonics Hires - deep-dive]] — PhotonCap: four Apple careers postings (Silicon Photonics EPM, Data Center SoC) staff a product-grade programme for package-level SiPh / optical I/O on Apple's own DC SoC, read as scale-up; FY26 capex $9.0B (−~30%); no supplier, chip or date named; first Baltra generation probably electrical.
+- [[Research/2026-12-01 - GFS MRVL TSM TSEM SOI AMD - Damnang GlobalFoundries Pay Attention Again - deep-dive]] — Damnang 1 Dec: GlobalFoundries SiGe/SiPh booked through 2027 with ~10% 2027 price rise; TSMC interposer outsourcing to GF from 1H28; Soitec ~71% of GF SOI purchases; field claims of photonics designs moving TSMC→GF `[1×: field]`
 
 ## Log
 ### 2026-11-26
@@ -356,3 +357,6 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 
 ### 2026-11-19
 - [[Research/2026-11-19 - MRVL LITE COHR TSM AVGO NVDA AAPL - PhotonCap Apple Data Center SoC Silicon Photonics Hires - deep-dive]]: Apple package-level SiPh programme widens the SiPh foundry demand pool, but the author watches TSMC's optical packaging as the likely platform; nothing Tower-specific — unchanged, conviction unchanged (low).
+
+### 2026-12-08
+- [[Research/2026-12-01 - GFS MRVL TSM TSEM SOI AMD - Damnang GlobalFoundries Pay Attention Again - deep-dive]]: Only GF offers monolithic 300mm SiPh among GF/TSMC/Tower; Tower faster SiGe fmax (450 vs 410GHz), +20% 2027 BCD ASP, 2028 capacity add caps foundry pricing — challenges the 'Tower = SiPh alternative' framing — conviction unchanged (low).

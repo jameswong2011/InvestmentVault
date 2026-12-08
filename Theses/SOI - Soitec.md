@@ -301,6 +301,7 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 - [[Research/2026-03-02 - Chinese Silicon Photonics Threat.md]]: Chinese substitution risk asymmetry; substrate vendor exposure
 - [[Research/2026-05-24 - Semiconductor Portfolio Rebalancing - synthesis.md]]: Portfolio context for the photonics picks-and-shovels basket
 - [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]] — Semi Doped 19 Nov: Micron 75% of 2027 production sold, customers negotiating 2028, 26 supply/collaboration agreements backed by $32B of upfront cash and commitments with take-or-pay terms and pricing bands, 2027–28 'even tighter' than 2026; Intel's first (unnamed) 18A-P customer and Microsoft's EMIB/Xeon deal; remote-access rule hitting Alibaba, Tencent and Datasection (forecast −89%); Anthropic's $107.3B raise and its risk factor on providers' third-party chip financing; unconfirmed chatter: Heidrick & Struggles approached Arm's Rene Haas, Anthropic renting another 10 GW from SpaceX.
+- [[Research/2026-12-01 - GFS MRVL TSM TSEM SOI AMD - Damnang GlobalFoundries Pay Attention Again - deep-dive]] — Damnang 1 Dec: GlobalFoundries SiGe/SiPh booked through 2027 with ~10% 2027 price rise; TSMC interposer outsourcing to GF from 1H28; Soitec ~71% of GF SOI purchases; field claims of photonics designs moving TSMC→GF `[1×: field]`
 
 ## Legacy Callouts
 
@@ -359,3 +360,6 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 
 ### 2026-11-20
 - [[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]: ~$1.2B deposit-backed photonics-SOI capacity deals; HIGH (capacity-commitment) trigger touched on size (well above $50M) but not fired — no named hyperscale customer in the source; verify counterparties and the 'more than triple' basis against Soitec's own release — Catalyst — strengthened, conviction unchanged (medium; status draft).
+
+### 2026-12-08
+- [[Research/2026-12-01 - GFS MRVL TSM TSEM SOI AMD - Damnang GlobalFoundries Pay Attention Again - deep-dive]]: ~71% of GF 2025 SOI purchases by value from Soitec; GF growth platforms SOI-based, but GF's modified photonics stack may not map to Soitec's standard catalogue — supportive with a caveat — conviction unchanged (medium).

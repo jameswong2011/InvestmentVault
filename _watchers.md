@@ -359,10 +359,10 @@ Parsed every run like the X Watchers Tuning table: edit a value, the next run co
 | param | value | notes |
 |---|---|---|
 | triage_min | 7 | headline-triage gate — items below are dropped; `triage: no` rows bypass scoring entirely. 7 → 8 on 2026-08-28: GLM-5.2 scores ~1 point more generously than Sonnet 5 on the same rubric (admitted 533 → 732 → 1,020 on like-for-like fetch volumes after the OpenRouter switch); 8 on the GLM scale ≈ 7 on the Sonnet scale. **8 → 7 on 2026-09-01** with the move to glm-5.3-flash, which scores ~0.6 pts stricter than 5.2 on an identical 40-item head-to-head (mean 5.90 vs 6.33; ≥8 share 35% vs 48%) — holding 8 would have cut admitted another 25–35% on top of the 303→88 slide |
-| triage_model | grok-4.7 | headline triage (0–10 scoring vs injected coverage list) — glm-5.2 → **glm-5.3-flash 2026-09-01**: 34× cheaper on a measured like-for-like batch ($0.00027 vs $0.00920 per 40 items) and 6× faster (9s vs 60s), $0.075/$0.25 per MTok, 1.3M context. Calls carry `data_collection: deny` (ZDR hosts only) **and `reasoning: {effort:'low'}`** — the model reasons by default and a 40-item batch at max_tokens 4000 truncated its JSON array, which would score every item 0. Provider latency varies widely under the ZDR pin (Z.AI 9s vs GMICloud 200s) |
+| triage_model | gpt-6.2-sol | Headline triage through the local model server on the Codex subscription, high reasoning effort. |
 | cluster_model | claude-opus-5 | ⚠ DEPRECATED 2026-07-23 — the Opus LLM cluster call was **removed**; semantic same-story + cross-run repeat detection now runs on **embeddings** (see `embed_model`) BEFORE the body pipeline, so duplicates never reach Opus rescore (that was the cost driver: ~$10–12/run, mostly rescoring dupes). Row kept for rollback only (n8n Automations §12 changelog); unused by the live pipeline |
-| rescore_model | grok-4.7 | body-informed re-score (Lane A) — reads full article text and sets final ranking. glm-5.2 → **glm-5.3-flash 2026-09-01** (same truncation guard + ZDR pin as triage); this stage carries the largest input volume — full article bodies at ~6k chars × 10/batch — so the 16× input saving compounds most here. Step-up if ranking quality slips: z-ai/glm-5.2, then x-ai/grok-4.6 |
-| digest_model | grok-4.7 | analytical brief layer — reads merged excerpts, writes decision-useful analysis with coverage implications (rule-2 rewrite 2026-07-21, trail n8n Automations §11). OpenRouter switch 2026-08-27 (was claude-opus-5), grok-4.6 → grok-4.7 → **openai/gpt-6.1-sol 2026-10-31** at reasoning effort max: $2/$10 per MTok against Grok's $2/$6, so output-heavy stages cost about two thirds more; the price cliff moves out to 272k prompt tokens from 200k and cached input falls to $0.10/M from $0.50/M. Note this puts an OpenAI model back in the judgement seat, reversing the 2026-08-27 'just not Claude or OpenAI' decision. ~$2–5/mo post-gate; step-down z-ai/glm-5.2, open-weights alternative moonshotai/kimi-k3; prompt: `#### digest_prompt` in ### Prompts below (registry-editable) |
+| rescore_model | gpt-6.2-sol | Article rescoring through the local model server on the Codex subscription, high reasoning effort. |
+| digest_model | gpt-6.2-sol | Digest summaries through the local model server on the Codex subscription, high reasoning effort. |
 | body_exempt | digitimes, ft-home, bbg-tech, bbg-econ, bbg-markets, wsj-markets, wsj-tech, wsj-business, econ-finance, econ-business, nyt-business, nyt-tech, theinformation, techmeme, mediagazer | paywalled bodies or aggregator permalinks — headline-only, never body-fetched |
 | catalyst_window_d | 10 | catalyst proximity markers — stories on tickers with a `_catalyst.md` event within ±N days get a 📅 T-N tag in the brief |
 | max_age_d | 3 | hard age cap — items with a parseable publish date older than N days are dropped at Normalize (counted as `stale` in the funnel); GN search queries also carry `when:Nd` so old relevance-ranked hits never arrive |
@@ -492,7 +492,7 @@ is the tuning log.
 | prune_age_days     | 28                                                              | max observation age — 14→28 (2026-07-18, user): longer trending window, ~2× re-measure reads |
 | cap_tracked        | 800                                                             | working-set cap (n8n Automations §7.1). Post-2026-08-31 per-ticker discovery the working set runs ~150–250 vs 33 before — 800 still has room; raise if admissions start being refused |
 | llm_top_n          | 15                                                              | posts per theme fed to the sentiment LLM. At ~27 themes (post-2026-08-31) the call runs ~165k prompt tokens and Grok 4.6 doubles its rate above 200k, so Analyze auto-trims the per-theme *thesis* slice rather than dropping themes — lower this row first if you need more headroom |
-| llm_model          | grok-4.7                                                 | sentiment/divergence model — OpenRouter switch 2026-08-27 (was claude-opus-5), grok-4.6 → grok-4.7 → **openai/gpt-6.1-sol 2026-10-31** (effort max): judgement seat. The 272k-token price cliff is material here because this payload reaches ~165k tokens, so the thesis-slice sizing has more headroom than it did on Grok's 200k cliff. structured outputs enforced via `require_parameters`; step-down z-ai/glm-5.2, open-weights alternative moonshotai/kimi-k3 |
+| llm_model          | gpt-6.2-sol | X sentiment uses the local Codex subscription at high effort. |
 | archive_days       | 90                                                              | pruned posts retained in state archive — analysis corpus, never re-measured |
 | x_tg_max_msgs      | 8                                                               | Telegram fan-out cap — top-N (divergences first, then flagged posts) sent as ONE message each instead of a single wall of text; clamped 1–15. Telegram ~1 msg/s flood limit — lower if 429s appear |
 
@@ -509,9 +509,19 @@ For each theme below you get MY THESIS (six analytical sections), PRIOR READS (d
 
 ## Divergence Desk
 
-The desk runs one pass every day at 16:00 Sydney: transcripts and calendar, prices, thesis extracts, story labels and insider trades, then the narrative screen, the trade recommendations and the Trade Report. The screen reads each name's new news, X, Quartr and insider items against its thesis note and keeps only an exceptional change in the narrative, whatever the price did. A recommendation is written on each change it keeps, and is a trade only when the news changes the odds on the investment case and the price has not yet paid for it. The shadow book, the Divergence note and the Desk Scorecard were retired on 2026-12-05. One local Grok serves every chat call, so the next step starts only when the previous one has exited. X Intel is 04:30 and News Brief is 05:00, every day, outside that chain.
+The desk runs one pass every day at 16:00 Sydney: transcripts and calendar, prices, thesis extracts, story labels and insider trades, then the narrative screen, the trade recommendations and the Trade Report. The screen reads each name's new news, X, Quartr and insider items against its thesis note and keeps only an exceptional change in the narrative, whatever the price did. A recommendation is written on each change it keeps, and is a trade only when the news changes the odds on the investment case and the price has not yet paid for it. The shadow book, the Divergence note and the Desk Scorecard were retired on 2026-12-05. One local model server serialises subscription calls, so the next step starts only when the previous one has exited. X Intel is 04:30 and News Brief is 05:00, every day, outside that chain.
 
 The desk reads this section on every run. Workflow 3 and Workflow 5 do not. Edit the value cell. A missing or broken row keeps the number compiled into `tools/divergence-desk/config.toml`. Every row in this section acts on a label, a price row, the narrative screen, a recommendation or the report. The dials of the retired shadow book and chair were removed on 2026-12-05; the last copy that carries them is `.data/desk/_watchers.pre-prune-20261205-1403.md`.
+
+### Model routing
+
+| param | value | notes |
+|---|---|---|
+| model | gpt-6.2-sol | Default model for jobs without a model override. |
+| reasoning_effort | high | Default effort for jobs without an effort override. |
+| comparison_limit | 1 | Maximum memory-only prior-policy comparison per pass within budget. |
+| cycle_model_budget_s | 10800 | Daily elapsed-time budget before deferring optional work. |
+| theme_brief_reserve_s | 900 | Keep this much time in reserve before beginning optional theme rewrites. |
 
 ### Story labelling
 
@@ -523,7 +533,7 @@ The desk reads this section on every run. Workflow 3 and Workflow 5 do not. Edit
 | token_overlap_wide | 6 | Alternative bar, against the wider mechanism bag (the Key Non-consensus Insights block). A label survives a tight hit on the sentence, or this many against the mechanism provided at least one token also hits the sentence. Two against a 160-token bag vetoes nothing, and without the sentence condition any same-industry story passes. |
 | max_exposures | 4 | Most names one story may tag. |
 | news_window_d | 90 | How far back news and X are loaded, in days. |
-| effort_exposure | low | Reasoning effort for the story-labelling call only. Every other desk call runs at the configured `reasoning_effort`. This is the one job whose answer Python re-checks afterwards by token overlap, so a weaker thinking pass is caught by the veto rather than trusted; it costs $0.16 a batch against $0.37 and takes fifteen seconds against thirteen minutes. |
+| effort_exposure | high | Reasoning effort for story labelling. |
 | max_tokens_exposure | 12000 | Token budget for that call. |
 | max_unlabelled | 150 | The chair refuses to run if more than this many score>=8 stories are unlabelled, because the dossiers would be incomplete. Daily inflow is 45 to 60, so this trips only when the daily job has been failing. |
 | story_split_gap_d | 14 | A story that goes quiet this many days and returns under a new headline is a new story with its own row, so it is labelled and screened as new. 0: never split. Before 2026-12-06 Credo's December guidance was folded into a September story and never screened. |
@@ -588,11 +598,11 @@ Two passes on each name the screen kept. The first is price-blind: it compares t
 |---|---|---|
 | recs_max_day | 5 | The most recommendations written in one day. |
 | trade_quartr_chars | 9000 | Characters of a Quartr summary shown to the first pass, for the events a flagged change rests on. |
-| model_trade_fundamental | claude-opus-5-5 | Model for the price-blind pass. A name starting `claude` runs through Claude Code on the subscription login, with no tools; anything else runs on grok. |
-| model_trade | claude-opus-5-5 | Model for the price pass. |
+| model_trade_fundamental | gpt-6.2-astra | Price-blind pass on the Codex subscription, without web tools. |
+| model_trade | gpt-6.2-astra | Price pass on the Codex subscription, without web tools. |
 | effort_trade_fundamental | xhigh | Reasoning effort for the price-blind pass. |
 | effort_trade | xhigh | Reasoning effort for the price pass. |
-| model_fallback | grok-4.7 | If a Claude call cannot be had (a plan limit reached, a lapsed login, a timeout) the same request goes here once, so a pass never stalls. The pane's Recommendations line says when that happened. |
+| model_fallback | grok-4.7 | Fallback for unavailable primary models on the desk JSON client. |
 | trade_second_take | 1 | 1: the price-blind pass behind any trade is made a second time from the same prompt and the two verdicts on the case compared. One or two extra calls on a day with a trade, none otherwise. |
 | trade_min_conviction | medium | A call under this conviction (low, medium, high) is listed under Watch, not as a trade. |
 | short_min_mcap_usd | 2000000000 | A short in a name with a market value under this, in dollars, is listed under Watch. |
@@ -617,16 +627,17 @@ After the report, each pass sorts the new stories into themes (a subject several
 | theme_min_stories | 3 | Stories a theme needs in the window before it is related to others. |
 | theme_links_max | 8 | The most relationships between themes written in one day. |
 | theme_story_min | 8 | Lowest news score a story needs to be sorted into a theme. |
-| effort_theme_assign | medium | Reasoning effort for the call that sorts stories into themes. |
-| effort_theme_links | medium | Reasoning effort for the call that relates themes. At high, twelve themes took 582 of the 840 seconds one call has; a call that times out is tried once more at low. |
+| effort_theme_assign | high | Reasoning effort for the call that sorts stories into themes. |
+| effort_theme_links | high | Reasoning effort for theme relationships. |
 | theme_acc_x | 2.0 | A theme is accelerating when its last three days run at this multiple of the rate of the eleven days before. Each theme is given a stage from its stories a day, with no model call: new (first seen in the last three days), accelerating, steady, peaked (half its busiest three days or less) or fading (nothing in five days, or a quarter of its busiest). |
 | theme_acc_min | 5 | Stories in three days a theme needs before it can be called accelerating, or be said to have peaked. |
 | theme_alert_min | 4 | Stories in three days a new theme needs before Telegram is told of it. An accelerating theme is always sent. |
 | theme_acc_min_age | 5 | Days old a theme must be before it can read as accelerating. Its rate is measured over the days it existed, so a theme born with nine stories does not read as accelerating on day four. |
 | theme_new_tell_d | 4 | A theme this many days old or less is announced as new on the first pass that finds enough stories in it. |
 | theme_brief | 1 | 1: each pass writes one account of every theme whose stories changed, shown at the top of the theme's page in Connections with its articles folded beneath. 0: off. |
-| model_theme_brief | claude-fable-5-2 | Model that writes the accounts. A name starting `claude` runs through Claude Code from the desk itself, three at a time; if a call cannot be had the desk's own model writes it. |
-| effort_theme_brief | low | Reasoning effort for an account. |
+| model_theme_brief | gpt-6.2-sol | Theme accounts use Sol on the local model server. |
+| effort_theme_brief | high | Reasoning effort for each theme account. |
+| theme_brief_timeout | 900 | Seconds per account, including queue time. |
 | theme_brief_d | 30 | Days of a theme's stories an account is written from. |
 | theme_brief_cap | 60 | Most stories given to one account (the newest). |
 | theme_brief_min | 2 | Stories a theme needs before it gets an account. |
@@ -634,11 +645,11 @@ After the report, each pass sorts the new stories into themes (a subject several
 
 ### Website copy
 
-After each pass a read-only copy of the pane's own pages (Today, History, Timeline, Connections and the name pages, without Dials, Ask or the health section) is pushed to the `desk-data` branch of the vault's GitHub repository. GitHub Pages serves that branch and the Laniakea website shows it inside its Desk section. The repository is public, so the copy is public whatever login the site puts in front of it. Setup and the Lovable prompt: `Build documents/Desk on the website.md`.
+The existing public site remains as last published. A local preview and rights manifest can be built without pushing.
 
 | param | value | notes |
 |---|---|---|
-| site_publish | 1 | 1: the copy is pushed after each pass. 0: the website keeps the last one. |
+| site_publish | 0 | Private release: no website push. A separately approved release is required to lift the publisher hold. |
 | site_branch | desk-data | The branch it is pushed to. The desk owns this branch and replaces it with one commit each time; `main` is never touched. |
 | site_days | 30 | Days of reports kept in the copy. |
 
@@ -664,7 +675,7 @@ After the report, the pass compares management's words on each name's latest ear
 |---|---|---|
 | language | 1 | 1: the step runs. 0: the name pages keep the last comparison. |
 | language_max_day | 8 | Most comparisons a day. A name with a new earnings call goes first, then names never compared, so the first pass over every name takes about two weeks. One call took six and a half minutes on trial. |
-| effort_language | medium | Reasoning effort for the comparison. |
+| effort_language | high | Reasoning effort for the comparison. |
 | language_retry_d | 7 | Days a name with no usable transcript is left out before it is tried again, at the back of the queue, so it cannot hold the daily cap. |
 
 ### Weekly sync of the vault
@@ -675,7 +686,9 @@ Once a week `weekly_sync.py` carries the week's newsflow into the vault, one age
 |---|---|---|
 | weekly_max_names | 40 | Most names synced in one run, the heaviest week first. |
 | weekly_concurrency | 2 | Name agents running at once. |
-| weekly_engine | claude | `claude`: Claude Code, headless, on the subscription login. `grok`: the grok command-line tool. |
+| weekly_private_review | 1 | Stage weekly proposals in a private mirror; do not edit the published vault automatically. |
+| weekly_engine | codex | Name and sector agents use the model server and edit private copies checked by the weekly guards. |
+| weekly_model | gpt-6.2-sol | Model for the weekly name and sector jobs. |
 | weekly_effort | high | Reasoning effort for a name or sector agent. |
 | weekly_stop_at | 15:00 | Sydney time after which no new agent starts, so the 16:00 pass is not held up; what was left is listed in the Daily Intel note. A Claude usage-limit refusal is waited out until its reset, up to this time. |
 | weekly_agent_timeout_min | 45 | One agent is stopped after this long and its note restored. |
@@ -709,11 +722,11 @@ After the themes step, a few calls a day read the new stories for companies that
 
 ### Status and conviction tags
 
-Each pass sets every thesis note's `status:` and `conviction:` by rule, in place of confirming each change (asked for on 2026-12-06). Status: active when the name is held, was asked about in Ask within `tags_active_d` days, or the note carries a callout; monitoring when asked about within `tags_monitor_d` days; draft otherwise. A closed note is never touched. Conviction: low when a named falsifier is read as happened and confirmed (filed on two separate days, or the recommendation pass reads the case as broken); up one step when a named confirmation is confirmed and no falsifier is moving closer; otherwise one step up or down when the evidence filed against the note's own points leans `tags_drift` or more one way, on at least two separate days. Each change is one frontmatter line and one `Status change:` line in the note's Log, with a snapshot first unless it is a promotion out of draft, and a Telegram message. `desk.py tags` lists what the rules call for without making it.
+Rules produce a private review queue. Only a separately confirmed individual proposal may edit a note.
 
 | param | value | notes |
 |---|---|---|
-| tags | 1 | 1: the pass sets the tags. 0: it leaves them alone. |
+| tags | 1 | Prepare private owner proposals only. No unattended status or conviction edits. |
 | tags_active_d | 30 | Asked about in Ask within this many days: active. |
 | tags_monitor_d | 90 | Asked about within this many days: monitoring. |
 | tags_demote_from | 2027-01-05 | No note is demoted before this date. The record of what is asked in Ask began on 2026-12-06; judged on an empty record, 29 active notes would have dropped on the first day. |
@@ -749,14 +762,14 @@ The desk queues a message when the report carries a trade or a watch call, when 
 
 ### Ask
 
-Ask on the pane answers from the desk's record of news and X posts first, then the web, then the model's own knowledge; the thesis notes are not the basis of an answer, and the desk's own readings are used only when a question asks for them. It runs on Claude through Claude Code on this Mac (the subscription login), called by the pane itself, so a question does not wait behind the daily pass or the backfill.
+Ask on the pane answers from the desk's record of news and X posts first, then the web, then the model's own knowledge; the thesis notes are not the basis of an answer, and the desk's own readings are used only when a question asks for them. Ask shares the model server's queue with the daily pass and the backfill.
 
 | param | value | notes |
 |---|---|---|
-| model_ask | claude-fable-5-2 | Model for Ask. A name starting `claude` runs through Claude Code from the pane; anything else goes through the model server, without the web, and waits its turn there. |
-| effort_ask | medium | Reasoning effort for the answer call. The first look at the record always runs at low. |
+| model_ask | gpt-6.2-astra | Both the SQL planner and the answer use Astra on the local model server. |
+| effort_ask | xhigh | Reasoning effort for all Ask calls. |
 | ask_web | 1 | 1: the answer call may search the web and open pages, and lists the pages it used. 0: record and own knowledge only. |
-| ask_timeout | 420 | Seconds the answer call may take. |
+| ask_timeout | 1740 | Seconds per planning or answer call, including time waiting for the server lock. |
 
 ### Quartr
 
@@ -775,7 +788,7 @@ One pull a day, at 12:30 Sydney, lists every Watchlist name's events on Quartr t
 | quartr_dossier_n | 3 | How many events at most. |
 | quartr_dossier_chars | 1800 | Characters of each. |
 | quartr_read | 1 | 1: each newly summarised event in the brief carries one line from the desk model on what it means for the thesis (supports, undermines, mixed or neutral), printed above Quartr's summary and shown on the pane's timeline. One call per name with a new event, stored once. 0: summaries only. |
-| effort_quartr_read | low | Reasoning effort for that call. |
+| effort_quartr_read | high | Reasoning effort for that call. |
 | quartr_read_chars | 7000 | Characters of each Quartr summary the read is given. |
 
 ---

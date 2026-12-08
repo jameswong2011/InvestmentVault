@@ -333,6 +333,7 @@ The bear case is twofold: a digestion air pocket after two customers' capacity b
 - [[Research/2026-05-29 - Earnings Transcripts vs Thesis - 6 Holdings - synthesis]] — Q3 FY26 call: 'most ASICs are not burnt-in', WLBI as an adoption curve
 - [[Sectors/Semiconductor Test Equipment]] · [[Sectors/OSAT - Outsourced Semiconductor Assembly & Test]] — test-sector and OSAT context (burn-in stays a post-package step at the OSAT layer through the CY27 hyperscaler ramp)
 - [[Theses/6857 - Advantest]] · [[Theses/TER - Teradyne]] — ATE incumbents; Titan HP and the FormFactor stake are the encroachment to track
+- [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]] — Irrational Analysis 30 Nov: DRAM ~1x fwd P/B prices a full -20% GM bust, partial LTA survival enough for upside; discloses longs AEHR/AAOI, shorts MRVL and SNDK (long MU/short SNDK pair); unsourced Hynix N12 base-die failure claim; training-oversupply bear case
 
 ## Log
 ### 2026-11-26
@@ -479,3 +480,6 @@ The bear case is twofold: a digestion air pocket after two customers' capacity b
 ### 2026-12-03
 - Metrics synced: 1 clusters updated across 6 locations in 4 sections (all via refreshed Key Metrics table). Largest: EV/Revenue reconciled across 6 locations. Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-deepen-metrics-sync 2026-12-02-215119)]]
 - Refreshed: body re-based on the Q1 FY27 call and 10-Q (Customer A 47.5% / B 25.1%, consumables 41%, FY27 GM guide ~48.5%), Insight #2 narrowed to the wafer stage after Titan HP and Teradyne's $300M FormFactor stake, Bull/Bear/Catalysts re-struck at ~$54, EV corrected to ~$1.67B — conviction impact: unchanged, margin and CLOSE objections cleared while two-customer concentration and unquantified SiPh persist.
+
+### 2026-12-08
+- [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]]: Author long, calls AEHR asymmetric on systolic-array reliability burn-in need; no numbers (details deferred to 31 Dec post) — supportive, low data — conviction unchanged (medium).

@@ -281,6 +281,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 - [[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]] — Semi Doped 23 Nov: CrowdStrike to buy Zscaler (~$43.9B all stock, >$10B combined ARR); FQ3 FY27 ARR +27% to $6.26B
 - [[Research/2026-11-26 - NVDA SPCX CRWD - SemiAnalysis Evaluating Recent Model Releases on GDPx - deep-dive]] — SemiAnalysis GDPx update (26 Nov): OpenAI #1 (Astra 19.3%), Anthropic #2 (Fable 5.2 16.4%), Google best #5 (10.9%); OpenAI holds the whole cost-performance Pareto; Neon serving ~18–32% dearer on cache hits; SpaceX 'fighting for 4th'; cyber shifting to domain post-trains [1×]
 - [[Research/2026-11-27 - 2344 MU PANW CRWD IOT - Semi Doped Why NOR Flash Memory Is the Attackers Holy Grail - video-transcript]] — Semi Doped 27 Nov (Winbond guest Nir Tasher): AI-lowered attack cost + EU Cyber Resilience Act push root of trust into monolithic hardware-only secure NOR; vendor-sourced, no financials
+- [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]] — SemiAnalysis 30 Nov: CVE volume 4x in ten months, RSA re-signing risk; neoclouds the 'densest concentration of booty' with security now the top ClusterMAX line item; Fireworks breach churn (Cursor, Notion); lab cyber-defence $50B+ 2027 estimate
+- [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
+- [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
 
 ## Log
 ### 2026-11-26
@@ -369,3 +372,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (cyber + a
 
 ### 2026-12-06
 - Status change: status monitoring→active, set by rule (2 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-08
+- [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]]: Labs' $50B+ 2027 cyber-defence revenue sold direct to F500/G2000 — unresolved whether incremental or taking vendor budget; CRWD appears only as a sceptical voice — challenge — conviction unchanged (medium).
+- [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]]: Named LPX security partner; AI kill switch coming to OpenShell — supportive but thin (Nvidia-tested 'exploration', no deployment numbers) — conviction unchanged (medium).
+- [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]]: Possible crypto-agility/PQC migration services demand, unquantified — advisory — conviction unchanged (medium).

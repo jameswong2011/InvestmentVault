@@ -358,6 +358,7 @@ The right framing, as against "Reliance is an Indian oil company" or "Jio is an 
 - [[Theses/EDEL - Edelweiss Financial Group]]: alternatives-platform peer with institutional-LP distribution moat (vs. JFS's 515M-subscriber captive base)
 - [[Theses/SKM - SK Telecom]]: Asian telecom that monetized 5G on a shorter cycle than Indian operators are now repeating
 - [[Theses/AVGO - Broadcom]]: multiple-comparison anchor in the analyst-coverage mispricing thesis (~25× EV/EBITDA platform premium)
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]] — TrendForce DC Tracker 003: 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -377,3 +378,6 @@ The right framing, as against "Reliance is an Indian oil company" or "Jio is an 
 
 ### 2026-12-03
 - Refreshed: Jio IPO outcome integrated (28 Oct listing, ₹30,188 cr 100% fresh issue at ~₹10.3L cr, ₹13.1L cr day one, RIL −3.2%), Q2 FY27 Jio/Airtel ARPU (₹218.8 vs ₹271), Blinkit profitability vs Retail margin −120bp, satcom/tariff still pending — sector view weakened: re-rating stayed at Jio and the JioMart moat is contested.
+
+### 2026-12-08
+- [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]]: Related Research + Log. 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030

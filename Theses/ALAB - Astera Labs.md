@@ -255,6 +255,9 @@ The world where this loses money is a great business bought at a price that alre
 - [[Research/2026-11-03 - MRVL LITE AVGO CRDO - Irrational Analysis Marvellous Value Destruction - news]] — IA: Astera a destination for Innovium/Marvell talent
 - [[Research/2026-11-25 - ALAB NVDA AMD AVGO - Semi Doped Cornelis Active Compute Fabric KV Cache MoE - video-transcript]] — Semi Doped podcast: Cornelis programmable in-network compute (KV cache/MoE) on UALink/ESUN — mild challenge to the COSMOS performance-plane moat
 - [[Research/2026-11-27 - NVDA ALAB AMZN 000660 MRVL - SemiAnalysis AWS Challenger Trainium3 Inference and Microarchitecture Deep Dive - deep-dive]] — SemiAnalysis 27 Nov: Trainium3 on vLLM beats every accelerator except Vera Rubin on perf/TCO vs p90 interactivity (73.5% vs GB300+SGLang 53% modelled margin at 135 tok/s/user [1×: SemiAnalysis]); 17% of GB300 FP4 flops but 61% of bandwidth at ~30% TCO; 144GB HBM "Short King"; Trainium3n on 320-lane Scorpio X
+- [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]] — Semi Doped 30 Nov: SK hynix Ohio DRAM fab timed to the 31 Dec 35% US credit deadline (plan, unapproved); HBM4 base die >20% of HBM4 cost at TSMC `[1×: 36Kr chatter]`; Gigabyte GB300 rack traced to Shanghai; PMC Solutions spin-off; Ibiden ¥2T substrate plan
+- [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]] — Irrational Analysis 2 Dec: Marvell/Credo 4QCY26 roundup — Lumentum value narrowed to micro-VCSEL/OCS co-design; Cloudlight risks shared transceiver customers (Innolight, Eopto, AAOI, Accelink) moving DSP sockets; Credo DSP > Ara; author short MRVL
+- [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]] — SemiAnalysis 3 Dec: Amazon to sell Annapurna silicon — Trn3SR SRAM decode 'no longer needs Cerebras', Graviton vs Vera/x86 cost-per-core, Trainium4 8x HBM4 12-Hi, Astera Scorpio/Leo/Aries content; NVLink Fusion option on Trainium4
 
 ## Log
 ### 2026-11-26
@@ -322,3 +325,8 @@ The world where this loses money is a great business bought at a price that alre
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (3 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-08
+- [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]]: PMC Solutions spin-off (~$500M 2026 revenue, Gen6 3nm switch, IPO in 12–18 months) creates a listed PCIe-switch comparable and a funded competitor — challenges a Broadcom–Astera duopoly framing — conviction unchanged (low).
+- [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]]: Restates IA's OCP view against UALink-dependent scale-up, consistent with the switch pivot — no new evidence — conviction unchanged (low).
+- [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]]: Trn3SR sleds carry 4 Scorpio 48L + 4 Leo CXL each and Trainium4 copper tray uses Aries 7 — broadens Amazon content, pushes → CLOSE out, but raises → LOW concentration; NPO Plus switch vendor unnamed — conviction unchanged (low).

@@ -9,7 +9,7 @@ status: active
 ---
 # Live Portfolio Tracker
 
-**Last refreshed:** 2026-12-05 17:02 — 7/7 tickers (FMP)
+**Last refreshed:** 2026-12-08 09:06 — 7/7 tickers (FMP)
 
 > [!tip] How this works
 > Data fetched live from Financial Modeling Prep (FMP) when you click **Refresh**. Weights are user-edited and preserved across refreshes. API key lives in `.data/config.json` (gitignored — safe to flip repo public). All 35 holdings × 15 columns in one API cycle (~3–5 seconds).
@@ -524,13 +524,13 @@ try {
 
 | #   | Stock              | Ticker    | Exchange     | Weight              | Price     | 1W %   | 1M %   | 3M %   | 1Y %    | P/E LTM | P/E NTM | EV/EBIT LTM | EV/EBIT NTM | ROIC LTM | ROIC NTM | Rev Gr LFY | Rev Gr CFY | EPS Gr LFY | EPS Gr CFY |
 | --- | ------------------ | --------- | ------------ | ------------------- | --------- | ------ | ------ | ------ | ------- | ------- | ------- | ----------- | ----------- | -------- | -------- | ---------- | ---------- | ---------- | ---------- |
-| 1   | SK Hynix           | 000660.KS | KRX (KRW)    | Full (25%+)         | 1,253,000 | +12.9% | -0.9%  | -29.7% | +130.3% | 4.7     | 3.5     | 4.8         | 2.5         | +46.9%   | +111.8%  | +46.8%     | +273.4%    | +112.5%    | +476.5%    |
-| 2   | Nebius             | NBIS      | NASDAQ (USD) | Full (25%+)         | 101.65    | +13.6% | -15.6% | -58.3% | +3.7%   | 195.5   | -88.8   | 100.5       | -125.7      | -1.4%    | -0.8%    | +479.0%    | +494.1%    | +114.5%    | -436.5%    |
-| 3   | Bitcoin            | BTCUSD    | Crypto (USD) | Full - Short (25%+) | 44,315    | -25.3% | -41.7% | -44.8% | -50.4%  | —       | —       | —           | —           | —        | —        | —          | —          | —          | —          |
-| 4   | Anthropic          | ANT       | NASDAQ (USD) | Full (25%+)         | 126.00    | +37.1% | +29.7% | +29.7% | +29.7%  | 0.0     | 212.0   | -14.7       | 1104        | -2.9%    | +1.2%    | +1087.8%   | +1096.5%   | -324.3%    | -102.6%    |
-| 5   | Cloudflare         | NET       | NYSE (USD)   | Medium (3.5-10%)    | 384.01    | +29.4% | +57.1% | +35.1% | +91.1%  | -565.2  | 284.0   | -593.2      | 216.4       | -6.2%    | +10.2%   | +29.8%     | +36.7%     | -26.1%     | -566.3%    |
-| 6   | Palo Alto Networks | PANW      | NASDAQ (USD) | Medium (3.5-10%)    | 466.61    | +27.2% | +48.3% | +38.5% | +134.7% | 740.7   | 123.4   | 2571        | 107.6       | +1.2%    | +13.3%   | +24.5%     | -0.5%      | -75.0%     | +821.9%    |
-| 7   | Marvell            | MRVL      | NASDAQ (USD) | Medium (3.5-10%)    | 151.91    | +8.1%  | +13.7% | -32.6% | +53.6%  | 93.8    | 53.4    | 65.1        | 38.4        | +6.3%    | +13.1%   | +42.1%     | -0.1%      | +401.0%    | -8.2%      |
+| 1   | SK Hynix           | 000660.KS | KRX (KRW)    | Full (25%+)         | 1,234,000 | -2.1%  | +8.6%  | -33.5% | +113.9% | 4.6     | 3.4     | 4.7         | 2.5         | +46.9%   | +111.8%  | +46.8%     | +273.4%    | +112.5%    | +476.8%    |
+| 2   | Nebius             | NBIS      | NASDAQ (USD) | Full (25%+)         | 93.71     | -9.6%  | -33.8% | -61.0% | -6.6%   | 180.2   | -81.9   | 94.7        | -118.5      | -1.4%    | -0.8%    | +479.0%    | +494.1%    | +114.5%    | -436.5%    |
+| 3   | Bitcoin            | BTCUSD    | Crypto (USD) | Full - Short (25%+) | 47,748    | -19.9% | -36.1% | -39.0% | -47.3%  | —       | —       | —           | —           | —        | —        | —          | —          | —          | —          |
+| 4   | Anthropic          | ANT       | NASDAQ (USD) | Full (25%+)         | 115.68    | +4.4%  | +19.0% | +19.0% | +19.0%  | 0.0     | 194.7   | -13.5       | 1015        | -2.9%    | +1.2%    | +1087.8%   | +1096.8%   | -324.3%    | -102.6%    |
+| 5   | Cloudflare         | NET       | NYSE (USD)   | Medium (3.5-10%)    | 362.30    | +9.0%  | +23.3% | +15.3% | +76.0%  | -533.3  | 267.9   | -560.4      | 204.4       | -6.2%    | +10.2%   | +29.8%     | +36.7%     | -26.1%     | -566.3%    |
+| 6   | Palo Alto Networks | PANW      | NASDAQ (USD) | Medium (3.5-10%)    | 455.14    | +14.5% | +37.6% | +35.8% | +133.0% | 722.4   | 120.4   | 2508        | 104.9       | +1.2%    | +13.3%   | +24.5%     | -0.5%      | -75.0%     | +821.9%    |
+| 7   | Marvell            | MRVL      | NASDAQ (USD) | Medium (3.5-10%)    | 146.71    | -4.5%  | -5.1%  | -37.6% | +59.5%  | 90.6    | 51.6    | 62.9        | 37.1        | +6.3%    | +13.1%   | +42.1%     | -0.1%      | +401.0%    | -8.2%      |
 
 <!--TABLE-END-->
 
@@ -875,7 +875,7 @@ render();
 
 <!--EARNINGS-START-->
 
-_FMP returned 1,348 earnings records in the next 30 days. Matched 0 portfolio tickers._
+_FMP returned 1,373 earnings records in the next 30 days. Matched 0 portfolio tickers._
 
 _No portfolio ticker reports earnings in the next 30 days._
 

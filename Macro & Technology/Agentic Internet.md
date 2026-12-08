@@ -383,6 +383,7 @@ Existing NET / CRCL / SHOP are 3 high-conviction expressions; adding MSFT and a 
 - [[Research/2026-08-17 - NET - Cloudflare Gives AI Agents a Wallet 20+ Agents Week Launches - news]] — Cloudflare Agents Week: Wallets/x402 incomplete at launch, Monetization Gateway beta, governance layer GA; watch merchant-side x402 acceptance
 - [[Research/2026-11-07 - NET - Cloudflare Q3 2026 Beat Raise 39pct Growth - earnings]] — Cloudflare Q3 beat/raise; growth/opex leverage without Act IV disclosure
 - [[Research/2026-11-19 - NET - Cloudflare at RBC Conference AI Traffic Drives Growth and Margins - news]] — CFO at RBC: machine traffic ~68%, coverage 29.9%, first Act IV revenue (OpenAI Signals pilot), Pay Per Crawl called insufficient
+- [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
 
 ## Log
 ### 2026-08-28 (/sync NET)
@@ -438,4 +439,7 @@ Existing NET / CRCL / SHOP are 3 high-conviction expressions; adding MSFT and a 
 
 ### 2026-12-03
 - Refreshed: ChatGPT native Instant Checkout withdrawn (Mar 2026) corrected across Why now / adoption / SHOP; Nov Q3 prints added (NET machine traffic ~68%, coverage ~30%, first Act IV revenue undisclosed; CRCL Coinbase renewed to 2029; SHOP AI orders +3.3x); OCC GENIUS rule dated — traffic thesis strengthened, in-chat purchase leg weakened, settlement value still unproven (~$41M lifetime x402).
+
+### 2026-12-08
+- [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]]: Related Research + Log. Macro framework unchanged. GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
 

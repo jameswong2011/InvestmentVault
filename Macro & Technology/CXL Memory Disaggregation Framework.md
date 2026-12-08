@@ -424,3 +424,6 @@ Cross-references:
 
 ### 2026-12-03
 - Refreshed: Q3 earnings season folded in (Marvell Q3 FY27 FY28 outlook >$22B, scale-up optics >$1B run-rate by end FY28 but no CXL/Structera mention; Astera Q3 $584.9M with Scorpio >$1B annualised; Structera X gen-2 sampling Q1 2027; Penguin pairing), CXL 4.0 corrected to Nov 2025, photonic reach/latency rows refreshed — view unchanged: adoption broadening, merchant CXL capture still narrow (#2 confirmed further, #9 widened, new watch #10 Lumentum dilution).
+
+### 2026-12-08
+- [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]]: Log only (note has no Related Research section). Macro framework unchanged. SK hynix Ohio DRAM fab timed to the 31 Dec 35% US credit deadline (plan, unapproved); HBM4 base die >20% of HBM4 cost at TSMC `[1×: 36Kr chatter]`; Gigabyte GB300 rack traced to Shanghai; PMC Solutions spin-off; Ibiden ¥2T substrate plan

@@ -231,6 +231,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 - [[Research/2026-11-18 - NVDA 000660 DRAM SNDK 285A LRCX MRVL - Semi Doped Daily Update November 18 - news]] — Semi Doped 18 Nov: Nvidia FQ3 FY27 $115.8B (vs ~$109B), Q4 guide $130B ±3% ex-China DC, FY28 growth ~75%, GM 74.8% → 71–72% 'bottom'; supply commitments $390B (mainly multiyear memory), inventory $39.7B; licensed Hopper China shipments stopped; TrendForce HBM avg price +122% 2027, no DRAM decline in 2027, NAND contract down from Q2 2027; Credo–Marvell AEC settlement; Lam Taiwan centre.
 - [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]] — Semi Doped 25 Nov: Dell AI backlog $132.3B, 2027 tighter than 2026, orders vetted for capital/power; TrendForce cuts 2027 DRAM/NAND revenue (NAND prices fall 2027, DRAM flattens 2H27); HP units −29%, Xiaomi 2027 −25%; AOI second hyperscaler ~$2.2B floor incl. CPO lasers 2028–29; Samsung/SK hynix license YMTC Xtacking
 - [[Research/2026-11-27 - NVDA - SPIL Deep Dive CoWoS Outsourcing to CPO - deep-dive]] — VLSI.kr deep dive: two Nvidia-direct SPIL tracks — multi-year deal to triple SPIL Taiwan advanced-packaging capacity by mid-2029 (18 Nov) and CPO optical-engine assembly, low volume since Q3 2026, 15X by 2027 (21 Oct); no wafer figure
+- [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]] — Irrational Analysis 30 Nov: DRAM ~1x fwd P/B prices a full -20% GM bust, partial LTA survival enough for upside; discloses longs AEHR/AAOI, shorts MRVL and SNDK (long MU/short SNDK pair); unsourced Hynix N12 base-die failure claim; training-oversupply bear case
+- [[Research/2026-11-30 - COHR MRVL LITE NVDA AAOI - Damnang If I Have to Pick Only One Optical Company - deep-dive]] — Damnang 30 Nov: Coherent as the one optical pick — PhotonLink >$100M Mar-27 qtr, $250M/qtr by end-27, $20B scale-up contract ramp from early 2028; ~$868M Sep-qtr FCF burn vs $333M contract liabilities; Lumentum-under-Marvell supplier-neutrality risk
 
 ## Log
 ### 2026-11-26
@@ -328,3 +330,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (800G/1.6T
 
 ### 2026-11-28
 - [[Research/2026-11-27 - NVDA - SPIL Deep Dive CoWoS Outsourcing to CPO - deep-dive]]: Nvidia CPO optical-engine assembly at SPIL in low volume since Q3 2026, 15X by 2027 — CPO earlier than the 2028+ consensus; laser content tailwind, optical-alignment yield at 15X unproven — supportive (mild); conviction unchanged (low).
+
+### 2026-12-08
+- [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]]: Author long AAOI on US capacity and ~1.6x P/B vs short COHR on China capacity — single-author positioning — conviction unchanged (low).
+- [[Research/2026-11-30 - COHR MRVL LITE NVDA AAOI - Damnang If I Have to Pick Only One Optical Company - deep-dive]]: 400mW laser still in qualification at 4–5 customers, $700M hyperscale commitment supplies only from 2028, three ATMs in 2026 — Coherent gets volume >1 year earlier; adverse — conviction unchanged (low).
