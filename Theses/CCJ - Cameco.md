@@ -15,9 +15,7 @@ quartr_id: 3720
 
 ## Summary
 
-Backbone of the Western nuclear fuel cycle, priced as a cyclical commodity producer. Tier-one mines (McArthur River at ~16% grade, Cigar Lake), integrated conversion/fabrication, and 49% Westinghouse stake span the full path from yellowcake to reactor fuel for the non-Russian world. Three demand drivers converge simultaneously: AI data center baseload (183 TWh in 2024, doubling by 2030), government-mandated energy sovereignty post-Hormuz crisis, and a nuclear buildout of 75+ reactors under construction and 120+ planned. 65% of post-2027 demand remains uncontracted: an imminent re-contracting wave at prices 3-5x above legacy levels, with long-term contracts already at $90/lb (highest since 2008). Structural removal of Russian enrichment (~44% of global capacity) and financialization through Sprott ($12B+ holdings) reinforce this cycle unlike any prior. The $80B U.S. government nuclear partnership with Westinghouse/Brookfield/Cameco transforms nuclear from energy choice to national security mandate.
-
----
+9 December 2026. Cameco produced 3.5M attributable pounds of uranium in Q3 and purchased 1.8M pounds at US$60.15/lb. Its leverage to a higher term price depends on the price already promised to utilities and whether contract deliveries are filled from its own mines or the market, so a spot squeeze can impair delivery margin before it improves the next contract vintage [Company disclosure](https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results). The mining, conversion and Westinghouse interests offer distinct ways to monetise Western fleet demand; mine delivery reliability and contractual pricing, rather than the number of announced reactors, decide how much of that value reaches cash flow.
 
 ## Key Non-consensus Insights
 
@@ -136,6 +134,11 @@ Uranium is ranked #1 most positively impacted commodity by the Iran conflict in 
 
 ## Key Metrics
 
+**9 December review.** [CCJ price history](https://finance.yahoo.com/quote/CCJ/history/): USD 65.38 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/CCJ/financials/), twelve months to 2026-09-30: operating revenue CAD 3.48bn, operating income CAD 489m (14.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/CCJ/cash-flow/) was CAD 359m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$25.3B | +169% in 1 year |
@@ -164,6 +167,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 
 ## Bull Case
 
+US$65.38 on 8 December is ~13% above the note’s US$58.03 April reference. Do not capitalise one quarter’s spot price across the whole delivery book or assume a repeat of 2025’s Westinghouse Dukovany project contribution; the two businesses have distinct earnings calendars.
+
 - Re-contracting wave drives long-term uranium contract prices to $100–120/lb, pulling Cameco's average realized prices materially higher through 2027–2028 as legacy contracts roll off and new floor mechanisms step up
 - Uranium spot breaks $100/lb sustainably as Kazatomprom cuts, mine restart delays, and Russian sanctions compress available supply
 - AI data center nuclear commitments (Meta 6.6 GW, Microsoft TMI restart, Amazon/Google SMR investments) create multi-decade demand visibility independent of geopolitics
@@ -175,6 +180,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 
 ## Bear Case
 
+If mine output disappoints as nearby uranium tightens, replacement purchases consume the same price rise being underwritten as upside. Conversely realised contract pricing can protect a producer in a spot decline, so an isolated spot correction is not a thesis break.
+
 - Geopolitical de-escalation collapses the energy sovereignty premium; Hormuz reopens, oil normalizes, and the political urgency for nuclear buildout fades
 - Kazatomprom reverses planned production cut, flooding the market with low-cost ISR uranium; Kazakhstan returns to 100%+ of subsoil use agreement levels
 - SMR deployment timelines slip by 3–5 years (NuScale already restructured once), reducing near-term demand growth and undermining Big Tech nuclear commitments
@@ -185,6 +192,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 - Nuclear regulatory/permitting headwinds: NIMBY opposition, NRC licensing delays, or a reactor safety incident reverses public/political sentiment
 
 ## Catalysts
+
+No dedicated trigger section. Compare realised price less attributable production/purchase cost with the next delivery cohort, cash after inventory purchases and Westinghouse distributions separately; the monitoring status is not a live portfolio position.
 
 - **Q1 2026 earnings** (April 30, 2026): production execution, contract pricing, and Westinghouse EBITDA are the key metrics
 - **Long-term contract price breaching $100/lb**: would signal the re-contracting wave has reached escape velocity
@@ -330,3 +339,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: uranium’
 
 ### 2026-11-12
 - [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]]: Supports Bull Case/Insight #1 re-contracting wave with numbers; disconfirming check (aggregate utility contracting volumes) not addressed; Key Metrics LT contract $90→$99/lb; still no Conviction Triggers section — conviction unchanged (medium).
+
+### 2026-12-09
+- Underwriting review: replaced spot-price translation with contract-margin and inventory coverage tests — conviction unchanged.

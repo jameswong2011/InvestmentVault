@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -35,6 +35,8 @@ The industry passed through four regimes, each defined by who controlled the dis
 
 ## Competitive dynamics
 
+Netflix’s Thanksgiving Eve NFL game averaged 16.5m US viewers and peaked at 19.9m according to the Nielsen measurement it published on 1 December. That demonstrates delivery of a broad live audience to advertisers; it says nothing about revenue per viewer or whether the same households will still subscribe in January, the two conditions that would justify bidding more aggressively than a linear network for the next package. [Netflix/Nielsen event figures](https://about.netflix.com/en/news/nfl-thanksgiving-eve-game-draws-16-million-us-viewers)
+
 The industry sorts into three tiers defined not by subscriber count but by whether streaming is a standalone P&L, an ecosystem feature, or an adjacent attention utility operating outside SVOD economics.
 
 **Tier 1: Structurally profitable pure-play (n=1).**
@@ -67,6 +69,8 @@ These operators can't be evaluated on streaming P&L alone. Disney's 10–11.5% D
 **Churn differential remains the durable moat.** Netflix 1.8% monthly vs Disney+ 5.5% vs Max 6–7% vs Peacock 7.4% vs Apple TV+ 6.5–7%. 23% of US streaming subscribers are "serial churners" (3+ cancellations in 2 years), generating 38% of gross adds and 40% of cancellations. Netflix's structural immunity, a product of library depth, recommendation algorithm compounding, daily-habit formation with no natural completion point, and the ad-tier as downgrade safety valve, is the most underappreciated asset in the sector.
 
 ## Monetization architecture
+
+An event impression, an ad-tier monthly active viewer and a paying household are separate denominators. Netflix reported over 250m global monthly active ad viewers in May; applying a US football CPM to that audience mistakes global reach for sold US impressions and ignores ad load, fill and rights costs. [Netflix Upfront](https://about.netflix.com/en/news/netflix-upfront-2026-get-closer)
 
 Video streaming now runs on three distinct monetization engines, each with separate unit economics, capital requirements, and competitive dynamics. Platforms that operate only one engine face structural ceilings.
 
@@ -210,11 +214,13 @@ Legacy rollups created the current content-library concentration:
 
 ## Investor heuristics
 
+We would compare realised sponsorship and ad receipts plus the contribution from subscribers retained after the holiday against rights and production costs. A high peak audience alongside a weak repeat bid from advertisers or no improvement in retention would favour selective event rights over a full-season portfolio.
+
 **What consensus prices in:**
 
 1. **Streaming has matured; growth is subscriber × ARPU rather than subscriber-count expansion.** Netflix traded at ~32x forward P/E in April 2026 and ~17x by December 2026 (thesis Key Metrics) despite a 34.6% Q3 margin, with 2030 targets of $80B revenue / 38.5% margin the embedded bar; Disney DTC at 11.5% FY2026 margin with a path to 12–15% (no longer verifiable from FY2027, when supplemental SVOD operating income disclosure ends); Paramount–WBD management targets at least $6B of synergies and mid-20s adjusted EBITDA margins, which sell-side extends into combined DTC margins in the 12–18% range by 2027–2029.
 2. **The password-sharing harvest is largely complete.** Netflix added ~50M paid households 2023–2024; Disney and Max are 6–18 months into their rollouts; incremental upside from enforcement priced as 20–30% remaining rather than 2x.
-3. **Advertising scales linearly with ad-tier adoption.** Netflix $9B 2030 trajectory modeled into consensus, with the 2026 leg already trimmed from $3B to ~$2.7B in October 2026; Disney DTC ad revenue $4–5B; Amazon Prime Video CTV revenue at $3B+ tied to retail-media layer.
+3. **The consensus case assumes ad revenue scales with ad-tier adoption; geography, fill and realised CPM can break that relationship.** Netflix $9B 2030 trajectory modeled into consensus, with the 2026 leg already trimmed from $3B to ~$2.7B in October 2026; Disney DTC ad revenue $4–5B; Amazon Prime Video CTV revenue at $3B+ tied to retail-media layer.
 4. **Consolidation is a margin tailwind, not a risk.** Netflix's WBD walkaway + Paramount Skydance–WBD combination + Disney's Hulu full control collectively reduce scripted-content bidding wars, Hollywood wage inflation, and force synergy savings through the system.
 5. **Sports rights inflation continues but at sustainable rates.** 2026 streaming sports spend $14.2B / +7% YoY; expected to reach ~$18B 2028 supported by ad-inventory monetization and churn reduction.
 6. **YouTube is a threat but not an existential one.** Consensus models Netflix and Disney as primary SVOD competitors with YouTube as adjacent attention rather than direct.
@@ -261,3 +267,6 @@ Legacy rollups created the current content-library concentration:
 
 ### 2026-12-03
 - Refreshed: Paramount Skydance–WBD closed 6 Oct 2026 ($87B gross debt, ≥$6B synergy target); Netflix Q3 margin 34.6% but FY2026 ad revenue cut to ~$2.7B from ~$3B and H1 view hours only +2%; Disney SVOD 11.5% FY2026; Peacock profitable — Netflix-vs-field margin gap holds, ad and engagement legs weaken the sector view at the margin
+
+### 2026-12-09
+- Netflix/Nielsen: 16.5m average US Thanksgiving Eve viewers; event contribution and retained households undisclosed.

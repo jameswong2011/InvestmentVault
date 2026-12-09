@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 sector: Online Gambling
@@ -69,6 +69,8 @@ sector: Online Gambling
 - **Prediction markets encroaching** on the bottom of the funnel: Kalshi's $25M fee revenue in four days during March Madness 2026 and DKNG stock -32% YTD by April reflected direct attention/wallet diversion; by Q3 2026 the damage had moved into the P&L, with DraftKings guiding Predictions to immaterial 2026 revenue after promotions and FanDuel's US adjusted EBITDA down 94% to $3M, so the duopoly is paying to defend share in a channel where state-licence scale buys nothing.
 
 ## Product level analysis
+
+Kambi’s [Allwyn source-code agreement](https://www.kambi.com/investors/news-pr/kambi-to-power-allwyns-sportsbook-technology-consolidation-in-source-code-licensing-agreement/) creates a third economic model between outsourced operation and an internally written sportsbook. Allwyn buys a shorter development timetable and control of its stack; Kambi expects €45–50m of operating profit across 2027–31, roughly 40% in 2027 and 20% in 2028. At the midpoint those two years contribute about €19m and €9.5m respectively, a front-loaded licence profile that should not receive the multiple of a recurring odds feed.
 
 **Sports betting platforms (turnkey)** provide end-to-end sportsbook infrastructure: odds compilation, trading, risk management, player wallet, regulatory compliance, UI. Analogous to "full Shopify."
 - **Kambi Turnkey Sportsbook** (B2B, ~40+ partners, 50+ markets): odds from live liquidity pool of €17B+; Bet Builder (native SGP, 22% pre-match bets at 2022 WC, 31% at Euro 2024, 57% at 2024 Nations League finals, ~50% at Super Bowl LIX).
@@ -202,6 +204,8 @@ Operator response: pass-through to consumers (FanDuel/DraftKings $0.50 Illinois 
 
 ## Investor heuristics
 
+For the [€46m Q3 revenue print](https://www.kambi.com/investors/news-pr/kambi-group-plc-q3-report-2026/), tournament activity and trading outcomes affect what the operator pays on the existing book, whereas a feed win adds potential future revenue. We would compare profit after stripping out the Allwyn licence contribution against revenue lost on departing turnkey clients through FY27, then check whether retained feed customers buy more sports or jurisdictions without price concessions. Rising profit driven solely by recognition of the licence would leave the replacement question open.
+
 **Consensus (priced-in) narratives:**
 1. **"Vertical integration is the only viable model"**: anchored on DraftKings/SBTech execution; discounts modular component value.
 2. **"FanDuel + DraftKings are structural duopoly"**: 78% GGR share extrapolated to all state-expansions; implies near-zero value for tier-2 operators and B2B providers.
@@ -214,7 +218,7 @@ Operator response: pass-through to consumers (FanDuel/DraftKings $0.50 Illinois 
 
 - **The duopoly is less durable than headline share suggests.** FanDuel 44% / DraftKings 34% of GGR but only ~72% of handle in mature states like NJ, and the 28% tail includes profitable niche operators (Rush Street, Hard Rock, Caesars digital) that consensus treats as zeroes. Kalshi/Polymarket disruption cuts both ways: if federal preemption holds, the duopoly's state-licence moat depreciates; if states win, DKNG Predictions and FanDuel's future event-contract products get squeezed.
 - **iGaming is the growth vertical, not sports betting.** Flutter FY25: iGaming +27% vs. sports betting +10%; BetMGM FY25: iGaming $1.83B (+24%) vs. online sports $903M (+63%, but off lower base); AGA Q3 2025 US iGaming +30% YoY. Only 8 US states legal iGaming vs. 38 sports betting: 5× the per-capita revenue in legal states. Next legalisation wave (Illinois, Massachusetts, New York, Pennsylvania expansions) could add $5-10B US iGaming GGR by 2028. Evolution AB (Stockholm, ~$20B market cap at April 2026) and Playtech underappreciated relative to this trajectory. Q3 2026 weakens the same-state leg (US iGaming +8% at FanDuel, +2.1% at DraftKings, no new state in 2026), leaving the case on the 2027 legislative calendar and UK-style share gains (Entain UK online gaming +17%).
-- **Modular B2B is growing, not declining.** FDJ UNITED boomerang, Hard Rock Digital Odds Feed+ (8 US states), Superbet/Coolbet/ComeOn signings, 15 new Kambi partnerships Q4 2025-Q1 2026: the tier-2/3 operator TAM is expanding, not contracting. Scale operators buy components (odds, trading, PAM, content) even when owning the full stack. Revenue-share compression is real but offset by modular volume growth and fixed-fee/subscription pricing.
+- **Modular B2B is growing, not declining.** FDJ UNITED boomerang, Hard Rock Digital Odds Feed+ (8 US states), Superbet/Coolbet/ComeOn signings, 15 new Kambi partnerships Q4 2025-Q1 2026: the tier-2/3 operator TAM is expanding, not contracting. Scale operators buy components (odds, trading, PAM, content) even when owning the full stack. Modular volume and subscriptions can offset revenue-share compression; signed customers alone do not establish that the offset has occurred.
 - **AI-driven trading liquidity flywheel is genuinely moat-creating.** Kambi Tzeract prices on €17B+ pooled liquidity from 45+ operators, a dataset that standalone operators (outside Flutter/bet365) cannot replicate. Sportradar VAIX on 60M daily transactions. Operators buying algorithmically-modelled odds from smaller providers face structural pricing-accuracy disadvantage. This is less "commodity" than consensus assumes; closer to market-making on Nasdaq liquidity vs. building your own exchange.
 - **UK 40% RGD consolidates to scale players, not impairs industry.** Entain / Flutter / bet365 can absorb 90% pass-through and convert UK share from mid-tier operators (Evoke, Rank, Star Sports) who lack marketing and liquidity scale to maintain margins at the new tax level. Past tax-regime changes (Italy 2018-2020, France 2020-2023, Germany 2021) all consolidated share to top-3 operators. Bally's/Intralot bid for Evoke (£225M Dec 2025, agreed at £243M in June 2026) is the first visible acquisition inflection; Entain's Q3 2026 UK&I online NGR +14% under the 40% duty is consistent with share transfer to scale, though one quarter of one operator cannot yet separate share gain from sports results.
 - **The "BetMGM turnaround" is bigger than consensus credits.** FY25 $220M EBITDA vs. -$244M FY24 = $464M YoY swing; FY26 guide $300-350M (tracking the low end at Q3, adjusted EBITDA $86M, +112%, monthly actives -3%); $500M remains the medium-term target. Entain's 50% stake materially de-risked, yet ENT fell from -15% YTD (April 2026) to -42% YTD (429p, 15 October 2026) as Brazil and the prediction-market de-rating swamped the BetMGM delivery, widening the gap. BetMGM profitability was supposed to be 2027-2028 base case; arriving 2025 compresses Entain bear narrative.
@@ -257,3 +261,6 @@ Operator response: pass-through to consumers (FanDuel/DraftKings $0.50 Illinois 
 
 ### 2026-12-02
 - Refreshed: H2 2026 shocks integrated (Brazil online betting ban 25 Sep, Kalshi $40B / Polymarket $21B, circuit split + NJ cert petition, FLUT third FY26 cut to $2.495B EBITDA, DKNG FY26 EBITDA $175-275M, Evoke agreed to Bally's Intralot at 52p), April prices dated — sector view weakened: duopoly is now paying a prediction-market subsidy and LatAm licences proved revocable
+
+### 2026-12-09
+- Allwyn licence and Kambi Q3: separated front-loaded licence profit from recurring modular revenue — customer wins establish demand, not replacement margins.

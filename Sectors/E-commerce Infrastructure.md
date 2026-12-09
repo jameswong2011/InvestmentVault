@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -82,9 +82,11 @@ Global ecommerce reaches $6.88T (21.1% of retail) in 2026, growing ~7% on a base
 
 ## Competitive dynamics
 
+Shopify’s Black Friday–Cyber Monday customers generated $18.1bn of merchant GMV, up 24%, while orders attributed to AI channels were 6.6 times last year’s level on 5.8 times the traffic. The first figure is platform-wide and the latter two are growth multiples on an undisclosed base; together they support wider discovery, without establishing how much checkout, merchant data or payment margin has moved to an agent. [Shopify holiday report](https://www.shopify.com/news/bfcm-data-2026)
+
 Five structural competitive dynamics define the sector in 2026:
 
-**1. Shopify is gaining share in every tier it competes in, while every non-Shopify hosted incumbent is shrinking, flat, or going private.**
+**1. Shopify is gaining distribution across merchant sizes; website counts and holiday GMV alone do not establish share gains in every tier.**
 
 | Platform | 2025 Revenue | Growth | Net Retention | Market Position | Trajectory |
 |---|---|---|---|---|---|
@@ -101,7 +103,7 @@ Five structural competitive dynamics define the sector in 2026:
 
 ### Market share trajectory and the cost-to-replicate moat
 
-Shopify's share trajectory is monotonic across every tier the platform competes in; secondary platforms' trajectories are flat-to-down. The divergence is widening because the cost of matching Shopify's product velocity is rising faster than smaller platforms can fund it.
+The website and enterprise series point to broader Shopify adoption, but they use different denominators and do not identify GMV share within each tier. The divergence is widening because the cost of matching Shopify's product velocity is rising faster than smaller platforms can fund it.
 
 | Tier | Shopify position 2025–26 | Closest competitor trajectory |
 |---|---|---|
@@ -209,6 +211,8 @@ Social commerce is structurally bifurcated by checkout architecture, not audienc
 > **Response:** Shopify's share gain is monotonic across every tier (26.2% all websites / 28.8% top 1M / 29% US / Plus growing with +25% price hike absorbed); secondary platforms are flat-to-down. R&D spend gap (~5x vs Wix, ~19x vs BigCommerce, ~30x vs WooCommerce extensions) compounds via three vectors — feature integration scales superlinearly with surface area, AI-native engineering doubles per-engineer productivity (per Tobi Lütke), app-ecosystem network effects (~13,000 apps vs <1,000 elsewhere) — and the gap is widening, not narrowing. PE consolidation (Permira-Squarespace 2024, Newfold-YITH 2022) is the endgame for the mid-tier. See §Competitive dynamics → Market share trajectory and the cost-to-replicate moat.
 
 ## Product level analysis
+
+Shop Pay was used on 46% of orders over the same weekend, a checkout measure across all channels. A purchase discovered in a chat interface and completed with Shop Pay can count in both series; treating AI orders as lost storefront orders or treating Shop Pay adoption as autonomous purchasing would give opposite answers from the same transaction. [[Macro & Technology/Agentic Internet]]
 
 **Shopify: the integrated OS (emphasis: SHOP-centric)**
 
@@ -456,6 +460,8 @@ DTC brands in beauty, fashion, wellness most exposed to TikTok-first launch dyna
 
 ## Investor heuristics
 
+The next useful disclosure is agent-completed GMV as a share of merchant GMV, with checkout ownership and payments attachment for that cohort. For the held Cloudflare position, the intervening step is a metered access or merchant-security fee; merchant GMV by itself earns Cloudflare nothing.
+
 ### Consensus view on the sector (December 2026)
 
 The consensus has rotated since April, when it priced storefront disintermediation, towards pricing growth fade at scale; five frames carry the positioning, each with internal tensions creating mispricing opportunities:
@@ -573,3 +579,6 @@ The consensus has rotated since April, when it priced storefront disintermediati
 
 ### 2026-12-03
 - Refreshed: Q3 2026 data (SHOP rev +32%/GMV +29% decelerating, AI orders 3.3x), Instant Checkout reframed as scale-back, Stripe PayPal bid abandoned, TikTok Shop tracking >$100B, tariffs/SAP passed — strengthened on agentic/payments, tempered by GMV fade + lending delinquency.
+
+### 2026-12-09
+- Shopify holiday results: AI referrals accelerated, autonomous GMV and rail ownership remain undisclosed.

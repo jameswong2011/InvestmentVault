@@ -15,6 +15,11 @@ quartr_id: 4705
 
 ## Summary
 
+AMD reported record Q3 results and guided to roughly $17bn of Q4 revenue, with the first HPE Helios systems announced for Vultr. That establishes a commercial distribution route outside the anchor deals; it does not establish workload parity with Rubin, contracted utilisation or the margin retained after customer warrants. At $418.96, a 35× earnings case requires about $11.97 per diluted share, so the economics of share won matter as much as its extent. [Primary disclosure](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results)
+
+### Earlier underwriting and dated assumptions
+
+
 AMD is the sole merchant full-stack alternative to Nvidia at a moment when every hyperscaler has concluded it cannot afford single-source GPU dependence. The OpenAI 6GW deal and Meta 6GW deal signed inside 5 months were engineered by customers who needed a duopoly to restore pricing leverage against Nvidia, not won on hardware merit. AMD traded 10% of its equity (OpenAI warrant at $0.01 over 160M shares) to lock itself in as the structural second source, converting a GPU supply contract into a decade-long capital alignment. At ~$761B market cap and ~57x forward P/E the stock has pulled back from the July ~$910B / 75x print that sat in its own 2028 bull-case zone two years early, but 57x is still flawless-execution pricing: continued EPYC share capture (41% Q2 2025 tracking toward parity with Intel), and ROCm reaching effective CUDA parity by H2 2026, each individually plausible, the combination tight. The non-consensus case is that the hyperscaler-initiated diversification mandate is structurally mispriced as a cyclical market-share trade when it is actually a durable rewiring of AI infrastructure procurement. The bear case is that the OpenAI warrant is dilution, the MI400 is one generation behind Rubin, the ROCm asymptote is farther than disclosed, and the valuation embeds a second-source premium that vanishes the moment Nvidia cuts prices.
 
 ## Key Non-consensus Insights
@@ -97,6 +102,11 @@ AMD designs and licenses x86 CPUs, discrete GPUs, AI accelerators, DPUs, and FPG
 
 ## Key Metrics
 
+**9 December review.** [AMD price history](https://finance.yahoo.com/quote/AMD/history/): USD 418.96 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/AMD/financials/), twelve months to 2026-09-30: operating revenue USD 45.4bn, operating income USD 8.05bn (17.7% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/AMD/cash-flow/) was USD 7.06bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$761B | Implied ~$467/share ($761B ÷ ~1.63B diluted shares), below the July $560 print and well above the Apr $278 mark |
@@ -116,6 +126,8 @@ AMD designs and licenses x86 CPUs, discrete GPUs, AI accelerators, DPUs, and FPG
 Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier: Gate 1 passes (GPU/custom/AI/ROCm/rack feed), Gate 2 fails because Helios/MI400 and the OpenAI/Meta second-source story already sit in the ~68x. [MC-2] Professional-manager, not founder: Su CEO Oct 2014 / Chair Feb 2022; 4.31M shares (0.26%) as of the 19 Mar 2026 DEF 14A; single class, no FY2025 related-party. CEO mix 96% at-risk / 67% PRSUs on relative TSR vs S&P 500 plus EPS-growth modifier; no ROIC or product-volume metric; 2022 PRSUs paid 96.84% of target. 10b5-1 plan adopted 9 Sep 2025; Su sold 125k-share lots through 2026 (10 Jun 2026, $57.6M) with no open-market buys. Guido CCO buys Feb/May 2025 (~$1.5M) are not a clustered-CEO catalyst. [MC-7] Product/functional P&L (Norrod Data Center; Huynh Computing & Graphics; Client+Gaming combined Q1 2025); ~31k employees YE2025 vs ~26k YE2023 after a Nov 2024 4% cut. [MC-5] Talent gravity vs NVDA is the test: Levels.fyi US SWE median ~$215k AMD vs ~$340k NVDA (Aug 2026); Glassdoor CEO approval 95% (97% Mar 2024) vs Jensen 99%. SemiAnalysis Jul 2026: Su answers email and replaced software-committee leadership; CI clusters still yanked from vLLM, gating ETAs missed. [MC-6]/[G-10] No founder-control entropy fighter at 31k after Xilinx/ZT/Silo; ROCm/Helios software is the new-venture the 68x already prices. Swing: software-org conversion of the AI feed, not another Su-halo re-rating.
 
 ## Bull Case
+
+Benchmark the total cost to complete the same production task on an accepted cluster, including porting, networking and customer support. A second independent customer expanding an existing installation at less onerous warrant terms would demonstrate leverage from the initial subsidy.
 
 **Price target framework**: If AMD captures 15% AI GPU share by end-2027 on a $400B AI accelerator TAM, AI revenue alone is $60B. At 55% gross margin and 35% operating margin, AI operating income is ~$21B. Combined with $30B of CPU/client/embedded operating income at mid-cycle, total operating income is $50B+. At a 30x multiple (derate from current on scale normalization), market cap is $1.5T, up >3x from $453B over 2–3 years.
 
@@ -137,6 +149,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 
 ## Bear Case
 
+A hyperscaler can use AMD as a credible alternative to negotiate with Nvidia without moving the workloads that generate the best margins. Rack deliveries and the equity issued to win them can grow together while earnings per original share lag.
+
 **Downside scenario**: AMD ships MI450 into a Rubin/GR200 market, OpenAI warrant overhang compounds dilution, ROCm plateaus at 85% CUDA parity without crossing the training threshold, ASIC inference share (Google TPU, Trainium, Groq) scales faster than AMD's merchant GPU share, EPYC share gains slow as Intel 18A ships, and the 38x forward P/E derates to sector median 25x as growth rate decelerates.
 
 **Drivers that cause this**:
@@ -153,6 +167,10 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 - **Software composability still gates Helios displacement**: SemiAnalysis Advancing AI + BEP reads: ConnectX-7/llm-d parity missed, Helios MI455X ramp "hellish," +15% spec lead vs Vera Rubin decays under NVIDIA's adaptive-compression marketing and unverified software drop ([[Research/2026-07-25 - AMD Advancing AI CUDA Moat Helios - deep-dive]], [[Research/2026-07-27 - AMD NVDA BEP Helios 15pct Spec Lead Decay - deep-dive]]). Financing warrants (OpenAI/Meta) validate second-source demand; they do not close the CUDA production-cost gap.
 
 ## Catalysts
+
+Reconcile MI-series revenue, EPYC contribution and customer incentives with Q4 guidance; system sales through an OEM cannot stand in for a three-way MLPerf, ROCm deployment and customer capacity test.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 | Date | Catalyst | Direction |
 |---|---|---|
@@ -192,6 +210,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 - **Venice server-CPU volume capped by 2.5D packaging, not demand (added 2026-11-25, unconfirmed chatter):** industry whispers say AMD's rumoured 6M-unit 2027 Venice target is too high because 2.5D packaging is the bottleneck, with SPIL building a dedicated EFB line under a capacity reservation [1×: Semi Doped 'unconfirmed industry whispers']. Adjacent to but not the CoWoS-allocation LOW leg ([[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]]).
 
 ## Conviction Triggers
+
+The dated third-hyperscaler ≥2GW leg by Q3 is not proved by the Vultr announcement; benchmark parity and Meta production training on ROCm are independent requirements. A miss on HIGH does not demonstrate the contractual cuts, allocation loss or benchmark shortfall required for LOW.
 
 → **HIGH if**: MLPerf Training v5.0 shows MI455X within 10% of Rubin GR200 on Llama 5-class training workloads, **AND** Meta publicly confirms Llama 5 production-trained on ROCm, **AND** a 3rd hyperscaler (Google, AWS) signs a commitment ≥2GW by end Q3 2026. (Any 2 of 3 qualifies as conviction strengthened; all 3 triggers HIGH.)
 
@@ -315,6 +335,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 - [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]] — Damnang 3 Dec: PQC money sits in silicon (secure elements, TPM, RoT, HSM) not already-hybrid software; Cloudflare >65% hybrid ML-KEM already shipped; Marvell in OCP server-HSM working group; NSA AI-cryptanalysis premise undisclosed
 - [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]] — SemiAnalysis 3 Dec: Amazon to sell Annapurna silicon — Trn3SR SRAM decode 'no longer needs Cerebras', Graviton vs Vera/x86 cost-per-core, Trainium4 8x HBM4 12-Hi, Astera Scorpio/Leo/Aries content; NVLink Fusion option on Trainium4
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: 2027 GPU accelerator growth ~30% vs NA CSP ASIC +85%; possible next-gen ramp delays and SEA shipment limits
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: AMD acquires Robotec.ai (Warsaw robot simulation on AMD hardware) [2 sources: AMD, SiliconANGLE]
+- [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems names AMD GPUs among those it retrofits with diamond thermal interfaces; vendor-reported
 
 ## Log
 ### 2026-11-26
@@ -570,3 +592,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 - [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]]: Caliptra co-designer; PQC is a spec item for 2027+ server platforms — neutral to mildly positive — conviction unchanged (medium).
 - [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]]: Lowest BOM per core does not protect against a hyperscaler selling at ~30% vs ~65% margin (Meta Graviton deal); Zen 6 Venice expected to retake EDA lead — challenge confined to cloud-native cost-per-core — conviction unchanged (medium).
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]]: GPU growth ~30% vs ASIC +85% in 2027 and possible next-gen ramp delays — mild headwind to merchant GPU share — conviction unchanged (medium).
+
+### 2026-12-09
+- Underwriting review: commercial Helios route established, not the named scale or performance evidence required by HIGH — conviction unchanged.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Robotec.ai is a small robotics-software tuck-in — low signal, no trigger touched — conviction unchanged.
+- [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]]: AMD cited only as a retrofit platform; MLPerf, take-or-pay and CoWoS allocation triggers untouched — conviction unchanged.

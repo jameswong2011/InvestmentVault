@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc, hobby, tabletop, wargaming, miniatures, trading-cards, board-games, TTRPG, IP-monetization, GAW, Games-Workshop]
 status: active
 ---
@@ -90,6 +90,8 @@ The modern tabletop hobby industry has six distinct eras, each defined by a shif
 - **Aug–Nov 2026**: Gen Con (74,000) and Spiel Essen (~230,000) set attendance records; Hasbro Q3 Magic revenue reaches a record $616.1M (+34%); Asmodee Q2 FY26/27 net sales €551.8M (+36.8%); CMON seeks up to $17.5M from outside investors as its rights issue falls short.
 
 ## Competitive dynamics
+
+Games Workshop’s [8 December trading statement](https://investor.games-workshop.com/news-posts/tradingupdate081226) puts first-half core revenue at no less than £345m versus £316.1m, about 9% growth at the floor, with licensing at no less than £16m against £16m and pre-tax profit at no less than £150m against £140.8m. These are lower bounds at actual exchange rates, not final segment results. At the disclosed floors the improvement comes from the tabletop business, which is stronger evidence for the economics of the new edition than for a revaluation of the screen and games licences.
 
 The sector's competitive structure is best mapped as **six interconnected sub-segments**, each with distinct economics, moat profiles, and AI/tariff exposure. Cross-segment players (Asmodee, Hasbro) extract rent across multiple segments; pure-plays (Games Workshop, Paizo) dominate one segment with unique depth.
 
@@ -188,7 +190,7 @@ The 2025 tariff shock kneecapped crowdfunding: CMON halted all future campaigns;
 
 ### Games Workshop — the vertically integrated miniatures monopoly
 
-**Warhammer 40,000 (11th Edition, launched June 2026; 10th Edition ran June 2023 to 2026)**: Sci-fi wargame set in the 41st millennium. The 11th Edition launch box became GW's biggest ever; its repurchase wave lands in the H1 FY26/27 results due January 2027. 20+ factions (Space Marines, Orks, Aeldari, Chaos, Tyranids, Necrons, Adeptus Mechanicus, T'au, etc.). Each codex on a ~3-year refresh cycle drives faction-specific repurchase. 10th Edition launch generated GW's best single sales month in company history at the time. Leviathan launch box (Space Marines vs Tyranids) sold out globally on release week.
+**Warhammer 40,000 (11th Edition, launched June 2026; 10th Edition ran June 2023 to 2026)**: Sci-fi wargame set in the 41st millennium. The 11th Edition launch box became GW's biggest ever; the December trading update captures its launch half; the January results may give channel detail but will not separately establish repeat purchases. 20+ factions (Space Marines, Orks, Aeldari, Chaos, Tyranids, Necrons, Adeptus Mechanicus, T'au, etc.). Each codex on a ~3-year refresh cycle drives faction-specific repurchase. 10th Edition launch generated GW's best single sales month in company history at the time. Leviathan launch box (Space Marines vs Tyranids) sold out globally on release week.
 
 **Warhammer Age of Sigmar (4th Edition, launched June 2024)**: Fantasy wargame replacing the 2015 "End Times" reboot. Skaventide starter box (Stormcast Eternals vs Skaven) + 24 new Stormcast + 50 new Skaven including long-awaited Warplock Jezzails. The Ruination Chamber re-positioned Stormcast Eternals away from gold-armored heroes toward grittier, "reforging cost their humanity" aesthetics.
 
@@ -388,6 +390,8 @@ The Nov 2025 mega-leak collapsed marginal file-access cost for GW IP to effectiv
 
 ## Investor heuristics
 
+The useful comparison after an edition launch is a retailer’s second order of models and hobby supplies against the initial order of launch boxes. January’s interim report (scheduled 12 January) can establish channel performance and margin, but even a strong sell-in does not settle how many new players stay: if trade orders weaken after restocking while licensing temporarily lifts group profit, the evidence for recurring hobby spend would weaken before consolidated earnings do.
+
 ### Consensus narrative
 
 Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer discretionary category with pockets of premium brand value, undermined by 3D printing, AI commoditization, and tariff volatility**. This frame drives:
@@ -504,3 +508,6 @@ Current market sentiment treats hobby & tabletop gaming as a **cyclical consumer
 
 ### 2026-12-03
 - Refreshed: FY25/26 actuals (GW licensing £32.9M −37%, core +10.9%; Asmodee +25.9% organic, 0.9x leverage; Pokémon ¥531B; Magic Q3 2026 $616M), SCOTUS IEEPA ruling → 37.5% Section 301 on China — sector view unchanged: GW core moat confirmed, licensing and TCG-cycle risk now the swing factors.
+
+### 2026-12-09
+- 8 December trading update: first-half core revenue floor rose ~9% versus last year — core demand strengthened; post-launch retention untested.

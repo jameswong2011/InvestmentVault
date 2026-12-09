@@ -14,6 +14,11 @@ quartr_id: 20576
 
 ## Summary
 
+
+Circle reported $207m of other revenue, but $182m was recognition from an ARC token presale. Excluding that item leaves $25m: the quarter provides evidence that investors will fund a network launch, much less evidence that end users pay recurring fees to settle on it. Reserve income fell 8% to $658m as a 61bp reduction in reserve yield outweighed 8% growth in average USDC. [Circle Q3 earnings release](https://s206.q4cdn.com/265218871/files/doc_earnings/2026/q3/earnings-result/3Q26-Earnings-Release.pdf#page=4).
+
+### Earlier underwriting and evidence
+
 USDC issuer ($60-79B in circulation, ~25% stablecoin market share) priced as a rate-sensitive financial institution at ~$49.52/share (~$12.7B market cap, down from ~$21B at thesis creation): 99% of $2.7B FY2025 revenue from reserve interest income. The non-consensus thesis: Circle is executing a deliberate transition to fee-based payments infrastructure, mirroring Visa's evolution from bank-dependent settlement to independent network economics. Five converging catalysts are underappreciated: (1) August 2026 Coinbase revenue-sharing renegotiation, the first post-IPO opportunity to claw back the $908M/year Coinbase tax with CPN and direct bank leverage; (2) CPN launched April 8, 2026 with Santander, Deutsche Bank, SocGen, Standard Chartered as first institutional on-ramp to stablecoin-settled cross-border payments; (3) x402 protocol with 99% of AI agent payments settling in USDC and 75M+ transactions on Base/Solana, bypassing Coinbase entirely; (4) EURC capturing 41-70% of euro stablecoin share post-MiCA, making Circle the only dual-currency regulated stablecoin issuer globally; (5) Hashnote/USYC acquisition ($2.2B supply, overtook BlackRock in tokenized treasuries). Conviction medium; upgrade to high on successful Coinbase renegotiation and CPN volume traction.
 
 ## Key Non-consensus Insights
@@ -259,6 +264,11 @@ Cross-border correspondent banking: 3-5 day settlement, $25-50 per retail transf
 
 ## Key Metrics
 
+**9 December review.** [CRCL price history](https://finance.yahoo.com/quote/CRCL/history/): USD 46.42 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/CRCL/financials/), twelve months to 2026-09-30: operating revenue USD 2.85bn, operating income USD 342m (12.0% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---|---|
 | **Stock Price** | $49.52 | April 14, 2026; IPO at $31 (June 5, 2025) |
@@ -286,6 +296,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (stable
 
 ## Bull Case
 
+
+At [USD 46.42 on 08 December](https://finance.yahoo.com/quote/CRCL/history/), a defensible platform premium would come from recurring payment or infrastructure fees and more balances retained on Circle-controlled distribution. Either can improve earnings without needing both higher rates and a permanently favourable split with Coinbase; a presale recognised at launch cannot be capitalised at a recurring-software multiple.
+
 Circle becomes the "Visa of internet-native money": a network-economics business earning fee-based revenue on global payments infrastructure built atop USDC/EURC.
 
 **Revenue model transformation (2-3 year horizon)**:
@@ -300,6 +313,9 @@ Circle becomes the "Visa of internet-native money": a network-economics business
 **Price path**: If fee-based revenue reaches $500M-$1B within 3 years and the market re-rates Circle from financial institution (8-12x earnings) to payments infrastructure (20-30x earnings), the stock could reach $200-300+, a 2-3x from current levels. Bernstein's $190 target reflects partial execution.
 
 ## Bear Case
+
+
+Subtracting the $182m presale from $317m of adjusted EBITDA gives a $135m sensitivity before any associated cost or tax adjustment, not a company measure. A valuation model annualising the reported quarter would effectively assume a similar token monetisation every quarter while leaving the yield exposure in place.
 
 Circle remains a leveraged bet on interest rates with a permanently value-destructive Coinbase dependency.
 
@@ -316,6 +332,11 @@ Circle remains a leveraged bet on interest rates with a permanently value-destru
 **Price path**: In the bear case, CRCL trades to $40-60, a 40-60% decline, reflecting financial institution multiples on compressed interest income.
 
 ## Catalysts
+
+
+Track recurring non-reserve income separately from token proceeds, net revenue after distribution per average dollar of USDC, and transactions that generate a fee. The original upgrade condition couples a Coinbase renegotiation with payment-network volumes; Q3 does not establish both. No formal LOW/CLOSE rule is recorded.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 | Catalyst | Timeline | Expected Impact |
 |---|---|---|
@@ -455,3 +476,6 @@ Circle remains a leveraged bet on interest rates with a permanently value-destru
 
 ### 2026-12-03
 - Metrics synced: 3 clusters updated across 4 locations in 3 sections (all via refreshed Key Metrics table). Largest: Derived: Coinbase equity stake value reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Circle Q3 earnings release: removed token-presale recognition from the recurring monetisation case — conviction unchanged; see the revised case and catalyst assessment.

@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc, semiconductors, NAND, flash, storage, memory]
 status: active
 sector: Semiconductors / Memory
@@ -77,14 +77,14 @@ The current cycle is the first NAND supercycle where peak-margin profits are NOT
 
 | Stage | Mechanism | Lag to next stage | State at April 2026 | State at December 2026 |
 |:------|:----------|:-------------------|:--------------|:--------------|
-| 1. Capex commitment | Producer board approves wafer/layer additions | 12–18 mo (brownfield), 24–36 mo (greenfield) | Underinvested: Samsung NAND capex flat at ~$2B; no greenfield until H2 2028 | Re-entry signals without POs at scale: Samsung P5 Phase 2 V10 line (~mid-2028), SK hynix M17 Cheongju NAND (Dec 2028), Kioxia K3 (FY2029), Solidigm $45B US fab gated on a Dalian licence; Morgan Stanley cut 2027 NAND WFE |
+| 1. Capex commitment | Producer board approves wafer/layer additions | 12–18 mo (brownfield), 24–36 mo (greenfield) | Underinvested: Samsung NAND capex flat at ~$2B; no greenfield until H2 2028 | Re-entry signals without POs at scale: Samsung P5 Phase 2 V10 line (~mid-2028), SK hynix M17 Cheongju NAND (Dec 2028), Kioxia K3 (FY2029), Solidigm’s proposed $45B New York NAND complex subsequently dropped, not included in capacity; Morgan Stanley cut 2027 NAND WFE |
 | 2. Bit supply growth | Layer adds + new wafers ramp | 1–2 quarters to ASP impact | 15–17% YoY vs 20–22% demand growth (deficit widening) | 2027E supply +25–30% (TrendForce) vs demand +23% (Morgan Stanley), driven by conversions not greenfield |
 | 3. Contract ASP reset | LTAs renegotiate, spot reprices | 1–2 quarter lag to margins | Q2 2026: +70–75% QoQ spot, +30–40% QoQ LTA | Q4 2026 +8–13%, Q1 2027E 0 to −5%; consumer spot −20%+ in a month (Nov 2026) |
 | 4. Margin realization | Operating leverage flows through | Feeds Stage 1 within 1–3 quarters | Peak GMs (50–65%); historically funded next Stage 1; broken this cycle | GMs far above the April frame: SanDisk ~85% GM (Sep quarter, guided flat), Kioxia 80.4% OPM (Jul–Sep); plateau, not yet rollover |
 
 **The historical reflexive loop**: Stage 4 peak profits funded Stage 1 next-cycle capex, creating Stage 2 oversupply 12–24 months later that crashed Stage 3 ASPs. Every prior NAND cycle ended this way (2008, 2012, 2015, 2018, 2023).
 
-**This cycle's broken feedback**: Samsung is allocating 90%+ of $73.2B capex to DRAM/HBM/foundry, leaving NAND structurally underinvested despite peak margins. HBM diversion replaces the historical reflexive overinvestment risk with a structural underinvestment trap. The supply-demand deficit is mathematically constrained to persist through 2028. That last sentence was written in April 2026 and the December evidence has broken it on the supply side rather than the demand side, since the peak margins were not recycled into greenfield fabs as the template predicted but were recycled into cheaper per-bit routes (layer migration at Xi'an and Dalian, YMTC's Phase III, Samsung's P5 Phase 2 re-entry) that arrive inside 12 months, and it is these, together with Chinese CSP eSSD order cuts and phone/PC unit declines, that TrendForce and Morgan Stanley use to move NAND into surplus during 2027 while HPE and Samsung still describe constraints into 2028.
+**This cycle's broken feedback**: Samsung is allocating 90%+ of $73.2B capex to DRAM/HBM/foundry, leaving NAND structurally underinvested despite peak margins. HBM diversion replaces the historical reflexive overinvestment risk with a structural underinvestment trap. Our April projection of an industry deficit through 2028 no longer holds on the supply side rather than the demand side, since the peak margins were not recycled into greenfield fabs as the template predicted but were recycled into cheaper per-bit routes (layer migration at Xi'an and Dalian, YMTC's Phase III, Samsung's P5 Phase 2 re-entry) that arrive inside 12 months, and it is these, together with Chinese CSP eSSD order cuts and phone/PC unit declines, that TrendForce and Morgan Stanley use to move NAND into surplus during 2027 while HPE and Samsung still describe constraints into 2028.
 
 ### NAND vs DRAM Cycle Structure
 
@@ -126,6 +126,8 @@ Even if every western producer announced new greenfield capex today, no new bits
 - **Goldman's 2028 NAND roll-over vs HPE's 2H28 constraint call (added 2026-11-25):** Goldman's HBM-led PT cuts rest on conventional DRAM and NAND prices rolling over in 2028; NAND has no HBM offset, so the read-across is sharpest here. HPE says NAND constraints last through at least 2H28 [1×: Goldman via Semi Doped; 1×: HPE via Semi Doped] ([[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]]).
 
 ## Competitive Dynamics
+
+9 December 2026. The first reversal is upstream: [TrendForce’s November wafer survey](https://www.trendforce.com/research/download/RP261130ZI) reported contract declines across its NAND wafer lines, with mid-capacity TLC hit hardest given limited exposure to enterprise SSDs. A raw wafer sold to a module maker with excess inventory clears in a different market from a qualified enterprise drive with an approved controller, firmware and service commitment; the former can fall before the latter reprices.
 
 ### Market Share (Q2 2026 Revenue)
 
@@ -202,7 +204,7 @@ The intuition that two simultaneous shortages should justify capex on both is co
 
 **Why this is structurally durable**: Even if HBM margins compressed from 60% to 50%, HBM ROIC would still exceed NAND ROIC because (a) HBM cycle amplitude is lower, (b) HBM has 3-player oligopoly pricing discipline vs NAND's 6-player fragmentation, and (c) HBM has near-monopolistic customer lock-in (each GPU SKU pre-qualifies specific HBM SKUs). The capex discrimination is rational at every plausible HBM margin scenario above ~35%.
 
-**Practical implication for NAND thesis**: The NAND supply deficit is mathematically protected as long as HBM margins exceed ~35%. Below that threshold, Samsung/SK Hynix/Micron would reallocate capex back to NAND, breaking the deficit. **HBM gross margin trajectory is therefore the single best leading indicator of NAND cycle exit timing**: watch quarterly HBM segment margin disclosures from Samsung Memory and SK Hynix. The December 2026 evidence qualifies this: HBM margins are still far above the ~35% threshold (TrendForce has HBM prices doubling in 2027), yet NAND moves into 2027 surplus anyway, because the capex the diversified players withheld from greenfield NAND was never the only supply lever, and node migration inside existing NAND shells (Xi'an, Dalian) adds bits at a fraction of greenfield cost without competing for HBM capital at all; the HBM-margin indicator governs greenfield timing, while the leading indicator for 2027 bit supply is conversion tooling and China export licences.
+**Practical implication for NAND thesis**: The April model treated ~35% HBM gross margin as a floor under the NAND shortage; December invalidates that mechanical threshold: HBM margins are still far above the ~35% threshold (TrendForce has HBM prices doubling in 2027), yet NAND moves into 2027 surplus anyway, because the capex the diversified players withheld from greenfield NAND was never the only supply lever, and node migration inside existing NAND shells (Xi'an, Dalian) adds bits at a fraction of greenfield cost without competing for HBM capital at all; the HBM-margin indicator governs greenfield timing, while the leading indicator for 2027 bit supply is conversion tooling and China export licences.
 
 ### Yield and Production Cost Differential
 
@@ -503,7 +505,7 @@ The flip side of hyperscaler concentration is customer concentration risk. **A s
 | Consumer SSD (latest) | PC550 PCIe 5.0, 10,500 MB/s, Xtacking 4.0 (Mar 2026) | Samsung 9100 Pro: 14,900 MB/s |
 | Price advantage (same spec) | >15% | Baseline |
 | Domestic tooling | >50% (Phase III); AMEC etch platforms qualified | <5% Chinese tools |
-| Geopolitical status | Entity List (binding); 1260H removal (briefly published Feb 2026, then withdrawn); Micron v. YMTC litigation adds legal pressure | No restrictions, but Samsung Xi'an and SK hynix Dalian upgrades depend on US export licences (Dalian licences held as of Nov 2026) |
+| Geopolitical status | Entity List (binding); 1260H removal (briefly published Feb 2026, then withdrawn); Micron v. YMTC litigation adds legal pressure | No restrictions, but Samsung Xi'an and SK hynix Dalian upgrades depend on US export licences (no approval secured for the Dalian expansion linked to the abandoned New York NAND proposal; this does not imply all existing operations were prohibited) |
 | Funding | ~33B yuan STAR Market IPO targeted early 2027 | Public / JV-funded |
 | IP position | Xtacking licensed by Samsung (V10) and reportedly SK hynix (Nikkei, Nov 2026); 12,000+ patents | Bonded-CMOS designs (including CBA) sit in the same patent family |
 
@@ -567,6 +569,8 @@ YMTC's path to 25%+ global share faces five structural challenges, each independ
 YMTC's growth is more bullish for Kioxia than SanDisk despite the JV partnership. Kioxia's die-supply model bypasses the consumer retail channel entirely (sells directly to hyperscalers building custom controllers), while SanDisk's Edge/Consumer revenue concentration creates direct YMTC competition. **The Flash Ventures JV makes Kioxia and SanDisk strategic partners but YMTC-exposure asymmetric**: Kioxia captures the JV's enterprise upside while being less vulnerable to YMTC's consumer push.
 
 *2026-11-13 update — YMTC funding path dated:* YMTC is targeting a ~33B yuan Shanghai STAR Market IPO in early 2027 while the shortage persists [1×: Bloomberg via Startup Fortune] ([[Research/2026-11-11 - SNDK 285A 000660 DRAM LRCX AMAT KLAC - YMTC Targets Shanghai IPO Early 2027 as Memory Shortage Drags On - news]]). A listed, funded YMTC turns the Scenario Analysis capacity case into a financed one for 2027–28 bit supply; the Entity-List tool ceiling (and the NDAA allied-matching bill, [[Research/2026-11-12 - NVDA AMAT LRCX KLAC 000660 - House Foreign Affairs Chair Mast Chips Restrictions Defense Bill Likely - news]]) is the offset. Vulnerability hierarchy unchanged; the clock is now dated.
+
+*2026-12-09 update — YMTC wafer input to pass SK hynix by Q4 2027:* Omdia projects YMTC at 666k wafers a quarter by Q4 2027 (from 345k in Q1 2026), ~48% above SK hynix plus Solidigm held flat at ~450k, driven by Wuhan Fab 3 (90k → 575k wafers a year, 2026 → 2027); Fab 4 targets up to 70% domestic tools [1×: Omdia / Reuters via Korea Herald]. Counterpoint has YMTC at 16% of Q3 bits but 13% of revenue (fifth), the gap being enterprise-SSD controller weakness, and calls the Fab 3 plus 300-plus-layer ramp NAND pricing's 'first major test', with 2027 bit output +~20%, still short of demand. Read: the 2027 marginal bit comes from the one unconstrained supplier, so the contested price is the uncontracted consumer/client tier first and enterprise only if YMTC qualifies; SNDK's NBM renewals and 285A's enterprise mix are the exposure map ([[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]]).
 
 ---
 
@@ -664,6 +668,8 @@ Memory tier architecture is contested by multiple emerging technologies. Most fa
 
 ## Investor Heuristics
 
+For SK hynix the read-through runs through Solidigm’s enterprise mix, not the spot price alone. The reported cancellation of its New York NAND plan removes prospective capacity, not installed bits this quarter. A wafer correction spreading into lower like-for-like enterprise drive contract prices and delayed customer take-downs would weaken the margin case; a Kioxia buyback or a new listing would not establish that change.
+
 ### What Is Priced In
 
 1. **NAND upcycle through 2026, and since November a 2027 contract turn**: at April 2026 SanDisk (~$944, 10.5x FY2027E EPS) and Kioxia (~¥35,950, 7.3x forward P/E) priced a multi-quarter pricing supercycle. By early December 2026 the tape has started pricing the curve rather than the demand, with SanDisk at ~$1,582 (−5.5% over three months, after −12.5% on the 20 November TrendForce cut) and Kioxia at ¥17,505 (−21.7% over three months, ~¥15.4T market cap) per the Live Portfolio and 285A thesis, so the consensus debate has moved from 'how long does the shortage last' to 'how much of the 2027 decline do contracts absorb'; the per-share bases across these dates are not reconciled in the vault, so the comparison is directional only.
@@ -676,7 +682,7 @@ Memory tier architecture is contested by multiple emerging technologies. Most fa
 
 2. **YMTC is a consumer price threat, not an enterprise disruptor, and the market conflates the two.** Sell-side reports lump "Chinese NAND supply risk" into a single bear case without distinguishing consumer vs. enterprise exposure. Enterprise SSD qualification barriers + Entity List + AI-specific product requirements create a 3+ year moat around western producers' highest-margin segment. YMTC's incremental supply primarily compresses consumer ASPs, which is actually bullish for SanDisk/Kioxia's mix shift toward enterprise.
 
-3. **The NAND supply deficit is structurally different from prior cycles.** Historical NAND shortages were resolved within 12–18 months as producers added wafer starts. This shortage is driven by HBM diversion (structural, not cyclical) + no greenfield fabs until H2 2028 + all 2026 production sold out + 2027 allocations already being negotiated. The supply-demand gap doesn't close until 2028 at earliest: 2+ years of elevated pricing vs. the 6–12 months the market typically models. At December 2026 this insight is the most contradicted in the note, since TrendForce has contracts declining from Q1 2027 on 25–30% bit growth delivered through conversions, which leaves the surviving form of the claim as an enterprise-only one (contracted eSSD prices holding while blended prices fall) rather than an industry-wide deficit through 2028.
+3. **The NAND supply deficit is structurally different from prior cycles.** Historical NAND shortages were resolved within 12–18 months as producers added wafer starts. This shortage is driven by HBM diversion (structural, not cyclical) + no greenfield fabs until H2 2028 + all 2026 production sold out + 2027 allocations already being negotiated. The April forecast of a market-wide gap through 2028 no longer survives: TrendForce has contracts declining from Q1 2027 on 25–30% bit growth delivered through conversions, which leaves the surviving form of the claim as an enterprise-only one (contracted eSSD prices holding while blended prices fall) rather than an industry-wide deficit through 2028.
 
 > [!question] 2026-04-28 → Addressed 2026-04-28
 > **Prompt:** *Why does memory companies not just increase both HBM/DRAM spending alongside NAND since both are in shortage. Why is investment in either mutually exclusive, is this due to management attention, building space shortage, or equipment/labour shortage.*
@@ -738,7 +744,7 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 ## Watchlist
 - **Samsung Electronics (005930.KS)**: NAND market leader (29.3% Q2 2026) but NAND is <15% of revenue. HBF late entrant. Monitor V10 volume confirmation (unveiled Aug 2026), the Xi'an V9 conversion (tools ~Feb 2027, done ~Nov 2027) and whether P5 Phase 2 receives a NAND purchase order.
 - **Micron (MU)**: NAND is ~25% of revenue; HBM is the investment thesis. Now #3 in NAND revenue (15.1%, Q2 2026) with the 245TB 6600 ION shipping since May 2026; monitor G11 400+L timing (2H27) and Singapore NAND fab (2H28) as 2028 supply inputs.
-- **Solidigm (SK Hynix subsidiary)**: QLC enterprise SSD leader. US IPO halted in October 2026 on dual-listing pressure; the $45B US NAND fab is gated on Commerce Dalian licences, which were held as of November 2026. Monitor 321L QLC ramp, the Taiwan DC SSD ODM site (shipping from Dec 2026) and SK hynix's ~14% Kioxia stake.
+- **Solidigm (SK Hynix subsidiary)**: QLC enterprise SSD leader. US IPO halted in October 2026 on dual-listing pressure; the proposed $45B New York NAND fab was dropped after US approval for the China expansion failed to materialise; this was not a DRAM fab. Monitor 321L QLC ramp, the Taiwan DC SSD ODM site (shipping from Dec 2026) and SK hynix's ~14% Kioxia stake.
 - **YMTC (private)**: Monitor Phase III ramp (and its DRAM split), Fab 4, the early-2027 STAR Market IPO and any Entity List status changes. Key proxy for consumer NAND pricing pressure.
 
 ## Mental Models
@@ -923,7 +929,7 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - [[Research/2026-11-27 - 285A SNDK - Kioxias 3rd-gen XL-Flash Hits Optane-class 3us Read Latency with 70pct Higher Density - news]] — Tom's Hardware: Kioxia XL-Flash Gen 3 — 3 µs SLC read, ~70% higher density, samples end-Q1 2027; GP2 'Super High IOPS' SSD >18M IOPS, up to 50 DWPD, eval samples end-2027 [1×]
 - [[Research/2026-11-30 - 000660 DRAM - USTR Targets Korean Memory Fabs Pressing for US Investment - news]] — USTR Section 301 Korea report; Japan 15% proposal, Kioxia not targeted
 - [[Research/2026-11-30 - 000660 SNDK 285A DRAM MU - Goldman Sees Memory Taking Nearly 40pct of Hyperscaler Capex in 2028 Good News for Micron - news]] — Goldman 2028 NAND −21% (from −14%), Sandisk named among hardest hit — cross-thesis: SNDK 'no downside' line contradicted
-- [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]] — Semi Doped 30 Nov: SK hynix Ohio DRAM fab timed to the 31 Dec 35% US credit deadline (plan, unapproved); HBM4 base die >20% of HBM4 cost at TSMC `[1×: 36Kr chatter]`; Gigabyte GB300 rack traced to Shanghai; PMC Solutions spin-off; Ibiden ¥2T substrate plan
+- [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]] — Semi Doped 30 Nov: 30 Nov report of SK hynix Ohio DRAM fab ahead of 31 Dec credit deadline (subsequently denied; distinct from Solidigm’s dropped New York NAND project); HBM4 base die >20% of HBM4 cost at TSMC `[1×: 36Kr chatter]`; Gigabyte GB300 rack traced to Shanghai; PMC Solutions spin-off; Ibiden ¥2T substrate plan
 - [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]] — Irrational Analysis 30 Nov: DRAM ~1x fwd P/B prices a full -20% GM bust, partial LTA survival enough for upside; discloses longs AEHR/AAOI, shorts MRVL and SNDK (long MU/short SNDK pair); unsourced Hynix N12 base-die failure claim; training-oversupply bear case
 - [[Research/2026-12-01 - NVDA 000660 NET SPCX NBIS CBRS - Semi Doped Daily Update December 1 - news]] — Semi Doped 1 Dec: Huang sworn testimony + Senate hearing + floated government stake; Nvidia–Cerebras decode partnership on Dynamo; 200k+ GPU Israel programme incl. Nebius; WSTS growth mostly memory price; SK hynix Ohio report denied
 - [[Research/2026-12-02 - NVDA MRVL MU 000660 AMD 285A - Semi Doped Daily Update December 2 - news]] — Semi Doped 2 Dec: Tencent/Alibaba/ByteDance shift 2027 compute budgets home; Huang sworn diversion concession; MRVL beat (DC +75%, FY28 >$22B) then −6% AH; Micron low-20% supply growth to 2028; Kioxia price-floor LTAs >50% of 2028 `[chatter]`; 512Gb TLC spot −8.18% w/w
@@ -933,6 +939,8 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]] — Tom's Hardware / Economy Tribune 8 Dec: China draft export rule would require approval to export bonded 3D NAND design tech (bonding, ≥1.5 Gbps, ≥8 Gb/mm²), threatening Samsung/SK hynix YMTC Xtacking cross-licences
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]] — Chip Briefing 8 Dec: Solidigm drops $45B NY fab after US denies China tool licence; Trump 300% tariff threat
 - [[Research/2026-12-08 - 285A 000660 - Kioxia Shares Surge on Buyback US Listing Plans - news]] — Investing.com 8 Dec: Kioxia ¥2.2T buyback (≈13% of float est.) partly feeding a US ADS; SK hynix biggest shareholder
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Bernstein (chatter) expects NAND prices to peak within six months and DRAM within twelve, gradual decline from 2028; Micron downgraded [1×: Seoul Economic Daily]
+- [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
 
 ## Log
 
@@ -1237,3 +1245,8 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]]: Related Research + Log. Beijing draft rule makes bonded-NAND design IP (YMTC Xtacking) an export-licensing lever just as the industry moves to bonding at 300–400+ layers; only Samsung/SK hynix named as licensees; draft, terms and grandfathering unknown.
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]]: Related Research + Log. Export control beat onshoring: Solidigm's NY fab is off, leaving no Korean US NAND front-end project as tariff threats rise; Japan-based JV capacity's relative value up at the margin.
 - [[Research/2026-12-08 - 285A 000660 - Kioxia Shares Surge on Buyback US Listing Plans - news]]: Related Research + Log. Kioxia converts the NAND windfall into capped buybacks and a US listing, not capacity; a second US-listed NAND name could split US flows with SanDisk (hypothesis).
+
+### 2026-12-09
+- Sector review: November wafer contract declines are observed; enterprise contract repricing remains the transmission test.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Bernstein's six-month NAND peak call added as a forecast; the observed-contract transmission test is unchanged.
+- [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]]: YMTC wafer input to pass SK hynix by Q4 2027 — Chinese NAND section updated (Tier A, snapshot). Cross-thesis: SNDK 'structural margin' contradicted on timing (Log appended); 285A enterprise insulation validated for now.

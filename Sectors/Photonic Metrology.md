@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc, semiconductors, photonics, photonic-metrology, photonic-test, AEHR, FORM, CPO]
 status: draft
 sector: Semiconductor Capital Equipment
@@ -69,6 +69,8 @@ sector: Semiconductor Capital Equipment
 ---
 
 ## Competitive dynamics
+
+9 December 2026. FormFactor’s [investor presentation](https://investors.formfactor.com/static-files/29f1154b-e1e4-4b57-afbd-f296b3f36504) distinguishes the TRITON production cell from further electrical/optical parallelism on its roadmap, while [ficonTEC describes automated mixed electrical and optical characterisation](https://www.ficontec.com/photonic-device-testing/). Competing systems can contact the same photonic die without performing the same task: measuring coupling loss across wavelengths is a different purchase from screening early-life failures under sustained stress.
 
 ### Public-market positioning
 
@@ -162,6 +164,8 @@ This bottleneck is precisely the gap FORM's optical probe + integrated tester ar
 
 ## Acquisitions and new entrants
 
+[ST’s 3 December agreement to buy PICadvanced](https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html) includes an optical laboratory and electro-optical validation expertise. A foundry can thus internalise the engineering work of proving a photonic design before volume ramp while still buying the third-party production tool. Revenue from test services and revenue from selling equipment need separate forecasts, particularly before the acquired team has a customer production award.
+
 ### Historical M&A
 
 | Year | Deal | Strategic Objective | Outcome |
@@ -220,6 +224,8 @@ This bottleneck is precisely the gap FORM's optical probe + integrated tester ar
 
 ## Investor heuristics
 
+The evidence for a production franchise is good dies screened per shift at the customer’s repeatability threshold, adjusted for time lost on realignment and recalibration. Track repeat production stations and recurring probe purchases independently of development installations; should a rival meet that throughput on the same process, the scarcity premium for the wafer prober falls even if the total money spent testing optics grows.
+
 ### Consensus framing
 
 Sell-side coverage of AEHR is dominated by SiC narrative + photonics call-option: research notes from 2024-2025 consistently lead with SiC weakness and treat photonics as upside optionality. **The Q3 FY26 disclosure looked set to invert this**, with photonics read as the emerging dominant line and SiC the secondary leg; the 2H 2026 prints inverted it again, since the FY27 ramp to $150M is AI-processor burn-in and the stock now trades as an AI-accelerator reliability name, leaving silicon photonics once more the under-disclosed option rather than the headline.
@@ -235,7 +241,7 @@ FormFactor coverage is dominated by the HBM probe-card narrative (genuinely the 
 | Lumentum (LITE) | ~$30B+ | 12-15x | Reference (post-NVIDIA-investment thesis-cycle multiple) |
 | Coherent (COHR) | ~$50B+ | 10-13x | Reference |
 
-*Later marks (thesis Key Metrics): AEHR ~$1.8B at ~$54 (2 Dec 2026), ~12x EV/FY27 guide; LITE ~$52.6B (2 Dec 2026); COHR ~$35.7B (14 Aug 2026); FORM unrefreshed since April 2026. The Live Portfolio table shows AEHR at $84.64, unreconciled with the thesis mark.*
+*Later marks (thesis Key Metrics): AEHR ~$1.8B at ~$54 (2 Dec 2026), ~12x EV/FY27 guide; LITE ~$52.6B (2 Dec 2026); COHR ~$35.7B (14 Aug 2026); FORM unrefreshed since April 2026. An older portfolio snapshot quoted AEHR at $84.64; AEHR is absent from the current holdings table, so that figure is not a live valuation.*
 
 **The implicit asymmetry**: a $50M incremental photonic test order is sub-1% revenue impact for LITE or COHR but a third of AEHR's FY27 guide. **Capacity tightness in the laser/transceiver layer pulls forward revenue at the test layer faster than the sell-side has modelled.**
 
@@ -318,3 +324,6 @@ FormFactor coverage is dominated by the HBM probe-card narrative (genuinely the 
 
 ### 2026-12-03
 - Refreshed: AEHR/FORM 2H 2026 prints (AEHR FY27 guide $150M led by AI-processor burn-in, SiPh unquantified; FORM TRITON/CPO 2026 outlook >$30M), Advantest TRITON cell in volume and Teradyne $300M FORM stake replace the ATE-acquisition framing — sector view weakened for AEHR as photonic pure-play (incumbents enter by partnership), strengthened for FORM as shared prober layer.
+
+### 2026-12-09
+- Sector review: Separated optical screening, long-duration burn-in and planned parallelism; rival qualification is the competitive test.

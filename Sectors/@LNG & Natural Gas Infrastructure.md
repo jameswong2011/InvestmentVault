@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 sector: LNG & Natural Gas Infrastructure
@@ -59,12 +59,14 @@ Commercial LNG traces to the **Methane Pioneer** (1959), a converted WWII Libert
 
 ## Competitive dynamics
 
+QatarEnergy’s purchase from Cheniere is a useful check on the value of origin diversity: a competing low-cost producer agreed to buy US cargoes free on board, giving its portfolio an alternative loading point. The contracts start in the early 2030s, however, and 1 mtpa of the up-to-4 mtpa headline depends, among other conditions, on a positive expansion investment decision; we would not attribute a current Hormuz windfall, or 4 mtpa of unconditional new-build demand, to Cheniere. [Cheniere Q3 results and contract terms](https://lngir.cheniere.com/news-events/press-releases/detail/349/cheniere-reports-third-quarter-2026-results-raises-full).
+
 Global LNG trade was approximately **400 mtpa in 2025**, dominated by a four-country supply oligopoly and a five-region demand block. The Iran war has redrawn the relative-attractiveness map by making **route geography** as important as cost.
 
 | Producer country | 2025 capacity | Cost ($/MMBtu delivered) | Geographic advantage | Post-Hormuz status |
 |---|---|---|---|---|
 | **United States** | ~98 mtpa (Cheniere 53, Venture Global 30, Cameron 12, Freeport 15, Cove Point 5.25, Corpus Christi orig.) | $6.50–7.00 brownfield / $8.50–10.80 greenfield | Atlantic to Europe, Panama Canal to Asia; **zero Hormuz exposure** | Structural beneficiary; price-setter on the marginal cargo |
-| **Qatar** | ~77 mtpa pre-attack / ~64 mtpa post-attack (~12.8 mtpa offline 3–5 years) | $3.80–5.60 (lowest globally) | All exports through Strait of Hormuz | Permanent route-risk discount on remaining capacity; Hormuz transits intermittent since the first post-war cargo (10 May 2026), force majeure rolled monthly through at least October; NFE Train 1 now H1 2027, NFS 2028 |
+| **Qatar** | ~77 mtpa pre-attack / ~64 mtpa post-attack (~12.8 mtpa offline 3–5 years) | $3.80–5.60 (lowest globally) | All exports through Strait of Hormuz | Route-risk discount while freight and insurance remain impaired; Hormuz transits intermittent since the first post-war cargo (10 May 2026), force majeure rolled monthly through at least October; NFE Train 1 now H1 2027, NFS 2028 |
 | **Australia** | ~88 mtpa (Gorgon, Wheatstone, Ichthys, APLNG, Pluto, Curtis, NWS, Prelude, Darwin) | $7–9 | Pacific basin; routes to Japan/Korea/China unaffected | Beneficiary of Asian buyers diversifying away from Qatar; cyclone disruption + carbon-tax overhang |
 | **Russia** | ~30 mtpa (Yamal LNG operational; Arctic LNG 2 effectively stranded under sanctions) | $4–6 | Arctic / Northern Sea Route | Sanctioned out of Western markets; sells to China/India at discount |
 | Malaysia, Indonesia, Brunei, Algeria, Trinidad, Egypt, Nigeria, Oman, UAE, Mozambique | ~120 mtpa combined | $5–8 | Variable | Mixed; Mozambique resumes 2026 construction (TotalEnergies, $20B FID, suspended 2021–2025 due to Cabo Delgado insurgency) |
@@ -131,6 +133,8 @@ The defining feature of the LNG value chain is that **liquefaction is the bottle
 4. **Insurance has become a competitive variable post-Hormuz.** War risk premiums of 1–3% of hull value translate to $1M+ per laden cargo transit; Atlantic Basin producers (Cheniere, Sabine, Plaquemines, Cove Point, Calcasieu Pass) bear zero of this cost, while Hormuz-routed Qatari supply absorbs it permanently. This creates a structural ~$1.5–3.00/MMBtu effective-price advantage for US Gulf Coast that did not exist pre-2026.
 
 ## Product level analysis
+
+For a free-on-board cargo the buyer normally controls destination and shipping after loading. Thus a higher delivered Asian price can benefit an offtaker able to redirect US cargoes while the liquefaction operator collects the agreed fee; we would test the exporter’s earnings exposure using uncontracted or marketing volumes, realised margins and the start date of each sales agreement rather than multiplying its full nameplate volume by the spot spread.
 
 LNG infrastructure sells **four distinct contractual products**, each with different pricing power, risk profile, and operational signature. Understanding which product each incumbent emphasizes is how investors separate commodity-beta names from infrastructure franchises.
 
@@ -220,6 +224,8 @@ LNG competes with pipeline gas, which has 30–50% lower delivered cost where in
 
 ## Macro shifts
 
+The [8 December EIA outlook](https://www.eia.gov/outlooks/steo/report/natgas.php) projects US LNG exports of 19.2 Bcf/d in 2027, up 4.1 Bcf/d on 2025. This is a shipment forecast conditional on facility starts and operations, not added nameplate capacity; falling Gulf risk premia alongside rising US loadings would preserve volume growth while compressing the price premium available to merchant cargoes.
+
 Seven macro vectors are simultaneously reshaping LNG over 2025–2030; the geopolitical and policy stack-ups are unprecedented for the industry's modern history.
 
 1. **Iran war and the Hormuz / Ras Laffan structural shock (Feb–Apr 2026 onward).** The single most consequential geopolitical event for LNG in the modern era. **Ras Laffan attack March 2026** damaged Qatari Trains 4 and 6 (12.8 mtpa, 16% of Qatar's pre-attack capacity, ~3% of global LNG); replacement gas turbines face **2–4 year lead times** at Mitsubishi Heavy / Siemens Energy / GE Vernova. **Hormuz dual blockade** (Iran IRGC + US naval, in effect since April 13) and the **insurance mechanism** (war risk premiums 0.125% → 1–3% of hull value, $1M+ per laden cargo transit) make Hormuz commercially unusable for LNG even after a political ceasefire. **No pipeline bypass exists for LNG** (vs. crude's 3.5–5.5 mb/d bypass through Saudi East-West and UAE pipelines). Qatar declared **long-term force majeure to four buyers**; JKM up **143%** since Feb 28; TTF up **70%**. Atlantic Basin producers (Cheniere, Venture Global, Sempra, NextDecade, Freeport, Cove Point, Trinidad, Mozambique once safe) absorb the displaced demand at premium pricing. The April 8 ceasefire collapsed within days over $1M+ Iranian transit toll demands; April 12 Vance/Witkoff/Kushner Islamabad talks failed on enriched uranium verification. Even under full reopening, the supply-disruption normalization timeline runs through July 2026 minimum (per [[Macro & Technology/Iran War Trading Playbook]]). The path since has been a sequence of partial reopenings that never became normalisation: Qatar sent its first post-war LNG cargo through Hormuz on 10 May, the 17 June US-Iran agreement let laden LNG carriers cross again, Qatar halted transits in late July after one of its carriers was attacked, and force majeure has been rolled forward roughly monthly (extended again on 28 September) while Ras Laffan runs at reduced rates held ready for a fast ramp. By October the strait had settled into a 'dark-open' state (commercially flowing on a two-lane system, near-empty on free AIS trackers, per [[Research/2026-10-12 - Macro - Shanaka Geopolitics Monthly Issue 01 - deep-dive]]), and at late November the war was ~9 months old with the conflict widening into Saudi Arabia via the Houthis ([[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]). The IEA puts Qatar and UAE loadings down by more than 60 bcm between March and October and cumulative 2026–2030 LNG losses at ~150 bcm. Prices have re-rated well above the April framing: JKM traded in the low-$30s/MMBtu in mid-November before easing to the mid-$26s by 27 November as additional Qatari supply arrived, with TTF at $26.7 on the same date.
@@ -271,6 +277,8 @@ The sequence of FIDs and CODs in 2026–2028 is the binding stress-test of the c
 - **EU storage 'nearly empty by the spring' under an LNG import decline (added 2026-11-25):** a Fed FEDS Note cited by Doomberg makes Europe's winter 2026–27 balance a function of LNG import volume, with the Iran war ~9 months in and Hormuz still disrupted [1×: FEDS Note via Doomberg]. Supports contracted U.S. supply's role; does not address the 2027 supply wave ([[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]).
 
 ## Investor heuristics
+
+A fall in war-risk freight premia would erode the immediate US-origin advantage while leaving an already effective long-term fee contract in place. For expansion value the earlier negative signal would be delayed FID or customers declining conditional tonnage; for current merchant earnings it would be narrower delivered spreads after shipping and gas costs.
 
 **What's priced in:**
 
@@ -391,3 +399,6 @@ Three pair-trades to **avoid** despite surface appeal:
 
 ### 2026-12-02
 - Refreshed: April-2026 framing updated to Dec 2026 (IEA 2026 LNG supply −3%, JKM $26–31, Golden Pass/Plaquemines P1/CCL Stage 3 online, NFE T1 pulled to H1 2027, VG 2026 EBITDA guide $10.0–10.3B > Cheniere $8.75–9.25B, QatarEnergy 4 mtpa SPA with Cheniere) — sector view unchanged: route premium validated, but 2026 tightness is Hormuz logistics while the new-build wave lands on time, so glut deferred not cancelled.
+
+### 2026-12-09
+- Cheniere contract review: split US-origin optionality from exporter fee income and conditional expansion tonnage — no change to contracted base cash flows.

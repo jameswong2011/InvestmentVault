@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -45,6 +45,8 @@ The industry moved through three distinct pricing-power regimes, each defined by
 **TikTok / ByteDance as discovery layer (2018-2026).** TikTok launched globally September 2018 (Musical.ly merger, ~$800M acquisition) and reached ~1.5B MAU by 2024. 84% of Billboard Global 200 entrants in 2024 had high TikTok engagement beforehand; TikTok-correlated artists see 11% WoW streaming growth vs 3% otherwise; TikTok views correlate with Spotify streams for 96% of artists. ByteDance's own streaming services failed: Resso (October 2020–March 2023, India / Indonesia / Brazil), and TikTok Music (July 2023–November 2024, Australia / Brazil / Indonesia / Mexico / Singapore), the latter killed at ~1-year mark, validating that discovery-layer dominance does not automatically transfer to interactive on-demand consumption. UMG-TikTok dispute (Jan-May 2024: UMG removed catalogue February 2024, restored May 2024) signalled label leverage on monetisation terms. TikTok's royalty model was reported (industry sources, spring 2026) to be moving to per-play payments from label-share lump-sum deals, with a rollout pencilled for mid-2026, which would bring TikTok inside the streaming royalty-pool framework for the first time; at December 2026 TikTok has declined to comment and no label or TikTok announcement confirms the switch, and large recoupable publisher advances would in any case blunt the near-term cash effect. Discovery upstream of streaming without prior monetisation capture: the "TikTok tax" (artists must promote on TikTok to convert to streams) is an unbilled distribution dependency the entire industry has tolerated.
 
 ## Competitive dynamics
+
+Bad Bunny drew more than 19.5bn Spotify streams in 2026, his fifth year leading the platform, while Wrapped distributes a personalised listening history spanning artists and formats. The same event thus demonstrates leverage on both sides of the next negotiation: the catalogue owner has an audience listeners actively seek, and the distributor has a cross-catalogue record no single label can recreate. Neither number prices the next renewal. [Spotify 2026 Wrapped](https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/)
 
 Four global platforms control ~72% of revenue (Spotify, Apple Music, Amazon Music, YouTube Music), with Tencent Music as the fifth when China is included. Spotify leads at ~31-32% paid-subscriber share, Apple Music 12-15%, Amazon Music 11-13%, YouTube Music 9-10%. Tencent Music dominates China at 60-80% with 124.4M paid (Q2 2025); NetEase Cloud Music second at ~44M paid.
 
@@ -101,6 +103,8 @@ Strategic implications:
 4. **Superfan monetisation is arriving as features inside Premium rather than as a paid tier.** The $5.99 'Music Pro' add-on reported by Bloomberg in February 2025 has not launched at December 2026 (an earlier version of this note carried a '6% adoption' figure that the vault's July 2026 fact-audit found unfounded), and lossless shipped in September 2025 as a free Premium perk; what Spotify has shipped instead is Reserved (US launch May 2026, a multi-year exclusive with Live Nation that holds up to two tickets per show for high-engagement Premium listeners, transacted through Ticketmaster, for which Spotify reportedly pays 'tens of millions' and takes no ticket fee), UMG-licensed paid AI remix tools (announced May 2026, with Believe joining Remixes & Covers in Q3), and Audiobooks+ add-ons that Spotify cites as a Q4 2026 ARPU driver. Warner Music's 'Fave' superfan app in beta 2025; UMG pursuing own direct-fan strategy. Labels drive superfan economics directly (route around platforms); Spotify's response so far is engagement-gated access and licensed add-ons, plus ticketing integration (Spotify-SeatGeek February 2026, Concerts Near You 3M+ users), rather than the paid superfan SKU the sector consensus has modelled since 2024.
 
 ## Product level analysis
+
+Wrapped and artist discovery are included in the subscription, so social sharing can lower acquisition cost or improve retention without generating separate revenue. A paid superfan tier has different economics: the additional subscription dollar matters only after incremental rights, payouts and promotion costs, and a ticket sold through a platform partnership need not carry the economics of an additional paid listener.
 
 **Core streaming services are functionally converged on the $11-13/month baseline tier** (Spotify Premium $12.99 US since February 2026, Apple Music $11.99 since July 2026, Amazon Music Unlimited $10.99 and YouTube Music $10.99 at April 2026 pricing, not re-verified). Differentiation happens at the edge.
 
@@ -331,7 +335,7 @@ Neither side takes the whole market. Labels capture top-1% artist-direct economi
 **AI music bull case critique: why "platform replaces labels" thesis is incomplete.**
 
 Bull case (consensus framing, partially captured by Investor heuristic #4):
-- AI commoditises raw music supply → catalogue pricing power compresses → platforms capture the curation/discovery layer surplus.
+- Cheaper generated tracks could pressure royalties for substitutable catalogue, but a stream of a sought-after artist is not fungible with a cheap track; compare licence terms and listening mix before assigning that surplus to platforms.
 - Spotify can produce in-house AI music (or platform-licensed AI music at lower royalty rates) → reduce label royalty share of subscription revenue.
 - Independent artists displaced by AI → label-driven catalogue becomes less differentiated → Spotify's marketplace tools (Discovery Mode, Campaign Kit) gain pricing leverage on whoever's promoting.
 
@@ -485,6 +489,8 @@ Strategic asymmetry that defines the relationship: both sides need each other's 
 
 ## Investor heuristics
 
+We would credit price-setting power on gross profit retained after rights costs following a local price increase, tested against subscriber churn and local mix, rather than on gross ARPU alone. If engagement remains strong but the next rights renewal passes the incremental subscription dollar back to labels, distribution has retained the audience without capturing the price rise.
+
 **What consensus prices in:**
 
 1. Streaming is mature, slow-growth: paid subscriber growth decelerating (Spotify Premium +9% YoY at Q3 2026), price increases the primary ARPU lever. Spotify trades at ~42x forward P/E at ~$625 (2 December 2026), recovered from the July 2026 trough of ~$480/~38x but below the ~50x peak and the $745 52-week high.
@@ -565,3 +571,6 @@ Strategic insights from comparative valuation:
 
 ### 2026-12-03
 - Refreshed: Q3 2026 data (SPOT 306M subs/788M MAU/33.0% GM, YouTube 150M+, Apple $11.99, UMG +9.5% subs), MLC appeal denied Sep 2026 (exposure €538M), Phono V Subpart C contested, Music Pro corrected to unlaunched, Live Nation Reserved — sector view unchanged: price-setter role confirmed, superfan ARPU leg weaker
+
+### 2026-12-09
+- 2026 Wrapped: discovery leverage and catalogue bargaining power coexist; contribution after rights is the pricing test.

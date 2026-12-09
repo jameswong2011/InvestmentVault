@@ -15,6 +15,11 @@ quartr_id: 6193
 
 ## Summary
 
+Lumentum is now two investments at once: an InP supplier on a standalone basis and a contingent claim on 4.5 Marvell shares under the signed all-stock merger. At the 8 December closes, 4.5 × $146.79 = $660.56 against LITE at $557.22, an 18.5% gross spread on the target price before time, borrow, taxes or a break. The consideration is not fixed in dollars, and the registration statement targets closing by end-calendar 2027 subject to approvals. [Primary disclosure](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133358/tm2630233-1_s4.htm)
+
+### Earlier underwriting and dated assumptions
+
+
 Lumentum occupies arguably the single most strategically important chokepoint in the AI infrastructure buildout: a near-monopoly in 200G-per-lane electro-absorption modulated lasers (EMLs) required for every 1.6T transceiver and co-packaged optics module deployed in hyperscale data centers. With an estimated 50-60% share of high-speed EMLs and sole volume production at 200G per lane, Lumentum is sold out through the end of 2027, with demand exceeding supply by 25-30% even as the company executes an 8x capacity expansion from FY2023 levels. The revenue trajectory, $1.65B (FY2025) to $3.01B (FY2026, +83% vs the prior $2.94B guide), with FQ1'27 at $1.225–1.275B / 39.5–40.5% non-GAAP OM (the old late-2027 40% OM target is now the next-quarter guide) and a $2B quarterly run-rate still targeted by late 2027, reflects the extreme operating leverage inherent in a physics-gated monopoly supplier. NVIDIA's $2B strategic investment in March 2026, S&P 500 inclusion, and a $400M+ optical circuit switch backlog validate the structural demand thesis. The core non-consensus insight is that Lumentum functions as an "arms dealer" in the photonics supercycle: even when it loses a module contract, the winner often sources EML chips from Lumentum, creating component-level pricing power that persists through every architectural transition (pluggable, linear drive, and co-packaged optics). At ~$580 (~$52.6B, ~23.5x forward P/E on Street FY27 EPS of ~$24.66), the multiple no longer prices OFC-model delivery after the first $1B quarter as a given, and with the stock ~47% below the $1,086 ATH the debate has moved from whether the premium is justified to whether FY27 earnings are delivered, execution risk at this scaling velocity still material.
 
 ## Key Non-consensus Insights
@@ -23,7 +28,7 @@ Lumentum occupies arguably the single most strategically important chokepoint in
 
 - **Lumentum's "arms dealer" position creates a structural asymmetry where it extracts rent from the entire optical ecosystem regardless of who wins downstream.** Innolight ($5.3B revenue, ~40% global 800G share), Eoptolink, and other Chinese firms hold 7 of the top 10 transceiver positions and 70%+ market share, yet none manufacture their own high-speed InP lasers; BOC International estimates ~3% localization rate at 25G and above. At 200G per lane, only Lumentum has volume production. Lumentum collects a toll on every module shipped, whether by Cloud Light or any competitor.
   - **Neutrality at risk (added 2026-11-02):** under Marvell ownership the toll depends on InnoLight, Eoptolink and other module makers buying lasers from a company that also sells them DSPs and competes with them in modules. Cignal AI declines to forecast customer flight to Coherent and expects Marvell to offer reassurance arrangements, but its own coherent precedent (a module maker exiting rather than buying from a vertically integrated rival) is the erosion path. CloudLight already runs a mild version of this conflict without visible damage ([[Research/2026-10-30 - MRVL LITE COHR NVDA AVGO CRDO - Semi Doped Cignal AI Why Marvell Wants Lumentum Vertical Integration - video-transcript]]). Irrational Analysis (3 Nov; long LITE, short MRVL) expects module makers to move their **DSP** business to Broadcom, Credo, Semtech and MACOM because Cloudlight is not spun out, but does not claim they will move **laser** purchases. Laser flight is the test that matters for the toll, and the 200G EML shortage protects it near term in the same way the shortage protects Marvell's DSP [1×: IA] ([[Research/2026-11-03 - MRVL LITE AVGO CRDO - Irrational Analysis Marvellous Value Destruction - news]]).
-  - **Signed (added 2026-11-03):** the neutrality risk is now a dated event, not a scenario. At close (1H CY28) Lumentum becomes a division of its module customers' DSP vendor and a module competitor, and the interim (outside date as late as 1 Aug 2028) gives InnoLight, Eoptolink and others ~18 months to qualify Coherent or other InP sources. The toll survives only if module makers judge that switching EML suppliers costs more than buying from a rival ([[Research/2026-11-02 - MRVL LITE NVDA COHR - Marvell Buys Lumentum for 115B Definitive All-Stock Deal - news]]).
+  - **Signed (added 2026-11-03):** the neutrality risk is now a dated event, not a scenario. If the transaction closes (company target: by end-CY2027) Lumentum becomes a division of its module customers' DSP vendor and a module competitor, and the interim (outside date as late as 1 Aug 2028) gives InnoLight, Eoptolink and others ~18 months to qualify Coherent or other InP sources. The toll survives only if module makers judge that switching EML suppliers costs more than buying from a rival ([[Research/2026-11-02 - MRVL LITE NVDA COHR - Marvell Buys Lumentum for 115B Definitive All-Stock Deal - news]]).
 
 - **The silicon photonics foundry buildout is paradoxically bullish for Lumentum's InP laser business, a second-order effect the market has not priced.** Silicon PICs cannot generate their own light: every SiPh transceiver and CPO module requires external InP laser sources. GlobalFoundries acquiring AMF, Tower Semiconductor tripling SiPh capacity by mid-2026, TSMC developing COUPE with NVIDIA and Broadcom, STMicroelectronics re-entering SiPh: all increase demand for InP lasers only Lumentum and a handful of others can supply. Broadcom's bundling of Tomahawk ASICs with integrated optical engines (TH6-Davisson at 102.4 Tbps) forces the market toward CPO, and every CPO module needs InP laser sources.
 
@@ -38,6 +43,8 @@ Lumentum occupies arguably the single most strategically important chokepoint in
 
 
 ## Outstanding Questions
+
+No formal Conviction Triggers section is present. For review, compare the marked exchange spread with independently estimated break value, time to close and the cost of borrowing MRVL; distinguish a spread widened by regulatory risk from one widened by deterioration in standalone orders.
 
 - ~~**Can Lumentum execute a revenue quadrupling without a manufacturing stumble?**~~ → Resolved 2026-08-12 (partial): FQ4'26 printed the first $1B quarter ($1,006.3M, +24.5% QoQ / +109% YoY) and FQ1'27 guides $1.225–1.275B at 39.5–40.5% non-GAAP OM; OFC target model arrived early ([[Research/2026-08-12 - LITE PhotonCap FQ4 2026 First 1B Quarter - deep-dive]]). The path to $2B/qtr remains open (five InP fabs + Greensboro mid-2028); the stumble-risk question is now about sustaining the ramp, not whether the first $1B print was achievable.
 
@@ -128,6 +135,11 @@ For CPO assembly, the equipment chain compresses to four chokepoints, all alread
 
 ## Key Metrics
 
+**9 December review.** [LITE price history](https://finance.yahoo.com/quote/LITE/history/): USD 557.22 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/LITE/financials/), twelve months to 2026-09-30: operating revenue USD 3.74bn, operating income USD 874m (23.4% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/LITE/cash-flow/) was USD 356m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$52.6B | At ~$580 per share |
@@ -153,6 +165,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 
 ## Bull Case
 
+If the merger closes at unchanged Marvell prices the contract delivers the stated exchange value. If it does not, a genuine standalone upside case still exists where 200G laser yields, customer qualification and price per good die sustain earnings after new capacity arrives; that outcome should be valued on unconsolidated cash flow.
+
 **Korea optics procurement blank (PhotonCap, Sep 2026):** Every major Korean sovereign AI announcement names GPU + HBM and leaves optical interconnect unspecified; public Korean optics supply chain cannot yet carry certification/capacity/core-parts at AI-factory scale — directing light-source/module/CPO spend toward US names already on NVIDIA capacity locks. Evidence-touch on the $2B NVIDIA lock mechanism (allocation vs residual), not a new PO print. [1×: PhotonCap] *(propagated 2026-09-17)*
 
 - **Physics-gated monopoly**: Sole volume supplier of 200G EML lasers with 50-60% market share. Failure rates scale with 4th power of bandwidth, creating a 12-18 month lead that widens at each speed generation. No capital expenditure shortcuts butt-joint regrowth mastery.
@@ -168,6 +182,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 
 ## Bear Case
 
+A $20 fall in MRVL mechanically cuts the illustrative consideration by $90 per LITE share, absorbing most of the current dollar spread. Even on a cash-neutral relative-value calculation, a failed deal exposes the standalone mark and the cost of maintaining a hedge. Competing transceiver architectures do not all use the same external laser content.
+
 - **Execution risk at unprecedented scale**: Scaling from ~$2B to $8B+ in two years requires flawless multi-site fab expansion. Any yield regression, contamination, or supply chain failure is catastrophic at this growth rate.
 - **Coherent 6-inch InP lead**: Coherent has a 2+ year head start on 6-inch (production mid-2028 for Lumentum vs already ramping for Coherent), 4x devices per wafer, and yields exceeding legacy lines. If cost advantage translates to performance parity at 200G, share loss accelerates. *2026-08-15 contradiction (do not reconcile away):* PhotonCap's operating-yield language (6-inch already > 3-inch on EML/CW/PD; FY27 booked; 2028 POs) supports this bear; IA's "yield is bad / hide the four plots / 80% CPO-laser GM vs 30–40% isolator-FAU" challenges it. Wafer-diameter lead ≠ parametric-yield lead until one of those two sources is falsified.
 - **Chinese laser maturation**: Yuanjie/Everbright likely reaching 100G parity by 2027. If 200G timeline compresses to 2028 rather than 2030, the pricing power that underpins margin expansion erodes.
@@ -181,6 +197,10 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 
 ## Catalysts
 
+Track shareholder and regulatory approvals separately from cleanroom utilisation and signed laser orders; an S-4 filing advances the timetable but does not transfer ownership or prove customer retention.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
+
 - **Q3 FY2026 earnings** (expected May/June 2026): Guided $780-830M revenue, $2.15-2.35 EPS, 30-31% op margins. A beat would validate the hypergrowth trajectory and trigger further analyst upgrades.
 - **1.6T transceiver shipments**: Cloud Light begins 1.6T cloud transceiver shipments summer 2026, first time vertically integrating Lumentum's own 200G EMLs at this speed tier.
 - **OCS deployment milestones**: $100M/quarter OCS revenue target by end-2026; crossing this threshold proves OCS is a scaled business, not a niche product.
@@ -189,7 +209,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 - **400G EML qualification**: If the 400G differential EML demonstrated at OFC 2026 enters customer qualification, it extends Lumentum's technology lead to 3.2T and resets the competitive clock.
 - **Analyst price target upgrades**: JP Morgan at $950 (Street high), Needham at $850. Consensus remains well below if the $2B/quarter revenue target is achievable.
 - **Hyperscaler capex announcements**: Every major hyperscaler capex increase (Microsoft, Google, Meta, Amazon) directly increases optical interconnect demand. The optical interconnect market at $18B today is projected at $90B by 2030.
-- ~~**Marvell–Lumentum deal announcement (reported for ~3–5 Nov 2026; unconfirmed)** (added 2026-11-01): exchange ratio/premium, regulatory path (strategic InP supply chain), treatment of NVIDIA's $2B convertible preferred, customer reaction (NVIDIA, Innolight) to a laser supplier owned by a DSP/custom-silicon vendor~~ → Resolved 2026-11-02: signed, 4.500x fixed ratio, ~23.9% premium, close 1H CY28; Series A preferred holders may elect Marvell Series B Preferred; customer reaction still open ([[Research/2026-11-02 - MRVL LITE NVDA COHR - Marvell Buys Lumentum for 115B Definitive All-Stock Deal - news]]). Next: S-4, both shareholder votes, HSR plus unspecified foreign approvals, any rival bid (Nvidia named by Cignal) ([[Research/2026-10-30 - MRVL NVDA - Marvell Rumored to Buy Lumentum in Major Challenge to Broadcom Counterpoint - news]]).
+- ~~**Marvell–Lumentum deal announcement (reported for ~3–5 Nov 2026; unconfirmed)** (added 2026-11-01): exchange ratio/premium, regulatory path (strategic InP supply chain), treatment of NVIDIA's $2B convertible preferred, customer reaction (NVIDIA, Innolight) to a laser supplier owned by a DSP/custom-silicon vendor~~ → Resolved 2026-11-02: signed, 4.500x fixed ratio, ~23.9% premium, target close revised to end-CY2027 in the December S-4; Series A preferred holders may elect Marvell Series B Preferred; customer reaction still open ([[Research/2026-11-02 - MRVL LITE NVDA COHR - Marvell Buys Lumentum for 115B Definitive All-Stock Deal - news]]). Next: S-4, both shareholder votes, HSR plus unspecified foreign approvals, any rival bid (Nvidia named by Cignal) ([[Research/2026-10-30 - MRVL NVDA - Marvell Rumored to Buy Lumentum in Major Challenge to Broadcom Counterpoint - news]]).
 
 ## Risks
 
@@ -539,3 +559,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (CPO / plu
 - [[Research/2026-11-30 - COHR MRVL LITE NVDA AAOI - Damnang If I Have to Pick Only One Optical Company - deep-dive]]: Still one of two high-power CW laser suppliers to CPO (> $5B CPO/NPO commitment); stock framed as a MRVL deal-terms proxy, supplier neutrality favours Coherent — neutral to slightly adverse — conviction unchanged (high).
 - [[Research/2026-12-02 - NVDA MRVL MU 000660 AMD 285A - Semi Doped Daily Update December 2 - news]]: Marvell's post-beat drop ties LITE's tape to deal dilution and regulatory risk — conviction unchanged (high).
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]]: Confirms merger terms; Marvell's optics visibility is unattributed and equity-funded, which ties LITE holders' value to an unproven Celestial ramp — neutral to slightly adverse — conviction unchanged (high).
+
+### 2026-12-09
+- Underwriting review: signed exchange ratio replaces rumour-based upside; separate deal and standalone exposures — conviction unchanged: regulatory and break-price risks remain material.

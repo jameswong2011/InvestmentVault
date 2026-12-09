@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-IES Holdings is a Tontine-controlled electrical contractor that has remixed from a Texas-Florida residential installer into a data-centre labour and enclosure business, and the 30 August 2026 tweet that tagged $IESC as 'Wiring' against Elon Musk's 15 GW of 2027 AI compute that cannot turn on is idea-generation, not a scarcity-rent case. Communications, Infrastructure Solutions and Commercial & Industrial together printed $918.6 million of Q3 revenue and $191 million of segment operating income (20.8% margin before corporate), backlog is $4.5 billion of which 92% sits in those three segments, and Residential has fallen from 54% of FY23 revenue to 29% year-to-date, all of which the market already pays for at $12.4 billion of market cap, 3.0× TTM sales and 27.5× earnings. We think the wiring bottleneck is real and that electrician hours bind regionally from 2027, and we do not think IESC captures the rent: it sells labour hours and fabricated generator enclosures into an oligopsony of hyperscalers that also buy from EMCOR, Comfort Systems and Quanta, 38% of the celebrated backlog is agreements without an enforceable obligation, Commercial & Industrial's 30.5% Q3 gross margin was disclosed as short-duration data-centre jobs, and prefabrication is designed to cut licensed-electrician hours by about 85%, which migrates the scarce slot from IESC crews to Vertiv and Comfort factory floors. Low conviction is the honest read against that bear case, not a parking place for a name we like.
+IES ended September with $3.48bn of GAAP remaining performance obligations against $4.96bn of management backlog, leaving roughly 30% outside RPO versus the earlier 38%, below the thesis’s ≥35% year-end warning. At $183.97 on 8 December against $4.50 of Q4 diluted EPS, the roughly 10× annualised-quarter sensitivity is only a starting point: the new structural-steel segment closed after year-end, and the latest quarter is neither a steady-state margin nor the new capital structure. [Q4 results filed 20 November](https://www.sec.gov/Archives/edgar/data/1048268/000104826826000176/q42026pressrelease-septemb.htm)
 
 ## Key Non-consensus Insights
 
@@ -97,9 +97,14 @@ The vault's power-chain note already scored this layer on 30 August 2026: Quanta
 
 ## Key Metrics
 
+**9 December review.** [IESC price history](https://finance.yahoo.com/quote/IESC/history/): USD 183.97 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/IESC/financials/), twelve months to 2026-09-30: operating revenue USD 4.48bn, operating income USD 605m (13.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/IESC/cash-flow/) was USD 201m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market cap | $6.41B | 28 Aug 2026 close $309.80 × ~39.85M shares post 2-for-1 split announced with Q3; 52-week $166.63–$408.26 |
+| Equity value on prior share base | ~$7.33bn [illustrative] | $183.97 on 8 December × historical ~39.85m shares; DBM issuance and buybacks alter the actual share base. |
 | Enterprise value | $12.03B | Net cash: $77M cash + $311M marketable securities − $0 debt − $77M operating leases as reported; stockanalysis EV $12.03B |
 | EV / TTM revenue | 3.02× | TTM revenue $3.99B (stockanalysis, period to 30 Jun 2026) |
 | EV / TTM EBITDA | 21.8× | TTM EBITDA $551M |
@@ -114,13 +119,19 @@ The vault's power-chain note already scored this layer on 30 August 2026: Quanta
 
 ## Bull Case
 
+Data-centre work is moving from indicative letters to contractual obligations, giving more confidence in crew and fabrication utilisation. A repeated 20% segment operating margin through competitive bidding would show scarcity in qualified execution rather than the simple ability to quote more work.
+
 The bull has to believe three things at once, and each is possible, and together they are the stock at a higher multiple rather than a mispriced one. First, that the electrician shortage dated to 2027 in Texas and Ohio is binding enough that IESC's 30-year training bench takes share from under-scaled regionals and holds Communications and C&I operating margins in the high teens, converting the $2.8 billion of remaining performance obligations at something like Q3's blended 20% segment margin. Second, that Infrastructure Solutions' enclosure and bus-duct shops are a genuine factory-slot business, so the $774 million of unenforceable Infra backlog is a sold-out order book waiting on drawings, and that 34% gross margins hold as the mix stays custom-engineered rather than Gulf Island marine. Third, that DBM Global's steel platform attaches to the same campus build at 5× EBITDA, and that Gendell delevers inside a year, leaving a $5–6 billion revenue contractor with a Structural segment that bid data-centre superstructure rather than a cyclical steel shop bought at the top. On that path, consensus FY27 sales of $6.3 billion at a mid-teens operating margin and a 22–25× earnings multiple is $350–400 million of net income and an $8–10 billion outcome already inside today's $12 billion capitalisation unless margins exceed Q3, so the bull is a 'Q3 C&I margin is the new floor and Infra slots stay sold out through 2028' story, which re-rates toward Comfort's 3.9× sales only if that floor is real.
 
 ## Bear Case
 
+The $691m DBM acquisition closed on 5 October, so a better year-end backlog mix cannot establish the subsequent working-capital, leverage or execution profile of structural steel. The first disclosed segment results carry more information than another campus announcement. [FY26 10-K](https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm)
+
 The bear case is the base rate. Electrical contractors do not own layers; they rent labour and bid jobs, abnormal ROIC fades ([G-10]), and the Perez installation phase overpays the firms that pour the concrete and pull the wire and then harvests the productivity in the operators and the equipment standards, not in the trades ([G-4]). IESC is already priced as if the remix to data centre were a durable take-rate: 3.0× sales and 22× EBITDA against EMCOR at 1.5× sales with six times the RPO, Comfort at a higher multiple with a factory system IESC does not have, and the vault's own 30 August read that Comfort and IES are priced. Thirty-eight percent of backlog is unenforceable; C&I's 30.5% gross margin is disclosed as short-duration jobs on 95% fixed-price contracts; Residential still does a quarter of the work at a 5% operating margin and competes for the same people; Gulf Island is already diluting the only product-like gross margin; DBM adds $1.5 billion of 8% EBITDA steel at the point in the cycle when every EPC is bidding the same campuses; prefab is the intentional destruction of the electrician hours IESC sells; and Tontine can register and sell. A 2027 print in which Communications growth decelerates to mid-teens, C&I margin reverts toward 20% gross, Infra conversion of LOIs disappoints, and the DBM book needs more working capital than the <1× leverage target assumed, is a contractor at 15–18× earnings on a lower earnings base, $6–8 billion of equity value, 30–50% downside, without needing an AI-capex air pocket. The 2000–2002 electrical-contractor cycle (IES itself is the surviving shell of Integrated Electrical Services) is the reference class the inside view has to beat.
 
 ## Catalysts
+
+Year-end unenforceable-share LOW limb missed (~30% vs ≥35%). Four consecutive quarters of qualifying segment margins and a factory-slot book are not established; the DBM margin/leverage branch awaits a post-close report.
 
 - FY26 Q4 / year-end earnings (late November 2026): first look at whether Q3 C&I margins repeat, at the backlog bridge (RPO vs unenforceable), and at FY26 capex versus the $110–130 million 10-K guide already exceeded in nine months.
 - DBM Global close (targeted quarter ending 31 December 2026) and first Structural-segment disclosure in the subsequent 10-Q: leverage, working capital, and whether data-centre steel was a story or a book.
@@ -212,3 +223,6 @@ The bear case is the base rate. Electrical contractors do not own layers; they r
 - Numbers refresh: 5 metrics updated, 1 material. Largest Δ: Revenue growth +39.6% Q3 / +24.8% 9M / +22.7% TTM→+16.9%. Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — wiring bottleneck is real, IESC is a labour-hour contractor whose mix-shift and Q3 C&I print are already in 3.0× sales / 27.5× earnings, 38% of backlog is unenforceable, and prefab plus bid competition are designed to keep scarcity rents off this income statement.
+
+### 2026-12-09
+- FY26 backlog quality improved; DBM closed after year-end — unchanged; first Structural margin and working-capital print remain open.

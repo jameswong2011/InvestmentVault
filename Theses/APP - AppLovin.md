@@ -18,13 +18,13 @@ quartr_id: 10403
 
 ## Summary
 
-~$428 (down ~43% from ATH $745), FY2025 revenue $5.48B (+70%), 82% EBITDA margins, $4B+ FCF: pure-play AI advertising infrastructure after shedding mobile gaming. Three unresolved qualitative questions define the investment case: (1) whether AXON's advantage derives from superior AI or data practices regulators may curtail, (2) whether AppLovin can replicate gaming dominance in e-commerce advertising where incrementality remains contested, and (3) whether the competitive vacuum from Unity's 2022-2024 collapse is permanent or a temporary gift eroding as Unity's Vector, CloudX, and Meta's iOS recovery each mature. The stock embeds regulatory and competitive discount: genuine asymmetry if the SEC probe resolves benignly and e-commerce self-serve scales.
+AppLovin’s Q3 sales rose 55% to $2.18bn and adjusted EBITDA margin reached 84%, yet the evidence for MAX auction economics is stronger than the evidence for external merchants’ incremental returns. At $433.38 on 8 December against the note’s older $14–15 FY26 EPS assumption, the sensitivity is roughly 29–31×, requiring the newer retail channel to keep growing without subsidised attribution or materially higher customer acquisition cost. [Q3 results](https://investors.applovin.com/news/news-details/2026/AppLovin-Announces-Third-Quarter-2026-Financial-Results/)
 
 ## Key Non-consensus Insights
 
 - **The competitive vacuum is narrowing, but the MoPub-created information asymmetry moat is more durable than the AI narrative suggests.** Unity Vector at 53% growth (on pace for $1B+ in 2026), CloudX launched with seven bidders, Moloco certified on MAX: uncontested runway is ending. But MoPub's 2022 shutdown gave AppLovin structural visibility into billions of daily impressions including competitor bid prices and clearing rates. Competitors compete within its ecosystem. 618 employees processing $11B in annual ad spend ($8.9M revenue/employee).
 
-- **The SEC investigation is being mispriced as binary when the actual risk is operational, not existential.** Probe centers on potential "persistent identity graphs" violating platform TOS, not fraud or financial misstatement. Negative outcome likely means modified data practices and fines, not destruction of AXON's core capability. SEC language about "fabricating evidence" and "influencing witness testimony" suggests evidence-gathering, not enforcement-ready. ~43% drawdown embeds a regulatory discount close to the ~45% level flagged at inception, so the narrowing seen at ~$507 has fully reversed.
+- **The historical SEC investigation did not settle the operating question.** The original allegations centred on potential "persistent identity graphs" violating platform TOS, not fraud or financial misstatement. Negative outcome likely means modified data practices and fines, not destruction of AXON's core capability. SEC language about "fabricating evidence" and "influencing witness testimony" suggests evidence-gathering, not enforcement-ready. ~43% drawdown embeds a regulatory discount close to the ~45% level flagged at inception, so the narrowing seen at ~$507 has fully reversed.
 
 - **E-commerce incrementality is the thesis-determining variable, and the evidence is genuinely mixed.** Muddy Waters claims 25-35% truly incremental; AppLovin claims near-100%. Independent results: Immi 11.3% incremental Shopify lift with 46% lower CPA; Digital Position found AppLovin outperformed Meta's ROI in ~half of tests; Jones Road Beauty pulled back after incrementality tests showed losses; Cann found zero measurable performance in controlled geo holdout testing. AXON performs for certain categories/spend levels while underdelivering for others.
 
@@ -34,7 +34,7 @@ quartr_id: 10403
 
 ## Outstanding Questions
 
-1. **SEC investigation resolution timeline and scope**: No charges filed, but the investigation remains "active and ongoing" as of February 2026. What specific data practices are being scrutinized? Does the outcome affect AXON's core predictive capability, or only peripheral data-collection methods?
+1. **Post-investigation operating risk:** subsequent App Store and platform-policy changes could still limit signal collection. What performance survives a genuine advertiser holdout without persistent identity data?
 2. **E-commerce incrementality at scale**: Can third-party measurement from Northbeam, Haus, and controlled geo holdout tests validate AXON's performance beyond gaming? The disparity between Immi's success and Jones Road Beauty/Cann's failure needs explanation: is this product-category dependent, spend-level dependent, or algorithmic?
 3. **Self-serve general availability timing and adoption curve**: Targeted for H1 2026 but not yet confirmed complete. What does the post-GA adoption curve look like? Does the 57% go-live conversion rate improve with GenAI creative tools?
 4. **Meta's iOS recovery trajectory**: Meta's "Chained Ads" in January 2026 showed 5–7x iOS revenue overnight at 20–30% higher eCPMs, then disappeared. If Meta fully recovers post-ATT iOS targeting, how much share can it reclaim from AppLovin?
@@ -123,6 +123,11 @@ Short sellers will continue publishing. The thesis-determining variable is wheth
 
 ## Key Metrics
 
+**9 December review.** [APP price history](https://finance.yahoo.com/quote/APP/history/): USD 433.38 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/APP/financials/), twelve months to 2026-09-30: operating revenue USD 7.61bn, operating income USD 5.92bn (77.8% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $427.82 | Down ~43% from ATH $745 (Sep 2025); 52wk range $222–$746 |
@@ -148,6 +153,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 
 ## Bull Case
 
+A retailer that repeats budget after an independently measured holdout provides stronger evidence than more logged purchases: existing gaming auction data has value only to the extent that it changes a merchant’s incremental orders after returns and discounts.
+
 - **AXON-MAX flywheel widens with each auction cycle**: 2M+ auctions/second generating compounding data advantages that no single competitor can replicate; the structural information asymmetry from controlling both supply and demand is the true moat
 - **E-commerce TAM expansion from $170B+ market**: $1B run rate from standing start; if AXON replicates gaming-like ROAS, the addressable market expands 5–10x; Stagwell partnership accelerates brand adoption
 - **Post-ATT privacy-first architecture**: structural advantage over Meta/Google in mobile; designed for a world without IDFA or third-party cookies
@@ -159,7 +166,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 
 ## Bear Case
 
-- **SEC investigation is open-ended**: "active and ongoing" with language suggesting serious evidence-gathering; data practices modification could impair AXON's core targeting advantage
+The SEC inquiry closed without recommended action in August, retiring the prior open-investigation bear case. Concentrated mobile inventory, privacy-policy changes and unsupported incremental returns can still compress merchant budgets without any regulatory finding.
+
+- **Historical SEC investigation (closed in August; prior bear argument)**: "active and ongoing" with language suggesting serious evidence-gathering; data practices modification could impair AXON's core targeting advantage
 - **Incrementality debate is unresolved**: Muddy Waters' 25–35% claim vs. management's near-100% creates genuine uncertainty; mixed independent testing (Immi positive, Cann/Jones Road negative) prevents clean resolution
 - **Competitive vacuum is closing**: Unity's Vector recovering, CloudX launched GA, Moloco rising, Meta potentially recovering iOS targeting; the 2023–2025 uncontested runway is ending
 - **Growth deceleration**: Q1 2026 guide implies ~52% vs. 66% in Q4; any further deceleration risks multiple compression at premium valuation
@@ -169,9 +178,11 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 
 ## Catalysts
 
+Review repeat non-gaming advertiser cohorts and tests of incremental gross profit; the company’s 66% Q3 net margin demonstrates present platform economics but does not establish merchant profitability. No registered trigger section.
+
 - **Q1 2026 earnings** (May 6, 2026): consensus $3.40 EPS on $1.76B revenue; e-commerce metrics disclosure and self-serve GA confirmation are the key qualitative signals
 - **E-commerce self-serve general availability**: targeted H1 2026; inflection point for advertiser count and long-tail adoption
-- **SEC investigation resolution or narrowing**: any clarity removes the largest single overhang; partial resolution (fines + modified practices) would be constructive
+- **SEC investigation concluded in August:** the remaining question is whether platform policy or measurement rules change the economics of AXON; no further resolution catalyst is assumed.
 - **Stagwell partnership performance data**: first evidence of AXON working at scale for large brand budgets outside gaming
 - **AXON 3.0 / generative creative AI announcement**: could represent next step-change in competitive differentiation
 - **OpenAI/ChatGPT partnership confirmation**: transforms the distribution narrative
@@ -303,3 +314,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AXON iter
 
 ### 2026-12-03
 - Metrics synced: 1 clusters updated across 4 locations in 4 sections (all via refreshed Key Metrics table). Largest: Stock Price / drawdown from ATH reconciled across 4 locations. Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Q3 profitability confirmed and historical SEC-overhang case retired — unchanged; retail incrementality remains the underwritten question.

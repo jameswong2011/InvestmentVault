@@ -14,6 +14,11 @@ quartr_id: 3755
 
 ## Summary
 
+
+CoStar generated $229m of adjusted EBITDA on $952m of Q3 revenue, a 24% group margin, but only $37m of net new bookings. We give the cost-control case more weight than the residential marketplace case: a cut to marketing lifts EBITDA as soon as it is made, whereas paid agent renewals and stronger net bookings have to appear later to show that the residential network can fund itself. [CoStar October Q3 release](https://investors.costargroup.com/static-files/4b44819a-9fc8-4e31-9d15-764854b51b69#page=1).
+
+### Earlier underwriting and evidence
+
 ~$28 (~71% below the 52-week high, ~4.7x trailing P/S vs 5-year avg ~14x): down a further ~24% from the ~$37 the thesis flagged, deepening what was already the cheapest valuation in five years. CoStar's CRE data monopoly (92%+ renewal rates, 43-47% EBITDA margins, record $308M net new bookings in 2025) is obscured by the $3B+ Homes.com bet with a 2030 profitability target. Third Point exited entirely (April 10, 2026); management is pivoting from investment to monetization (net Homes.com spend declining $300M+ in 2026); 2026 adjusted EBITDA guided to nearly double to $740-800M. The next two quarters will determine whether this is a generational entry into a franchise-quality monopoly or warranted skepticism of capital allocation.
 
 ## Key Non-consensus Insights
@@ -90,6 +95,11 @@ The February 2026 launch of Homes AI (powered by Azure OpenAI, integrated with M
 
 ## Key Metrics
 
+**9 December review.** [CSGP price history](https://finance.yahoo.com/quote/CSGP/history/): USD 34.59 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/CSGP/financials/), twelve months to 2026-09-30: operating revenue USD 3.67bn, operating income USD 212m (5.8% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/CSGP/cash-flow/) was USD 357m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $33.02 | Down 62% from 52-week high $97; near 52-week low $34.75 |
@@ -120,6 +130,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 
 ## Bull Case
 
+
+At [USD 34.59 on 08 December](https://finance.yahoo.com/quote/CSGP/history/) the earlier $28 entry reference is already about 24% behind the market. The upside now requires the CRE data and apartment franchises to sustain renewals while residential costs normalise; evidence of a self-funding Homes.com business would add upside, but is not necessary to justify valuing the commercial cash flows separately.
+
 - **CRE data monopoly alone may justify most of the current EV.** At ~$1.8B revenue with 43-47% EBITDA margins and record bookings, the core franchise on a conservative 15x EBITDA multiple is worth $10-11B, more than half the ~$15B market cap. Everything else (Apartments.com, Homes.com, Matterport, LoopNet) comes at a steep discount.
 - **Apartments.com is a hidden compounder.** $1.25B+ revenue with 99% monthly renewal and only 12% TAM penetration in a $9B addressable market. The FTC's Zillow-Redfin lawsuit could cement a duopoly with accelerated pricing power. The small-property segment (1% penetration, 22M properties) is a massive greenfield runway.
 - **Matterport is a compounding asset, not a sunk cost.** 194% bookings acceleration, 37% higher renewal rates for 3D tour users, 10x lead generation vs 2D listings. The 50.7B sq ft spatial data library is irreproducible and gains value with every scan. CoStar's sales engine is unlocking value Matterport never could independently.
@@ -130,6 +143,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 
 ## Bear Case
 
+
+If residential advertising cuts cause paying agents to leave, near-term margin improves while future revenue deteriorates. We would stress a case with no residential terminal value and continued losses during an exit rather than valuing the business at zero today and assuming the spending disappears immediately.
+
 - **Homes.com may never achieve self-sustaining economics.** $3B+ invested generating only ~$100M revenue with a 2030 profitability target. Even in the base case, Homes.com generates ~$350M revenue against $3B+ cumulative investment: a deeply unfavorable return on capital. The Apartments.com analogy took a decade and faced less entrenched competition.
 - **Traffic quality is deteriorating.** Goldman Sachs confirmed 8% YoY traffic decline in February 2026. Third-party tools suggest Homes.com ranks fourth, not second, in genuine residential traffic. The shift from Super Bowl-fueled acquisition to organic engagement is unproven.
 - **Google represents a new competitive threat.** Parnassus cited Google's entry into home listings as a reason for exiting. Google has the traffic, the AI, and the distribution to disintermediate all portal players, including Zillow. This was not a risk factor when the thesis was initiated.
@@ -139,6 +155,11 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 - **GAAP earnings are essentially nonexistent.** $7M in GAAP net income on $3.25B revenue. Adjusted EBITDA is management's preferred metric, but the gap between GAAP and adjusted is among the widest in the software universe. Stock-based compensation and Homes.com losses make the "adjusted" framework optimistic.
 
 ## Catalysts
+
+
+Compare the next two quarters of net new bookings and advertiser renewal with combined group EBITDA, keeping Domain and acquisition effects separate. The sizing section’s Reduce threshold names cash below $800m. [September cash and equivalents were $500m](https://investors.costargroup.com/static-files/4b44819a-9fc8-4e31-9d15-764854b51b69#page=5), so the condition is met; improved EBITDA does not offset a separately written cash test. Flag for review rather than changing the formal rating.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **Q1 2026 Earnings (April 28, 2026)**: The most important near-term event. Revenue guided $890-900M (+22% YoY). Evidence of Homes.com subscriber acceleration or traffic stabilization would be inflective. EBITDA guidance of $95-115M tests the margin expansion narrative.
 - **2026 Annual Meeting**: With Third Point exited, the proxy risk is eliminated. Focus shifts to whether the new Capital Allocation Committee drives further spending discipline.
@@ -160,15 +181,15 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 
 ## Position Sizing
 
-**Conviction:** Medium
-**Reasoning:** Franchise-quality CRE monopoly available at a multi-year valuation trough with the activist overhang now removed. The commercial business plus Apartments.com provide substantial downside protection: conservatively worth $10-11B of the ~$15B market cap. Homes.com remains the swing factor: binary between value creation (if the Apartments.com playbook repeats) and value destruction (if monetization fails to scale). Appropriate at 2-3% as a deep value position in a monopoly asset with option value on residential. **Promote to high conviction if:** Q1-Q2 2026 demonstrate Homes.com subscriber acceleration and traffic stabilization, or if Homes.com achieves segment-level profitability ahead of 2030 target. **Reduce if:** traffic moderation accelerates, cash reserves fall below $800M, or Crexi trial results in mandated open data access.
+**Historical sizing-case conviction:** Medium (current formal rating is in frontmatter)
+**Historical sizing rationale (not a current holding):** Franchise-quality CRE monopoly available at a multi-year valuation trough with the activist overhang now removed. The commercial business plus Apartments.com provide substantial downside protection: conservatively worth $10-11B of the ~$15B market cap. Homes.com remains the swing factor: binary between value creation (if the Apartments.com playbook repeats) and value destruction (if monetization fails to scale). Appropriate at 2-3% as a deep value position in a monopoly asset with option value on residential. **Promote to high conviction if:** Q1-Q2 2026 demonstrate Homes.com subscriber acceleration and traffic stabilization, or if Homes.com achieves segment-level profitability ahead of 2030 target. **Reduce if:** traffic moderation accelerates, cash reserves fall below $800M, or Crexi trial results in mandated open data access.
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
 - **Models applied** (2026-07-10 batch-9 pass, evidence-tested against July-2026 web research; 2026-08-20 MC lens added): [[Generalist - Overview]] · [[Lens - Automation & AI Readiness]] · [[Lens - Management and Culture]]
 - **Triggers + evidence status**: hypotheses tested, not verdicts:
 	- Operational promote-legs GREEN, price REFUTED the floor claim: Q1 (Apr 28) beat with EBITDA +100% and FY guide raised to $780-820M; Homes.com members accelerated to 35,175 (+205% net-add pace); Matterport metrics validating (56x tour requests); $505M buyback executed; Florance BOUGHT $2.5M personally (May 1, reversing the thesis's net-seller bear datapoint), yet the stock fell to a SEVEN-YEAR low (~$29, -21% from the $37 "generational entry"), ejected from the Nasdaq-100 (May 18, replaced, ironically, by Lumentum).
-	- The capital-discipline pillar inverted: the $800M all-cash Zonda acquisition (May 29), announced five weeks after the activists were routed at the AGM (all 8 directors re-elected, Florance 99.5%), converts "management is pivoting from investment to monetization" into its opposite, and mechanically puts the thesis's own cash<$800M reduce-trigger on track to trip at close ($1.215B − $800M − $200M buyback). Serial pattern now visible: Homes.com $3B+, Domain $1.9B, Matterport $1.6B, Zonda $800M, France, Italy.
+	- The capital-discipline pillar inverted: the $800M all-cash Zonda acquisition (May 29), announced five weeks after the activists were routed at the AGM (all 8 directors re-elected, Florance 99.5%), converts "management is pivoting from investment to monetization" into its opposite, and mechanically puts the thesis's own cash<$800M reduce-trigger anticipated in the earlier analysis ($1.215B − $800M − $200M buyback), subsequently observed at $500m of September cash. Serial pattern now visible: Homes.com $3B+, Domain $1.9B, Matterport $1.6B, Zonda $800M, France, Italy.
 	- "Third Point exit is bullish" aged badly in path: D.E. Shaw ESCALATED to a board-control fight (Homes.com a "fiasco") before losing; overhang gone via activist defeat, not value realization. Homes.com profitability pushed to exiting-2029 (not pulled forward) and segment reporting RESTRUCTURED to blend Homes.com into the network: the falsifier's measurement instrument degraded (the metric-retirement pattern).
 	- Floor argument weakening from both sides: core CoStar Suite grew only 8.5% against a recovering CRE cycle (CBRE +16% volume forecast); Zillow rentals +42% (76K properties, Gemini partnership) attacking Apartments.com faster than the FTC case (trial ~Aug) can cement the duopoly; Google+HouseCanary listing ads now LIVE in 50 states (Jun 11): the hypothetical Google risk is operational. Crexi trial cleared with momentum against CoStar + new Sherman Act class action.
 	- Management & Culture [MC-1] · gates: Gate 1 pass (CRE/Apartments/Homes/Matterport/AI/Zonda adjacency feed); Gate 2 pass at ~4.7x P/S (pipeline residual ≤0) vs sell-side quality tape.
@@ -258,3 +279,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (CRE da
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; founder duration without control plus a quota sales machine, 2026 PSU redesign untested. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- CoStar October Q3 release: updated the CRE versus Homes.com economics and separated bookings from cost reductions — conviction unchanged; see the revised case and catalyst assessment.
+- Q3 cash and equivalents of $500m were below the existing $800m Reduce condition in Position Sizing — conviction unchanged pending review of the breach.

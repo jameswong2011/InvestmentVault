@@ -14,7 +14,12 @@ key_metrics_last_refreshed: 2026-11-19
 
 ## Summary
 
-Modine is a 100-year-old Racine thermal house that bought Airedale, stood up a Data Centers segment, printed $1.1bn of data-centre cooling sales in FY26 (+73%), then reserved more than $4bn of Airedale capacity for one unnamed strategic customer across calendar 2027–29 against a $165m upfront, and is spinning the leftover vehicular business into Gentherm in a Reverse Morris Trust that, if it closes in calendar Q4 2026, leaves a RemainCo of Data Centers plus Commercial HVAC. The 29 August 2026 Musk comment that roughly 15 GW of 2027 AI compute cannot turn on because transformers, wiring, liquid cooling, massive chillers and complex networking are harder than finding power, plus the 30 August X post that listed `$MOD` under Chillers / Cooling, is idea-generation, not a buy recommendation, and the vault had the name at 23× as a white-space winner re-rated hard. Consensus after that post is that Modine is the overlooked chiller bottleneck; we think the multiple is the story. Trailing EV/EBITDA is ~22–23× on a business whose Data Centers adjusted EBITDA margin compressed from 22.1% to 14.8% in Q1 FY27 as North American capacity ran into component shortages, whose FY26 free cash flow was $105m (about 1.1% yield on a ~$9.4bn equity), and whose cooling content is SemiAnalysis's $0.6–0.7m per MW against Vertiv's $3.5–7m full stack. [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]] already scores facility cooling as 'not a GW binder': qualification-gated at >100 kW/rack, capacity expanding on a 3–4 year rack cycle, fragmented below the top five. Low conviction, draft: we would rather own the physics-gated layers ([[Theses/VRT - Vertiv Holdings]], [[Theses/VICR - Vicor Corporation]]) than pay a Vertiv-adjacent multiple for a chiller reservation.
+
+Modexus’s Data Centers sales rose 95% to $439.7m, yet adjusted EBITDA of $67.6m represents only 15.4% of segment revenue. That meets the written ≤16% LOW condition and misses ≥19% for HIGH. The [Gentherm combination closed](https://investors.modine.com/news/news-details/2026/Modine-Completes-Spin-off-and-Combination-of-its-Performance-Technologies-Business-with-Gentherm/default.aspx); the open question is whether better factory loading and pricing can recover material costs on the capacity already reserved. [Modexus Q2 FY27 results](https://investors.modine.com/news/news-details/2026/Modine-Reports-Second-Quarter-Fiscal-2027-Results/default.aspx).
+
+### Earlier underwriting and evidence
+
+Modine, now Modexus Solutions, is a 100-year-old Racine thermal house that bought Airedale, stood up a Data Centers segment, printed $1.1bn of data-centre cooling sales in FY26 (+73%), then reserved more than $4bn of Airedale capacity for one unnamed strategic customer across calendar 2027–29 against a $165m upfront, and is spinning the leftover vehicular business into Gentherm in a Reverse Morris Trust that, if it closes in calendar Q4 2026, leaves a RemainCo of Data Centers plus Commercial HVAC. The 29 August 2026 Musk comment that roughly 15 GW of 2027 AI compute cannot turn on because transformers, wiring, liquid cooling, massive chillers and complex networking are harder than finding power, plus the 30 August X post that listed `$MOD` under Chillers / Cooling, is idea-generation, not a buy recommendation, and the vault had the name at 23× as a white-space winner re-rated hard. Consensus after that post is that Modine is the overlooked chiller bottleneck; we think the multiple is the story. Trailing EV/EBITDA is ~22–23× on a business whose Data Centers adjusted EBITDA margin compressed from 22.1% to 14.8% in Q1 FY27 as North American capacity ran into component shortages, whose FY26 free cash flow was $105m (about 1.1% yield on a ~$9.4bn equity), and whose cooling content is SemiAnalysis's $0.6–0.7m per MW against Vertiv's $3.5–7m full stack. [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]] already scores facility cooling as 'not a GW binder': qualification-gated at >100 kW/rack, capacity expanding on a 3–4 year rack cycle, fragmented below the top five. Low conviction, draft: we would rather own the physics-gated layers ([[Theses/VRT - Vertiv Holdings]], [[Theses/VICR - Vicor Corporation]]) than pay a Vertiv-adjacent multiple for a chiller reservation.
 
 ## Key Non-consensus Insights
 
@@ -93,6 +98,11 @@ Live-book implication ([[Theses/NVDA - Nvidia]], [[Theses/VICR - Vicor Corporati
 
 ## Key Metrics
 
+**9 December review.** [MOD price history](https://finance.yahoo.com/quote/MOD/history/): USD 204.57 at the 2026-12-08 local close. The current quoted instrument is Modexus Solutions; earlier consolidated earnings include the former business perimeter. [Standardised accounts](https://finance.yahoo.com/quote/MOD/financials/), twelve months to 2026-09-30: operating revenue USD 3.63bn, operating income USD 389m (10.7% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/MOD/cash-flow/) was USD -9.9m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price | $129.73 | 28 Aug 2026 close (stockanalysis); printed near $280 in the weeks after the 26 May LTA, so the handle is a post-re-rate drawdown rather than a pre-discovery print |
@@ -115,13 +125,24 @@ Live-book implication ([[Theses/NVDA - Nvidia]], [[Theses/VICR - Vicor Corporati
 
 ## Bull Case
 
+
+The [USD 204.57 on 08 December](https://finance.yahoo.com/quote/MOD/history/) price is for post-separation Modexus; each pre-deal shareholder also received 0.44619 Gentherm shares per MOD share, so a raw price comparison or the old combined revenue denominator is misleading. If the segment earned 19% instead of 15.4% at flat Q2 sales, quarterly adjusted EBITDA would improve by about $16m; that is the operating leverage the buyer needs to see.
+
 RemainCo closes in calendar Q4, PT leaves the print, and the market pays a climate-solutions multiple on a company that is 60%+ data-centre sales growing 50–70% organic in FY28. Data Centers margins recover to 19–20% in Q2 and trend toward Climate's 18.3% FY26 EBITDA margin as Jefferson City absorption fades and stainless TurboChill plus the 1 MW CDU attach mix. The $4bn LTA converts on the 2027–29 curve, a second large customer follows, and Airedale's content moves from $0.6m toward $0.7m+/MW. FY27 DC at the high end ($1.98bn) plus HVAC ~$1.05bn is a ~$3.0bn RemainCo with $500m+ EBITDA once PT is gone, which at 18–20× (discount to Vertiv, premium to AAON/JCI) clears above the current $9.4bn even after the Gentherm stub. This case needs the Q2 margin print, the Gentherm close, and one more large customer so the 11% name is not the whole DC book.
 
 ## Bear Case
 
+
+Data Centers gross margin fell 470bp year on year to 19.7%, principally on material, component and tariff costs, while first-half group free cash outflow reached $145.6m on higher capital spending and working capital. A signed capacity reservation can protect throughput but still leave the supplier financing inventory and absorbing input inflation.
+
 Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constraint in Musk's joint-constraint list and it is also the layer whose factories respond fastest, so 2026–27 is when every HVAC name (JCI, AAON, Carrier, Trane, Stulz) plus Vertiv, Schneider/Motivair and Eaton/Boyd dump chiller and CDU capacity into the same RFPs. Modine's North America fivefold already produced 14.8% DC EBITDA margins; doubling again into FY28 $2bn capacity without a second LTA means utilisation risk the moment any hyperscaler campus slips a year on transformers or turbines. The $4bn agreement is a reservation: if 2027 energisations miss, the customer does not need the slot, the $165m is a prepay against a slower take, and FY27–28 DC growth lands at the low end or below. Mix stays chiller-heavy, the CDU never becomes material, stainless TurboChill does some of Vertiv's CDU work for HVAC margins, and RemainCo is a $3bn HVAC company growing 15% at 16% EBITDA, which historically clears 10–14×, i.e. $3–4.5bn of EV against ~$8–9bn of implied RemainCo EV in the current cap. Gentherm fails or slips, and the stock is re-filed under Vehicles & Parts into a weak on-highway year. Perez [G-4] read: Modine is installing frenzy-phase plant, not collecting deployment-phase rent, and the 2000–02 telecom-equipment analogue (capacity reservations that were not orders) is the reference class [G-10] for a chiller LTA signed at cycle-peak narrative. In that world $178 is not cheap; $80–110 (low-teens earnings on a post-spin HVAC print, or 10–12× EBITDA on compressed DC margins) is the clearing price, 40–55% below here.
 
 ## Catalysts
+
+
+The margin trigger is observed rather than pending: Q2 satisfies LOW on its own under the original OR rule, and closing the divestiture cannot offset the failed Q2 HIGH margin leg. New-quarter evidence would be price recovery and free cash conversion excluding customer advances; no rating or status change is applied.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **12 September 2026:** Gentherm special meeting on the RMT. A no-vote leaves PT on the print.
 - **Calendar Q4 2026:** targeted RMT close, cash $210m in, stub distributed, first RemainCo outlook. Multiple re-specification event, both directions.
@@ -197,6 +218,7 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 - [[Research/2026-11-13 - NVDA AMAT NBIS 6857 MRVL LRCX - Semi Doped Daily Update November 13 - news]] — Semi Doped Daily 13 Nov: DOJ probes incl. an antitrust probe aimed at Nvidia itself [1×: Semafor]; ≥4 export bills (overseas GPU-rental ban, allied tool pressure) aimed at the NDAA; SemiAnalysis >1.5GW restricted Nvidia chips in China [1×]; Huang testimony expected before Thanksgiving; AMAT 2027 WFE >+30% vs bullwhip caveat; Cisco FQ1 $18.5B, hyperscaler AI target $9B; Nebius/Cerebras both blame land/power/construction; Advantest 10,000 testers/yr pulled to end-2027 [Nikkei; Digitimes]; Samsung in talks to buy Modine [1×: Bloomberg]; Marvell adds Lam CFO Bettinger to board
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]] — Chip Briefing 8 Dec: reported ~$15B Samsung cash takeover of Modexus Solutions (ex-Modine) — unverified
+- [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems: diamond chip-level thermal interface claims headroom that could avoid liquid plumbing in small inference rooms; complementary at hyperscale, vendor-reported
 
 ## Log
 ### 2026-11-19
@@ -236,3 +258,7 @@ Q1 is the tell, not the air pocket. Data-centre cooling is a real 2027 constrain
 ### 2026-12-08
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]]: Samsung in advanced talks to buy Modexus (ex-Modine) for ~$15B (DC cooling +95% y/y) — would crystallise DC cooling value; unconfirmed, any status decision waits for a definitive agreement — conviction unchanged (low).
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]]: Repeats the reported ~$15B Samsung bid for Modexus (ex-Modine); rename and deal status still unverified, status decision waits for a definitive agreement — conviction unchanged (low).
+
+### 2026-12-09
+- Modexus Q2 FY27 results: verified the 15.4% segment EBITDA margin fires the stated LOW rule; flagged for user decision — conviction unchanged; see the revised case and catalyst assessment.
+- [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]]: chip-level interface claims imply substitution pressure only in small rooms where facility liquid loops were never the sale — low signal, no trigger touched — conviction unchanged.

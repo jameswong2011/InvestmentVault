@@ -14,6 +14,11 @@ key_metrics_last_refreshed: 2026-09-02
 
 ## Summary
 
+
+Micron earned $74.33 GAAP EPS in FY26 versus $7.59 in FY25, and guided to about 86% GAAP gross margin in the next quarter. Those earnings demonstrate industry scarcity and unusual cash generation, but do not establish Micron’s share of first-wave Rubin HBM4: server LPDDR module revenue also more than doubled sequentially. For a book already full-sized in SK Hynix, adding Micron would add memory-pricing exposure before it diversifies qualification risk. [Micron FY26 results and Q1 FY27 guide](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/).
+
+### Earlier underwriting and evidence
+
 **Don't own.** LOW = coverage / process hygiene, not a small-bid. Not in Live Portfolio. Weight = 0. Not a [[Theses/000660 - SK Hynix]] hedge (that kill is Samsung >35% of Rubin).
 
 List ≠ boards. Huang 1 Jun + 16 Mar IR HBM4 12H HVP put MU on the bench; first-wave Rubin bits stay ~70/30/0 SKH/Samsung/MU until a Q3 board meter. Qualified third ≠ allocated. Queue ≠ rent: SKH removed LTA caps 2 Jul, MU did not; 3Q26 US-cloud +13–18% is MU's rent ceiling. L1 is a hypothesis; the falsifier is 2018 destock (FY18 GM 58.9%, then destock; FQ3-26 84.6% is a larger numerator). HBM LTAs lengthen the queue; they do not retire destock.
@@ -149,6 +154,11 @@ DDR yield is not the MU differentiator. Both Koreans are through the 80% 1c/1b g
 
 ## Key Metrics
 
+**9 December review.** [MU price history](https://finance.yahoo.com/quote/MU/history/): USD 665.15 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/MU/financials/), twelve months to 2026-08-31: operating revenue USD 133bn, operating income USD 99.3bn (74.6% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/MU/cash-flow/) was USD 59bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Tape (13 Aug close) | $951.88 | Sentiment StockScan. 52w high $1,255 (25 Jun). 12 Aug midday copy ~$1.04T / ~$924 is a **different session**, not spliced onto this close. |
@@ -170,6 +180,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (HBM4/4E, 
 
 ## Bull Case
 
+
+At [USD 665.15 on 08 December](https://finance.yahoo.com/quote/MU/history/) the stock is 8.9× FY26 GAAP EPS, or 17.9× if those earnings halve. Contracts that preserve a material share of price and strong data-centre product mix can justify more than a classic trough multiple; strong free cash generation also gives Micron flexibility in how it stages capacity.
+
 Coverage watch on the Q3 meter. Not a sleeve now.
 
 1. **Meter ≥10%.** Q3 Rubin board meter prints MU cubes at ≥10% of first-wave HBM4 bits. Qualification converts to allocation.
@@ -182,6 +195,9 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 
 ## Bear Case
 
+
+Annualising a guided quarter of unusually high margins implicitly assumes customers keep paying scarcity prices after new supply arrives. Cloud customers can honour contracts on premium memory while reducing purchases of less differentiated parts, so a single strong aggregate print can obscure an earlier turn in ordinary DRAM or NAND.
+
 **Don't own until an off-cycle print (cap-off IR, HBM %, 8-Hi HBM4 SKU) or the HIGH AND-gate.** Unfalsifiable-until-Q3 is a process problem, not a reason to bid.
 
 1. **Destock analog live.** 2017–18 tightness-identified → 2019 destock. Same hyperscaler buyer class. +93–98% → +58–63% → +13–18% protected. Two consecutive DRAM contracts −20%+ and rising OEM days = → CLOSE. FQ4 $50.0B ±$1.0B / ~86% GM is peak-looking into that analog.
@@ -191,6 +207,11 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 5. **Crowding vs tape.** UBS $1,625 / structural reset / US HBM winner against Citi $1,150 and 13 Aug close $951.88 (off $1,255 on 25 Jun). Investor-language crowding is the setup, not the hedge.
 
 ## Catalysts
+
+
+The next results should separate contract price, bits and customer inventories. The ≥10% first-wave HBM4-share HIGH leg and LTA cap removal are not established by the FY26 filing; the guided gross margin does not support the ≥400bp compression leg for LOW. No two successive ≥20% contract declines are demonstrated by a NAND spot-price fall.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 | Date | Event | Direction |
 |---|---|---|
@@ -222,6 +243,7 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 - **Goldman's 2028 commodity DRAM/NAND roll-over vs HPE's shortage-through-2H28 (added 2026-11-25):** Goldman cut Korean memory targets by up to 43% on a 2028 conventional DRAM/NAND price roll-over despite raising HBM to $237B; HPE's CEO sees memory and NAND constraints through at least 2H28 and says customer behaviour has not changed [1×: Goldman via Semi Doped; 1×: HPE via Semi Doped]; HBM-light mix makes the commodity leg the larger share of Micron's 2028 exposure. Debate is now 2028 shortage vs roll-over, not demand ([[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]]).
 - **Taoyuan 11E pause and a cleanroom-heavy capex mix (added 2026-11-25):** the Taoyuan 11E pause and labour dispute sit on the region that makes ~60% of Micron's DRAM, and the reported FY27 capex mix favours post-2028 cleanroom shells (optionality) over tools (committed output). Both push MU's HBM share gain into 2028 [1×: Chosunbiz] ([[Research/2026-11-25 - 000660 AMAT LRCX KLAC MU - Micron Accelerates HBM Expansion in Singapore and Taiwan - news]]).
 - **TrendForce's own 2027 outlook leans against the HIGH pricing leg (added 2026-11-26):** the HIGH leg needs consecutive TrendForce DRAM contract prints of ≥+13% QoQ; TrendForce now cuts 2027 DRAM revenue and sees increases narrowing and possibly flattening in 2H27 after Chinese cloud order cuts, with North American clouds absorbing the slack [1×: Semi Doped citing TrendForce]. Consumer unit destruction (HP −29%, Ambarella guide $70–75M from $115M on memory costs) is the transmission channel. CLOSE leg (−20% contracts) not touched ([[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]).
+- **Named sell-side peak call (added 2026-12-09):** Bernstein downgraded Micron with NAND prices peaking within six months and DRAM within twelve, followed by a gradual decline from 2028, citing falling Chinese cloud orders under tighter export controls. A forecast, not a contract print, so the CLOSE handle (two consecutive DRAM contracts at −20% or worse) is untouched; the 17 Dec print is the next observable. [1×: Seoul Economic Daily, chatter, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
 
 ## Conviction Triggers
 
@@ -379,6 +401,8 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]] — Semi Doped 3 Dec: GC Teter testimony — no real owner of export compliance, undisclosed Mellanox China commitment; >10M RTX PRO 5500 orders; TPU7x 2.3x per-token cost gap, Meta ~375 MW TPU lease; IDC device cuts; Terafab first EUV slips to early 2027
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]] — Tom's Hardware 8 Dec: China draft export rule on bonded 3D NAND/DRAM design IP; Micron not named as a YMTC licensee
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Bernstein (Mark Li) downgrades Micron; NAND peak within 6 months, DRAM within 12, gradual decline from 2028; falling Chinese cloud orders under export controls [1×: Seoul Economic Daily, chatter]
+- [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]] — M Today 8 Dec: Morgan Stanley (5 Dec) — CXMT HBM3E mass production from November at ~40% initial yield vs 20–30% expected [1×]; China 2027 HBM3E enough for only ~800k accelerators, shortage through 2027
 
 ## Log
 
@@ -594,3 +618,8 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]]: IDC multiyear coverage and no relief before 2H28 support pricing; consumer demand destruction challenges the volume base — conviction unchanged (low).
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]]: Shares the Samsung DRAM price tailwind; Taoyuan hunger strike adds to labour friction — mixed — conviction unchanged (low).
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]]: Chinese export-licensing over memory design IP is a new geopolitical overlay; Micron not named as a licensee — limited read-through — conviction unchanged (low).
+
+### 2026-12-09
+- Micron FY26 results and Q1 FY27 guide: tested the dated earnings multiple at half-cycle profits and kept Rubin-share evidence separate — conviction unchanged; see the revised case and catalyst assessment.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Bernstein downgrade on an earlier peak and falling Chinese cloud orders challenges the case; a forecast does not touch the CLOSE handle; 17 Dec results are the next observable — new Risks bullet — conviction unchanged.
+- [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]]: same read as 000660 — 2027 CXMT HBM3E volume substitutes inside a China market Micron cannot serve — conviction unchanged (low).

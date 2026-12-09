@@ -15,7 +15,7 @@ quartr_id: 5855
 
 ## Summary
 
-P/E re-rated from ~16x to 30-36x during declining earnings, unprecedented for a farm equipment company, signaling a structural shift toward platform valuation. Deere's Operations Center (500M engaged acres, 1M+ connected machines) is a de facto "farm ERP" targeting 10% of revenue (~$5-6B) from recurring software by 2030 at ~85% gross margins vs ~25% for equipment. The thesis faces a genuine pincer: AGCO's open-platform counter-strategy narrows the technology gap from below, while FTC right-to-repair litigation and a $99M class action settlement (10-year software access) threaten the closed-ecosystem moat from above. At ~$653 (~$176B market cap) with a $1.2B tariff overhang, the stock sits within 3% of the $674 February peak, so most of the risk/reward improvement from lower levels has been priced and further upside remains contingent on actual order acceleration, not yet visible in dealer data.
+9 December 2026. Deere earned $17.95 per share in FY26 versus $18.50 a year earlier. The precision-ag case is that the customer saves enough input cost to keep paying for software and retrofits between tractor replacements; current group earnings still combine that stream with factory absorption and captive finance [Company disclosure](https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings). The higher-value opportunity is to earn revenue on the installed fleet, including retrofits, while the production cycle is weak. Subscription renewal through a genuine equipment downturn would distinguish the software franchise from a richer hardware package.
 
 ## Key Non-consensus Insights
 
@@ -97,6 +97,11 @@ Equipment financing, operating leases, revolving credit, and crop insurance for 
 
 ## Key Metrics
 
+**9 December review.** [DE price history](https://finance.yahoo.com/quote/DE/history/): USD 652.69 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/DE/financials/), twelve months to 2026-07-31: operating revenue USD 46.9bn, operating income USD 8.25bn (17.6% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/DE/cash-flow/) was USD 3.23bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $653.14 | Down from ATH $674.19 (Feb 19 intraday) |
@@ -123,6 +128,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 
 ## Bull Case
 
+At $652.69 on 8 December the equity trades at ~36.4× FY26 EPS. At a hypothetical 25× cyclical multiple the same price needs ~$26.11 EPS, ~45% above FY26: the price already pays for a substantial recovery unless repeat software economics justify a durable premium.
+
 - **Cycle bottom is confirmed and earnings inflect:** If management's trough call proves correct and FY2027 delivers the consensus ~30% earnings recovery, the stock re-rates further from an already elevated base. Small Ag & Turf (+24%) and Construction & Forestry (+34%) already showed genuine recovery in Q1 FY2026.
 - **Precision ag platform achieves escape velocity:** 80% automation attach rate on new combines, 5M+ See & Spray acres, and the retrofit Precision Upgrades strategy for 2016+ machines demonstrate the installed base monetization path. If recurring software revenue reaches 5-7% of sales by 2028, the earnings quality transformation becomes undeniable.
 - **Farm ERP becomes the consensus framing:** As generalist investors adopt the "farm ERP" / vertical SaaS lens, the valuation paradigm shifts permanently from cyclical (15-18x mid-cycle) to platform (25-30x), justified by the ~85% software gross margin differential.
@@ -131,6 +138,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 - **Autonomous tillage commercializes at scale:** Full commercial launch in 2026, with retrofit kits available for order by summer 2026. Global autonomous farm equipment sales projected to surpass 60,000 units annually.
 
 ## Bear Case
+
+A richer factory-installed software bundle can lift average selling price while remaining tied to new tractor shipments. A downturn in dealer inventory or used equipment can also tighten the financing channel and postpone replacement demand, despite attractive agronomic returns.
 
 - **Trough is deeper or longer than consensus:** March AEM data (tractors -9.1%, combines -25.3% US; combines -60.6% Canada) shows no sign of inflection. If corn prices remain below breakeven ($4.50-4.80/bu), equipment demand could contract through 2027, meaning the stock is paying a growth premium on a shrinking earnings base.
 - **Tariffs permanently compress PPA margins:** The $1.2B FY2026 tariff headwind may not be fully offset by pricing. PPA margins at 4.4% (Q1) vs the guided range of 11-13% (full year) suggest the tariff absorption is front-loaded, but if trade policy escalates, Deere cannot simultaneously absorb tariffs AND maintain the premium valuation.
@@ -141,6 +150,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 - **Construction autonomy gap ignored:** Stock trades at a platform premium partly based on the autonomy narrative, but in construction, where CAT (500+ autonomous trucks) and Komatsu (700+ autonomous trucks) dominate, Deere has no structural edge. Investors may be over-extrapolating the ag tech premium across all segments.
 
 ## Catalysts
+
+No dedicated conviction-trigger section was found. Test independently sold retrofit/subscription revenue and renewal on the installed fleet against large-equipment shipments through the next down quarter; a sales recovery alone cannot distinguish cycle from business-model change.
 
 - **Q2 FY2026 earnings (May 2026):** Will PPA margins recover from 4.4%? Has management achieved "price-cost neutral" on tariffs? Any guidance upgrade would validate the trough-bottom call.
 - **Autonomous tillage kit commercial launch (Summer 2026):** Retrofit kits for 2016+ models available for order. Take-rate data will be the first real test of farmer willingness to pay for autonomy at scale beyond early adopters.
@@ -230,3 +241,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (precision
 
 ### 2026-12-03
 - Metrics synced: 2 clusters updated across 2 locations in 2 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap reconciled across 1 locations. Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Underwriting review: quantified the EPS recovery implicit in the price and isolated installed-base renewals — conviction unchanged.

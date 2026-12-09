@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [macro, research, NAND, HDD, AI, semiconductors, storage]
 status: active
 sector: NAND Memory & Storage
@@ -31,6 +31,8 @@ The nearest numerically specified NAND phases support approximately 121–151 EB
 The upper NAND sensitivity only marginally clears strong baseline demand and does not cover its central-media overlay, while HDD remains short of strong demand throughout the specified envelope; persistent scarcity is therefore conditional on the demand path, density achieved and qualification of sellable output, rather than implied by AI adoption alone. [est.]
 
 The October–November 2026 evidence leans towards the moderated end of this demand range for NAND and the strong end for HDD, with the split running by end market rather than by medium: TrendForce's 19 November revision cut the Q4 2026 NAND contract rise to 8–13% (from 15–20%) and forecasts overall contract prices flat to down 5% in Q1 2027, falling in every category from Q2 2027, because Chinese cloud providers trimmed 2027 enterprise SSD orders by more than US providers added, with 2027 bit supply growing 25–30% [1×: TrendForce via secondary coverage; see [[Research/2026-11-19 - 000660 DRAM SNDK 285A MU - TrendForce HBM Prices to Double in 2027 NAND May Decline From Q2 - news]]]. Nearline HDD stayed sold out, with Seagate allocating the vast majority of nearline exabytes through calendar 2028 and shipping 220 EB in its September quarter (Western Digital 248 EB), so the two-vendor run-rate of approximately 1.9 ZB before Toshiba sits close to the 2.05 ZB 2026 calibration [IR; run-rate est.]. Nothing in the quarter measures AI-media bytes directly, so the 42 EB central increment stands untested; what moved is the supply-side evidence behind the migration prior (§5, §6).
+
+The neocloud spending revision in [[Daily Intel/2026-12-08 - Theme Tracker]] concerns how quickly operators can finance and commission servers; it gives no measurement of retained video or of the fraction served from flash. Azure has qualified a Broadcom host adapter with Seagate’s shingled, heat-assisted drives, removing one integration hurdle for dense nearline storage without establishing how many drives Azure will buy; we would raise the HDD supply path on sustained shipments at higher capacity per drive and the NAND demand path on measured growth in retained, frequently accessed media. [Seagate qualification announcement, 26 October](https://www.seagate.com/stories/articles/seagate-simplifies-high-capacity-storage-scaling-for-ai-and-cloud-infrastructure-pr/)
 
 ### Accounting and provenance
 
@@ -468,6 +470,8 @@ Four developments since September move the YMTC leg from a capacity sensitivity 
 
 YMTC does not need to win every Western hyperscaler qualification to affect the clearing price: supplying Chinese consumer and enterprise demand can displace incumbent imports, freeing those incumbent bits to compete elsewhere, although differences in controllers, endurance, firmware, customer qualification and procurement restrictions mean the substitution is neither immediate nor one-for-one. The geopolitical segmentation hypothesis therefore cuts both ways, protecting the highest-value qualified sockets while potentially increasing surplus pressure in the lower-value bits that incumbents would otherwise sell.
 
+The reported Chinese draft on exports of bonded 3D NAND design technology adds a risk to the conversion assumptions: restrictions on future technology transfer could slow Korean producers’ qualification of bonded devices even as YMTC increases Chinese supply. Existing licence terms, grandfathering and the eventual rule are unresolved; we would change qualified enterprise supply on a documented restriction or customer qualification delay, not on publication of the draft. [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]]
+
 ## 7. HDD supply: drive units, storage intensity and component capacity
 
 ### A production-cohort model for HDD
@@ -727,13 +731,13 @@ The strongest case against a broader supply response is that denser processes co
 
 | Live holding or related exposure | Storage-demand and supply exposure | Investment limitation |
 |---|---|---|
-| [[Theses/SNDK - SanDisk]] and [[Theses/285A - Kioxia]]; both Low-weight positions in [[Live Portfolio]] | Central supply now covers moderated demand; sustaining scarcity requires the stronger demand path, slower migration or tighter qualified-enterprise availability | Historical migration weakens the case for permanent peak margins; it does not establish when current shortages or supplier-specific qualification premiums end |
-| [[Theses/000660 - SK Hynix]]; High-weight position | Dalian and M17 are part of the supply response; reported Dalian equipment capacity and eventual design must not be added together | NAND media demand is not a direct forecast for HBM pricing, and the portfolio's larger memory exposure carries distinct DRAM/HBM risks |
+| [[Theses/SNDK - SanDisk]] and [[Theses/285A - Kioxia]]; covered comparators, neither held in [[Live Portfolio]] | Central supply now covers moderated demand; sustaining scarcity requires the stronger demand path, slower migration or tighter qualified-enterprise availability | Historical migration weakens the case for permanent peak margins; it does not establish when current shortages or supplier-specific qualification premiums end |
+| [[Theses/000660 - SK Hynix]]; Full position | Dalian and M17 are part of the supply response; reported Dalian equipment capacity and eventual design must not be added together | NAND media demand is not a direct forecast for HBM pricing, and the portfolio's larger memory exposure carries distinct DRAM/HBM risks |
 | [[Theses/NVDA - Nvidia]] | Fast storage can raise GPU utilisation and enable larger inference working sets | A valuable storage layer need not be owned by one NAND supplier, and efficiency can reduce storage per task |
 | [[Theses/NET - Cloudflare]] and [[Theses/NBIS - Nebius Group]] | More media can increase storage/service demand, but hardware scarcity is also an input-cost and capacity-planning problem | A rising NAND price is not automatically bullish for the service buyer; pass-through and retention pricing matter |
 | [[Theses/PLTR - Palantir]] | Persistent enterprise context can be valuable without video-scale bytes | Economic value of an agent's memory should not be used as a proxy for physical NAND demand |
 
-Portfolio weights above are the live holdings-table classifications, not a recommendation to rebalance. The sector-level work belongs with [[Sectors/NAND Memory & Storage]], while the HBM/NAND distinction should remain explicit in [[Sectors/DRAM & HBM Memory]] rather than allowing a common 'AI memory' label to erase different supply cycles.
+The 8 December holdings table shows SK hynix and Nebius at Full weight and Cloudflare at Medium; Nvidia and Palantir are comparators, not holdings. The sector-level work belongs with [[Sectors/NAND Memory & Storage]], while the HBM/NAND distinction should remain explicit in [[Sectors/DRAM & HBM Memory]] rather than allowing a common 'AI memory' label to erase different supply cycles.
 
 The recalibration reduces support for a long-duration aggregate NAND-shortage case for Sandisk and Kioxia without changing any thesis conviction, status or portfolio weight; SK hynix's HBM exposure remains a separate industry balance, while storage buyers such as Nebius and Cloudflare could benefit if qualified hardware availability improves. The next test is supplier-weighted good-bit growth and eSSD qualification, because aggregate supply headroom does not prove that the required enterprise products are available on the required dates.
 
@@ -807,3 +811,6 @@ The historically informed central case produces 2.24 ZB NAND and 3.49 ZB HDD in 
 
 ### 2026-12-03
 - Refreshed: Oct–Nov 2026 evidence added (TrendForce 19 Nov NAND contract prices flat to -5% Q1 2027, falling from Q2; Seagate 220 EB / WD 248 EB; YMTC Fab 4 and Dalian licence hold); model figures unchanged — weakened for NAND pricing duration (blended price turn dated to 1H27), unchanged for HDD (allocated through 2028).
+
+### 2026-12-09
+- Azure drive qualification and China draft IP rule: distinguished dense HDD integration from NAND roadmap risk — 2030 model unchanged; neither measures retained media or qualified bit shipments.

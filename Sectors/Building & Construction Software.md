@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, construction-tech, vertical-saas]
 status: active
 sector: Building & Construction Software
@@ -9,11 +9,10 @@ sector: Building & Construction Software
 # Building & Construction Software
 
 ## Active Theses
-*No active-status theses at present.*
-- [[Theses/PCOR - Procore Technologies]] — moved to draft coverage 2026-08-27. Construction-execution PMIS dominant in ENR Top 200. Thesis hooks: Datagrid AI-agent monetization wedge (per-seat → consumption); 15-year proprietary execution data moat vs Autodesk ACC; Gopal (ex-Ansys CEO, started 2025-11-10) operator-succession pattern (Ansys/Tyler analog); labor-shortage-forced adoption past the late-majority inflection; data-center mega-project ARPU mix shift. HIGH triggers: AI agent ARPU >$2K/pilot + NRR >112% + Datagrid ≥8 live workflows (not met at the 2026-11-03 Q3 print: AI coworkers GA with no adoption or revenue disclosure, NRR 106%). CLOSE triggers: AIA Billings sub-50 6+ more months AND rev growth <10% (revenue leg failing at +17.1% organic), OR Gopal replaced within 18mo. Conviction high (updated 2026-07-11 per vault-wide scoreboard).
+- [[Theses/PCOR - Procore Technologies]]: active thesis, high conviction; not a live holding. Construction-execution PMIS dominant in ENR Top 200. Thesis hooks: Datagrid AI-agent monetisation on top of project-volume contracts; 15-year proprietary execution data moat vs Autodesk ACC; Gopal (ex-Ansys CEO, started 2025-11-10) operator-succession pattern (Ansys/Tyler analog); labor-shortage-forced adoption past the late-majority inflection; potential data-centre project mix benefit, not confirmed by management. HIGH triggers: AI agent ARPU >$2K/pilot + NRR >112% + Datagrid ≥8 live workflows (not met at the 2026-11-03 Q3 print: AI coworkers GA with no adoption or revenue disclosure, NRR 106%). CLOSE triggers: AIA Billings sub-50 6+ more months AND rev growth <10% (revenue leg failing at +17.1% organic), OR Gopal replaced within 18mo. Conviction high (updated 2026-07-11 per vault-wide scoreboard).
 
 ## Key industry questions
-- Does the per-seat-to-consumption pricing transition ([[Theses/PCOR - Procore Technologies|Procore]] Datagrid, Autodesk Construction Copilot, Trimble AI Assistant) re-rate vertical-SaaS multiples back to 8-10x EV/Rev, or do horizontal AI agents (OpenAI, Anthropic) disintermediate workflow software in construction execution by 2028-2030?
+- Does paid consumption on top of existing licences ([[Theses/PCOR - Procore Technologies|Procore]] Datagrid, Autodesk Construction Copilot, Trimble AI Assistant) re-rate vertical-SaaS multiples back to 8-10x EV/Rev, or do horizontal AI agents (OpenAI, Anthropic) disintermediate workflow software in construction execution by 2028-2030?
 - Can Autodesk leverage its $5B CAD installed base (Revit/AutoCAD) to compress [[Theses/PCOR - Procore Technologies|Procore]]'s mid-market share via ACC bundling, or does Procore's 15-year execution dataset moat hold through the AI agent transition?
 - Is the AIA Architecture Billings Index sub-50 trough (44.9 in October 2026, with billings not consistently positive for more than four years per AIA, while new-project inquiries have risen for two consecutive months) a cyclical pause that re-rates construction software back to peak multiples in 2027-28, or a structural reset reflecting commercial real estate distress + multifamily oversupply that compresses TAM permanently?
 - Does the US construction labor shortage (~500K worker gap by 2030) force vertical-SaaS adoption past the late-majority inflection (~15-20% → 40-50% penetration), or do contractors absorb labor costs without software investment?
@@ -37,6 +36,8 @@ Construction software emerged in the 1980s-90s as point tools (drawing markup, s
 
 ## Competitive dynamics
 
+Procore generally charges by products and annual construction volume and allows unlimited users, with field productivity an FTE-priced exception. Removing a subcontractor login therefore need not reduce revenue; the more immediate risk is fewer contracted project dollars, or an owner using Autodesk’s design record instead of buying another execution module. [Procore pricing](https://www.procore.com/pricing)
+
 The market is a four-layer stack where vendor depth, switching costs, and pricing power diverge materially by segment:
 
 | Layer                                               | Lead vendors                                                                                                                                                                                                                                                                                               | Pricing power           | Switching cost                                                                         | Strategic dynamic                                                                                                                                                                                                       |
@@ -56,12 +57,14 @@ The market is a four-layer stack where vendor depth, switching costs, and pricin
 
 **Rationale for current market structure**:
 - Autodesk's design-side dominance is structural (BIM model lock-in, 30+ year customer relationships); the execution-layer ACC offensive is more contested: design proximity does not automatically convert to execution workflow adoption (Microsoft Teams vs Slack analog: proximity wins only when feature parity is close).
-- [[Theses/PCOR - Procore Technologies|Procore]]'s execution-layer dominance came from being iPad-first when competitors were desktop-first; that UX advantage compounded into 15 years of project data, which now serves as the AI training corpus moat.
+- [[Theses/PCOR - Procore Technologies|Procore]]'s execution-layer dominance came from being iPad-first when competitors were desktop-first; that UX advantage compounded into 15 years of project data, whose value for training depends on contract permissions, consistent project records and measured improvement over the buyer’s alternative.
 - Trimble's structural position (hardware + software bundle for self-perform/equipment-heavy contractors) is durable in heavy civil but contested in commercial GC by Procore.
 - Oracle's mega-project dominance (Aconex/Primavera) is stable but TAM-limited: only the top 1% of projects need that complexity.
 - Nemetschek's European strength reflects local-language / regulatory specialization Autodesk has not bothered to match.
 
 ## Product level analysis
+
+An AI coworker can make an existing project contract more valuable without creating incremental revenue. Procore counted 2,968 organic customers above $100,000 ARR in September, up 14%, a measure of large-account expansion that does not separate AI, price, ordinary module sales or construction volume. [Procore Q3 results](https://www.procore.com/press/procore-announces-third-quarter-2026-financial-results)
 
 ### [[Theses/PCOR - Procore Technologies|Procore]] — execution-layer PMIS market leader
 
@@ -226,6 +229,8 @@ PDF markup tool dominant in construction (~80%+ penetration among architects and
 
 ## Investor heuristics
 
+The evidence for consumption economics would be a priced renewal or incremental contract line for the same contractor at similar project volume. Until that appears, we treat reduced rework and faster tender responses as reasons to renew, and an industry-wide slowdown in project awards as a distinct exposure.
+
 **Consensus view (what's priced in)**:
 - Construction software treated as a cyclical SaaS sub-sector tied to ABI/permits/starts; multiples compress when leading indicators turn negative regardless of NRR durability.
 - Vertical-SaaS premium (5-10x EV/Rev vs 2-3x horizontal) partially preserved but compressed from 2021 peak (15-20x).
@@ -290,3 +295,6 @@ PDF markup tool dominant in construction (~80%+ penetration among architects and
 
 ### 2026-12-02
 - Refreshed: Q3 2026 prints folded in (PCOR +17.1% organic, AI coworkers GA but no agent revenue anywhere; DroneDeploy ~$845M, Document Crunch, MaintainX wave), CEO fixed Davis→Gopal, Datagrid Jan-2026 $168M, ABI 44.9 Oct, capex updated — weakened: agent monetisation deferred to 2027, PCOR data-centre mix shift denied by mgmt
+
+### 2026-12-09
+- Procore pricing and Q3: volume-based contracts replace the seat-loss assumption; AI attachment unmeasured.

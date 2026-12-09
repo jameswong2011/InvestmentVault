@@ -7,6 +7,20 @@ status: draft
 
 # Desk on the website
 
+## Current operation (9 December 2026)
+
+[Laniakea Research Desk](https://laniakea.partners/desk) retains the site's admin-approval flow. The owner approved the [direct GitHub Pages URL](https://jameswong2011.github.io/InvestmentVault/) remaining public. There is no authentication at that second URL.
+
+The Mac builds a read-only snapshot at **22:30 Sydney** via the user LaunchAgent `com.investmentvault.desk-website`. The hourly check and login run catch up a missed slot; a running desk cycle defers the scheduled release. Publication is independent of whether that day's trading pass succeeds. Today defaults to the last completed report, and the footer distinguishes the website build time from the report date.
+
+The snapshot includes the reports, history, both chart scales, timelines, connections, tracker, search, read-only research workspace, and linked note and research library. Usage, Ask, Dials, local health diagnostics, n8n, write controls, restricted exhibits and source transcripts are not shipped. Explicit `publish: false` or private notes are omitted from pages, search and the published link graph. Research notes without a publication flag contribute their analytical sections, not their source-excerpt archives. The private vault is not modified to make it publishable.
+
+The publisher builds in a temporary directory, audits internal links, allowed files, source restrictions and credentials, then replaces only the dedicated `desk-data` branch using a lease. A failed build does not push. A successful push is checked against the release ID actually served by Pages. The locally recorded result is in `.data/desk/last-publish` and `.data/desk/web-release-state.json`; the public `release.json` gives the build time, report date, included counts and artifact hashes.
+
+To pause, set `site_publish` to `0` in the website dials. To preview without a push, set `DESK_SITE_OUT` to an empty scratch directory and run the desk virtualenv's `publish_site.py --no-push`. To refresh immediately, run `publish_site.py` from the live desk without test or path overrides. The 16:00 cycle no longer pushes the website.
+
+## Original setup record (6 December; superseded by the operation above)
+
 The desk pane runs at `127.0.0.1:8787` on the iMac and no website can reach it. After each daily pass the desk saves the pane's own pages as plain files (Today, History, Timeline, Connections and every name page, without Dials, Ask or the health section) and pushes them to a branch of the vault's GitHub repository that holds nothing else. GitHub Pages serves that branch as a small website, and the Laniakea site (Lovable, Supabase login) shows it inside one page of its login section. Lovable builds nothing: the portal looks the same there as it does on the iMac.
 
 ## What to know first

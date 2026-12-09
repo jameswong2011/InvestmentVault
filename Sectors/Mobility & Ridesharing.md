@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -41,6 +41,8 @@ Mobility and ridesharing is unusual among tech sectors in that its founding gene
 - **2026 (platform reconfiguration)**: Uber formalized "Uber Autonomous Solutions" in February 2026, positioning itself as the distribution/operations/insurance/UI layer for any AV manufacturer. Uber disclosed $10B+ committed to AV equity stakes and fleet purchases. Rivian deal announced March 2026 ($1.25B for up to 50K R2 robotaxis exclusive to Uber, deploying from 2028). WeRide launched fully driverless commercial operations in Dubai March 31, 2026, the first Level 4 robotaxi service in the city. Nuro-Lucid-Uber program began San Francisco testing April 2026 (20K Lucid Gravity vehicles committed over six years; $300M Uber investment in Lucid). Tesla launched its first unsupervised (no safety monitor) robotaxi service in Dallas and Houston on April 18, 2026, the most aggressive AV expansion in the company's history. California AB 1340 took effect January 1, 2026, granting 800K gig drivers the right to unionize by May 1, 2026, the first US gig-worker unionization framework. FTC plus 21 states filed amended complaint against Uber (December 2025) on Uber One billing practices. California AG launched surveillance pricing probe January 27, 2026. The second half supplied hard evidence on both open structural questions: Waymo ended its Phoenix partnership with Uber and in July 2026 gave notice of direct apps in Austin and Atlanta from January 2028, so the largest AV supplier now runs a multi-channel policy (own app, Uber, Lyft) rather than an Uber-first one, while Zoox won the first federal exemption for paid steering-wheel-free rides and Tesla reached six unsupervised metros; and Uber, having stated a preference for small targeted M&A, took 87.13% of Delivery Hero at €41.50 a share ($14.8B equity value) by 27 November 2026, with clearances pending into H2 2027.
 
 ## Competitive dynamics
+
+Las Vegas now provides a within-city test of whether an AV operator needs to own the rider relationship. [Zoox made vehicles available through Uber on 16 November](https://www.uber.com/us/en/newsroom/zoox-on-uber/) and [Motional began fully driverless service on Uber on 2 December](https://investor.uber.com/news-events/news/press-release-details/2026/Motional-Robotaxis-Now-Fully-Driverless-on-Uber-in-Las-Vegas/). Two suppliers can share the same demand pool without either committing its whole fleet; the announced Los Angeles sequence puts Zoox’s own app first. The bargaining question is who fills the otherwise empty return leg or off-peak hour, when the fleet incurs depreciation and insurance whichever app the rider opens.
 
 Mobility & Ridesharing sits at the intersection of five overlapping competitive layers, each with distinct pricing power trajectory and investor framing:
 
@@ -177,6 +179,8 @@ The Eats-heavy mix reflects that delivery has higher per-impression ad attractiv
 
 ## Investor heuristics
 
+Uber’s [Q3 results](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/) put adjusted EBITDA at $2.96bn on $59.82bn in gross bookings, about 5.0% versus 4.5% a year earlier. That is a group ratio across offerings, not the fare share on a robotaxi trip. The evidence that would support an enduring aggregator margin is higher paid hours per vehicle after joining Uber, net of revenue share and incentives, followed by renewed or expanded fleet allocations; app availability or a headline city count gives us neither.
+
 **Consensus view (formed April 2026; tape and AV bullets updated to December 2026):**
 
 - *Rideshare is a stable duopoly with compounding platform economics.* The sell side still holds it (42 of 50 Uber analysts at Buy/Strong Buy, ~$102 average target), but at ~$66 (~$135B, ~34% below the October 2025 high, ~19.6x FY2026E non-GAAP EPS) despite Q3 2026 bookings +20% and non-GAAP EPS +35%, the tape is applying a terminal-value haircut the ratings do not. Lyft rated more cautiously but stable. Market assumes take rates will expand 50-100 bps/year via advertising + premium mix without triggering regulatory backlash or elasticity inflection.
@@ -248,3 +252,6 @@ The Eats-heavy mix reflects that delivery has higher per-impression ad attractiv
 
 ### 2026-12-03
 - Refreshed: Waymo Phoenix exit + Austin/Atlanta direct-app notice (Jan 2028), Uber 87.13% of Delivery Hero (€41.50), Q3 2026 (bookings +20%, Uber One ~55M, ~700→2,000+ driverless target), EU PWD deadline passed — sector view weakened for aggregators: leading AV supplier now multi-channel.
+
+### 2026-12-09
+- Zoox and Motional deployments: Las Vegas now tests multi-fleet distribution — operator economics and off-peak utilisation still undisclosed.

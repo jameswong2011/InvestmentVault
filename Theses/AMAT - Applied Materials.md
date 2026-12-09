@@ -13,6 +13,11 @@ quartr_id: 5824
 
 ## Summary
 
+
+Applied grew Q4 revenue 53% and adjusted EPS 92% year on year; management expected calendar-2026 Semiconductor Systems sales to grow more than 40%. This establishes unusually strong operating leverage, while leaving the ownership of individual deposition steps unresolved: the same sales acceleration is possible when customers expand every supplier’s equipment budget. [Applied Materials FY26 results](https://www.appliedmaterials.com/us/en/newsroom/press-releases/111226-applied-materials-announces-fourth-qtr-fiscal-year-end-2026-results.html).
+
+### Earlier underwriting and evidence
+
 Applied Materials is the broadest single-vendor exposure to four simultaneous architectural inflections, GAA transistors, backside power delivery (BSPDN), HBM/advanced packaging, and ICAPS recovery, but the April "valuation play vs LRCX" frame is live again: at ~$346 (~$274B, ~27x FY26E / ~20x FY27E) AMAT screens below the April 30–32x handle after the $397→$570→$346 path and the FY27E reset ($11.39→$17.05), because estimates reset up while the price fell. The market still bundles it with the WFE cohort whose narrative is dominated by China export drag and ICAPS softness. The actual asymmetry sits in (1) tool revenue per wafer step expanding 1.5–2x at 2nm vs. 5nm because GAA + BSPDN multiply deposition/etch/CMP intensity per layer, (2) a $1.5B → $3B HBM bookings ramp that is currently obscured by the dominant logic/foundry mix, (3) a co-developed Kinex hybrid bonder with BESI (AMAT owns 9% of BESI) that converts a packaging tailwind into an equity option, and (4) the EPIC Center opening Spring 2026 as a 3+ year customer-lock-in flywheel that is invisible in current consensus estimates. The bear case is real: ASML overtook AMAT as #1 WFE vendor in 2024, ASMI has a structural ALD lead heading into 2nm, and AMEC/NAURA China substitution erodes ICAPS, which is why conviction is medium rather than high.
 
 ## Key Non-consensus Insights
@@ -116,6 +121,11 @@ Tool vendors maintain pricing power via (1) tool-of-record qualification cost, (
 
 ## Key Metrics
 
+**9 December review.** [AMAT price history](https://finance.yahoo.com/quote/AMAT/history/): USD 316.38 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/AMAT/financials/), twelve months to 2026-10-31: operating revenue USD 34.4bn, operating income USD 11.3bn (32.9% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/AMAT/cash-flow/) was USD 6.2bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---|---|
 | Market Cap | $274B | Stock ~$345.56 (2026-12-02); ~794M shares; ~−53% from $740 52w high |
@@ -150,6 +160,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (GAA, H
 
 ## Bull Case
 
+
+At [USD 316.38 on 08 December](https://finance.yahoo.com/quote/AMAT/history/), the note’s earlier $11.39 FY27 EPS reference translates to 27.8×, not a current consensus multiple. Renewed earnings growth through 2027 would be worth underwriting if it includes recurring process steps on volume production, rather than a single wave of equipment deliveries or temporary catch-up from constrained factories.
+
 The bull case rests on AMAT delivering on all four architectural inflections simultaneously (GAA + BSPDN + HBM/advanced packaging + ICAPS recovery) while AGS and EPIC compound the moat.
 
 **Specific bull drivers**:
@@ -167,6 +180,9 @@ The bull case rests on AMAT delivering on all four architectural inflections sim
 **Valuation framework (bull)**: FY28 revenue $42B (vs. $30.5B FY26E), FY28 Non-GAAP EPS $16, multiple sustains at 30x → $480 stock price (~21% upside from $397). Add 4% capital return yield → ~25% IRR over 2.5 years. If multiple expands to 35x on confirmed multi-inflection story: $560 stock (~41% upside).
 
 ## Bear Case
+
+
+A slowdown in fab starts combined with local substitution in China would reduce available equipment demand even if Applied retains its established non-China positions. Eight-quarter customer forecasts described in the [prepared remarks](https://ir.appliedmaterials.com/static-files/14fd85ae-ff29-4756-879c-c899da301ae6#page=2) improve planning but do not convert all indicated demand to firm orders.
 
 The bear case is real and is why conviction is medium, not high. Three structural forces could compress the multi-product growth thesis simultaneously.
 
@@ -187,6 +203,11 @@ The bear case is real and is why conviction is medium, not high. Three structura
 **Valuation framework (bear)**: FY28 revenue $34B (vs. $42B bull), FY28 Non-GAAP EPS $11, multiple compresses to LRCX-like 24x → $264 stock price (-33% from $397). Add 3.5% capital return yield: ~-30% IRR scenario.
 
 ## Catalysts
+
+
+At the next print separate new HBM tool revenue, the ICAPS order sequence and ALD share from aggregate systems growth. The existing HIGH requires three of four named observations; the results here establish strong growth, not that threshold. Neither a proposed export restriction nor one quarter’s geographic mix establishes the named displacement required by the relevant LOW leg.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 **Near-term (next 6 months, May–October 2026)**:
 
@@ -210,6 +231,7 @@ The bear case is real and is why conviction is medium, not high. Three structura
 - AMEC tool-of-record announcement at SMIC at 14nm or below in non-etch categories.
 - EPIC Center partnership delays or scope reductions.
 - NDAA chip-export package (added 2026-11-13): Mast's three bills, including allied matching of US tool rules; a statute rather than executive discretion is a step-change risk to the China glide ([[Research/2026-11-12 - NVDA AMAT LRCX KLAC 000660 - House Foreign Affairs Chair Mast Chips Restrictions Defense Bill Likely - news]]).
+- **MATCH Act vote, expected mid-December 2026 (added 2026-12-09):** the Dutch trade minister is in Washington on 9–10 Dec (US) to stop the bill, which would extend US export controls to allied toolmakers' China sales and to servicing of the installed base; passage would bear on the China-revenue LOW leg, failure removes the statutory overhang. No trigger is touched before a vote. [2 sources: Reuters, NL Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
 
 ## Risks
 
@@ -443,6 +465,7 @@ The bear case is real and is why conviction is medium, not high. Three structura
 - [[Research/2026-12-04 - LRCX AMAT KLAC 000660 DRAM - Semi Doped Why The MATCH Act Could Help Build Chinas ASML - video-transcript]] — Semi Doped 4 Dec (Lithos guest): MATCH Act targets ASML immersion + servicing; immersion-only China raises multi-patterning process intensity (dep/etch/overlay) [inference]; CXMT capped ~18nm on 1980i; servicing ban could seed a Chinese ASML via SMEE
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]] — Semi Doped 4 Dec: three chip bills ride the NDAA; MiniMax M4 2.74T on 1/8 GB300 FP4 compute; OpenAI revenue plateau; Nscale raise at ~half sought valuation; SEMI China $16.95B of $48.84B qtr; Kioxia buyback up to ~25% + US listing; Intel 9x-reticle packaging lead
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]] — SemiAnalysis 4 Dec: $12.58B AI-cloud business delayed/cancelled under remote-access rule; MATCH bans all DUV + TSV dep/etch for listed fabs; SK hynix Wuxi (~30% DRAM wafers) capped at 1a, Solidigm IPO delayed, V10 NAND needs MOFCOM licence; installed compute appreciates
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Log
 ### 2026-11-26
@@ -791,3 +814,7 @@ The bear case is real and is why conviction is medium, not high. Three structura
 - [[Research/2026-12-04 - LRCX AMAT KLAC 000660 DRAM - Semi Doped Why The MATCH Act Could Help Build Chinas ASML - video-transcript]]: Immersion-only China implies more multi-patterning dep/etch passes [inference], consistent with China ~25% of Q4 FY26; servicing ban + SMEE data flywheel is the long-run localisation risk — conviction unchanged (high).
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]]: China $16.95B of $48.84B SEMI quarter drove the sequential jump; Korea memory build-out the offset — ambiguous — conviction unchanged (high).
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]]: MATCH version bans all DUV + TSV dep/etch (currently unrestricted) for entity-listed fabs incl. CXMT/YMTC — negative for China revenue on a 1–2yr view; NAURA/AMEC localisation reinforced — conviction unchanged (high).
+
+### 2026-12-09
+- Applied Materials FY26 results: reassessed strong earnings against whether AMAT is actually gaining process steps — conviction unchanged; see the revised case and catalyst assessment.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote expected mid-December with installed-base servicing in scope — dated event risk for the China exposure; no trigger touched before a vote — conviction unchanged.

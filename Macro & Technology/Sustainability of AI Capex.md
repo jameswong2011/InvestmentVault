@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [macro, technology, artificial-intelligence, datacenters, capex, semiconductors]
 status: active
 source: "Independent synthesis of company filings, official statistics, primary research, and vault evidence"
@@ -10,9 +10,11 @@ source: "Independent synthesis of company filings, official statistics, primary 
 
 ## Executive judgment
 
-**The 2026 AI build is running at roughly $850–900B of ecosystem capex against only $150–180B of annualized end-buyer revenue: a 5–6x coverage gap. Aggregate spot pre-tax ROIC on the estimated $1.0–1.2T of AI-incremental capital invested through 2026 is only 5–7%, below an 8–10% cost of capital, before the full depreciation wave reaches earnings.** None of that makes AI demand false. Workload growth, revenue capture, and asset-owner returns are different variables.
+The weakest part of the 2027–30 build is capacity whose sponsor must raise capital before it can deliver the first billable rack. Bloomberg Intelligence cut its cumulative neocloud spending estimate from $1.27tn to $754.8bn; the $515.2bn difference is a revision to one forecast, with no disclosed company or annual split, so we give less weight to the externally financed expansion case without subtracting that sum from hyperscaler guidance or treating it as cancelled orders. [DCD’s report of the BI revision](https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/); [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]].
 
-**The 5–7% headline is a spot estimate of near-term returns built on a backward-looking method: today's attributable operating profit divided by capital invested to date, not a forecast of what the build will ultimately earn.** It mechanically penalizes cohorts still ramping toward monetization. True long-run ROIC is impossible to estimate today and will not cluster near its mean: the distribution is power-law: exceptionally high for the few AI winners that convert compute into durable revenue capture, exceptionally negative for losers holding stranded or refinanced capacity, with the capital-weighted average meaningfully above the cost of capital. That asymmetry is what participants are underwriting: a seat at the table is an option on AI-winner economics, and every company holding one is racing to capture them rather than pricing capex off the spot return. The spot measure's role in this note is a clock, not a verdict: it dates how much monetization must arrive before the depreciation wave lands, and it prices the cost of owning the wrong cohort.
+**The mid-2026 demand ledger put $850–900B of annual ecosystem capex against $150–180B of annualised end-buyer revenue (roughly 5–6×); this is a dated spending-to-revenue comparison, not a debt-service coverage ratio. Aggregate spot pre-tax ROIC on the estimated $1.0–1.2T of AI-incremental capital invested through 2026 is only 5–7%, below an 8–10% cost of capital, before the full depreciation wave reaches earnings.** None of that makes AI demand false. Workload growth, revenue capture, and asset-owner returns are different variables.
+
+**The 5–7% headline is a spot estimate of near-term returns built on a backward-looking method: today's attributable operating profit divided by capital invested to date, not a forecast of what the build will ultimately earn.** It mechanically penalizes cohorts still ramping toward monetization. True long-run ROIC is impossible to estimate today and will not cluster near its mean: the distribution is power-law: exceptionally high for the few AI winners that convert compute into durable revenue capture, exceptionally negative for losers holding stranded or refinanced capacity, but the capital-weighted average can still fall below the cost of capital if the unsuccessful cohorts absorb most of the investment. That asymmetry is what participants are underwriting: a seat at the table is an option on AI-winner economics, and every company holding one is racing to capture them rather than pricing capex off the spot return. The spot measure's role in this note is a clock, not a verdict: it dates how much monetization must arrive before the depreciation wave lands, and it prices the cost of owning the wrong cohort.
 
 The build is four cycles sharing one label:
 
@@ -37,7 +39,7 @@ The return dispersion matters more than the average. Chokepoint suppliers can re
 |---|---:|
 | 2026 ecosystem capex | **$850–900B** |
 | 2026 annualized priced end demand (mid-2026 run-rate; Q3 lab prints point to the top of range or above, §II) | **$150–180B** |
-| Current capex / end-demand coverage gap | **5–6x** |
+| 2026 ecosystem capex / mid-2026 annualised end-buyer revenue | **5–6x** |
 | AI-incremental capital invested through 2026 | **$1.0–1.2T** |
 | Current aggregate pre-tax ROIC | **5–7% vs. 8–10% WACC** |
 | 2031 corporate AI software/agents/API | **$250–400B** |
@@ -605,6 +607,8 @@ The [US Department of Energy/LBNL](https://www.energy.gov/articles/doe-releases-
 
 ### Tranche model: what corrects and what does not
 
+Nebius illustrates why cancelling a project and changing its financier have different implications for the book. On [Nebius’s Q3 shareholder letter filed with the SEC](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm), expected advances plus secured financing cover 75–85% of planned 2027 spending; actual collections and site acceptance would protect near-term hardware demand even if the remainder cost shareholders more to finance. We would move the downside case into the base only when contracted projects slip or shrink across operators and the hyperscalers do not replace those MW themselves; cash collections, accepted capacity and revised customer guides are the tests, not a share-price decline.
+
 | Tranche | Approx. share | Funding | Elasticity to disappointment |
 |---|---:|---|---|
 | A. Core-franchise defense and internal use | 30–35% | Operating cash flow | Near-zero; cuts last |
@@ -1077,7 +1081,8 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]]: Related Research + Log. Macro framework unchanged. Supply-side ceiling (financing/permitting) binds before demand on the neocloud channel.
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]]: Related Research + Log. Macro framework unchanged. Growth-rate trim, not a break: hyperscaler capex +55% offsets a modest server-unit cut.
 
-
+### 2026-12-09
+- Bloomberg Intelligence revision and Nebius filing: lowered confidence in unfunded expansion, separated financing costs from cancelled demand — aggregate scenario retained pending operator guidance and site acceptance.
 
 ## Related Research
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]

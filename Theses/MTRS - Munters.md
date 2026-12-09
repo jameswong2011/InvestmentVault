@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Munters is a Swedish climate-control industrial (Nasdaq Stockholm: MTRS, not Matrix Service) whose Data Center Technologies (DCT) order book has re-rated the equity as an AI-cooling compounder, and the 30 August 2026 idea-gen list that put `$MTRS` next to US chiller names after Elon Musk's 29 August '15 GW that will not turn on' remark is the latest expression of that re-rate; we think the list is descriptively right and investably wrong. Q2 2026 order intake was MSEK 8,699 (+137%, +144% organic) against net sales of MSEK 3,805 (+6%, +8% organic), book-to-bill 2.3x, group backlog MSEK 24,542 (+151%), of which DCT's external backlog is MSEK 19,185, and the street (8 analysts, Modular Finance consensus 27 August) has this as a Strong Buy at SEK 228.75 against SEK 169.55, implying 2026E sales of MSEK 17,167 and 2027E EPS more than doubling. The non-consensus is that Geoclima Circlemiser wins, the April BSEK 2.0 CDU-plus-CRAH order, and the Virginia chiller hall do not retire the vault's 'stripped-out' read in [[Sectors/Data Center Power & Cooling]]: they confirm it. HVAC generalists were always going to keep the facility heat-rejection plant (chillers, CRAHs, the secondary loop) while Vertiv/Schneider/Eaton/CoolIT keep the silicon-adjacent layer (NVIDIA-qualified CDUs, cold plates, 800VDC bundles); Q1 2026 DCT mix was 42% chillers / 36% CRAH / 12% CDU / 1% SyCool, DCT adj. EBITA margin has halved from 21.0% to 11.3% as that mix ramps through an unfinished US factory and EU-sourced tariff, and Munters is still absent from NVIDIA's March 2026 800VDC partner list. Low conviction, draft, idea-gen not a buy: the order book is real, the layer is the wrong one, and 30.9x 2026E / 16.9x 2027E earnings prices a conversion that Q2 just missed.
+Munters’ Q3 Data Center Technologies order intake rose 129% organically, but segment sales rose only 14% organically and adjusted EBITA margin fell to 9.7% from 19.5%; tariffs cost about two points, leaving most of the decline attributable to mix, shortages and the Virginia ramp rather than an import duty that disappears on a date. At SEK133.50 on 7 December against the note’s SEK10 FY27 EPS scenario the shares cost ~13.4× only if that substantial recovery occurs. [Munters Q3 report, DCT segment](https://financialfilings.com/filings/munters-group/interim-quarterly-report/2026/74637746/) [[Sectors/Data Center Power & Cooling]]
 
 ## Key Non-consensus Insights
 
@@ -96,12 +96,17 @@ Competitive tension with the live book: [[Theses/VRT - Vertiv Holdings]] is the 
 
 ## Key Metrics
 
+**9 December review.** [MTRS.ST price history](https://finance.yahoo.com/quote/MTRS.ST/history/): SEK 133.50 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/MTRS.ST/financials/), twelve months to 2026-09-30: operating revenue SEK 15.5bn, operating income SEK 1.23bn (8.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/MTRS.ST/cash-flow/) was SEK 417m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 Listing currency SEK (Nasdaq Stockholm: MTRS). USD figures use MarketScreener's implied ~9.6 SEK/USD on the 28 August 2026 close. Do not compare SEK multiples to Vertiv's USD multiples without the FX.
 
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price | $127.25 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
-| Market cap | $23.23B | 182.54M shares outstanding; 184.46M registered, 1.92M treasury at YE2025 |
+| Market cap | ~SEK24.4bn | SEK133.50 on 7 December × 182.54m shares; Swedish kronor, not US dollars. |
 | Enterprise value | SEK 37.35B | Net debt MSEK 6,684 at Q2; leverage 3.2x adj. EBITDA vs 1.5–2.5 ambition |
 | EV/Revenue | 2.08x | TTM sales MSEK 14,777; 2026E consensus ~MSEK 17.2B |
 | P/E | 47.5x | Street prices a 2027 earnings doubling (EPS ~5.5 → ~10); TTM EPS SEK 2.77–2.78 |
@@ -117,13 +122,19 @@ Listing currency SEK (Nasdaq Stockholm: MTRS). USD figures use MarketScreener's 
 
 ## Bull Case
 
+Visibility improved as buyers reserved production, making conversion of the installed backlog a more credible upside mechanism than share gains in an undisclosed CDU product. The first useful evidence would be higher throughput and margin from Virginia without a parallel acceleration of customer advances.
+
 Virginia Circlemiser hits rate in Q4 2026, tariffs roll off US-destined tonnes, and the Q4-weighted 30% DCT sales guide prints, so 2026 group sales land near MSEK 17B and 2027 near MSEK 21B with DCT adj. EBITA recovering toward 18%. CDU attach on colo AI factories (the April BSEK 2.0 template: high-capacity CDUs plus over-the-rack CRAHs) compounds from 12% of DCT toward 20%+ as liquid share of new builds rises, even without NVIDIA reference-design status, because colo buyers will dual-source secondary-loop iron against Vertiv/Schneider. FoodTech sells at 3x+ sales, leverage falls under 2.5x, Aspman's 23 October CEO seat and the 11 November CMD re-cut the equity as AirTech-plus-DCT, and the multiple holds 18–22x 2027E earnings on EPS near SEK 10: that is SEK 180–220, more if the street keeps the Strong-Buy target of 229. The bull has to believe facility heat-rejection remains a capacity-short, price-firm layer through 2028 (chiller lead times, not just CDU qualification), that colo counterparties do not cancel 2027–28 slots when turbines and interconnect ration the same campuses, and that Circlemiser's footprint/efficiency edge is enough to take share from JCI/Trane/Carrier rather than just fill Munters' own new hall. We would still not own a 'Vertiv at a third the multiple' story; we would own a Swedish industrial that executed a factory-and-mix conversion the Q2 print failed.
 
 ## Bear Case
 
-The Q2 pattern is the 2026–27 pattern: orders stay optically huge because colo and hyperscale buyers reserve 2027–28 heat-rejection slots the same way they reserved Vertiv UPS slots in Q4 2025, while Virginia cannot convert Circlemiser at cost, Italy-sourced units keep paying the tariff, and DCT margin settles in the low teens rather than the 19–21% the FY2025 print advertised. Consensus 2027E EPS of ~SEK 10 requires both the volume and the margin; miss either and 16.9x becomes 22–28x on a lower number, with the 61x trailing as a reminder of what the equity looks like when earnings are the current MSEK 489–512. Layer underneath: liquid-plus-800VDC architectures keep concentrating white-space content on NVIDIA-qualified vendors, Munters' 12% CDU slice never becomes a Deschutes SKU, SyCool stays a 1% relic, and AirTech's evaporative-pad bounce fades as WUR rules bite. FoodTech process slips into 2027, leverage stays ≥3x, and a 2001-style cooling-capex digestion (the Liebert/Emerson Network Power analogue inside the sector history) hits a firm that just spent its balance sheet on a chiller hall. Downside is a re-rate toward a Nordic HVAC multiple, 12–16x earnings on mid-cycle EPS of SEK 4–6, i.e. SEK 50–95, 45–70% below 169.55, which is the outcome if DCT is a volume-without-rent chiller business and the 2027 earnings recovery does not happen. Put adversarially, the X-post put Munters on a chiller list because that is what it is; the market is paying a DCT-compounder multiple for the list.
+Even reversing the entire two-point tariff drag would leave Q3 DCT margin well below the 18% underwriting hurdle. Sustained weak conversion on a large order book would mean buyers captured the value of reserved slots while Munters paid to staff and equip them.
+
+The Q2 pattern is the 2026–27 pattern: orders stay optically huge because colo and hyperscale buyers reserve 2027–28 heat-rejection slots the same way they reserved Vertiv UPS slots in Q4 2025, while Virginia cannot convert Circlemiser at cost, Italy-sourced units keep paying the tariff, and DCT margin settles in the low teens rather than the 19–21% the FY2025 print advertised. Consensus 2027E EPS of ~SEK 10 requires both the volume and the margin; miss either and 16.9x becomes 22–28x on a lower number, with the 61x trailing as a reminder of what the equity looks like when earnings are the current MSEK 489–512. Layer underneath: liquid-plus-800VDC architectures keep concentrating white-space content on NVIDIA-qualified vendors, Munters' 12% CDU slice never becomes a Deschutes SKU, SyCool stays a 1% relic, and AirTech's evaporative-pad bounce fades as WUR rules bite. FoodTech process slips into 2027, leverage stays ≥3x, and a 2001-style cooling-capex digestion (the Liebert/Emerson Network Power analogue inside the sector history) hits a firm that just spent its balance sheet on a chiller hall. Downside is a re-rate toward a Nordic HVAC multiple, 12–16x earnings on mid-cycle EPS of SEK 4–6, i.e. SEK 50–95, about 29–63% below the 7 December SEK133.50 close, which is the outcome if DCT is a volume-without-rent chiller business and the 2027 earnings recovery does not happen. Put adversarially, the X-post put Munters on a chiller list because that is what it is; the market is paying a DCT-compounder multiple for the list.
 
 ## Catalysts
+
+Q3 missed both the 30% growth pace and 18% DCT margin for HIGH; Q3 is one weak print, not the required two-quarter LOW sequence. Verify Q4 conversion and segment margin, not group adjusted EBITA; an OEM or OCP specification requires a named part.
 
 - **Q3 2026 print, 23 October 2026:** DCT sales vs MSEK 1,944 consensus, group adj. EBITA vs MSEK 563, Virginia Circlemiser origin mix, tariff language. Same day Klas Forsström hands CEO to Stefan Aspman; Frank Pellegrino becomes DCT president 24 October.
 - **Capital Markets Day, 11 November 2026, Stockholm:** Aspman plus CFO Katharina Fischer on DCT mix, 800VDC (presence or absence), FoodTech process, leverage path. First chance to retire or harden the stripped-out matrix.
@@ -228,3 +239,6 @@ The Q2 pattern is the 2026–27 pattern: orders stay optically huge because colo
 - Numbers refresh: 6 metrics updated, 0 material. Largest Δ: P/E 61x TTM / 30.9x 2026E / 16.9x 2027E→48.7x. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Geoclima/CDU orders confirm the sector-note confinement to facility chillers and secondary-loop iron rather than retiring the 800VDC stripped-out read, and 30.9x 2026E / 16.9x 2027E prices a DCT conversion Q2 just missed on margin and throughput.
+
+### 2026-12-09
+- Q3 DCT orders surged while margin fell to 9.7% — weakened operating evidence; low conviction retained pending Q4.

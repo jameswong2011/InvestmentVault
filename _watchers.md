@@ -649,7 +649,7 @@ The existing public site remains as last published. A local preview and rights m
 
 | param | value | notes |
 |---|---|---|
-| site_publish | 0 | Private release: no website push. A separately approved release is required to lift the publisher hold. |
+| site_publish | 1 | Owner-approved read-only Laniakea /desk mirror. Daily 22:30 Sydney; 0 stops publication. Usage, Ask, Dials, unpublished notes and restricted exhibits stay local. |
 | site_branch | desk-data | The branch it is pushed to. The desk owns this branch and replaces it with one commit each time; `main` is never touched. |
 | site_days | 30 | Days of reports kept in the copy. |
 

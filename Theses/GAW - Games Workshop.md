@@ -16,6 +16,11 @@ quartr_id: 12473
 
 ## Summary
 
+
+Games Workshop expects at least £345m of first-half core revenue versus £316.1m a year earlier, while licensing revenue of at least £16m compares with £16m. The physical hobby is doing the visible work: model releases, painting and repeat play can grow without a television success, while the evidence for a step-change in recurring royalties remains thin. [Games Workshop 8 December trading update](https://investor.games-workshop.com/news-posts/tradingupdate081226).
+
+### Earlier underwriting and evidence
+
 75–80% share of premium miniature wargaming, 73.7% ROCE, 16% revenue CAGR since FY2019/20 (FY2025/26 +6.8% pulled the since-FY20 rate from 18%), and 5% annual price increases absorbed with zero measurable demand elasticity: luxury/software economics now at 28.8x P/E, still above the 27x toy-company frame the multiple re-rated through. The market's two consensus concerns are structurally misframed: revenue grew 18% CAGR through the entire era of consumer 3D printing acceleration (2019–2025), and the licensing business is in its infancy rather than "volatile", with Space Marine 2 (7M copies) and the Amazon Studios Warhammer 40K partnership representing the first serious attempts to convert 40 years of IP depth into a mainstream media franchise. The correct mental model is early-stage Pokemon or pre-MCU Marvel: a behavioral addiction engine built on cultural identity, wrapped in a vertically integrated manufacturing monopoly, with an embryonic franchise licensing platform at 94% margins, on the cusp of a media-driven TAM expansion that could dwarf the miniatures business within a decade.
 
 ---
@@ -132,6 +137,11 @@ The UK manufacturing base also provides a structural tariff advantage: GW's prod
 
 ## Key Metrics
 
+**9 December review.** [GAW.L price history](https://finance.yahoo.com/quote/GAW.L/history/): GBp 15,140 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/GAW.L/financials/), twelve months to 2026-05-31: operating revenue GBP 660m, operating income GBP 275m (41.7% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/GAW.L/cash-flow/) was GBP 218m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share Price | £16,160.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
@@ -159,6 +169,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: hobby mini
 
 ## Bull Case
 
+
+The LSE close of [GBp 15,140 on 08 December](https://finance.yahoo.com/quote/GAW.L/history/) is £151.40 per share. Against [FY26 diluted EPS of 622.5p](https://assets.ctfassets.net/ost7hseic9hc/6nI9MLA7hoRBfs2OA1oE5R/a17f82fdef64028ff1f03f03c4dc4cbf/Press_Statement_2025-26_FINAL_v3.pdf#page=1), that is 24.3× trailing earnings, below the earlier 28.8× framing. Core revenue growth of at least 9.1% supports compounding through repeat hobby spend before assigning value to screen rights.
+
 - **Franchise media inflection**: Amazon Warhammer 40K show exposes 100M+ Prime households to the IP, driving a funnel conversion wave that transforms the TAM. Even a 1% hobby conversion rate at £300 average initial spend = £300M+ revenue opportunity. Licensing enters a structurally higher baseline (£80–100M+) as the franchise platform matures.
 - **Behavioral moat proves impervious to 3D printing**: Core revenue continues compounding at 12–18% through 2028+ as 3D printing reaches 25–30% hobbyist adoption but functions as a supplement (terrain, proxies) rather than substitute. GW optionally launches official STL sales, converting the threat into a ~95% margin revenue stream.
 - **Geographic expansion accelerates**: North America (+24% trade sales), Asia-Pacific (first Korea store), and emerging markets drive store count from 570 toward 800+ over five years. Each store is a capital-light community hub generating direct revenue and local ecosystem engagement.
@@ -167,6 +180,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: hobby mini
 - **Pricing power persists**: 5% annual price increases absorbed with no measurable churn for 10+ consecutive years, enabled by the behavioral lock-in dynamics described above.
 
 ## Bear Case
+
+
+At least £150m first-half pre-tax profit versus £140.8m is a minimum 6.5% increase, below the minimum core revenue growth rate on the published floors; final margins cannot be inferred because both figures are lower bounds. A strong release calendar or price increases could also bring spending forward and leave the subsequent half softer.
 
 - **Licensing cliff materializes as structural, not cyclical**: FY2025/26 licensing declines ~32%, and the Amazon show either fails creatively, gets cancelled, or doesn't premiere until 2029+. Without a blockbuster franchise driver, licensing oscillates at £20–40M (not the £50M+ the bull case requires), and the high-margin revenue that expanded the blended operating margin to 42.3% proves to have been a one-time Space Marine 2 windfall.
 - **3D printing adoption reaches a tipping point in the competitive/tournament segment**: If major tournament organizers relax official-model requirements (driven by community pressure or competitor events), the structural demand protection erodes. The creator economy (boutique studios earning $500K+/month on Patreon from STL subscriptions) demonstrates a sustainable commercial incentive for continued content production that GW cannot suppress through legal enforcement alone.
@@ -177,6 +193,11 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: hobby mini
 ---
 
 ## Catalysts
+
+
+The next full interim accounts should separate unit or channel growth from pricing and report actual royalty and operating profit rather than floors. No formal trigger section exists; the prior licensing concern is unresolved, not disproved by the higher core revenue guidance.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **Amazon Warhammer 40K showrunner announcement**: The first concrete signal of production timeline. A high-profile showrunner (think: the caliber of Shogun's creators) would immediately re-rate the franchise optionality.
 - **FY2025/26 full-year results (July 2026)**: Will core revenue growth remain 12–15% despite the "off year"? Licensing floor (~£35M) sets the trough expectation; any upside surprise (unannounced game launch, licensing deal) re-rates.
@@ -297,3 +318,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: hobby mini
 
 ### 2026-12-03
 - Metrics synced: 1 clusters updated across 1 locations in 1 sections (all via refreshed Key Metrics table). Largest: Trailing P/E reconciled across 1 locations. Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Games Workshop 8 December trading update: anchored the earnings multiple to reported diluted EPS and removed assumed licensing acceleration — conviction unchanged; see the revised case and catalyst assessment.

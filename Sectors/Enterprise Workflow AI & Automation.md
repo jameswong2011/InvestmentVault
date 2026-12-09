@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -33,6 +33,8 @@ The sector descends from two parallel lineages, IT helpdesk/ITOM software and bu
 **Phase 5: Agentic AI Race & Platform War (2024–2026):** ServiceNow under McDermott pivoted from "system of record" to "AI Operating System" via $12B+ in 2025 acquisitions: Moveworks ($2.85B, closed Dec 2025), Armis ($7.75B, closed April 20 2026, six months ahead of schedule), Veza ($1B), data.world, Logik.ai, Quality 360, Cuein. Salesforce countered with Agentforce ($800M ARR Q4 FY2026, 169% YoY; $1.5B by Q2 FY2027, August 2026) plus the $8B Informatica acquisition (closed Nov 18 2025) for "trusted context" data unification. Palantir signed $10B Army Enterprise Agreement (July 2025, consolidating 75 contracts), saw the Maven Smart System memo-designated a Pentagon program of record (Feinberg memo, March 2026; confirmed as an official program of record in August 2026 with a $2.3B five-year FY27 budget request, against a contract ceiling raised from $480M in 2024 to ~$1.3B through 2029; the $13B projected-funding figure carried here at April 2026 is not corroborated by later vault research), and launched the NVIDIA Sovereign AI OS Reference Architecture (March 12 2026). MCP (Anthropic, Nov 2024) hit 97M monthly SDK downloads by March 2026; A2A (Google, April 2025) launched with 50+ tech partners, shipped its first stable v1.0 specification in March 2026 and passed 150 supporting organisations by April; MCP was a founding project of the Linux Foundation's Agentic AI Foundation (AAIF, December 2025) and A2A joined it in August 2026, so both protocols now sit under one neutral governance body, ending the proprietary-protocol phase. The market's 2026 response was a two-leg 'SaaSpocalypse' (see §Investor heuristics).
 
 ## Competitive dynamics
+
+Salesforce delivered 7.2bn agentic work units in fiscal Q3, taking the cumulative count to 15.2bn, but the measure now includes Fin and Qualified; total subscription and support revenue of $11.1bn also includes $454m from Informatica. The competing platforms therefore cannot be ranked by action volume or reported growth without holding the product perimeter constant. [Salesforce Q3 results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/)
 
 The market splits into eight competing archetypes, each with distinct moats and structural weaknesses:
 
@@ -83,6 +85,8 @@ The market splits into eight competing archetypes, each with distinct moats and 
 - *Microsoft lock-in:* M365 Graph distributed across every email/calendar/document; lock-in is at the productivity layer not the workflow layer, a depth gap relative to NOW (24% Copilot users plan large-scale rollout per Gartner).
 
 ## Product level analysis
+
+A work unit counts platform activity; a completed workflow may require multiple units, an external model, permission checks and human exception handling. An incumbent that prices by action can report more usage when a process becomes less efficient, whereas the buyer pays for a resolved case, an approved claim or a reconciled balance. Agents capable of moving between platforms strengthen the owner of the authorised write-back step only if that owner can price it.
 
 ### ServiceNow Now Platform — single-database, multi-domain workflow orchestration
 
@@ -272,6 +276,8 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 
 ## Investor heuristics
 
+The comparison we would underwrite is retained gross profit per automated workflow at renewal, after inference and escalation costs and net of seats retired. Greater API activity with declining net spend at the same customers would weaken the orchestration thesis; expanding paid deployments with lower customer cost per completed job would strengthen it.
+
 **The 2026 SaaS reset has been brutal, uneven and two-legged.** IGV fell 24% in Q1 2026 (worst quarter since 2008) and enterprise software EV/Sales compressed from 5.6x at end-2025 to 4.2x by mid-March; IGV then rallied 40%+ off its April low by September before a second leg in October–November. ServiceNow beat on every Q3 2026 line (subscription revenue $3.988B, +21%; cRPO $13.65B, +20.5%; FY2026 subscription guide raised to $15.785B midpoint) yet fell a record ~23–27% intraday on 29 October on an 18.5% constant-currency Q4 cRPO guide and at 2 December sat at ~$90.58 (~$94B, ~6.5x TTM EV/Sales, ~64.7x trailing GAAP P/E), ~54% below its July 2025 peak and back at its April level after touching ~$158B of market cap in late October. Salesforce (down 39% YTD in April) grows 13% with a $25B debt-funded ASR flattering per-share figures. Palantir went from ~$140 in April to a $106 June low and $180.55 at 2 December (~$416B, ~46–49x forward revenue). Morgan Stanley's framing (April 2026): "the market has stopped paying for AI potential and is now strictly penalizing companies that cannot prove margin expansion through AI-driven automation."
 
 **What's currently priced in:**
@@ -319,7 +325,7 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 | **PLTR Maven funding tranche** | First $1B+ tranche obligated by FY27 NDAA | Program-of-record annuity validated; defense-prime multiple compression | PoR confirmed; $2.3B / 5yr request pending Congress; no $1B tranche seen |
 | **PLTR international commercial** | >$200M Q4 2026 (vs ~$150M stalled) | International stall resolved; major rerating catalyst | Pending Q4 print; Europe civilian ceiling (NHS exit 2029) argues against |
 | **PLTR insider 10b5-1 selling** | Decelerates below $4M/day average over 90-day window | Technical headwind dissipates; mean reversion enabled | Not hit (~$6M/day) |
-| **CRM Agentforce ARR** | >$1.5B by Q4 FY2027 | Pricing-pivot stabilization confirms monetization; bull case validates | Hit early: $1.5B at Q2 FY2027; total growth still 13% |
+| **CRM Agentforce ARR** | >$1.5B by Q4 FY2027 | ARR milestone confirms contracted demand; renewal gross profit and net seat displacement remain open | Hit early: $1.5B at Q2 FY2027; total growth still 13% |
 | **Salesforce Informatica Trusted Context launch** | Named Fortune 500 reference customers in production by Q3 FY2027 | Data-layer thesis validated; durable parity with NOW data.world | Unverified; Informatica $470M of Q3 FY27 revenue |
 | **MSFT Fabric IQ commercial billing** | >$200M revenue 1H FY2027 | Microsoft commoditization risk activated; PLTR data-layer premium compresses | Not hit; Ontology in preview at Aug 2026 |
 | **Sierra ARR** | >$300M by mid-2027 | Customer-facing agent disruption real; bearish for CRM Service Cloud | Fired early: >$400M Oct 2026; Service Cloud +7% cc |
@@ -505,3 +511,6 @@ Forrester forecast: 75% will fail by 2027. Gartner: only ~130 of thousands of se
 
 ### 2026-12-03
 - Refreshed: NOW Q3 2026 (beat, then record ~25% drop on 18.5% cRPO guide; AI ACV target >$1.7B), PLTR Q3 (+96%, US commercial > US gov, TCV +6%), CRM Agentforce $1.5B, Sierra >$400M ARR, Databricks $190B, EU AI Act high-risk delayed to Dec 2027, Maven $13B corrected to $2.3B/5yr; trigger table status column — unchanged: barbell intact, but backlog deceleration and Sierra/Databricks scaling weaken the absorption thesis.
+
+### 2026-12-09
+- Salesforce Q3: work-unit and acquisition perimeters changed; retained workflow gross profit is the comparison.

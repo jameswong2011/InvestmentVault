@@ -15,6 +15,11 @@ quartr_id: 3941
 
 ## Summary
 
+
+Hims increased Q3 revenue 49% to about $890m and subscribers 13% to nearly 2.8m; monthly revenue per subscriber rose from $81 to $105, but gross margin fell from 74% to 57%. Higher spend per patient is valuable only after product and fulfilment costs, and the current mix provides a real alternative to the platform story: distributing more expensive products can increase reported revenue while leaving fewer dollars to fund acquisition. [Hims & Hers Q3 results](https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx).
+
+### Earlier underwriting and evidence
+
 ~$34.38 (~1.5x P/S), up ~80% off the ~$19 trough that followed FDA enforcement, DOJ referral, and the Jun 23, 2025 Novo Nordisk partnership termination (citing "deceptive marketing" and "illegal mass compounding"; stock -34.6% on the day). The market has re-rated much of that pessimism back out. [Corrected 2026-07-10: the thesis originally had the Novo chronology inverted: the termination was Jun 23, 2025, and Mar 9, 2026 was the REINSTATEMENT (new collaboration, patent suit dropped, +40.8% day), active through July 2026.] $2.35B FY2025 revenue (+59% YoY), 2.5M subscribers, $128M GAAP net income, $318M adj. EBITDA. HIMS is building vertically integrated consumer health infrastructure: 503B manufacturing, MedMatch AI personalization (58% on personalized plans), multi-condition subscription distribution. Concurrent DOJ, SEC, and FTC investigations plus securities class action. With peptide reclassification confirmed (RFK Jr., Feb 27, 2026), Eucalyptus closing mid-2026 ($1.15B), and Q1 earnings May 11, risk/reward is asymmetric if the platform thesis survives. 46% short interest amplifies both directions.
 
 ## Key Non-consensus Insights
@@ -121,6 +126,11 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 
 ## Key Metrics
 
+**9 December review.** [HIMS price history](https://finance.yahoo.com/quote/HIMS/history/): USD 14.24 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/HIMS/financials/), twelve months to 2026-09-30: operating revenue USD 2.87bn, operating income USD -232m (-8.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/HIMS/cash-flow/) was USD 8.24m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $14.05 | Apr 14, 2026; down ~37% from Jan 2026 |
@@ -141,9 +151,9 @@ Hims & Hers operates as "Spotify for healthcare": a consumer subscription platfo
 | Cash & Equivalents | ~$630M | Q3 2025 |
 | Convertible Debt | ~$1.0B | |
 | Short Interest | 46% of float | 84.96M shares; 2.58 days to cover |
-| FY2026 Revenue Guidance | $2.7B-$2.9B | ~15-23% growth |
+| FY2026 revenue guidance | $3.13–3.15bn | Updated at Q3; earlier $2.7–2.9bn superseded |
 | Q1 2026 Revenue Guidance | $600M-$625M | Missed analyst est. of $653M |
-| FY2026 EBITDA Guidance | $300M-$375M | ~$65M Q1 headwind from fulfillment timing |
+| FY2026 adjusted EBITDA guidance | $257–277m | Updated at Q3; earlier $300–375m superseded |
 | 2030 Revenue Target | $6.5B | Management guidance |
 | 2030 EBITDA Target | $1.3B | Management guidance |
 | P/S (TTM) | ~1.5x | Compressed from ~2.2x (Jan 2026) |
@@ -156,6 +166,9 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (GLP-1-
 
 ## Bull Case
 
+
+At [USD 14.24 on 08 December](https://finance.yahoo.com/quote/HIMS/history/) the old $34.38 rebound no longer describes the valuation. At Q3 levels, revenue per subscriber multiplied by group gross margin gives roughly $60 a month versus $60 a year ago; this is only a mixed-group proxy, but even modest margin recovery would allow unit contribution to rise without another step up in acquisition spending.
+
 - **Peptide legalization delivers $300-500M high-margin revenue within 24 months**: HIMS is first-to-market at scale with licensed 503B infrastructure; longevity/biohacking aligns with existing customer demographic
 - **Eucalyptus integration opens 5 new country markets** with $450M revenue run-rate and 775K customers; Canadian semaglutide generic opportunity (patent lapsed) removes regulatory overhang in that market
 - **DOJ/SEC investigations resolve with civil penalties rather than criminal charges**: de-risks the existential scenario and triggers a short squeeze on 46% short interest; stock re-rates to analyst consensus PT (~$29-30)
@@ -166,6 +179,9 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (GLP-1-
 - **Platform economics compound**: Revenue per subscriber growing 19% YoY even as subscriber growth decelerates to 13%, proving the multi-condition flywheel works
 
 ## Bear Case
+
+
+The 2026 revenue guide increased to $3.13–3.15bn relative to the older case while adjusted EBITDA guidance was cut to $257–277m. At the midpoints that is about 8.5% EBITDA margin: servicing costs, international acquisitions and marketing can dilute the economics even when the subscriber base expands. An earnings multiple applied to the earlier margin target understates that risk.
 
 - **DOJ pursues criminal FDCA/Title 18 charges**: existential risk; management distraction, reputational damage, potential injunctive relief shutting down compounding operations
 - **Amazon Pharmacy enters personalized health at scale**, acquires or builds 503B compounding capacity, and commoditizes HIMS's core offering with infinite capital and 200M+ Prime members
@@ -178,6 +194,11 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (GLP-1-
 - **FTC advertising enforcement** mandates material operational changes to the DTC marketing engine that drives the entire subscriber acquisition flywheel
 
 ## Catalysts
+
+
+At the next print compare gross profit, marketing and retention by domestic and international cohort; revenue from acquisitions does not demonstrate organic renewals. The [US branded-weight-loss collaboration](https://investors.hims.com/news/news-details/2026/Hims--Hers-Announces-Strategic-Shift-for-US-Weight-Loss-Business/) replaced the earlier termination-only framing. No formal trigger ladder is recorded; product availability alone is not a rerating condition.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 | Catalyst | Expected Date | Impact |
 |----------|---------------|--------|
@@ -309,3 +330,6 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (GLP-1-
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Anti-fit; founder vote-control without ROIC/product-volume incentives, three COOs in six months, Glassdoor CEO approval 22%. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Hims & Hers Q3 results: replaced stale guidance and tested subscriber monetisation on gross profit rather than billings — conviction unchanged; see the revised case and catalyst assessment.

@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, accounting-erp]
 status: draft
 sector: Accounting & ERP Software
@@ -46,6 +46,8 @@ Pricing power has migrated up the stack four times in 60 years, with each transi
 
 ## Competitive dynamics
 
+Intuit’s QuickBooks Online Accounting revenue rose 19% or $228m in fiscal Q1 2027, with effective price, mix and customer growth explicitly reported together. That supports the ability to collect on the ledger relationship, but it does not establish that Intuit Enterprise Suite is displacing NetSuite or that an AI action commands a separate fee. [Intuit Q1 filing](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm)
+
 The market splits into five archetypes by buyer tier, deployment model, and integration strategy:
 
 | Archetype | Lead Players | Core Moat | Structural Weakness |
@@ -84,6 +86,8 @@ The market splits into five archetypes by buyer tier, deployment model, and inte
 | Procurement networks (SAP Ariba, Coupa, Workday Sourcing)     | Medium             | Medium             | Flat               | Network effects offset by buyer fatigue with supplier-portal proliferation                  |
 
 ## Product level analysis
+
+The buyer moving from one company file to a multi-entity close must trust permissions, eliminations and an audit trail before replacing the ledger; an agent may complete invoice matching without winning any of those responsibilities. The incumbent can lose paid seats while retaining the book, and can grow payments revenue while incurring processing costs, so the two are different margin outcomes.
 
 ### SAP
 
@@ -145,7 +149,7 @@ The market splits into five archetypes by buyer tier, deployment model, and inte
 
 ### Vertical ERP
 
-- **Procore Technologies (PCOR)**: Construction management cloud ERP. ~16,000+ customers; FY2024 revenue $1.15B (+19%). Modules: Project Management, Quality & Safety, Financial Management, Resource Management, Analytics. Competitive position: dominant construction-vertical SaaS; primary horizontal competitor is SAP Industry Cloud for Construction. **Primary thesis home: [[Building & Construction Software]]** (sector migrated 2026-05-22); retained here as the canonical construction-vertical ERP archetype for Veeva/Tyler/WiseTech comparative analysis. Thesis: [[Theses/PCOR - Procore Technologies]] (frontmatter status draft, conviction high at December 2026).
+- **Procore Technologies (PCOR)**: Construction management cloud ERP. ~16,000+ customers; FY2024 revenue $1.15B (+19%). Modules: Project Management, Quality & Safety, Financial Management, Resource Management, Analytics. Competitive position: dominant construction-vertical SaaS; primary horizontal competitor is SAP Industry Cloud for Construction. **Primary thesis home: [[Building & Construction Software]]** (sector migrated 2026-05-22); retained here as the canonical construction-vertical ERP archetype for Veeva/Tyler/WiseTech comparative analysis. Thesis: [[Theses/PCOR - Procore Technologies]] (frontmatter status active, conviction high at 9 December 2026).
 - **Veeva Systems (VEEV)**: Life-sciences cloud (originally CRM, expanded to clinical, regulatory, quality). ~1,400+ customers; FY2025 (Jan 2025) revenue $2.9B (+15%). Acquired Crossix (data) Oct 2019 for $430M.
 - **Tyler Technologies (TYL)**: Public sector / government cloud. ~40,000+ customer installations. FY2024 revenue $2.4B (+10%). Modules: Financial Management (Munis), Court & Justice, Public Safety, Permitting & Licensing, K-12.
 - **WiseTech Global**: Logistics-vertical ERP: see [[Theses/WTC - WiseTech Global]] and [[Sectors/Logistics & Supply Chain Software]] for full depth.
@@ -212,7 +216,9 @@ The market splits into five archetypes by buyer tier, deployment model, and inte
 
 ## Investor heuristics
 
-- **Consensus view #1: Legacy ERP is a value trap**: SAP and Oracle traded at 5-7x forward revenue through most of 2015-2022 as the consensus thesis was "cloud transition slower than expected, on-prem maintenance compressing." This view became wrong starting 2022-2024 as: (a) S/4HANA migration capex super-cycle materialized; (b) Oracle Cloud Apps (Fusion + NetSuite) growth accelerated to 25%+; (c) AI agent monetization preserved per-seat economics. SAP repriced to ~10-12x forward revenue in 2024-2025; Oracle repriced to ~8-10x forward revenue (at that time). 2026 reopened the debate from the other side: SAP lost ~$130B of value in the January AI sell-off, moving consensus from 'cloud too slow' to 'AI eats the application layer', while Oracle's multiple is now set by OCI capex (~$125B debt, a $20B raise filed in November) rather than applications. **Where consensus could still be wrong**: SAP migration capex window has already slipped (transition option to 2033, reportedly 2035), extending the revenue tailwind; Oracle NetSuite remains underappreciated as a ~$4.4B run-rate asset, though its slowing from +16% to +11% cc weakens the growth half of that claim.
+We would count disclosed multi-entity wins against an external ledger differently from QuickBooks customers moving up a tier; net new customers, realised price and gross profit after payment costs are the evidence that would overturn the slower-growth reading.
+
+- **Consensus view #1: Legacy ERP is a value trap**: SAP and Oracle traded at 5-7x forward revenue through most of 2015-2022 as the consensus thesis was "cloud transition slower than expected, on-prem maintenance compressing." This view became wrong starting 2022-2024 as: (a) S/4HANA migration capex super-cycle materialized; (b) Oracle Cloud Apps (Fusion + NetSuite) growth accelerated to 25%+; (c) AI attachment created a possible offset to seat compression, not yet evidence that per-seat economics have been preserved. SAP repriced to ~10-12x forward revenue in 2024-2025; Oracle repriced to ~8-10x forward revenue (at that time). 2026 reopened the debate from the other side: SAP lost ~$130B of value in the January AI sell-off, moving consensus from 'cloud too slow' to 'AI eats the application layer', while Oracle's multiple is now set by OCI capex (~$125B debt, a $20B raise filed in November) rather than applications. **Where consensus could still be wrong**: SAP migration capex window has already slipped (transition option to 2033, reportedly 2035), extending the revenue tailwind; Oracle NetSuite remains underappreciated as a ~$4.4B run-rate asset, though its slowing from +16% to +11% cc weakens the growth half of that claim.
 
 - **Consensus view #2: Workday has won enterprise HCM**: True; the question is what's next. Workday HCM TAM is largely captured in Fortune 500 (~50%+ penetration); Workday Financials is the next leg. Sell-side consensus models 12-15% Workday Financials growth; if Illuminate AI + Sana Labs + Adaptive close the enterprise referenceability gap to SAP/Oracle by 2027-2028, growth could accelerate to 20-25%. **Where consensus could be wrong**: financial-system-of-record switching costs are higher than HCM switching costs; Workday Financials may remain a mid-market story (~$1-5B revenue customer segment) rather than break into the Fortune 500 financial core. The founder return (Feb 2026) and an FY2028 target of ~11% suggest the board now underwrites AI monetisation of the base, not a Financials-led acceleration.
 
@@ -274,3 +280,6 @@ The market splits into five archetypes by buyer tier, deployment model, and inte
 
 ### 2026-12-02
 - Refreshed: autumn-2026 prints integrated (SAP backlog +28%, Workday FY28 ~11% target, NetSuite +16%→+11% cc, Intuit FY27 +8-9% + Mailchimp sold $3.68B, Blackline +8.5%, Brex to Capital One); CSRD cut, Oracle 2036 support, PCOR status fixed — sector view weakened: ledger moat intact, growth converging on ~10%.
+
+### 2026-12-09
+- Intuit filing: distinguished ledger pricing from multi-entity wins and AI fees.

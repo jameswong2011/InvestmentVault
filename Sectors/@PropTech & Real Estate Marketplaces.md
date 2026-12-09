@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, proptech, real-estate, marketplace]
 status: active
 sector: PropTech & Real Estate Marketplaces
@@ -13,7 +13,7 @@ sector: PropTech & Real Estate Marketplaces
 - Cross-sector: [[Theses/CSGP - CoStar Group]] (filed under Real Estate Data & SaaS; monitoring, high) carries the Homes.com residential bet
 
 ## Key industry questions
-Does a $2T residential transaction market support more than one "super app" when 60%+ of buyer-side search had migrated from portals to LLMs in the 18 months to April 2026? Can any iBuyer prove profitability through a full housing cycle after Zillow (-$422M, 2021) and Redfin (2022) could not, now that the 30-year mortgage has re-tested 7.3% and existing-home sales have fallen to a 16-year low? Does the NAR buyer-commission unbundle compress portal revenue or merely relocate it? With Rocket+Redfin (July 2025) and Compass+Anywhere (January 2026) consolidating agent/mortgage distribution, is the listings portal still the terminal value capture point, or is it now the brokerage stack?
+Does a $2T residential transaction market support more than one "super app" if buyers increasingly start with an AI assistant, and how much of the resulting qualified enquiry or closed transaction actually bypasses the portal? Can any iBuyer prove profitability through a full housing cycle after Zillow (-$422M, 2021) and Redfin (2022) could not, now that the 30-year mortgage has re-tested 7.3% and existing-home sales have fallen to a 16-year low? Does the NAR buyer-commission unbundle compress portal revenue or merely relocate it? With Rocket+Redfin (July 2025) and Compass+Anywhere (January 2026) consolidating agent/mortgage distribution, is the listings portal still the terminal value capture point, or is it now the brokerage stack?
 
 ## Industry history
 
@@ -30,6 +30,8 @@ Does a $2T residential transaction market support more than one "super app" when
 **Phase 6 (2026–): AI disintermediation.** Buyer-side search behavior flips 17% → 67% using ChatGPT/Perplexity/Gemini/Claude as primary agent-research tool in 18 months. Zillow's agent-discovery traffic share falls from 41.2% → 33.8% YoY, first decline ever measured. The portal model's foundational asset (funnel-top search intent) is migrating to LLMs faster than any incumbent can defend, and by Q3 2026 Zillow's traffic had turned (-3% YoY) while it shipped a Claude connector, effectively repositioning the portal as a listings supplier to the model layer.
 
 ## Competitive dynamics
+
+[Zillow’s 7 December market report](https://www.zillow.com/research/november-2026-market-report/) puts a November price reduction on 22.1% of listings. A portal earning a referral fee loses a closing when a buyer walks away, while an iBuyer that already owns the property also bears the financing carry, price cut and additional time to resale. We would compare like-for-like metropolitan cohorts: otherwise a shift towards slower markets can look like a deterioration in Opendoor’s pricing engine, or a strong local market can conceal one.
 
 Four vertical-integration stories now compete for terminal value in the residential stack, each built on a different view of where value accrues:
 
@@ -116,6 +118,8 @@ Four vertical-integration stories now compete for terminal value in the resident
 
 ## Investor heuristics
 
+[Opendoor’s Q3 release](https://investor.opendoor.com/news-releases/news-release-details/opendoor-reports-third-quarter-2026-financial-results) shows contribution profit per home sold at $12,000, against $22,000 in Q2 and $8,000 a year earlier. Purchases more than quadrupled year on year, but the new inventory is not the cohort producing that $12,000. Track realised proceeds net of repairs, financing and any deferred seller payment on the new cohort, with days to sale held comparable; cheaper upfront funding improves liquidity immediately but only a higher realised return on capital establishes a better business.
+
 **Consensus view: what's priced in:**
 - Zillow ($6.7B, 2.25x EV/Rev at 1 Dec 2026; $10.1B / 3.9x in March): the 'super app' re-rating has unwound (-15% on the Q3 miss); the market prices the Preferred take-rate migration as volume-cycle exposure, not a model upgrade
 - Compass ($8.5B, 0.94x EV/Rev; $6.16B / 1.0x in March): still priced as brokerage commodity, but the only name in the group worth more than in March, on Anywhere synergies; Q4 guide (adj. EBITDA $100–130M) flags weaker pending sales
@@ -171,3 +175,6 @@ Four vertical-integration stories now compete for terminal value in the resident
 
 ### 2026-12-02
 - Refreshed: Dec-2026 marks (Zillow $6.7B/2.25x, CoStar $12.9B/3.7x, Compass $8.5B/0.94x, Opendoor $1.1B), 30y mortgage 7.28% and Oct EHS 3.75M SAAR (16-yr low), Opendoor Q3 GM 3.7%, Zillow Preferred take-rate shift, MLS suits vs Compass; Mental Models populated — strengthened: brokerage/mortgage stacks out-held portals through the rate shock while iBuying failed its first stress test at volume.
+
+### 2026-12-09
+- November housing report and Opendoor Q3: matched the margin test to purchased cohorts — financing relief alone does not establish profitable resale.

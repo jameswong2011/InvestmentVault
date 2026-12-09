@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, edtech, consumer, duolingo, language-learning, gamification, AI]
 status: active
 ---
@@ -75,7 +75,9 @@ Consumer edtech's modern history is a four-wave story: the CD-ROM era (1990s), t
 
 ## Competitive dynamics
 
-The consumer edtech competitive structure is now a **six-archetype map**, with Duolingo holding the only defensible dominant-incumbent position and every other archetype either being disrupted (Chegg), consolidating (Rosetta/Busuu), or raising frontier capital (Speak, Praktika, Preply). The core question for every participant is whether their value proposition is **content-based** (AI-vulnerable) or **behavior-based** (AI-augmented).
+Duolingo’s Q3 daily audience rose 29% to 64.9m while paying subscribers grew 14% to 13.1m; monthly users rose 13%, leaving period-end paying subscribers divided by average MAUs roughly flat at 8.6% versus 8.5% a year earlier. The distinction matters: more frequent lessons strengthen habit, but do not yet show that a chess player converts as readily as a language learner. [Duolingo shareholder letter](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm)
+
+The consumer edtech competitive structure is now a **six-archetype map**, with Duolingo the strongest demonstrated daily-habit franchise among the public comparators and every other archetype either being disrupted (Chegg), consolidating (Rosetta/Busuu), or raising frontier capital (Speak, Praktika, Preply). The core question for every participant is whether their value proposition is **content-based** (AI-vulnerable) or **behavior-based** (AI-augmented).
 
 ### Archetype map
 
@@ -147,6 +149,8 @@ Price points are as captured in April 2026; Duolingo tier rows carry Q3 2026 sta
 | Google Translate Learning Mode | Free | $0 | $0 | Gemini-powered; 70+ languages |
 
 ## Product level analysis
+
+Free or bundled AI conversation can improve lesson retention and reduce the need for a separate premium tier simultaneously. Subscription revenue rose 18% to $270m, but that number spans plans and subjects and counts no incremental inference expense; we cannot infer the contribution of a free conversation or a chess session from the blended result. [Duolingo Q3 filing](https://www.sec.gov/Archives/edgar/data/1562088/000162828026069692/duol-20260930.htm)
 
 ### Duolingo — the full platform stack
 
@@ -287,6 +291,8 @@ The Duolingo Chess datapoint is strategically decisive for the sector thesis: en
 
 ## Investor heuristics
 
+We would upgrade the case for subject expansion on renewal and paid conversion for users acquired through chess or maths after controlling for users already paying for language learning. If engagement keeps rising while bookings per acquired cohort and gross profit do not, the habit travels further than the business model.
+
 ### Consensus narrative post-2025 collapse
 
 The post-Aug 2025 consensus has hardened around a single frame: **"Consumer edtech is a dying category. Chegg proved it. BYJU'S proved it. Google Translate just killed Duolingo."** This narrative drives the current pricing of the sector:
@@ -391,3 +397,6 @@ The 100M DAU 2028 target requires (i) sustained DAU growth in the existing langu
 
 ### 2026-12-02
 - Refreshed: Q2-Q3 2026 prints integrated (DUOL DAU 64.9M +29%, chess 10M DAU, Max sunset into Super; DET revenue +2% contradicts prior 40%+ volume claim; Coursera/Udemy closed May 2026; Chegg rev -40%) — sector view unchanged: behavioral moat strengthened, monetisation/DET legs weakened.
+
+### 2026-12-09
+- Duolingo Q3: DAU rose faster than the paid base; paid penetration of monthly users roughly flat.

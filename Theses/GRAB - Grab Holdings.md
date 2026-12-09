@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-The tape is pricing a politically capped motorcycle-taxi utility in a 2021 SPAC carcass, not an on-demand density franchise that has just printed its eighteenth consecutive quarter of Adjusted EBITDA expansion. At $3.13 (9 Sep 2026 close-adjacent print) Grab is a $12.4B market cap / ~$7.0B operating enterprise value after the company's own $5.4B net cash liquidity, 37% below a year ago and sitting on the $3.07 52-week low, while FY2026 guidance is $4.10–4.15B revenue (22–23%) and $720–740M Adjusted EBITDA (44–48%) and trailing Adjusted Free Cash Flow is $450M. The disputed variable is whether Presidential Regulation 27/2026, which cut Indonesian two-wheeler passenger commissions from 20% to 8% on 1 July, is a terminal take-rate event that spreads across ASEAN, or a geographically and product-sliced tax on the high-margin mobility cash cow that leaves deliveries advertising (SEA food-delivery share 55%, Deliveries EBITDA/GMV 2.3% and rising) and ecosystem credit (gross loan book $2.32B, +197% YoY, Financial Services guided to H2 profitability) as the unpriced new mines. Conviction is medium: the cash pile, deliveries mix, and 18-quarter margin streak give a floor the Indonesia cap alone does not break, while unseasoned credit vintages, Q3 mobility EBITDA/GMV, and the political-ceiling risk on ASEAN super-app gatekeepers are too live for high.
+9 December 2026. Grab delivered 8.9% Mobility adjusted EBITDA/GMV and $12M positive financial-services adjusted EBITDA in Q3, two specific HIGH conditions that were previously open. Financial services also consolidated Superbank and Stash as gross loans reached $2.7B, so crossing breakeven is not the same as earning a full credit cycle’s return on the group loan book [Company disclosure](https://www.grab.com/sg/press/others/grab-reports-third-quarter-2026-results-raises-full-year-guidance/). Marketplace density lowers pickup time and improves driver productivity; durable per-trip profit depends on how much of that benefit survives incentives and regulated take rates, while the balance sheet must absorb the cost of financial-services expansion.
 
 ## Key Non-consensus Insights
 
@@ -106,6 +106,11 @@ Rideshare is a local-network business. Uber's 2018 sale of its SEA operations to
 
 ## Key Metrics
 
+**9 December review.** [GRAB price history](https://finance.yahoo.com/quote/GRAB/history/): USD 2.79 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/GRAB/financials/), twelve months to 2026-09-30: operating revenue USD 3.97bn, operating income USD 439m (11.1% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock price | $2.72 | FMP 9 Sep 2026; 52-week $3.07–$6.62; −37% 1Y, −35% YTD |
@@ -125,13 +130,19 @@ Rideshare is a local-network business. Uber's 2018 sale of its SEA operations to
 
 ## Bull Case
 
+At $2.79 on 8 December, the note’s ~4.08B share base implies ~$11.4B equity. Bank deposits fund loans and cannot all be deducted as surplus cash: assess operating valuation only after separating regulated capital from cash freely distributable by the parent.
+
 The Indonesia cap is absorbed inside mix (four-wheeler, deliveries, ads, credit) and Q3 holds the FY Adjusted EBITDA guide, which is the moment the $3.13 print has to re-underwrite 2027 EBITDA instead of underwriting a 2021 SPAC. Deliveries advertising keeps lifting EBITDA/GMV toward 3%+ (still well below DoorDash/Uber Eats ad penetration), Financial Services prints H2 breakeven with Superbank NPL staying sub-2% and a disclosed group vintage that does not blow up, and the $1.75B buyback authorisation plus $5.4B net cash turns a 4.1B share count into an actual shrinking equity. Foodpanda's remaining SEA book is wound down or passed to a capital-constrained owner, ShopeeFood's Indonesia gain stalls, and WeRide stays inside the Grab app. In that world the operating EV is a mid-teens-growth, expanding-margin platform at 1.7× FY26 sales, which is the kind of multiple that does not need a narrative victory over Uber to double; it needs the cap not to be contagious and the loan book not to be a 2027 provision cycle. Sell-side $5.86 is then a base case rather than a fantasy, and $7–8 (the bull research-house numbers that assume 2028 EBITDA ≥$1.5–1.85B) is the optional upside if ads and credit both work.
 
 ## Bear Case
 
+Growing the loan book 200% year on year can dilute the delinquency ratio before new loans season. A profitable acquired lender can obscure deterioration in the original lending cohort, even while cheaper rides improve density and transactions outpace bookings.
+
 The 8% ojol cap is the first of a series. Prabowo framed it as industrial policy for 4 million drivers, fares were frozen, insurance costs moved onto the platform, and LPEM UI is already writing gatekeeper papers on Grab/GoTo. If Malaysia or the Philippines copies a passenger-take-rate ceiling, mobility's 8.6% EBITDA/GMV, which is currently carrying the group, compresses in the geographies that still fund it. Independently, the loan book that just tripled is an unseasoned, high-growth, thinly disclosed credit portfolio: Q2 impairments $72M, no group NPL90, no vintage table, Superbank's 1.64% is not GrabFin's cash-loan book, and H1 operating cash flow was $(3)M because originations sit in OCF. A 2027 ASEAN household-credit downcycle against a $3B+ book would reclassify Grab from 'platform with a bank' to 'bank with an app' at a bank multiple, and the $307M Superbank gain that manufactured Q2 profit will not recur. Add ShopeeFood still buying Indonesia food-delivery share, a Foodpanda recapitalisation under Uber/Delivery Hero once the non-compete lapses, Stash as a US earnout paid in GRAB paper, dual-class votes concentrating while the founder sells Class A, and an Uber block overhang, and the $3.13 print is a falling knife toward a $2-handle where the cash is real but the equity duration is not. The single falsifying datapoint is a Q3 mobility EBITDA collapse *plus* a credit-vintage print that shows 2025 originations already rolling.
 
 ## Catalysts
+
+Two HIGH legs are met, but the group 90-day NPL or equivalent ECL condition must be evidenced at consolidated scope rather than substituting Superbank’s historical ~1.6%. The Q3 <6% Mobility LOW condition did not fire and FS cannot be loss-making in both Q3/Q4 after its positive Q3; monitor the remaining regulatory and credit tests.
 
 - **Q3 2026 earnings (~3 Nov 2026, Zacks estimate):** first full quarter of the Indonesia 8% ojol cap; FS H2-profitability claim becomes a two-quarter test; Stash consolidates. Both a positive (guide held) and negative (mobility EBITDA/GMV step-down, guide cut) catalyst.
 - **FY2026 FS profitability delivery (Q4 print, ~Feb 2027):** the 2022 promise restated on the Q2 call.
@@ -228,3 +239,6 @@ The 8% ojol cap is the first of a series. Prabowo framed it as industrial policy
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Stock price $3.13→$2.96. Snapshot: [[_Archive/Snapshots/GRAB - Grab Holdings (pre-numbers 20260917-005936).md]]
 ### 2026-09-10
 - Initial thesis created. Conviction: medium — $3.13 / ~$7B operating EV already prices the Indonesia 8% ojol cap as terminal, while 18-quarter Adj. EBITDA expansion, 55% SEA food-delivery share, and $5.4B net cash give a floor; unseasoned $2.3B loan book, Q3 as first capped print, and political-ceiling contagion keep it from high.
+
+### 2026-12-09
+- Underwriting review: two HIGH operating legs met; consolidated credit seasoning still gates the decision — conviction unchanged.

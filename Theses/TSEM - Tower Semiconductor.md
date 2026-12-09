@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-The operating reclassification is real; the stock already prices more than management's plan. Tower is moving from a 23% gross-margin specialty foundry into a qualification-gated optical platform: silicon-photonics revenue was about $230M in 2025, while its largest customers have contractually committed $1.3B of wafers delivered in 2027, backed by $290M of prepayments, and management models the incremental revenue at 59% gross margin. The equity value of about $25.5B at $229.68 on 2026-07-14 equals roughly 34x management's 2028 net-profit target of $750M and 9.1x its $2.8B revenue target. A 15% annual return through year-end 2028 requires about $36B of equity value: 48x target earnings, or more than $1.0B of net income at a 35x exit multiple. Initial conviction is low: the business inflection has unusually hard contractual evidence, but the entry price requires a material target beat while Tower still faces a fivefold capacity ramp, opaque anchor-customer concentration, GlobalFoundries and TSMC competition, and a live USITC patent case.
+Tower earned $120m in Q3 excluding non-recurring items, a 23% net margin, and guided to a $2bn sales year. At $124.99 on 8 December and roughly 114m diluted shares inferred from the $1.05 adjusted quarterly EPS, equity is about $14.3bn, equivalent to ~30× that quarter annualised or ~14× the thesis’s unachieved $1bn 2028 profit hurdle; the stock no longer embeds the July $25bn equity assumption even though execution risk remains. [Tower Q3 results, 2 November](https://ir.towersemi.com/news-releases/news-release-details/tower-semiconductor-reports-third-quarter-record-results/)
 
 ## Key Non-consensus Insights
 
@@ -36,7 +36,7 @@ The $290M prepayment lowers Tower's financing burden and proves that customers f
 
 ### 5. The business can beat its plan while the stock underperforms
 
-At the 2026-07-14 market value, management's full 2028 model produces about 34x earnings and 9.1x sales. A base case that reaches $2.8B revenue and $750M net income but receives a 28x multiple yields $21B of equity value, about $187 per share using roughly 112.6M shares, below the current price. The stock needs either a 2028 net-profit outcome above $1B, a persistent 40x AI-infrastructure multiple, or a materially lower entry price to offer a 15% annual return. The non-consensus conclusion is that a correct operating thesis can coexist with negative expected equity returns, rather than that the optical inflection is false.
+At the 2026-07-14 market value, management's full 2028 model produces about 34x earnings and 9.1x sales. A base case that reaches $2.8B revenue and $750M net income but receives a 28x multiple yields $21B of equity value, about $187 per share using roughly 112.6M shares, below the July price but about 50% above the 8 December close before discounting for time and execution. At the July entry the stock needed either a 2028 net-profit outcome above $1B, a persistent 40x AI-infrastructure multiple, or a materially lower entry price to offer a 15% annual return. The non-consensus conclusion is that a correct operating thesis can coexist with negative expected equity returns, rather than that the optical inflection is false.
 
 ## Outstanding Questions
 
@@ -52,7 +52,7 @@ The first SiPho flow cycle from Fab 7 yielded 95%, but one initial lot does not 
 
 Tower leads merchant pluggable SiPho and expects pluggables to remain strong through 2030, with NPO/XPO preceding CPO. TSMC's COUPE couples the photonic engine to leading-edge logic and SoIC packaging, while GlobalFoundries owns AMF and a broader US/EU ecosystem. The answer requires disclosed design wins by form factor and evidence that Tower-built PICs remain inside the package rather than losing the integrated CPO socket to TSMC.
 
-### 4. What does the current price assume?
+### 4. What did the July price assume, and how has the entry changed?
 
 A 15% annual return through year-end 2028 requires about $36B of equity value. That equals 48x management's $750M net-income target, 36x $1.0B, or 30x $1.2B. The next model update should be reverse-engineered against these thresholds rather than celebrated for any upward revision.
 
@@ -152,9 +152,14 @@ Pricing power is strongest during qualification and capacity scarcity. Tower's 1
 
 ## Key Metrics
 
+**9 December review.** [TSEM price history](https://finance.yahoo.com/quote/TSEM/history/): USD 124.99 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/TSEM/financials/), twelve months to 2026-09-30: operating revenue USD 1.84bn, operating income USD 353m (19.2% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/TSEM/cash-flow/) was USD 259m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$12.7B | $229.68 per share on 2026-07-14 market-data snapshot |
+| Diluted equity-value proxy | ~$14.3bn | $124.99 on 8 December × ~114m quarterly diluted shares inferred from adjusted earnings; not a fresh basic-share count. |
 | EV/Revenue | ~15.3x | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
 | Revenue Growth | +9.1% YoY | FY2025 revenue was $1.566B, +9% YoY; Q2 midpoint is a record $455M |
 | Gross Margin | 29.7% | 23.2% FY2025; management's 2028 model targets 40% with 59% incremental gross margin |
@@ -165,6 +170,8 @@ Pricing power is strongest during qualification and capacity scarcity. Tower's 1
 Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (specialty-foundry SiPho/architecture feed); Gate 2 fails because ~34× the 2028 net-profit target already prices the pipeline, so the name is graded on [G-7]/[G-13]. [MC-2] Ellwanger CEO since May 2005, no dual-class or controller, no officer >1% (31 Mar 2026); 2 Jul 2026 AGM approved a 5% salary lift to $1.08M and 13×-salary equity (40% RSUs / 60% PSUs on 2026 profit-before-tax + revenue and relative TSR vs the S&P Semiconductors Select Industry Index) while rejecting the restated pay policy; 3×-salary ownership met YE2025; Form 4s are clustered sales (66,964 on 13 Jul 2026; 526,788 held 12 Aug 2026), not buys. [MC-7] 5,316 employees YE2025, functional/fab, unionized at Fab 3 and TPSCo. §4: Intel's $5.4B acquisition (15 Feb 2022) terminated 16 Aug 2023 ($353M reverse break fee); the 5 Sep 2023 New Mexico 300mm corridor is in mediation after Intel refused to perform (11 Feb 2026). [MC-6]/[G-10] 21-year professional CEO plus two failed Intel optionalities is the entropy/new-venture base rate, not an outlier conversion machine. Swing: succession (CEO 71; 2026 proxy cites long-tenure succession planning).
 
 ## Bull Case
+
+A qualification-backed photonics wafer book with customer advances protects demand better than a capacity target. As volume fills existing infrastructure, realised gross margin can rise faster than revenue, provided wafers ship and acceptance criteria and yields are met.
 
 Tower converts the 2027 contracts without yield or delivery slippage, and the disclosed $1.3B proves conservative because it excludes full demand from the contracted customers and more than 50 other active accounts. Pluggables remain strong while XPO/NPO adds channels per system; CPO and optical-circuit-switch programs begin contributing before pluggables roll over. SiGe driver/TIA demand grows alongside optical ports, while BCD, RF-SOI, and sensing avoid a cyclical decline. Fab 7 ownership and METI support add qualified 300mm tools faster and cheaper than a greenfield fab.
 
@@ -177,9 +184,11 @@ Tower converts the 2027 contracts without yield or delivery slippage, and the di
 | Equity value | $35B–$44B |
 | Approximate value per share | $310–$390 |
 
-This outcome requires normalized free cash flow to approach net income after the current build, no material customer refunds, and Tower retaining the merchant PIC socket as CPO scales. The lower end offers only mid-teens annualized upside from the current price; the upper end requires both execution and a premium multiple.
+This outcome requires normalized free cash flow to approach net income after the current build, no material customer refunds, and Tower retaining the merchant PIC socket as CPO scales. The lower end offers only mid-teens annualized upside from the July price; the upper end requires both execution and a premium multiple.
 
 ## Bear Case
+
+Customer advances limit some financing risk but do not eliminate delivery risk, refunds or concentration. A faster competing 300mm monolithic platform could take subsequent designs without displacing booked 2027 wafers, making terminal multiple risk distinct from near-term shipment risk.
 
 The $1.3B contract book proves concentrated in two or three programs whose schedules slip, while cross-fab qualifications and equipment installation prevent the fivefold capacity plan from converting into output. Customer advances are refunded or offset against future wafers, revealing that reported cash flow never represented free cash. GlobalFoundries/AMF wins merchant volume through scale and US supply-chain positioning; TSMC COUPE captures integrated CPO designs from customers that need leading-edge logic and packaging. Tower remains strong in pluggables, but that category peaks before the new asset base reaches target utilization.
 
@@ -197,6 +206,8 @@ Gross margin stalls near 30% because expedited production, duplicated process fl
 The bear case does not require SiPho to fail: the business remaining a capital-intensive specialty foundry while the market stops valuing it as an AI-infrastructure layer monopoly is enough.
 
 ## Catalysts
+
+The >$25bn equity-value limb for LOW is not met at the December close on this share proxy. HIGH still needs credible ≥$1bn 2028 income, year-end margin and ≥$1.3bn delivered through 2027, not simply signed contracts. No cancellation or refund inferred from share-price weakness.
 
 | Date / window | Event | What changes the thesis |
 |---|---|---|
@@ -360,3 +371,6 @@ The bear case does not require SiPho to fail: the business remaining a capital-i
 
 ### 2026-12-08
 - [[Research/2026-12-01 - GFS MRVL TSM TSEM SOI AMD - Damnang GlobalFoundries Pay Attention Again - deep-dive]]: Only GF offers monolithic 300mm SiPh among GF/TSMC/Tower; Tower faster SiGe fmax (450 vs 410GHz), +20% 2027 BCD ASP, 2028 capacity add caps foundry pricing — challenges the 'Tower = SiPh alternative' framing — conviction unchanged (low).
+
+### 2026-12-09
+- Q3 adjusted net income $120m; equity ~$14.3bn at the December close — prior valuation LOW limb no longer met; delivery conditions unresolved.

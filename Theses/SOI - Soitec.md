@@ -15,7 +15,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Soitec is two businesses traded as one engineered-substrate company, with sell-side anchored to the wrong half. RF-SOI / Mobile Communications (52% of FY26 revenue, -41% YoY constant currency, Q4 -52% YoY) dominates the framing and drove the FY26 revenue collapse to €592M (-34%), but the underlying story is that Photonics-SOI (>$100M FY26, mgmt guides 20-30% annual growth) is the **sole volume-qualified substrate supplier at all three CPO silicon-photonics foundries** (TSMC COUPE, GlobalFoundries Fotonix, Tower PH18) at the exact moment hyperscale CPO commercialisation begins (TSMC COUPE in risk production with AMD Feb 2026; Broadcom Bailly has shipped 50K+ switches; NVIDIA Quantum-X engines are TSMC COUPE-based). The non-consensus claim is that the market is valuing this near-monopoly substrate position at zero while pricing in a worst-case RF-SOI extension, the inverse of the actual structural setup. Conviction is medium: the Photonics-SOI thesis is real and the moat (qualification across three foundries + 4,300+ Smart Cut patents + 30-year process refinement) is durable; offset by a ~€6.7B market cap at ~11.5x EV/Revenue / ~45x EV/EBITDA on FY26 leaves no margin for the cyclical earnings miss that low FY27 fab loading + FX + lower French CIR funding has already been pre-announced for, and the CEO transition (Barnabé out 31 March 2026, Rémont in 1 April 2026) is a 6-12 month strategy-clarity gap with the formal AGM director vote not until July 2026.
+Soitec reported ~$125m of first-half Photonics-SOI revenue against ~$50m a year earlier and guided to >$300m for FY27, far above the old 20–30% growth assumption. Capacity reservations carry ~$1.2bn of customer commitments, but the €236m first-half free cash flow includes €86m of photonics deposits and the full-year guide is only ~€25m; at €101.30 on 7 December the photonics business is real, while valuing deposits as distributable recurring cash would be an error. [H1 report, 18 November](https://www.soitec.com/home/group/corporate/newsroom/press-releases/content/2026/11/18/soitec-reports-second-quarter-revenue-and-half-year-results-of-fiscal-year-2027)
 
 ## Key Non-consensus Insights
 
@@ -140,6 +140,11 @@ See [[Sectors/Semiconductor Capital Equipment]] for parent-sector context and [[
 
 ## Key Metrics
 
+**9 December review.** [SOI.PA price history](https://finance.yahoo.com/quote/SOI.PA/history/): EUR 101.30 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/SOI.PA/financials/), twelve months to 2026-09-30: operating revenue EUR 678m, operating income EUR 685,000 (0.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/SOI.PA/cash-flow/) was EUR 351m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~€3.14B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
@@ -170,9 +175,11 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (Photon
 
 ## Bull Case
 
+A customer willing to fund capacity ahead of production provides better evidence of technical qualification than a design announcement, and Q2 photonics sales of ~$75m show existing output can sell at scale. Cash returns improve if qualifying larger batches raises usable-wafer yield during the fab conversion.
+
 The bull case is a Photonics-SOI-led re-rating coupled with a cyclical RF-SOI / Auto recovery.
 
-**Mechanism**: Photonics-SOI ramps to $200-300M revenue by FY28 on hyperscale CPO commercialisation (TSMC COUPE volume + AVGO Bailly expansion + NVIDIA Quantum-X engines), pulling group revenue from €592M FY26 → €750-900M FY28. POI scales with Skyworks Sky5 production ramp and Qualcomm HVM growth; Mobile Communications recovers to €400-450M by FY28 (mid-cycle, not peak). FD-SOI + Photonics-SOI Edge & Cloud AI segment compounds at 20-25% to €350-400M by FY28. SmartSiC begins meaningful ST volume contribution in H2 FY27 / FY28, adding €40-60M to Auto & Industrial. Smart Cut royalty stream grows ~10% per year as global SOI volume expands with photonics ramp. Total group revenue €900M-€1.1B FY28 at 30-32% EBITDA margin = €270-350M EBITDA. At a 25-30x EV/EBITDA multiple (consistent with a structurally-growing pure-play picks-and-shovels at a recovering cycle), equity value €7-10B = €155-220/share at current ~46.5M share count.
+**Mechanism**: The prior bull case assumed Photonics-SOI reached $200–300m by FY28; management now guides above $300m in FY27. Further upside requires sustained output beyond that goal on hyperscale CPO commercialisation (TSMC COUPE volume + AVGO Bailly expansion + NVIDIA Quantum-X engines), pulling group revenue from €592M FY26 → €750-900M FY28. POI scales with Skyworks Sky5 production ramp and Qualcomm HVM growth; Mobile Communications recovers to €400-450M by FY28 (mid-cycle, not peak). FD-SOI + Photonics-SOI Edge & Cloud AI segment compounds at 20-25% to €350-400M by FY28. SmartSiC begins meaningful ST volume contribution in H2 FY27 / FY28, adding €40-60M to Auto & Industrial. Smart Cut royalty stream grows ~10% per year as global SOI volume expands with photonics ramp. Total group revenue €900M-€1.1B FY28 at 30-32% EBITDA margin = €270-350M EBITDA. At a 25-30x EV/EBITDA multiple (consistent with a structurally-growing pure-play picks-and-shovels at a recovering cycle), equity value €7-10B = €155-220/share at current ~46.5M share count.
 
 **Specific drivers**:
 1. Photonics-SOI revenue line breaks out in Q1'27 or H1 FY27 with >35% YoY growth (vs 20-30% guide); forces sell-side reframe
@@ -182,13 +189,15 @@ The bull case is a Photonics-SOI-led re-rating coupled with a cyclical RF-SOI / 
 5. RF-SOI Mobile YoY decline narrows to -15% or better in H1 FY27; cyclical bottom confirmed
 6. NVIDIA, AVGO, or hyperscaler announces multi-year Photonics-SOI capacity commitment (€100M+); would validate the monopoly framing
 
-**Valuation framework**: €7-10B equity / 46.5M shares = €150-215/share. Current €146.65. Implies ~0-50% upside on bull case execution by FY28; downside protection via cash flow generation and royalty annuity.
+**Valuation framework**: €7-10B equity / 46.5M shares = €150-215/share. At €101.30 on 7 December this implies approximately 48–112% upside on bull case execution by FY28; downside protection via cash flow generation and royalty annuity.
 
 ## Bear Case
 
+Q2 Mobile Communications grew 9% constant currency chiefly on POI; management said RF-SOI inventory correction continued. Calling that a radio-frequency recovery, or crediting €1.2bn of future reservations as current earnings, would overstate both businesses.
+
 The bear case is cycle-extension coupled with multiple compression on the Photonics-SOI optionality.
 
-**Mechanism (cycle)**: RF-SOI inventory correction extends into FY28 (smartphone unit volumes contract for third year; OEM destocking persists). FD-SOI revenue stalls as GlobalFoundries' 22FDX cycle plateaus and Samsung 28nm FD-SOI captures incremental design-ins. SmartSiC at STMicro is qualified but ST defers volume to Wolfspeed bankruptcy-era dumped inventory and SK Siltron CSS / Resonac lower-cost alternatives. SmartSiC FY28 revenue stays under €30M. POI ramps but slower than Skyworks / Qualcomm public framing implies: Chinese filter makers (Murata, etc., not Chinese-owned but with China manufacturing) adopt POI selectively, capping volume. Photonics-SOI grows to $150M by FY28 vs. management 20-30% guide, meaningful but not transformative. Group revenue €650-700M FY28 at 20-22% EBITDA margin = €130-155M EBITDA. At a compressed 15-18x EV/EBITDA multiple (sell-side stops awarding Photonics-SOI premium), equity value €2-2.8B = €43-60/share, 60-70% downside.
+**Mechanism (cycle)**: RF-SOI inventory correction extends into FY28 (smartphone unit volumes contract for third year; OEM destocking persists). FD-SOI revenue stalls as GlobalFoundries' 22FDX cycle plateaus and Samsung 28nm FD-SOI captures incremental design-ins. SmartSiC at STMicro is qualified but ST defers volume to Wolfspeed bankruptcy-era dumped inventory and SK Siltron CSS / Resonac lower-cost alternatives. SmartSiC FY28 revenue stays under €30M. POI ramps but slower than Skyworks / Qualcomm public framing implies: Chinese filter makers (Murata, etc., not Chinese-owned but with China manufacturing) adopt POI selectively, capping volume. Photonics-SOI falls back to $150m by FY28, a substantial contraction against the revised >$300m FY27 guide rather than merely slower growth. Group revenue €650-700M FY28 at 20-22% EBITDA margin = €130-155M EBITDA. At a compressed 15-18x EV/EBITDA multiple (sell-side stops awarding Photonics-SOI premium), equity value €2-2.8B = €43–60/share, about 41–58% downside from €101.30.
 
 **Mechanism (competitive)**: Shin-Etsu activates dormant Smart Cut license for photonics-grade SOI and qualifies at GFS or Tower (technically possible: Shin-Etsu has the license, just no current photonics-grade volume). Soitec's Photonics-SOI monopoly compresses to 50-60% share; pricing power compresses correspondingly. Or: Chinese government accelerates substrate substitution mandate, NSIG / Simgui or a new Chinese vendor brings 300mm SOI to volume despite license restrictions; Soitec's China revenue contribution (likely 15-25% of total) compresses.
 
@@ -203,6 +212,8 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 6. Chinese substrate substitution accelerates outside the Simgui arrangement
 
 ## Catalysts
+
+Named-customer HIGH remains unconfirmed because the half-year release does not identify a qualifying hyperscaler or allocate the commitments by customer. The period-specific Q1 test cannot be inferred from H1 aggregate growth. Compare Q3 actual photonics revenue with ~$90m guidance and realised cash net of new deposits.
 
 **Near-term (next 6 months)**:
 - **Q1'27 print (late July / early August 2026)**: first quarterly under Rémont; Photonics-SOI growth disclosure (vs 20-30% CAGR guide); Mobile Communications sequential trajectory; any segment-mix reset. Highest-information event of the next 12 months.
@@ -363,3 +374,6 @@ The bear case is cycle-extension coupled with multiple compression on the Photon
 
 ### 2026-12-08
 - [[Research/2026-12-01 - GFS MRVL TSM TSEM SOI AMD - Damnang GlobalFoundries Pay Attention Again - deep-dive]]: ~71% of GF 2025 SOI purchases by value from Soitec; GF growth platforms SOI-based, but GF's modified photonics stack may not map to Soitec's standard catalogue — supportive with a caveat — conviction unchanged (medium).
+
+### 2026-12-09
+- H1 photonics revenue ~2.5× and reservations ~$1.2bn — strengthened operating evidence; named customer and sustained free cash conversion unconfirmed.

@@ -24,6 +24,11 @@ quartr_id: 5326
 
 ## Summary
 
+
+Vicor’s first AI OEM licence at Stage-2 unit royalty rates and Q3 gross margin of 68.3% establish monetisation of the IP, while cash from operations of $69.7m shows that at least some value is translating into cash. Neither establishes that the processor in a shipping Rubin rack uses a Vicor-built module; the licence and the hardware socket have different customers, cost structures and repeatability. [Vicor Q3 results](https://vicorcorporation.gcs-web.com/news-releases/news-release-details/vicor-corporation-reports-results-third-quarter-ended-16).
+
+### Earlier underwriting and evidence
+
 *Vicor is a 45-year-old founder-controlled power module specialist whose Vertical Power Delivery (VPD) patents and ChiP fabrication now earn two revenue streams at once: modules sold out of an Andover fab that is approaching full utilisation on its binding process steps, and royalties from OEMs and hyperscalers who license the architecture rather than carry the risk of a US Customs exclusion order on their racks.* *Q3 2026 (printed 20 Oct) is the inflection the April thesis was waiting for, but it arrived through the toll rather than the socket: revenue $197.1M (+78.5% YoY, +37.5% QoQ) split $130.5M product and $66.6M royalties, blended gross margin 68.3% with product-only margin ~53% on our derivation (the first quarter above the 50% HIGH-trigger bar), operating margin 36.6%, backlog $406M (+166% YoY), cash $513M and no debt, with Q4 guided to product +10% QoQ and a royalty floor of at least $43M assuming no new licences, a floor management then supplemented on 30 Nov with a non-exclusive VPD licence to a 'major hyper-scaler' effective 1 Jan 2027 that pointedly leaves Delta liable for pre-2027 infringement.* *The two non-consensus angles have resolved asymmetrically: (1) the architectural-necessity claim failed in NVIDIA's Rubin generation, where the VR200 NVL72 tray steps 50V to 12V to ~1V through lateral power stages that MPS reportedly supplies at ~70% share, so Vicor's NVIDIA exposure runs through licensing and through the current-density frontier (wafer-scale and dense custom-ASIC packages, with a single-sourced lead customer whose demand management says is 'doubling every year') rather than through the GPU socket; (2) the ITC toll is now the thesis's load-bearing leg, with four licensees, a published stage-escalating royalty schedule tied to enforcement milestones, a third Section 337 case (337-TA-1526, 20 respondents including MPS, Infineon, Delta, Foxconn and Flex) instituted 9 Oct 2026, and a Federal Circuit bench on 3 Nov that reportedly treated Foxconn's purchase-order licence defence as 'untenable'.* *The stock has done the opposite of the business: $138.35 (30 Nov close) is −64% from the July $382.65 high and −41% in the 30 days to 25 Nov on no company-specific news beyond the royalty-lumpiness debate and a tech-sector selloff, leaving a $6.4B market cap and ~$5.9B EV at ~36× trailing EPS ($3.82), ~35× FY26E ($3.83–3.94) and ~22× FY27E consensus ($6.31), so the price now discounts roughly Street FY27 earnings at a specialty-analog multiple rather than the FY30 EBIT at 30× the thesis flagged in May.* *Conviction medium because the founder is 79 and selling under a 10b5-1 plan while a $150M buyback authorised in August sat unused through Q3, Fab-1 is full on specific process steps with Fab-2 tooling not before Q2 2027, royalties remain lumpy (Q3 included a non-recurring initial payment) with legal costs guided to ~20% of royalty revenue, and the Rubin Ultra / Kyber generation that could put Vicor back on an NVIDIA board is still an open fork.*
 
 ## Key Non-consensus Insights
@@ -149,6 +154,11 @@ Vicor designs and manufactures modular power conversion components, meaning phys
 
 ## Key Metrics
 
+**9 December review.** [VICR price history](https://finance.yahoo.com/quote/VICR/history/): USD 134 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/VICR/financials/), twelve months to 2026-09-30: operating revenue USD 561m, operating income USD 140m (24.9% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/VICR/cash-flow/) was USD 50.8m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---|---|
 | Market Cap | *~$6.8B* | *At $138.35 (30 Nov 2026 close, +5.5% on the day); 46.15M shares outstanding (34.43M common + 11.72M Class B at 19 Oct 2026)* |
@@ -184,9 +194,15 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (48V/AI
 
 ## Bull Case
 
+
+At [USD 134 on 08 December](https://finance.yahoo.com/quote/VICR/history/) the earlier FY27 $6.31 EPS estimate implies 21.2×, versus about 35.1× the note’s $3.82 trailing earnings. To close that gap without a Rubin socket, royalties must repeat as licensed products ship and customer programmes must spread fixed fabrication costs; a one-off agreement can improve a quarter’s margin without satisfying either requirement.
+
 *Base facts as of Dec 2026: royalties carry a management floor of $43M a quarter with a hyperscaler licence adding from 1 Jan 2027, Fab-1 is full on its binding steps, backlog is $406M, and Street FY27 EPS is $6.31, so the bull case is no longer 'the socket confirms the architecture' but 'the toll escalates while Fab-2 unlocks the backlog'. Mechanism: the 1484 hearing (Jan 2027) and initial determination (20 May 2027) and the 1526 schedule each step the published royalty stages for roughly twenty respondents and their hyperscaler customers, the Federal Circuit affirms Vicor on the Foxconn purchase-order defence (decision Feb–May 2027), two further hyperscalers convert their Stage 2–3 quotes into licences, and FY27 royalties land at $300–350M against a $172M floor; product revenue runs $700–750M as Fab-2's Q2 2027 tools release the constrained steps and the single-sourced lead customer doubles, with product-only margin holding 53–55% on volume; blended gross margin ~67–69%, opex ~$300M including legal at ~20% of royalties, EBIT ~$400–450M, net income ~$330–380M, FY27 EPS ~$7–8. At 28–32× a growing IP-toll-plus-module earnings stream (the Vertiv / ASML / Synopsys AI-purity band this thesis has used since May, now applied to earnings the market can see rather than to FY30 estimates) that is ~$195–255 a share, +40–85% from $138 over roughly fifteen months, with Rubin Ultra / Kyber VPD content or a top-three hyperscaler custom-ASIC module win as the un-modelled upside. Requirements, each falsifiable at a dated print: (a) Q4 royalties ≥$43M with no new-licence catch-up inside the figure (Feb 2027), (b) Fab-2 initial equipment live in Q2 2027 with product +10% QoQ sustained through H1 2027, (c) Federal Circuit affirmance by May 2027, (d) a second hyperscaler licence announced before the 1484 initial determination, (e) no MPS or IVR vertical product that reads outside the FPA/SAC claims.*
 
 ## Bear Case
+
+
+Q3 operating expenses reached $62.5m, including contingent legal fees on enforcement. A licence-supported margin is less valuable if extracting revenue repeatedly requires litigation, and legal economics can worsen even if the patents remain enforceable. Compare ongoing unit royalties with settlements and product-only margins where disclosure permits.
 
 *The lateral Rubin generation is the bear case's starting fact rather than its hypothesis: NVIDIA's VR200 tray is MPS-led at ~1V, so the bear needs only that Rubin Ultra / Kyber stays lateral or moves to IVRs, that hyperscalers trial IVRs on the high-current rails as well and the ~2.5× gain proves good enough once packaging engineers accept the 10–15% insertion loss, and that the module business therefore stays a one-to-two-customer story (wafer-scale, ATE) whose lead customer's doubling rests on a single pre-IPO balance sheet. On the toll, the Federal Circuit affirms the ITC on the Foxconn purchase-order licence (handing every ODM a boilerplate template that neutralises exclusion orders at the point of sale), the 1484 initial determination in May 2027 goes against Vicor on claim construction, respondents stop converting at Stage 2 and litigate to Stage 3, and royalties fall to the $43M floor and below as the Q3 'initial payment' pattern turns out to be the recurring part while legal expense runs above 20% of royalties. Fab-2 slips two quarters on tool lead times, product is capped near $145M a quarter through 2027, and FY27 lands at ~$580M product plus ~$150M royalties, ~$730M revenue, blended gross margin ~58%, EBIT ~$155M, EPS ~$3; at 15–20× for a capacity-bound specialty-analog name with a 79-year-old founder selling and no successor, the stock is $45–60, −55% to −65% from $138. The multiple has already compressed from ~90× to ~35× forward, so unlike the July drawdown the next leg down has to come from earnings, which is why the Q4 royalty figure and the May 2027 initial determination are the two dates that decide it.*
 
@@ -254,6 +270,11 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 - **Bear (~$8–9B EV, ~$170–190/share):** 800V→6V wins partial adoption + MPS clean-sheet vertical compresses VPD share and product GM to 42–45% + licensing capped at $70–100M (Federal Circuit narrows LEO) + multiple to 15x.
 
 ## Catalysts
+
+
+The original Rubin production-content leg failed on the cited lateral design; neither a Stage-2 licence nor publication of an 800 VDC standard cures it. Test the Q4 product-only margin and disclosed royalty recurrence at the next print. No reviewed Q3 disclosure demonstrates the alternative-supplier, adverse patent or founder-departure conditions; do not rewrite the unsuccessful HIGH criterion.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **Q2 2026 earnings (late July 2026)**: *Printed: revenue $143.4M (+27% QoQ), royalties $30.4M, GM 58.0%, EPS $1.04; Q3 guide then raised on 21 Sept from ~+10% to >+20% QoQ on a new non-exclusive VPD licence (actual +37.5%).*
 - **NVIDIA GTC 2026 fall update (October 2026)**: *GTC Berlin (21 Oct) named Infineon for GaN 800V bus converters and Delta for cabinets; Vicor was not named and the VR200 tray is lateral, so the binary signal came back negative for the Rubin generation; Rubin Ultra / Kyber partner lists (GTC March 2027) are the next read.*
@@ -470,3 +491,6 @@ At ~$13.1B today the market already discounts roughly FY30 EBIT ($439M) at ~30x,
 
 ### 2026-12-02
 - Numbers refresh: 1 metric updated (Market Cap ~$6.4B→~$6.8B, +5.7%), 0 material; FCF Yield unchanged at ~0.8% (FMP TTM 0.75%); other rows custom/skipped. Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261202-214057)]]
+
+### 2026-12-09
+- Vicor Q3 results: separated repeat unit royalties, litigation cost and direct power-module content — conviction unchanged; see the revised case and catalyst assessment.

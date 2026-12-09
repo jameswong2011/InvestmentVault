@@ -15,6 +15,11 @@ quartr_id: 15570
 
 ## Summary
 
+
+Advantest now expects ¥967bn operating income on ¥1.863tn sales, a 51.9% margin. This is strong evidence for test spending on increasingly complex AI logic, but it makes the valuation unusually sensitive to how many orders are permanent additions to required tester hours rather than customers reserving machines ahead of delivery. [Advantest October FY26 forecast](https://www.advantest.com/en/investors/financial-highlights/forecast/).
+
+### Earlier underwriting and evidence
+
 Advantest supplies the testers that every AI accelerator, custom ASIC, server CPU and high-performance memory device must pass before shipment, and the stock has worked on a different mechanism from the one we underwrote in May 2026. The original case was an under-modelled capacity step-function in HBM final test (HBM4 at 14-18 hours per stack on vendor field data, against ~10 hours flat in sell-side capacity models); three earnings prints later no company has disclosed per-stack hours, memory test systems are guided to ¥229.0B of ¥1,863.0B FY2026 sales (12%), and the realised driver is SoC test, where management puts share at 66% in CY2025 (56% in CY2024; the ~95% HBM-final-test and ~80% high-end-logic figures are sell-side estimates) with a stated path above 70%. FY2025 (to March 2026) printed ¥1,128.6B of sales (+44.7%) and EPS of ¥515, and the FY2026 guide has been raised at every print, from ¥1,420B of sales and ¥627.5B of operating income in April to ¥1,863B and ¥967B (51.9% margin, EPS ¥1,027) on 28 October; SoC-tester build capacity has passed 5,000 systems a year, the 10,000 target has been pulled from its original end-FY2028 schedule to end-CY2027 (Nikkei, 13 November; annual capacity, not installed base). Two May pillars have failed on their own metrics: Services and Others runs at 9-10% of sales against the ~22% baseline and >30% FY2027 target we wrote, and Teradyne's Magnum 7H is ramping at the largest HBM makers, though no final-test qualification win has been disclosed. At ~¥27,860 (~¥20.1T, ~26.6x FY2026e on FMP consensus EPS ¥1,046 / 35.2x TTM) the stock sits inside the 22-28x SEMICAP peer range after a 12.94% one-day fall on 25 November with the guide intact, so the residual risk is cyclical rather than a premium still to unwind: operating margins above 50% on a capacity base that has just doubled, 'just-in-case' inventory, and a 2028 AI-capex digestion debate in a business whose operating income halved on a 13% sales decline in FY2023. Medium conviction reflects a thesis that has been right on the stock and remains unproven on its mechanism, with Conviction Triggers that are mis-scaled on both their unit and price basis.
 
 ## Key Non-consensus Insights
@@ -137,6 +142,11 @@ Hyperscalers who actively multi-source ASIC test (Google maintaining both V93000
 
 ## Key Metrics
 
+**9 December review.** [6857.T price history](https://finance.yahoo.com/quote/6857.T/history/): JPY 28,035 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/6857.T/financials/), twelve months to 2026-09-30: operating revenue JPY 1.45tn, operating income JPY 723bn (50.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/6857.T/cash-flow/) was JPY 463bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ¥20.11T | At ~¥27,860/share, 724M shares outstanding |
@@ -160,15 +170,26 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (HBM test-
 
 ## Bull Case
 
+
+At [JPY 28,035 on 08 December](https://finance.yahoo.com/quote/6857.T/history/), using the note’s 724m-share assumption and management’s ¥741.5bn net-income forecast gives roughly 27× guided earnings. The previous bull case can work without an HBM test-time surprise if new SoC capacity is absorbed at firm prices and a larger installed base translates into paid upgrades.
+
 The AI-logic test cycle runs through 2027 as management describes it: demand exceeds supply through CY2027, the tester market grows again at or above the ~50% of recent years, SoC share moves from 66% towards 70% as the V93000 holds its 'industry standard' position across GPU, custom ASIC and CPU (Trainium 3, Maia 200, MTIA and TPU generations stay on the platform, with Teradyne taking incremental compute sockets but under 15% of new high-end wins), and the 10,000 systems/year capacity lands by end-CY2027 through contract manufacturers without a fixed-cost step. The HBM leg, which has contributed little that is visible so far, becomes an add-on: SK Hynix's P&T6 back-end pull-in, Samsung's HBM4E ramp and Onyang back-end fab, and test times that do run 14-18 hours as stacks move to HBM4E/HBM5 lift memory test sales faster than HBM bits, with parallel-test optimisation recovering only ~15% of throughput and no Teradyne final-test slot. The MATCH Act passes without ATE in scope and China holds near 19% of sales, and Mid-Term Plan 4 in May 2027 commits to the 20,000-system step with operating margin held in the low 50s. On those assumptions FY2027 (to March 2028) sales reach ~¥2.6T (+40% on the FY2026 guide, +28% on the annualised H2 FY2026 run-rate), operating income ~¥1.35T at a 52% margin, and EPS ~¥1,370 on ~715M shares after the buyback [est.]; at 30x, above the 22-28x peer band and a multiple the stock exceeded as recently as October, that is ~¥41,000, about 47% above the current price and level with the ¥41,990 52-week high. The position would then carry a SEMICAP-grade margin profile with duopoly-leader share and a customer-funded demand base, earned on hardware and without the services annuity we originally required.
 
 **Key valuation framework**: on the guided structure every ¥100B of sales at a 52% operating margin and a ~27% tax rate is ~¥52 of EPS on ~720M shares, and every point of operating margin on ¥1.86T of sales is ~¥19 of EPS [est.]. Guided FY2026 EPS is ¥1,027 (FMP consensus ¥1,046), so the earnings path turns on two variables, FY2027 sales growth and whether margin holds above 50%, with the buyback (up to 11M shares / ¥280B to 24 March 2027, after ¥114.3B in FY2025 and ¥105.9B in H1 FY2026) worth ~1.5% of the share count. A re-rating from ~26.6x to 30x adds ~13%; the rest of the bull case has to come from earnings.
 
 ## Bear Case
 
+
+At the same equity value, a one-third decline in guided net income lifts the implied multiple to roughly 41×. Tester supply expanding faster than utilisation would hurt both price and factory absorption; slower memory test does not need to be disproved for this downside to materialise.
+
 AI capex digests in CY2027-2028 as hyperscalers conclude that aggregate ROIC on AI infrastructure sits below the cost of capital, and tester orders, which customers placed on 18-month forecasts in an allocation market, are among the first items pushed out: SemiAnalysis has already cut its 2030 accelerator capex forecast by 40% to $923B (mostly price, with logic wafer area down 15% and HBM bits down 12%), GPU rental prices lost upward momentum in late November, and TrendForce has DRAM contract prices declining from 1Q28. Advantest enters that with capacity doubled and doubling again, 'just-in-case' inventory, and a 52-56% operating margin that includes mix and one-off benefits, and its own history gives the operating leverage, since a 13% sales decline in FY2023 halved operating income. Teradyne converts dual-vendor sourcing into compute share and its FormFactor-aligned stack into an HBM final-test slot at Samsung (the natural path-in, and the vendor gaining HBM share), HBM4 test-time is held to 10-12 hours by parallel test (16-32 stacks per system) so the memory leg never arrives, services stay near 10% of sales, the MATCH Act or a BIS listing reaches ATE and takes a slice of the ~19% China exposure with inventory write-downs, and the yen strengthens from the ¥160 H1 average through the ¥150 guidance rate. FY2027 sales fall ~20% from the FY2026 guide to ~¥1.5T (still a third above FY2025), operating margin retreats to ~42%, below FY2025's 44.2%, and operating income of ~¥630B gives EPS of ~¥640 [est.], nearly 40% under FY2026 guidance. At 20x, below the 22-28x peer band and where the further compression described in Outstanding Questions ends, the shares trade at ~¥12,800, about 54% below the current price and under the ¥18,270 52-week low. The 25 November session, a 12.94% fall with the guide intact, showed how little operating news that path needs in order to start; the operating thesis can be partly right and the shares can still underperform by a wide margin.
 
 ## Catalysts
+
+
+The price exceeds the written ¥10,000 CLOSE line; the same rule describes 55–60× forward earnings, which is not replicated by the current guide. Flag the literal breach for reconciliation without revising the rule. No cited SK Hynix per-stack disclosure establishes the >14-hour HIGH leg; January system bookings and the competitor qualification window remain open.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 | Date | Event | Direction |
 |------|-------|-----------|
@@ -314,6 +335,7 @@ AI capex digests in CY2027-2028 as hyperscalers conclude that aggregate ROIC on 
 - [[Research/2026-11-26 - 6857 - Advantest Stocks Crash 12p94pct in Tokyo Despite Raised Profit Forecast - news]] — GuruFocus/CNBC 25 Nov: −12.94% to ¥23,745 alongside TEL −12.5%, no company news; FY guide (OP ¥967B) intact; ~23x guided FY26 NI [est.]; Bulk: Japanese semicap most exposed to a 2028 WFE decline
 - [[Research/2026-11-27 - 000660 NVDA 2454 TSM MU NBIS - Semi Doped Daily Update November 27 - news]] — Semi Doped 27 Nov: ASE no cancellations (LEAP+test >$4B → ~$8B 2027), KYEC 2nd Singapore site; TrendForce DRAM declines from 1Q28 (bear 4Q27), demand-led; Google custom HBM5 base die via MediaTek for TPU v10; Goldman 0.5–0.75 GW China-tied capacity to re-lease (chatter); MATCH Act; InP squeeze
 - [[Research/2026-11-30 - 000660 LRCX AMAT KLAC NBIS - 456X Morning Brief Samsung Pursues Server Foundry Orders 2nm Graviton 6 Axion 3 WFE 38pct - news]] — 456X 29 Nov brief: Samsung pitches 2nm for Graviton 6 / Axion 3 (~2028, partial); MS advanced-logic WFE growth 42%→57% (2027E) vs memory flat at 40%; DRAM front-end shipments +58% YTD vs logic +16%; SK hynix LTSAs >50% of 2027–28 with some floors and no caps `[1×: fund estimate]`; IREN 90% prepay / $20.3B backlog
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Advantest HA1210 prober tests individual dies before chiplet stacking [2 sources: Advantest, RTTNews]
 
 ## Log
 ### 2026-11-26
@@ -512,3 +534,7 @@ AI capex digests in CY2027-2028 as hyperscalers conclude that aggregate ROIC on 
 ### 2026-12-03
 - Metrics synced: 1 clusters updated across 8 locations in 5 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap / Forward P/E basis reconciled across 8 locations. Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-deepen-metrics-sync 2026-12-02-215119)]]
 - Refreshed: body rebuilt on FY25 actuals (¥1,128.6B / EPS ¥515) and the 28 Oct FY26 guide (¥1,863B / OP ¥967B / EPS ¥1,027); realised driver is SoC test (66% share, >5,000 → 10,000 systems/yr by end-CY2027) while services (9.7%, not 22%) and the HBM4 test-time pillar (unreported; memory test 12% of sales) fail or stay unproven; Bull/Bear re-based (~¥41,000 / ~¥12,800 [est.]), Catalysts re-dated to 27 Jan 2027 and MTP4 — conviction unchanged (medium): right stock, wrong mechanism, cyclical risk now on a doubled capacity base.
+
+### 2026-12-09
+- Advantest October FY26 forecast: flagged the literal CLOSE-price breach and its conflicting valuation premise — conviction unchanged; see the revised case and catalyst assessment.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: HA1210 die-level prober supports chiplet test intensity — low signal, no trigger touched — conviction unchanged.

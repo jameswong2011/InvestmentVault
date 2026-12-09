@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -32,6 +32,8 @@ status: active
 
 ## Competitive dynamics
 
+Descartes reported fiscal Q3 revenue of $218.3m, up 16%; nine-month services revenue of $570.8m was 93% of sales. Those are group figures from an acquisitive operator, so using +16% as a direct comparison with CargoWise’s +11% organic growth conflates purchased revenue with organic execution. [Descartes fiscal Q3 results](https://www.descartes.com/resources/news/descartes-announces-fiscal-2027-third-quarter-financial-results)
+
 The market splits into six archetypes by buyer persona and integration strategy, with distinct moats and structural exposures:
 
 | Archetype | Lead Players | Core Moat | Structural Weakness |
@@ -61,6 +63,8 @@ The market splits into six archetypes by buyer persona and integration strategy,
 - *vs. AI-native startups (Wisor.ai, Logixboard, agentic newcomers):* Mid-market and carrier-interface layer where incumbents are overpriced or under-invested. Low structural threat at enterprise tier; meaningful at SME and at customer-experience overlay. The 2026 argument is where AI decisioning sits: inside CargoWise as a 'system of execution' (WiseTech targets up to 50% forwarder labour savings), or in an external layer (project44's logistics graph, 5U AI, FreightSuite) that would reduce the TMS to a replaceable system of record.
 
 ## Product level analysis
+
+The freight forwarder pays to keep goods moving through customs and to avoid rekeying shipment data; owning one compliant filing transaction does not automatically confer control over planning or warehouse execution. A large forwarder can retain CargoWise for filings while migrating another workflow in-house, leaving logo retention intact as the vendor’s revenue per shipment falls.
 
 ### CargoWise (WiseTech) — single-database forwarder execution OS
 
@@ -193,6 +197,8 @@ SAP TM 12-consecutive-year Gartner TMS Leader; Oracle OTM cited as "most compreh
 
 ## Investor heuristics
 
+For WiseTech, follow top-account conversion to the new commercial terms, rollout breadth and like-for-like revenue per shipment; for Descartes, separate acquisition contribution from organic network usage. Cross-selling shipper workflows through E2open would support a broader platform premium, whereas integration savings without higher organic account spend would support only the cost case.
+
 **Current consensus perception.** The investor community treats logistics & supply chain software as a **mid-tier enterprise SaaS category** priced against broader software comps: high-single-digit to mid-teens EV/Sales multiples, margin profiles similar to horizontal SaaS, with differentiation coming from growth rates and AI narratives. The category is under-followed relative to its economic importance. Fewer sell-side analysts cover the space vs. cybersecurity or martech, and the research is typically buy-side-generated rather than sell-side. Consensus treats logistics software as a vertical SaaS play with moderate TAM ($30-50B supply chain software market) and structural cyclicality tied to trade volumes.
 
 **Valuation dispersion within the category is extreme**, suggesting investor disagreement is pricing anchored to narrative rather than comparable fundamentals:
@@ -236,7 +242,7 @@ SAP TM 12-consecutive-year Gartner TMS Leader; Oracle OTM cited as "most compreh
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
 - **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) --> [[Generalist - Overview]] · [[Lens - Value Layer Monopoly]] · [[Lens - Automation & AI Readiness]] (2026-12-03 refresh).
 - **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test --> Value Layer Monopoly §2 · political ceiling: the August 2026 ACCC competition probe makes the dominance-attracts-regulation disqualifier live in the forwarder-OS layer. Value Layer Monopoly §3 · AI overlay, mixed sign: customs data behaves as infrastructure (widening) while the execution TMS is argued into an application layer, and Tango on Riege's engine shows the engine is replicable. Generalist [G-13] · expectations: the ~90% re-rating since October prices CargoWise reacceleration, so the open variable is top-20 Value Pack conversion, not governance.
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat --> Generalist [G-10] · base rate: CargoWise at 11% organic trails Manhattan cloud (+28%), Kinaxis SaaS (+22%) and Descartes (+16%); the falsifying datapoint for the forwarder-node framing is a second top-10 forwarder choosing a non-CargoWise core.
+- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat --> Generalist [G-10] · base rate: CargoWise at 11% organic, Manhattan cloud at +28%, Kinaxis SaaS at +22% and Descartes total revenue at +16% describe different perimeters and do not rank like-for-like growth; the falsifying datapoint for the forwarder-node framing is a second top-10 forwarder choosing a non-CargoWise core.
 
 ## Related Research
 - [[Research/2025-11-25 - WTC - Cargowise Impact on Freight Forwarding]]: ChatGPT deep research on CargoWise as freight forwarding standard: 17K+ orgs, 24/25 top forwarders, multi-modal integration, E2open acquisition strategic analysis, case studies (DHL, K+N, Fracht, Tigers)
@@ -260,3 +266,6 @@ SAP TM 12-consecutive-year Gartner TMS Leader; Oracle OTM cited as "most compreh
 
 ### 2026-12-03
 - Refreshed: DSV-Schenker recast as Tango defection, Value Pack STL holdouts (~28% CargoWise rev, 1/20 top accounts signed), FY26/AGM figures, ASIC no-action + ACCC probe, Descartes/Manhattan/Kinaxis Q3 prints, CBAM/AI Act dates; WTC now ~10-11x FY27E vs Descartes ~7-8x — sector view weakened: relative-valuation leg of the WTC framing has closed and CargoWise is the slowest grower among listed peers.
+
+### 2026-12-09
+- Descartes Q3: group growth is not comparable with CargoWise organic growth; terminal workflow displacement can precede logo loss.

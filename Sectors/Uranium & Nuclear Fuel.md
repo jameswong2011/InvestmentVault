@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -8,7 +8,7 @@ status: active
 # Uranium & Nuclear Fuel
 
 ## Active Theses
-- [[Theses/CCJ - Cameco]]: Cameco (tier-1 uranium producer / nuclear renaissance demand / Westinghouse JV full fuel-cycle exposure)
+- [[Theses/CCJ - Cameco]]: monitoring, medium conviction; Cameco (tier-1 uranium producer / nuclear renaissance demand / Westinghouse JV full fuel-cycle exposure)
 
 ## Key industry questions
 
@@ -33,6 +33,8 @@ Three shocks define the modern price cycle:
 The 2003–2007 bull cycle (spot +13x, peak $137/lb in June 2007) was driven by Cigar Lake flooding, declining secondary supplies (HEU–LEU "Megatons to Megawatts" program ended 2013), and speculative ETF-adjacent physical buying, the template for the 2021–2026 Sprott-driven financialization. The post-2022 renaissance has four catalysts stacked: Russia's invasion of Ukraine (energy-sovereignty repricing), the U.S. Inflation Reduction Act (nuclear PTC parity with renewables, 2022), ChatGPT / Big Tech nuclear PPAs (from late 2024), and the February 2026 Iran war / Hormuz closure.
 
 ## Competitive dynamics
+
+Cameco has contracts for average annual deliveries above 28m lb over five years, with commitments heavier through 2028 than in 2029–30. The later, less committed volumes have more upside to new contract terms but less cash-flow protection if utilities delay; the gross term indicator also misses price ceilings, delivery mix and any pounds the producer must purchase to deliver. [Cameco Q3 contracting and production disclosure](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3).
 
 The industry is structurally oligopolistic at every layer of the fuel cycle, with dominance concentrated by layer rather than by company:
 
@@ -70,7 +72,7 @@ The fuel cycle sells five distinct products; understanding each layer's specs an
 
 - **Specification:** Natural uranium (0.72% U-235) enriched to 3–5% U-235 for commercial light-water reactors (PWRs, BWRs, VVERs). Measured in separative work units (SWU), a thermodynamic measure of the work required to separate U-235 from U-238.
 - **Capacity economics:** Rosatom ~27 million SWU/yr (~40% world), Urenco ~18 million SWU (~27%), Orano ~7.5 million SWU (~11%), Chinese producers ~6+ million SWU, Centrus at Piketon micro-scale (targeting 900 kgU HALEU in first full year). Global enrichment demand ~60 million SWU, rising to ~75–90 million SWU by 2035 on reactor buildout.
-- **Strategic implication:** Every pound of natural uranium requires ~6–8 SWU to enrich to reactor-ready fuel. Enrichment capacity is the binding constraint on Western fuel self-sufficiency. Centrus's American Centrifuge Plant and DOE-funded General Matter greenfield are the only near-term Western additions, with first commercial LEU+ (HALEU) likely 2027–2029.
+- **Strategic implication:** Enrichment services and natural uranium are separately priced inputs. Enrichment capacity is the binding constraint on Western fuel self-sufficiency. Centrus's American Centrifuge Plant and DOE-funded General Matter greenfield are the only near-term Western additions, with first commercial LEU+ (HALEU) likely 2027–2029.
 
 ### 4. High-assay low-enriched uranium (HALEU, 5–20% U-235)
 
@@ -85,6 +87,8 @@ The fuel cycle sells five distinct products; understanding each layer's specs an
 - **AP1000 (Westinghouse Gen III+).** 1,117 MWe PWR with fully passive safety (gravity + natural circulation, no AC power for 72-hour shutdown). Operating in China (Sanmen, Haiyang: 4 units) and U.S. (Vogtle 3 & 4, commissioned 2023–2024). Cornerstone of the October 2025 $80B U.S. government / Brookfield / Cameco partnership.
 
 ## Acquisitions and new entrants
+
+[Centrus’s 7 December investor update](https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/ex992_12072026finalpress.htm) brings its full US enrichment expansion target forward to 2033 and raises 2026 capital deployment guidance from $350–500m to $500–650m. This increases the prospective supply response before it adds current capacity: the nearer test is whether successive phases secure contracted customers and financing, not the final target year itself.
 
 **Landmark deals shaping today's structure:**
 
@@ -127,9 +131,11 @@ Seven macro vectors are simultaneously driving the sector's re-rating; the stack
 
 ## Investor heuristics
 
+At 30 November the month-end spot and term indicators were $89.78 and $98.50/lb, respectively, an $8.72 term premium. A utility can value security of future deliveries without procuring additional pounds this quarter. We would require rising multi-year committed volumes and improving realised margins before concluding that the indicated price confers new pricing power; the opposite pattern would favour a term-price plateau rather than an accelerating shortage. [Cameco historical price indicators](https://www.cameco.com/invest/markets/uranium-price).
+
 **What's priced in:**
 
-- Long-term uranium prices of ~$90–100/lb, about where contracts clear ($99.00/lb at 31 October 2026, a 30-year high). Further upside requires utility desperation or new demand shocks rather than incremental supply tightness; the equity market has meanwhile stopped paying for the price (URA ~-46%), which means the price print is no longer what sets the multiple.
+- Long-term indicators near $90–100/lb (Cameco’s UxC/TradeTech average $98.50 at 30 November; the separately quoted $99 October figure is TradeTech alone). The indicator is not a disclosed transaction price or contracting volume. Further upside requires utility desperation or new demand shocks rather than incremental supply tightness; the equity market has meanwhile stopped paying for the price (URA ~-46%), which means the price print is no longer what sets the multiple.
 - Cameco at 2.3x NAV ($25.5B attributable NAV, ~$50.6B market cap) embedded the Western fuel-cycle monopoly premium, Westinghouse compounding, and policy tailwinds at April 2026. By 26 November the [[Theses/CCJ - Cameco]] Key Metrics table shows a ~$25.3B market cap (share price $90.50 on 8 October to $64.51 on 19 November), which against the unrefreshed April NAV would be ~1.0x: the premium has compressed on Q3 2026 operating softness (Key Lake mill outage, 2026 production guidance narrowed to 19.5–20.5 MMlb Cameco share, Q3 adjusted net loss C$2M) and a realised price (US$65.78/lb in Q3) that lags the $96.50 contract price until the cheapest legacy contracts roll off by mid-2027. The April market-cap figure and the thesis table are not reconcilable from the vault alone and NAV has not been re-struck, so treat the ~1.0x as an arithmetic marker rather than a measured multiple.
 - Kazatomprom at 1.0x NAV ($20.7B at April 2026, not re-struck) prices the geopolitical / jurisdictional discount: Russia-adjacent, production-discipline uncertainty, KZ tenge volatility.
 - SMR PPAs are mostly a 2030+ story: current equity prices for Oklo, NuScale, BWXT embed execution optionality but not guaranteed deployment. **Counterpoint (Aug 2026, [[Research/2026-08-08 - Oklo SMR Mass Production - news]]):** 5 advanced-reactor types reached criticality since June and pending NRC Part 57 would enable licensed-prototype mass-production (reviews >10yr → 6–12mo); the deployment timeline may compress faster than the "2030+" consensus prices. Two disciplines on the enthusiasm: criticality of a test reactor ≠ commercial GW (Oklo's own datacenter power is early-2030s), and Western HALEU supply (§Q3) remains the binding gate on when SMR fleets actually consume fuel.
@@ -151,7 +157,7 @@ Seven macro vectors are simultaneously driving the sector's re-rating; the stack
 - The binding Western constraint is enrichment rather than mining. New uranium production can emerge from Africa and eventually Arrow; enrichment capacity cannot be built inside a 5-year window. This paradoxically benefits Cameco's upstream position because every Western enrichment SWU demands Cameco/Orano UF6 and Cameco/Kazatomprom/Orano U3O8.
 - SMR reactor count is a better forward indicator than SMR MW. Small reactors need proportionally more HALEU relative to their electricity output than large LWRs; fleet deployment (NuScale 6 GW TVA, Kairos 500 MW Google, Oklo 1.2 GW Meta, X-energy Dow/Amazon) scales HALEU demand faster than MW-weighted models suggest.
 - The Iran war is the accelerant rather than the cause. Remove Iran risk and the AI demand, Russia ban, post-Fukushima underinvestment, and Kazatomprom discipline still drive prices. The energy-sovereignty premium should not fully compress even in a Hormuz-reopen scenario.
-- Financialization + utility under-contracting + Western conversion bottleneck is a three-body system with no stable equilibrium below ~$85–90/lb long-term; any pullback is a re-entry opportunity until SMR deployment inflects (2028–2030).
+- Utility procurement and constrained Western conversion can support term prices, but neither creates a mechanical $85–90/lb floor; declining utility commitments or fresh capacity arriving before demand would weaken that range.
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -194,3 +200,6 @@ Seven macro vectors are simultaneously driving the sector's re-rating; the stack
 
 ### 2026-12-03
 - Refreshed: Cameco equity de-rated ~35% (Oct–Nov) while LT price hit $99/lb; Westinghouse EBITDA corrected ($219M → US$525–580M FY25, 2026 outlook US$370–430M); SPUT 65 → 81.7 MMlb; NexGen construction started; Kazatomprom 2026 guide 27.5–29.0 ktU — physical thesis intact, CCJ premium-to-NAV claim weakened (market-cap/NAV not re-struck)
+
+### 2026-12-09
+- Cameco November indicators and Q3 contract book: separated $98.50 term assessment from volumes and realised margins; recontracting acceleration unconfirmed.

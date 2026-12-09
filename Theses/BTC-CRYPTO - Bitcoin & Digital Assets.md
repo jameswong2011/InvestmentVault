@@ -15,7 +15,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Bitcoin is undergoing a structural regime change from speculative retail asset to institutional-grade macro instrument, driven by three converging forces: (1) a post-halving supply deficit where ETF demand alone absorbs ~2.7x daily new issuance (~1,200 BTC/day vs ~450 BTC/day), a physical squeeze unprecedented in any commodity market; (2) the GENIUS Act (signed July 2025) and advancing CLARITY Act legitimising stablecoins and digital assets as regulated financial infrastructure, unlocking a $318B stablecoin market rivaling Visa in settlement volume; and (3) an approaching quantum computing timeline that will catalyse a multi-year protocol upgrade cycle benefiting quantum-resistant chains. At ~$91,000 ($1.38T market cap), Bitcoin trades at a discount to these structural demand-supply dynamics. The broader ecosystem, L1 infrastructure (ETH, SOL), DeFi yield (ONDO, ENA), oracles (LINK), AI/DePIN (TAO, RNDR), and L2 scaling (ARB, BASE), offers asymmetric upside as regulatory clarity accelerates institutional deployment.
+9 December 2026. The manager opened the Full Bitcoin short because reported cryptographic weaknesses could undermine confidence in ownership and induce holders to sell gradually ([[Portfolio Snapshot/05-12-2026]], Trades). That is a confidence thesis, distinct from the earlier long case that scarce issuance and institutional access support durable demand. No entry price is disclosed; $44,315 in the snapshot and $47,748 in the later holdings table are marks, not fills. ETF redemptions and weaker treasury-company financing could accelerate a loss of confidence, but neither was the manager’s stated reason for entry.
 
 ## Key Non-consensus Insights
 
@@ -188,6 +188,11 @@ Stablecoins represent the most commercially successful blockchain application, w
 
 ## Key Metrics
 
+**9 December review.** [BTC-USD price history](https://finance.yahoo.com/quote/BTC-USD/history/): USD 47,411.83 indicative on the 8 December UTC bar (not an entry price or a completed UTC close).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Bitcoin (BTC) | Ethereum (ETH) | Solana (SOL) | Notes |
 |---|---|---|---|---|
 | **Price** | ~$58139.19 | ~$1,800 (est.) |
@@ -244,6 +249,10 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: BTC-CRYPTO
 
 ## Quantum Risk Assessment
 
+The [5 December joint statement from Anthropic and OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/) says unreleased models independently exposed longstanding mathematical weaknesses in some internet cryptography; both labs say there is no immediate public threat, NIST’s post-quantum standards are unaffected and the findings are unrelated to Anthropic’s lattice papers. The statement does not identify Bitcoin’s transaction-signature system as affected or report a forged signature, compromised wallet or failure of the mining protocol. A deterioration in confidence can precede protocol failure, but neither that technical failure nor the manager’s expected capitulation follows from the statement.
+
+For the short, evidence in favour would be custodians restricting ordinary BTC handling or insurers withdrawing cover because of a documented Bitcoin-specific concern, followed by sustained coin outflows; an industry-wide migration conducted without loss of custody confidence, together with renewed institutional purchases, would weaken the premise. For the original long case, a credible migration path and uptake by wallets and custodians matter more than publication of a proposal. The scenarios below concern future quantum capability and should not be read as a timeline supplied by the two labs.
+
 ### Timeline & Threat Vectors
 
 | Threat | Mechanism | Timeline | Severity |
@@ -271,12 +280,16 @@ The quantum transition creates three investable dynamics:
 
 ## Bull Case
 
+The old $120K–150K bull range is an upside stress for the short: from the $47,748 holdings mark it implies roughly +151% to +214% in Bitcoin, before borrow, financing or path-dependent margin calls. Bitcoin has no issuer cash flow to capitalise; the stronger long case needs persistent net acquisition rather than an increase in the dollar value of coins already held.
+
 - **Bitcoin reaches $120K-$150K by late 2026**: ETF demand continues absorbing >100% of new supply. Fed cuts 100bps, rotating capital from money markets into digital assets. CLARITY Act passes, providing institutional green light. Sovereign adoption accelerates (5+ new countries announce reserves). Strategy completes $42B equity raise and continues buying.
 - **Ethereum reprices to $3,500-5,000**: Staking ETF approval unlocks yield-seeking institutional capital. Blob fee revenue inflects as L2 adoption scales. RWA tokenisation market doubles to $100B+ on Ethereum. Pectra/Fusaka upgrades restore deflationary dynamics.
 - **Stablecoin market reaches $500B**: GENIUS Act implementation drives bank-issued stablecoins. Cross-border payment adoption in emerging markets accelerates. Visa/Mastercard integration normalises stablecoin rails.
 - **Solana establishes as #2 institutional chain**: Firedancer upgrade delivers order-of-magnitude throughput improvement. ETF complex reaches $10B+ AUM. Apollo and other TradFi players deploy tokenised assets.
 
 ## Bear Case
+
+A falling fund NAV is insufficient evidence of selling. [BlackRock’s IBIT holdings and shares outstanding](https://www.blackrock.com/us/individual/products/333011/BTC/ishares-bitcoin-trust) separate coin quantity and share creations from price; compare across funds, alongside corporate purchases funded from operating cash versus capital markets. A rebound with sustained net creations while treasury-company financing stays difficult would challenge this short explanation even if the old long target is never reached.
 
 - **Macro downturn triggers 40-60% drawdown**: Iran conflict escalation, tariff war intensification, or credit event triggers risk-off cascade. Bitcoin's correlation to equities increases. Strategy faces covenant violations, forcing BTC sales. ETF outflows accelerate.
 - **Regulatory reversal or CLARITY Act failure**: CLARITY Act fails to pass before midterms. New SEC leadership reverts to enforcement-based regulation. Stablecoin yield crackdown kills DeFi innovation in US.
@@ -285,6 +298,8 @@ The quantum transition creates three investable dynamics:
 - **Stablecoin Tether collapse**: Tether's $187B USDT remains unaudited and GENIUS Act non-compliant. A bank run or regulatory enforcement action could trigger a crypto-wide liquidity crisis, as USDT underpins most trading pairs globally.
 
 ## Catalysts
+
+There is no formal conviction-trigger section in this note. Discriminate the manager’s confidence thesis from forced selling: watch custody and insurance terms, independent Bitcoin-specific validation or rebuttal, actual adoption of protective changes and net creations measured in coins. A falling dollar NAV alone tests none of them. No complete current multi-fund flow series or cost basis was verified; the old late-2026 price target and pre-midterm legislative calendar below are historical scenarios.
 
 | Catalyst | Timeline | Impact |
 |---|---|---|
@@ -412,3 +427,7 @@ The quantum transition creates three investable dynamics:
 - [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]]: Post concerns RSA/lattice, not ECC, but expects migration RSA→ECC first; any later ECC result bears directly on the quantum-threat note — watch item, no claim today — conviction unchanged (medium).
 - [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]]: Bitcoin wallets use ECC and NSA has not said which cryptography the AI-reported discovery affects — new mechanism (AI cryptanalysis, not qubit scale) for the tail risk; unquantified, single source — conviction unchanged (medium).
 - [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]]: ECC named among quantum-vulnerable schemes, but no machine can run Shor and P=BQP is believed false — keeps the risk on an engineering timeline; flag only — conviction unchanged (medium).
+
+### 2026-12-09
+- Holdings reconciliation: retained the long adoption thesis but identified the actual Full short and quantified its squeeze exposure — conviction unchanged; no entry price or complete flow series.
+- Manager rationale reconciled to 5 December Trades: cryptographic confidence is the short thesis; ETF liquidity is a transmission channel — conviction unchanged; no Bitcoin signature failure or entry price was disclosed.

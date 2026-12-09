@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc, surgical-robotics, medtech]
 status: active
 ---
@@ -8,12 +8,12 @@ status: active
 # Surgical Robotics
 
 ## Active Theses
-- [[Theses/ISRG - Intuitive Surgical]] (monitoring, medium conviction): Intuitive Surgical (da Vinci 5 upgrade cycle / razor-razorblade recurring revenue / surgical data platform transition)
+- [[Theses/ISRG - Intuitive Surgical]] (active, medium conviction; not held): Intuitive Surgical (da Vinci 5 upgrade cycle / razor-razorblade recurring revenue / surgical data platform transition)
 
 ## Key Industry Questions
-- **Can any challenger close the ~95% US soft-tissue procedure share gap before da Vinci 5's data flywheel makes the moat terminal?** Hugo (urology Dec 2025, then general surgery upper and lower abdomen on 17 Nov 2026, eleven months later) and Ottava (De Novo granted 22 Jul 2026 for ten upper-abdominal general surgery procedures, limited US launch) are now two cleared multi-port challengers with a general-surgery footprint, against a six-specialty, ~85-instrument, 25-year predicate chain; the pace of Hugo's second clearance is faster than the 5–10 year sequential-expansion framing this note carried at April 2026, while thoracic, cardiac and single-port remain uncontested.
+- **Can any challenger close the ~95% US soft-tissue procedure share gap while incumbent surgeons retain training and workflow advantages?** Hugo (urology Dec 2025, then general surgery upper and lower abdomen on 17 Nov 2026, eleven months later) and Ottava (De Novo granted 22 Jul 2026 for ten upper-abdominal general surgery procedures, limited US launch) are now two cleared multi-port challengers with a general-surgery footprint, against a six-specialty, ~85-instrument, 25-year predicate chain; the pace of Hugo's second clearance is faster than the 5–10 year sequential-expansion framing this note carried at April 2026, while thoracic, cardiac and single-port remain uncontested.
 - **Is AI democratization via NVIDIA Isaac for Healthcare the one thing that breaks the ISRG data moat?** ISRG has 3.15M procedures/yr and 20M+ cumulative cases; Hugo has "tens of thousands," Versius ~45K. If Cosmos synthetic data + Omniverse digital twins let J&J, Moon, CMR, and Activ close the performance gap without the patient base, ISRG's most durable asset erodes over 5–10 years.
-- **Does the US regulatory fortress hold?** No Chinese endoscopic robot has FDA clearance; 145% China tariffs make import economics prohibitive. But MicroPort Toumai has an FDA IDE (no 510(k) found at December 2026), passed 300 global commercial orders in Jun 2026 and guided to its first half-year profit; the clearance pathway is being actively tested.
+- **Does the US regulatory fortress hold?** No Chinese endoscopic robot has FDA clearance; an applicable product- and origin-specific landed tariff has not been verified. But MicroPort Toumai has an FDA IDE (no 510(k) found at December 2026), passed 300 global commercial orders in Jun 2026 and guided to its first half-year profit; the clearance pathway is being actively tested.
 
 > [!question] 2026-05-01
 > What is the price per machine / price per procedure delta between chinese competitors and Intuitive's solutions
@@ -96,6 +96,8 @@ Surgical robotics is five architecturally distinct sub-industries that mostly do
 
 ## Competitive Dynamics
 
+Intuitive placed [546 da Vinci systems in Q3, including 291 operating leases and 160 usage-based leases](https://www.sec.gov/Archives/edgar/data/1035267/000103526726000067/q326ex-991earningsrelease.htm). About 53% of placements were therefore operating leases, and about 29% of all placements were explicitly usage-based. A hospital can trial an entrant without buying another capital system, but Intuitive can also lower the capital hurdle for an upgrade; the economically decisive contest is for operating-room time, which determines instrument sales, service economics and the return on a leased machine after installation.
+
 ### The paradox: crowded and concentrated
 At least **9 soft-tissue robotic systems hold US FDA clearance** (da Vinci, Hugo, Ottava, Versius, Senhance/LUNA, MIRA, Maestro, Dexter, Galaxy as endoluminal), yet **ISRG performs ~95% of US robotic soft-tissue procedures**. The paradox resolves through procedural breadth compounding: more procedures → more clinical evidence → more trained surgeons → more system sales → more instruments → more R&D → more new indications.
 
@@ -142,7 +144,7 @@ Two tiers are separating:
 | **KangDuo / Sagebot** | Beijing | CE MDR Dec 2025 | India, Saudi Arabia, Indonesia, Central Asia |
 | **Cornerstone Robotics (Sentire)** | Hong Kong | $200M Series D+ (2025); UK clinical trials at Portsmouth NHS Trust (Jun 2025); Hong Kong Investment Corp backing | UK, Netherlands, China |
 
-Domestic brands reportedly took ~63% of public-hospital laparoscopic robot tenders in H1 2026 (from >50% in 2025; Chinese-language press, not verified against tender data), and ISRG disclosed China tender delays and policy-driven I&A price reductions on its Q3 2026 call. The competitive threat to ISRG is geographic: US (67% of ISRG revenue) is insulated by 145% tariffs and the FDA gap; EU/EM growth, where Chinese players have CE MDR, is where ISRG's international acceleration narrative is tested.
+Domestic brands reportedly took ~63% of public-hospital laparoscopic robot tenders in H1 2026 (from >50% in 2025; Chinese-language press, not verified against tender data), and ISRG disclosed China tender delays and policy-driven I&A price reductions on its Q3 2026 call. The competitive threat to ISRG is geographic: US (67% of ISRG revenue) has an FDA clearance barrier; tariff protection is unquantified; EU/EM growth, where Chinese players have CE MDR, is where ISRG's international acceleration narrative is tested.
 
 ### Durability asymmetry
 Competitors must cross three sequential moats:
@@ -453,7 +455,7 @@ Volume-Based Procurement precedent (2019–2024): coronary stents -90%, orthoped
 - 2026 ISRG guidance now includes **~0.9% of revenue tariff drag** (from 1.2% at April 2026), excluding recognised IEEPA refunds ($28M pre-tax in Q3).
 - Mitigation: New Bulgaria and Germany facilities under build; Ion plant in Penang, Malaysia planned for 2028.
 - **Section 232 investigation** into medical devices could expand tariffs further.
-- **145% China tariffs** make Chinese surgical robot import economics prohibitive; US market insulation holds.
+- **US market access** depends first on device-specific clearance and then on hospital procurement; no blanket import-duty assumption is used to exclude a competitor.
 
 ### 8. Reimbursement and coding
 - Robotic-assisted procedures historically eligible for standard CPT codes with no incremental reimbursement; hospitals absorb the capital and consumable cost.
@@ -575,6 +577,8 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 
 ## Investor Heuristics
 
+[Medtronic expanded Hugo’s FDA clearance to general surgery in November](https://news.medtronic.com/2026-11-17-Medtronic-announces-FDA-clearance-of-general-surgery-procedures-for-the-Hugo-TM-robotic-assisted-surgery-RAS-system), and its [October-quarter filing](https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/mdt-20261030.htm) cites Hugo growth without isolating US procedures per installed robot. Track a hospital that has both systems: recurring cases per active surgeon, instruments and service per completed case, and whether a second theatre converts after the trial. A signed order or clearance increases access; repeat purchasing with sustained utilisation would establish competitive displacement.
+
 ### What is priced in (April 2026, rows annotated for December 2026)
 
 | Narrative | Consensus view | Implied expectation |
@@ -612,7 +616,7 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 
 4. **The ASC shift is a buyer-mix inversion that disadvantages da Vinci.** CMS CY2026 Final Rule adds 560 procedures to ASC CPL. High-throughput outpatient economics favor modular/handheld platforms (Dexter, Versius, MIRA, Mako RPS) over $2M boom-mounted systems. This is a 3–5 year structural headwind to system placement growth that investors treat as incremental, likely mispriced; counter-evidence is ISRG's own Q3 2026 disclosure that ASCs are slightly under 10% of US soft-tissue surgery with ~70% of that volume IDN-affiliated, and a +28% placement quarter, so the buyer-mix inversion has not yet shown in ISRG's numbers.
 
-5. **Chinese domestic surgical robots are a Belt-and-Road story, not a China story.** US (67% ISRG revenue) is insulated by 145% tariffs + FDA gap. The real competitive action is Europe (~2% robot penetration, massive greenfield), Brazil, India, Saudi Arabia, Indonesia, where Chinese players hold CE MDR and Belt-and-Road distribution. ISRG's international growth narrative (23% procedure growth FY2025) depends on markets where the competitive intensity is rising fastest.
+5. **Chinese domestic surgical robots are a Belt-and-Road story, not a China story.** US (67% ISRG revenue) requires FDA clearance; we have not established a product-specific tariff barrier. The real competitive action is Europe (~2% robot penetration, massive greenfield), Brazil, India, Saudi Arabia, Indonesia, where Chinese players hold CE MDR and Belt-and-Road distribution. ISRG's international growth narrative (23% procedure growth FY2025) depends on markets where the competitive intensity is rising fastest.
 
 6. **Instrument remanufacturing risk is bounded by dV5 transition velocity.** Restore Robotics has 4 clearances, but only on Xi. As dV5 installed base grows (2,000+ at Q3 2026, up from ~1,500 at Q1 2026 and ~1,232 at year-end 2025; 58% of Q3 2026 placements), the vulnerable Xi base shrinks. **Planned technological obsolescence is the competitive strategy**, and it's working.
 
@@ -667,3 +671,6 @@ The strategic asymmetry: **ISRG's current ~85% global share concentrates in US/J
 
 ### 2026-12-03
 - Refreshed: Hugo general-surgery clearance (17 Nov 2026) and Ottava De Novo (22 Jul 2026) verified; Q3 2026 ISRG print (US da Vinci +10%, I&A price cut 3–5%, $450M antitrust settlement), Stryker–CMR deal and China tender share folded into body — breadth-moat claim weakened for benign multi-port; sector view on ISRG unchanged (medium), Heuristic #1(c) strengthened.
+
+### 2026-12-09
+- Intuitive placements and Hugo clearance: differentiated leased installations from procedures won — competitive risk turns on utilisation, not a blanket tariff.

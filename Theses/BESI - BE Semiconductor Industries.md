@@ -16,6 +16,11 @@ quartr_id: 4102
 
 ## Summary
 
+
+Besi took €342.6m of orders against €283.4m of sales, a 1.21× book-to-bill, while nine-month hybrid-bonding orders already more than doubled the whole of FY25. The case is stronger for qualified bonding and packaging tools across computing and photonics than for a particular memory generation forcing adoption; total cumulative unit demand above 215 is not the same as 215 installed production tools. [Besi Q3 2026 results](https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-q3-2026-results/).
+
+### Earlier underwriting and evidence
+
 ~67% D2W hybrid bonding market share, 150+ installed systems across 18 customers (TSMC, Intel, Samsung, SK Hynix), and the only production-proven inline bonding platform (Kinex, co-developed with Applied Materials). The market narrates BESI as a pure HBM timing play; this framing is wrong. Switching costs are front-end-grade: ISO 3 cleanrooms, sub-0.5nm surface roughness, queue times measured in minutes. Competitors are 2-3 years behind in production qualification. BESI already owns the critical node in 3D integration across logic, memory, NAND, and photonics, and each end-market inflects on its own timeline. Dual takeover interest from Lam Research and Applied Materials validates that the two largest WFE companies view BESI's IP as irreplaceable strategic infrastructure.
 
 ---
@@ -128,6 +133,11 @@ Reuters reported in March 2026 that BESI is fielding takeover interest from Lam 
 
 ## Key Metrics
 
+**9 December review.** [BESI.AS price history](https://finance.yahoo.com/quote/BESI.AS/history/): EUR 139.85 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/BESI.AS/financials/), twelve months to 2026-09-30: operating revenue EUR 884m, operating income EUR 359m (40.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/BESI.AS/cash-flow/) was EUR 265m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~€11.4B | ~56% below €328.4 52-wk high |
@@ -160,6 +170,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 
 ## Bull Case
 
+
+At [EUR 139.85 on 07 December](https://finance.yahoo.com/quote/BESI.AS/history/), the earlier €4.39 EPS case implies 31.9×. A 65.2% Q3 gross margin despite accelerated deliveries supports value capture on the mix shipped; the higher multiple needs repeat orders after the initial line is equipped, without sacrificing margin to a qualified rival.
+
 - ~~JEDEC maintains tight thickness standards (~775µm)~~ **Bull-pillar updated (2026-05-11): JEDEC has formally relaxed HBM4 to 900µm** ([[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]); the front-loaded-by-thickness path is closed. Bull case now pivots to **HBM5+ 24-Hi architectural-mandate path**: hybrid bonding becomes physically required for HBM5+ 24-Hi (2029-2030), giving BESI a structural ~3-year runway of inflection demand (2027 logic-line ramp → 2028 HBM4E pilot → 2029-2030 HBM5+ volume); the demand wave is delayed but unavoidable
 - SK Hynix and Samsung both enter volume hybrid bonding production, creating a demand wave BESI's competitors cannot serve at scale due to 2–3 year qualification gap. **SK Hynix's March 2026 Kinex order for logic-line/2nm production is the first hybrid-bonding production-revenue line**: confirms BESI is in the SK Hynix Tier-1 equipment stack independent of HBM timing
 - M&A optionality, narrowed (2026-10-27): Applied has capped itself at ~20% with no board seat, so an Applied bid is off the table for now; a Lam bid at 30–50% premium (~€220–250+) remains possible but must clear minimum acceptance next to a 20% Applied block. The firmer floor is now strategic: an anchor holder that co-sells the Kinex flow ([[Research/2026-10-26 - AMAT BESI LRCX 000660 - Applied Materials Raises Besi Stake to About 20pct Hybrid Bonding - news]])
@@ -173,6 +186,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 
 ## Bear Case
 
+
+Flat Q4 sales guidance within 5% of Q3 shows why a strong order quarter does not imply a matching delivery ramp. Photonics and conventional assembly contributed too; underwriting all book-to-bill upside as hybrid bonding would overstate recurrent tool demand if a memory customer extends thermocompression.
+
 - **Bear-pillar #1 partially actualized (2026-05-11): JEDEC has already relaxed HBM4 to 900µm**
 - **Hot Chips 2026 IA de-spec liquidation signal (2026-09-06):** Irrational Analysis liquidated its entire BESI position on customer HBM de-spec (12-Hi → 8-Hi / 4-Hi), arguing **8-Hi does not need hybrid bonding** and therefore "HB-for-HBM is fucked" [1×: IA]. Confirms the timing bear already in pillar #1 and [[Research/2026-09-03 - 000660 - Hybrid Bonding Roadmap Examined - news]] (2026 HB volume logic-weighted; HBM4 cubes stay microbumps). Does **not** liquidate the logic / CPO / SoIC installed-base half of Insight #1; does force any HBM-as-near-term growth narrative to wait on shipment-mix confirmation. Per [[Research/2026-09-06 - NVDA 000660 AVGO - Irrational Hot Chips 2026 Recap - deep-dive]]. Flag only — no conviction/status change. ([[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]). Mass hybrid bonding adoption is delayed to HBM5+ 24-Hi (2029-2030), pushing BESI's HBM-driven revenue inflection out ~2 years vs prior expectations. Stock is exposed to 40x+ 2027E P/E re-rating risk if BESI cannot bridge the 2026-2028 gap with logic-line (TSMC SoIC-X, 2nm logic) + CPO/photonics revenue; if guidance for FY2026 fails to reflect logic-side substitution, multiple compression is the base case
 - Competitors gain traction: ASMPT LITHOBOLT qualifies at a major memory customer, SUSS XBC300 Gen2 wins business, Samsung Semes closes the internal quality gap
@@ -184,6 +200,11 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 - Dutch export controls extend to advanced packaging equipment, constraining China sales that contributed meaningfully to FY2025 order momentum
 
 ## Catalysts
+
+
+The next release should separate hybrid-bonding reorders and customer acceptance from group sales and initial evaluation orders. The original note has no formal Conviction Triggers section; the disclosed orders strengthen the product case but are not a formal HIGH event or proof of HBM-wide conversion.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **Q1 2026 earnings** (April 23, 2026): order momentum and hybrid bonding backlog commentary are the critical metrics
 - **JEDEC HBM4E/HBM5 thickness standard finalization** (expected late 2026): the single highest-impact binary event
@@ -484,3 +505,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (hybrid bo
 
 ### 2026-12-03
 - Metrics synced: 4 clusters updated across 3 locations in 2 sections (all via refreshed Key Metrics table). Largest: Trailing P/E reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Besi Q3 2026 results: updated orders, installed-base interpretation and earnings expectations without assuming HBM adoption — conviction unchanged; see the revised case and catalyst assessment.

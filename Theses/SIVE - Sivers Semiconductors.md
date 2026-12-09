@@ -16,6 +16,11 @@ quartr_id: 4747
 
 ## Summary
 
+
+Photonics revenue was SEK14.2m versus SEK19.6m a year earlier, a 28% decline following [Q2’s SEK15.9m versus SEK17.2m](https://attachment.news.eu.nasdaq.com/aa95ee9f88658eb619ebf069c85abbfdc#page=14). Both reported comparisons are negative in the stipulated 2026–27 window: the two-quarter revenue-decline CLOSE condition is flagged on the figures each quarter originally reported. Q3 also [restated prior-period Photonics revenue recognition](https://www.sivers-semiconductors.com/wp-content/uploads/2026/11/Sivers-Interim-report-Q326-261130.pdf#page=20), so a comparable restated Q2 segment figure is required before treating the flag as conclusive. The separate Q3 HIGH threshold of SEK50m of Photonics revenue was missed by SEK35.8m. These are reasons for an explicit decision, not automatic instructions to close or change the rating. [Sivers Q3 segment report](https://www.sivers-semiconductors.com/wp-content/uploads/2026/11/Sivers-Interim-report-Q326-261130.pdf#page=15).
+
+### Earlier underwriting and evidence
+
 The only listed pure-play on the External Light Source layer of the co-packaged optics ramp, now at SEK 27.32 / ~SEK 9.3B market cap (~34x TTM EV/Revenue) after a 24% print-day wipe from SEK 36.16 and a ~75% drawdown from the 3 Jun SEK 110 peak, so the May ~55x / SEK 59 framing is dead even though Photonics still has not shipped CPO-class volume. Q2 net sales SEK 53.8m (-12% YoY, -10% FX) and H1 SEK 115.6m (-20%), with Photonics -8% in Q2 and -23% in H1, the second consecutive Photonics YoY decline inside the 2026-27 capacity-binding window and a mechanical fire of CLOSE (e); product/hardware rose 13% (18% FX) only because NRE was withdrawn on purpose, and Q2 gross profit printed SEK -19.7m on SEK 53.8m sales, so the mix shift is not yet a margin story. Wireless is the only layer with dated production purchase orders (ALL.SPACE $8.2m Ka-band BFICs for a 2027 ramp; Tachyon $3m initial FWA build), while the photonics book the multiple still prices remains sample-to-beta: Jabil 1.6T LRO alpha done, beta Q4 2026, 'initial production orders' guided H1 2027 and ramp H2 2027; six unnamed pluggable makers (three alpha-sample, three supply-assessment); SemiNex $3.4m SOA/CPO NRE with H2 2027 sampling; LiDAR 'imminent' Q4 2026 PO still not in hand. Management has moved Photonics from fab-lite to a hybrid 1:2 internal:foundry model and claims a second unnamed foundry with 'tremendous capacity available now' plus Glasgow Phase 1 by end-2027, which is the X crowd's conversion event and our open qualification gate. Nasdaq NY dual-listing is no longer a 2026 completion binary: PCAOB two-year audits finish early 2027, readiness work H1 2027, then 'decision and timing' rather than filing; the Swedish Economic Crime Authority preliminary investigation was not mentioned on the call. Balance sheet repaired (SEK 825m gross directed issues, Bootstrap $12m converted, residual $5m term loan repaid, debt-free in August) at ~15% share-count growth to ~339m. Conviction stays **low**: the crowd is trading dated Jabil language and unnamed foundry allocation as if they were hyperscaler POs; we are trading a still-pre-volume photonics P&L with a fired CLOSE (e) and a $1.2bn opportunity pipeline (+268%, non-binding 2026-2030) that the company itself flags as subject to customer decisions.
 
 ## Key Non-consensus Insights
@@ -120,9 +125,14 @@ The InP laser source stack stratifies into four tiers, each operating at differe
 
 ## Key Metrics
 
+**9 December review.** [SIVE.ST price history](https://finance.yahoo.com/quote/SIVE.ST/history/): SEK 12.29 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/SIVE.ST/financials/), twelve months to 2026-06-30: operating revenue SEK 278m, operating income SEK -282m (-101.6% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/SIVE.ST/cash-flow/) was SEK -183m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $3.5B | SEK 27.32 close 28 Aug 2026 × ~339.4m shares; 24% print-day drop from SEK 36.16. 52-week 2.85–110. [web: stockanalysis.com] |
+| Equity value sensitivity, excluding treasury | ~SEK4.23bn | SEK12.29 on 7 Dec × (356.74m ordinary shares issued less 12.87m held by the group at 30 Sep); no USD conversion or assumption about subsequent issuance |
 | EV/Revenue (TTM) | ~35.9x | SEK 9.27B mcap / SEK 270.9m TTM sales. FY25 restated in the Q2 report as SEK 302.8m (was 306.6m in the May thesis). Debt-free from August. [web: stockanalysis.com] [IR] |
 | Revenue Growth | +24.7% YoY | Q2 SEK 53.8m (61.4); H1 SEK 115.6m (144.3). Product/HW +13% (+18% FX). Photonics Q2 -8% / H1 -23%; Wireless Q2 -14% / H1 -19%. Pipeline $1.2bn July, +268% vs YE25, non-binding 2026-2030. [IR] |
 | Gross Margin | 41.5% | Gross profit SEK -19.7m on SEK 53.8m (COGS 73.4). Social-security remeasurement SEK 42.9m sits in opex, so this is not just an option-charge artefact. Adj. EBITDA SEK -35.5m (-20.9). [IR] |
@@ -133,6 +143,9 @@ The InP laser source stack stratifies into four tiers, each operating at differe
 Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited public filings. Gate 1 passes (SATCOM/photonics/CPO feed); Gate 2 fails because a residual ~30x+ EV/sales multiple still prices unconverted CPO optionality, so the name is graded on other models. [MC-2] CEO Vathulya (hired 2024-08-19 after Anders Storm) bought 70k shares 2026-07-17 (4.54M shares / 3.7M options) as chairman Bastani sold 275k and Thomson/Headwaters 950k; 2025 ersättningsrapport: CEO cash SEK 3.77M, 0% STI, LTI on three-year sales growth (US grants performance-free), 16.5M options YE25. [MC-7] 130 employees YE25, Glasgow/Kista product split. Overlay on conversion: 2025 AR going-concern and ICFR material weaknesses plus 2026-06-15 exit of founder-investor Fällström and vice-chair Duffy; serial directed issues match the optics-microcap capital-destruction base rate ([MC-6]/[G-10]). Swing variable: new-board LTI redesign versus the next raise.
 
 ## Bull Case
+
+
+At [SEK 12.29 on 07 December](https://finance.yahoo.com/quote/SIVE.ST/history/), applying the 30 September share count less treasury gives approximately SEK4.23bn of equity value. A customer moving from qualification to a volume contract could still create substantial operating leverage on today’s small revenue base; [management’s November letter](https://www.sivers-semiconductors.com/2026/11/30/vickram-vathulyas-letter-to-shareholders-interim-report-q3-2026/) identifies planned December beta builds followed by qualification, rather than counting those builds as approved production.
 
 - **Photonics segment grows 80-120% per year 2026-2028** as CPO External Light Source demand exceeds LITE/COHR's allocable capacity. By 2028, Photonics reaches SEK 800M-1.2B revenue at 50%+ gross margin (vs. estimated SEK 100-150M 2025), compounding off the Aeva LiDAR ramp (Q4 2026 start, $138M upper-end cumulative through 2030-2033) + named hyperscaler ELS design wins via POET/O-Net/Jabil partnerships.
 - **At least 2-3 named hyperscaler CPO ELS qualifications are announced by YE 2027**: POET-Sivers Light Engine, O-Net-Enablence-Sivers ELS module, and either Marvell or a Top-3 hyperscaler internal program reach commercial PO stage. This converts the partnership inventory from "potential" to "validated overflow capture."
@@ -145,6 +158,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited pu
 
 ## Bear Case
 
+
+Group Q3 sales were SEK30.8m against an adjusted EBITDA loss of SEK49.5m. A shift from development milestones to product sales could explain the trough, but the market is still paying for commercialisation before customers bear its manufacturing or qualification risk. A delayed ramp both pushes earnings out and makes financing more expensive for current shareholders.
+
 - **Sivers Photonics 4-inch fab is structurally unable to win primary qualification slots at hyperscalers once LITE Greensboro (mid-2028) and Coherent's four 6-inch lines (~2027) ramp**. The cost-per-chip gap widens as Tier-1 unlocks volume; Sivers becomes a perpetual second-source for niche programs without scaling into commodity CPO ELS revenue. Photonics revenue stalls at SEK 200-300M as overflow demand evaporates.
 - **POET-Sivers, O-Net-Enablence-Sivers, and Jabil 1.6T LRO partnerships remain prototype/sample revenue through 2027**. POET Technologies has a multi-year pattern of revenue slippage (multiple "production-ready by year-end" announcements since 2017 across iterations); no Sivers partnership produces disclosed hyperscaler revenue by YE 2027. The narrative inventory of named partnerships fails to convert.
 - **Aeva NVIDIA DRIVE Hyperion program delays past 2028**: automotive ADAS LiDAR programs have a history of OEM-side timeline slippage. Sivers' $53-138M cumulative LiDAR forecast pushes from 2026-2030 to 2029-2033, with the lower end (probable outcome) of $53M absorbed across 5-7 years, immaterial to revenue trajectory.
@@ -156,6 +172,11 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited pu
 **Valuation framework**: 2028E revenue SEK 500-700M at 8-15x EV/Revenue = EV SEK 4-10B on ~350m shares = SEK 11-29/share. Bear mid-point ~SEK 18-20 is ~30-35% downside from the 28 Aug SEK 27.32 close (the May ~65-70% from SEK 59 has already been taken on the print); @ParadisLabs' ~22x 2027 sales at 15% pipeline conversion is the bear's statement that even the remaining multiple is still the expensive way to own LITE/COHR's shortage.
 
 ## Catalysts
+
+
+The two reported declines flag the revenue CLOSE leg, subject to the Q2 restatement reconciliation above; the Q3 HIGH milestone failed, early hyperscaler interest is unnamed and preparations for a US listing are not completion. The next operating test is a paid production order following the December engineering builds, with unit shipments and repeat orders; it does not retroactively reset the user’s original trigger.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **2026-Q4 (guided)**: Group revenue inflection as NRE withdrawal annualises and product ramps start to print. The load-bearing items inside that guide are a LiDAR production PO that is still 'imminent' rather than received, Tachyon/ALL.SPACE Wireless builds, and any first Photonics product step-up. A third consecutive Photonics YoY decline in the Q3 report would confirm CLOSE (e) as a trend, not a mix artefact.
 - **2026-Q4**: Jabil 1.6T LRO beta builds, then customer qualification cycles. This is the dated Photonics path the X tape is trading; it is not yet a PO.
@@ -332,3 +353,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: assessment on limited pu
 
 ### 2026-11-26
 - Cross-thesis signal via [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]: the 'only listed pure-play on the CPO External Light Source tier / no hyperscaler-named laser PO yet' framing is contradicted at the margin by AAOI evidence — AOI's second Tier-1 hyperscaler deal includes ~$0.7B of laser diodes in 2028–29, some to power co-packaged optics, so another independent US laser maker now holds a contracted hyperscaler CPO light-source seat ahead of Sivers. Review §Risks/§Bear Case.
+
+### 2026-12-09
+- Sivers Q3 segment report: flagged two consecutive Photonics revenue declines under CLOSE and a missed Q3 HIGH milestone — conviction unchanged; see the revised case and catalyst assessment.

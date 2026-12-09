@@ -16,6 +16,11 @@ quartr_id: 4533
 
 ## Summary
 
+
+EAAA was listed on 2 November; IPO approval is no longer the investment question. The [final prospectus](https://www.eaaa.in/wp-content/uploads/2026/10/Prospectus.pdf#page=2) records a ₹1,200 crore offer for sale by the promoter’s selling subsidiary at ₹1,665 per share. That created an observable mark and seller proceeds, not ₹1,200 crore of new operating capital for EAAA or an equivalent dividend to Edelweiss shareholders. [Edelweiss Q2 FY27 financial update](https://cdn1.edelweissfin.com/wp-content/uploads/2026/11/Financials-and-Earnings-Update-Q2FY27.pdf#page=2).
+
+### Earlier underwriting and evidence
+
 ~₹120, ~₹11,372 crore market cap (~$1.3B), a fraction of the sum-of-parts value: EAAA pre-IPO placement at ₹8,500 crore + MF at ₹3,000 crore (WestBridge deal) = ₹11,500 crore before accounting for insurance, ARC, MSME, and Nido proceeds. India's largest alternative asset manager (₹68,175 crore EAAA AUM), transforming from leveraged NBFC into asset-light, fee-led alternatives platform. The market misprices EDEL as a legacy NBFC when it is a systematic "incubate, scale, monetize" platform factory, validated by four value-crystallization events (Nuvama, MF, Nido, EAAA) in five years. EAAA IPO DRHP re-filed January 2026; Nido/Carlyle sale closing ~July 2026 (₹2,100cr headline transaction, corrected 2026-07-10: EFSL receives only ~₹603cr for its 45.03% secondary stake; ₹1,500cr is primary capital into Nido). Q3 FY26 PAT +74% YoY, ROE 9.62%. The question: whether catalysts crystallize value before investor patience with the complexity discount expires.
 
 ## Key Non-consensus Insights
@@ -32,7 +37,7 @@ quartr_id: 4533
 
 ## Outstanding Questions
 
-1. **EAAA IPO clearance and timing**: Will SEBI approve the re-filed DRHP without additional conditions? The first filing was rejected in March 2025. What regulatory concerns remain, and what multiple will the market assign to a listed Indian alternatives GP?
+1. **EAAA listed; parent cash conversion remains open.** How much of the sale proceeds reaches the parent, and what ownership remains after the secondary offer?
 2. **Post-Nido corporate structure**: After the Carlyle deal closes (~July 2026) and EAAA potentially lists, what does the simplified Edelweiss Group look like? Does structural clarity close the conglomerate discount, or does the market find new reasons for a holdco discount?
 3. **ROE trajectory**: Can EDEL achieve 15%+ ROE as the business mix shifts from balance-sheet lending to fee-led income? Corporate debt service (₹6,520 crore net debt) currently drags returns. What's the ROE once debt approaches near-zero?
 4. **Governance quality beyond the settlements**: The SEBI AIF settlement and prior RBI restrictions suggest compliance gaps. Has senior leadership in the key verticals (EAAA, AMC, credit) been stable over 3-5 years? Are there undisclosed regulatory examinations in progress?
@@ -53,7 +58,7 @@ India's largest alternative asset manager with ₹68,175 crore AUM. Functions as
 - **Real Estate**: Real estate debt and equity funds.
 - **Infrastructure**: Infrastructure credit and equity investments.
 
-Fee-paying AUM: ₹41,920 crore (+33% YoY). Fundraising: $843M in 9M FY26 (+67% YoY). "Top PDI Fund Raiser" for 5 consecutive years globally. Pre-IPO placement implied ~₹8,500 crore valuation. DRHP re-filed with SEBI January 2026 for IPO.
+Fee-paying AUM: ₹41,920 crore (+33% YoY). Fundraising: $843M in 9M FY26 (+67% YoY). "Top PDI Fund Raiser" for 5 consecutive years globally. Pre-IPO placement implied ~₹8,500 crore valuation. The January refiling ultimately led to the 2 November 2026 listing.
 
 ### Mutual Fund (Edelweiss AMC)
 
@@ -94,11 +99,16 @@ Gross premium ₹514 crore (+15% YoY). Individual and group life insurance produ
 - **The co-lending innovation**: Rather than competing for deposits, Edelweiss originates loans that partner banks fund. This asset-light model now accounts for 80% of MSME disbursements, reducing balance sheet risk while maintaining fee income. It's a structural workaround for the capital constraints that prevent NBFCs from competing with bank lending rates.
 - **Bharat Bond and product innovation**: Edelweiss pioneered India's first passive debt product (Bharat Bond ETF, 2020) with government backing and 0.01% expense ratios. Also launched India's first registered domestic hedge fund under SEBI Category III AIF regulations and pioneered pre-IPO crossover funds since 2017. The Bharat Bond franchise commands ~50% of the debt passive fund market.
 - **Founder, management, and culture**: Rashesh Shah founded Edelweiss and named it after the rare Alpine flower (German: "noble white") that thrives in harsh environments, a metaphor he takes seriously. Leadership philosophy centers on growth-oriented entrepreneurship balanced with risk management. Shah has emphasized that "a large part of a leader's job in organisation is to manage their own energy but also to energise the organisation." The company offers broad-based ESOP programs, creating one of the most employee-owned structures among Indian financial firms. EdelGive is an active CSR platform. However, employee reviews consistently cite work-life balance as a concern (59 of 1,200+ Glassdoor reviews explicitly flag "no work life balance"), and compensation complaints note base pay below market with variable components not always delivered as promised. The entrepreneurial culture creates steep learning curves and ownership mentality alongside real friction.
-- **Regulatory history and current status**: RBI imposed business restrictions on ECL Finance and Edelweiss ARC in May 2024, citing compliance failures. Restrictions fully lifted December 2024 after remedial measures were satisfied. SEBI rejected the initial EAAA IPO DRHP in March 2025; a revised DRHP was re-filed January 19, 2026 and is under review. Two EAAA entities settled SEBI adjudication proceedings in August 2025 (₹61 lakh fine, 12-month ban on certain officials) for investor protection lapses and conflicts of interest. SEBI also capped Edelweiss MF overseas investments at ₹1 lakh/PAN in 7 schemes due to RBI overseas investment limits (February 2025). RBI has proposed easier rules for bank/NBFC AIF investments (May 2025), a direct positive for alternatives capital flows.
+- **Regulatory history and current status**: RBI imposed business restrictions on ECL Finance and Edelweiss ARC in May 2024, citing compliance failures. Restrictions fully lifted December 2024 after remedial measures were satisfied. SEBI rejected the initial EAAA IPO DRHP in March 2025; a revised DRHP was re-filed January 19, 2026; EAAA listed on 2 November. Two EAAA entities settled SEBI adjudication proceedings in August 2025 (₹61 lakh fine, 12-month ban on certain officials) for investor protection lapses and conflicts of interest. SEBI also capped Edelweiss MF overseas investments at ₹1 lakh/PAN in 7 schemes due to RBI overseas investment limits (February 2025). RBI has proposed easier rules for bank/NBFC AIF investments (May 2025), a direct positive for alternatives capital flows.
 - **Ownership structure** (Sep 2025): Promoter group 32.7%, management 0.6%, foreign institutions 19.2%, DIIs/non-institutions/others 47.5%. Key shareholders: TIAA CREF (4.0%), LIC (2.6%), Vanguard (2.4%), Pabrai Investment Funds (~1.5%). Pabrai bought ~2% in December 2020, sold 3.25 crore shares in April 2024 at ₹70.02 (₹228 crore), reducing to ~1.5%. His Pabrai Wagons Fund has made 5 purchases at average ₹101.34 for 14.57M total shares. EDEL remains one of only 3 stocks in Pabrai's public portfolio.
 - **18-year stock history** (listed December 2007): Defining characteristic is extreme cyclicality. Worst: 2008 (-86%), 2018-2020 cumulative (-79%). Best: 2017 (+225%), 2023-2024 cumulative (+261%). Compounding all annual returns 2007-2025 yields ~0.68x (-32% cumulative, excluding dividends). The 2018-2020 collapse aligned with the Indian NBFC liquidity crisis where Edelweiss's wholesale stress exposure nearly destroyed the franchise. The 2023-2024 rebound reflected market recognition that deleveraging was real and value-crystallization events (Nuvama, WestBridge) were credible. The pattern: the stock re-rates in step functions when the market confirms balance sheet risk is contained, not gradually.
 
 ## Key Metrics
+
+**9 December review.** [EDELWEISS.NS price history](https://finance.yahoo.com/quote/EDELWEISS.NS/history/): INR 118.49 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/EDELWEISS.NS/financials/), twelve months to 2026-09-30: operating revenue INR 68.7bn.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
 
 | Metric | Value | Notes |
 |--------|-------|-------|
@@ -129,6 +139,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (India 
 
 ## Bull Case
 
+
+At [INR 118.49 on 07 December](https://finance.yahoo.com/quote/EDELWEISS.NS/history/) the parent remains close to the earlier ₹120 reference despite the listing. Rebuild the sum of parts from the retained listed stake, cash actually remitted to the parent and its debt after remittance; if proceeds retire costly parent obligations, the interest saving can recur even after the one-off sale cash is gone.
+
 - **Platform factory validated by four capital events.** Nuvama (+215% post-listing), WestBridge MF (57x PAT), Nido/Carlyle (~₹603cr to EFSL, corrected 2026-07-10), and EAAA pre-IPO placement (₹8,500 crore valuation) collectively demonstrate that Edelweiss creates value within its portfolio that the consolidated stock price does not reflect. Each successive event de-risks the thesis and provides external price discovery.
 - **Sum-of-parts discount is material and quantifiable.** EAAA (₹8,500cr) + MF (₹3,000cr) = ₹11,500 crore already exceeds the entire ₹10,000 crore market cap, before accounting for insurance, ARC, MSME lending, and pending Nido/Carlyle proceeds. The gap closes mechanically as subsidiaries list or transact.
 - **Deleveraging is progressing, not step-function.** Corporate net debt down 15% over 2 years to ₹6,520 crore, with Nido sale proceeds (~₹603cr to EFSL, corrected 2026-07-10 from ₹2,100cr) and eventual EAAA IPO OFS (₹1,500cr targeted) providing incremental reductions; management guides ₹6,500cr → ₹3,000cr over 18 months. Near-zero corporate debt would eliminate the most common bear case objection.
@@ -138,7 +151,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (India 
 
 ## Bear Case
 
-- **EAAA IPO remains uncertain.** SEBI rejected the first DRHP (March 2025), and the re-filing (January 2026) has been pending for nearly three months. Further delays or conditions would undermine the primary value-crystallization catalyst and erode investor confidence in the "monetize" step of the playbook.
+
+Applying the IPO mark to the whole alternatives subsidiary and adding all sale proceeds double-counts the shares sold. A published subsidiary mark can coexist with a widening holding-company discount if cash is trapped, directed to other group companies or absorbed by credit costs.
+
+- **The listing occurred, but a discount can persist.** The parent can trade below the mark on the retained stake if proceeds stay in a subsidiary or fund lower-return businesses.
 - **Governance issues may be structural, not episodic.** RBI compliance failures (2024), SEBI AIF investor protection lapses (2025), and the original IPO rejection suggest a pattern of governance friction that institutional investors will penalize. If the EAAA IPO gets conditional approval requiring governance reforms, the premium multiple evaporates.
 - **Operating margin compression signals pricing pressure or investment drag.** Margins fell from 35.5% (Q1 FY26) to 27.3% (Q3 FY26), suggesting the revenue growth required significant operational investment or competitive pricing concessions. If margins don't recover, the profit trajectory disappoints.
 - **360 ONE is closing the gap.** 360 ONE's AIF AUM of ₹50,934 crore is within striking distance of EAAA's ₹68,175 crore, and its acquisitive strategy (UBS India, Batlivala & Karani) brings global institutional relationships that could compete for the same LP capital. First-mover advantage in alternatives is not permanent.
@@ -146,6 +162,11 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (India 
 - **Pabrai's partial exit timing creates lasting trust damage.** The April 2024 sale before May 2024 RBI restrictions, regardless of causation, is the third instance of foreign investors exiting Indian financial stocks before regulatory action (alongside Buffett's Paytm and Watsa's IIFL Finance exits). This narrative damages retail and institutional trust in the shareholder register.
 
 ## Catalysts
+
+
+Replace the pending-IPO catalyst with the first cash reconciliation after the offer: retained ownership, sale proceeds net of expenses and tax, debt retired and any distribution. The November listing completed the original event; no formal conviction ladder exists, and listing alone does not validate the earlier parent price target.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **SEBI approval of EAAA DRHP** (pending since January 2026): Single most important near-term catalyst. Approval would unlock the IPO process and provide definitive external valuation for the crown jewel business. Realistic timing: H2 CY2026, assuming no further complications.
 - **Nido/Carlyle deal completion** (expected ~2026-07-31 per ICRA): ₹2,100 crore transaction with 99.4% shareholder approval already secured. Removes housing finance from the group and simplifies the structure; deleveraging contribution is ~₹603cr of secondary proceeds to EFSL (corrected 2026-07-10: the ₹1,500cr balance is primary capital into Nido), incremental rather than step-function.
@@ -265,3 +286,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (India 
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; Gate 2 partial (SOTP priced, conversion still discounted) and RBI/SEBI artifacts dominate. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Edelweiss Q2 FY27 financial update: marked the EAAA listing complete and replaced gross subsidiary marks with attributable proceeds — conviction unchanged; see the revised case and catalyst assessment.

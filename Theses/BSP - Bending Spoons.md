@@ -14,6 +14,11 @@ source: "Q3 2026 earnings release, prepared remarks and call Q&A (19-20 Nov 2026
 
 ## Summary
 
+Bending Spoons ended Q3 with $4.0bn net debt and company-defined leverage of 2.1× before the proposed $3.68bn Mailchimp acquisition. The equity case rests on retained customer cash after the staff reductions and interest bill, not on marking a margin target as achieved at signing. At $42.46, a 5% cash yield requires $2.12 a year per fully diluted share, after maintenance of acquired products and actual financing costs. [Primary disclosure](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000027/bsp_ex99-1.htm)
+
+### Earlier underwriting and dated assumptions
+
+
 Bending Spoons trades at $43.63 (~$32B fully diluted and ~$39B EV pro forma for Mailchimp and the $1.3B placement) as an ex-growth software roll-up whose 3% organic growth and 'four EBITDAs' make every adjusted number suspect, whereas the more useful reading is that it has become the buyer of last resort at scale for the 2021 SaaS vintage, underwriting the flat tails of retention curves that sellers and public markets price on aggregate growth (Airtable at ~2.7x ARR against an $11B 2021 mark, Miro at ~2.3x against $17.5B, Mailchimp at ~2.9x revenue against the $12B Intuit paid), while AI cuts the cost of its own transformation work (98% of pull requests AI-written, ~$15M a year of inference on a mostly open-weight harness) faster than deal size is rising. On our expectations arithmetic the price roughly pays for the existing portfolio once Airtable, Miro and Mailchimp are fully transformed and growing 3-4%, and close to nothing for an acquisition engine that has delivered a 59% opex reduction and a 32% revenue uplift six quarters after close; the thesis is thus a bet that the retention tail stays flat, and the two forces that could steepen it, consumer agents that audit and cancel inert subscriptions (Meta's Muse already does) and procurement-led renewals at Airtable and Miro after mass layoffs, should surface in 2027 data before ~5x leverage on reported EBITDA, refinanced at 8.6-9.6% at the margin, becomes the story. For the live book, which is concentrated in AI capex (PLTR, NBIS, SK Hynix, NVDA, semicap and memory), BSP would add close to the opposite exposure: it is long inference deflation and application-software distress, and its macro sensitivities are floating-rate debt, SMB and consumer subscription health and digital ad pricing.
 
 ## Key Non-consensus Insights
@@ -149,6 +154,11 @@ For the live book the fit is close to orthogonal: the fifteen holdings are AI-ca
 
 ## Key Metrics
 
+**9 December review.** [BSP price history](https://finance.yahoo.com/quote/BSP/history/): USD 42.46 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/BSP/financials/), twelve months to 2026-09-30: operating revenue USD 3.62bn, operating income USD 817m (22.6% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/BSP/cash-flow/) was USD 586m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price | $43.63 (1 Dec 2026) | IPO $29 (1 Jul 2026); 52-week range $29.00-59.50 (high mid-Oct after the Berkshire add-on); placement priced at $40 (19 Nov) |
@@ -173,6 +183,8 @@ Our assessment is that BSP is founder-run and founder-controlled (Luca Ferrari a
 
 ## Bull Case
 
+Airtable and Miro can prove the model if savings arrive on the integration timetable while established customer cohorts continue to renew at comparable prices. Repeating that outcome without a progressively larger equity raise would allow mature software revenue to compound per share even at low organic growth.
+
 - What has to go right: the retention tails stay flat (like-for-like NRR at 97% or better, AOL at 96% or better through 2027), Airtable, Miro and Mailchimp follow the self-serve savings curve despite their sales motions and scale, deployment holds at ~$5B a year or more at unlevered returns of 20% or better, the equity keeps working as a currency at $40 or above, and company-defined leverage drifts back toward 2-2.5x by end-2027 as savings land and free cash flow compounds; the AI productivity data (pull requests per engineer up 4x, inference cost per pull request halved) then shows up as more deals per Spooner rather than as a larger core team.
 - In that world BSP compounds per-share owner free cash flow at 18-20% a year for several years, because every $1B deployed at ~2.5-3x revenue buys ~$0.17-0.2B of post-transformation cash earnings (a ~5-6x purchase multiple on transformed EBITDA) funded partly by 8.6-9.6% debt and partly by equity issued at ~15x, and the market re-rates the engine from roughly zero toward a CSU- or Danaher-style premium as the 2027 prints confirm the Airtable and Miro curves.
 
@@ -186,6 +198,8 @@ Our assessment is that BSP is founder-run and founder-controlled (Luca Ferrari a
 
 ## Bear Case
 
+Cost cuts can improve adjusted EBITDA before missing engineers or poorer support show up in renewals. The Mailchimp agreement includes shares issued to Intuit; underwriting the target cash flow on yesterday’s shares and using target EBITDA for the leverage denominator would give existing owners two benefits they have not yet earned.
+
 - The retention tail steepens: consumer agents (Muse today, Gemini and bank apps next) and EU renewal reminders turn tenure into an annual decision, the AOL price step produces more than the guided 'modest one-off' churn on an older base that attracts regulators, like-for-like NRR slides from 97% toward 92-94%, and organic growth settles at 0 to −3% once each acquired base has been through its price step, which leaves BSP buying growth at rising prices while the existing portfolio shrinks.
 - The enterprise bill arrives late: Airtable and Miro book their savings in 2027, the market capitalises them, and the 2028 renewal cycle brings procurement-led churn from customers whose vendor-risk reviews flag BSP's ownership record, pushing Miro NRR from 96% into the high 80s or low 90s and reversing part of the margin story at the moment Mailchimp's integration is peaking.
 - Returns compress at scale: ~$5B a year deployed at ~3x revenue into assets declining 3-5% earns low-teens unlevered returns against 8.6-9.6% debt, the engine's NPV falls to zero or below, and the reflexive loop runs backwards as a lower multiple closes the equity channel and caps deployment.
@@ -193,6 +207,8 @@ Our assessment is that BSP is founder-run and founder-controlled (Luca Ferrari a
 - The narrative turns: a viral AOL price-increase story or a failed integration makes the Valeant pattern-match stick, the multiple de-rates toward ~10x company-adjusted EBITDA and the stock trades at $27-30, roughly 35% below today, with a fatter tail if a covenant waiver or a discounted equity raise is needed to fund the Mailchimp-scale deals the model depends on.
 
 ## Catalysts
+
+Follow the next quarter-plus-three savings disclosures and renewal cohorts, then post-close net debt, diluted shares and cash interest. A revolving facility or share placement funds a purchase but does not verify its incremental return.
 
 | Date | Event | Direction | What to watch |
 |---|---|---|---|
@@ -228,6 +244,8 @@ Our assessment is that BSP is founder-run and founder-controlled (Luca Ferrari a
 - GAAP noise and FX: purchase-price catch-ups, tax valuation allowances and euro-denominated debt and revenue make reported earnings volatile and screens misleading.
 
 ## Conviction Triggers
+
+The 2.1× reported measure precedes Mailchimp and is below the specified leverage thresholds; do not substitute leverage on an alternative EBITDA definition to declare CLOSE. The Q1/Q2 2027 integration tests are prospective.
 
 - **→ HIGH if**: Airtable reaches 90% or more of expected cost savings at quarter +3 (Q1 2027) and Miro at its quarter +3 (Q2 2027) while like-for-like subscription NRR stays at 97% or better and AOL at 96% or better through Q3 2027, and FY2027 adjusted EPS growth beats share-count growth by 15 points or more.
 - **→ LOW if**: like-for-like subscription NRR falls below 95%, or the 2023 or 2024 cohort turns negative in a quarterly disclosure; or Airtable or Miro sits below 65% of expected savings at quarter +3; or company-defined net leverage exceeds 3.0x for two consecutive quarters after Mailchimp closes; or BSP pays more than 4x revenue in a contested process or issues equity below $33.
@@ -266,3 +284,6 @@ Our assessment is that BSP is founder-run and founder-controlled (Luca Ferrari a
 
 ### 2026-12-02
 - Initial thesis created. Conviction: medium — an engine priced near zero at ~$44 and Tier 1-2 operator evidence survive the bear case only while like-for-like NRR holds at 95%+; ~5x leverage on reported EBITDA at 8.6-9.6% marginal debt and NO FIT on layer ownership cap it below high.
+
+### 2026-12-09
+- Underwriting review: Mailchimp enlarges the funding and retention test; pre-deal leverage is not post-close cover — conviction unchanged.

@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Elastic N.V. is the Amsterdam-domiciled owner of Elasticsearch, a distributed inverted-index-plus-vector datastore that the company now sells as three solutions (Search & AI, Observability, Security) on one query surface, and the non-consensus case is that agentic applications make the retrieval/context layer, not the model, the scarce complementary asset, so a production store that already does hybrid BM25-plus-vector search over petabytes of proprietary data with document-level security is the thing enterprises actually have to rent. Consensus after the 27 August Q1 FY27 print treats that as already priced: revenue $478M (+15%), sales-led subscription $399M (+18%), cRPO +21%, RPO +27%, 1,800+ customers above $100k ACV with 37% of that cohort on AI features (from 21% a year earlier), FY27 raised to $1.998–2.010B at ~19.4% non-GAAP operating margin, and the stock closed $99.91 (+19%) on $10.5B of market cap, which is the $100.89 Street target to the dollar. The print does not survive a consumption check: monthly Elastic Cloud, the meter that would move if RAG and agent traffic were converting to usage, grew 1% year-on-year to $50M while annual Elastic Cloud (pre-committed) grew 27% to $185M, net expansion sat at 111% (from 112%), GAAP gross margin compressed 76.7% to 74.5% on cloud mix, and the FY raise was ~$12M on a $2B base. We hold the retrieval-layer and cost-at-scale-SIEM mechanisms as real and unrefuted, and we hold the name at low conviction because the layer is contestable (AWS OpenSearch is a fork of the core; Datadog, Splunk/Cisco, Microsoft Sentinel, CrowdStrike LogScale, Pinecone/Weaviate/MongoDB Atlas contest each product), [G-10] base rates say 15% at $1.8B is the fade not the trough, and [G-13] the $84-to-$100 re-rate already discounted the inside-view acceleration to 20%+ sales-led that management has only promised for H2/FY29.
+9 December 2026. Elastic’s Q2 FY27 sales-led subscription revenue was $415M, up 19% constant currency, against $496M of total revenue and ~111% net expansion. Enterprise selling is working; the evidence is weaker that cheaper retrieval per query makes customers expand fast enough to create a proprietary AI profit pool [Company disclosure](https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Reports-Second-Quarter-Fiscal-2027-Financial-Results/default.aspx). Hybrid retrieval and security analytics can retain customers with complex production data, but a technically competitive search engine is not a monopoly if cloud-native substitutes can meet the same latency and relevance specifications at lower total cost.
 
 ## Key Non-consensus Insights
 
@@ -111,6 +111,11 @@ Live-book transmission: PANW is a holding, and Elastic is already named in that 
 
 ## Key Metrics
 
+**9 December review.** [ESTC price history](https://finance.yahoo.com/quote/ESTC/history/): USD 84.84 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/ESTC/financials/), twelve months to 2026-10-31: operating revenue USD 1.87bn, operating income USD 4.99m (0.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/ESTC/cash-flow/) was USD 367m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | $8.5B | $99.91 close 28 Aug 2026 (+19.3% on the Q1 print); ~105.1M shares out; 52-week $42.05–$108 |
@@ -126,15 +131,21 @@ Live-book transmission: PANW is a holding, and Elastic is already named in that 
 
 ## Bull Case
 
+At $84.84 on 8 December versus $99.91 at the August print, unchanged per-share earnings would reduce the multiple by ~15%. The FY27 $3.29–3.37 EPS range in the historical table is not a current estimate; using its midpoint solely as a sensitivity gives ~25.5×.
+
 H2 FY27 does what management has been signalling since the October 2025 analyst day: sales-led subscription compounds through 18% toward the 20%+ medium-term target as FY26 multi-year commitments convert, the $100k cohort (90% of sales-led) keeps adding at the Q1 record pace, and NER inflects off 111% as the four-quarter window rolls over the slower FY26 prints. Monthly Elastic Cloud breaks out of the +1% stall as RAG and agent workloads that were committed in FY26 are actually consumed, which is the print that turns '37% using AI' from a feature-flag into a usage cycle. Security stays the fastest pillar on CISA agency-adds plus a second regulated-industry SIEM displacement, and Columnar Mode plus Deductive move observability off 'third of three' by taking a named metrics or AI-SRE bake-off from Datadog or a Prometheus estate. Non-GAAP operating margin prints through 19.4% toward the FY29 ~25% with Rule of 40 crossing 40 on 18%+ growth and 22%+ FCF margin. In that world the $10.5B / 4.8× FY27 sales box is the mid-teens-SaaS derating of a company that is no longer mid-teens, and a re-rating toward 7–8× forward sales on a $2.4–2.6B FY28 would be $16–20B of equity, roughly 50–90% upside, with the retrieval-layer narrative providing the duration the multiple needs. Buybacks at $50 against a $100 stock are already a completed capital-allocation win; remaining $120M of the $500M authorisation is optional.
 
 What has to go right: (1) monthly cloud inflects, (2) NER ≥115% by FY27 exit, (3) security mix stays the lead vector without a hyperscaler bundle response, (4) Columnar Mode is GA and sold, (5) OpenSearch does not take the AWS-native retrieval default as agents scale.
 
 ## Bear Case
 
+A buyer can run more searches but spend the savings from better indexing elsewhere, particularly when the cloud platform also sells the data store. A security contract signed upfront is not equivalent to organic expansion in monthly cloud consumption.
+
 The +19% print was a duration re-rate on a 60-basis-point raise, and the stock at $100 is the consensus target for a 15% grower with 111% NER and a forked core. Monthly Elastic Cloud at +1% is the tell that AI attach is not usage; annual cloud +27% and RPO +27% are the tell that a restaffed enterprise sales force is pulling multi-year dollars forward, which is what Salesforce and every other sales-led software company have always been able to do in a good Q1 and which creates an FY28 air pocket if consumption does not follow. OpenSearch remains the AWS default, Datadog remains the observability default, PANW/CRWD/Microsoft remain the security-platform default, and Elastic remains the datastore you already have that can also do the other two jobs 'well enough' until a specialist or a bundle makes 'well enough' look expensive on a bake-off. GAAP gross margin is already compressing on cloud mix; SBC at 16% of revenue means the non-GAAP 19.4% operating margin is not a GAAP profit engine; the 7% June cut plus a sales-capacity ramp is the classic late-SaaS shape of a company managing to a Rule of 40 it has not yet earned. [G-10] base rates: few firms hold 20% revenue CAGR once they are past $1.5B, and the inside view ('this time the retrieval layer is different') is exactly the story every mid-cap software name is telling in 2026. In that world the stock is a 3–4× sales mid-teens compounder, which on $2.0B of FY27 revenue is $6–8B of equity, 25–40% downside from $10.5B, with a path to the $42 52-week low if NER rolls over and the H2 acceleration the guide embeds does not show up. The single most expensive error is treating three contestable product lines as a layer monopoly because they share an index.
 
 ## Catalysts
+
+HIGH was not met on the latest print: 19% sales-led growth versus ≥20% and ~111% expansion versus ≥115%. The ≤5% monthly cloud branch of LOW needs evidence through Q3 and the four-quarter NER branch has its own timing; current total growth of 17% is above the ≤13% CLOSE threshold. Monitor actual drawdown of contracted spend.
 
 - **22 Sep 2026: metrics / observability webinar.** Product check on Columnar Mode, PromQL, Kubernetes investigations. Marketing if no customer metrics; material if a named metrics displacement is shown.
 - **16 Oct 2026: Q2 quiet period starts.**
@@ -230,3 +241,6 @@ The +19% print was a duration re-rate on a 60-basis-point raise, and the stock a
 
 ### 2026-10-06
 - [[Research/2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news]]: weak — another free-tier, self-serve hybrid retrieval option aimed at the greenfield RAG slot ("vector specialists still get the greenfield meeting"); published limits (1M files/instance, 500K with hybrid; keyword engine limits at large stores) do not contest the petabyte-scale hybrid search + document-level security edge — low-end pressure, none on the core — conviction unchanged (low).
+
+### 2026-12-09
+- Underwriting review: enterprise bookings support sales execution, not yet the stated expansion/retrieval trigger — conviction unchanged.

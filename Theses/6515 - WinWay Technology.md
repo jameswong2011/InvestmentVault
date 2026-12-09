@@ -15,7 +15,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-WinWay has become the world's #1 supplier of AI test sockets by owning the one part of chip test that gets harder every generation (the thermal problem), yet legacy market-share tables still file it as a small Taiwanese socket maker behind Yamaichi (28%) and Cohu (22%). The non-consensus core: a test socket is a **consumable** whose revenue-per-chip-tested rises with accelerator power, not unit volume. As AI GPUs/ASICs cross ~1kW TDP, the interface between the tester and the chip becomes a liquid-cooling engineering problem, and WinWay's world-first liquid-cooled test socket (US patent) plus HEATCon Titan thermal stack is a content/ASP step-up that the incumbents have not matched. Sub-7nm chips are 87% of its book, AI/HPC ~42-50% and rising, North America ~67-80% of revenue, and orders stretch 5-6 months out for the first time in its 25-year history. The business is genuinely high-quality (~44% gross margin, ~50% ROIC, net cash) but it trades at ~171x trailing / ~76x forward P/E after a +680% run, and ~67-80% of revenue rides on a handful of US AI-accelerator customers. The thesis is a quality-franchise-at-an-extreme-multiple call: own the structural AI test-interface leader, but the valuation and concentration mean the equity works on delivered earnings, not multiple expansion. Conviction medium, status draft.
+WinWay’s 7 December release put November sales at NT$1.175bn, up 87.9% year on year, and January–November at NT$13.341bn, up 92.5%. That establishes demand for its test interface but not socket share or pricing; at NT$3,485 the written 50× forward-entry threshold requires EPS above NT$69.70 on a comparable share basis. [November sales release](https://www.winwayglobal.com/zh-TW/news-detail/hjOWyg1DhheOms8U)
 
 ## Key Non-consensus Insights
 
@@ -79,9 +79,14 @@ The market is fragmented (50+ socket suppliers), which is the bear's anchor, but
 
 ## Key Metrics
 
+**9 December review.** [6515.TW price history](https://finance.yahoo.com/quote/6515.TW/history/): TWD 3,485 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/6515.TW/financials/), twelve months to 2026-09-30: operating revenue TWD 13.3bn, operating income TWD 3.31bn (24.9% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/6515.TW/cash-flow/) was TWD 1.35bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$109.5B | TWSE:6515, early-June 2026; ~36.0M shares; +680% over 12 mo; ~25% below NT$11,490 April-2026 high. Trailing P/E ~171x / forward P/E ~76x |
+| Market Cap | ~NT$125.5bn [illustrative] | NT$3,485 on 8 December × ~36.0m historical shares; confirm current shares before using for per-share targets. |
 | EV/Revenue | ~20.1x | EV ~NT$298.6B; net cash ~NT$3.4B; EV/EBITDA ~126x: rich on any horizon |
 | Revenue Growth | +35.5% | TTM ~NT$8.54B; Q1'26 ~NT$2.98B; FY24 was +57%. 2026/27E per Goldman |
 | Gross Margin | ~40.6% | Operating margin ~24.8%; net margin ~20.6%; EBITDA margin ~30%; EPS (TTM) ~NT$48.9 |
@@ -93,13 +98,19 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI socket
 
 ## Bull Case
 
+Higher accelerator power can raise thermal-management content and replacement frequency per test insertion. If the present sales run rate survives slower accelerator unit growth and gross margin holds, a consumables multiple has a stronger foundation than the legacy share tables imply.
+
 AI test-interface leadership compounds into a multi-year, ~30%+ revenue grower at ~44% gross margin and ~50% ROIC: a genuine compounder, not a cyclical. Each accelerator generation (Nvidia Rubin, AMD MI400, hyperscaler ASICs) pushes TDP higher and packaging more complex, making the test-thermal problem harder and widening WinWay's liquid-cooling lead while lifting socket-plus-thermal content per chip faster than units. SLT expansion and the probe-card leg roughly double the addressable content per customer. Orders booked 5-6 months out and a 14M-unit probe-card capacity target by 2027 give visibility. The equity math mirrors [[Theses/6857 - Advantest]]: the forward multiple is full, so the story works on earnings: if WinWay holds AI-socket leadership and scales SLT/probe, 30%+ EPS growth carries the stock even through multiple compression. Sell-side targets sit NT$11,545-15,000 (vs ~NT$8,665), and consensus is Strong Buy (9 buys, 0 sells).
 
 ## Bear Case
 
-The valuation prices multi-year flawless execution and offers no margin of safety. ~171x trailing / ~76x forward P/E, ~126x EV/EBITDA, and a ~0.2% FCF yield after a +680% twelve-month run is a momentum structure as much as a fundamental one. The product is, at bottom, a mechanical consumable in a fragmented 50+-supplier market where Yamaichi (28%) and Cohu (22%) have scale and every incentive to close a thermal lead that may be 1-2 years, not structural. The kill mechanism is concentration: ~67-80% of revenue rides on a handful of US AI-accelerator customers, so a single adverse event (an AI-capex digestion (an inference-efficiency breakthrough of the TurboQuant/DeepSeek type per [[AI Bubble Risk and Semiconductor Valuations]]), a customer in-sourcing the test interface, or one lost design-in at Nvidia or AMD) hits revenue and the multiple simultaneously. The losing world: AI capex plateaus in 2027, competitors reach thermal parity, socket ASPs normalize, growth decelerates to ~15%, and a 76x→25x forward de-rate halves the equity even as earnings rise. A Taiwan-tail manufacturing disruption or export-control entanglement (US customers, Kaohsiung fabs) is the tail on top.
+A record November can equally represent customers fitting new lines or buying spares ahead of a ramp. A premium multiple puts the loss on the shareholder if equipment installations peak before the replacement stream is large enough, even if the initial socket design wins are real.
+
+The June valuation priced multi-year flawless execution. At that reference date ~171× trailing / ~76× forward P/E, ~126x EV/EBITDA, and a ~0.2% FCF yield after a +680% twelve-month run is a momentum structure as much as a fundamental one. The product is, at bottom, a mechanical consumable in a fragmented 50+-supplier market where Yamaichi (28%) and Cohu (22%) have scale and every incentive to close a thermal lead that may be 1-2 years, not structural. The kill mechanism is concentration: ~67-80% of revenue rides on a handful of US AI-accelerator customers, so a single adverse event (an AI-capex digestion (an inference-efficiency breakthrough of the TurboQuant/DeepSeek type per [[AI Bubble Risk and Semiconductor Valuations]]), a customer in-sourcing the test interface, or one lost design-in at Nvidia or AMD) hits revenue and the multiple simultaneously. The losing world: AI capex plateaus in 2027, competitors reach thermal parity, socket ASPs normalize, growth decelerates to ~15%, and a 76x→25x forward de-rate halves the equity even as earnings rise. A Taiwan-tail manufacturing disruption or export-control entanglement (US customers, Kaohsiung fabs) is the tail on top.
 
 ## Catalysts
+
+The >30% growth leg is met for November, not sustained through 2027; named top-two-customer share gains, stable gross margins through that period and <50× forward P/E remain unconfirmed. The monthly statement alone cannot test two-quarter margin compression or a competitor design win.
 
 - **Monthly revenue prints** (Taiwan-listed; disclosed monthly): the highest-frequency momentum/deceleration signal. Ongoing.
 - **Q2 2026 earnings (~Aug 2026):** SLT volume ramp evidence, AI-socket mix, margin trajectory as liquid-cooling scales.
@@ -202,3 +213,6 @@ The valuation prices multi-year flawless execution and offers no margin of safet
 
 ### 2026-11-11
 - [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]]: Adjacent analogy only (WinWay sells test, not production NPO sockets): the 'socket is the channel' mechanism matches the thermal-socket moat; production NPO sockets and socket-contact test are a speculative adjacency — conviction unchanged (medium).
+
+### 2026-12-09
+- November sales +87.9%: near-term volume strengthened — unchanged; gross margin, replacement demand and the full 2027 gate remain open.

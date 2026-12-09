@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 sector: Display Technology & E-Paper
@@ -9,7 +9,7 @@ sector: Display Technology & E-Paper
 # Display Technology & E-Paper
 
 ## Active Theses
-- [[Theses/EINK - E Ink Holdings]]: E Ink Holdings (monopolistic e-paper supplier / ESL adoption wave / ultra-low-power display niche); thesis status monitoring, conviction medium since 2026-05-22
+- [[Theses/EINK - E Ink Holdings]]: E Ink Holdings (monopolistic e-paper supplier / ESL adoption wave / ultra-low-power display niche); thesis active, conviction medium; not a live holding
 
 ## Key industry questions
 - Does the ESL S-curve cliff now that Walmart is complete, or extend through European chain rollout, US retailer expansion, and the first-generation replacement cycle? Walmart US reached 4,600 stores and ~0.5bn devices in under three years (VusionGroup CMD, 18 Nov 2026), and E Ink still guides ESL revenue +20-25% for 2026 with a similar rate possible in 2027, but VusionGroup's own 2030 plan grows ESL hardware revenue at only ~8% a year while value-added services quadruple, which suggests the integrator layer expects unit growth to normalise and is moving the margin pool above the film. Quarterly cadence remains noisy (E Ink Q2 2026 -4% YoY, Q3 -5%, then October +74%).
@@ -63,6 +63,8 @@ The e-paper industry sits inside a much larger emissive-display industry whose d
 E-paper's commercial trajectory is largely decoupled from these: addressable use cases (long-static-image, low-update-frequency, low-power) are categorically separated from emissive displays. Cross-industry pressure points: (i) LCD signage cost-collapse compresses e-paper signage's pricing-arbitrage runway, (ii) MicroLED microdisplay (JBD) competes in AR glass adjacent applications, (iii) Taiwan-China tariff dynamics affect E Ink's US-bound product margin.
 
 ## Competitive dynamics
+
+9 December 2026. E Ink and FUJIFILM Imaging Systems have [set January 2028 as their mass-production release target](https://www.eink.com/news/detail/EInk-and-FUJIFILM-Imaging-Systems-Partner-to-Expand-Large-Format-Color-ePaper-Signage) for large-format colour signage, starting with Japanese railways. FUJIFILM brings access to operators, installation and ongoing service; E Ink supplies the display technology. That division matters because a film monopoly does not automatically earn the revenue for replacing posters across a railway network.
 
 ### E Ink monopoly position
 E Ink Holdings (8069.TW) holds **>90% of global e-paper ink film production** with no commercially viable competitor at scale. Detailed product, financial, and customer analysis in [[Theses/EINK - E Ink Holdings]]. Headline market shape:
@@ -425,6 +427,8 @@ E-paper economics are largely insulated from the broader display industry's Chin
 
 ## Investor heuristics
 
+The useful comparison is the cost per timetable or advert change across a station estate: printed posters need physical replacement, powered screens need wiring and electricity, and e-paper trades refresh speed for low power and legibility in ambient light. Ask whether an operator pays to roll out and renew the service after trial installations. A demonstration or a release date without a fleet order leaves rail signage outside our volume base.
+
 ### Consensus views (e-paper-specific)
 1. E Ink is a single-vendor monopoly that prices like a cyclical because investors discount the durability of niche markets with limited TAM.
 2. ESL adoption is project-based and lumpy; post-Walmart cliff risk is real.
@@ -510,3 +514,6 @@ E-paper economics are largely insulated from the broader display industry's Chin
 
 ### 2026-12-03
 - Refreshed: E Ink FY2026 growth cut twice to ~9% on memory-driven CE drawdown (-15%), Walmart US ESL complete, VusionGroup CMD plans ESL hardware at only ~8% CAGR to 2030, Pricer bid, tariffs, BMW/Marquee/IRIS status — sector view weakened: film monopoly intact but value migrating to integrator software and CE now net short AI
+
+### 2026-12-09
+- Sector review: Rail signage now has a partner and a release target; repeat operator orders distinguish distribution from film economics.

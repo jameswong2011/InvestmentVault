@@ -15,7 +15,12 @@ quartr_id: 5636
 
 ## Summary
 
-72.1% non-GAAP gross margins in a storage industry where Dell operates at ~22%: Pure Storage (rebranding to **Everpure**, ticker changing from PSTG to **P** on April 17, 2026) is a software company delivered through proprietary hardware. Three interlocking moats: (1) DirectFlash architecture eliminating the commodity SSD firmware layer entirely; (2) Evergreen subscription model creating switching costs competitors cannot replicate; (3) expanding TAM across hyperscale (Meta design win at 90%+ gross margins), AI infrastructure (FlashBlade//EXA at >10 TB/s, >90% GPU utilization), and data intelligence (1touch acquisition, Portworx, Pure Fusion). First $1B revenue quarter in Q4 FY2026 ($1.058B, +20%); FY2026 $3.66B (+16%); FY2027 guided $4.3-4.4B (+18.8%). At ~$60.75 (PEG 0.57, 40% below 52-week high), execution risk appears disproportionately priced, though VAST Data ($25-30B valuation, winning greenfield AI deployments) and NAND cost volatility (+55-60% QoQ) are legitimate risks.
+
+Everpure, now NYSE:P, disclosed a second top-five hyperscaler DirectFlash design win. Q3 product revenue rose 77% to $948m against 19% growth in subscription services to $512m; the customer milestone strengthens the architecture case, but product is growing much faster than recurring services, so the evidence does not support assigning a software multiple to every incremental dollar. [Everpure Q3 FY27 results](https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm).
+
+### Earlier underwriting and evidence
+
+72.1% non-GAAP gross margins in a storage industry where Dell operates at ~22%: Pure Storage (renamed **Everpure**, now traded as **P**; PSTG is the historical identifier) is a software company delivered through proprietary hardware. Three interlocking moats: (1) DirectFlash architecture eliminating the commodity SSD firmware layer entirely; (2) Evergreen subscription model creating switching costs competitors cannot replicate; (3) expanding TAM across hyperscale (Meta design win at 90%+ gross margins), AI infrastructure (FlashBlade//EXA at >10 TB/s, >90% GPU utilization), and data intelligence (1touch acquisition, Portworx, Pure Fusion). First $1B revenue quarter in Q4 FY2026 ($1.058B, +20%); FY2026 $3.66B (+16%); FY2027 guided $4.3-4.4B (+18.8%). At ~$60.75 (PEG 0.57, 40% below 52-week high), execution risk appears disproportionately priced, though VAST Data ($25-30B valuation, winning greenfield AI deployments) and NAND cost volatility (+55-60% QoQ) are legitimate risks.
 
 ## Key Non-consensus Insights
 
@@ -177,6 +182,11 @@ Pure's strategic insight was recognizing that the commodity SSD layer is a **val
 
 ## Key Metrics
 
+**9 December review.** [P price history](https://finance.yahoo.com/quote/P/history/): USD 112.43 at the 2026-12-08 local close. The current quoted instrument is Everpure; PSTG is the historical vault ticker. [Standardised accounts](https://finance.yahoo.com/quote/P/financials/), twelve months to 2026-10-31: operating revenue USD 4.76bn, operating income USD 320m (6.7% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/P/cash-flow/) was USD 340m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$28.49B | 330M shares at ~$60.75 (April 2026) |
@@ -198,6 +208,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 
 ## Bull Case
 
+
+Using [USD 112.43 on 08 December](https://finance.yahoo.com/quote/P/history/) and the earlier 330m share base produces roughly $37.1bn of equity value, or 6.3× Q3 sales annualised from the $1.46bn product-plus-services total. A second cloud buyer diversifies future volume and provides a reference for other installations; the valuable confirmation is repeat paid deployment and durable gross profit per unit.
+
 - **Hyperscaler licensing model validated at 90%+ margins**: if second and third top-4 hyperscaler wins materialize, the licensing stream becomes a high-margin recurring revenue layer that transforms the financial profile. Each exabyte deployed at hyperscale generates software-economics revenue without capital-intensive hardware deployment
 - **AI storage bottleneck intensifies as GPU clusters scale**: FlashBlade//EXA's >10 TB/s and SuperPOD certification position Pure as the enterprise standard for the storage pillar of AI infrastructure, with NVIDIA co-selling as a force multiplier
 - **Flash-HDD TCO crossover accelerates nearline displacement**: the //E product families compete at disk economics with flash performance, expanding TAM from $50B to ~$100B and putting Pure on a collision course with Seagate/WD in their core market
@@ -208,6 +221,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 
 ## Bear Case
 
+
+Q3 non-GAAP gross margin was 69.2%, below the earlier 72.1% figure. A high-volume cloud customer with strong procurement leverage could increase revenue rapidly but compress margins and shift cash receipts toward intermittent product orders; $2.2bn subscription ARR cannot be applied to that hardware at the same multiple without evidence of service attach.
+
 - **VAST Data capturing AI greenfield before Pure matures FlashBlade//EXA**: if VAST's narrative momentum in neo-cloud/AI environments translates to durable market share, Pure could win enterprise storage while losing the fastest-growing market segment
 - **Hyperscaler concentration makes growth lumpy and unpredictable**: Meta could remain the only hyperscaler win, making 15-20% of revenue dependent on a single relationship. Hyperscaler customer decisions to dual-source or revert to white-box ODM designs would create sharp revenue deceleration
 - **NAND cost volatility compresses margins**: +55-60% QoQ NAND price increases in Q1 CY2026, combined with tariff exposure and Pure's "last and lowest" price increase positioning, may structurally compress product gross margins from the 68% level toward 60%+ ranges
@@ -217,6 +233,11 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 - **Valuation premium to legacy peers narrows**: at 27.7x forward P/E vs Dell at ~11x and NetApp at ~15x, any execution stumble triggers a multiple compression that legacy peers don't face
 
 ## Catalysts
+
+
+The suggested second-hyperscaler milestone has occurred, not merely been scheduled. The release does not disclose >10% revenue mix for that customer programme, repeat-order economics or hyperscale gross profit, and the earlier proposed conditions were not adopted as a formal conviction ladder. Track shipment and collection, not the design announcement alone.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **April 17, 2026**: Ticker changes from PSTG to **P** (Everpure rebrand completion)
 - **June 3, 2026**: Q1 FY2027 earnings (after market close): first results under Everpure brand; hyperscaler revenue trajectory and NAND margin impact are key watchpoints
@@ -343,3 +364,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (AI-storag
 
 ### 2026-10-29
 - Cross-thesis signal via [[Research/2026-10-27 - AVGO SPCX TSM AMAT BESI - Semi Doped Daily Update October 27 - news]]: Bear-case/§Risks assumption 'flash-HDD TCO crossover accelerates nearline displacement' contradicted at the margin by SNDK/285A-adjacent storage evidence — Azure qualified Seagate HAMR-SMR with Broadcom HBAs, removing the last major hyperscale HAMR compatibility hurdle (denser terabytes at ~constant power). Review §Risks/§Bear Case.
+
+### 2026-12-09
+- Everpure Q3 FY27 results: marked the second hyperscaler design win and tested the product-versus-subscription valuation — conviction unchanged; see the revised case and catalyst assessment.

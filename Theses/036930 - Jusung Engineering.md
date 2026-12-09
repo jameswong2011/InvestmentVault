@@ -15,7 +15,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Jusung is a Korean semicap niche player whose May-18-2026 "world's first" ALG (Atomic Layer Growth) shipment to an undisclosed global memory customer (triangulated to SK Hynix via Hwang Chul-joo's deep SK Hynix Shared Growth Committee chairmanship) drove a 60% 5-day rally that rebased the valuation from cyclically depressed (~70K KRW, ~3.2T mcap at April-2026) to speculatively extended (~243K KRW, ~11T mcap by early June), pricing in roughly the full 2030 ALG TAM scenario before a single SK Hynix HVM POR slot has been disclosed. The non-consensus angle worth investigating is that ALG is genuinely architecturally distinct from ALD: atoms self-assemble from base upward rather than depositing top-down, enabling vertical-channel 3D structures (3D DRAM at Samsung/SK Hynix 2027-28, CFET at TSMC/Samsung 2030+) without the EUV step count incumbent ALD requires, but the gap between the technology disclosure (one shipment, undisclosed customer, no unit-volume disclosure) and the valuation (P/E 241x trailing, P/B 14.1x vs 4.39x peer, sell-side PT avg 43,833 KRW = -82% downside vs current though stale by ~6 weeks) is wider than any thesis can credibly bridge. Q1 2026 revenue -54.6% with -7B KRW operating loss anchors the bear case; FY2026 sell-side guide (450B KRW revenue +27%, 121B OP +86%) requires an H2-2026 hockey-stick that depends on SK Hynix M15X equipment move-in + CXMT order resumption + LG Display E6 AMOLED delivery all landing on schedule. Conviction LOW reflects (a) speculative bubble dynamics in a KOSPI +75% YTD retail-driven rally, (b) base-business cash collapse pre-ALG ramp, (c) valuation already pricing in the bull case before HVM proof, (d) Korean short-selling normalization risk into a momentum-driven KOSDAQ name. This is a "wait for valuation rerating or earnings catch-up before activating" position rather than a "fundamentally bad" business.
+Jusung reported about ₩78.1bn of Q3 sales and ₩17.7bn of operating profit, giving a 22.7% operating margin and a genuine cyclical recovery, but the accounts do not identify which part came from atomic-layer-growth tools. At the 8 December ₩154,900 close the stock is back inside the written ₩130,000–160,000 entry band; the second condition, below 50× forward earnings, still needs earnings above ₩3,098 per share. [Jusung November investor presentation](https://www.jusung.com/uploads/post/2026/11/751f11444b1ee073374e5115e86d1c1c.pdf)
 
 ## Key Non-consensus Insights
 
@@ -123,9 +123,14 @@ Jusung competes in the deposition sub-segment of semiconductor capital equipment
 
 ## Key Metrics
 
+**9 December review.** [036930.KQ price history](https://finance.yahoo.com/quote/036930.KQ/history/): KRW 154,900 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/036930.KQ/financials/), twelve months to 2026-09-30: operating revenue KRW 245bn, operating income KRW -522m (-0.2% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/036930.KQ/cash-flow/) was KRW -7.64bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~KRW6.06T | At ~243K KRW × 45.69M shares. Was ~3.22T KRW (~$2.4B) at April 2026 (~70K KRW) — +245% in 6 weeks. |
+| Market Cap | ~₩7.08tn [estimate] | ₩154,900 on 8 December × 45.69m previously disclosed shares; share count held constant. |
 | EV/Revenue | ~46.7x | Industry semicap median ~5-7x; ASMI ~10.5x; KLAC ~12x — Jusung at 2-4× peer median |
 | Forward P/E | ~145.2x | Sector median 30-45x; -2-3σ above |
 | Trailing P/E | ~1657x | Per ad-hoc-news / getdir; 7× industry 34x average |
@@ -145,6 +150,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (semicap A
 
 ## Bull Case
 
+The route to a premium over conventional deposition is repeat production-tool orders at SK hynix, followed by qualification with a different buyer. A profitable quarter improves the ability to finance those trials but is not evidence of high-volume adoption.
+
 The bull case requires three independent vectors to compound:
 
 1. **ALG validates at SK Hynix 3D DRAM HVM by 2027-28 at meaningful slot share.** If Jusung's ALG technology proves out at production yield in SK Hynix's 3D DRAM ramp (expected 2027-28), Jusung captures a new SAM that does not exist today. Rough sizing: SK Hynix capex 2026 ~20.5B USD (~28T KRW); deposition equipment is ~22% of WFE = ~$4.5B SK Hynix annual deposition spend; if Jusung captures 15-25% of the 3D DRAM-specific portion (estimated ~30% of total deposition by 2028) = ~$200-350M annual revenue from ALG at SK Hynix alone. Add Samsung 3D DRAM qualification (lower-probability but optionality) + CXMT scaling + Western customer entry: bull case 2030 revenue 1.2-1.8T KRW (+4-6× FY25), OP margin 25-30%.
@@ -153,9 +160,9 @@ The bull case requires three independent vectors to compound:
 
 3. **Sell-side rerates as 2027 forecasts get built.** Current sell-side PT 43,833 KRW reflects pre-ALG-disclosure modelling. Once 2026-Q3 earnings + ALG order disclosure land, sell-side PTs likely consolidate to 150-220K KRW range. Multiple holds at 25-30× forward earnings on FY27 EPS scaling to 8,000-10,000 KRW = stock 200-300K KRW = +0-25% upside from current.
 
-**Bull case 2030 framework**: revenue ~1.5T KRW × 28% OP = ~420B KRW OP × 70% NI ratio = ~300B KRW NI × 45x P/E (premium Korean compounder multiple) = ~13.5T KRW mcap = ~295K KRW/share = +21% from current 243K. Adds dividends + buybacks.
+**Bull case 2030 framework**: revenue ~1.5T KRW × 28% OP = ~420B KRW OP × 70% NI ratio = ~300B KRW NI × 45x P/E (premium Korean compounder multiple) = ~13.5T KRW mcap = ~₩295,000 per share, roughly +90% from ₩154,900 on 8 December before discounting to 2030. Adds dividends + buybacks.
 
-The bull case is real but the asymmetry is poor: ~+25-50% upside in the best-case scenario where everything works, vs the bear case downside path of -50-70% if any leg fails. The risk-reward is structurally unfavorable at current price: the technology might validate, but the valuation has front-run it.
+The original June asymmetry no longer holds at ₩154,900. The illustrative 2030 bull value of ₩295,000 is roughly 90% above that price, but requires ₩1.5tn of sales and a premium terminal multiple; a return to the ₩75,000 downside reference would still lose about 52%. Neither is a probability-weighted target.
 
 **Bull case rationale leverages**:
 - Mid-chasm S-curve technology with first-customer shipment (per #18 [[Mental Models/Industry - Semiconductors]] mental model: highest-edge zone for long-term capital)
@@ -165,7 +172,9 @@ The bull case is real but the asymmetry is poor: ~+25-50% upside in the best-cas
 
 ## Bear Case
 
-The bear case is more probable than the bull case at current price, with three independent paths:
+At ₩78.1bn of Q3 revenue, Q4 would need roughly ₩172bn merely to clear the written ₩250bn second-half downside threshold. That is more than twice Q3 sales; equipment acceptance is lumpy, so a simple annualisation would exaggerate the certainty of a miss.
+
+The bear case is more probable than the bull case in the June underwriting, with three independent paths:
 
 1. **ALG fails to validate at HVM scale within 18-24 months.** "World's first" shipment of one tool to one undisclosed customer is a pilot-line event, not a production validation. ALG could (a) fail process yield targets, (b) underperform comparable ASMI / AMAT next-gen ALD on aspect-ratio metrics, (c) ramp at slower-than-modelled timeline (2029-30 instead of 2027-28). If SK Hynix's 3D DRAM HVM is qualified on a different technology platform (ASMI/AMAT alternative, or in-house process), Jusung's ALG investment becomes a stranded R&D cost. Stock target 100-130K KRW (-50% from current) on de-bubbling alone if ALG ramp slips a year.
 
@@ -185,6 +194,8 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 **The bear case is fully consistent with the technology being real.** Jusung can have a genuinely architectural new ALG technology AND have its stock fall 60% if the current valuation already discounts the 2030 ALG TAM scenario before validation.
 
 ## Catalysts
+
+Price-band condition met; named five-tool order, second customer and <50× forward entry unconfirmed. Monitor Q4 recognised sales and orders separately: the Q3 rebound alone neither proves FY26 revenue nor establishes the Q3 book-to-bill trigger.
 
 **Near-term (next 90 days):**
 - **Late July / early August 2026: Jusung Q2 2026 earnings**: first full quarter post-ALG shipment. Look for: (a) ALG-specific revenue disclosure or order backlog, (b) book-to-bill trajectory (Q1 b-t-b unknown publicly; Q2 needs to be >1.0 to keep FY guide credible), (c) Q2 revenue needs to be ~80-100B KRW minimum to keep H2 hockey-stick mathematically achievable, (d) any customer-name disclosure for ALG.
@@ -212,6 +223,7 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 - ASMI / AMAT next-gen ALD announcement targeting same 3D structures
 - KOSPI / KOSDAQ broad correction
 - Wonik IPS announces SK Hynix share recovery
+- **MATCH Act vote, expected mid-December 2026 (added 2026-12-09):** the Dutch trade minister is in Washington on 9–10 Dec (US) to stop the bill, which would extend US export controls to allied toolmakers' China sales and to servicing of the installed base; passage would pressure the CXMT/YMTC gray-market channel. No trigger is touched before a vote. [2 sources: Reuters, NL Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
 
 ## Risks
 
@@ -272,6 +284,7 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 - [[Mental Models/Industry - Semiconductors]]: #1 (emerging bottlenecks), #2 (qualification-gate monopolies hidden behind share data), #10 (anchor customer concentration is binary survival test), #18 (cycle vs structural shifts; mid-chasm S-curve), #19 (reading equipment orders as direct demand signal)
 - [[AI Bubble Risk and Semiconductor Valuations]]: KOSPI/KOSDAQ bubble risk overlay; +75% YTD context
 - [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: 3D DRAM lateral film formation inside the stack — conformal ALD exposure [VB read]
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Do NOT hand-edit. -->
@@ -332,3 +345,7 @@ Combined: equity falls 60-80% from 243K to 50-95K KRW within 9-12 months. This i
 
 ### 2026-10-08
 - [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]]: draft — 3D DRAM lateral film formation is a conformal-ALD use case [VB read, medium-low confidence; 2030s timing] — conviction unchanged (low).
+
+### 2026-12-09
+- November filing: recovery confirmed, price band reached — unchanged; HVM order, second customer and earnings threshold remain unconfirmed.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote expected mid-December with installed-base servicing in scope — dated event risk for the China exposure; no trigger touched before a vote — conviction unchanged.

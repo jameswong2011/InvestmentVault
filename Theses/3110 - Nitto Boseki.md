@@ -15,6 +15,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+
+Nittobo raised its full-year sales and operating-profit forecasts to ¥143bn and ¥34bn, a 23.8% implied group operating margin, but ordinary earnings still do not isolate the economics of NEZ glass in M9 laminate. The distinction matters because the established low-expansion substrate product and the contested next-generation low-loss board material serve different customers and can have different qualification outcomes. [Nittobo November interim financial results](https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261105/734_JPX-20261104564773_en-us_0.PDF#page=1).
+
+### Earlier underwriting and evidence
+
 Nittobo is the single most-upstream chokepoint in the entire AI board-and-substrate materials stack: ~90% global share in low-CTE T-glass and ~60–70% in low-Dk NER-glass, yet it trades at a ~US$4.2B market cap, roughly 1/14th of its downstream CCL customer [[Theses/2383 - Elite Material]] (~US$57B) and a rounding error against the hyperscalers its glass cloth gates. Glass fabric is the warp-and-weft reinforcement woven into both the copper-clad laminate that becomes the AI server motherboard and the BT-resin core that becomes the GPU/ASIC package substrate; without glass cloth there is no PCB, no substrate, and no accelerator. The market still partly prices Nittobo as a cyclical Japanese glass-and-textiles industrial (the "Boseki" in the name literally means *spinning*), which is why a deeper monopoly than EMC or Ajinomoto carries a fraction of their valuation. The non-consensus tension is not whether the franchise is real, Goldman initiated Neutral acknowledging the 90% share, but whether a node-specific monopoly survives the two transitions arriving simultaneously: Asahi Kasei's quartz "Q-glass" contesting the M9 leading edge from H2 2026, and glass-core substrates threatening the T-glass franchise from 2030. At ~35x forward earnings after a +244% LTM run (and a −47% drawdown from the May-2026 peak in five weeks), the stock already pays for flawless execution of a capacity build that, by the company's own discipline, is deliberately slow.
 
 ## Key Non-consensus Insights
@@ -90,10 +95,15 @@ Japanese makers (Nittobo + Asahi Kasei + AGC) collectively control the overwhelm
 
 ## Key Metrics
 
+**9 December review.** [3110.T price history](https://finance.yahoo.com/quote/3110.T/history/): JPY 2,416.50 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/3110.T/financials/), twelve months to 2026-09-30: operating revenue JPY 129bn, operating income JPY 27.6bn (21.3% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥382.17B | 36.4M shares; price ~¥17,400; **+244% LTM** but **−47% from ¥32,900 ATH (7 May 2026)**; 52-wk range ¥4,790–32,900 |
-| EV/Revenue | ~4.7x | On ~¥118B trailing / ~¥137B guided sales; net cash (asset-sale proceeds) so EV ≲ mkt cap |
+| Equity value sensitivity | ~¥440bn | ¥2,416.5 at 8 Dec × 182.03m shares (188.62m issued less 6.58m treasury at 30 Sep); post July split |
+| Price / FY earnings guidance | 18.3× | 8 Dec close / [¥131.85 split-adjusted March 2027 year-end EPS guidance](https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20261105/734_JPX-20261104564773_en-us_0.PDF#page=4) |
 | Revenue Growth | +8.4% | Electronic Materials +18–20% YoY is the driver; legacy segments low-single-digit |
 | Gross Margin | ~42.9% | Not separately disclosed; OP margin ~18% (ROS 17.6%→~19%), EBITDA margin ~26–27%; Electronic Materials segment margin structurally higher |
 | FCF Yield | 0.0% | Peak capex: ¥15B near-term + >¥50B 2026–2027 (Japan + Taiwan); not an FCF story at this multiple |
@@ -106,13 +116,24 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (M9 quartz
 
 ## Bull Case
 
+
+At [JPY 2,416.5 on 08 December](https://finance.yahoo.com/quote/3110.T/history/), the earlier ¥17,400 reference converts to ¥3,480 after the [five-for-one share split](https://docs.publicnow.com/viewDoc?filename=47746%5CEXT%5C40B59FE84B9998DCA040787EEE118BC2084A374D_AB244DAC2EFC2568A4F33B770DFFFDAEDFC20931.PDF#page=1); the roughly 31% decline on that common basis lowers the hurdle for the existing cloth franchise. A sustained segment margin after higher-volume lines open would make the scarcity worth more than one cycle.
+
 Nittobo is the deepest, most-upstream monopoly in the AI hardware chain, the one input with no qualified second source at the top grade, and it is the common chokepoint feeding both the CCL stack and the ABF-substrate stack, so it compounds with AI board complexity regardless of whether content accrues to the motherboard or the package. Engineered scarcity (mid-2027 capacity, Nan Ya licensing instead of a capacity war) converts share into price: 40–55% cumulative hikes have already stuck, and direct hyperscaler courtship signals the pricing power is durable. Electronic Materials is ~40% of sales and rising, dragging the blended multiple toward a semi-materials re-rating as the legacy drag shrinks. If Nittobo defends M9 with NEZ and 2028 next-gen T-glass while Goldman's ~22% OP CAGR proves conservative, operating profit roughly doubles into the late 2020s and the franchise re-rates from "Japanese glass industrial" toward the monopoly multiple its 90% share deserves. At US$4.2B for the toll-collector above two US$30B+ toll roads, the asymmetry favors the franchise the market under-owns, and the −47% drawdown from the May peak has already reset a chunk of the momentum froth.
 
 ## Bear Case
 
+
+Profit on a fully loaded line is a poor measure of what the next plant earns before utilisation settles. If customers adopt quartz for the leading boards and retain Nittobo only on substrates, consolidated profit could rise during ramp while the longer-duration design opportunity contracts.
+
 This is a +244%-in-a-year glass stock, still up huge even after a −47% peak-to-trough crash in five weeks, at ~35x forward earnings, where the rigorous house (Goldman) sees ~38% downside to a ¥10,840 target. The 90% share is node-specific: at M9, Asahi Kasei's quartz approach may take the early majority, and a single lost node in a 6–18-month-qualified market resets the share story at exactly the grade that defines 224G platforms. The highest-margin franchise (T-glass) is the one most exposed to the 2030+ glass-core transition that replaces both the BT core and its glass reinforcement. The scarcity that justifies 40–55% price hikes is partly allocation, not pure moat, and >¥50B of new capacity plus Nan Ya's licensed volume lands into 2027, precisely when the first AI-digestion air-pocket is plausible; glass cloth then deflates and margin compresses just as the multiple de-rates. The "monopoly" is also a conglomerate: ~60% of revenue is textiles, glass wool, composites and IVD, cyclical or no-growth lines that cap ROIC and make the clean electronics economics impossible to isolate. Trailing earnings are flattered by one-off asset sales; the recurring number supports a far lower price. And the equity is a thin Japanese small-cap with violent beta to AI sentiment, as May–June 2026 just demonstrated.
 
 ## Catalysts
+
+
+Watch material-specific qualification and ex-one-off segment margins over the first two ramp quarters. The ≥50% share of qualified M9 designs is unverified; group guidance is not the second margin observation. No evidence here establishes a majority quartz share or the two-part glass-core displacement test.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **2H 2026**: M9-grade CCL enters mass production; first read on Nittobo NEZ vs Asahi Kasei Q-glass design-win share (the pivotal node contest).
 - **Quarterly results (FYE-Mar cadence; next ~late-Jul 2026 Q1)**: Electronic Materials growth, ex-one-off net margin, and whether April-2026 price hikes hold.
@@ -247,3 +268,6 @@ This is a +244%-in-a-year glass stock, still up huge even after a −47% peak-to
 
 ### 2026-11-07
 - [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]: T-glass ~90% share, plants full, hyperscalers booked early; core CCL late/+30% — named current core bottleneck; author rotates to equipment/yield from 2028 when Nittobo adds — conviction unchanged (medium).
+
+### 2026-12-09
+- Nittobo November interim financial results: restated the share-price comparison for the split and separated current glass earnings from M9 qualification — conviction unchanged; see the revised case and catalyst assessment.

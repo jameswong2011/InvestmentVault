@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, vertical-market-software]
 status: draft
 sector: Vertical Market Software
@@ -9,7 +9,7 @@ sector: Vertical Market Software
 # Vertical Market Software
 
 ## Active Theses
-- [[Theses/CSU - Constellation Software]]: Canadian decentralized serial acquirer of vertical-market software businesses (1,600+ businesses across 100+ verticals and six operating groups: Harris, Volaris, Topicus, Vela, Jonas, Perseus). Q1 2026 deployed/committed $1.59B in 135 days, but 9M 2026 closed consideration was only $1.61B (plus $673M committed post-Q3) at private multiples management says have not fallen. Maintenance recurring organic 3% (Q2) and 4% FXN (Q3, 5% ex US healthcare) sits on the thesis's LOW-trigger boundary; 9M FCFA2S $1.52B (+21%). PEMS minority strategy (Sabre ~12.7% under a 15% standstill, Asseco) opens a second deployment channel. Spin-out proof points diverged in 2026 (Topicus +5% organic, Lumine -56% Q1 FCFA2S on Synchronoss before recovering to +3% organic in Q3). Post-Leonard transition to Mark Miller institutionalised via the federated model; 65-75% of portfolio in regulated/operationally-locked workflows, with no AI disintermediation at scale reported through Q3 2026. Conviction high (updated 2026-07-11 per vault-wide scoreboard). Status: draft (promote via `/status CSU status draft→active` when ready).
+- [[Theses/CSU - Constellation Software]]: Canadian decentralized serial acquirer of vertical-market software businesses (1,600+ businesses across 100+ verticals and six operating groups: Harris, Volaris, Topicus, Vela, Jonas, Perseus). Q1 2026 deployed/committed $1.59B in 135 days, but 9M 2026 closed consideration was only $1.61B (plus $673M committed post-Q3) at private multiples management says have not fallen. Maintenance recurring organic 3% (Q2) and 4% FXN (Q3, 5% ex US healthcare) sits on the thesis's LOW-trigger boundary; 9M FCFA2S $1.52B (+21%). PEMS minority strategy (Sabre ~12.7% under a 15% standstill, Asseco) opens a second deployment channel. Spin-out proof points diverged in 2026 (Topicus +5% organic, Lumine -56% Q1 FCFA2S on Synchronoss before recovering to +3% organic in Q3). Post-Leonard transition to Mark Miller institutionalised via the federated model; an estimated 65–75% of the acquired portfolio in regulated or operationally locked workflows (house scenario, not disclosed), with no AI disintermediation at scale reported through Q3 2026. Conviction high (updated 2026-07-11 per vault-wide scoreboard). Status: draft (promote via `/status CSU status draft→active` when ready).
 
 ## Key industry questions
 
@@ -44,6 +44,8 @@ VMS as a category emerged in the 1980s when industry-specific workflow software 
 - **2024-2026: AI disruption narrative + PEMS strategy formalization.** Generative AI emerged 2022-2023 as a horizontal threat to all software; the consensus extension to VMS in 2024-2025 compressed CSU multiple from 22.5x decade-median EV/EBITDA to ~16x by mid-2026 (-33% from August 2025 peak). The bear thesis: AI agents disintermediate per-seat-licensed workflow software; VMS gets repriced as horizontal SaaS does. CSU responded by formalizing PEMS (Permanent Engaged Minority Shareholder) strategy: minority public-company stakes with governance + management partnership at low-teens IRR, preserving small-deal 20-30% IRR discipline org-wide. Asseco at Topicus (€500M; a ~24.8% stake by early 2026) and Sabre at CSU level (~12.7% by March 2026, capped at 15% under the Strategic Governance Agreement that put Vela CEO Damian McKay on the Sabre board after Sabre had briefly adopted a rights plan) became the first two PEMS deployments. Mark Leonard's September 2025 health-driven resignation as Chairman and March 2026 board exit (effective post-AGM May 2026, continuing as PEMS advisor) transferred operational authority to Mark Miller (30-year Volaris veteran, COO since 2014) without disrupting the decentralized structure. The February 2026 'SaaSpocalypse', triggered by Anthropic's agentic releases (Claude Cowork), extended a de-rating that had already taken CSU to a C$2,196 January low and left vertical software ~43% down year-to-date by early February (Tunguz), while Q1 2026 deployed $1.59B in 135 days matching full-year 2025 at unchanged IRR hurdles. The rest of 2026 tempered the vintage read without breaking the moat read: 9M closed consideration of $1.61B at uncompressed multiples, maintenance recurring organic growth at 3-4%, and no AI disintermediation visible at scale.
 
 ## Competitive dynamics
+
+Constellation’s September quarter is a useful control for the AI debate: sales rose 19% to $3.51bn, but only 2% on an organic, constant-currency basis, thus almost all the headline growth can coexist with very little improvement at an existing customer. We would underwrite the installed maintenance contract separately from the right to redeploy its cash at attractive acquisition prices. [Constellation Q3 results](https://www.csisoftware.com/wp-content/uploads/2026/11/CSI-Press-Release-Q3-2026-Final-1.pdf)
 
 The VMS aggregator landscape is structured as four-archetype competition with distinct deal-pricing equilibria and capital-allocation philosophies. Each archetype occupies a different price/quality frontier:
 
@@ -94,6 +96,8 @@ The decentralized small-deal aggregator archetype (CSU + Topicus + Lumine consol
 
 ## Product level analysis
 
+A replacement interface can take the user interaction while leaving statutory calculations, audit history and renewal invoices with the incumbent; the exposed products are those where a customer can export the records and certify the replacement cheaply, not necessarily those with the fewest screens or the most easily generated code.
+
 CSU's six operating groups represent the largest organized vertical-by-vertical inventory of VMS products globally:
 
 | Operating group | Verticals | Representative products | Approx FY2025 revenue | Pricing model |
@@ -125,7 +129,7 @@ Key product-level moat characteristics by vertical:
 | Basic SMB accounting | Discretionary | Low (GAAP only) | 6mo-1yr migration | 1-3 years (commoditization) |
 | Customer support tooling | Discretionary | Low | 3-6mo migration | 1-3 years (AI agent displacement) |
 
-The product portfolio diversification across these moat-strength buckets is the structural foundation of the CSU bull case: a portfolio weighted ~65-75% toward the top half of the moat spectrum versus a typical horizontal SaaS portfolio weighted ~25-35% to that tier.
+The product portfolio diversification across these moat-strength buckets is the structural foundation of the CSU bull case: a portfolio assumed to be weighted ~65–75% toward the top half of the moat spectrum versus a typical horizontal SaaS portfolio weighted ~25-35% to that tier.
 
 ## Acquisitions and new entrants
 
@@ -176,7 +180,7 @@ The 2024-2026 inflection: AI-driven distress in horizontal SaaS plus PE-portfoli
 
 Six macro variables are structurally reshaping VMS economics through 2026-2030:
 
-1. **AI disruption asymmetry across vertical types**: The dominant 2024-2026 narrative treats AI as uniform VMS threat. The structural reality is bimodal: ~25-35% of typical VMS portfolio (Vela industrial workflow, basic accounting, customer support tooling, simple workflow automation) faces 3-5 year credible disruption; ~65-75% (regulated public-sector, healthcare workflow, transportation operations, utility billing, court systems) faces 10+ year displacement timeline because (a) AI-native challengers cannot raise capital for $5-50M-TAM verticals, (b) regulated content build requires 5-10 years, (c) switching cost is operational risk + regulatory compliance + sub-1% line-item, not technical. The bear thesis applying single AI-discount to entire VMS portfolios is the largest macro mispricing in the sector.
+1. **AI disruption asymmetry across vertical types**: The dominant 2024-2026 narrative treats AI as uniform VMS threat. Our unmeasured exposure scenario is bimodal: ~25-35% of typical VMS portfolio (Vela industrial workflow, basic accounting, customer support tooling, simple workflow automation) faces 3-5 year credible disruption; ~65-75% (regulated public-sector, healthcare workflow, transportation operations, utility billing, court systems) faces 10+ year displacement timeline because (a) AI-native challengers cannot raise capital for $5-50M-TAM verticals, (b) regulated content build requires 5-10 years, (c) switching cost is operational risk + regulatory compliance + sub-1% line-item, not technical. The bear thesis applying single AI-discount to entire VMS portfolios is the largest macro mispricing in the sector.
 
 2. **Interest rate normalization + PE refinancing pressure**: The 2022-2025 rate cycle ended near-zero borrowing era that supported PE-backed VMS rollup expansion. Higher cost of debt forces PE owners to extend hold periods or accept depressed exit multiples. The combination of (a) AI narrative compressing VMS multiples + (b) higher rates compressing PE refinancing capacity is generating a 2026-2028 distressed-VMS deal flow vintage. Q1 2026 CSU $1.59B 135-day deployment is the first empirical signal: pipeline is responding to dislocation. By Q3 2026 the signal had narrowed to deal volume only (private valuations not materially lower, capital still available), which suggests PE holders are extending hold periods rather than capitulating.
 
@@ -190,11 +194,13 @@ Six macro variables are structurally reshaping VMS economics through 2026-2030:
 
 ## Investor heuristics
 
+Compare same-business maintenance growth and customer losses with the cash purchase price paid per dollar of acquired recurring gross profit. If organic renewals hold but acquisition yields deteriorate, the shortfall belongs to capital allocation; if both weaken in the same vertical despite stable end demand, the product moat itself needs revisiting.
+
 Current investor consensus and what is priced in:
 
 | Consensus view | Price/multiple impact | What it gets right | Where it could be wrong |
 |---|---|---|---|
-| VMS faces uniform AI disruption similar to horizontal SaaS | -15-30% multiple compression across category | Real exposure exists at commoditized tail (25-35%) | Treats portfolio as uniform when it's bimodal: mispricing 65-75% operationally-locked verticals |
+| VMS faces uniform AI disruption similar to horizontal SaaS | -15-30% multiple compression across category | Real exposure exists at commoditized tail (25-35%) | Treats portfolio as uniform when it's bimodal: the assumed 65–75% operationally locked share requires segment-level retention evidence |
 | Mark Leonard departure = key-man risk | -10-15% governance discount on CSU | Some risk to operating philosophy preservation | Decentralized federated model with 50+ portfolio executives operating under documented hurdles is structurally less personality-dependent than market frames |
 | Law of large numbers means CSU cannot deploy at historical IRR | -10-20% growth-rate-decay multiple compression | Real deployment ceiling exists | PEMS engineered second channel preserves small-deal discipline; AI-distressed vintage materializing |
 | Spinoffs (Topicus, Lumine) are at fair value vs consolidated parent | Spin trades at neutral multiple | Reflects vertical-pure-play premium | Spin discount to standalone-VMS-multiple is the largest in spin-out era; further spins (Vela, Volaris) likely |
@@ -249,3 +255,6 @@ Where non-consensus insights emerge:
 
 ### 2026-12-02
 - Refreshed: Q2/Q3 2026 prints integrated (CSU recurring organic 3%/4% FXN, 5% ex US healthcare; 9M closed M&A $1.61B at unfallen private multiples), FY2025 revenues corrected (CSU $11.62B, Roper $7.9B, Tyler $2.33B), Sabre ~12.7%/15% cap — weakened on the distressed-vintage leg (volume, not price), moat read unchanged (erosion is Epic consolidation, not AI)
+
+### 2026-12-09
+- CSU Q3: separated operating retention from acquisition yield; headline growth does not establish either.

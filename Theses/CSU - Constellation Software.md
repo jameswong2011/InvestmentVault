@@ -15,6 +15,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+Constellation grew Q3 revenue 19% to US$3.51bn but only 2% organically in constant currency. More tellingly, its reported FX-adjusted maintenance and other recurring growth was 2% in Q2 and 4% in Q3, below the 5% recovery explicitly required in one of those quarters. Management identifies US hospital consolidation onto larger vendor suites; a cheap niche application can lose a customer when the hospital changes ownership even if no end user volunteers to switch. [Primary disclosure](https://www.csisoftware.com/wp-content/uploads/2026/11/Q3-2026-Shareholder-Report.pdf)
+
+### Earlier underwriting and dated assumptions
+
+
 The AI-disruption sell-off (peak-to-trough -51%, recovering to -33% by May 2026) re-rated CSU from a 22.5x EV/EBITDA decade-median compounder to ~16x on the thesis that vertical market software (VMS) faces the same generative-AI extinction risk as horizontal SaaS. That framing misreads the moat: 65–75% of CSU's portfolio (Harris, Volaris, Topicus pure-VMS) sits in workflows where switching cost is operational and regulatory, not technical, and where the absolute software bill is too small for AI-native challengers to attract venture capital that would justify the multi-year rebuild required to displace incumbent. The genuine non-consensus angle is that the AI-fear narrative creates the best distressed-VMS acquisition vintage in 15 years exactly when CSU has institutionalized two new capital outlets: PEMS minority stakes (Asseco, Sabre) and accelerating spin-out economics (Topicus +38% YTD, Lumine flat at IPO price but FCF up 2.5x). Mark Leonard's September 2025 health-driven resignation and March 2026 board exit (continuing as PEMS advisor) transferred operational authority to 30-year insider Mark Miller without disrupting the decentralized six-operating-group model. Q1 2026 deployed $1.59B in 135 days, matching full-year 2025, at unchanged IRR hurdles. The risk is that organic growth is genuinely decelerating (maintenance recurring 4% FXN in Q1 2026 vs 6% Q4 2025 vs 5–6% historical average) and NOPAT ROIC has compressed from 49% (2023) to 33.5% (2024), so the model is still working but with less margin of safety than the AI-bear-takes-down-stock-50% reaction implies.
 
 ## Key Non-consensus Insights
@@ -136,9 +141,14 @@ The key competitive dynamic: CSU's IRR discipline (25–30% on small deals) mean
 
 ## Key Metrics
 
+**9 December review.** [CSU.TO price history](https://finance.yahoo.com/quote/CSU.TO/history/): CAD 3,052.76 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/CSU.TO/financials/), twelve months to 2026-09-30: operating revenue USD 13.2bn, operating income USD 2.3bn (17.4% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/CSU.TO/cash-flow/) was USD 2.8bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$65.9B | As of May 2026; 21.19M shares outstanding |
+| Market Cap | ~C$64.7bn | 8 Dec C$3,052.76 × historical 21.19m shares; currency CAD, whereas consolidated results are reported in USD. |
 | Stock Price (CSU.TO) | ~C$2,802 | -51% peak-to-trough from May 2024 peak; -33% from peak as of May 2026 |
 | EV/Revenue | ~3.7x | On TTM revenue $11.62B |
 | EV/EBITDA (forward) | ~15x | vs 10-year median 22.5x (26% below historical); -34% multiple compression vs decade-median |
@@ -165,6 +175,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (VMS seria
 
 ## Bull Case
 
+Acquisitions still create value if the price of mature assets falls faster than remaining customer cash flows. Follow the purchase-price-to-owner-earnings ratio of new vintages against their retained cash three years later; customer tenure alone cannot tell us whether the latest deal cleared the hurdle.
+
 **Multiple expansion + sustained 15%+ FCFA2S compounding = ~30%+ annualized total return over 3–5 years.**
 
 The bull case rests on three reinforcing dynamics:
@@ -180,6 +192,8 @@ The bull case rests on three reinforcing dynamics:
 **Highest-conviction bull case scenario** (probability ~25%): CSU emerges from 2026–2027 with both organic growth re-accelerated to 5%+ AND a Volaris or Vela spin-out announced. The combination triggers multiple expansion to 22x + spinoff value realization = C$4,800–5,200/share = +85–100% over 30 months = ~30% IRR.
 
 ## Bear Case
+
+C$3,052.76 implies roughly C$64.7bn of equity at the note’s 21.19m shares. A 4% equity cash yield needs C$2.59bn available to ordinary shareholders, measured in the same currency after minority interests. Treat acquisition spending required merely to replace disappearing revenue differently from discretionary expansion.
 
 **AI compresses VMS pricing power, organic growth resets to 2%, CSU becomes a 12x EV/EBITDA mid-single-digit FCFA2S compounder = mid-single-digit total return.**
 
@@ -200,6 +214,8 @@ The bear case is structural, not transient:
 **Worst-case scenario** (probability ~10%): AI threat materializes broadly, organic growth turns negative, ROIC compresses to <20%, and the spinoff premium fully unwinds. Stock trades at 10–12x EV/EBITDA on declining FCFA2S = C$1,500–1,800/share = -30% to -42% over 30 months = -15% IRR. This scenario requires (a) AI substitution materially affecting >50% of portfolio + (b) Miller's discipline failing + (c) PEMS strategy being a returns drag. Probability is low but non-trivial.
 
 ## Catalysts
+
+Track maintenance organic growth separately from acquired maintenance, particularly in healthcare where hospital consolidation is an observed competing mechanism; portfolio-wide improvement need not mean each vertical has recovered.
 
 | Catalyst | Approximate Date | Direction | Significance |
 |----------|------------------|-----------|--------------|
@@ -239,6 +255,10 @@ The bear case is structural, not transient:
 8. **Liquidity / index inclusion risk**: CSU is not in the S&P 500 (Canadian-listed); not in MSCI World mainstream indices at material weight. Institutional ownership is concentrated. A change in institutional sentiment can produce outsized price moves on relatively modest selling pressure.
 
 ## Conviction Triggers
+
+**Decision required: LOW fired as written.** The rule is disjunctive: maintenance and other recurring organic growth of ≤4% in both quarters is sufficient on its own. The [FX-adjusted quarterly series](https://www.csisoftware.com/wp-content/uploads/2026/11/Q3-2026-Shareholder-Report.pdf) shows 2% in June and 4% in September. Neither a ROIC miss nor a concession on acquisition hurdles is required. The recorded high conviction is unchanged pending owner review; the figures establish a threshold breach, not the cause of the slowdown.
+
+The ≥5% FX-neutral maintenance condition did not fire in either Q2 or Q3 (2%, 4%). That makes the original three-part HIGH test impossible as dated, irrespective of full-year capital deployed. This is an adverse data point for the rerating argument, not proof that AI caused the slowdown.
 
 ```
 → HIGH if: (a) Maintenance recurring organic growth re-accelerates to ≥5% FXN in either Q2 or Q3 2026
@@ -353,3 +373,7 @@ The bear case is structural, not transient:
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail: Leonard/autonomous-BU premium is consensus); conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Underwriting review: Q2/Q3 missed the defined maintenance-growth recovery; acquisitions explain most reported growth — conviction unchanged pending a decision on the expired HIGH condition.
+- Q3 shareholder report: ≤4% FX-adjusted maintenance growth in both specified quarters met the disjunctive LOW rule — high conviction retained pending explicit review.

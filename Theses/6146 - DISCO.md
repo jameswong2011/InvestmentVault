@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-DISCO is the closest thing semiconductors has to a true toll-booth monopoly that the market still prices as a cyclical: ~70–80% global share of wafer dicing, grinding and polishing, the mandatory back-end steps every die on Earth must pass through to be thinned and singulated, with a razor-and-blade consumables annuity (~30–35% of revenue) layered on an installed base no competitor can dislodge. The non-consensus tension is not whether DISCO is a good business (it is) but what you are actually buying: not the AI capex level (priced), but content-per-wafer compounding faster than the multiple de-rates. Every packaging architecture transition the vault already tracks independently (HBM stack height 12→16→24-Hi (each adds grind/dice passes), hybrid bonding (needs CMP-grade grinding), CoWoS→CoPoS panels (panel dicing), SiC/GaN via the Kabra laser) raises DISCO's dollar-content per wafer without it having to win a standard war or fend off a scaled rival (Accretech is ~¼ its size and a generation behind). The bear is the entry rather than the franchise. At ~48x trailing / ~34x forward earnings, on a stock whose 52-week range is ¥37,260–¥91,680, a ~60% peak-to-trough swing inside twelve months, the market has already demonstrated it treats DISCO as a high-beta AI-cycle instrument rather than a serene compounder, and there is no margin of safety at ~¥65,000. Medium conviction: a genuinely rare whole-industry monopoly with a consumables moat, diversified customers, ~70% gross margin and net cash, but bought here it is quality at a cyclical-premium price where the swing variable is hyperscaler-capex sentiment, not DISCO execution.
+9 December 2026. DISCO’s FY26 second quarter showed high AI-related shipments in both precision equipment and consumable tools. That validates wafer-processing demand but leaves the source of resilience unresolved: a blade is replaced as wafers are cut, so it can recur often without being insensitive to factory utilisation [Company disclosure](https://www.disco.co.jp/eg/ir/library/doc/film/20261022_note.pdf#page=3). Its installed base, process recipes and qualification at demanding customers favour repeat sales; a downturn in which blade and wheel consumption remains resilient would justify valuing part of that base separately from equipment orders.
 
 ## Key Non-consensus Insights
 
@@ -111,6 +111,11 @@ DISCO Corporation (founded 1937 as a grinding-wheel maker; Tokyo Stock Exchange:
 
 ## Key Metrics
 
+**9 December review.** [6146.T price history](https://finance.yahoo.com/quote/6146.T/history/): JPY 47,660 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/6146.T/financials/), twelve months to 2026-09-30: operating revenue JPY 499bn, operating income JPY 355bn (71.2% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/6146.T/cash-flow/) was JPY 172bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~¥4.40T | Price ¥65,470 (Aug 14, 2026); 52-wk range ¥37,260–¥91,680 (~60% peak-to-trough) |
@@ -128,6 +133,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier;
 
 ## Bull Case
 
+At ¥47,660 on 8 December, applying the older note’s implicit forward EPS (¥65,470 / 34.1) gives ~25×. The valuation branch of HIGH is therefore in range on the old estimate, but cannot be marked fired until a current, same-basis EPS estimate supports it; the August market-cap and EPS inputs are not a live denominator.
+
 - **The monopoly is real and widening at the leading edge.** ~70–80% dice/grind/polish; sole-source ultra-thin HBM grinding; Accretech ~¼ the size and behind. As precision requirements rise (30µm and below, hybrid-bonding flatness), the gap widens rather than narrows, and the qualification-gate flavor of the moat strengthens with each node.
 - **Content-per-wafer compounds on every AI packaging transition.** HBM 16→24-Hi, hybrid bonding, CoPoS panels, SiC/GaN Kabra: each independently raises $/wafer. DISCO grows on complexity even at flat units. Sixth straight record-shipment year is the aggregate proof.
 - **The consumables annuity de-cyclicalizes the P&L.** ~30–35% recurring, growing with the installed base, and it beat while equipment missed in Q1, the semi-cyclical-compounder reclassification (Industry-Semis #14) that would durably re-rate the multiple.
@@ -136,6 +143,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier;
 - **Valuation framework:** ~34x forward on a monopoly compounding content at ~15%+ with ~70% GM and net cash is not demanding if the annuity proves the cycle is dampened. The bull needs the de-cyclicalization to show through the next downturn.
 
 ## Bear Case
+
+A leading fab can retain its installed DISCO tools while shifting new capacity to another vendor. Consumables following equipment down would challenge the annuity even without visible share loss; blades and wheels sold per working tool matter more than installed machine count.
 
 The world where this loses money is paying a compounder multiple for a business the tape still trades as a high-beta cyclical, not the franchise breaking.
 
@@ -148,6 +157,8 @@ The world where this loses money is paying a compounder multiple for a business 
 - **Margin grind.** ~70% GM is a high bar to defend against China low-end mix and price competition; any compression pressures the earnings the multiple assumes.
 
 ## Catalysts
+
+HIGH’s operating branch needs an actual equipment-order contraction with resilient consumables plus rising 16-to-24-high content; the strong quarter does not test this. LOW needs correlated deterioration or two quarters of stalled intensity. No named leading-edge competitive displacement was verified for CLOSE.
 
 - **Q2 FYE-Mar-2027 earnings (~late Oct 2026):** shipment print vs ¥141B guide; equipment recovery vs the Q1 miss; memory/HBM mix; China OSAT trajectory (35%→30% guided). (±)
 - **Hyperscaler Q3 CY26 capex prints (Oct–Nov 2026):** set the multiple for the whole AI-semicap complex independent of DISCO execution. (±)
@@ -257,3 +268,6 @@ The world where this loses money is paying a compounder multiple for a business 
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (2 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Underwriting review: valuation trigger merits review on current EPS; the consumables downturn test remains open — conviction unchanged.

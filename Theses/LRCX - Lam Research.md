@@ -15,6 +15,11 @@ quartr_id: 3483
 
 ## Summary
 
+Lam generated $8.22bn September-quarter sales with a 40.2% adjusted operating margin and December guidance of $8.6bn ±$0.4bn. At $188.97, annualising that quarter’s $2.20 adjusted EPS yields roughly 21.5×, a useful ceiling on the apparent cheapness if the quarter is above mid-cycle. The old 2028 revenue band is no longer a demanding upside case; the investment question is how much etch and deposition content survives a wafer-start slowdown. [Primary disclosure](https://investor.lamresearch.com/content/dam/investor/image/LRCX_Exhibit_99.1_Q1_2027.pdf)
+
+### Earlier underwriting and dated assumptions
+
+
 Lam printed a record September quarter (Q1 FY27: revenue $8.22B, +54% YoY, non-GAAP gross margin 52.4%, operating margin 40.2%, EPS $2.20) and guided December to $8.6B ± $0.4B at 52.5% / 40.5%, a run-rate of ~$34B that already sits more than a quarter above the top of the 2028 Investor Day band ($25-27B revenue / 50% GM / 34-35% OM / $6-7 EPS), yet the stock has fallen from ~$332 to ~$207 (~$259B market cap) and the forward multiple from 43x to ~21.5x NTM (FY27 consensus $9.38), with beta still at 1.78, so the market is paying a cyclical multiple on what it reads as peak earnings and the debate has moved from whether the structural story is real to whether FY27 is the top. The structural legs have mostly been confirmed in the prints: Lam's served market has widened by ~4 points of WFE in three years (~$6B at this year's mid-$150B WFE) and 2026 is its third straight year of WFE outgrowth, memory has settled at 46% of systems revenue for two quarters (against 34% in the December 2025 quarter) with foundry-logic and DRAM supplying ~80% of year-to-date systems growth, the advanced packaging guide has been raised from +40% to ~+70% for CY26 on TSV etch and copper plating (SABRE 3D, plus panel-level plating shipped to 20+ customers), CSBG reached a record $2.49B (+40% YoY), and Aether dry resist has moved into high-volume HBM manufacturing with its cumulative-revenue outlook lifted to ~$2.5B by the end of the decade. The evidence against us carries the same weight: September's beat was China-flattered (China rose from 26% to 35% of revenue, roughly three-quarters of the sequential increase, and is guided 'meaningfully lower' in December), Aether still has no second named tool-of-record customer after what Archer calls 'a hard slog', management says its preliminary >$200B 2027 WFE view will not 'creep' upwards the way 2026 did, CSBG's strength rests on fabs running at ~100% utilisation, and the MATCH Act riding the December NDAA would turn the China glide into statute. We still see Lam as the etch and deposition counterparty to ASML's lithography monopoly, with content per wafer rising at every 3D transition (GAA, backside power, HBM, 384-layer-plus NAND), but at ~21.5x the forward multiple sits below the 22x line our own CLOSE trigger names for re-underwriting the position as a value cyclical, and the 27 January print (firm 2027 WFE number, China mix, March guide) is the next hard test.
 
 ## Key Non-consensus Insights
@@ -101,6 +106,11 @@ The WFE market is a five-vendor oligopoly with a non-overlapping product structu
 
 ## Key Metrics
 
+**9 December review.** [LRCX price history](https://finance.yahoo.com/quote/LRCX/history/): USD 188.97 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/LRCX/financials/), twelve months to 2026-09-30: operating revenue USD 26.1bn, operating income USD 9.65bn (37.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/LRCX/cash-flow/) was USD 6.54bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---|---|
 | Market Cap | ~$259B | Spot ~$207/share, ~1.25B shares post-split |
@@ -119,6 +129,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]], with Gate 2 reopened: Ga
 
 ## Bull Case
 
+Rising layer counts can increase tool or service spend per wafer even when memory prices plateau. Tie incremental channel etch, deposition and installed-base upgrades to adoption at a second customer; a node-specific process win diversifies the earnings base more than a rush of purchases by the first one.
+
 The 2028 IDay targets ($25-27B revenue / 50% GM / 34-35% OM / $6-7 EPS) were passed two years early, so the bull case is now that FY27's ~$35B and $9.38 are a waypoint in a supply-capped, multi-year build and the market re-rates Lam off the cyclical multiple. Drivers:
 
 - **2027 WFE confirmed above $200B on 27 January and Lam outgrows for a fourth year**: 10 tier-1 fabs come online, DRAM leads (8-10 tier-1 DRAM fabs entering install), and clean-room and component limits push the peak into 2028 instead of pulling it forward; Mizuho's CY27 revenue growth of +37% (vs ~30% consensus) proves the better guide.
@@ -134,6 +146,8 @@ The 2028 IDay targets ($25-27B revenue / 50% GM / 34-35% OM / $6-7 EPS) were pas
 
 ## Bear Case
 
+A reconciled growth bridge matters: all-equipment industry billings are a broader measure than wafer-fab equipment, and revenue above a prior long-range target can be a cyclical peak rather than proof the target was conservative. China servicing restrictions and inventory corrections can affect recurring cash as well as new-tool sales.
+
 The market is right that FY27 is the peak: Lam is a memory-heavy cyclical printing record margins at ~100% industry utilisation, and FY28 plays out as a drawdown of the FY24 kind from a much higher base:
 
 - **2027 WFE falls short of $200B and 2028 turns down**: AI spending cools after the midterms (SemiAnalysis has already cut its 2030 accelerator-capex forecast by 40%), management has said the 2027 number will not creep up as 2026's did, and tool orders peak before memory prices do, with NAND contract prices expected lower from the first half of 2027 and TrendForce seeing DRAM declines from 1Q28.
@@ -148,6 +162,8 @@ The market is right that FY27 is the peak: Lam is a memory-heavy cyclical printi
 
 ## Catalysts
 
+Compare the December range with actual shipments, customer support revenue, systems mix and regional licence restrictions. Keep an announced restriction separate from enforceable scope and foregone service revenue.
+
 | Catalyst | Approximate Date | Direction | What it signals |
 |---|---|---|---|
 | FY2027 NDAA final text and vote (MATCH Act, S.4281) | December 2026; then a 150-day (Senate) / 240-day (House) allied-alignment clock | - | Whether allied matching of US tool rules becomes statute and whether servicing of the China installed base is in scope; conference text not public at 3 Dec |
@@ -161,6 +177,7 @@ The market is right that FY27 is the peak: Lam is a memory-heavy cyclical printi
 | New long-term financial model | 27 Jan call or a 2027 investor event | +/- | 2028 IDay targets ($25-27B / 50% GM) overrun two years early; management withheld reaffirmation in July pending a new framework; gross-margin goal now mid-50s |
 | CSBG CY27 growth vs >15% guide | Quarterly through CY27 | +/- | First read on service durability as utilisation eases from ~100% |
 | Global lab-network expansion start | 2026–2031 | + (infra) | >$3B / 5yr / +>50% experiment capacity: qualification velocity, not a 2026 systems-order print |
+- **MATCH Act vote, expected mid-December 2026 (added 2026-12-09):** the Dutch trade minister is in Washington on 9–10 Dec (US) to stop the bill, which would extend US export controls to allied toolmakers' China sales and to servicing of the installed base; passage would bear on the China-revenue LOW leg, failure removes the statutory overhang. No trigger is touched before a vote. [2 sources: Reuters, NL Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
 
 ## Risks
 
@@ -189,6 +206,10 @@ The market is right that FY27 is the peak: Lam is a memory-heavy cyclical printi
 10. **2027 NAND slowdown and supply-capped WFE**: Morgan Stanley raised 2026 NAND WFE to $16B and trimmed 2027 to $22.8B (from $24B) as 2H26 shipments pulled spend forward; AMAT+LRCX+TEL NAND shipments were ~$2.7B in Q3 2026, near the $3.3B/$2.9B prior peaks, and 2027 NAND bit supply (+30%) runs ahead of demand (+23%) [1×: MS via BigGo] ([[Research/2026-11-20 - AMAT LRCX KLAC 000660 - Morgan Stanley Says 300B 2028 WFE Target May Fall Short - news]]). Sandisk plans mid- to high-teens bit growth and is 'not rushing' capacity [2 sources] ([[Research/2026-11-20 - SNDK 285A MU - Sandisk Stock Highlights 1700pct Data Center NAND Growth - news]]), so Lam's most NAND-levered leg faces slower growth in 2027 (−$1.2B industry-wide against the prior forecast) and a pricing-led pause risk into 2028 unless SLC demand lifts wafer starts above bit growth [inference]. On total WFE, the bank's ~$266–269B for 2028 is capped by tool supply (~2.5x needed for $300B), which is delivery-timing risk rather than a demand cliff. China Customs data show Singapore-origin tools flooding into Chinese hubs ($3.456B Jan–Jul 2026; CVD $1.93B, PVD $0.41B, etch $0.18B) [1× web: BigGo/SEDaily] ([[Research/2026-11-20 - 000660 AMAT LRCX KLAC - China Ramps Up HBM Equipment Imports via Singapore - news]]). The series is country of origin, so it may include US vendors' Singapore output; the risk is enforcement (a rule aimed at the route), not lost share. TSMC's new China ≤16nm halt pushes Chinese AI silicon onto SMIC, which supports China fab demand only while tools stay exportable ([[Research/2026-11-20 - TSM NVDA 000660 2454 AMAT LRCX KLAC - TSMC Tightens China AI Chip Curbs as New US Rules Close Manufacturing Loophole - news]]).
 
 ## Conviction Triggers
+
+**Decision required on the valuation branch.** At $188.97 the forward-EPS threshold for a 22× P/E is $8.59. Both the note’s $9.38 estimate and a [7 December FY27 estimate of $9.70](https://www.qddresearch.com/us/lrcx/) clear that hurdle (~20.1× and ~19.5×). The numerical CLOSE limb is therefore met on these earnings bases; confirm an explicitly matched NTM consensus and the required sector-wide derating before treating the full regime-change condition as fired. The rule calls for re-underwriting as a cyclical, not an automatic sale. Separately, [June-quarter China revenue was 26%](https://www.sec.gov/Archives/edgar/data/707549/000070754926000033/lrcx_exhibitx991xq4x2026.htm), so the >32% FY26 Q4 LOW condition did not fire even though September was higher.
+
+The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previously specified 59% mix; the first HIGH conjunction therefore failed that leg. Advanced-packaging revenue, dated WFE guidance and CSBG are three separate conditions in the alternative HIGH test, not inferable from the $8.22bn headline.
 
 → **HIGH if**: Aether wins second tool-of-record customer (TSMC, Micron, or Samsung) by Q1 CY27 AND NAND capex restart confirmed at 400-layer scale by Q3 CY26 AND Q3 FY26 mix shift (59% Foundry/Logic) holds through Q1 FY27 print. Three legs of the structural thesis confirm in sequence.
 
@@ -385,6 +406,7 @@ The market is right that FY27 is the peak: Lam is a memory-heavy cyclical printi
 - [[Research/2026-12-04 - LRCX AMAT KLAC 000660 DRAM - Semi Doped Why The MATCH Act Could Help Build Chinas ASML - video-transcript]] — Semi Doped 4 Dec (Lithos guest): MATCH Act targets ASML immersion + servicing; immersion-only China raises multi-patterning process intensity (dep/etch/overlay) [inference]; CXMT capped ~18nm on 1980i; servicing ban could seed a Chinese ASML via SMEE
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]] — Semi Doped 4 Dec: three chip bills ride the NDAA; MiniMax M4 2.74T on 1/8 GB300 FP4 compute; OpenAI revenue plateau; Nscale raise at ~half sought valuation; SEMI China $16.95B of $48.84B qtr; Kioxia buyback up to ~25% + US listing; Intel 9x-reticle packaging lead
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]] — SemiAnalysis 4 Dec: $12.58B AI-cloud business delayed/cancelled under remote-access rule; MATCH bans all DUV + TSV dep/etch for listed fabs; SK hynix Wuxi (~30% DRAM wafers) capped at 1a, Solidigm IPO delayed, V10 NAND needs MOFCOM licence; installed compute appreciates
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Log
 ### 2026-11-26
@@ -721,3 +743,8 @@ The market is right that FY27 is the peak: Lam is a memory-heavy cyclical printi
 - [[Research/2026-12-04 - LRCX AMAT KLAC 000660 DRAM - Semi Doped Why The MATCH Act Could Help Build Chinas ASML - video-transcript]]: Lithos: MATCH targets immersion scanners + ASML servicing, rest of DUV fleet can still ship; immersion-only China raises multi-patterning dep/etch/overlay intensity [inference] — challenges the simple step-down read; servicing ban could seed a self-sufficient Chinese tool stack (long-run risk) — conviction unchanged (high).
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]]: MATCH removes the allied substitute (share +) but China was $16.95B of SEMI's $48.84B quarter (absolute −); Korea nearly doubling and Wonik IPS sold out for 2027 are a non-China WFE engine — ambiguous, higher probability — conviction unchanged (high).
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]]: MATCH ranked most likely to pass/provoke Beijing; text bans every DUV tool and all TSV dep/etch for listed fabs, allies match in 150 days — China-cliff → CLOSE leg moves from tail to plausible on a 2028 horizon; offsets: servicing softened, 1–2yr lag, foreign-owned fabs exempt — conviction unchanged (high).
+
+### 2026-12-09
+- Underwriting review: quarterly run rate exceeds the old plan, but the 59% foundry/logic HIGH condition did not hold — conviction unchanged.
+- December price/earnings audit: <22× numerical CLOSE limb met on cited FY27 estimates; sector-derating and NTM-basis check outstanding — high conviction retained pending review.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote expected mid-December with installed-base servicing in scope — dated event risk for the China exposure; no trigger touched before a vote — conviction unchanged.

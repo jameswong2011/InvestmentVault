@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-nVent is a $24bn enclosure-and-fastening industrial that a 30 August 2026 X list tagged as 'Cooling' on the back of Elon Musk's claim that ~15 GW of 2027 AI compute will not energise because transformers, wiring, liquid cooling, massive chillers and complex networking are harder than finding megawatts, and we think that tag misidentifies the layer. Data-centre sales are guided above $2bn in 2026 (more than double 2025, itself doubled from ~$600m in 2024) and Systems Protection just printed a first $1.07bn quarter at 62% organic with a $2.5bn backlog, but the products that actually ship are Hoffman/Schroff cabinets, TCS manifolds, rack and row CDUs built to Google's Project Deschutes spec, Trachte control buildings and, pending a Q4 close, Maverick low- and medium-voltage switchgear, which together put about $1m of nVent content on a megawatt against Vertiv's $3.5–7m grid-to-chip stack, sit in a cooling market the vault's bottleneck note says does not bind gigawatts, and already trade at 23× 2027 earnings, the same inside-the-fence multiple [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]] called re-rated hard. Low conviction, draft: the operating print is real, the layer is not a monopoly, and the scarcity rent looks paid.
+9 December 2026. nVent completed Maverick Power on 1 October for $1.75B before customary adjustments, plus up to $550M of contingent consideration. The purchase adds electrical distribution, not liquid cooling; treating its acquired revenue as evidence that cooling is now the majority of data-centre sales would confuse what the customer orders with what management bought [Company disclosure](https://investors.nvent.com/press-releases/press-release-details/2026/nVent-Completes-Acquisition-of-Maverick-Power/default.aspx). The attraction is the ability to sell enclosures, manifolds and power distribution into a common build, with upside if the customer buys an integrated system repeatedly; presence on a qualified component list does not give nVent control of the system specification. Prior research: [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]].
 
 ## Key Non-consensus Insights
 
@@ -31,9 +31,9 @@ nVent is a $24bn enclosure-and-fastening industrial that a 30 August 2026 X list
   - **Falsifier:** two consecutive quarters of organic orders above 40% with data-centre mix still rising through 2027, which would mean 2026 was mid-cycle rather than peak growth (ties to → HIGH).
 
 - **Maverick, Trachte and Avail are buying the missing power layer at cycle-peak prices, which is the opposite of a layer monopoly.**
-  - **Consensus:** the 24 August 2026 agreement to buy Maverick Power for $1.75bn plus up to $550m of 2027–28 earnouts (~$700m of 2026 revenue, ~11.5× anticipated 2026 adjusted EBITDA, ~2.5× sales, close Q4 2026) plus Trachte ($688m, July 2024, engineered control buildings) and Avail Electrical Products Group ($975m, May 2025, ~$375m LTM revenue of enclosures, switchgear and bus) convert nVent from an enclosure vendor into a power-and-cooling platform that can take content per MW toward the Vertiv/Schneider/Eaton integrated bundle.
+  - **Consensus:** the 24 August 2026 agreement to buy Maverick Power for $1.75bn plus up to $550m of 2027–28 earnouts (~$700m of 2026 revenue, ~11.5× anticipated 2026 adjusted EBITDA, ~2.5× sales, closed 1 October 2026) plus Trachte ($688m, July 2024, engineered control buildings) and Avail Electrical Products Group ($975m, May 2025, ~$375m LTM revenue of enclosures, switchgear and bus) convert nVent from an enclosure vendor into a power-and-cooling platform that can take content per MW toward the Vertiv/Schneider/Eaton integrated bundle.
   - **Variant:** [[Sectors/Data Center Power & Cooling]] already scored nVent as NVIDIA Tier 2 (liquid manifold and cabinet) with a power-electronics gap and 'not a direct UPS/CDU competitor'; Maverick (low- and medium-voltage switchgear, switchboards, integrated modular, 900 people in Texas and Arizona) is nVent paying 11.5× EBITDA, funded with new debt, to buy the gap Schneider paid $850m (Motivair) and Eaton paid $9.5bn (Boyd) to close on the thermal side, and a 12,000-person Hoffman/ERICO company absorbing a $700m switchgear shop in the same quarter it is standing up Blaine 2 is integration risk at the point in the cycle when multiples are least forgiving, not evidence it already owns the layer.
-  - **First confirming observable [Q4 2026 close / Q1 2027]:** Maverick closes on the stated terms, nVent starts reporting a combined grey-space attach, and Systems Protection ROS holds above 22% as Maverick's mix hits the P&L.
+  - **First confirming observable [Q4 2026 close / Q1 2027]:** Maverick closed on 1 October; the remaining tests are whether nVent starts reporting a combined grey-space attach, and Systems Protection ROS holds above 22% as Maverick's mix hits the P&L.
   - **Falsifier:** close slips past Q1 2027, earnout hurdles are disclosed as requiring a 2027 order book the industry no longer has, or Systems Protection ROS compresses >200bp on mix and purchase accounting (ties to → LOW).
 
 - **Deschutes compliance is manufacturing, not standards authorship, and it is the path that commoditises the SKU nVent is scaling.**
@@ -90,7 +90,7 @@ nVent sits in the white space of the data-centre stack, on the rack and the pref
 | CDUs (row / rack) | Deschutes-compliant 2 MW class, CX121, in-rack AC/DC | Vertiv CoolChip, Schneider/Motivair, CoolIT/Ecolab, Delta, Nidec | Qualified second source; spec authored by Google |
 | TCS manifolds / cabinets | EcoPower, SC25 portfolio, Hoffman/Schroff racks | Vertiv, Schneider, Rittal | Strongest organic seat; still a component |
 | Rack PDUs | Next-gen intelligent PDUs | Vertiv Geist, Schneider/APC, Legrand Raritan | Colocation-sticky, price-pressured |
-| Grey-space buildings / bus / switchgear | Trachte, Avail EPG, Maverick (pending) | Eaton, Schneider, ABB, Powell, Siemens | Bought, not grown; Maverick is the catch-up |
+| Grey-space buildings / bus / switchgear | Trachte, Avail EPG, Maverick (closed 1 October 2026) | Eaton, Schneider, ABB, Powell, Siemens | Bought, not grown; Maverick is the catch-up |
 | UPS / 800VDC power electronics | Gap. Sector matrix: manifold/cabinet only | Vertiv, Schneider, Eaton, Delta | Maverick is LV/MV distribution, not SiC UPS |
 | Prefab MW-class halls | Trachte + Avail at ~$1m/MW | Vertiv SmartMod/MegaMod, Eaton NordicEPOD, Comfort TAS | Content, not the factory slot |
 
@@ -101,6 +101,11 @@ Density above 50 kW/rack makes liquid loops mandatory and is why data-centre sal
 Versus the live book: [[Theses/VRT - Vertiv Holdings]] is the vault's system-level expression of the same cycle (physics-plus-integration, $15bn backlog, medium conviction, monitoring); [[Theses/VICR - Vicor Corporation]] is the chip-level 48 V→0.7 V layer the 800VDC transition does not retire and is held; [[Theses/BE - Bloom Energy]] is the time-to-power arbitrage on the other side of the fence, draft/low. nVent is not a substitute for any of those three. It is a cheaper, more diversified, more M&A-dependent way to own a smaller slice of the same capex, and the tweet's 'Cooling' label is how that slice gets over-identified.
 
 ## Key Metrics
+
+**9 December review.** [NVT price history](https://finance.yahoo.com/quote/NVT/history/): USD 109.35 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/NVT/financials/), twelve months to 2026-09-30: operating revenue USD 5.29bn, operating income USD 942m (17.8% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/NVT/cash-flow/) was USD 643m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
 
 | Metric | Value | Notes |
 |--------|-------|-------|
@@ -119,16 +124,22 @@ Versus the live book: [[Theses/VRT - Vertiv Holdings]] is the vault's system-lev
 
 ## Bull Case
 
+At $109.35 on 8 December, the earlier $5.00–5.10 adjusted EPS assumption suggests ~21.7× at midpoint, conditional on reconciling the acquired earnings and new financing. Paying as much as $2.30B before adjustments means returns depend on cash generation after integration, not the boost to group revenue from consolidation.
+
 The density transition is early, not late: liquid cooling is 10–15% of data-centre cooling on Wozniak's July figure, Dell'Oro still has it going to ~75% by 2028, and every Rubin-class rack that cannot reject 300–600 kW to air pulls a TCS loop, a manifold, a CDU and a cabinet nVent already ships, so the >$2bn line can compound from a still-minority mix if hyperscaler capex holds. Blaine 2 filled in 2027, the autumn 2026 modular platform in the same RFPs as Vertiv MegaMod, and Maverick closing on time would lift content per MW from SemiAnalysis's ~$1m toward a $1.5–2m attach without a UPS socket. Electrical Connections keeps high-20s ROS as ballast, Systems Protection holds the 23% it just showed, and 32–34% organic in 2026 rolling into high-teens 2027 is enough, at a 25× through-cycle multiple on $6-plus of 2028 adjusted EPS, to support a $150–180 equity value that is roughly flat to modestly up from here. The bull has to be right that Deschutes compliance is a ticket into a still-scarce qualified set, that Maverick's earnout is hit on 2027–28 demand rather than a 2026 slot binge, and that Musk's 15 GW shows up as nVent orders rather than as transformer delays. 25× on 2028 adj. EPS of $6.20 (the June Seeking Alpha construct, written when the stock was $163 and FY26 guide was still $4.50) is ~$155, which is not a disaster from $148 and is not a 37% analyst-target upside either.
 
 ## Bear Case
+
+One contract can contain both distribution and an enclosure; assigning both the full switchgear market and a full cooling-system market overstates the sale. Check actual liquid-system content, organic order growth and Systems Protection margins on the first combined period.
 
 2026 is the growth-rate peak of a qualified-component cycle, not year two of a layer monopoly, and the equity at 29× 2026E / 23× 2027E is priced for the former to look like the latter. Organic orders have already rolled from 65% to ~30% to low double digits while the backlog stayed inside twelve months and ticked down as shipments caught up, which is what slot-reservation looks like from the inside; a 2027 hyperscaler capex guide that is merely 'up less' converts that $2.5bn into a shipment air pocket rather than into a 2028 annuity. Cooling never bound gigawatts; the 15 GW Musk said would not turn on in 2027 will fail on transformers, turbine slots, interconnect and electricians, and nVent's manifolds will ship into halls that energise later, which is a delay, not a missed monopoly rent. Google's Deschutes spec plus an 80-firm NVIDIA 800VDC list is the commoditisation path, and nVent scaling CDU capacity into that path is how a 23× multiple becomes a 16–18× electrical-products multiple (Hubbell is 27× forward on slower growth; the pre-AI nVent range was the high teens to mid-20s). Maverick at 11.5× EBITDA for $700m of switchgear, funded with new debt, with undisclosed earnouts, is cycle-peak M&A in a 12,000-person roll-up whose assets are already 63% goodwill and intangibles; if 2027 orders are not there the earnout is the good news and the $1.75bn is the bad. Put the multiple at 18× on $5.00 of 2027 EPS that does not grow, and the stock is ~$90, 40% below $148, which is the capital-goods base rate when a 30% grower is revealed as a 10% grower with a data-centre logo slide. The 2000–02 telecom-equipment analogue (Nortel/Lucent backlog evaporation 30–40%) is the wrong severity because hyperscalers fund their POs, and it is the right shape because nVent's backlog is short-dated and the order rate has already cooled.
 
 ## Catalysts
 
+The Q4 acquisition-closing leg of HIGH fired; deal-delay LOW and termination CLOSE did not. The ≥22% first combined-period return on sales, two >40% organic-order quarters and ≥50% cooling share in FY27 still need results. An agreed deal milestone does not clear a product-mix test.
+
 - **Q3 2026 earnings (late October 2026):** first test of the 32–35% organic guide against a harder two-year stack; organic orders versus the Q2 'low double digits' and any liquid-cooling dollar disclosure inside the >$2bn data-centre line are the two numbers that move this thesis.
-- **Maverick close (Q4 2026 targeted):** 8-K terms, earnout metrics if disclosed, opening net-debt print, and whether Systems Protection ROS guidance absorbs purchase accounting; a slip into 2027 is a signal on HSR or on nVent's own appetite.
+- **Maverick integration (closed 1 October 2026):** track the opening net-debt figure, earnout metrics and the first combined Systems Protection margin; regulatory clearance is no longer a pending catalyst.
 - **Modular cooling platform launch (2H 2026, 'later this fall' on the July call):** whether it shows up as a named SKU in a hyperscaler or neocloud RFP or as a slide.
 - **OCP Summit 2026 (October) and NVIDIA GTC cadence:** Deschutes revisions, 800VDC partner-list churn, and whether nVent is still 'participating' or is named on a system-level reference.
 - **Blaine 2 construction progress / 1H 2027 production:** capacity that is filled is bullish; capacity that is 'ramping through 2027' into a slower order book is the bear.
@@ -195,6 +206,7 @@ The density transition is early, not late: liquid cooling is 10–15% of data-ce
 - [[Theses/HPS.A - Hammond Power Solutions]]
 - [[Theses/PRY.MI - Prysmian]]
 - [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]] — Vik's: 600 kW–1 MW racks need advanced liquid cooling; row-level DC busways in the medium-term 800VDC stage
+- [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems: diamond chip-level thermal interface claims headroom that could avoid liquid plumbing in small inference rooms; complementary at hyperscale, vendor-reported
 
 ## Log
 ### 2026-11-26
@@ -233,3 +245,7 @@ The density transition is early, not late: liquid cooling is 10–15% of data-ce
 
 ### 2026-11-11
 - [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]]: Liquid cooling at 600 kW–1 MW racks and row-level DC busways support nVent's cooling and power-distribution content directionally; no data or name — conviction unchanged (low).
+
+### 2026-12-09
+- Underwriting review: Maverick closed; cooling mix and combined-period returns remain distinct unverified triggers — conviction unchanged.
+- [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]]: chip-level interface claims imply substitution pressure only in small rooms where facility liquid loops were never the sale — low signal, no trigger touched — conviction unchanged.

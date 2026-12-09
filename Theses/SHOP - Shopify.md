@@ -15,7 +15,7 @@ quartr_id: 4014
 
 ## Summary
 
-FY2025: $11.6B revenue (+30% YoY), $378.4B GMV, $2.0B FCF at 17% margins, first-ever $2B buyback. TTM has run on to $13.3B (+32.5%); Q2 printed $3.58B (+34%) and 18% FCF margin, and the Aug-5 beat-and-raise re-rated the stock to ~$141 / ~$181B (~74x FY26E, ~14x TTM sales). April's −29% YTD de-rate has largely reversed. Shopify's moat is an interlocking ecosystem of Shop Pay (200M+ users, 50% conversion advantage), Shopify Payments (68% GPV penetration), 16,000+ apps, Capital ($4.2B outstanding), and Audiences (up to 50% CAC reduction), creating compounding switching costs no competitor can replicate. At ~3% take rate vs marketplace peers at 10-30%, and Plus at $2,300/month vs Salesforce Commerce Cloud at $500K-$1.5M/year, Shopify holds the deepest reservoir of unharvested pricing power in enterprise software. Three dynamics drive the thesis: the Payments penetration flywheel silently expanding take rate, the agentic commerce "protocol wars" (UCP with Google vs ACP with Stripe/OpenAI) where Shopify hedges both, and whether Stripe's up-stack expansion crosses from coopetition into competition.
+Shopify merchants processed $18.1bn over Black Friday–Cyber Monday, up 24%; Shop Pay served 46% of weekend orders while AI-channel orders grew 6.6× on an undisclosed base. At $150.85 on 8 December, the case for a platform premium is retaining payments and checkout economics when discovery leaves the storefront, not extrapolating a four-day promotion into full-year GMV or treating an AI referral as an autonomous sale. [Shopify holiday results, 1 December](https://www.shopify.com/news/bfcm-data-2026)
 
 ## Key Non-consensus Insights
 
@@ -240,6 +240,11 @@ Each expansion increases the share of merchant economics Shopify captures. The t
 
 ## Key Metrics
 
+**9 December review.** [SHOP price history](https://finance.yahoo.com/quote/SHOP/history/): USD 150.85 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/SHOP/financials/), twelve months to 2026-09-30: operating revenue USD 14.2bn, operating income USD 2.56bn (18.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/SHOP/cash-flow/) was USD 2.56bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $140.88 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
@@ -278,6 +283,8 @@ Each expansion increases the share of merchant economics Shopify captures. The t
 Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (agentic commerce, payments, B2B is a high-frequency feed); Gate 2 fails at ~81x FY26E / ~15x TTM sales, where AI, payments and founder-culture are already in the multiple, so SHOP is graded on [G-7]/VLM, not a capture premium. [MC-2] 21-Apr-2026 circular: Founder Share + Class B give Lütke 40.02% of votes on ~6% of equity; C$1 salary + $35.0M 2025 boxcar options with a four-year cliff and no EPS/ROIC/product-volume metrics; 6-Mar-2026 ASDP to sell up to 1.99M Class A, no clustered open-market buys. [MC-5]/[MC-7] YE2025 10-K: 7,600 employees (8,100 YE24, 11,600 YE22) on $11.6B revenue (~$1.53M/head vs ~$1.10M YE24); Apr-2025 memo requires proof AI cannot do the work before adding headcount; GSD plus Lütke as CEO & Head of R&D is product-org past the ~5,000 matrix ceiling; the 2022–23 cut was the §4 pivot, already priced. [MC-6]/[G-10]: Deliverr ($2.1B May-2022) sold to Flexport Jun-2023; COO Nejatian left 12-Sep-2025 for Opendoor, CRO and four VPs in the same window. Trust-battery / remote-first / "right to be wrong" is consensus lore; 2025–26 artifacts are dual-class control, TSR-only boxcars, and headcount-down-revenue-up. Swing that would reopen Gate 2: a de-rate that prices only the existing business while new mines keep converting.
 
 ## Bull Case
+
+A buyer referred by an assistant can still complete checkout with Shop Pay, preserving both transaction data and merchant distribution. Repeat checkout and gross profit per merchant after payments costs would demonstrate that Shopify holds the economically useful layer even when the first interaction occurs elsewhere.
 - ~3% take rate vs 10–30% marketplace peers = the deepest reservoir of unharvested pricing power in enterprise software; each point of GPV penetration adds $150–200M
 - 2023 price test was definitive: +33% subscription increase absorbed with zero observable churn acceleration, then +25% Plus increase also absorbed: clear evidence of significant underpricing
 - Payments penetration flywheel is the real growth engine: 12 point increase in under 3 years, now at 68%, growing revenue faster than GMV with no visible price hikes
@@ -288,6 +295,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (agentic c
 - Founder-CEO with AI-first engineering culture shipping 150+ features per edition, organizational tempo that no committee-led competitor can match
 
 ## Bear Case
+
+The market can correctly anticipate rapid AI referrals yet overpay if a small channel displaces organic discovery without generating incremental GMV, or if payment processors and credit losses absorb the extra merchant revenue. Weekend totals do not disclose conversions without human approval.
 - Stripe's systematic up-stack expansion (Lemon Squeezy, ACP in ChatGPT, Managed Payments in 35+ countries, Metronome) is the only existential threat, and the revenue/finance automation suite is tracking toward $1B ARR
 - TikTok Shop tripling to $33B GMV; capturing DTC brand launches in beauty/fashion/wellness at the top of the funnel before they ever build a Shopify store: demand capture risk the storefront model cannot address
 - 90% of merchants are small businesses with avg store life of 143 days: high churn at bottom of funnel, macro-sensitive
@@ -297,6 +306,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (agentic c
 - Stock down 28.6% YTD with analyst consensus target ~$163; at ~$118, the market has already absorbed significant bearishness, limiting the magnitude of further downside catalyst
 
 ## Catalysts
+
+Track AI-completed GMV with its denominator, payments penetration, lending losses and gross profit per GMV dollar over a normal quarter. No registered trigger section; the holiday release establishes channel growth, not payments-margin expansion.
 - **Q1 2026 earnings** (expected May 2026): First quarter with full impact of AI-agent driven orders and B2B expansion to all tiers. Revenue guided at low-thirties % growth. Beat-and-raise could reverse YTD selloff
 - **Shopify Payments penetration crossing 70%**: Would confirm the flywheel continues accelerating and add $300–400M in incremental annualized revenue
 - **Enterprise pricing action**: Any further Plus or variable fee increases would demonstrate continued pricing power; even a 10% Plus increase on 47,000+ merchants = $130M+ annualized revenue
@@ -421,3 +432,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (agentic c
 
 ### 2026-12-03
 - Metrics synced: 1 clusters updated across 3 locations in 2 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap / valuation multiples reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Holiday AI-channel orders 6.6×; Shop Pay used on 46% of all orders — unchanged; retained payments economics are the test.

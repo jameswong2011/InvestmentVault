@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 sector: Product Tankers & Maritime Shipping
@@ -9,7 +9,7 @@ sector: Product Tankers & Maritime Shipping
 # Product Tankers & Maritime Shipping
 
 ## Active Theses
-- [[Theses/STNG - Scorpio Tankers]]: Scorpio Tankers (monitoring, conviction medium, not in Live Portfolio / Hormuz disruption play / fleet 90→74 by Q3-26 end / Q4-26 LR2 booked ~$181k/day / net cash $1.40B)
+- [[Theses/STNG - Scorpio Tankers]]: Scorpio Tankers (monitoring, conviction medium, not in Live Portfolio / Hormuz disruption play / 72 owned ships on 2 Dec / Q4 LR2 spot $176k/day on 71% booked / net cash $1.40B)
 
 ## Key industry questions
 - Duration is answered (nine months in, Hormuz runs ~550 non-Iranian transits a month against ~140 ships a day pre-war), so the live question is how much LR2 supply returns on reopening, when the ~69% of LR2s now trading crude or dirty cargoes can swing back into clean trades on top of ~13% BIMCO-forecast product fleet growth; underwriters rather than navies still set the timing (war-risk premia 0.125%→5%+ of hull value since Lloyd's JWC re-designated the Gulf on March 3).
@@ -63,6 +63,8 @@ sector: Product Tankers & Maritime Shipping
 
 ## Competitive dynamics
 
+Scorpio reported 72 owned tankers on 2 December, including 23 LR2s, but its Q4 fleet exposure splits even within that class: 1,040 expected spot-pool revenue days carried a $176,000/day booking rate at 71% coverage, versus 1,001 expected time-charter-out days at $32,150/day. Applying the spot number across the LR2 fleet would overstate earnings before even considering unbooked days. [Scorpio’s 2 December booking update](https://www.globenewswire.com/news-release/2026/12/02/3413766/0/en/scorpio-tankers-inc-announces-updates-on-fourth-quarter-2026-tce-rates.html).
+
 **Peer scorecard (April 2026 baseline; STNG, TORM and Hafnia rows refreshed to Q3 2026 prints where verified):**
 
 | Operator | Ticker | Fleet (product) | Avg Age | Balance Sheet | Cash Breakeven | TCE | Market Cap |
@@ -93,6 +95,7 @@ sector: Product Tankers & Maritime Shipping
 | Q2 2026 booked (STNG) | **$101,000** | $36,500 | 16% Q2 days covered (at April) |
 | Q3 2026 actual (STNG) | $55,184 (pool/spot $72,283) | $31,073 | Fleet $37,508 (Q2 peak $52,661) |
 | Q4 2026 booked (STNG, 28 Oct) | **~$181,000** | $56,000 | 44% LR2 / 47% MR days covered |
+| Q4 2026 booked (STNG, 2 Dec; spot pool only) | $176,000 | $58,000 | 71% LR2 / 80% MR days covered |
 
 **TCE underperformance paradox (Scorpio 3-10% gap vs TORM/Hafnia):** four drivers proposed in sell-side research. (1) TORM's "One TORM" fully integrated commercial-technical-chartering platform captures pool-fee leakage that Scorpio Commercial Pools shares with third-party participants. (2) TORM's older 11.3y fleet has dirty/clean flexibility and gray-edge-cargo optionality that Scorpio's young eco-fleet, vetted strictly by oil majors, cannot match. (3) Reporting windows: Scorpio's Q4-only LR2 $46K vs TORM's full-year $35,850 distorts apparent gap; multi-year normalized 3-5%. (4) Commercial pool economics: Scorpio pool fees ~3-5% of TCE distributed to ~20 third-party owners create real dilution at the publicly-reported STNG operating entity. Q3-26 blended TCE (TORM $40,102 > STNG $37,508 > Hafnia $32,708) against STNG's Q4 LR2 book of ~$181k suggests the gap now mostly reflects LR2 weight and fixture timing rather than platform quality.
 
@@ -170,6 +173,8 @@ sector: Product Tankers & Maritime Shipping
 
 ## Macro shifts
 
+The [EIA’s 8 December global oil outlook](https://www.eia.gov/outlooks/steo/report/global_oil.php) estimates Middle East shut-ins increased from 1.8m b/d in October to 3.2m b/d in November while Brent averaged $96, $28 below October. The earnings effect runs through cargoes actually lifted and distance sailed: a longer voyage creates vessel demand only if the disrupted barrel is produced and shipped, so crude-price direction alone is an unreliable freight signal.
+
 - Hormuz disruption thesis is sector-level (secular Iran tensions + OPEC+ supply dynamics); consolidated macro framework in [[Macro & Technology/Iran War Trading Playbook]].
 
 **Hormuz crisis: status at December 2026.** At April 22 the strait had been closed 53 days under the dual blockade (US blockade of Iranian ports from April 12 plus IRGC closure), ~600-700 vessels were stranded and we framed normalisation as July at the earliest. No reopening came: the June deal priced at 27% failed on the uranium redline and Iran's tolling demand ([[Research/2026-05-23 - Iran-US Peace Deal Polymarket Signal Deterioration - web-clip]]), the US blockade remains, and traffic has re-formed around a 'dark-open' strait (Lloyd's List Intelligence: 550 non-Iranian-linked transits in October, the busiest month of the war but ~18 a day against ~140 pre-war, with seven attacks in the week of 5-11 November). The President's pre-midterm no-strike pledge lapsed on 3 November, so reopening is now a post-election choice between strike, squeeze and deal, and the 2-3 quarter normalisation lag still runs from whenever that resolves.
@@ -223,11 +228,13 @@ By late 2026 Hormuz is 'dark-open' and Red Sea risk has returned with the Houthi
 
 ## Investor heuristics
 
+Compare newly fixed rates with the previous coverage-weighted print and the duration of each charter: Q4 LR2 spot bookings eased from roughly $181k to $176k as coverage rose, while MRs improved from $56k to $58k. The split argues against one freight-cycle multiple for both classes; a sustained narrowing of the LR2 premium alongside more vessels returning to clean trades would weaken the scarcity case even with disruptions still in the news.
+
 **Valuation framework.** P/NAV dominates: 0.5x (cyclical trough) - 1.5x (peak) historical band. At April 2026 TRMD/HAFN traded at 1.0-1.05x and STNG ~0.9-1.05x; by late 2026 NAVs have outrun prices (TORM ~0.85x its $39.60 September NAV, STNG at ~$78 well below Evercore's >$105 July NAV), peak earnings at a trough-like asset multiple, which is how the market prices an expected reopening. EV/EBITDA mid-cycle 4-6x forward. DCF rarely used (discount rate dominates outputs in a sector with 500% YoY earnings swings). P/Book is the deep-value metric in troughs (0.6-0.8x). NAV calculation: Clarksons, Braemar, VesselsValue (Veson Nautical), Fearnleys weekly S&P prints applied to owned-fleet schedules less net debt.
 
 **Covering broker universe is thin.** 5-11 analysts per name (vs 30-40 for mid-cap tech). Dominant: Omar Nokta (Clarksons Securities, moved from Jefferies Jan 2026), Benjamin Nolan (Stifel), Greg Lewis (BTIG, Head of Maritime), Nils Thommesen (Fearnley), BofA Securities. Thinness = slow consensus adjustment post-shock = tradable fact.
 
-**What's priced in (STNG ~$78 at 26 November 2026; $75 in April; ~$87 high in early November).** The April mid-case (normalisation 2H) was wrong on duration: STNG earned $521.9M adjusted net income in nine months (~$10.2/share on 51.1M shares) before a Q4 booked at ~$181k/day on LR2s, yet the stock is up only ~4% since April because the market keeps rolling normalisation forward a quarter at a time, so the price is a bet on reopening date cushioned by $1.4B net cash (about a third of market cap). April sell-side markers, not refreshed: BofA PT $61→$70 (Underperform), range $44-90, Nokta most bullish, Stifel-Nolan most bearish. TOP Ships at 91.2% NAV discount (March 2026) = reliable counter-indicator at extremes.
+**What's priced in (STNG ~$78 at 26 November 2026; $75 in April; ~$87 high in early November).** The April mid-case (normalisation 2H) was wrong on duration: STNG earned $521.9M adjusted net income in nine months (~$10.2/share on 51.1M shares) before Q4 LR2 spot bookings reached $176k/day on 71% coverage, yet the stock is up only ~4% since April because the market keeps rolling normalisation forward a quarter at a time, so the price is a bet on reopening date cushioned by $1.4B net cash (about a third of market cap). April sell-side markers, not refreshed: BofA PT $61→$70 (Underperform), range $44-90, Nokta most bullish, Stifel-Nolan most bearish. TOP Ships at 91.2% NAV discount (March 2026) = reliable counter-indicator at extremes.
 
 **Historical shipping stock bias.** Over 10-year windows, S&P 500 +500%; most shipping stocks underperform SPY by 2x+. Mechanism: leverage amplifies peaks but triggers bankruptcy in busts; each prior cycle (Frontline 2008, DHT 2014, STNG post-2015 rights issues) diluted shareholders in troughs, preventing peak earnings from compounding into lasting equity. BOAT ETF trailing 12m pre-Hormuz: +68.62% vs SPY +17.25%, super-cyclical asymmetry defined.
 
@@ -263,7 +270,7 @@ By late 2026 Hormuz is 'dark-open' and Red Sea risk has returned with the Houthi
 - **Triggers that fired** (hypotheses to test, not verdicts):
 	- Generalist [G-3] · mean-reversion vs trend: late-cycle signature stacked (LR2 resales at newbuild parity, ~19% orderbook, scrapping 47% below average, STNG a net seller 90→74), yet rates rose for eight months after the April asset signal; hypothesis to test is that in a supply shock the reversion clock starts at reopening.
 	- Generalist [G-10] · base rates: the Suez 1956-57 and 1967-73 analogues eased on reopening, and 2026 shares the anatomy (oil demand ~-1 mb/d alongside record earnings), so duration rather than demand sets the exit.
-	- Generalist [G-13] · price-implied expectations: sub-NAV multiples against ~$181k/day LR2 bookings price a reopening within a few quarters; the variable to get right is the reopening date plus the speed at which LR2s return to clean trades.
+	- Generalist [G-13] · price-implied expectations: sub-NAV multiples against $176k/day Q4 LR2 spot bookings price a reopening within a few quarters; the variable to get right is the reopening date plus the speed at which LR2s return to clean trades.
 	- Generalist [G-8] · capital allocation: STNG skipped buybacks below NAV and rotated sale proceeds into VLCCs at a ~25% crude orderbook; Hafnia's TORM exit is the mirror case of a bidder declining to pay peak.
 - **Disconfirming check**: the models agree the cycle is late and reopening is the exit, so the case to test hardest is the bull one; its falsifier for the bear read is a clean-trading LR2 count that stays flat through two post-reopening quarters (cannibalised LR2s staying in crude), which would mean the 2026-28 delivery wave lands without the LR2 flood.
 
@@ -301,3 +308,6 @@ By late 2026 Hormuz is 'dark-open' and Red Sea risk has returned with the Houthi
 
 ### 2026-12-02
 - Refreshed: Hormuz status to Dec-26 ('dark-open', ~550 transits/month), Q3-26 peer prints (STNG fleet 90→74, net cash $1.40B, Q4 LR2 booked ~$181k), TORM rejection of Hafnia, scrapping 47% below average, LR2 crude cannibalisation — sector view unchanged on duration, weakened on reopening: absorber is reversible LR2 swing, not scrapping
+
+### 2026-12-09
+- Scorpio 2 December bookings: updated fleet and spot coverage, separated the $176k LR2 spot rate from $32.15k time-charter days — less fleet-wide upside than the headline implies.

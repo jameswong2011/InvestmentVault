@@ -16,6 +16,11 @@ quartr_id: 11356
 
 ## Summary
 
+ASM reported €1.159bn of Q3 sales, 52% gross margin and a first material 1.4nm contribution, and projects more than €5.7bn of 2027 sales at constant currency. This is evidence of a ramp already earning revenue, while the number of new qualified layers at each foundry is still undisclosed. At €624.60 and roughly 49m shares, the market values the equity at about €30.6bn, roughly 5.4× the €5.7bn revenue reference before adjusting for net cash. [Primary disclosure](https://www.asm.com/media/bebbzlnv/20261027-asm-reports-third-quarter-2026-results.pdf)
+
+### Earlier underwriting and dated assumptions
+
+
 ASMI is mispriced as an "ALD pure-play with cyclical capex exposure" when it is structurally a process-of-record (POR) annuity business with two compounding engines (ALD + Epi) and ~$400-500M SAM expansion per logic node. The sell-side framing of "55% ALD market share" obscures the real economics: each node win locks ASMI into 5-7 years of consumables-like equipment revenue across every wafer the foundry runs at that geometry, and the 1.4nm transition (TSMC pilot H2 2026, Samsung 2027) is doubling ALD intensity per wafer through gate-all-around (GAA), backside power delivery, and dipole engineering layers. The market is pricing ASMI on ~41x LTM / ~26x forward after 2026E EPS was marked €16→€23.1: the multiple compressed on an earnings upgrade and a ~29% price fall since August, not a POR downgrade. Halo/Trillium still attack adjacencies (Mo ALD for NAND wordlines, batch ALD for spacers) rather than the HKMG stack core; N3/N2 POR annuity funds the next decade regardless of that noise. With CFET (epi-grown stacked channels) emerging as the post-GAA architecture beyond 2030, ASMI's epi franchise (currently treated as a #2 footnote behind AMAT) becomes a second compounding leg. Conviction medium pending verification of 1.4nm POR slot count.
 
 ## Key Non-consensus Insights
@@ -84,6 +89,11 @@ ASMI competes in deposition (~$22B WFE segment in 2024, growing to $30B+ by 2030
 
 ## Key Metrics
 
+**9 December review.** [ASM.AS price history](https://finance.yahoo.com/quote/ASM.AS/history/): EUR 624.60 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/ASM.AS/financials/), twelve months to 2026-06-30: operating revenue EUR 3.36bn, operating income EUR 1.01bn (30.2% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/ASM.AS/cash-flow/) was EUR 501m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | €31.0B | Spot ~€634 (2 Dec 2026); ~49.0M shares; €/$ ~1.16 |
@@ -104,13 +114,21 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (GAA/nanos
 
 ## Bull Case
 
+If 1.4nm adds steps per wafer rather than merely moving spending from an older process, both the tool opportunity and later servicing base increase. Compare ASM growth with wafer starts at the same customers and with the previous generation, holding end-market mix constant.
+
 ASMI doubles revenue from ~€3.2B (2025) to ~€6.5-7B by 2030 driven by three independent vectors: (1) **1.4nm ALD layer-count expansion** adds $400M+ SAM per major fab, with ASMI capturing 55%+ of the layer wins on existing POR; (2) **CFET architecture** (~2030+) doubles epi intensity, repositioning ASMI's epi franchise as a second ALD-class growth engine; (3) **3D DRAM transition** opens a memory-mix expansion if ASMI captures share at the 2027-2028 inflection. Operating margin expands to 36-38% on mix and operating leverage. The ASMPT stake monetizes (divestiture or consolidation) at ~$1.5B+, funding a buyback. Valuation re-rates to a process-control-style 35-40x forward earnings as the POR annuity model gets recognized. 2030 EPS €30-35; 35x = €1,050-1,225 share price (vs ~€840 today): roughly 30-50% upside over 4 years before dividends and buybacks, ~10% IRR. Asymmetry comes from the optionality stacking: each independent vector compounds, and the multiple expansion is extra.
 
 ## Bear Case
 
+A process qualification establishes an approved recipe, not a contractual entitlement to a machine for every wafer. Capacity built ahead of utilisation can front-load tools, and a technically successful ramp can still reduce investment returns if a second supplier wins marginal layers.
+
 Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 for one or more critical layers (e.g., the work-function metal stack), and AMAT's Trillium captures share in HKMG dipole engineering. ASMI's effective single-wafer ALD share compresses from ~55% to ~45-48% by 2028, and the layer-count expansion narrative breaks because ASMI is gaining fewer slots per node than the bull case requires. Simultaneously, hyperscaler capex normalizes in 2027 (compute demand growth slows; AI training infrastructure overbuilt), TSMC and Samsung pause N2/1.4nm capacity additions, and ASMI bookings decline 15-20% YoY. The MATCH Act enforcement adds a 5-8% China revenue cliff. Multiple compresses from 45x to 25x (deposition-tool average through cycle). EPS holds flat at ~€14-15 through 2029. Stock falls to €350-425 (-50% to -60% from current). The CFET narrative is real but pushed to ~2032+, deferring the epi franchise re-rating beyond the relevant investment window. ASMPT stake remains stranded as activists fail to force resolution. Bear case is not implausible: competitive intensity in ALD has risen visibly in the past 18 months, and ASMI bulls may be over-extrapolating from N3/N2 wins to 1.4nm wins that haven't been confirmed.
 
 ## Catalysts
+
+At the next node update separate repeat orders for existing layers from genuinely incremental production positions; reconcile actual shipments with the constant-currency outlook rather than treating guidance as booked revenue.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 | Date (approx.) | Event | Direction |
 |----------------|-------|-----------|
@@ -141,6 +159,8 @@ Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 fo
 **Position risk distinct from thesis risk:** Even if the thesis is correct (ASMI maintains POR share, 1.4nm wins materialize), the stock can decline sharply on hyperscaler capex headlines or sell-side downgrades unrelated to ASMI fundamentals; semicap stocks have 1.5-2x beta to the broader semiconductor cycle.
 
 ## Conviction Triggers
+
+The €5.7bn outlook and first 1.4nm sales do not establish additive slot counts at both TSMC and Samsung or ≥$500m of incremental opportunity per 100k wafer starts. An ASMPT disposal requires a closed transaction and committed use of proceeds, not speculation about strategic options.
 
 → **HIGH if** ASMI confirms 1.4nm POR slot count is incremental (not just maintained) at both TSMC and Samsung, with management quantifying SAM expansion ≥$500M per 100K WSPM (vs $400M at 2nm) by Q4 2026 earnings.
 
@@ -293,3 +313,6 @@ Lam Research's ALTUS Halo Mo ALD tool wins POR at TSMC 1.4nm or Samsung SF1.4 fo
 
 ### 2026-12-03
 - Metrics synced: 3 clusters updated across 12 locations in 7 sections (all via refreshed Key Metrics table). Largest: Forward P/E reconciled across 7 locations. Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Underwriting review: first 1.4nm sales support node adoption but not layer-level share or the full HIGH test — conviction unchanged.

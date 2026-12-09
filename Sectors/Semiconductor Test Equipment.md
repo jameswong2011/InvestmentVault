@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc, semiconductors, test-equipment, ATE, backend, ADVT, TER, COHU, HBM]
 status: draft
 sector: Semiconductor Test Equipment
@@ -24,7 +24,7 @@ sector: Semiconductor Test Equipment
 ## Active Theses
 
 - [[Theses/6857 - Advantest]]: HBM final-test monopoly (~95% share, a vault sub-segment estimate; management states ~66% of SoC overall); central expression of the HBM4 test-time step-function thesis, although FY2026 growth (guide ¥1.863T revenue, ¥967B operating profit at 51.9%) has come from SoC. Status: active (promoted 2026-08-27), conviction medium. Created 2026-05-16.
-- [[Theses/TER - Teradyne]]: Custom AI ASIC test (Compute SoC mix 10%→50% in 24 months, UltraFLEXplus shipments doubled in 9 months, vault thesis figures at May 2026); first merchant GPU win Q1 2026 breaks Advantest monopoly (the Q3 2026 release does not name the customer); HBM wafer test >50% share (Magnum EPIC, structurally distinct from Advantest HBM final test 95%); CPO test capture via Quantifi + UltraFLEXplus Zero-Overhead. Status: monitoring (moved from active in the portfolio realignment as it is not a Live Portfolio holding), conviction medium; the sector note carried it as draft until the 3 December 2026 refresh. Created 2026-05-16. Paired with ADVT as ATE duopoly long: TER as higher-beta catch-up leg at ~9x EV/Rev vs ADVT ~15x (May 2026 basis, not refreshed).
+- [[Theses/TER - Teradyne]]: Custom AI ASIC test (Compute SoC mix 10%→50% in 24 months, UltraFLEXplus shipments doubled in 9 months, vault thesis figures at May 2026); first merchant GPU win Q1 2026 breaks Advantest monopoly (the Q3 2026 release does not name the customer); HBM wafer test >50% share (Magnum EPIC, structurally distinct from Advantest HBM final test 95%); CPO test capture via Quantifi + UltraFLEXplus Zero-Overhead. Status: active, conviction medium; not a live holding. Created 2026-05-16. Paired with ADVT as ATE duopoly long: TER as higher-beta catch-up leg at ~9x EV/Rev vs ADVT ~15x (May 2026 basis, not refreshed).
 
 **Tier 2 candidates (active monitoring, not yet thesis-built):**
 - **Cohu (COHU):** Pyramid handlers + recurring contactor business (48% of Q3 2026 sales). The under-followed Tier-2 name where AI thermal-test handler density is the second-derivative growth lever, now visible in the numbers: Q3 2026 revenue $173.0M (+37% YoY), systems bookings +318%, HPC pipeline ~$1.0B annualised, 2027 growth outlook 30-40%.
@@ -45,7 +45,7 @@ sector: Semiconductor Test Equipment
 
 1. **HBM4 test time: does it scale 1.4x or 2x vs HBM3e?** Industry framing today is ~10 hours per HBM3e 8/12-Hi stack final test. HBM4 16-Hi stacks roughly double die count, add 2x bandwidth interface complexity, and require tighter thermal margin verification. Best estimates 14-18 hours per stack. If true, 2027 V93000 capacity demand step-functions roughly 60-80% above what sell-side currently models from pure HBM unit-growth assumptions, and that is the single most consequential modelling variable in the sector. Status at 3 December 2026: still uncorroborated by any company disclosure (Advantest's October call kept the CY2026 memory-tester market at the midpoint of $2.5-3.0B while SoC ran at the top of its range, ~$11.5B), Counterpoint has Rubin staying 12-Hi HBM4 rather than 16-Hi ([[Research/2026-10-10 - 000660 NVDA DRAM - Counterpoint Rubin Stays 12-Hi HBM4 Not 8 - news]]), and Teradyne notes that lower HBM stack heights mean more stacks tested per DRAM wafer supply, which pushes the demand axis from hours per stack toward stack count.
 
-2. **Advantest HBM share: does it stay ~95% through HBM5?** Advantest V93000 EXA Scale captured HBM3/3e final-test as the de facto platform. Teradyne and FORM joint-venture on wafer-level HBM test (formed 2023) was the first credible competitive response; production traction has been limited, and on 13 October 2026 Teradyne agreed a $300M non-controlling equity investment in FormFactor (expected to close in Q4 2026) to deepen the HBM, advanced-packaging and silicon-photonics collaboration ([[Research/2026-10-13 - 6857 - FormFactor Teradyne 300M Strategic HBM Test Collab - news]]). HBM5 hybrid-bonding transition (2028-2029) opens a re-qualification window: if Teradyne wins one of three memory vendors, market share normalises 75/20/5. If Advantest retains all three, the monopoly cements through 2032.
+2. **Advantest HBM share: does it stay ~95% through HBM5?** Advantest is the incumbent; its consolidated disclosures do not verify the V93000 share of stacked-device final test. Teradyne and FORM joint-venture on wafer-level HBM test (formed 2023) was the first credible competitive response; production traction has been limited, and on 13 October 2026 Teradyne agreed a $300M non-controlling equity investment in FormFactor (expected to close in Q4 2026) to deepen the HBM, advanced-packaging and silicon-photonics collaboration ([[Research/2026-10-13 - 6857 - FormFactor Teradyne 300M Strategic HBM Test Collab - news]]). HBM5 hybrid-bonding transition (2028-2029) opens a re-qualification window: if Teradyne wins one of three memory vendors, market share normalises 75/20/5. If Advantest retains all three, the monopoly cements through 2032.
 
 3. **Custom AI ASIC test platform: does Teradyne win share in compute?** Hyperscaler custom silicon (AWS Trainium, Microsoft Maia, Meta MTIA, Google TPU) test programs are split between V93000 and UltraFLEX based on which incumbent the OSAT or design-house uses. UltraFLEX retains structural advantage in mobile-derivative SoC architectures (Apple A/M-series legacy), while V93000 dominates merchant logic and HBM. The custom ASIC market is roughly 50/50 (vault estimate at May 2026); directional shifts of ±10pp per year matter materially to forward growth differential. Teradyne's Q3 2026 print gives the first dated read: SoC revenue $676M (from $843M in Q2, which management called the compute low point on order timing), compute up nearly 50% YoY, customers' dual-vendor sourcing expected to open more compute test opportunities in 2027, and a further hyperscaler ramp weighted to mid-2027. Advantest's management-stated share is ~66% of SoC test overall, and a Teradyne second-source win at Nvidia remains unconfirmed in any Q3 disclosure, so the share-break leg of the question is open rather than answered.
 
@@ -89,6 +89,8 @@ sector: Semiconductor Test Equipment
 
 ## Competitive dynamics
 
+9 December 2026. Advantest’s [28 October forecast](https://www.advantest.com/en/investors/financial-highlights/forecast/) raised expected full-year sales from ¥1.714T to ¥1.863T. The upgrade spans businesses: [its T5503HS2 memory tester](https://www.advantest.com/en/products/semiconductor-test-system/memory/t5503hs2/) supports HBM devices, while SoC testers address separate logic and system-level requirements. Neither consolidated guidance nor a wider HBM bus identifies the tool or paid tester hours on every HBM4 production flow.
+
 ### Oligopoly structure
 
 ATE is a functional duopoly between Advantest and Teradyne, with Cohu the price-disciplined #3 in adjacent handler/contactor categories. Sub-segment concentration:
@@ -96,7 +98,7 @@ ATE is a functional duopoly between Advantest and Teradyne, with Cohu the price-
 | Sub-segment | #1 Vendor (Share) | #2 Vendor (Share) | #3 / Other |
 |---|---|---|---|
 | **High-end SoC ATE** | Advantest V93000 (~55%) | Teradyne UltraFLEX (~35%) | Chroma, NI/Cohu (<10%) |
-| **HBM final test** | Advantest V93000 (~95%) | Teradyne (FORM JV, <5%) | None at production scale |
+| **HBM final test** | Advantest (prior ~95% estimate; platform split unverified) | Teradyne (FORM JV, <5%) | None at production scale |
 | **DRAM/NAND wafer test** | Teradyne Magnum (~50%) | Advantest T5000-series (~40%) | Cohu, Chinese entrants (<10%) |
 | **Microcontroller / low-pin ATE** | Teradyne J750 (~60%) | Advantest T2000 (~25%) | Chroma, Cohu (~15%) |
 | **Test handlers (thermal)** | Cohu Pyramid (~30%) | Advantest M48xx (~25%) | Aehr FOX-XP (niche), Korean Exatron (~15%) |
@@ -117,7 +119,7 @@ Shares in this table are vault sub-segment estimates set at May 2026 and have no
 
 4. **Spare parts + service annuity.** Installed base of ATE tools globally is 30,000+ Advantest + ~20,000 Teradyne systems. Service revenue (calibration, instrument cards, software updates, applications engineering) is a structurally stable double-digit annual revenue stream; Advantest service mix has risen from ~25% (2018) to ~35% (2025) as installed base ages and AI test program complexity rises.
 
-5. **HBM final test is single-vendor-locked.** SK Hynix, Samsung, and Micron all qualified Advantest V93000 EXA Scale as the HBM final test platform 2022-2024. Migrating to a competing platform would require re-qualification with all three memory customers in parallel, a 24-36 month exercise with no clear ROI given Advantest pricing remains tolerable. Effective lock-in is permanent through HBM5.
+5. **Historical concentration hypothesis for HBM final test (platform shares not publicly verified).** The earlier estimate assumed common tooling at all three memory makers; that premise still requires a customer-disclosed tool and test step. Migrating to a competing platform would require re-qualification with all three memory customers in parallel, a 24-36 month exercise with no clear ROI given Advantest pricing remains tolerable. Effective lock-in is permanent through HBM5.
 
 ### Within-segment share dynamics — where shifts actually happen
 
@@ -147,11 +149,13 @@ The HBM5 hybrid-bonding transition (2028-2029, deferred from earlier per JEDEC 2
 
 ## Product level analysis
 
+The amount of extra tester capacity needed for an HBM4 design is approximately units tested × seconds per device ÷ (effective parallel sites × productive seconds per tester), calculated separately at wafer sort, stacked-device test and at final accelerator package test. The customer’s test programme and yield determine retest and site efficiency; a wider bus alone cannot fix those terms. The platform-specific share and pricing estimates below are historical assumptions rather than customer-confirmed allocations.
+
 ### Advantest platforms
 
 | Platform | Use Case | ASP (2025) | Customer Concentration | AI Test Relevance |
 |---|---|---|---|---|
-| **V93000 EXA Scale** | High-end SoC, HBM final test, AI accelerator | $2.5-3.0M base + $0.5-1.5M instrument cards | TSMC, Samsung, SK Hynix, Micron, major hyperscalers | **Critical** — HBM monopoly platform |
+| **V93000 EXA Scale** | High-end SoC, HBM final test, AI accelerator | $2.5-3.0M base + $0.5-1.5M instrument cards | TSMC, Samsung, SK Hynix, Micron, major hyperscalers | High for advanced logic; HBM step-specific share unverified |
 | **V93000 Smart Scale** | Mid-range SoC, automotive | $1.5-2.0M | Mobile fabless, automotive | Moderate — overflow capacity |
 | **T2000** | Legacy SoC, microcontroller, low-pin | $0.8-1.2M | Chinese mobile, low-cost SoC | Low |
 | **T5000 / T5500 series** | DRAM/NAND wafer test, memory characterisation | $1.5-2.5M | All memory vendors | High — non-HBM memory |
@@ -211,7 +215,7 @@ A fully-configured EXA Scale system carries thousands of test pins and consumes 
 | Bandwidth + refresh (HBM) | Full read/write at rated speed; retention | Performance binning, reliability |
 | Repair allocation (HBM) | Identify failing rows/columns, program redundancy | Yield rescue, capacity binning |
 
-For HBM final test specifically, the V93000 executes the 8-step sequence detailed in §HBM test specifics below.
+The eight-step sequence below illustrates potential screening requirements; the production platform and allocation of steps across wafer, stack and final package depend on the customer flow.
 
 **Multi-site test = software-as-moat.** A single V93000 system tests 256-512+ devices in parallel by interleaving patterns across test sites. Multi-site efficiency is bottlenecked by software: pattern compression, parallel resource allocation, real-time pass/fail decisioning, fault isolation. IG-XL has accumulated 15-20 years of customer-specific optimisation libraries; a hyperscaler custom-silicon test program often runs to >100,000 lines of IG-XL pattern + control logic.
 
@@ -306,7 +310,7 @@ Per-unit test time approximately doubles every two generations. Combined with HB
 
 ## Macro shifts
 
-1. **AI compute capex driving HBM test demand 30-50% CAGR through 2027.** Hyperscaler 2026 capex $600-750B (per [[Sectors/Semiconductor Capital Equipment]] #6), 75% AI-directed. HBM is the gating component for AI compute deployment. Memory vendor capex (Samsung $20B, SK Hynix $20.5B, Micron $13.5B 2026) flows into Advantest V93000 final test capacity. Each $1B of HBM capex maps to roughly $200-300M of Advantest revenue across tools + services (vault estimate at May 2026). The demand curve is intact through 2026 and contested from 2027: SemiAnalysis's 13 November update cut 2029 AI accelerator capex 41% to $796B and 2030 40% to $923B, but mostly on price (logic wafer area -15%, HBM bits -12% by 2030), which on that read leaves wafer-area and test-intensity demand less exposed than Nvidia ASPs ([[Research/2026-11-19 - NVDA 000660 NBIS LRCX AMAT KLAC 6857 - SemiAnalysis Slashes AI Compute Capex Forecast 2030 Down to 923B - news]]). Nvidia's October prepayments across six back-end suppliers include a doubling of total test capacity CY2026 to CY2027 with a $1.1B KYEC US advance (high-volume production April 2027), and Advantest says supply constraints in semiconductors and advanced packaging last into 2027 ([[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]).
+1. **AI compute capex driving HBM test demand 30-50% CAGR through 2027.** Hyperscaler 2026 capex $600-750B (per [[Sectors/Semiconductor Capital Equipment]] #6), 75% AI-directed. HBM is the gating component for AI compute deployment. Memory vendor capex (Samsung $20B, SK Hynix $20.5B, Micron $13.5B 2026) includes test investment; the portion allocated to any one final-test platform is undisclosed. Each $1B of HBM capex maps to roughly $200-300M of Advantest revenue across tools + services (vault estimate at May 2026). The demand curve is intact through 2026 and contested from 2027: SemiAnalysis's 13 November update cut 2029 AI accelerator capex 41% to $796B and 2030 40% to $923B, but mostly on price (logic wafer area -15%, HBM bits -12% by 2030), which on that read leaves wafer-area and test-intensity demand less exposed than Nvidia ASPs ([[Research/2026-11-19 - NVDA 000660 NBIS LRCX AMAT KLAC 6857 - SemiAnalysis Slashes AI Compute Capex Forecast 2030 Down to 923B - news]]). Nvidia's October prepayments across six back-end suppliers include a doubling of total test capacity CY2026 to CY2027 with a $1.1B KYEC US advance (high-volume production April 2027), and Advantest says supply constraints in semiconductors and advanced packaging last into 2027 ([[Research/2026-10-22 - NVDA 6857 AEHR MRVL - Nvidia Six-Partner Prepay Push Substrates 2.5x Test 2x CPO Optics 15x - news]]).
 
 2. **Custom AI ASIC proliferation broadening SoC test TAM.** AWS Trainium 3, Microsoft Maia 200, Meta MTIA v3, Google TPU v7, Apple AJAX, Tesla Dojo 2, plus merchant accelerators (NVIDIA Rubin, AMD MI400, Intel Gaudi 4, Cerebras WSE-4, Groq LPU v2, Sohu, Tenstorrent). Each program = 6-12 months of test program development = $5-15M services revenue per program before tool shipments. Custom ASIC volume = recurring tool demand thereafter.
 
@@ -325,6 +329,8 @@ Per-unit test time approximately doubles every two generations. Combined with HB
 ---
 
 ## Investor heuristics
+
+For SK hynix, earlier screening can raise test spend per unstacked die and still cut cost per good stack by avoiding assembly around a defective die. Compare added test seconds per site with sites running in parallel, equipment utilisation and the yield saved; if more parallel testing absorbs the extra coverage, HBM unit growth need not produce the implied growth in installed tester count. A production order tied to a specific step beats a vendor share inferred from its overall AI sales.
 
 ### Consensus framing
 
@@ -356,10 +362,10 @@ The sell-side and buy-side priced the ATE complex as follows at May 2026; only t
 
 For an investor expressing the "AI test capacity is the second-derivative chokepoint" thesis with the constraint of avoiding overlap with existing vault holdings:
 
-- **Tier 1 (highest conviction)**: Initiate **Advantest (6857 JP)** thesis. Most direct expression. Pairs with [[Theses/000660 - SK Hynix]] HBM thesis. The April 2026 CY2026 guidance catalyst has resolved (three raises to ¥1.863T); the next checkpoints are Q3 orders and CY2027 V93000 bookings (January to February 2027) and any HBM4 customer disclosure of test hours.
-- **Tier 2 (asymmetric)**: Initiate **Teradyne (TER)** thesis on the Universal Robots-divestiture re-rating catalyst + custom AI ASIC under-modelling. Lower probability than Advantest but higher payoff per dollar of conviction.
+- **Tier 1 (highest conviction)**: Track the existing **Advantest (6857 JP)** thesis. Most direct expression. Pairs with [[Theses/000660 - SK Hynix]] HBM thesis. The April 2026 CY2026 guidance catalyst has resolved (three raises to ¥1.863T); the next checkpoints are Q3 orders and CY2027 V93000 bookings (January to February 2027) and any HBM4 customer disclosure of test hours.
+- **Tier 2 (asymmetric)**: Track the existing **Teradyne (TER)** thesis on the Universal Robots-divestiture re-rating catalyst + custom AI ASIC under-modelling. Lower probability than Advantest but higher payoff per dollar of conviction.
 - **Tier 3 (recurring annuity)**: Monitor **Cohu (COHU)** for contactor mix inflection. Watch quarterly contactor revenue disclosures and AI accelerator customer attribution. The original trigger (FY2026 contactor mix >55%) cannot fire on current trajectory (48% in Q3 2026); the more relevant trigger is conversion of the ~$440M in-qualification HPC pipeline into orders and Eclipse shipments scaling toward 3x 2026 in 2027.
-- **Already owned (cross-sector)**: [[Theses/FORM - FormFactor]] and [[Theses/AEHR - Aehr Test Systems]] capture the photonic/wafer test sub-cluster; no incremental position needed.
+- **Covered but not currently held**: [[Theses/FORM - FormFactor]] and [[Theses/AEHR - Aehr Test Systems]] are the existing research coverage for the photonic/wafer test sub-cluster.
 
 **Avoid / underweight**: Chinese ATE entrants (Changchuan, Huafeng, Huaxing Yuanchuang) at current scale: capability gap too wide; valuation already prices domestic substitution narrative. Chroma ATE (Taiwan): niche, lacks scale; useful watchlist not portfolio name.
 
@@ -440,6 +446,7 @@ For an investor expressing the "AI test capacity is the second-derivative chokep
 - [[Research/2026-11-27 - 000660 NVDA 2454 TSM MU NBIS - Semi Doped Daily Update November 27 - news]] — Semi Doped 27 Nov: ASE no cancellations (LEAP+test >$4B → ~$8B 2027), KYEC 2nd Singapore site; TrendForce DRAM declines from 1Q28 (bear 4Q27), demand-led; Google custom HBM5 base die via MediaTek for TPU v10; Goldman 0.5–0.75 GW China-tied capacity to re-lease (chatter); MATCH Act; InP squeeze
 - [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]] — Irrational Analysis 30 Nov: DRAM ~1x fwd P/B prices a full -20% GM bust, partial LTA survival enough for upside; discloses longs AEHR/AAOI, shorts MRVL and SNDK (long MU/short SNDK pair); unsourced Hynix N12 base-die failure claim; training-oversupply bear case
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Advantest HA1210 prober tests individual dies before chiplet stacking [2 sources: Advantest, RTTNews]
 
 ## Legacy Callouts
 
@@ -535,3 +542,7 @@ For an investor expressing the "AI test capacity is the second-derivative chokep
 ### 2026-12-08
 - [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]]: Related Research + Log. DRAM ~1x fwd P/B prices a full -20% GM bust, partial LTA survival enough for upside; discloses longs AEHR/AAOI, shorts MRVL and SNDK (long MU/short SNDK pair); unsourced Hynix N12 base-die failure claim; training-oversupply bear case
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]]: Related Research + Log. Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
+
+### 2026-12-09
+- Sector review: Separated HBM device testing from SoC systems and test seconds from installed equipment.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: die-level test before stacking supports chiplet test intensity — low signal.

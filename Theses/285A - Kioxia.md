@@ -14,7 +14,7 @@ quartr_id: 19501
 
 ## Summary
 
-¥9,644 (2 December 2026, after the 1 October 3-for-1 split), ~¥15.41T market cap, up ~1,888% from the split-adjusted ¥485 (¥1,455 pre-split) December 2024 IPO price but −74% from the split-adjusted June 22 all-time high of ¥37,567 (¥112,700 pre-split), where Kioxia briefly ranked as Japan's most valuable listed company. Kioxia invented NAND flash at Toshiba in 1987 and is the third-largest supplier globally by revenue (~14% share; YMTC matched that number in Q2 2026 unit shipments), operating through a JV with SanDisk that shares fab costs while enabling independent competition. BiCS8 (218-layer) in production; BiCS10 (332-layer) sampling in 2026, mass production 2027. The LC9 enterprise SSD (245.76TB, 32-die stack) won "Best of Show" at Flash Memory Summit 2025. Earnings have inflected to record scale: Q1 FY2026 non-GAAP operating income of ¥1.33T (75% margin) exceeded all of FY2025 in one quarter, with Q2 guided to ¥1.9T, while the stock halved on SanDisk's weak outlook and an AI-deleverage unwind. The investment case: whether Kioxia's technology leadership, capital-efficient JV structure, and position as the only major NAND supplier without conflicting HBM priorities can sustain earnings past 2027, and whether a ~2.8x forward multiple on guidance-basis earnings, which prices the H1 FY2026 run-rate as close to permanent, survives the cycle's normalization math.
+Kioxia’s ¥2.2tn repurchase authorisation is capped at 400m shares, but at ¥9,942 on 8 December the cash would buy about 221m before fees, not 400m; treasury shares can also be used in a possible US ADS offering. The economic case remains enterprise SSD mix and the conversion of peak NAND prices into cash through the next supply ramp, not a mechanical 25% reduction in share count. [Company IR announcements, 4 December](https://www.kioxia-holdings.com/en-jp/ir/news.html) · [[Research/2026-12-08 - 285A 000660 - Kioxia Shares Surge on Buyback US Listing Plans - news]]
 
 ## Key Non-consensus Insights
 
@@ -125,10 +125,15 @@ Kioxia occupies a unique competitive niche as the only major NAND supplier that:
 
 ## Key Metrics
 
+**9 December review.** [285A.T price history](https://finance.yahoo.com/quote/285A.T/history/): JPY 9,942 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/285A.T/financials/), twelve months to 2026-09-30: operating revenue JPY 5.79tn, operating income JPY 4tn (69.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/285A.T/cash-flow/) was JPY 2.55tn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | ¥9,644 | Up ~1,888% from the split-adjusted Dec 2024 IPO price of ¥485 (¥1,455 pre-split) |
-| Market Cap | ¥15.41T | As of 2 December 2026 |
+| Market Cap | ~¥15.9tn [estimate] | ¥9,942 on 8 December times the share base implied by the 2 December ¥15.41tn mark; excludes any future share repurchases. |
 | Trailing P/E | ~5.8x | Trailing earnings now include the record FY2026 quarters, so the multiple no longer reflects the LBO-era base; cheapness is peak-cycle earnings, not a low base |
 | Forward P/E | ~2.8x | Earnings inflection already in the base; ~2.8x prices the guided run-rate as near-permanent |
 | FY2025 Revenue (guided) | ¥1706.5B | +28–33% YoY |
@@ -145,6 +150,8 @@ Kioxia occupies a unique competitive niche as the only major NAND supplier that:
 Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10, HBF, GP Series, die-supply); Gate 2 fails because the −52% from the 22 Jun 2026 ¥112,700 ATH is flows/[G-3] reverse reflexivity, not psychosis that optionalities destroy capital. 6–7× forward is cycle-normalization of the NAND book. [MC-2] 24 Jun 2026 yukaisho: PSU vests 0–100% on 60-day average share price vs AGM-day baseline (no ROIC, no product volume); cash bonus is Revenue/NI/EBITDA/FCF (FY2025 common KPIs 133%). Chairman Stacy Smith ¥3,808M + ¥623M special (stock ¥3,438M); outgoing CEO Nobuo Hayasaka ¥794M. 25 Jun 2026 AGM raised RSU/PSU yen caps after a ~20× 12-month move; board table shows zero disclosed holdings. PE-era options (strike ¥1,667) left ~600 employees with >¥1B paper gain at the 22 Jun high (Nikkei, 28 Jun 2026): Bain grant, not a post-IPO ESOP. [MC-7] 15,218 headcount (31 Mar 2026), Memory + SSD + AMDC + Frontier R&D: Japanese product/functional form, no dated HBF org redesign; matches NAND node-execution, mismatches HBF-as-interface optionalities. [§4] Toshiba→Bain→IPO incomplete: Yuji Sugimoto and Masashi Suekane re-elected 25 Jun 2026 and still seated after Bain’s early-Jul cash exit (Nikkei Asia, 26 Jul 2026); SK Hynix convertible into BCPE Pangea Cayman2 (14.17%, 15% voting cap to 2028) constrains consolidation/HBF standards. CEO Hiroo Ota (1 Apr 2026) is Memory Division succession. [MC-6]/[G-10]: 17.6-year average tenure, residual PE directors, TSR-only PSU: entropy base rate not beaten. Swing variable: Bain seats replaced, and PSU/HBF org redesigned toward product-volume or ROIC.
 
 ## Bull Case
+
+If enterprise qualification limits the supply of usable bits while client pricing falls, Kioxia can preserve more margin on its mix than the blended NAND contract forecast suggests; repurchases below mid-cycle value would then amplify per-share cash generation.
 - **Technology leadership:** Inventor of NAND; BiCS/CBA architecture delivers best density-per-layer; LC9 245TB sets new enterprise SSD standard
 - **Structural supply deficit:** HBM capacity diversion by Samsung/SK Hynix constrains NAND through 2027+; 2026 fully sold out
 - **Capital efficiency:** Flash Ventures JV splits fab capex with SanDisk; neither bears full capital burden of leading-edge NAND
@@ -157,6 +164,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - **Consumer-OEM demand holds via longer contracts (added 2026-11-21):** Apple added ~$33B of manufacturing purchase obligations ($89.7B) to secure DRAM and NAND and accepted a 45–46% GM guide; IDC expects LTAs to replace short-term buying. NAND-specific figures are absent, so directional only ([[Research/2026-11-21 - 000660 SNDK 285A DRAM - Apple Boosts Manufacturing Purchase Obligations by 33 Billion to Secure Memory Supply - news]]).
 
 ## Bear Case
+
+A sub-3× multiple on near-peak earnings is a duration bet, not evidence the market expects peak profits forever. Halving those earnings roughly doubles the P/E before allowing for share changes, while reissuing treasury shares into an ADS offering could offset a portion of the repurchase.
 - **Flows reversal:** the melt-up mechanism now runs in reverse: −52% from the June 22 ¥112,700 high in seven weeks (SanDisk guidance shock −10% on Aug 6, a −16% AI-deleverage day) with leveraged ETFs and retail amplifying; the Bain overhang resolved, but the flow regime it leaves is two-sided
 - **Balance sheet risk retired at the peak:** net cash (−8% net D/E) as of June 2026, but ¥470B/yr capex plus the ¥800B buyback commit peak-cycle cash, and no memory downcycle has preserved 75–80% operating margins
 - **Cycle timing:** Memory supercycles have never sustained beyond 2–3 years; 2027 could mark the peak: contract-price growth is already decelerating (+10–15% QoQ forecast for Q3 2026 vs +55–60% in Q1)
@@ -171,6 +180,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - **Q1 2027 NAND contract turn, no visible contract cover (added 2026-11-21):** TrendForce now sees NAND contract prices flat to −5% QoQ in Q1'27 with declines widening through 2027 as Chinese cloud eSSD orders fall [1×: TrendForce via finbold.com]; SanDisk at least has NBM cover on ~half of FY27 bits, while these sources show no comparable Kioxia LTA cover, so the pure-play read-across is close to one-for-one ([[Research/2026-11-21 - SNDK 285A DRAM 000660 - Sandisk Stock Suffers a Monster Crash on TrendForce NAND Cut - news]]).
 
 ## Catalysts
+
+Measure net shares retired after any ADS issue, contracted enterprise SSD volumes and gross profit per bit after migration costs. No registered trigger section: the authorisation is neither a completed capital return nor a memory-cycle re-rating.
 - **Q4 FY2025 earnings (May 14, 2026: delivered):** FY2025 closed at ¥2,337.6B revenue (+37%) and ¥876.2B non-GAAP OP, beating guidance; superseded by the Jul 31 Q1 FY2026 print (¥1.77T revenue, ¥1.33T non-GAAP OP (75% margin), Q2 guided to ¥1.9T OP), which still missed sell-side consensus and preceded the halving
 - **BiCS10 production start:** 332-layer sampling in 2026; mass production 2027 at Kitakami Fab2
 - **Bain Capital exit below 50%: completed:** full exit early July 2026 (~$15B profit); remaining flow catalysts are the ¥800B buyback (through October 30), the October TOPIX free-float review, the 3-for-1 split (effective October 1), and the targeted spring 2027 US listing
@@ -378,6 +389,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - [[Research/2026-12-08 - 285A 000660 - Kioxia Shares Surge on Buyback US Listing Plans - news]] — Investing.com 8 Dec: ¥2.2T / 400M-share buyback (money cap binds, ~13% of float est.), treasury shares earmarked for US ADS offering; 100% surplus-cash payout; stock >70% below June high
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]] — Tom's Hardware 8 Dec: China draft export rule on bonded 3D NAND design IP; only Samsung/SK hynix named as YMTC licensees
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]] — Chip Briefing 8 Dec: Solidigm drops $45B NY fab; US NAND onshoring favours no Korean producer
+- [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
 
 ## Log
 ### 2026-11-26
@@ -731,3 +743,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (BiCS10
 - [[Research/2026-12-08 - 285A 000660 - Kioxia Shares Surge on Buyback US Listing Plans - news]]: Buyback is a capped facility partly pre-funding a US ADS, so net share shrink is below the 25% headline; confirms windfall-to-returns, not capacity — supportive capital return, watch TDnet progress and F-1 size — conviction unchanged (medium).
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]]: Beijing draft rule makes bonded-NAND IP a geopolitical lever; Kioxia not named as a YMTC licensee — limited read-through — conviction unchanged (medium).
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]]: Solidigm's NY retreat leaves Korean NAND without US front-end capacity while Kioxia gains US investor access without a US fab — mildly supportive relative read — conviction unchanged (medium).
+
+### 2026-12-09
+- 4 December repurchase and ADS notices: headline share count overstates plausible net retirement — unchanged; enterprise pricing and mid-cycle cash conversion dominate.
+- [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]]: YMTC's 13% revenue share against 16% of bits supports enterprise/QLC insulation for now; the open variable is YMTC enterprise-SSD qualification — conviction unchanged.

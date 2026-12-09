@@ -29,6 +29,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+
+LPKF now has a mid-single-digit-million-euro production order from an unnamed Asian customer for glass components used in co-packaged optics, with some delivery expected in 2026 and the remainder in Q1 2027. It proves a customer crossed from development into production in optics; it is not a named glass-core substrate line, six tools, or evidence that every customer buys the earlier €13m full-line configuration. [LPKF 16 November production order](https://www.lpkf.com/fileadmin/mediafiles/user_upload/news-and-press/press-downloads/2026/CorpNewsLPKF_Order_Advanced_Packaging_November2026_EN.pdf#page=1).
+
+### Earlier underwriting and evidence
+
 LPKF is the dominant supplier of the laser process, Laser-Induced Deep Etching (LIDE), that the entire next-generation advanced-packaging glass-substrate stack depends on for through-glass-vias (TGVs), and the consensus model under-counts the per-line content by ~3× because the Street still treats LPKF as a single-tool TGV drilling vendor when management has actually disclosed a four-step laser process line (drilling + multilayer bonding + singulation + CPO waveguide structuring) priced at ~€13M up-front plus €1.5–2M annual recurring per line. The market is pricing a binary near-term execution risk (€5.8M cash, CEO-promised "production orders by end Q2 2026" at June-4 AGM, activist shareholders demanding capital raise CEO refuses) into a stock that, if 2027 LIDE production ramp materialises on schedule, sits in the only proven LIDE-at-scale duopoly globally (LPKF + Plan Optik) with patent defence affirmed in EU (Apr-2025) + Korea (Sep-2025) for a glass-substrate end-market that Intel + Samsung + TSMC + DNP + Rapidus are simultaneously committing 5–10 year mass-production roadmaps to. Conviction is medium not high because the balance-sheet runway is thin (3–4 quarters at current burn absent a financing event), the timing distance between the equipment-vendor S-curve (LPKF needs tool orders 2026–2027) and the substrate-customer S-curve (TSMC 2028–29, Samsung 2027, Intel 2030) is wider than management's reassurance suggests, and the Solar segment cyclical collapse compounds the operating loss while the CEO is simultaneously refusing the dilution that would buy execution-time optionality.
 
 ## Key Non-consensus Insights
@@ -160,6 +165,11 @@ Per [[Sectors/Optical Networking & Photonics|Optical Networking sector]] and the
 
 ## Key Metrics
 
+**9 December review.** [LPK.DE price history](https://finance.yahoo.com/quote/LPK.DE/history/): EUR 7.98 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/LPK.DE/financials/), twelve months to 2026-09-30: operating revenue EUR 91.7m, operating income EUR -22.6m (-24.7% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/LPK.DE/cash-flow/) was EUR 3.2m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~€173.4M | At €24.80/share × ~22.55M shares (Morningstar 16-May-2026). Stock has risen >100% YTD on glass-substrate narrative; sat at €10 in late 2025 |
@@ -285,6 +295,9 @@ The single largest sensitivity is customer-line count: a 2-line difference shift
 
 ## Bull Case
 
+
+At [EUR 7.98 on 07 December](https://finance.yahoo.com/quote/LPK.DE/history/) and the earlier 22.55m-share base, indicative equity value is €180m against €60.3m nine-month sales. Successful follow-on orders could transform a business of that size before the entire substrate industry adopts glass; the relevant evidence is repeat production orders and cash collected on delivery, not the number of manufacturers running trials.
+
 The bull case requires three conditions to compound:
 
 1. **Q2 2026 LIDE production orders land at promised scale and quality.** Management committed at June-4 AGM to first production orders by end Q2. If 2+ orders materialise at named Tier-1 customers (Samsung E-M, Absolics-Intel, DNP, JNTC, or TSMC) at unit ASPs consistent with disclosed €3.5–5M LIDE-A range and unit counts implying meaningful 2027 revenue contribution (e.g., 4+ tools = €15–20M+ in 2027), the equipment-S-curve timing model validates and the multiple rerates immediately. Short squeeze on Voleon + Marshall Wace positions amplifies. Stock target €40–60 in 6 months on rerating to semicap mid-multiple (~8x P/S) on €130–150M 2027 revenue projection.
@@ -302,6 +315,9 @@ The bull case requires three conditions to compound:
 - "Picks and shovels" exposure to AI accelerator buildout without the cyclicality of substrate-vendor pricing
 
 ## Bear Case
+
+
+In the [nine-month report](https://www.lpkf.com/en/news-press/press-releases-teaser/lpkf-legt-quartalsfinanzbericht-vor), revenue fell 28.1%, group backlog ended at €31.9m and free cash flow was negative €11.7m. One multi-million-euro order can be valuable but still leave the company funding development and working capital for several quarters; purchasing shares below €15 is not the same as the company issuing equity below that price.
 
 The bear case is genuinely existential and has three independent paths to materialising:
 
@@ -322,6 +338,11 @@ The bear case is genuinely existential and has three independent paths to materi
 Combined: equity falls 60–75% from €25 to €6–10 within 18 months. The €15.81 analyst consensus PT can be read as roughly priced for items 1 (order slip) + 2 (substrate slip) but not 3 (competitive entry). The full bear case is €8–12.
 
 ## Catalysts
+
+
+The September deadline for two named customers, at least six systems and qualifying ASPs passed without the required disclosures. Management acknowledges delays alongside an earlier production follow-up, so the exact scope of the LOW order-slip leg needs reconciliation rather than assuming there were no orders. Watch Q1 delivery, collections and financing; the quoted share price alone does not fire the dilution CLOSE clause.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 **Near-term (next 90 days):**
 - **End of Q2 2026 (by 30-Jun-2026): LIDE production orders disclosure**: management committed at June-4 AGM to first production orders by Q2-end. Binary near-term setup. Possibly accompanied by named customer disclosure.
@@ -463,3 +484,6 @@ Combined: equity falls 60–75% from €25 to €6–10 within 18 months. The �
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (3 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- LPKF 16 November production order: confirmed a production win but separated the CPO application and cash timing from the unmet named-customer test — conviction unchanged; see the revised case and catalyst assessment.

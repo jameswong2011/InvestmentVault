@@ -14,6 +14,11 @@ source: Seagate FQ1 FY2027 results and earnings call (27 Oct 2026, https://web.q
 
 ## Summary
 
+
+Seagate converted $4.23bn of Q1 revenue into a 57.3% GAAP gross margin and guided December-quarter revenue to $4.8bn ±$0.1bn. HAMR lets it ship more terabytes from a manufacturing footprint without adding an equivalent number of drives; the investment question is whether Seagate keeps part of that density gain when buyers renew contracts after the current shortage. [Seagate FY27 Q1 results](https://investors.seagate.com/news/news-details/2026/Seagate-Technology-Reports-Fiscal-First-Quarter-2027-Financial-Results/).
+
+### Earlier underwriting and evidence
+
 Seagate trades at 9.0x FY28 and 6.7x FY29 consensus EPS ($65.7 and $88.5), 48% below its June high of $1,145 even as estimates rose, because the market has decided that a 57.8% gross margin in a seventy-year-old hardware industry can only be a peak, and it is pricing the stock with the memory-cycle template in which record pricing calls forth capacity with a lag and the cycle ends the way 2023 did (GAAP gross margin 10.2% in the September 2023 quarter). Our variant is that nearline exabyte supply now runs on an areal-density clock rather than a capital cycle: Seagate and Western Digital have held drive unit capacity flat since the 2023 downturn and add exabytes only as each recording generation clears hyperscaler qualification (Seagate's 4TB-per-disk Mozaic 4 ramping now, the 5TB-plus Mozaic 5 qualifying in late 2027), which makes supply growth visible years in advance, leaves a glut dependent on demand falling below a pre-announced supply path rather than on a capacity race, and makes the build-to-order contracts, which lock configuration and price roughly twelve months ahead and allocate exabytes through calendar 2028, the shock absorber the 2023 downturn lacked. We hold conviction at medium rather than high because the bear case is specific and dated: TrendForce has 2028 industry supply growth of 27.6% outrunning demand growth of 16.2%, Toshiba is spending ¥60B to double nearline output by March 2028 with a stated 30% share ambition, Western Digital's HAMR ramps in the first half of 2027, the NAND contract-price roll-over TrendForce expects from 1Q27 lowers the flash price ceiling sitting above HDD, and an allocation through 2028 is not a price through 2028. The variable we are underwriting is data-centre revenue per terabyte on calendar-2028 contracts, which Seagate negotiates during the second half of 2027 and which first shows in the October 2027 print.
 
 ## Key Non-consensus Insights
@@ -110,6 +115,11 @@ Pricing has inverted its historical direction: revenue per terabyte used to fall
 
 ## Key Metrics
 
+**9 December review.** [STX price history](https://finance.yahoo.com/quote/STX/history/): USD 513.79 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/STX/financials/), twelve months to 2026-09-30: operating revenue USD 13.8bn, operating income USD 5.59bn (40.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/STX/cash-flow/) was USD 4.16bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---|---|
 | Market Cap | $136.3B | $593.65 close, 1 Dec 2026 (FMP); ~230m shares; 52-week range $250.53–$1,145, −48% from the high |
@@ -130,6 +140,9 @@ Our assessment is that the [[Lens - Management and Culture]] lens is largely ine
 
 ## Bull Case
 
+
+At [USD 513.79 on 08 December](https://finance.yahoo.com/quote/STX/history/) on the note’s unchanged consensus EPS series of $40.34, $65.69 and $88.48, the stock is 12.7× FY27, 7.8× FY28 and 5.8× FY29. The attraction is real if dollars of gross profit per terabyte hold as exabytes grow, but these multiples use the same older estimates and do not independently verify 2028–29 earnings.
+
 - **Consensus gets delivered and the multiple stops discounting a cliff.** FMP consensus already embeds the pricing path, with revenue of $20.3B in FY27, $28.5B in FY28 and $35.2B in FY29, consistent with mid-20s% exabyte growth and low-double-digit annual gains in revenue per terabyte [est.]; the bull case does not need upgrades so much as the evidence, from calendar-2028 contract pricing, that FY28–29 earnings are a plateau rather than a peak, at which point the market's implied terminal of ~4.5x FY29 EPS becomes untenable.
 - **Reclassification from true cyclical to semi-cyclical.** Passing the 2028 balance that TrendForce forecasts without a year-on-year fall in data-centre revenue per terabyte would be the first evidence that HDD's downcycle is shallower than memory's (Industry #14), moving the multiple from ~9x peak towards 12–15x mid-cycle earnings; on FY29 consensus EPS of $88.5 that is $1,060–1,330, and on FY28's $65.7 at 14x it is ~$920 [est.].
 - **Mozaic 5 widens the cost lead into the balance.** Qualification shipments in late 2027 and volume in 2028, with 6TB per disk following, would put Seagate a full generation ahead of Western Digital's first HAMR product during exactly the period when price starts tracking the follower's cost, consistent with TrendForce's call that Seagate overtakes Western Digital at ~45% share by 2028.
@@ -138,6 +151,9 @@ Our assessment is that the [[Lens - Management and Culture]] lens is largely ine
 
 ## Bear Case
 
+
+If FY28 EPS reaches only half the earlier $65.69 forecast, the same quote represents 15.6×, roughly twice the apparent forward multiple. A customer renewing for more TB at a lower price per TB can drive shipments while absorbing much of the density benefit; compare contract pricing and margins, not exabytes alone.
+
 - **2028 is the 2012 analogue on a longer fuse.** TrendForce has 2028 supply growth of 27.6% against demand growth of 16.2%; stack Western Digital's HAMR and ePMR-60TB ramp, Toshiba's doubled Philippine output and Resonac's +31% disks on top, and calendar-2028 contracts reprice flat to down, after which 2029 contracts reset against falling NAND, revenue per terabyte falls 10–20% and gross margin reverts to 40–45% (still above every pre-2025 peak), which puts FY29 EPS near $35–45 rather than $88 and the stock at $420–540 on 12x [est.]. The 2012 Thai-flood spike, when quarterly gross margin reached 37% and the average selling price rose 22%, faded within about three quarters once supply returned.
 - **Demand deferral replays 2023.** If doubts about AI returns (the 22 October SOX sell-off, OpenAI's round re-priced from $1.4T to $1.25T pre-money on weaker demand) coincide with a cloud 'optimisation' phase, hyperscalers raise occupancy on installed drives and push out pulls for two to four quarters; build-to-order shortens the inventory leg but cannot force a customer to take delivery, and Mosley's own description of the agreements ('we could pull back') makes them flexible rather than binding. Revenue down 30–40% from peak and gross margin of 25–35% imply EPS of $15–20 and a stock of $250–400 on trough multiples of 15–20x, back to the 52-week low [est.].
 - **The flash ceiling falls before the HDD shortage ends.** NAND contract prices rolling over from 2Q27, a second hyperscaler adopting DirectFlash or high-capacity QLC for a warm object tier, and power-constrained regions favouring flash at 5–10x better terabytes per watt combine to cap HDD price increases in calendar-2029 contracts even if HDD volumes hold.
@@ -145,6 +161,11 @@ Our assessment is that the [[Lens - Management and Culture]] lens is largely ine
 - **Downside framework.** $300–450 (−25% to −50%) in a 2028 repricing, with the 2023-style deferral case at the 52-week low of ~$250 [est.].
 
 ## Catalysts
+
+
+Neither the calendar-2028 price terms nor December-2027 Mozaic 5 qualification can be tested from FY27 Q1. Watch reported data-centre revenue per TB, incremental unplanned sales and push-outs; a non-GAAP 57.8% margin is not two successive >300bp GAAP or like-for-like margin declines attributable to pricing.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **8–9 December 2026**: Wells Fargo TMT Summit (8 December) and Barclays Global Technology Conference (9 December), the first management commentary after UBS on marginal-exabyte pricing and the December-quarter exabyte step-up.
 - **10 January 2027**: expiry of China's suspension of its October 2025 rare-earth export controls (already extended once from 10 November 2026); the April 2025 dysprosium and terbium licensing stays in force either way, so a lapse would add to magnet supply risk and external component inflation.
@@ -170,7 +191,7 @@ Our assessment is that the [[Lens - Management and Culture]] lens is largely ine
 **Position risks (the thesis is right but the stock falls):**
 - **The market prices the cycle, not the print.** The stock fell 48% from its June high while FY27 estimates rose, so beats can coexist with multiple compression until the 2028 question resolves, and a 'peak margin' narrative can outlast fundamentals for several quarters.
 - **AI-sentiment correlation.** Seagate trades with the SOX and AI-capex sentiment (it fell on 22 October with GPU names), so a sector de-rating hits it regardless of storage fundamentals.
-- **Portfolio concentration.** The [[Live Portfolio]] already carries memory and storage-cycle exposure through [[Theses/000660 - SK Hynix]] (High weight), [[Theses/SNDK - SanDisk]], [[Theses/285A - Kioxia]] and the Roundhill Memory ETF (Low weight); Seagate would share their AI data-growth demand driver while differing on supply, so it diversifies the supply-side risk (HDD scarcity supports supply-forced eSSD substitution for SanDisk and Kioxia, and NAND's 2027 roll-over cuts both ways) but not the demand-side one.
+- **Portfolio concentration.** The [[Live Portfolio]] already carries memory and storage-cycle exposure through [[Theses/000660 - SK Hynix]] (Full, 25%+); [[Theses/SNDK - SanDisk]], [[Theses/285A - Kioxia]] and the Roundhill Memory ETF are comparators, not current positions. Seagate would share SK Hynix’s AI data-growth demand driver while differing on supply, so it diversifies the supply-side risk (HDD scarcity supports supply-forced eSSD substitution for SanDisk and Kioxia, and NAND's 2027 roll-over cuts both ways) but not the demand-side one.
 
 ## Conviction Triggers
 
@@ -226,3 +247,6 @@ Our assessment is that the [[Lens - Management and Culture]] lens is largely ine
 
 ### 2026-12-02
 - Initial thesis created. Conviction: medium — density-gated supply and 12-month build-to-order price locks mean a 2028 glut needs a demand shock rather than a capex race, but TrendForce's 2028 balance, Toshiba's ¥60B doubling and WD's 2027 HAMR leave CY2028 pricing unresolved; at 9x FY28 the bear is partly priced, not refuted.
+
+### 2026-12-09
+- Seagate FY27 Q1 results: recomputed the forward multiple at the latest quote and tested density economics against price per TB — conviction unchanged; see the revised case and catalyst assessment.

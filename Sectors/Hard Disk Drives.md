@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, hard-disk-drives, HDD, storage, nearline, STX]
 status: active
 sector: Hard Disk Drives
@@ -11,7 +11,7 @@ source: Seagate and Western Digital FQ1 FY2027 results and calls (Oct 2026); Sea
 
 ## Active Theses
 - [[Theses/STX - Seagate Technology]]: HAMR leader; thesis that nearline supply is now gated by areal density and twelve-month build-to-order price locks rather than by a capital cycle (status: draft; conviction: medium)
-- Adjacent theses whose bull or bear case runs through HDD supply, held in other sectors: [[Theses/SNDK - SanDisk]] and [[Theses/285A - Kioxia]] (HDD scarcity supports supply-forced eSSD substitution), [[Theses/PSTG - Pure Storage]] (DirectFlash nearline replacement, the opposite bet to STX), [[Theses/000660 - SK Hynix]] (Solidigm high-capacity QLC)
+- Adjacent theses whose bull or bear case runs through HDD supply, covered in other sectors (only SK hynix is held): [[Theses/SNDK - SanDisk]] and [[Theses/285A - Kioxia]] (HDD scarcity supports supply-forced eSSD substitution), [[Theses/PSTG - Pure Storage]] (DirectFlash nearline replacement, the opposite bet to STX), [[Theses/000660 - SK Hynix]] (Solidigm high-capacity QLC)
 
 ## Key industry questions
 - Is nearline HDD now a disciplined duopoly whose exabyte supply is gated by areal density and build-to-order contracts, or a cyclical at peak margin waiting for the 2028 supply wave TrendForce forecasts (supply +27.6%, demand +16.2%)?
@@ -57,6 +57,8 @@ HAMR qualified at every major cloud provider at 3TB per disk, AI-era demand (Cou
 | 2024–26 | Two plus a distant third | Drive makers (frozen units, build-to-order) | 57.8% (September 2026 quarter); ~60% indicated |
 
 ## Competitive dynamics
+
+9 December 2026. Seagate generated [$1.5B of free cash flow in fiscal Q1 2027](https://investors.seagate.com/news/news-details/2026/Seagate-Technology-Reports-Fiscal-First-Quarter-2027-Financial-Results/) and expects heat-assisted magnetic recording to raise capacity through areal density. More terabytes on each platter let the same factory ship more exabytes without adding heads or drives; the supplier keeps that gain only to the extent that the customer does not reclaim it through a lower price per terabyte on renewal.
 
 ### Market structure today
 
@@ -175,7 +177,9 @@ The strategic logic of almost every deal was to remove a competitor or internali
 
 ## Investor heuristics
 
-**What consensus believes and what is priced.** The market treats the HDD makers as memory cyclicals at peak margin: Seagate trades at 14.7x FY27, 9.0x FY28 and 6.7x FY29 consensus EPS ($40.3, $65.7 and $88.5) and Western Digital at 13.6x FY27 and 8.4x FY28 ($24.9 and $40.2), both roughly 50–58% below their 2026 highs even as estimates rose, with sell-side targets cut (Wells Fargo on Seagate to $865 from $1,180; TD Cowen on Western Digital to $430 from $540) and downgrades citing a 'less favourable 2027 backdrop'. At $594, Seagate's price capitalises roughly three years of consensus earnings (~$195 a share across FY27–29) and assigns ~$400 a share to everything after mid-2029, about 4.5x FY29 EPS [est.], which is a cliff assumption: the market believes FY28–29 earnings are the peak and that the 2028 supply wave (TrendForce: +27.6% against +16.2% demand) ends the cycle the way 2012 and 2023 ended.
+The relevant competitive test is the next nearline capacity award, not a flash vendor winning a design slot. [Everpure’s second top-five hyperscaler win](https://investor.everpuredata.com/news-and-events/press-releases/press-release-details/2026/Everpure-Announces-Third-Quarter-Fiscal-2027-Financial-Results/default.aspx) need not displace archive drives if flash lands in a faster tier. Watch the buyer’s actual allocation of cold exabytes, the disk price per terabyte on renewed contracts and field failure rates as HAMR density rises; rising exabytes with falling margin would challenge the claim that manufacturers retain the density dividend.
+
+**Valuation snapshot from the 2 December review, not a live quote.** The market treats the HDD makers as memory cyclicals at peak margin: Seagate trades at 14.7x FY27, 9.0x FY28 and 6.7x FY29 consensus EPS ($40.3, $65.7 and $88.5) and Western Digital at 13.6x FY27 and 8.4x FY28 ($24.9 and $40.2), both roughly 50–58% below their 2026 highs even as estimates rose, with sell-side targets cut (Wells Fargo on Seagate to $865 from $1,180; TD Cowen on Western Digital to $430 from $540) and downgrades citing a 'less favourable 2027 backdrop'. At $594, Seagate's price capitalises roughly three years of consensus earnings (~$195 a share across FY27–29) and assigns ~$400 a share to everything after mid-2029, about 4.5x FY29 EPS [est.], which is a cliff assumption: the market believes FY28–29 earnings are the peak and that the 2028 supply wave (TrendForce: +27.6% against +16.2% demand) ends the cycle the way 2012 and 2023 ended.
 
 **Where consensus could be wrong (the bull side):**
 - Supply is gated by areal density and qualification rather than by capex dollars, so the memory template's capacity race has no direct HDD analogue among the two leaders; an HDD glut needs demand to fall below a supply path everyone can already see.
@@ -204,7 +208,7 @@ The strategic logic of almost every deal was to remove a competitor or internali
 
 **Ideas for further research (not theses).** The component chain offers cleaner layer positions than the drive makers: Hoya (7741.T) is the sole glass-substrate supplier and every HAMR exabyte requires glass, which makes it a candidate for a [[Lens - Value Layer Monopoly]] study (the HDD business sits inside a larger IT segment, so the exposure needs sizing); Resonac (4004.T) is the merchant media supplier whose +31% expansion levers it to Toshiba's growth; TDK (6762.T) carries the merchant HAMR-head option; NHK Spring (5991.T) and Nidec (6594.T) are the suspension and motor chokepoints. We flag these as research leads, with no view yet on valuation or on how much of each company the HDD exposure represents.
 
-**Portfolio read.** The [[Live Portfolio]] holds memory and storage-cycle exposure through [[Theses/000660 - SK Hynix]], [[Theses/SNDK - SanDisk]], [[Theses/285A - Kioxia]] and the Roundhill Memory ETF; HDD names share the AI data-growth demand driver with these holdings while differing on supply, and HDD scarcity is itself a tailwind for SanDisk and Kioxia because it makes eSSD substitution supply-forced, whereas NAND's 2027 roll-over is a headwind for HDD pricing. [[Theses/PSTG - Pure Storage]] holds the opposite substitution claim to [[Theses/STX - Seagate Technology]], so the vault carries both sides of the flash-versus-disk bet and the two theses should be read together.
+**Portfolio read.** The [[Live Portfolio]] holds memory exposure through [[Theses/000660 - SK Hynix]]; [[Theses/SNDK - SanDisk]], [[Theses/285A - Kioxia]] and the Roundhill Memory ETF are not current positions. HDD suppliers share the data-growth demand driver with memory suppliers while differing on supply, and HDD scarcity is itself a tailwind for SanDisk and Kioxia because it makes eSSD substitution supply-forced, whereas NAND's 2027 roll-over is a headwind for HDD pricing. [[Theses/PSTG - Pure Storage]] holds the opposite substitution claim to [[Theses/STX - Seagate Technology]], so the vault carries both sides of the flash-versus-disk bet and the two theses should be read together.
 
 ## Mental Models
 - **Models applied**: [[Generalist - Overview]] (always) · [[Industry - Semiconductors]] (applied to storage hardware: the cycle, bottleneck and classification models transfer even though HDDs are not semiconductors) · [[Lens - Value Layer Monopoly]] · [[Lens - Automation & AI Readiness]]
@@ -243,3 +247,6 @@ The strategic logic of almost every deal was to remove a competitor or internali
 ## Log
 ### 2026-12-02
 - Sector note created by /thesis STX — first thesis in this sector; full analytical build at user request (companion HDD industry note) rather than scaffold-only.
+
+### 2026-12-09
+- Sector review: Rebased the HAMR read on realised price per terabyte and where flash actually displaces cold capacity.

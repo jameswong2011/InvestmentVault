@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-The moat and the legal liability are now the same asset, and the market stopped pricing the liability at the exact moment a jury confirmed it. LYV traded ~$70–90 in 2024 on breakup fear; at ~$183 (July 2026, an all-time high, ~$42.6B market cap, ~18x EV/AOI) it prices the March 2026 Trump-DOJ settlement (15% fee cap, 13 amphitheater divestitures, no breakup) as the operative outcome and declares antitrust risk "fading." That narrative ignores that on April 15, 2026 a federal jury (33 states + DC, who rejected the settlement) found Live Nation an illegal monopoly on **all** counts, and the remedy phase before Judge Subramanian has structural separation of Ticketmaster explicitly on the table. The market has collapsed a genuinely bimodal outcome to a point estimate. Underneath the legal noise sits a compounding, AI-agnostic experiential-demand machine: FY2025 revenue $25.2B (+9%), AOI $2.4B (+10%), record Q1-2026 deferred revenue $6.6B (+22%), international fan count exceeding US for the first time, with ~90% of profit in the 37%-margin Ticketing toll and 64%-margin Sponsorship layers, not the 3%-margin Concerts volume the market anchors on. This is an event-driven special situation, not a clean compounder mispricing: the layer analysis is worthless without the remedy-phase handicap attached.
+9 December 2026. Live Nation reports Q3 attendance up 19% and 170M tickets sold through October. That strengthens the case for international promotion inventory and sponsorship sales but does not settle how much Ticketmaster can earn on each ticket if a remedy changes exclusive venue contracting [Company disclosure](https://news.livenationentertainment.com/news/live-nation-entertainment-reports-third-quarter-2026-results). Control of promotion, venues and ticketing makes a tour easier to route and a venue harder for a rival to win. Those same contractual links are what a legal remedy could weaken, so market share and legal exposure must be valued together.
 
 ## Key Non-consensus Insights
 
@@ -81,6 +81,11 @@ The choice of ticketer is rarely the organizer's; it is the venue's corporate af
 
 ## Key Metrics
 
+**9 December review.** [LYV price history](https://finance.yahoo.com/quote/LYV/history/): USD 192.35 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/LYV/financials/), twelve months to 2026-09-30: operating revenue USD 27.9bn, operating income USD 893m (3.2% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/LYV/cash-flow/) was USD 838m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$42.5B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
@@ -97,13 +102,19 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (live/Ticke
 
 ## Bull Case
 
+At $192.35 on 8 December versus the $183 July reference, a higher equity value still depends on retaining high-margin ticketing cash flow. A credible sum-of-parts should assign the intercompany ticketing economics once, deduct standalone costs and reserve for remedies; concert attendance is not the correct denominator for a ticketing multiple.
+
 The regulatory tail resolves benign (behavioral-only remedy or a settlement-anchored outcome), removing the overhang while the operational flywheel compounds through it. Drivers: (1) double-digit AOI growth continues on record $6.6B deferred revenue, 85%+ of 2026 large-venue shows already booked, and 107M+ tickets sold (+11%) by April; (2) Sponsorship & Advertising (64% margin, +11%, >70% pre-booked, +21% AOI in Q1 2026) compounds as the highest-quality, least-regulated layer; (3) international inflects (fan count exceeded US for the first time in 2025; Latin America "on fire") with Venue Nation adding 5–7M incremental fans/year at attractive onsite economics; (4) the 15% fee cap proves non-binding and open-ticketing proves cosmetic (venue inertia re-forms exclusivity, as it did post-2010). Framework: at ~18x EV/AOI on ~$2.4B AOI growing double-digits, mid-teens forward AOI CAGR + modest multiple support gets to Wells Fargo's $222 (~+20%). **The convex upside is the inverted-payoff scenario:** if structural separation IS ordered, a standalone 37%-margin Ticketmaster re-rates to a payments/exchange multiple and a standalone Concerts/Venue Nation is valued for its 64%-margin sponsorship and onsite economics: SOTP > bundle, turning the feared event into the catalyst. Cheaper still via the Liberty Live NAV discount.
 
 ## Bear Case
 
+The [Q3 filing](https://investors.livenationentertainment.com/sec-filings/quarterly-reports/content/0001335258-26-000053/0001335258-26-000053.pdf#page=19) distinguished the state jury verdict from a final remedy and recorded $450M for the nine months as an estimate, not a cap on losses. A remedy weakening exclusivity can matter more over several renewal cycles than the first cash fine.
+
 You are paying an all-time-high, full multiple (~18x EV/AOI, 20x EV/EBITDA vs 17.7x 10Y median) for a business whose central moat a federal jury just ruled an illegal monopoly, and the easy money (the recovery from 2024's $70–90 breakup fear) is already made. The world where this loses money: (1) Judge Subramanian orders structural separation and it survives appeal on terms that impair both halves: Concerts loses guaranteed ticketing volume, Ticketmaster loses content leverage over venues, and the flywheel's self-reinforcement (the entire basis of the 37%/64% margins) unwinds; SOTP turns out value-destructive because the dis-synergy exceeds the multiple cleanup, and the stock spends years under a divestiture-and-appeal cloud. (2) Short of a breakup, the 15% fee cap + open-ticketing bite harder than guided: Ticketing AOI margin compresses 300–500bps with no offset, while a post-2022–2024 experiential-demand rollover (fee fatigue, mid-tier softening already visible) turns the [G-3] "durable trend" into a mean-reverting boom; fan attendance flattens or declines, and double-digit AOI growth evaporates. (3) The GAAP/FCF noise is real, not cosmetic: a $450M legal accrual already flipped Q1 2026 to an operating loss; the $280M DOJ fund and open-ended state damages ($1.72/ticket × billions of tickets is a large number) are cash and headline drags. At a full multiple with a live bimodal legal tail, the base rate for "monopolist at an all-time high the quarter after a liability verdict" is not kind. A credible DCF bear pins fair value at $93–124: 30–50% downside.
 
 ## Catalysts
+
+A liability verdict is not approval of the federal settlement or a state separation order. Neither the behavioural-only plus >33% Ticketing margin branch nor the structural order plus credible standalone valuation branch was confirmed from the reviewed materials. Verify the court order and actual venue renewals before changing the rating.
 
 - **Aug 4, 2026: Q2 2026 earnings.** First clean read on the 15% fee cap's ticketing-margin impact, summer-season demand, and deferred-revenue trajectory. (+/−)
 - **2H 2026 into 2027: DOJ settlement Tunney Act review.** 60-day public comment period opened ~July 2026; Judge Subramanian can approve, demand changes, or reject as too lenient (lawmakers are pressing for rejection). Could take up to a year. (+/−)
@@ -222,3 +233,5 @@ You are paying an all-time-high, full multiple (~18x EV/AOI, 20x EV/EBITDA vs 17
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 1 fail: live/TM optionalities legally capped; Gate 2 fail: ATH prices the pipeline); Rapino 2027 succession remains the org swing. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
 
+### 2026-12-09
+- Underwriting review: separated venue economics and accrued damages from an unconfirmed structural remedy — conviction unchanged.

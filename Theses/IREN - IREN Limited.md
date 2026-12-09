@@ -13,6 +13,11 @@ key_metrics_last_refreshed: 2026-11-26
 # IREN - IREN Limited
 
 ## Summary
+
+Microsoft accepted Horizon 1 and operating AI-cloud ARR reached $1bn, with Q1 AI-cloud revenue of about $200m. The first delivery proves conversion from a powered site into a paying customer, but IREN also identified $15bn of remaining planned FY27 capex. Capital raised per additional billable MW matters more to shareholders than the growing count of development-stage GW. [IREN Q1 FY27 results and share filings](https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm).
+
+### Earlier underwriting and evidence
+
 The market prices IREN in one of two wrong buckets: a levered NVIDIA-derivative GPU-renter (like [[Theses/CRWV - CoreWeave]]), or a Bitcoin miner about to revert to commodity power-arbitrage multiples; both pin the durable asset in the wrong place. IREN's mispriced layer is the **5.8 GW of self-developed, self-owned, grid-interconnected power + land + energized liquid-cooled shell** it built cheaply during the Bitcoin era, now the exact toll layer the AI build is bottlenecked on. Vertical ownership of that layer produces ~90% AI-cloud gross margins and an estimated ~85% project EBITDA on the Microsoft contract, structurally above the lease-and-DDTL neocloud model, and, as the vault's own hedge note concedes, makes IREN a "poor short" and an anti-hedge that can re-rate up in a GPU-supply shock. That asymmetry (revert-to-power-arbitrage floor beneath, power-scarcity convexity above) is the whole thesis. The catch is the path: a ~$21 B estimated funding gap to build the pipeline out, inside the AI-capex "fragile tranche," against a probable 2028–29 digestion. This is a downside-bounded, dilution-exposed convex bet ([[Generalist - Overview]] [G-9] barbell tail), not a core compounder, hence **medium conviction, draft**.
 
 ## Key Non-consensus Insights
@@ -92,6 +97,11 @@ IREN sits in the neocloud / GPU-as-a-Service layer the vault rates **structurall
 IREN is the only operator that pairs the landlord's durable owned-power base with the full-stack operator's GPU-cloud revenue capture, the core of the variant thesis, and its core risk (it inherits both the floor and the melting layer). **Value-chain leverage** sits with NVIDIA (silicon + allocation + now an IREN equity holder via the $2.1 B option; the vendor-financing flywheel now includes IREN) and with whoever controls interconnected power. On the second axis IREN has genuine leverage: its 5.8 GW pipeline (Childress 750 MW live-and-building; Sweetwater 2 GW; BC hydro) was interconnected during the Bitcoin era, ahead of the 24–48-month queues hyperscalers now face, the binding 2026–2030 constraint per [[Sectors/Data Center Power & Cooling]] and [[Industry - Semiconductors]] #1 (the bottleneck is the pricing power). The structural long-term risk is hyperscaler ASIC in-housing (MAIA/Trainium/TPU) compressing merchant-GPU demand to specialty workloads beyond 2027, and the macro digestion below.
 
 ## Key Metrics
+
+**9 December review.** [IREN price history](https://finance.yahoo.com/quote/IREN/history/): USD 13.35 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/IREN/financials/), twelve months to 2026-09-30: operating revenue USD 695m, operating income USD -511m (-73.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/IREN/cash-flow/) was USD -6.57bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$5.0B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
@@ -107,6 +117,9 @@ IREN is the only operator that pairs the landlord's durable owned-power base wit
 Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-era interconnect is a high-frequency HPC/AI optionality feed; 5 Feb 2024 Poolside H100, after an Aug 2023 GPU buy, is the dated [MC-1] recognition). Gate 2 is partial: signed Microsoft/NVIDIA ARR is in the multiple; remaining GW and the ~$21 B funding path are priced as capital destruction (22–26% short; ~20% July 2026 drawdown after the grant). [MC-2] brothers Daniel and Will Roberts (co-founders 2018, co-CEOs) hold 2.3% ordinary each plus 15× B-class super-votes, 35.4% combined vote (FY25 10-K, 15 Aug 2025); Founder Directors exempt from annual election, B-class redeemable 17 Nov 2033. FY25 DEF 14A: 93% of co-CEO target pay at-risk, 67% PRSU (price hurdles from $12.62) / 33% TRSU, no ROIC, EPS, or product-volume metric. 30 Jun 2026 8-K granted 9,099,328 time-based RSUs each (4-year vest + 2-year hold through FY33), ~3% stake per founder across 2025+2026 awards (Chair DEFA14A, 8 Jul 2026), after a May 2025 conversion of failed-hurdle PRSUs to time-based. [MC-2] anti-catalyst: 11 Sep 2025 Form 4, each brother sold 1,000,000 shares at $33.13; no clustered open-market buys. [MC-7] 257 employees at 30 Jun 2025 plus ~200 contractors: founder-operator, well under the ~5,000 heuristic; CODM is Will Roberts. [MC-6]/[G-10]: entropy is not the issue at this scale; the adversary is miner-to-HPC capital destruction via dilution. Swing variable: FY26 AGM say-on-pay and contracted-only build discipline, whether the 2026 grant is a §4 duration redesign or extraction after the run.
 
 ## Bull Case
+
+At [USD 13.35 on 08 December](https://finance.yahoo.com/quote/IREN/history/), multiplied by 424.36m ordinary shares at 30 October, equity value is roughly $5.67bn before subsequent issuance; that is about 5.7× operating AI ARR on a rough equity-only comparison, not EV/sales, and assigns no separate value to mining assets. Timely delivery of the remaining Microsoft phases without a commensurate increase in shares would improve that comparison.
+
 - **Power scarcity is the real AI bottleneck and IREN owns 5.8 GW of it ahead of the queue.** If even ~2–2.5 GW of the pipeline converts to AI cloud at Microsoft-like economics (~85% project EBITDA), the ARR and eventual FCF ramp dwarfs the current ~$14–15 B EV. The pipeline is a stack of cheap options on the exact scarce input every hyperscaler is short.
 - **Best-in-class unit economics.** ~90% AI gross margin and ~$0.033/kWh owned power give IREN a durable cost lead over lease-and-DDTL peers; the same GPU-hour throws off more contribution and self-funds more of the build.
 - **Validation from the two parties that matter.** Microsoft ($9.7 B, 20% prepaid per tranche) de-risks demand; NVIDIA ($3.4 B services + $2.1 B equity right + up to 5 GW DSX partnership, Sweetwater as flagship) places IREN inside the allocation flywheel that gates the whole sector.
@@ -114,6 +127,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 - **Convex optionality.** GPU-supply shock re-rates the installed fleet + owned power up (the anti-hedge property); residual Bitcoin and 5 GW of un-monetized power are free options.
 
 ## Bear Case
+
+For the six months to 30 October, shares rose from [357.38m](https://www.sec.gov/Archives/edgar/data/1878848/000187884826000026/iren-20260331.htm) to [424.36m](https://irisenergy.gcs-web.com/static-files/67ed720a-021d-471a-8d9c-ea109edec817#page=51), up 18.7%. Repeating that rate would dilute the benefit of a successful site handover, and an announced financing target or customer advance is not the same as secured cash at the parent.
+
 - **The ~$21 B funding gap is the thesis-killer.** Building the pipeline requires capital an order of magnitude above cash on hand. With 357 M shares already out, converts striking ~$70–73 (capped calls only help above $110), and deeply negative FCF, the realistic path is serial dilution and more debt: value destruction even if every GPU stays useful ([[Macro & Technology/Sustainability of AI Capex]]: neoclouds are the fragile, leverage-maxed tranche; the correction lands here first).
 - **The GPU layer still melts.** Full-stack means IREN owns the depreciating asset. If re-rents compress >30% or utilization gaps open (the sector's H100 spot rates already fell 50–70% from peak), the vertical-integration margin edge is eaten by amortization on a $5.8 B Dell GPU bill.
 - **Counterparty consolidation.** Microsoft + NVIDIA underwrite most of the backlog: the Lucent/Nortel 1999–2001 shape. A single 25–30% hyperscaler capex trim (historically routine) impairs contracted ARR overnight; there is no diversified franchise cash flow to absorb it.
@@ -121,6 +137,11 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 - **Governance + Bitcoin overhang.** Founder RSU awards and dilution optics (nine-session selloff) plus residual BTC price exposure inside the funding plan add idiosyncratic downside; Q3 missed consensus revenue by 34%. The floor exists but may sit well below today's EV; "bounded" is not "close."
 
 ## Catalysts
+
+The latest matched six-month share-count window does not clear the >20% LOW threshold, but the [June–December 2025 filing](https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/iren-20251231.htm) shows 258.10m to 332.28m (+28.7%), a historical breach predating this thesis. Flag the wording ‘any’ for review rather than treating it as a new trigger. Horizon 1 alone does not meet >1 GW sustained >80% project EBITDA and the financing condition for HIGH.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
+
 - **2026-09-16**: Q4/FY26 earnings: first read on AI-cloud project EBITDA at scale, funding plan, dilution guidance, BTC wind-down pace. (positive/negative)
 - **H2 2026**: Childress Horizon 1–4 GB300 delivery cadence for Microsoft; each tranche prepayment (20%) is a demand-confirmation datapoint. (positive)
 - **2026–2027**: Sweetwater 1 (1.4 GW) energization + NVIDIA DSX flagship buildout; on-schedule = the "ahead of the queue" proof. (positive)
@@ -312,3 +333,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (miner-
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]]: Named in BI's financing-led neocloud cut cohort — challenges funding assumptions — conviction unchanged (medium).
 - [[Research/2026-12-08 - CRWV NBIS - CoreWeave Slides After 3B Jane Street Rescue Financing Premium Really Discount - news]]: Same basket read-through as NBIS; peer dilution terms transmit to the multiple — challenges — conviction unchanged (medium).
 - [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]]: In BI's financing-led cut universe; Microsoft neocloud reassessment a concentration risk — challenges — conviction unchanged (medium).
+
+### 2026-12-09
+- IREN Q1 FY27 results and share filings: marked the first accepted site, calculated observed dilution and separated historical from new trigger evidence — conviction unchanged; see the revised case and catalyst assessment.
+- Cross-thesis signal via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: rent-level assumption contradicted at the margin by NBIS/CRWV evidence — ~300 MW of neocloud capacity serving Chinese tenants needs a licence, exemption or new tenant by ~mid-Feb 2027 and may re-enter as non-China supply (offset: CoreWeave reports older-GPU pricing +30–50% q/q). Review §Risks/§Bear Case.

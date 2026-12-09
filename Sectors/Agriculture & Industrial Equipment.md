@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, agriculture, industrial-equipment, precision-ag, autonomy]
 status: active
 ---
@@ -117,6 +117,8 @@ This technology arms race has transformed a cyclical industrial sector into one 
 
 ## Competitive Dynamics
 
+Deere’s production and precision agriculture segment lost 15% of Q4 sales and 33% of operating profit year-on-year, taking margins from 12.7% to 10.1% as shipment volume and mix weakened. A customer who keeps a tractor another season may still buy a retrofit or renew software; paid adoption on that installed base during a weak shipment year would separate the platform economics from the rebound a competing OEM also earns when dealers restock. [Deere FY26 results](https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm).
+
 The global agricultural equipment market is a **tight oligopoly** dominated by three players in large equipment (Deere, CNH Industrial, AGCO) with Kubota leading in compact/specialty segments and a long tail of regional specialists. The dynamics have shifted fundamentally from mechanical engineering competition to a three-way battle over ecosystem control, data ownership, and autonomous capabilities.
 
 ### Market Share & Revenue Scale
@@ -227,6 +229,8 @@ Caterpillar and Komatsu are **years ahead** of Deere in construction autonomy, p
 ---
 
 ## Product Level Analysis
+
+AGCO’s [6 December filing on PTx](https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm) says delayed precision-ag orders are likely to affect Q4 and FY26 results materially; the company expects to recover a meaningful portion but has not established when. The spring planting window makes backlog conversion the test: a delayed retrofit installed before planting preserves most of its agronomic value, whereas an installation slipping beyond that window gives the dealer a reason to offer another system.
 
 ### Large Row-Crop Tractors (>200hp)
 
@@ -517,7 +521,7 @@ The "farm OS" category extends well beyond the three OEM-native platforms (Deere
 The agricultural equipment cycle is driven by a chain: **commodity prices → farm income → farmer cash flow → equipment demand**. Each link is under pressure:
 
 - **Crop economics**: Corn -3.7%, soybeans -7.2%, wheat -9.8% YoY in receipts (USDA February 2026). The early-2026 corn season-average forecast of $4.20/bu has since been lifted to $4.60 for 2026/27 in the November 2026 WASDE (yield cut to 179.6 bu/ac), putting price inside the $4.50-4.80/bu cost-of-production band rather than below it, while soybeans at $12.10 sit near two-year highs on a 300M-bushel ending-stocks forecast
-- **Farm income composition**: USDA's February 2026 forecast of $153.4B net farm income was sustained by livestock strength and **$44.3B in government payments** (up 45% YoY), with crop cash receipts declining $14.2B (-2.7%); the September 2026 update raised 2026 net farm income to $158.4B, still -2.6% on a revised 2025, and we have not verified whether the payments line moved
+- The [USDA December farm income forecast](https://ers.usda.gov/topics/farm-economy/farm-sector-income-finances/farm-sector-income-forecast) puts net farm income at $143.6bn, down 11.8% nominally versus 2025, despite $43.6bn of direct government payments. That supersedes September’s $158.4bn estimate; national income includes livestock as well as row crops, so a manufacturer of combines needs crop-region dealer retail and used inventories before treating the projected trough as a fleet-wide replacement cycle.
 - **Farm balance sheets**: Farmland values at record highs (collateral), but operating costs rising 2.6% and farm operating loan rates at 8%+. 31% of producers cite carryover unpaid operating debt. The Purdue/CME Ag Economy Barometer fell 23 points in January 2026. The Farm Capital Investment Index hit its lowest since October 2024, with only 4% of producers planning to increase machinery purchases (early-2026 readings)
 - **Equipment fleet age**: At peak age across major markets, the fundamental bull case for a replacement cycle, now showing up in the used market rather than only in surveys: Deere reports used high-horsepower tractor inventory 25% off peak and used combines ~30% off, with very few large combines or high-horsepower tractors on dealer lots. Historical patterns suggest 2-3 year recovery phases with earnings exceeding prior peaks
 
@@ -633,6 +637,8 @@ The Iran/Hormuz crisis ([[Macro & Technology/Iran War Trading Playbook]]) create
 
 ## Investor Heuristics
 
+We would recognise a sustained equipment recovery when dealer retail deliveries catch up with the early-order programme without larger finance incentives or higher used inventories; a rise in wholesale shipments with neither retail improvement nor a better realised price would instead put inventory risk back on dealers.
+
 ### What the Market Believes (Consensus)
 
 1. **"The cycle trough is here; buy the bottom."** All three major OEMs, AEM data, and sell-side analysts have called 2025/2026 as the trough. In April 2026 consensus expected FY2027 to deliver ~30% earnings recovery for Deere; the November guide ($4.50-5.25B net income against $4.86B in FY2026, including a $250-400M pension charge) implies roughly -7% to +8%, or -2% to +16% excluding the charge, yet the stock traded ~3% higher pre-market on the print and sits at ~$653 against $602 in April. The market has looked through a flat earnings year to the North American order book, which means the multiple now discounts FY2028 rather than FY2027.
@@ -683,7 +689,7 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 
 2. **Right-to-repair is being priced as a Deere-specific risk, but it is a sector-wide transformation.** If Iowa's bill passes, it compels ALL OEMs to open repair resources. This could compress aftermarket margins across the industry, not just for Deere. Paradoxically, this could narrow Deere's competitive advantage in dealer density (because the advantage of <50 mile coverage matters less if farmers can self-repair) while also eroding the margin base for the entire sector. The July 2026 FTC order inverted the sequencing: the federal remedy landed on Deere alone while the Iowa bill stalled, so for now right-to-repair is a Deere-specific cost after all, and the sector-wide version depends on a state legislature reviving the bill in 2027.
 
-3. **Government payments are demand pull-forward creating a cliff, not a floor.** If $44.3B in payments inflate 2026 equipment demand, they shorten the 2027-2028 upcycle. The actual organic farm economy (crop receipts declining, 31% of producers carrying unpaid debt) is weaker than headline net farm income suggests. When payments end, the "false floor" disappears. The 2026 evidence cuts against the pull-forward mechanism (retail fell through the payment window) but leaves the cliff intact in a different form: if the MY2027 order rebound is financed by repaired balance sheets rather than by $4.60 corn, the upcycle still rests on a political floor.
+3. **Government payments are demand pull-forward creating a cliff, not a floor.** If the latest $43.6B direct-payment estimate inflates 2026 equipment demand, they shorten the 2027-2028 upcycle. The actual organic farm economy (crop receipts declining, 31% of producers carrying unpaid debt) is weaker than headline net farm income suggests. When payments end, the "false floor" disappears. The 2026 evidence cuts against the pull-forward mechanism (retail fell through the payment window) but leaves the cliff intact in a different form: if the MY2027 order rebound is financed by repaired balance sheets rather than by $4.60 corn, the upcycle still rests on a political floor.
 
 4. **AGCO's open platform may be the better long-term bet if interoperability regulation forces ecosystem openness.** If right-to-repair and data portability regulations force Deere to open its ecosystem (which the $99M settlement begins), the structural advantage of a closed ecosystem erodes. In an open-ecosystem world, AGCO's mixed-fleet, retrofit-first, and brand-agnostic platform strategy becomes the natural beneficiary. PTx Trimble at $860M revenue with $2B target by 2029, at ~30% EBITDA margins, is a credible challenger that the market is pricing at a significant discount to Deere's equivalent technology assets.
 
@@ -752,3 +758,6 @@ Street upside cases (~$700-800) require flawless platform execution. Base-case m
 
 ### 2026-12-02
 - Refreshed: Deere FY2026 actuals (EPS $17.95, 12.2% segment margin) and flat FY2027 guide ($4.50-5.25B, NA large ag +5-15%) replace the ~30% rebound consensus; FTC case settled July 2026 (Deere-only repair parity), Iowa bill stalled; See & Spray ~12M acres; CNH/AGCO revenue corrected to $18.1B/$10.1B — sector view unchanged: trough confirmed but recovery is NA-only and U-shaped while the Deere premium now discounts FY2028.
+
+### 2026-12-09
+- USDA December and Deere FY26: lowered farm-income baseline, separated precision attachment from machine restocking — regional recovery remains conditional.

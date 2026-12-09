@@ -25,6 +25,11 @@ quartr_id: 15779
 
 ## Summary
 
+E Ink and Fujifilm Imaging Systems have named Japanese railways as the initial market for large-format colour signage, with a January 2028 mass-production release target. The partner contributes distribution and integration; a timetable alone does not make rail operators committed buyers. At NT$127 the shares trade at roughly 14× the historical FY25 NT$9.08 EPS, not a current-year forecast, so the issue is whether signage adds profitable film area without undermining shelf-label returns. [Primary disclosure](https://www.eink.com/news/detail/EInk-and-FUJIFILM-Imaging-Systems-Partner-to-Expand-Large-Format-Color-ePaper-Signage)
+
+### Earlier underwriting and dated assumptions
+
+
 E Ink Holdings (8069.TW) commands >90% of global e-paper ink film production with no commercially viable competitor at scale. FY2025: record revenue NT$36.12B (+12.3%), net income NT$10.51B (+18.6%), gross margins 56.4%, operating margins 34.3%. Q1 2026 revenue was NT$8.63B, +7.1% YoY (TTM NT$36.69B, +6.1%); corrected 2026-07-10 from an erroneous "TTM NT$38.78B implying ~33% recent-quarter growth"; growth is running below FY2025's 12.3% pace, not accelerating. At TWD ~200, down ~34% from ATH TWD 303, the forward P/E of ~16.3x still prices a near-monopoly compounder with no debt and a 4.1% dividend yield closer to a structurally challenged cyclical than a compounder, though the ~33% rally off TWD 150 has begun to close that discount. Three structural growth vectors in early penetration: ESL retail digitization spreading from Walmart to Kroger, Morrisons, Aldi, and others; color e-paper upgrade cycles lifting ASPs across all segments; and nascent large-format signage with capacity being built for 2027-2029 revenue. CEO Johnson Lee guides record results through 2028, backed by committed capacity expansion.
 
 ## Key Non-consensus Insights
@@ -40,6 +45,8 @@ E Ink Holdings (8069.TW) commands >90% of global e-paper ink film production wit
 - **Management's investment behavior contradicts the bear narrative.** NT$5-8B annual capex, NT$3.37B Guanyin plant groundbreaking (March 30, 2026), AUO JV; CEO Lee guides record results for three consecutive years through 2028 (H5 in 2026, H6 in 2027, Guanyin in 2028-2029).
 
 ## Outstanding Questions
+
+No standing conviction-trigger table was found. For this review a pilot is insufficient to raise the value assigned to signage; a repeat, non-subsidised fleet order with positive incremental margin would change that view.
 
 - **Has the signage cost curve moved enough to unlock mass adoption?** Philips 32" e-paper prices at ~$2,000+ vs Samsung 55" LCD at ~$1,000-1,260, roughly ~4x on a size-adjusted basis, improved from 8-10x but still above the 1.5-2.5x management target for inflection. TCO arguments (zero power, no cooling) narrow this gap but no public data confirms the breakeven point for specific deployment scenarios.
 - **What is the revenue trajectory for Marquee outdoor technology?** Prototyped at Touch Taiwan 2025 with -20°C to +65°C operating range and 5-7 sec updates, but no order book visibility exists yet. Addresses the $29B DOOH market.
@@ -397,10 +404,15 @@ E Ink trades at 16.3x forward earnings on 20%+ revenue growth, 56% gross margins
 
 ## Key Metrics
 
+**9 December review.** [8069.TWO price history](https://finance.yahoo.com/quote/8069.TWO/history/): TWD 127 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/8069.TWO/financials/), twelve months to 2026-09-30: operating revenue TWD 35.8bn, operating income TWD 9.69bn (27.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/8069.TWO/cash-flow/) was TWD 5.12bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $120.50 | Down ~50% from ATH TWD 303; 52-week range 136-286 |
-| Market Cap | NT$139.1B | 1.15B shares outstanding |
+| Market Cap | ~NT$146bn | 8 Dec NT$127 × ~1.15bn historical shares; illustrative, not a new issuer share count. |
 | Trailing P/E | 14.0x | Based on FY2025 EPS of NT$9.08 |
 | Forward P/E | ~11.5x | PEG ~0.5-0.7 depending on growth assumptions |
 | FY2025 Revenue | NT$36.12B | +12.3% YoY; record |
@@ -423,6 +435,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (color 
 
 ## Bull Case
 
+Transport signs with high installation or power-service costs can justify a premium even at a higher screen price. Repeat procurement from the same operator, with disclosure of screen area, usable-life assumptions and field maintenance, would show what E Ink can earn relative to LCD.
+
 - **Monopoly at trough valuation.** >90% global e-paper ink film share with 56% gross margins at 13.4x forward earnings. The stock is below or near every analyst's bear case target.
 - **ESL adoption wave is broadening, not peaking.** Walmart was the catalyst, not the ceiling. Morrisons (497 UK stores), Kroger, Aldi, Schnucks, Hy-Vee, The Co-op, Asda Express, OBI, and Carrefour have all committed. Instacart's Carrot Tags is building a software ecosystem that makes ESL infrastructure stickier and more valuable.
 - **VusionGroup's FY2025 validates the secular trend.** EUR 1.527B revenue (+51%), installed base growth from 152M to 375M+ ESLs, VAS doubling to EUR 211M, order intake of EUR 1.7B, and 15-20% 2026 guidance, all from E Ink's single largest customer.
@@ -433,6 +447,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (color 
 - **[Struck 2026-07-10: data error]** ~~TTM revenue of NT$38.78B suggests accelerating growth~~; actual Q1 2026 revenue NT$8.63B (+7.1% YoY; TTM NT$36.69B, +6.1%), below FY2025's 12.3% pace. The bull case must rest on the H2-2026 signage ramp and color ASP uplift, not on a current acceleration.
 
 ## Bear Case
+
+A pilot can generate design and certification expense for two years without a fleet award. A larger share of colour modules can raise revenue yet dilute returns if yield loss and channel discounts consume the premium; film area and gross profit per square metre are the tests.
 
 - **Growth deceleration and lumpiness.** Q3 2025 revenue grew only 13% YoY vs 43% in Q1, demonstrating project-based ESL deployment creates revenue volatility that may persist.
 - **Post-Walmart concentration risk evolving.** If the 4,600-store deployment completes by end 2026 without sufficient replacement volume from new retailers, the ESL growth narrative weakens in 2027.
@@ -445,6 +461,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (color 
 - **Morgan Stanley downgrade.** Overweight to Equalweight (Jan 2026) with PT cut to NT$205, citing peaked consumer electronics growth and no near-term catalysts.
 
 ## Catalysts
+
+Watch for a priced production order, a named rollout beyond demonstration sites and realised margin in larger screens. Keep the January 2028 target separate from current ESL replacement demand.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 - **Q1 2026 earnings** (May 12, 2026): First data point on whether management's record 2026 guidance is tracking. TTM revenue of NT$38.78B suggests strong results. Could trigger re-rating from trough multiples.
 - **Walmart ESL completion milestone**: Public confirmation of 4,600-store deployment completion by year-end 2026. Demonstrates ESL at full scale.
@@ -559,3 +579,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (color 
 
 ### 2026-12-06
 - Status change: status monitoring→active, set by rule (7 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Underwriting review: distribution partner substantiated; a railway fleet order and profitable film economics remain unproved — conviction unchanged.

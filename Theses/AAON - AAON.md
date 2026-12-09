@@ -14,6 +14,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+
+BASX-branded liquid-cooling sales inside Coil Products reached $165.5m in Q3, part of $192.6m segment sales. The segment earned 25.8% gross margin against 11.0% a year earlier; repricing existing backlog and better plant absorption both helped, so the equipment is more valuable than a simple sheet-metal fabrication analogy implies, without yet demonstrating proprietary cooling economics. [AAON restated Q3 2026 results](https://investors.theaaongroup.com/news/news-details/2026/The-Aaon-Group-Reports-Record-Third-Quarter-2026-Results-Restates-First-and-Second-Quarter-2026-Financial-Statements-and-Raises-Full-Year-Outlook/default.aspx).
+
+### Earlier underwriting and evidence
+
 AAON is a Tulsa rooftop-HVAC franchise that bought a Redmond custom-air shop (BASX, 2021) and is now being tagged, on an Elon Musk remark about 15 GW of 2027 AI compute that cannot be energised because transformers, wiring, liquid cooling, massive chillers and networking are harder than finding megawatts, as a chiller / liquid-cooling bottleneck name; the product evidence puts it on the facility-thermal side of that sentence (CRAH, fan-coil walls, free-cooling chillers, some 1–3 MW CDUs) and not on the chip-to-rack liquid layer the vault already treats as the scarce, qualification-gated rent ([[Sectors/Data Center Power & Cooling]], [[Theses/VRT - Vertiv Holdings]]). Q2 2026 printed the mix in numbers rather than in a deck: BASX-branded sales $345m (+216%), of which Coil Products booked $126.6m of 'liquid cooling' at 16.0% gross margin, while the BASX reporting segment (mostly custom air-side and heat-rejection work out of Redmond and Memphis) ran 30.0% and the Oklahoma rooftop mine, ex an $18.1m Memphis-overhead dump, still ran 31.2%. Trailing sales are $1.93bn, the FY26 guide is +55–60% with gross margin cut to 25–26% from a 2023 peak of 34.1%, FCF yield is −1.9%, ROIC is 9.1%, and the stock at $75.87 (28 Aug close, $6.26bn, 3.47× trailing sales, ~28–32× FY26E) has already halved from $150 and is still a growth-HVAC multiple on a job-shop that is not on NVIDIA's 800VDC partner list. Low conviction, draft: the tweet is idea generation, the catalogue is still CRAH and evaporative, and the live book already owns the silicon and VPD layers this list is not actually about ([[Theses/NVDA - Nvidia]], [[Theses/VICR - Vicor Corporation]]) plus a neocloud that buys cooling rather than sells it ([[Theses/NBIS - Nebius Group]]).
 
 ## Key Non-consensus Insights
@@ -86,6 +91,11 @@ Hyperscaler oligopsony is worse for a custom job-shop than for an integrated ven
 
 ## Key Metrics
 
+**9 December review.** [AAON price history](https://finance.yahoo.com/quote/AAON/history/): USD 86.49 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/AAON/financials/), twelve months to 2026-09-30: operating revenue USD 2.27bn, operating income USD 278m (12.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/AAON/cash-flow/) was USD -47.1m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Price / market cap | $75.87 / $6.26bn | 28 Aug 2026 close; 82.45m shares; 52-week $73.19–$150.46; −47% in 3 months |
@@ -104,13 +114,24 @@ Hyperscaler oligopsony is worse for a custom job-shop than for an integrated ven
 
 ## Bull Case
 
+
+The group raised its FY26 sales-growth outlook to 72–75%, from the prior 55–60% case. On the note’s FY25 $1.44bn base that implies roughly $2.48–2.52bn, making [USD 86.49 on 08 December](https://finance.yahoo.com/quote/AAON/history/) approximately 2.85× guided sales on the old 82.45m-share base, before net debt. Repeated margin progress while legacy projects roll off would be more valuable than another jump in orders.
+
 The bull case that earns the $125–$154 targets is that BASX is a scarce custom-thermal fabricator in a market where hyperscalers will pay for anyone who can ship a free-cooling chiller and a 2 MW CDU into a water-constrained, grid-delayed campus in 2027, that Memphis fills from 20% toward 50%+ by 2027, that Coil Products liquid margin mean-reverts toward 25% as outsourcing drops out, and that the rooftop franchise keeps taking share in a flat market so the consolidation earns back through 30% gross margin. On that path FY26 does ~$2.3bn at 25.5% GM and ~$2.30–$2.50 of EPS, FY27 does ~$2.7–$2.9bn at 28–30% GM and ~$3.30–$3.80 of EPS, and 25–30× that EPS is $85–$115, with a stretch case if they pick up a hyperscaler MSA and a CDU logo at OCP. The physical hook is real as far as it goes: Elon's 15 GW that cannot turn on in 2027 for want of heat rejection is a chiller-and-pipe problem as well as a transformer-and-turbine problem, Applied Digital is a working reference, Q1 liquid cooling was already $93m before Q2's $127m, and $1.43bn of BASX backlog is more than a year of branded sales even after the sequential drop. Share gain versus a ~30% data-centre thermal market is what management claimed in Q1, and custom engineering plus vertical fans (they called out plenum-fan integration as a supply-chain hedge) is a genuine bidding advantage on one-off halls. We would need Coil Products GM ≥25% with mix still rising, Memphis utilisation disclosed and rising, and BASX book-to-bill back above 1, before treating this path as more than a scenario.
 
 ## Bear Case
 
+
+Total backlog of $1.9bn across both brands is smaller than the $2bn BASX-only threshold. Fresh orders on less favourable terms or a product mix shift while capacity comes on line could reverse the repricing benefit; use the restated first-half comparatives when attributing any gain to utilisation.
+
 The world in which this loses money from $76 is not a 2025-style 'the revenue is fake' restatement, which Q2's $627m of shipments has already embarrassed; it is a 2027–28 industrial in which facility thermal is dual-sourced, CDU qualification stays with Vertiv / Motivair / CoolIT / Trane, Coil Products liquid remains a 16–20% GM bid to keep Memphis fed, the rooftop mine slows to high-single-digit as the refrigerant-transition bounce fades, and the multiple that 55% growth was holding up compresses to a 15–18× HVAC box on $2.00–$2.40 of 2027 EPS, i.e. $30–$45. Mix is the mechanism: every incremental point of BASX liquid at 16% GM against a 31% Oklahoma ex-Memphis mine is a structural tax, the FY26 guide at 25–26% is the company saying the tax is not a quarter, and Street models that still have 2027 GM back at 30% are underwriting a mix reversal the backlog composition does not show. Competitive set is the second mechanism: Trane is now selling 2.5 MW modular CDUs into Rubin-class language, Modine has a $4bn-plus chiller offtake, Eaton will have Boyd, and none of those names needed an Elon tweet to be in the RFP. Working-capital is the third: $259m of contract assets, $331m of inventory, $435m of revolver and negative TTM FCF means a book-to-bill under 1 for two more quarters forces either a cash call or a growth cut. Jehoshaphat's accounting attack stays a tail: if percentage-of-completion on large BASX jobs was aggressive, the $68m H1 contract-liability unwind is the beginning of a catch-down, not the end. Cycle risk is the fourth and it is shared with every name on the Elon list: if hyperscaler FY27 capex guides (Oct–Dec 2026) cut 15%+, facility-thermal job-shops re-rate first because they have the least qualification lock-in. Put as a reference class, this is every good industrial that attached a hotter end-market, raised a plant, diluted the historical margin, and then discovered the hotter end-market had more qualified vendors than the equity story had room for; [G-10] base rates on 20%+ revenue CAGRs fading as the base scales, and on abnormal ROIC fading toward cost of capital, are the prior this name has to beat, and 9% ROIC on a $1.5bn invested-capital base is not beating them yet.
 
 ## Catalysts
+
+
+Q3 Coil margin missed the ≥28% HIGH leg and exceeded the ≤18% LOW leg; the next possible two-quarter HIGH sequence starts in Q4. The ~26% group margin guide touches the numerical LOW-guide band, but its full wording also requires no FY27 recovery commentary; seek that evidence before calling it met.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **Q3 2026 earnings (early November, estimated):** Coil Products gross margin, BASX-branded backlog and book-to-bill, any first mix split of liquid vs air-side; a second sequential BASX-backlog down-print is the LOW trigger's first leg.
 - **OCP Global Summit (October 2026) and NVIDIA GTC:** AAON / BASX logo presence or absence on liquid-cooling and 800VDC reference material; absence is the default and would confirm the HVAC-generalist bucket.
@@ -217,3 +238,6 @@ The world in which this loses money from $76 is not a 2025-style 'the revenue is
 - Numbers refresh: 5 metrics updated, 3 material. Largest Δ: Revenue growth TTM +54%; Q2 +101%; FY26 guide +55–60%→+20.1%. Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Coil Products booked $127m of Q2 'liquid cooling' at 16% GM and the public catalogue is still CRAH/fan-wall/evap, so the Elon-list tag does not survive the product evidence.
+
+### 2026-12-09
+- AAON restated Q3 2026 results: replaced the stale growth guide and separated BASX-branded bookings from Coil segment economics — conviction unchanged; see the revised case and catalyst assessment.

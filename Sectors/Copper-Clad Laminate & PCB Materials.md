@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, copper-clad-laminate]
 status: active
 sector: Copper-Clad Laminate & PCB Materials
@@ -13,7 +13,7 @@ High-speed copper-clad laminate (CCL) and prepreg: the glass-fabric-reinforced, 
 AI did not just grow CCL demand, it **moved the bottleneck up the stack**. The binding constraint is no longer the laminator's press but the three scarce inputs the laminator is allocated (low-Dk glass cloth, HVLP copper foil, low-loss PPE resin), each a Japan/Taiwan oligopoly, each sold out, each compounding the leaders' moat ([[Mental Models/Industry - Semiconductors]] #1, #8). This note maps all four layers (glass/foil/resin → CCL → PCB fab → ODM) because the AI-PCB value pool is being fought over at every one.
 
 ## Active Theses
-- [[Theses/2383 - Elite Material]] (2383.TW, draft → MEDIUM): global #1 high-speed CCL (~28% share); the toll road under hyperscaler ASIC + 1.6T switch boards (~100% Meta MTIA, ~80% AWS Trainium, ~50% Google TPU). Pending promotion via `/status`.
+- [[Theses/2383 - Elite Material]] (2383.TW, active / medium): global #1 high-speed CCL (~28% share); the toll road under hyperscaler ASIC + 1.6T switch boards (~100% Meta MTIA, ~80% AWS Trainium, ~50% Google TPU).
 - [[Theses/3110 - Nitto Boseki]] (3110.JP, draft → MEDIUM): the upstream glass-cloth near-monopoly (~90% T-glass, ~60–70% NER-glass) that gates this sector and the ABF-substrate stack. Pending promotion via `/status`.
 
 *Adjacent investable names not yet in book (watchlist: see §Investor heuristics → Cross-vault attractiveness): Panasonic (6752.JP, Megtron benchmark), TUC (6274.TW), ITEQ (6213.TW), Shengyi (600183.SS, the China high-end wildcard), Kingboard (0148.HK, vertical-integration play), Mitsui Mining & Smelting (5706.JP, #1 HVLP foil), Zhen Ding (4958.TW)/Victory Giant (HK-listed, NVIDIA AI-PCB share-gainer) at the PCB-fab layer.*
@@ -43,6 +43,8 @@ AGC (Japan) bought Park/Nelco in 2018–19 (~$150M) and Taconic in 2019, folding
 As accelerator boards went to 28–34 layers at 112G/224G SerDes, low-loss CCL (M7→M9) became the binding material under every GPU and custom-ASIC board. The signature of the shift: pricing power emerged where none had existed (20–40% high-end hikes through early 2026, then a further ~+30% at ITEQ in 3Q26 with +20–30% expected for 4Q26, a Japanese broker putting full-year 2026 laminate increases at ~100% low-end and 40–50% high-end), gross margins at the leaders expanded into a capacity build (EMC 30.1% in Q3 2025, then [37.7% in Q3 2026](https://web.quartr.com/m/events/719863) on revenue +142% YoY), PCB raw-material prices rose up to 40%, and the true bottleneck moved upstream to the three scarce inputs: Nittobo low-Dk glass cloth, HVLP copper foil (Goldman calls the shortfall a "new normal" 3-year crisis), and PPE/PPO resin. The market is still re-rating the sector from "cyclical laminate commodity" toward "AI materials oligopoly," and that re-rating is incomplete; the core mispricing this sector trades on.
 
 ## Competitive dynamics
+
+9 December 2026. A step up in signalling speed increases the value of low-loss laminate over a fixed copper path, but reducing the path length by moving the optical engine closer to the switch can achieve the same system objective with less premium laminate. [Panasonic’s MEGTRON 8 data](https://na.industrial.panasonic.com/products/electronic-materials/circuit-board-materials/series/148029) describes about 30% lower transmission loss than MEGTRON 7 for the 800GbE application; that specification demonstrates a material improvement, not the number of high-grade layers each rack requires.
 
 The sector is **two competitive arenas that share a name**:
 
@@ -200,6 +202,8 @@ The customer one layer downstream from CCL is itself re-ranking fast: **Victory 
 
 ## Investor heuristics
 
+Track qualified board area multiplied by the number of high-grade layers per shipped rack, then deduct premium glass-cloth and copper-foil costs. A move from cables to a high-layer-count midplane can grow laminate content even with flat rack shipments; dual sourcing or an optical redesign can instead leave qualified laminate capacity idle. A premium-grade sales mix rising while gross profit per square metre falls would put the scarce-input suppliers ahead of the laminator.
+
 ### Current consensus and what is priced in
 Consensus still half-prices CCL as a cyclical commodity laminate (the FR-4 / copper-spread frame) despite the high-end de-commoditizing. The growth is seen; the durability of the high-end margin through the 2027 vintage is not: that is the mispricing. The high-speed leaders are crowded longs (EMC sell-side 14 buy / 0 sell at June 2026), so the marginal-bull risk sits downstream at the most-owned names; the upstream monopoly (Nittobo) is more balanced (Goldman Neutral) and far less owned. The tape's reaction to Panasonic's Hukou explosion in November 2026 is the best recent read on positioning: EMC, TUC and ITEQ fell with the risk-off rather than rallying on a rival losing ~20% of its MEGTRON capacity, which says the market prices the group as one systemic AI-capex exposure rather than as competitors with qualified share to take.
 
@@ -217,7 +221,7 @@ Ranking the investable layers by moat depth × under-ownership × AI-rent captur
 | Name | Layer | Moat | Setup | Vault status |
 |---|---|---|---|---|
 | **Nittobo (3110.JP)** | Glass cloth | Deepest (~90% T-glass, sole-source) | Most under-owned ($4.2B at June 2026); node risk (Asahi quartz at M9); FY3/2027 guide raised Nov 2026 | **Thesis, draft MEDIUM** |
-| **EMC (2383.TW)** | High-speed CCL | Strong (#1, ~28%, anchor sockets) | Crowded (+542% LTM, ~47x fwd at June 2026); Q3 2026 GM 37.7%; 2027-vintage risk (+49% own capacity) | **Thesis, draft MEDIUM** |
+| **EMC (2383.TW)** | High-speed CCL | Strong (#1, ~28%, anchor sockets) | Crowded (+542% LTM, ~47x fwd at June 2026); Q3 2026 GM 37.7%; 2027-vintage risk (+49% own capacity) | **Thesis, active MEDIUM** |
 | Panasonic (6752.JP) | CCL (Megtron) | Quality benchmark | Buried in a conglomerate; capacity-constrained | Watchlist |
 | Mitsui M&S (5706.JP) | HVLP foil | High (#1 foil, sold out) | Under-discussed; 3-yr shortfall | Watchlist: `/thesis` candidate |
 | Shengyi (600183.SS) | CCL (China) | Rising; state-backed | The bear's instrument (ROIC-insensitive marginal) | Monitor (competitive swing) |
@@ -289,3 +293,6 @@ The cleanest structural play is the *least-owned upstream monopoly* (Nittobo); t
 
 ### 2026-12-02
 - Refreshed: EMC Q3'26 (rev +142% YoY, GM 30.1%→37.7%, capacity 5.85M→8.70M sheets/mo in 2027), Nittobo FY3/27 guide raised (EM OP +63%), Doosan ₩399.2B Gimje, Panasonic Hukou blast, Rubin slip risk to M9; June mcap/multiples dated — sector view unchanged: near-term pricing power stronger, 2027 vintage risk larger.
+
+### 2026-12-09
+- Sector review: Separated electrical loss, premium board area and supplier gross profit from rack unit growth.

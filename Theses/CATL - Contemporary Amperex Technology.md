@@ -32,6 +32,11 @@ key_metrics_last_refreshed: 2026-11-26
 # CATL - Contemporary Amperex Technology
 
 ## Summary
+
+CATL recorded RMB165.2bn of Q3 revenue, up 58.6%, but consolidated revenue does not settle whether a stationary-storage cell retains more profit than an EV cell as competitors convert production lines. The evidence supports the scale argument more directly than the claim that storage mix and overseas licensing will increase returns on invested capital. [CATL Q3 consolidated report](https://www.catl.com/en/uploads/1/file/public/202610/20261020213515_g24x20c6qr.pdf#page=1).
+
+### Earlier underwriting and evidence
+
 CATL is the world's #1 battery maker (39.9% of global EV batteries, ~30% of energy storage, nine consecutive years at the top), trading at ~20x earnings, roughly half its Western clean-energy peers (45x), because the market prices it as a decelerating-China-EV cyclical trapped behind a US geopolitical wall. The non-consensus case: two underpriced engines are shifting the mix away from Chinese-cyclical-hardware faster than the multiple reflects: a supply-constrained, higher-margin energy-storage business (ESS revenue +88% in H1 2026) and an asset-light License-Royalty-Service (LRS) model that converts the US exclusion into a royalty stream on capacity CATL doesn't fund (Ford, GM in talks). The reason this is medium and not high: batteries carry real marginal cost, so the value-layer-monopoly non-rivalry test fails and this is a fading scale/cost-leadership advantage rather than a software-like monopoly; the geopolitical ceiling is maximal and hardening (Pentagon 1260H, FEOC; SCOTUS cut the tariff stack to ~28–38% on 2/20/26 but the non-tariff wall keeps rising); and 2025's +42% profit jump was substantially a lithium-cost-cycle artifact. Much of the China/geopolitical risk is already in the ~20x; the edge is whether the ESS + LRS mix shift forces a re-rate before commoditization and demand deceleration confirm the bear.
 
 ## Key Non-consensus Insights
@@ -155,26 +160,42 @@ Export outlook: treat US cell exports as structurally zero regardless of the tar
 The gap decomposes into three different moats: vs **Chinese tier-2**, 300–1,300bps of GM and 12–14pp of net margin from scale, vertical integration (mine→recycling) and price-mix rather than yield, which tier-2 closes fast; vs **Koreans**, a >20pp op-margin gap that is part structural cost curve, part cyclical (US subsidy shock) and part transfer (AMPC credits mask negative ex-subsidy cell economics); vs **Western entrants**, yield is the wall: it is why 14 of them died and why LRS buyers pay a royalty for process IP rather than ramp alone. Automation-lens check (§6 physical-sector overlay): ppb defect rates and 96%-in-4-months ramps are hard corroboration of the operator story, but bounded: the yield edge defends against entrants, not against tier-2 domestic price competition, which is why domestic GM still compressed. This block sets the baselines for the standing falsifier: the vs-tier-2 GM gap is >500bps today; the → LOW trip-wire is power-battery GM through 18%.
 
 ## Key Metrics
+
+**9 December review.** [300750.SZ price history](https://finance.yahoo.com/quote/300750.SZ/history/): CNY 201.25 at the 2026-12-08 local close. Shenzhen A share; the separately traded [Hong Kong H share](https://finance.yahoo.com/quote/3750.HK/history/) closed at HKD 295.80 on 8 December. Do not apply either class price to both share counts. [Standardised accounts](https://finance.yahoo.com/quote/300750.SZ/financials/), twelve months to 2026-09-30: operating revenue CNY 583bn, operating income CNY 102bn (17.5% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$918.91B | H-share 3750 trades ~+38% premium; blended ~US$271bn; peaked ~US$290bn Apr 2026 |
+| A-share price | RMB201.25 | Shenzhen 300750 close, 8 Dec; no A/H aggregate capitalisation estimated without both listed share counts, prices and dated FX |
 | EV/Revenue | ~2.3x | Net-cash balance sheet, so EV/Rev sits below the 4.25x P/S; forward on ~RMB 555bn run-rate |
 | Revenue Growth | +17.0% | H1 reaccel on ESS surge + lithium-price base effect; Q2 slightly missed on soft China EV |
 | Gross Margin | ~24.0% | Power 23.8% / ESS 26.7% / materials 27.3%; net margin ~17%; op margin 18% (up from 10–15% 2020–24) |
 | FCF Yield | ~6.9% | Heavy growth capex masks strong operating cash generation; net cash + new H1'26 buyback |
-| P/E | ~15.6x | vs peer avg 45.7x; FY25 net profit RMB 72.2bn (+42%); H1'26 NP RMB 43.28bn (+42%) |
+| Price / annualised nine-month EPS | ~10.7× | A-share RMB201.25 / (reported Jan–Sep diluted EPS RMB14.13 × 4/3); seasonal run-rate sensitivity, not forward consensus |
 
 ## Management and culture
 Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (sodium/solid-state/ESS/LRS is a high-frequency chemistry-and-model feed); Gate 2 passes because ~20x still prices a China-EV cyclical, so the pipeline sits at ≤0 even as Super Tech Day (21 Apr 2026) is consensus product news. [MC-2] Zeng Yuqun has been founder-chairman since Dec 2011 and chairman+CEO since Aug 2022 (HK C.2.1 deviation, 9 Mar 2026 AR), 22.45% via Xiamen Ruiting at 31 Dec 2025 (22.04% at 30 Jun 2026 after a 5.0m-share 31 Mar 2026 SJTU donation, not an open-market buy); FY2025 cash pay RMB 5.69m, zero RS, versus ~RMB 8.1bn on the 50% payout. 2021–23 A-share plans vest on cumulative revenue (2023 plan: RMB 380/810/1,290/1,830/2,430bn), not ROIC or product-volume; a 7 Apr 2025 RMB 4.39bn buyback of 16.0m A-shares funded the 3 Apr 2026 ESOP (3.66m @ RMB 183.64, mid-level/core). [MC-7]/[MC-6] 185,839 employees at 31 Dec 2025 vs 131,988 YE2024 (+41%), ~23,000 R&D: product/functional plant far past the ~5,000 matrix heuristic; conversion lives in the R&D island. [MC-4]/[MC-5] per-capita pay ~RMB 202k (2025) vs RMB 228k (2023); Dec 2025 RMB 150/month raise for grades 1–6 against the RMB 81bn founder dividend. [MC-6]/[G-10] 186k entropy plus revenue-metric incentives plus swap/chassis/mining capital destruction is the base rate this Weak claim must beat. Swing: whether Naxtra/LRS/ESS convert to disclosed profit before plant-scale entropy and frontline-pay compression degrade execution.
 
 ## Bull Case
+
+The Shenzhen A share was [CNY 201.25 on 08 December](https://finance.yahoo.com/quote/300750.SZ/history/); do not attach the H-share premium or a dollar-labelled capitalisation from a different currency to this quote. Substantial investment outside China can earn its cost if local customer qualification brings durable pricing or licensing converts manufacturing know-how into repeat fees without equally large fixed assets.
+
 The mix shift re-rates the multiple. If ESS (+88% H1'26) keeps compounding at >30% GM, the LRS royalty line turns visible with the Ford Michigan start and a second Western deal, and sodium-ion opens a lithium-independent cost floor, the market stops valuing CATL as "Chinese EV cyclical" (~20x) and starts pricing "global electrification-infrastructure + royalty" (28–30x). Pair a ~20% FY26–27 EPS CAGR with even a partial re-rate to 26–30x and the equity compounds ~50–80% over 2–3 years. Underneath: the cost moat plus anti-involution consolidation lets CATL take share of a rationalizing industry while margins hold >23%; net cash + buyback + ~20x provide downside support rare for a secular grower. The battery-swap network (Choco-SEB → 30,000 stations, NIO integration) is a free option on CATL owning a genuine energy-interface standard, the one place the layer-monopoly logic could actually apply.
 
 ## Bear Case
+
+LG’s North American incentives and planned stationary-storage capacity mean that winning volume in China need not translate into share or margins abroad. A group margin falling as storage rises would be compatible with competitive tender pricing rather than with the original premium-margin storage case. See [[Sectors/Batteries & Energy Storage]].
+
 CATL is a commoditizing hardware maker levered to a maturing home market behind a hardening wall. China EV demand is already rolling over (−13% H1'26); overcapacity (~4,800 vs ~1,000 GWh) plus anti-involution price floors compress power-battery GM toward the mid-teens, and 74% of revenue de-rates with it. The geopolitical ceiling hardens: 1260H direct-procurement ban effective 6/30/26 (indirect 6/30/27), FEOC exclusion from IRA credits, storage §301 tariffs stepped 7.5%→25% (1/1/26; the IEEPA layers above fell to SCOTUS 2/20/26, but §122/§232 re-escalation paths stay open), ~$32bn / 21 GWh of US storage projects already cancelled, and 50+ US municipal BESS bans; the Western TAM is structurally capped and even LRS partners retreat under political heat. BYD internalization plus LGES/Samsung's Western lock erode share below 35%. And the 42% profit growth proves cyclical, a lithium pass-through timing gain that reverses as raw materials re-inflate through 2026, so the market re-labels a "quality compounder" back to a "Chinese cyclical," compressing the multiple to 12–15x. Earnings flat-to-down × multiple compression = 30–40% downside.
 - **H1'26 live inversion of both mispricing engines** ([[Research/2026-08-08 - CATL - Stress Test]]): blended GM −1.09pp to 23.93%; ESS unit margins compressed by fixed-price contracts into rising lithium; overseas/VAT export-rebate abolition path (→0% Jan'27) attacks the 29.97% overseas-margin pillar. Multiple de-rating (JPM H-share Neutral, record HK shorts) may be correct pricing of a commoditizing manufacturer rather than a pending re-rate.
 
 ## Catalysts
+
+October’s Q3 report has been published. The formal HIGH calls for power-battery gross margin ≥23% over three quarters, ESS revenue share and margin ≥25%, and another Western licence on disclosed economics. Group gross margin is not a proxy for either product margin; the combined test is unconfirmed, and a single weaker group margin does not satisfy the two-quarter LOW rule.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
+
 - **Q3 2026 results (~Oct 2026):** ESS mix + margin trajectory + China EV volume, the cleanest cyclical-vs-structural read. (±)
 - **Ford BlueOval Michigan LFP line start (2026):** first LRS royalty proof point. (+)
 - **Pentagon 1260H direct-procurement ban effective 30 Jun 2026** (indirect 30 Jun 2027). (−)
@@ -274,3 +295,6 @@ CATL is a commoditizing hardware maker levered to a maturing home market behind 
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (4 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- CATL Q3 consolidated report: corrected share-class interpretation and separated volume expansion from the segment-margin hurdles — conviction unchanged; see the revised case and catalyst assessment.

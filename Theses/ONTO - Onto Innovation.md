@@ -18,6 +18,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+
+Onto earned record quarterly revenue of $409.7m and 57.6% non-GAAP gross margin; management attributed strength to Atlas G6 at advanced nodes and Dragonfly G5 and Firefly in packaging. The existing inspection business can benefit whether advanced packaging scales on wafers or panels. The separate upside from patterning panels still requires proof of which tool goes into volume production. [Onto Innovation Q3 results](https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm).
+
+### Earlier underwriting and evidence
+
 The vault flagged ONTO as the cheapest, highest-leverage uncovered name in the CoWoS→CoPoS panel-packaging transition: the only process-control vendor that also patterns the panel. The market got there first: ONTO is +174% over twelve months to ~$336 (~$16.6B cap), re-rated from the ~24x "value or value-trap" laggard of the metrology trio (per the vault's own late-May sector note) to ~46x forward / ~65x trailing, with the sell-side at "Strong Buy" but an average target only ~5% above spot. The investable question is therefore no longer "is ONTO cheap" (that entry is gone) but "does a genuine CoPoS call-option plus 50%+ advanced-packaging growth justify a compounder multiple on the sub-scale, most-contestable member of a field that KLA is actively invading?" The non-consensus answer: the panel-lithography franchise (JetStep, qualified at two AI-packaging suppliers, ramping 2027) is a real asymmetric option round-wafer steppers physically cannot replicate, and ONTO's path-agnostic breadth (inspection + metrology + litho + software, earning on CoWoS, CoPoS and CoWoP) is undervalued by the "spread-thin sub-scale" framing, but that same breadth caps its margin and scale in every niche, KLA takes the high-resolution HBM4/hybrid-bond tier where the profit concentrates, and US manufacturing structurally cedes the fastest-localizing China AP market to Camtek. Medium conviction: own the structural exposure the vault wants, but at 46x the margin of safety is in the optionality, not the price.
 
 ## Key Non-consensus Insights
@@ -107,6 +112,11 @@ Even the bull case (~3x today) is ~30-40% of current revenue: differentiated, no
 
 ## Key Metrics
 
+**9 December review.** [ONTO price history](https://finance.yahoo.com/quote/ONTO/history/): USD 178.71 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/ONTO/financials/), twelve months to 2026-09-30: operating revenue USD 1.31bn, operating income USD 224m (17.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/ONTO/cash-flow/) was USD 248m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |:---|:---|:---|
 | Market Cap | ~$7.9B | ~$336/share (Jun 18 2026); +174% over 12 months |
@@ -129,6 +139,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (advanced-
 
 ## Bull Case
 
+
+At [USD 178.71 on 08 December](https://finance.yahoo.com/quote/ONTO/history/) against the earlier $7.22 FY26 non-GAAP EPS case, the sensitivity is 24.8×, not 19×. If greater inspection content per package supports high gross margins and a production customer chooses JetStep, the same installed customer relationship can support both inspection and lithography sales.
+
 ONTO compounds through 2028 as the diversified picks-and-shovels winner of two intensity waves plus a format-transition option:
 
 (a) **AP sustains >50% growth and broadens**: Dragonfly G5 ramps across its 15+ application / 10+ customer pipeline, 3Di rides sub-6μm bump adoption, Iris films metrology scales, and the >$240M HBM VPA anchors 2026-27 visibility. AP becomes a durable >$750M franchise.
@@ -142,6 +155,9 @@ ONTO compounds through 2028 as the diversified picks-and-shovels winner of two i
 **Valuation framework:** if 2026 lands >$1.3B (+30%) and 2027 grows ~20% to ~$1.6B at >30% OM, non-GAAP EPS reaches ~$9-10 in 2027. Holding ~40x (a slight de-rate from 46x as growth normalizes) → ~$360-400; sustaining 46x on accelerating panel-litho optionality → ~$420-460 (+25-37%). The bull case is a quality-of-growth re-rate: the market reclassifies ONTO from "sub-scale challenger" to "path-agnostic transition winner with a unique litho call-option," and the multiple holds while earnings compound.
 
 ## Bear Case
+
+
+The $1.3bn-plus company backlog is not $1.3bn of panel orders. Current growth also includes leading-edge wafer metrology and other products. A durable standard on organic substrates or a slower panel transition can preserve the existing business while eliminating the premium for a second product win.
 
 ONTO de-rates hard as the AP-capex wave digests and the competitive reality reasserts:
 
@@ -158,6 +174,11 @@ ONTO de-rates hard as the AP-capex wave digests and the competitive reality reas
 The world where ONTO loses money: you buy the vault's "uncovered panel-litho gap" after the market already paid up for it, the AP cycle rolls over in 2027, KLA confirms high-end AP dominance, and the 46x multiple halves.
 
 ## Catalysts
+
+
+Q3’s 57.6% margin clears the ≥56% margin leg for one print, not the two-quarter paired packaging-growth test. A named TSMC tool selection, >$350m panel-specific backlog or documented displacement of KLA would supply independent evidence; record group orders do not satisfy two of the four HIGH conditions.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 | Date | Event | Direction | Significance |
 |:---|:---|:---|:---|
@@ -296,3 +317,6 @@ The world where ONTO loses money: you buy the vault's "uncovered panel-litho gap
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Onto Innovation Q3 results: separated record inspection demand and company backlog from panel-specific qualification — conviction unchanged; see the revised case and catalyst assessment.

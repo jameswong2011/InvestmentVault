@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-The circulating claim after Elon Musk's 29 August 2026 remark that transformers (alongside wiring, liquid-cooling, massive chillers and networking) are why roughly 15 GW of 2027 AI compute cannot turn on, and after the 30 August X list that tagged [[Theses/HPS.A - Hammond Power Solutions|HPS.A]] as the 'Transformers' expression of that bind, is a category error we should not underwrite: Hammond is North America's largest dry-type manufacturer (~23% of a ~US$2.7B North American dry-type market against a ~US$6.1B oil-filled market, per the March 2026 IR deck), shipping custom and distribution units into data-centre gray space and a 17% private-label channel, and that product is not the 128–144 week large-power / generator-step-up unit the vault's power-chain note treats as the 2026–28 campus-energisation bind ([[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]]; [[Sectors/Data Center Power & Cooling]]). The operating print is real (Q2 2026 sales C$324.8m +44.7% YoY, U.S. and Mexico +73%, data centres past 30% of revenue, backlog still +96.9% versus a year earlier) and Monterrey 4 is converting the 2025 order spike, but sequential backlog has already rolled over (−6.9% versus Q1, −3.1% versus Q4 2025) because capacity, not a Hitachi-class slot, is what was scarce, and SemiAnalysis has already named Hammond as a gray-space name at risk as 800VDC strips low-voltage transformers from the hall ([[Research/2026-06-06 - 800VDC Revolution Part 1 - Datacenter Layout and Equipment Impact - deep-dive]]). At C$237.67 (28 August close) the Class A is C$2.83B, ~31× 2026E and ~21× 2027E on MarketScreener (EV/S 2026E ~2.3×; the vault's 30 August screen had Hammond at 19× 2027E after +101% in a year), a growth industrial already paid for the mix shift rather than an unowned layer monopoly; William G. Hammond still holds 100% of the 4-vote Class B via Arathorn (~57% of votes on ~27% of economics), FY2025 cash from operations of C$26.9m did not cover C$35.6m of capex, and the C$365m all-cash AEG close (29 June, ~C$326m of 2025 revenue, ~2.7× pro forma net leverage) adds integration and debt just as the tape recasts Hammond as a 2027 AI-compute gate it does not own. We hold the name as a draft, low-conviction idea-gen note, not a buy recommendation; the tweet author's disclosed ownership is disclosure, not evidence.
+9 December 2026. Hammond’s Q3 gross margin reached 34.4% from 30.1% a year earlier, in the first period including acquired activities. A dry-type transformer qualified for indoor power distribution earns its premium on footprint, insulation and delivery time; shortages of outdoor oil-filled grid transformers do not prove pricing power on Hammond’s catalogue [Company disclosure](https://www.hammondpowersolutions.com/-/media/Project/HPS/shared/Investor-Relations/2026-YEAR-ITEMS/HPS-Q3-2026-Report.pdf#page=7). Qualified low-voltage products can earn above-cycle returns in specific facilities, but we do not value the whole company as though it owned the high-voltage grid bottleneck. Prior research: [[Theses/HPS.A - Hammond Power Solutions|HPS.A]] [[Macro & Technology/Datacenter Power Supply Chain - Bottlenecks to 2030]] [[Sectors/Data Center Power & Cooling]] [[Research/2026-06-06 - 800VDC Revolution Part 1 - Datacenter Layout and Equipment Impact - deep-dive]].
 
 ## Key Non-consensus Insights
 
@@ -82,9 +82,14 @@ Relative to the book: [[Theses/VRT - Vertiv Holdings]] sells the integrated UPS 
 
 ## Key Metrics
 
+**9 December review.** [HPS-A.TO price history](https://finance.yahoo.com/quote/HPS-A.TO/history/): CAD 179.96 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/HPS-A.TO/financials/), twelve months to 2026-09-30: operating revenue CAD 1.29bn, operating income CAD 146m (11.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/HPS-A.TO/cash-flow/) was CAD 81m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $2.01B | 28 Aug 2026 close C$237.67 × ~11.905m shares (9.127m Class A + 2.778m Class B). 52-week range C$111.09–365.12; −28% 3m, +49% YTD, +102% 1y. |
+| Estimated equity value | ~C$2.14bn | 8 Dec C$179.96 × approximately 11.905m Class A and B shares from the prior disclosure; assumes the quoted Class A price for both. |
 | EV / Revenue | ~3.22 | Spot EV ~C$2.89B (GuruFocus) on TTM sales ~C$1.06B. MarketScreener 2026E EV C$3.24B (AEG debt in) on C$1.41B sales; 2027E EV/S 1.85× on C$1.72B. |
 | Revenue Growth | +13.9% YoY | Q2 sales C$324.8m; YTD C$589.6m. TTM ~C$1.06B. U.S. & Mexico Q2 +73%; Canada −23.7%. Street 2026E C$1.41B / 2027E C$1.72B includes AEG. |
 | Gross Margin | 31.8% | Q2 +140bp vs Q1 30.1%, +80bp vs Q2 2025 30.7%. Mix, price and Monterrey absorption; tariffs still in the cost line. |
@@ -95,17 +100,23 @@ Relative to the book: [[Theses/VRT - Vertiv Holdings]] sells the integrated UPS 
 
 ## Bull Case
 
+At C$179.96 on 8 December, roughly 24% below the August C$237.67 reference, the old ~11.9M-share count would imply C$2.14B of equity. Reconcile post-acquisition shares, debt and minority interests before treating the price decline as a corresponding fall in operating value.
+
 The bull case that survives a category-error haircut is a 2026–27 earnings-delivery story, not a 128-week slot story: Monterrey 4 at rate, custom mix above 30% data centre, two price increases in the P&L, adjusted EBITDA margin 16.4% in Q2 and climbing toward the 12–16% target band as absorption improves, AEG adding ~C$300m+ of 2026 H2/2027 sales at whatever industrial-UPS margin it actually earns, and Street 2027E EPS of C$11.42 putting the stock at ~21× if that number prints. On that path Hammond is a well-run North American magnetics specialist that said yes in 2024–25 when global platforms were slower, that still has a 61% distribution ballast and non-DC custom (mining, OEM, infrastructure, electrification) so that a 2027 AI-capex wobble does not zero the book, and that is cheaper than Hyosung (26×) or LS Electric (42×) because the market already half-knows it is not them. If dry-type content per conventional MW holds through 2027 because 800VDC remains a 2028–32 new-build phenomenon (NVIDIA partner hardware in 2H 2026, volume SST 2027–28, NEC/IEEE DC protection still open), the C$1.3bn+ capacity gets used at 31%+ gross margins for long enough to grow into the multiple. AEG's 800–1,500V conversion, if it actually wins a North American campus BESS or rectifier slot, is upside to that base rather than the base.
 
 What has to go right: no 2027 hyperscaler capex cut that cancels scheduled custom; Eaton / Hitachi / Schneider dry-type expansions late relative to Hammond's already-hot factories; working capital holding the Q2 17.7%-of-sales path so 2026E FCF is not another negative year; AEG leverage back toward 2×; Canadian decline stabilising. Valuation if it works: 18–22× 2027E EPS is C$205–250, roughly here to modestly higher. That is why conviction is not 'close': the next four quarters can still print.
 
 ## Bear Case
 
+An acquired product mix can raise reported margin while cash is committed to copper, work-in-progress and factory capacity; compare segment margins and operating cash before acquisition costs with movements in inventory and receivables rather than capitalising consolidated growth.
+
 The world in which this loses money from C$238 is the world the tweet list is implying we are *not* in. Data-centre dry-type is a 2025–27 volume spike into which Hammond and every global platform have now poured capacity (Hammond's own lead times improving; Eaton Jonesville 2027), so 2027 bookings decelerate as 2026 shipments catch the Q4 2025 bulge, book-to-bill stays ≤1, and the 31× 2026E / 15× EV/EBITDA multiple compresses toward a 12–15× industrial as the 'transformer bottleneck' tape moves on to turbines and castings, which the vault's bottleneck-rotation table already has it doing in 2026–28. 800VDC Phase 3/4 then removes LV transformers from new AI halls just as AEG is supposed to replace that content, except AEG is not on the NVIDIA 800VDC partner list, has no shared factory, and is a C$365m European UPS/conversion business with Middle East noise. Working capital and AEG debt keep FCF thin (72× 2026E EV/FCF) while GAAP stays noisy with SBC and close costs, which is how a stock that already fell 35% from C$365 trades another 30–40% toward C$140–170 (high-teens 2027E if estimates are cut 20%, or ~12× if the multiple de-rates). Dual-class blocks a strategic bid from Eaton or Schneider that might otherwise floor a focused dry-type leader. Canada stays a price war. The reference class is every electrical OEM bid as 'the bottleneck' in 2021–22 (and the 2001 turbine book): shipments peak after orders, multiples peak with the order spike, and the factory built to catch the spike is how the downcycle gets earned.
 
 The single datapoint that makes this the base rather than the tail is Q3/Q4 2026 bookings that do not re-accelerate, plus any customer language that 2027 AI halls are specifying SST / 800VDC in a way that cuts dry-type content per MW. We do not need a 2001-style cancellation wave; we need mean reversion of a 45% growth rate in a C$2.7B niche that the global platforms also serve.
 
 ## Catalysts
+
+HIGH’s two-quarter organic backlog acceleration/allocation or >12-month dry-type lead time is not established by group gross profit. LOW needs the relevant book-to-bill and specification evidence or the AEG/leverage combination; a generic high-voltage shortage does not meet CLOSE’s product-category test.
 
 - **Q3 2026 results (late October 2026):** first full AEG quarter, post-close net debt, Transformers vs IES split, sequential backlog, DC mix, whether lead times are still 'improving'. Positive if bookings re-accelerate and leverage ≤2.7×; negative if backlog down again and cash still thin.
 - **Q4 2026 / FY guide (March 2027):** 2027 organic growth rate on Transformers after the Monterrey catch-up; any 800VDC / SST customer language; AEG North American run-rate.
@@ -206,3 +217,6 @@ The single datapoint that makes this the base rather than the tail is Q3/Q4 2026
 
 ### 2026-11-11
 - [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]]: Confirms the SST mechanism behind Insight '800VDC is a content-shift risk for the grey-space franchise' but times SSTs long-term and gates them on MV permitting — delays the LOW falsifier (volume SST specs for 2027 energisation) rather than advancing it — conviction unchanged (low).
+
+### 2026-12-09
+- Underwriting review: distinguished acquired margins and actual dry-type lead times from grid-transformer scarcity — conviction unchanged.

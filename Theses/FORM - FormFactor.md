@@ -15,7 +15,7 @@ quartr_id: 10704
 
 ## Summary
 
-FormFactor is the only US-listed pure-play on the HBM4 test-intensity inflection: probe cards are consumables disguised as capex equipment, and the unit-economics shift from HBM3 (12-Hi) to HBM4 (16-Hi) puts FORM in a structural position the sell-side is modeling as cyclical. Probe-card pin count scales superlinearly with stack height because every TSV requires a known-good-die test before stack assembly, and HBM4's wider 2,048-bit interface compounds the increase. The ~226% LTM rally has priced in the first-derivative HBM upgrade narrative; the non-consensus claim is that the second-derivative (test-step density inside each stack, not just stack count) widens FORM's revenue per HBM wafer at a multiple the consensus model treats as flat. Conviction is medium not high because (i) trailing 130x P/E leaves no valuation cushion if Q1 2026 prints in-line rather than blow-out, (ii) Technoprobe is taking ~30% of TSMC 2nm probe-card share at the foundry layer, and (iii) the same AI capex cycle that's the bull case is also the systemic risk if hyperscaler digestion arrives in 2H 2026.
+FormFactor reported a fourth consecutive quarterly sales record in Q3, $280.5m, up 38.4%, with $1.04 adjusted EPS. At $76.56 on 8 December, annualising that record EPS gives ~18.4×, a peak-quarter sensitivity rather than through-cycle earnings; today’s close is below the note’s $80 overshoot threshold and cannot establish whether it crossed earlier, or whether that happened before ramp evidence. [Q3 results](https://investors.formfactor.com/news-releases/news-release-details/formfactor-inc-reports-2026-third-quarter-results/)
 
 ## Key Non-consensus Insights
 
@@ -104,6 +104,11 @@ The probe-card market is ~$3B globally and consolidates around three pure-play v
 
 ## Key Metrics
 
+**9 December review.** [FORM price history](https://finance.yahoo.com/quote/FORM/history/): USD 76.56 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/FORM/financials/), twelve months to 2026-09-30: operating revenue USD 980m, operating income USD 200m (20.4% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/FORM/cash-flow/) was USD 181m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$5.3B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
@@ -121,14 +126,20 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (HBM4/CPO/
 
 ## Bull Case
 
-HBM4 ramps on schedule across all three suppliers in 2H 2026. FORM captures >75% of HBM4 probe-card design wins (vs. ~70% for HBM3). Probe-card revenue per HBM wafer rises 60-80% (Insight #1). FORM defends advanced-node logic share above 25% (Technoprobe stops at TSMC 2nm). CPO/optical test consolidation begins in 2027 with FORM either organic or via $300-500M acquisition. FY27 revenue reaches $1.0-1.1B (vs. ~$700M LTM), gross margin expands to 45%, EPS reaches $4.50 (above $3.50 consensus). At 18-22x FY27 P/E, target price $80-100 (vs. ~$48 today). Bull-case 2-year IRR: 35-50% annualized.
+HBM adds test intensity and replacement demand, but management explicitly attributed record Q1 DRAM revenue to both HBM and non-HBM. High overall margins and successive record quarters strengthen actual execution while leaving the share of incremental profit attributable to HBM4 unresolved.
+
+HBM4 ramps on schedule across all three suppliers in 2H 2026. FORM captures >75% of HBM4 probe-card design wins (vs. ~70% for HBM3). Probe-card revenue per HBM wafer rises 60-80% (Insight #1). FORM defends advanced-node logic share above 25% (Technoprobe stops at TSMC 2nm). CPO/optical test consolidation begins in 2027 with FORM either organic or via $300-500M acquisition. FY27 revenue reaches $1.0-1.1B (vs. ~$700M LTM), gross margin expands to 45%, EPS reaches $4.50 (above $3.50 consensus). At 18-22x FY27 P/E, illustrative $80–100 value, about 4–31% above the 8 December $76.56 close, not the old 35–50% annual return from $48.
 - **HBM + CPO dual driver confirmed in print**: FY Q2 (ended Jun 27) record $258.2M (+32% YoY), Q3 guide above street; release named HBM probe cards + CPO systems as sequential drivers; CPO annual guide clearing $20M ([[Research/2026-07-30 - FORM PhotonCap July 29 HBM CPO Probe Cards - deep-dive]]).
 
 ## Bear Case
 
-Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is pushed to 1H 2027 due to TSV yield issues at SK Hynix and Samsung. Trailing 130x P/E compresses to 50x as growth narrative loses momentum. Technoprobe extends 30% 2nm logic share into HBM advanced packaging via TSMC CoWoS-L design wins; FORM logic share declines to 22% by FY27. Hyperscaler capex digestion arrives 2H 2026; HBM unit demand stalls Q4 2026-Q2 2027. FY27 revenue compresses to $650M (-7% from current run-rate), EPS to $1.80. At 20x P/E (back to historical mid-cycle), stock trades to $30-35 (-30-40% downside). Bear case probability: 25-30%.
+A strong wafer-probe cycle can coincide with competitors qualifying at the next node. Because peak quarterly earnings make the stock appear inexpensive, even flat unit sales with normalising probe-card mix could hurt both earnings and the valuation applied to them.
+
+The April pre-print stress scenario assumed (subsequently superseded by the reported Q1 earnings beat): HBM4 ramp guidance is pushed to 1H 2027 due to TSV yield issues at SK Hynix and Samsung. Trailing 130x P/E compresses to 50x as growth narrative loses momentum. Technoprobe extends 30% 2nm logic share into HBM advanced packaging via TSMC CoWoS-L design wins; FORM logic share declines to 22% by FY27. Hyperscaler capex digestion arrives 2H 2026; HBM unit demand stalls Q4 2026-Q2 2027. FY27 revenue compresses to $650M (-7% from current run-rate), EPS to $1.80. At 20x P/E (back to historical mid-cycle), the rounded $30–35 downside range is roughly 54–61% below $76.56 on 8 December. Bear case probability: 25-30%.
 
 ## Catalysts
+
+The original Q1 <40% LOW condition was met on GAAP gross margin (38.4%) but not on management’s adjusted basis (49.0%); the rule does not specify which. Q3’s record cannot retrospectively satisfy the separately specified Q1 HBM growth, named three-customer qualification and buyback conditions. [Q1 filing, 29 April](https://www.sec.gov/Archives/edgar/data/1039399/000103939926000020/ex9901-earningsreleasexq126.htm)
 
 - **2026-04-29 (TODAY, 1:25pm PT)**: Q1 2026 earnings. First quantitative test of HBM4 ramp narrative. Watch for: HBM segment YoY growth (consensus +35-40%), gross margin trajectory (consensus 41.5%), FY26 guidance update, HBM4 customer commentary, capex outlook for HBM4 capacity.
 - **2026-Q2-Q3**: Samsung HBM4 mass-production qualification milestone. If qualified by Q3, FORM probe-card revenue ramp begins Q4 2026.
@@ -306,3 +317,6 @@ Q1 2026 (today's earnings) prints in-line, not blow-out: HBM4 ramp guidance is p
 
 ### 2026-11-24
 - [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]]: a shipping specialist at the wafer-level optical-probe insertion challenges Insight #4's 'only credible candidate'; no FORM trigger touched (HBM/Technoprobe-based) — Risks — weakened (optical option); conviction unchanged (medium).
+
+### 2026-12-09
+- Q1 gross-margin trigger is accounting-basis dependent; Q3 hit a fourth revenue record — unchanged pending HBM-specific and socket-share evidence.

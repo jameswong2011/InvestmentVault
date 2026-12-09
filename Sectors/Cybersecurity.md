@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, cybersecurity, ai-security, geopolitics]
 status: active
 sector: cybersecurity
@@ -9,9 +9,9 @@ sector: cybersecurity
 # Cybersecurity
 
 ## Active Theses
-- [[Theses/CRWD - CrowdStrike Holdings]]: Single-agent architecture flywheel (30+ modules, 1 agent, 1 console); ending ARR $6.26B +27% at FQ3 FY27 (Oct 2026, fifth straight quarter of acceleration), Falcon Flex >$2.79B +100% across 4,000+ accounts, Falcon Guardian (the AIDR line) >$100M ARR within a year of launch, FY26 gross retention 97%. The $43.9B all-stock Zscaler acquisition (agreed 23 Nov 2026, close 2H FY28) ends the tuck-in discipline the thesis was built on. Status monitoring (not a Live Portfolio holding), conviction medium.
+- [[Theses/CRWD - CrowdStrike Holdings]]: Single-agent architecture flywheel (30+ modules, 1 agent, 1 console); ending ARR $6.26B +27% at FQ3 FY27 (Oct 2026, fifth straight quarter of acceleration), Falcon Flex >$2.79B +100% across 4,000+ accounts, Falcon Guardian (the AIDR line) >$100M ARR within a year of launch, FY26 gross retention 97%. The $43.9B all-stock Zscaler acquisition (agreed 23 Nov 2026, close 2H FY28) ends the tuck-in discipline the thesis was built on. Active thesis, medium conviction; not a live holding.
 - [[Theses/PANW - Palo Alto Networks]]: Platform consolidation play; unified telemetry ML flywheel across network, cloud, endpoint, identity (CyberArk, closed 11 Feb 2026, now sold as Idira), observability (Chronosphere). Q1 FY27 (Oct 2026) NGS ARR $9.73B +66% (acquisition-inflated; organic NGS ARR +28% at FQ3 FY26), revenue $3.445B +39%; FY27 guide revenue $14.52-14.57B, NGS ARR $11.475-11.525B; $4.5B all-stock Applied Compute deal pending. Conviction medium.
-- [[Theses/NET - Cloudflare]]: Edge network + Zero Trust / SASE convergence; 335+ cities, dev-centric platform; Q3 2026 revenue $782.5M +39%, FY26 guide raised to $2.963-2.964B; security ARR not disclosed ($325-540M was the April 2026 vault estimate), still structurally #4 in SASE and now facing a combined CRWD–ZS rather than standalone Zscaler. Only sector name held in the Live Portfolio (Low weight). Re-scoped from Enterprise Software on 2026-04-22.
+- [[Theses/NET - Cloudflare]]: Edge network + Zero Trust / SASE convergence; 335+ cities, dev-centric platform; Q3 2026 revenue $782.5M +39%, FY26 guide raised to $2.963-2.964B; security ARR not disclosed ($325-540M was the April 2026 vault estimate), still structurally #4 in SASE and would face a combined CRWD–ZS if the announced transaction closes. Cloudflare and Palo Alto Networks are both Medium positions in the 8 December [[Live Portfolio]] holdings table. Re-scoped from Enterprise Software on 2026-04-22.
 
 ## Key industry questions
 - Will platform consolidation reach winner-take-most concentration (3-5 vendors capturing >70% share), or do best-of-breed specialists retain durable architectural moats in specific niches?
@@ -43,7 +43,9 @@ Pricing power has migrated up the stack four times in 40 years: network perimete
 
 ## Competitive dynamics
 
-- **Three-way platform race for unified-platform spend, with Google now a fourth**: PANW (broadest portfolio across five pillars: network, cloud, endpoint/SecOps, identity, observability; XSIAM data lake; ~$11.5B FY26 revenue, FY27 guide $14.52-14.57B with ~170 net new platformizations in Q1 FY27, 2.5x the prior year), CrowdStrike (single-agent architecture, 30+ modules on one ~40MB kernel-level agent; FY27 revenue guide $6.08B, ARR $6.26B +27%, Zscaler pending), and Microsoft Security ($37B in 2025, ~20% growth, mid-market via E3/E5 bundling); Google Cloud with Wiz is the new hyperscaler-owned CNAPP entrant and the clearest live test of the hyperscaler-native bear case in §Mental Models. The platform vs. best-of-breed debate hinges on whether data breadth (PANW) or data depth + architectural purity (CRWD/ZS/Wiz) wins; empirically Fortune 500 CISOs run BOTH PANW and CRWD today, suggesting complements-not-substitutes is the practical outcome for large enterprise.
+The 5 December joint statement from Anthropic and OpenAI makes the migration deadline a procurement issue: both labs moved their own migration timetable to the first half of 2027 while explicitly saying the reported weaknesses do not affect NIST’s post-quantum standards and do not constitute an immediate threat to the public. We would expect a customer to inventory long-lived identities and certificates before buying wholesale replacement infrastructure. [Labs’ joint statement](https://www.anthropic.com/news/joint-statement-cryptography) · [[Daily Intel/2026-12-08 - Theme Tracker]]
+
+- **Four platform bidders for unified security spend**: PANW (broadest portfolio across five pillars: network, cloud, endpoint/SecOps, identity, observability; XSIAM data lake; ~$11.5B FY26 revenue, FY27 guide $14.52-14.57B with ~170 net new platformizations in Q1 FY27, 2.5x the prior year), CrowdStrike (single-agent architecture, 30+ modules on one ~40MB kernel-level agent; FY27 revenue guide $6.08B, ARR $6.26B +27%, Zscaler pending), and Microsoft Security ($37B in 2025, ~20% growth, mid-market via E3/E5 bundling); Google Cloud with Wiz is the new hyperscaler-owned CNAPP entrant and the clearest live test of the hyperscaler-native bear case in §Mental Models. The platform vs. best-of-breed debate hinges on whether data breadth (PANW) or data depth + architectural purity (CRWD/ZS/Wiz) wins; empirically Fortune 500 CISOs run BOTH PANW and CRWD today, suggesting complements-not-substitutes is the practical outcome for large enterprise.
 
 - **Architectural purity is structural cost substrate, not deployment convenience**: CRWD ships 30+ modules on a single ~40MB agent customers already run. PANW's five-pillar federation requires 3+ distinct agents today (Cortex XDR, Prisma Cloud Defender, Strata endpoint; CyberArk adds a fourth) and XSIAM data-lake unification is roadmap, not delivered. A competitor can buy pillars via M&A but cannot buy a unified agent; fixing architecture requires a 5-year rebuild that exposes the customer base to migration risk. Every quarter CRWD ships a new module on the single agent, the structural cost gap widens; the compounding direction favors architectural-purity vendors over acquired-breadth vendors at any given module-density threshold. The Zscaler deal puts CRWD on the other side of this argument for the network layer: the Zero Trust Exchange (200+ service locations, 750B+ daily transactions) is a cloud proxy that cannot ride the Falcon agent, so management's integration plan is telemetry fusion and Flex extension across 16 existing integrations and 2,000+ shared customers, which is the federation model this bullet argues PANW is penalised for, applied to a domain where an endpoint agent was never the right control point anyway.
 
@@ -119,6 +121,8 @@ Pricing power has migrated up the stack four times in 40 years: network perimete
 > **Response:** Updated Best-of-breed specialists table — Netskope row now reads `NTSK` (ticker) and Differentiator notes "recently IPO'd". Editorial-only callout; edit IS the integration. Confirm ticker symbol matches actual listing if different from `NTSK`.
 
 ## Product level analysis
+
+Cloudflare can include updated transport protection in a service the customer already buys, helping retention without generating a new invoice; Palo Alto Networks could instead sell discovery, policy enforcement and evidence of compliance across environments it does not operate. Marvell’s hardware exposure depends on qualification and refresh cycles. Those are three different ways to monetise a migration, all represented in [[Live Portfolio]], and they need not peak together.
 
 ### Palo Alto Networks — five-pillar portfolio
 - **Strata (Network Security)**: PA-series NGFW physical/virtual appliances + Cloud NGFW + SD-WAN. Largest revenue pillar (~$3.4B+). Market purpose: network perimeter and east-west traffic inspection. Success rationale: Nir Zuk's NGFW architecture (App-ID, User-ID, Content-ID) created the application-aware firewall category in 2007; 9 of 10 Fortune 100 customers; massive installed base creates cross-sell vector for newer pillars.
@@ -333,6 +337,8 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 
 ## Investor heuristics
 
+Track an enterprise or government contract that names the migration, identifies the paid product and distinguishes incremental spend from an existing maintenance entitlement. We would give more weight to paid cross-vendor inventory and lifecycle management than to the number of vulnerable assets or the share of connections already upgraded.
+
 ### Consensus today
 - Platform consolidation is the dominant theme; 3-5 winners capture disproportionate share.
 - PANW vs CRWD is binary: pick one based on whether you weight cross-domain breadth (PANW) or architectural simplicity + agentic AI lead (CRWD).
@@ -421,6 +427,7 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 - [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]] — Damnang 3 Dec: PQC money sits in silicon (secure elements, TPM, RoT, HSM) not already-hybrid software; Cloudflare >65% hybrid ML-KEM already shipped; Marvell in OCP server-HSM working group; NSA AI-cryptanalysis premise undisclosed
 - [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]] — Damnang 5 Dec: P=NP / P=BQP explainer — no machine can run Shor yet, P=BQP believed false; RSA/ECC deprecation dates 2030/2035 (secondhand); quantum risk on an engineering timeline
 - [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
+- [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]] — Technology Decisions 8 Dec: Cloudflare pulls 'fully post-quantum' forward from 2029 to end-2027 after the 2 Dec ONCD/NSA/CISA statement (co-signed by Anthropic and six others); all upgrades free
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -522,3 +529,7 @@ Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (
 - [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]]: Related Research + Log. PQC money sits in silicon (secure elements, TPM, RoT, HSM) not already-hybrid software; Cloudflare >65% hybrid ML-KEM already shipped; Marvell in OCP server-HSM working group; NSA AI-cryptanalysis premise undisclosed
 - [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]]: Related Research + Log. P=NP / P=BQP explainer — no machine can run Shor yet, P=BQP believed false; RSA/ECC deprecation dates 2030/2035 (secondhand); quantum risk on an engineering timeline
 - [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]]: Related Research + Log. RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
+
+### 2026-12-09
+- 5 December joint statement: migration timetable advanced; adoption, paid contracts and hardware refresh distinguished.
+- [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]]: Cloudflare fully post-quantum by end-2027 and free — distribution advantage at the edge and a zero-price anchor for PQ networking (PANW, CRWD context only; neither thesis carries a PQ-premium assumption); the migration raises NET's reliability watch.

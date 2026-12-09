@@ -39,6 +39,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+
+Elite Material had already reported NT$141.2bn of sales through September, roughly the entire FY26 run-rate assumed in the earlier valuation. November sales were subsequently reported at NT$26.5bn in the [MOPS-based monthly series](https://taipeiledger.com/companies/2383/); this supports faster content growth, but monthly consolidated revenue cannot identify a Meta or Amazon socket, nor distinguish a higher material grade from a customer buying extra inventory. [EMC monthly revenues through September](https://www.emctw.com/upload/media/New_Investors/Financial_Information/Monthly_Revenue/CH/Monthly_revenue_115_CH.TW9.pdf#page=1).
+
+### Earlier underwriting and evidence
+
 Elite Material (EMC) is priced as "an NVIDIA AI-server beneficiary" when its real franchise is the materials monopoly underneath the entire custom-silicon buildout: ~100% copper-clad-laminate (CCL) share on Meta's MTIA, ~80% on AWS Trainium, ~50% on Google TPU, and 50–60% on 800G/1.6T switch fabric. As hyperscaler ASICs take share from merchant GPUs, EMC's high-speed CCL is the toll road that gets paid regardless of which accelerator wins. The "commodity laminate" frame the market still partly applies is breaking: M7-and-above grades crossed 60% of revenue, gross margin expanded to 30%+ on mix, and a low-Dk glass-cloth shortage (Nittobo sold out through 2026) is entrenching the largest qualified buyer while EMC pushes 20–40% price hikes. The debate is not about product quality (sell-side is uniformly bullish: 14 buy / 0 sell) but whether content-per-server escalation sustains growth long enough to grow into a valuation that already discounts years of flawless execution (+542% in 52 weeks, ~47x forward / ~90x trailing earnings).
 
 ## Key Non-consensus Insights
@@ -151,12 +156,17 @@ The conclusion is the calibration the thesis hangs on: EMC's durability comes le
 
 ## Key Metrics
 
+**9 December review.** [2383.TW price history](https://finance.yahoo.com/quote/2383.TW/history/): TWD 3,980 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/2383.TW/financials/), twelve months to 2026-09-30: operating revenue TWD 166bn, operating income TWD 43.5bn (26.2% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/2383.TW/cash-flow/) was TWD -1.45bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$1.20T | 358.3M shares; price ~NT$5,050; **+542% in 52 weeks** |
-| EV/Revenue | ~13.6x | On FY25 rev ~NT$94B; FY26E run-rate ~NT$140–150B (Q1'26 ~NT$33B, Q2'26E ~NT$39B). EV≈mkt cap (approx; net-cash balance sheet) |
+| Equity value sensitivity | ~NT$1.43tn | NT$3,980 close, 8 Dec, × ~358.3m basic weighted-average Q3 shares inferred from profit and EPS in [EMC’s Q3 presentation](https://www.emctw.com/upload/media/New_Investors/Financial_Information/Presentation_Materials/EN/115/Investor%20Conference%20Presentation_20261028%20final%20EN.pdf#page=4); indicative, not a current diluted count |
+| Equity value / sales sensitivity | ~7.6× | Above equity sensitivity divided by Jan–Sep sales annualised; not EV/revenue or a forecast |
 | Revenue Growth | +46.4% | 10M-2025 +49.9%; recent monthly +38–40% YoY |
-| Gross Margin | ~33.4% | 30.1% Q3'25 (+3.1pp YoY); TTM ~29%; OpM ~20%, net margin ~15.8% |
+| Gross margin | 37.7% Q3 2026 | 33.9% Q2; two consecutive margins clear 32%, with specific ramp timing and design share to verify |
 | FCF Yield | -0.1% | Peak capex cycle: NT$12.4B Guanyin plant + NT$2.8B factory + broader Taiwan/China/SE-Asia build; not an FCF story at this multiple |
 
 Earnings anchor: 9M-2025 EPS NT$31.23; Q1'26 EPS NT$14.89 (−0.85% vs consensus). Trailing P/E ~62–110x depending on source; forward P/E ~47x. Consensus target ~NT$4,750–5,224 (≈ current).
@@ -167,13 +177,24 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 2 fails: 14-buy/0-s
 
 ## Bull Case
 
+
+At [TWD 3,980 on 08 December](https://finance.yahoo.com/quote/2383.TW/history/), holding the earlier 358.3m-share assumption constant gives an illustrative equity value of NT$1.43tn; against annualised nine-month sales of NT$188bn this is 7.6× equity value to sales. Sustaining September’s higher output and retaining margin on M9 would make that trailing denominator conservative; the return depends on keeping the spread over copper and glass costs, not on assigning end-customer share from monthly sales.
+
 AI board complexity escalation (more boards × more layers × higher grade) compounds EMC's content-per-rack faster than AI unit growth, and EMC holds dominant share on the fastest-growing slices (hyperscaler custom ASICs and 1.6T networking) that are least exposed to any single-vendor (NVIDIA) digestion. Gross margin keeps grinding higher as M7+ mix climbs past 60% toward 70%+, while the glass-cloth shortage simultaneously raises rivals' barrier to entry and gives EMC pricing cover (20–40% hikes already taken). If high-end CCL compounds at ~40% into 2027–2028 and EMC over-indexes, revenue roughly doubles off FY25 with gross margin pushing into the mid-30s. On those earnings, even a meaningful de-rate to ~30–35x forward leaves the stock compounding, and a "Strong Buy" sell-side already underwrites the direction. The optionality the market under-weights: EMC wins whether the AI compute war is won by NVIDIA or by the custom-silicon insurgents.
 
 ## Bear Case
 
+
+A customer can qualify a second laminate without reducing overall AI-board orders. We would read two quarters of lower realised high-grade pricing or rising channel stocks alongside slower end shipments as a more direct warning than a weak month of consolidated sales, particularly if raw material costs stay high.
+
 This is a +542%-in-a-year laminate stock at ~47x forward / ~90x trailing in an industry that has always been cyclical, with every major competitor (TUC, ITEQ, Shengyi, Panasonic, Nan Ya) adding high-end capacity into a demand base concentrated in AI capex. The 2027 capacity vintage lands into the first plausible hyperscaler digestion, and high-end CCL ASP + the multiple compress together: a 50–70% drawdown is available even if EMC stays #1, because the valuation discounts margin durability the cycle has never previously granted. Shengyi, state-backed and already NVIDIA-qualified, climbs to M8 and captures China's 41%-and-rising domestic AI-server CCL, capping TAM and anchoring high-end price. Nittobo glass and copper inflation (+20–30%) squeeze margin the moment pass-through stalls in a softer demand window. And the de-commoditization is real only at the leading edge; the bulk of CCL volume reverts to commodity economics in a downturn, so the blended margin is more cyclical than the current 30% peak implies. The crowded, uniformly-bullish positioning (14 buy / 0 sell) is itself the risk: there is no marginal bull left to convert.
 
 ## Catalysts
+
+
+The July-earnings entry below is historical. The next useful disclosure is margin on new capacity and which platforms accepted the higher-grade product: [EMC’s Q3 presentation](https://www.emctw.com/upload/media/New_Investors/Financial_Information/Presentation_Materials/EN/115/Investor%20Conference%20Presentation_20261028%20final%20EN.pdf#page=4) reports 33.9% and 37.7% Q2/Q3 gross margins, clearing the numerical margin hurdle but proving neither the ramp timing nor ≥70% design share across Rubin and two ASIC platforms; neither a two-quarter 2027 price decline nor a flagship socket loss is established.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 - **Jul 29, 2026:** Q2 2026 earnings (revenue guide ~NT$39B). Watch M8/M9 ramp, gross-margin trajectory, and pass-through of price hikes.
 - **Monthly revenue prints** (Taiwan discloses monthly): high-frequency momentum signal; YoY deceleration would be the first de-rating trigger.
@@ -321,3 +342,6 @@ This is a +542%-in-a-year laminate stock at ~47x forward / ~90x trailing in an i
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (5 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- EMC monthly revenues through September: replaced the obsolete revenue denominator and separated high-grade share from shipment growth — conviction unchanged; see the revised case and catalyst assessment.

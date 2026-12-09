@@ -18,6 +18,11 @@ key_metrics_last_refreshed: 2026-11-26
 # 6976 - Taiyo Yuden
 
 ## Summary
+
+Taiyo Yuden raised March-2027 operating profit guidance from ¥45bn to ¥54bn on ¥436bn sales; the implied full-year margin is 12.4%, against 11.9% for the September quarter. This improves the earnings base without showing who captures value when high-grade capacitor supply catches up. At ¥7,622 and roughly 130m shares as assumed here, equity value is about ¥991bn, or 28× management’s ¥35bn net-income forecast, well below the inherited 41× forward framing. [Primary disclosure](https://tdnet-pdf.kabutan.jp/20261105/140120261105564992.pdf)
+
+### Earlier underwriting and dated assumptions
+
 The market has re-rated Taiyo Yuden to ~85x trailing / ~41x forward earnings as a "Japanese AI-MLCC winner" alongside Murata and Samsung Electro-Mechanics, but it is the smallest of the top three, earns a 23% gross margin (vs Murata's 42%), carries ~¥71B of net debt against Murata's ¥800B net cash, and generates 3.4% ROIC, below its cost of capital. The +91% FY2026 operating-profit jump and the 5 Aug 2026 guidance raise (FY2027 OP ¥30B → ¥45B, +50%) are substantially 2026-27 shortage rent (utilization, spot pricing 2-3x, FX), not a structural mix re-rate, because Taiyo Yuden is not a volume player at the 008004 sub-mm frontier where AI decoupling concentrates and where the durable qualification gate sits. The non-consensus read is bearish at this price: the market is paying a layer-monopoly multiple for a #4 follower whose genuine edge is a narrower niche (auto-grade high-temperature / high-voltage MLCC, where it is #1). The single unpriced call option that could flip that read: the 800VDC AI-rack transition pulls demand up the voltage and temperature axes, exactly Taiyo Yuden's niche, so its "auto-cyclical" specialty could become AI-central if it converts to disclosed server design-wins. Conviction low: the demand is real and the 800VDC option is genuine, but the risk/reward at ~85x on a substantially cyclical, sub-cost-of-capital, net-levered #4 is poor, and the base rate for a follower's shortage margin is give-back.
 
 ## Key Non-consensus Insights
@@ -114,6 +119,11 @@ Net: the server path runs through the flank, not the frontier, which is why the 
 
 ## Key Metrics
 
+**9 December review.** [6976.T price history](https://finance.yahoo.com/quote/6976.T/history/): JPY 7,622 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/6976.T/financials/), twelve months to 2026-09-30: operating revenue JPY 384bn, operating income JPY 29.2bn (7.6% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~¥765.11B | TSE 6976; ~130M sh × ~¥10,900 (Aug 2026). 52-wk range ¥2,799–¥24,065, an ~8.6x band, extreme momentum volatility (beta 1.57) |
@@ -132,12 +142,21 @@ Net: the server path runs through the flank, not the frontier, which is why the 
 Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 is weak (800VDC, embeddable-MLCC and auto high-V optionalities exist, but MLCC is a process-chemistry scale business, not a high-frequency new-venture feed); Gate 2 fails (~85× trailing / ~41× forward already prices the AI-MLCC pipeline). Grade on [G-7] and cycle models. [MC-7] Japanese-industrial product-org: capacitor / inductor / composite-device lines plus 経営企画・営業 HQs, 20,604 employees (31 Mar 2026, from 22,312 in 2022). [MC-2] FY2025 rem redesign sets CEO mix ~⅓ basic / ⅓ OPM bonus / ⅓ stock (performance RS 50% ROE / 50% sustainability): duration-positive versus TSR-only, but omits ROIC at 3.4% versus a 10% target; FY25 PSU paid ¥0 on 4.5% ROE; no director ≥¥100M. Sase (1986 lifer, CEO Jun 2023) holds 55,806 shares; 2025 shareholding guidelines exist, levels undisclosed; no clustered open-market buys identified. Sato-foundation residual 1.53%, not control. [MC-6]/[G-10]: parent tenure 16.4 years and work-engagement stuck at 2.28 from FY2022 through FY2025 versus a 2.5 target mean the 20.6k org has not beaten the entropy attractor; FY26 comms prune (¥1.46B restructuring + ¥2.13B impairment) is portfolio cleanup, not a §4 upgrade. Swing: ROIC-linked PSU or a disclosed 800VDC/embedded win this org converts.
 
 ## Bull Case
+
+A qualified miniature capacitor used across successive accelerator boards could earn higher margins after shortages ease. Actual production share against Murata or Samsung and sustained normal-cycle returns would justify modelling a mix change rather than simply rolling forward higher utilisation.
 AI-server MLCC demand quadruples 2025-2030 against ~10%/yr capacity growth, so the shortage persists into late-2027 and beyond. Taiyo Yuden runs premium utilization >90%, a 1.25 book-to-bill, joins the price hikes (+6-13% May, 2nd hike Sept, spot 2-3x), and raises FY27 OP guidance +50% with further upside as it accelerates capacity to +15%/yr. The 800VDC transition pulls demand into its high-voltage/high-temperature niche, re-rating a franchise the market discounts as auto-cyclical into AI content. Restructuring (exiting loss-making commodity comms) plus mix-up lifts through-cycle margin; Morningstar has raised fair value on supply tightness + restructuring. If FY30 OP reaches ~¥70-90B (low-teens OPM on ¥450-500B sales) and the market applies ~20x, equity approaches ~¥1.5-1.8T, but note that is roughly today's price, so the bull case needs both the margin and the multiple to hold, with the 800VDC option and an auto/EV recovery as the second leg.
 
 ## Bear Case
+
+The November raise implies a demanding second-half profit bridge; softer utilisation, price or currency can lower earnings before the new capacity is fully depreciated. A 20× multiple on the same ¥35bn forecast and assumed shares implies roughly ¥5,385, a margin-of-safety illustration rather than a target.
 The earnings spike is 2026-27 shortage rent on a #4 follower, and the 52-week range (¥2,799 → ¥24,065) proves the market has no idea what to pay: the stock trades as a momentum vehicle. At ~85x trailing / ~41x forward, 23% gross margin, 3.4% ROIC and net debt, the downside is severe once book-to-bill rolls under 1.0. History is explicit: the 2018 auto-MLCC shortage gave way to the 2022-23 glut where Taiyo Yuden margins collapsed toward breakeven. Chinese Big-4 encroachment hits the commodity/consumer sockets that are a larger share of Taiyo Yuden's base than Murata's, and Taiyo Yuden is structurally locked out of the frontier 008004 socket (merchant powder, no chemistry gate), so it never captures the durable AI design-share the multiple assumes. If AI-capex digests, and the neocloud GPU-fleet economics that underwrite MLCC demand are not guaranteed to clear a 15% hurdle ([[Research/2026-08-05 - NBIS CRWV - Rubin Fleet Economics - Rate Sensitivity Model - deep-dive]]), the highest-beta, lowest-moat, most-levered name gives back the most. A de-rate toward pre-run-up levels (¥3,000-5,000) is a 50-70% drawdown, and the 52-week low shows it is not hypothetical. Even if earnings hold, multiple compression alone (85x → normal) is a large loss.
 
 ## Catalysts
+
+Watch the next two order-to-billing observations alongside comparable realised prices, operating margin and evidence of production qualification at a western customer.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
+
 - **Q2/H1 FY27 results (~late Oct / early Nov 2026):** book-to-bill, utilization, price vs volume bridge, capex update, the key read on shortage durability.
 - **Sept 2026 second MLCC price hike:** whether it sticks (demand strength) or meets resistance (softening).
 - **Capacity announcements (Philippines / Malaysia / Niigata):** supply-response signal; faster ramp = shorter shortage.
@@ -154,6 +173,8 @@ The earnings spike is 2026-27 shortage rent on a #4 follower, and the 52-week ra
 - **Macro risk: AI-capex digestion** (the [[Macro & Technology/Sustainability of AI Capex]] / neocloud fleet-economics question) cuts MLCC demand growth and hits the highest-beta name hardest.
 
 ## Conviction Triggers
+
+HIGH not established: neither the named socket nor ≥13% operating margin in a sub-1.05 book-to-bill quarter is evidenced. Do not apply the >45× CLOSE test to the August multiple when the share price and profit guide have both changed.
 - **→ HIGH if**: Taiyo Yuden discloses a volume sub-mm (008004/01005) AI-accelerator design-win at a Western hyperscaler at Murata/SEMCO's expense, AND operating margin holds ≥13% through a book-to-bill <1.05 quarter, proving structural frontier entry plus durable margin rather than shortage rent.
 - **→ LOW if**: MLCC book-to-bill falls below 1.0 for two consecutive quarters with spot premiums compressing >30% and OPM reverting below ~8%; the shortage rent is giving back and the thesis is confirmed cyclical.
 - **→ CLOSE if**: consensus FY28 OP is revised below ¥30B (the pre-raise base) on capacity-glut normalization, OR forward P/E stays >45x while ROIC remains <7%; i.e. paying a structural multiple for sub-cost-of-capital returns with no frontier moat.
@@ -256,3 +277,6 @@ The earnings spike is 2026-27 shortage rent on a #4 follower, and the 52-week ra
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Underwriting review: November profit raise and lower share price materially reduced the earnings hurdle — conviction unchanged.

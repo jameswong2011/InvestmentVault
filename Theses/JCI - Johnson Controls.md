@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-JCI is an $85bn commercial HVAC and fire-security conglomerate (high-teens of FY26 sales into the data-centre vertical, targeting one-third in three to five years) that the 30 Aug 2026 X-post tagged as the listed expression of Elon Musk's '(massive) chillers' bottleneck, and the non-consensus is that this is a consensus HVAC compounder being mis-tagged as an AI-infra name rather than a missed chokepoint: facility heat rejection is a real, necessary layer (chip-level liquid still dumps heat into a building water loop that must be rejected to ambient), but the vault's own power-chain note already scores cooling as qualification-gated not GW-gated, hyperscalers dual- and triple-source applied HVAC against Carrier and Trane, JCI is absent from NVIDIA's March 2026 800VDC partner list even after a CDU certification and a >$1bn CDU pipeline that only starts shipping in Q4 FY26, and the stock already trades as Trane (c. $85bn, ~20x FY26E EV/EBITDA, ~28x $5.05 adj. EPS) not as Vertiv (43x), so the Elliott-era re-rate plus the DC mix-shift is in the price. Low conviction, draft, idea-gen not a buy.
+9 December 2026. Johnson Controls reported Q4 organic orders up 44% and backlog of $23B, up 43% organically, and guided FY27 organic sales growth to 11–12%. The demand is real, but the data do not separate chillers and controls from the liquid distribution equipment for which the equity is increasingly treated as a proxy [Company disclosure](https://www.sec.gov/Archives/edgar/data/833444/000083344426000101/q4exh991xq4fy26earningsrel.htm). The buildings service base cushions a construction downturn, but a recurring HVAC maintenance dollar and a liquid-cooling product dollar carry different margins and competitors. A larger data-centre vertical alone cannot establish a Vertiv-like position.
 
 ## Key Non-consensus Insights
 
@@ -113,6 +113,11 @@ Live-book implication: we do not own VRT, so this is not a substitution question
 
 ## Key Metrics
 
+**9 December review.** [JCI price history](https://finance.yahoo.com/quote/JCI/history/): USD 137.53 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/JCI/financials/), twelve months to 2026-09-30: operating revenue USD 25.7bn, operating income USD 4bn (15.6% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/JCI/cash-flow/) was USD 3.31bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price / 52-week | $139.59 / $103.82–$157.06 | Close 28 Aug 2026 (IR / Morningstar) |
@@ -134,13 +139,19 @@ Live-book implication: we do not own VRT, so this is not a substitution question
 
 ## Bull Case
 
+At $137.53 on 8 December, the $6.15–6.30 FY27 adjusted EPS guide implies 21.8–22.4×, rather than the earlier ~28× on FY26 assumptions. The premium to a conventional HVAC cycle needs service revenue and margin after installation, not just a reservation for a delivery slot.
+
 The mechanical yard remains in the bill of materials for every hall that is not a purpose-built 45 °C dry-cooled box, DC mix compounds from high-teens to one-third by FY29–31, Silent-Aire plus Alloy CDUs attach onto YORK awards often enough that content-per-MW rises rather than falls, service attach on the 2024–27 installed base inflects to high-single digits, and the business system keeps converting 8–10% organic growth at 40%+ incremental into double-digit EPS through FY28. On that path FY28 sales are in the high $20bn with DC ~$8–10bn, adj. EPS $7-ish (Street 2028 ~$7.05), and a Trane-like 25–28x holds or inches up as the mix print becomes a segment, which is $175–200 and 25–40% above the 28 Aug close, before buybacks. The bull case needs chiller tons per IT-MW not to fall as fast as IT-MW rise, CDU shipments converting the $1bn pipeline into a FY27 run-rate, and no 2027 hyperscaler capex air pocket of the 2001-chiller sort. It is a quality-compounder continuation, not a Vertiv-multiple re-rate, and it does not clear a medium-conviction bar on a name already Hold-rated at 20x EBITDA.
 
 ## Bear Case
 
+Warmer coolant loops can reduce chiller content per IT megawatt even as the total site grows; an integrator owning the maintenance contract could capture more margin than the supplier invoicing the initial chiller. A fast-rising order book can thus coexist with lower future content.
+
 The X-post is how a frenzy tags the last remaining industrial with a cooling logo. Facility chillers stay in the stack and stay dual-sourced; NVIDIA 45 °C loops, JCI's own YK-HT dry-cooler pitch and the absorption guide all cut compressor-hours per MW; the $1bn CDU pipeline is a late SKU against Vertiv/Schneider/LG/Nautilus and slips or ships at ordinary HVAC margins; FY27 organic growth fades from 8–10% toward the Gemba high-single-digit algorithm as the 2025–26 order surge was slot-reservation; fire and security stay a ~40% ballast; PFAS headlines return; and the multiple mean-reverts from ~20x EV/EBITDA toward the 14–16x that JCI and the HVAC group lived at before Elliott and before 'AI factory' entered the prepared remarks. On $5.50–6.50 of FY28 EPS at 18–20x (still not cheap) the stock is $100–130, 10–30% down, and on a 2027 order-decline-plus-multiple-compression tape it is the $80s, which is where the 52-week low ($104) already sketched the outline. Put adversarially, JCI is Carrier with a better quarter and a louder DC slide.
 
 ## Catalysts
+
+The ≤6% guide limb of LOW was not met. HIGH still needs two quarters of Americas systems order growth plus the disclosed DC mix, CDU sales and customer-specific evidence, not group orders. Verify actual chiller count per MW and supplier specifications before attributing a CLOSE event to a reference-design change.
 
 - **Q4 FY26 earnings (early Nov 2026) and FY27 guide:** whether CDU shipments happened, whether Americas systems orders stayed at +30% or rolled over, and whether high-teens DC mix is repeated with a number. FY27 guide is the Gemba algorithm's first annual test.
 - **CDU shipment and hyperscaler-validation commentary (Q4 call):** the $1bn pipeline either becomes revenue or becomes a funnel.
@@ -243,3 +254,6 @@ The X-post is how a frenzy tags the last remaining industrial with a cooling log
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market cap ~$84.6bn→~$85.4B. Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20260917-005936).md]]
 ### 2026-08-31
 - Initial thesis created. Conviction: low — Elon named '(massive) chillers' and the X-post tagged JCI, but facility heat rejection is a dual-sourced HVAC layer the power-chain note already scores as not GW-binding, the high-teens-to-one-third mix and NVIDIA CDU cert are now the consensus call, and the stock already trades as Trane (~20x EV/EBITDA) not Vertiv; the bear case is the thesis.
+
+### 2026-12-09
+- Underwriting review: FY27 guide rules out one LOW limb; backlog does not confirm cooling distribution economics — conviction unchanged.

@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [macro, iran-war, trading-playbook, energy, defense, volatility, hedging, scenario-analysis]
 status: active
 source: vault consolidation — supersedes [[_Archive/Macro & Technology/Iran War Macroeconomic Scenario]] + [[_Archive/Macro & Technology/Investment Strategy for US-Iran Conflict]] + [[_Archive/Macro & Technology/Commodity Impacts from Iran Tensions]] + [[_Archive/Macro & Technology/VIX Index and Implied Volatility]]
@@ -8,7 +8,7 @@ source: vault consolidation — supersedes [[_Archive/Macro & Technology/Iran Wa
 
 # Iran War Trading Playbook
 
-*Consolidated trading playbook for the US-Iran conflict (March 2026 onward; refreshed 3 December 2026). Scenario A vs B framework, near-term tactical + structural-into-2027 trades, commodity transmission hierarchy, VIX hedging mechanics, and the dashboard for tracking which scenario wins. Trade entries and the Tier 3–7 commodity snapshots carry April 2026 prices unless a December status line is shown.*
+*Consolidated trading playbook for the US-Iran conflict (March 2026 onward; refreshed 9 December 2026). Scenario A vs B framework, near-term tactical + structural-into-2027 trades, commodity transmission hierarchy, VIX hedging mechanics, and the dashboard for tracking which scenario wins. Trade entries and the Tier 3–7 commodity snapshots carry April 2026 prices unless a December status line is shown.*
 
 ## Original queries (preserved from source notes)
 
@@ -17,7 +17,13 @@ source: vault consolidation — supersedes [[_Archive/Macro & Technology/Iran Wa
 - *What live commodity markets are most positively / negatively affected from rising oil and LNG prices and supply chain disruptions stemming from Iran. Cover all three scenarios. Mix tactical and medium-term horizons.*
 - *What is the VIX index, is it the IV of some index? What are the risks of buying VIX index calls?*
 
-## Current state (3 December 2026)
+## Current state (9 December 2026, Sydney; before the US Fed decision)
+
+Gulf producers shut in an estimated 3.2m barrels a day in November, up from 1.8m in October, yet the [EIA’s 8 December outlook](https://www.eia.gov/outlooks/steo/report/global_oil.php) puts the global Q4 inventory build above 1.2m barrels a day after draws above 2m a day over the preceding two quarters. Both readings can hold: fewer barrels leave the Gulf while weaker demand and supply elsewhere leave more oil in storage globally. We thus retain disruption risk in freight, insurance and delivered regional prices, but have less reason to expect a sustained rise in benchmark crude; the EIA’s $85 average for Brent in 2027 is a forecast contingent on export recovery, not a traded forward price.
+
+The [[Daily Intel/2026-12-08 - Theme Tracker|8 December tracker]] records a public offer of talks alongside reports of continued fighting. Neither measures whether buyers can obtain insured deliveries: [UK Maritime Trade Operations separately reported two tankers struck](https://apnews.com/article/beb844aaa3dc06103923d0bf7f5aec91), without confirming Iran’s account of the cause. The [US Treasury’s 8 December shipping sanctions](https://home.treasury.gov/news/press-releases/sb0706) bear on Iran’s ability to collect export receipts, a narrower claim than a fall in aggregate Gulf supply. The stronger test is whether inventories resume drawing for several weeks while realised freight costs and delivered premia rise; a widening local premium alongside global builds argues for regional scarcity alone.
+
+### 3 December baseline
 
 The US-Iran war is now ~9 months old (Operation Epic Fury launched February 28, 2026) and has run through three phases the April framing did not anticipate: a spring peak (**Brent $126.41 intraday on April 30**, the highest since March 2022), a June release (Tehran agreement on 17 June, Brent down to ~$72 on 26 June, within a dollar of the pre-war $71), and a second leg from July (truce collapse, Houthi embargo on Saudi shipping effective 20 July, Brent back above $100 on 23 July and ~$112 on 22 October). **Brent settled at $94.79 on 1 December and $96.06 on 2 December** after IRGC claims (not independently confirmed) of mine strikes on five tankers leaving Hormuz, having posted a monthly loss in November (**$95.82 on 12 November**, $91.98 on 19 November). The **US blockade of Iranian ports** remains in force (CENTCOM: 135 vessels turned back, 10 shadow-fleet tankers destroyed since 14 July at Shanaka's 12 October count), Gulf loadings run ~16 mb/d against Hormuz exits of ~7.5 mb/d at the November low (TSCSW), and **Ras Laffan** remains under monthly force majeure extensions (latest reported 28 September) on a 3–5 year damage timeline. The **Fed hiked 25bp on 16 September** (first hike in over three years, Chair Warsh; range now 3.75–4.0%), held on 28 October, and a second hike at the **8–9 December FOMC** was priced at ~59% after the October PCE print (CME FedWatch via InvestmentNews; Waller floated 50bp if October CPI printed 0.3%+). **The S&P 500 closed November at 7,344.73** (-3.1% on the month, its worst November since 2008, 6,910 low on 20 November, 7,688 high on 4 November; April: 6,369), the Nasdaq at 24,479, and the **VIX closed at 35.89 on 20 November** (one source; another puts the intraday high above 32), its highest since April 2025 as the 'AI trade unwound'. **Gold fell below $3,800 on 18 November** (lowest since September 2025, single source; $5,594.82 record on 29 January), the opposite of the April Scenario B reflation bet.
 
@@ -78,7 +84,7 @@ The cross-asset configuration in April was a market caught between scenarios, wi
 
 | Asset class | April 2026 pricing | December 2026 status | What the outcome says |
 |---|---|---|---|
-| **Oil curve** | Brent Dec 2026 ~$80 (steep backwardation); Dubai physical $138 vs $80 forward | Brent $94.79–96.06 (1–2 Dec); EIA Dec-2027 Brent $72 | The $80 forward was too low by ~$15 for December, and the physical premium is now a Saudi-export-route and Yanbu problem more than a Hormuz one; the long end still prices resolution |
+| **Oil price** | Brent Dec 2026 ~$80 (April forward) | Brent futures $90.09 at 10:02 GMT on 8 Dec ([Reuters](https://live.euronext.com/en/financial-news/oil-prices-steady-surplus-concern-outweighs-hormuz-shipping-risk)); December EIA forecast $95 average spot this month | Compare the April forward with realised pricing for the delivery month, not with the EIA projection; no current long-end curve inferred |
 | **Breakevens** | 5y 2.63% / 10y 2.34% | Not re-pulled; 10Y TIPS real yield 2.66% (TSCSW, 12 November) | Real yields, not breakevens, drove the gold and duration outcome |
 | **Credit (HY OAS)** | 312 bps; 2018 oil-crash hit 500+, COVID 1,000+, 2022 800+ | 268 bps low in September, widening since; stress concentrated in CCC-BB (PIMCO) and private credit redemptions | Complacency call held through September and is now being tested at the weak end |
 | **Equities (S&P 500)** | 6,369 / 19.9× fwd P/E; Goldman PT 7,600 | 7,344.73 (30 Nov), 7,688 high on 4 Nov, 6,910 low on 20 Nov | Street resolution lean was right to September (+20%); November was an AI-funding drawdown (-3.1%, worst November since 2008) and not an oil-demand one |
@@ -367,7 +373,11 @@ VIX is the 30-day point. Full term structure provides cross-horizon read:
 - **Nonfarm payrolls** + average hourly earnings → wage-price spiral confirmation
 - **Headline + core PCE inflation** → April projection of a Q2 peak at 3.8% headline (oil contributing ~0.8 pp), not re-verified; the live input is whether October CPI printed 0.3%+ (Waller's threshold for a 50bp hike in December)
 
-## Highest-conviction view (3 December 2026; April call retained above under Current path)
+## Highest-conviction view (9 December 2026)
+
+For the holdings in [[Live Portfolio]], a prolonged Gulf disruption matters most if it keeps financing expensive as Nebius commits cash to capacity that has yet to generate revenue; oil can decline on inventory builds while that exposure persists. We would reassess using the cost and terms of Nebius funding alongside actual campus commissioning, rather than taking a lower Brent price as a signal to add AI exposure or assuming Palo Alto Networks hedges a portfolio-wide rise in discount rates.
+
+### Prior scenario and model positioning, 3 December (not current holdings)
 
 The path is Scenario A with a second leg, not the April hybrid: inflation broadened beyond energy, the Fed hiked (16 September) and prices a second hike for 8–9 December, equities held up to September and then sold off on AI-funding stress, and the Scenario B pivot has not arrived. The condition for B is now twofold, a Hormuz and Red Sea settlement (the June template: Brent to ~$72 within ten days) AND either a credit accident or a visible growth break that forces the Fed to stop; a settlement alone, with the Fed hiking against 2.66% real yields, would take oil down while leaving gold and duration where they are.
 
@@ -484,3 +494,6 @@ The key asymmetric risk is unchanged in kind but has moved in location: the 3–
 
 ### 2026-12-03
 - Refreshed: April snapshot rebased to 3 Dec (Brent $96 vs $112, Fed hiked 16 Sep, S&P 7,345, VIX 35.9 on 20 Nov, gold <$3,800, EU storage ~70% full) with December status lines on STNG/LNG/NOC/CCJ/GDX; April hybrid call marked as A-leg 3x longer than called with no B pivot — Scenario A strengthened (Fed hike, failed June release), gold leg of Position 9 weakened
+
+### 2026-12-09
+- December EIA outlook: global stocks building despite higher Gulf shut-ins — sustained crude-shortage case weakened; delivered-price and funding risks remain.

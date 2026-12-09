@@ -16,6 +16,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+
+Procore grew Q3 revenue 19%, of which two percentage points came from DroneDeploy, while gross retention remained 95%. Customers above $100,000 ARR rose 14% to 2,968 and now account for 69% of ARR. The evidence favours deeper penetration of larger construction customers, but customer size, acquired revenue and gross retention do not measure paid use of agents or cross-selling inside a fixed customer cohort. [Procore Q3 filing and guidance](https://www.procore.com/press/procore-announces-third-quarter-2026-financial-results).
+
+### Earlier underwriting and evidence
+
 The market is pricing Procore as a cyclical construction-tech vendor exposed to a 30-month AIA Billings Index trough, then layering a "vertical SaaS premium compression" overlay (5.7x EV/Rev on $1.51B FY26E vs 2.35x software median). The non-consensus read: Procore is mid-transition from per-seat workflow tool to consumption-priced vertical AI platform sitting on a 15-year proprietary construction dataset that no horizontal vendor (including Autodesk ACC) can replicate. The Datagrid acquisition and Q3 2026 agent rollout convert that data asset from a defensibility moat into an ARPU expansion lever: historical vertical-SaaS analogs (Veeva, Tyler, Ansys) compressed multiples by similar magnitudes mid-platform-transition, then re-rated 40-80% as agent monetization proved out. Stock at ~$60 sits mid-range ($38.03–$82.32), 57% above the $38.03 low after the Jul-29 Q2 print (GAAP operating profit, 21% non-GAAP OM); consensus has priced the margin lift, not the platform shift.
 
 ## Key Non-consensus Insights
@@ -111,6 +116,11 @@ The agent value proposition is real but structurally narrower than horizontal-Sa
 
 ## Key Metrics
 
+**9 December review.** [PCOR price history](https://finance.yahoo.com/quote/PCOR/history/): USD 79.29 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/PCOR/financials/), twelve months to 2026-09-30: operating revenue USD 1.49bn, operating income USD -61.3m (-4.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/PCOR/cash-flow/) was USD 285m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$10.9B | At ~$59.80/share, ~151M shares outstanding |
@@ -129,6 +139,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (constr
 
 ## Bull Case
 
+
+At [USD 79.29 on 08 December](https://finance.yahoo.com/quote/PCOR/history/) on the Q3 weighted-average share base of 150.4m, indicative equity value is $11.9bn, about 7.7× FY26 guided revenue of $1.557–1.559bn before net cash. A credible route from the guided 19.0–19.5% FY26 adjusted operating margin to higher margins would support that premium independently of an unpriced AI feature.
+
 Gopal executes the operator-CEO playbook over 2026-27: GTM segmentation (Owner / GC / Sub priced and packaged distinctly), agent SKU rollout delivers $2K-$5K incremental ARPU per pilot customer scaling to $20K+ at full deployment, and Datagrid integration produces 10+ live agent workflows by Q3 2026 with consumption-pricing economics. NRR re-accelerates from ~110% to >115% as agent ARPU layers on existing seat base. AIA Billings Index bottoms 2H 2026, providing cyclical tailwind on top of secular vertical-SaaS adoption forced by labor scarcity. Data center construction tailwind sustains mega-project ARPU expansion through 2028.
 
 Operating margin expands from ~14% (FY26) to 22-24% (FY28): Ansys/Tyler analog +800-1000bps lift from sales-force productivity, partner channel, and consumption pricing dropping straight to gross margin. FCF margin reaches 28-30%, generating $600M+ annual FCF on $2B+ revenue by FY28.
@@ -136,6 +149,9 @@ Operating margin expands from ~14% (FY26) to 22-24% (FY28): Ansys/Tyler analog +
 Stock re-rates to vertical-SaaS premium (8-10x EV/Rev on $2B = $16-20B EV) by 2028; ~150% return from $47 over 24-30 months. Asymmetric upside via small-position M&A: Autodesk or Oracle could acquire as defensive consolidation move, providing $80-100/share takeout floor.
 
 ## Bear Case
+
+
+If growth concentrates in large contractors because smaller firms cut licences, the larger-account mix and stable gross retention can mask lower expansion. DroneDeploy adds acquired revenue and a new cost base: neither its revenue nor customer counts independently validate Procore’s standalone agent economics.
 
 AIA Billings Index remains sub-50 through 2027 as multifamily oversupply, commercial real estate distress, and tariff-driven materials inflation compound. Construction starts fall -10-15% in 2026-27, dragging Procore new-logo cadence below 5% and pushing NRR below 105% as customers shrink seat counts and delay module upsells. Revenue growth decelerates to 8-10%, missing 14-15% guidance.
 
@@ -148,6 +164,11 @@ Stock compresses to 3-3.5x EV/Rev on $1.3B = $4-4.5B EV, $30-35/share: ~30% down
 Tail risk: GenAI horizontal agents (OpenAI, Anthropic Claude, Google Gemini) demonstrate construction-RFP-to-execution self-orchestration by 2028, triggering vertical-SaaS-disintermediation narrative across Veeva, Tyler, Toast, Procore. Multi-year derate to commodity software multiples (~2x EV/Rev).
 
 ## Catalysts
+
+
+Q3 was released on 4 November, not August. The earnings deck reports quarterly gross retention but annual net retention; 95% gross retention cannot test the >112% or two-quarter <105% NRR rules. The release does not give >$2,000 agent ARPU and eight workflows together. Assess the separate CEO margin-target trigger on its stipulated timing; the sitting CEO is Ajei Gopal.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 **Positive**:
 - Q3 2026 earnings (Aug 2026): First disclosure of AI agent revenue contribution and Datagrid integration milestones. Watch for $2K+ incremental ARPU per pilot.
@@ -292,3 +313,6 @@ Tail risk: GenAI horizontal agents (OpenAI, Anthropic Claude, Google Gemini) dem
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Procore Q3 filing and guidance: corrected earnings timing and retention denominator; priced the business against the current revenue guide — conviction unchanged; see the revised case and catalyst assessment.

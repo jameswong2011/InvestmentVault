@@ -14,6 +14,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+The Personalis consideration is no longer an unresolved financing choice: on closing, Tempus paid approximately $600m cash and issued approximately $900m of stock. Stock thus supplied about 60% of the stated consideration, defeating the cash-or-debt condition in the first HIGH case. Q3 adjusted EBITDA of $25.6m and data and applications growth of 33% support the operating improvement, but neither measures the return on the enlarged share base. [Q3 release](https://www.tempus.com/news/pr/tempus-reports-third-quarter-2026-results/) [Primary disclosure](https://investors.tempus.com/news/news-details/2026/Tempus-Completes-Acquisition-of-Personalis/default.aspx)
+
+### Earlier underwriting and dated assumptions
+
+
 Tempus trades at roughly 7.9x forward EV/revenue on an 'AI data platform' framing while three quarters of its revenue is a clinical sequencing laboratory whose selling price is set by a Medicare fee schedule it cannot negotiate and whose cost of goods is set by Illumina, and the entire guided profitability inflection for 2026 and 2027 (adjusted EBITDA swinging roughly $72M to about $65M this year, with a further $85M annualised uplift flagged for 2027) is a reimbursement-price event rather than an artificial-intelligence event, because it comes from migrating the solid-tumour portfolio onto unified ADLT pricing at roughly $4,500 for xT CDx following the 29 May 2026 tumour-only FDA approval, not from any algorithm being sold. We think the market is paying a software multiple for a fee-schedule trade, and that 2027 is the year the two halves of that trade collide, since the same calendar that delivers the ADLT uplift also resumes PAMA reductions of up to 15% per year on standard laboratory codes that cover the hereditary book acquired with Ambry.
 
 ## Key Non-consensus Insights
@@ -96,6 +101,11 @@ The consolidation logic running through the sector is that one-shot profiling is
 
 ## Key Metrics
 
+**9 December review.** [TEM price history](https://finance.yahoo.com/quote/TEM/history/): USD 62.17 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/TEM/financials/), twelve months to 2026-09-30: operating revenue USD 1.51bn, operating income USD -279m (-18.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/TEM/cash-flow/) was USD -151m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$9.1B | $64.62 close (4 Sep 2026) against ~179M Class A shares; all-time high $103.25 (8 Oct 2025), so roughly 37% below peak |
@@ -110,17 +120,25 @@ Eric Lefkofsky is a repeat founder with genuine domain commitment and the concen
 
 ## Bull Case
 
+A valuable data franchise would show retained or expanding pharma spending on a comparable dataset, with exclusivity or renewal terms that keep the economics at Tempus after a study ends. A maximum multiyear BMS collaboration value is not current recurring revenue.
+
 The bull case does not require the artificial-intelligence narrative to be true, which is its strongest feature. It requires three mechanical things. First, the average selling price migration lands: blended ASP moves from roughly $1,640 toward the $2,140 that management's disclosed $500 of upside implies, applied across an oncology volume base compounding above 30%, which on today's Diagnostics run rate is several hundred million dollars of high-incremental-margin revenue arriving without a single new customer. Second, the laboratory demonstrates genuine fixed-cost leverage as that price flows through, converting the $8.0M adjusted EBITDA of Q2 2026 and the roughly $65M guided for FY2026 into a business generating real cash by 2028, at which point the convertible structure becomes refinanceable rather than dilutive and the accumulated deficit stops growing. Third, Data and Applications continues at 30% or better on 126% net revenue retention, reaching roughly $1B by 2030, at which point the segment alone supports a meaningful fraction of today's enterprise value and the laboratory is valued as the customer-acquisition channel it functionally is.
 
 The structural argument underneath those three is that the EHR ordering integration is a genuine interface position, and interface control is the most durable of the advantages [[Mental Models/Lens - Value Layer Monopoly]] enumerates. Tempus is embedded in the oncologist's workflow at the point of order, which is where the specimen decision is actually made, and 7,000 ordering physicians with bidirectional record flow is a distribution asset that a technically superior assay does not by itself displace. If that position holds through the in-sourcing wave, the corpus keeps compounding, the pharmaceutical data business keeps its scale advantage over vendors assembling narrower datasets, and Tempus ends up owning the layer between the sequencer and the oncologist that both the instrument makers and the payers must traverse. At roughly 7.9x forward revenue for a mid-twenties grower reaching profitability, that outcome is not priced at a premium to a generic diagnostics multiple.
 
 ## Bear Case
 
+At $62.17, a 4% equity cash yield would require $2.49 of annual free cash flow per diluted share; this is an expectations test, not a forecast. Acquired revenue and a favourable assay reimbursement change can lift EBITDA while integration cost, test servicing and dilution prevent cash per share from following.
+
 The bear case is that Tempus is a capital-intensive reference laboratory with a data services attachment, valued as though the attachment were the company, and that 2027 removes the ambiguity. The reimbursement bridge nets far below the $85M headline as PAMA reductions of up to 15% land on the hereditary codes that Ambry brought, so the profitability inflection stalls at roughly break-even adjusted EBITDA while GAAP losses persist under $200M-plus of annual stock-based compensation. Organic growth, disclosed properly for the first time after Personalis annualises, prints in the high teens, and the market reprices a high-teens grower with 64% gross margins and negative free cash flow from 7.9x revenue toward the 3x to 4x that diagnostics services companies receive, which is a share price with a five in front of it before any operational disappointment.
 
 The structural version is worse and slower. Illumina's platform approval moves comprehensive genomic profiling in-house at the academic centres that generate the highest-value cases, so the send-out volume that feeds the corpus decelerates while the total market grows, and the data asset ages into a historical archive rather than a live feed; pharmaceutical buyers, already refusing to pool proprietary data and building internal models as documented in [[Research/2026-08-10 - BRKR TMO BEP AI Science Lab Measurement Moat - deep-dive]], treat de-identified real-world oncology data as a commodity procured from four vendors, and Insights growth decelerates from 36% toward the teens on renewal. Meanwhile the balance sheet is not idle: $1.21B of convertible notes sits against $820.7M of cash and marketable securities and roughly negative $239M of free cash flow, the 2030 maturity arrives before sustained cash generation on any reasonable path, and the Personalis consideration, if settled in stock near current prices, issues roughly 30 million shares against a 179 million share count. In that world Tempus is not a platform being mispriced; it is a laboratory rollup funding growth with equity while its founder sells monthly, and the Spruce Point framing of a 50% to 60% downside stops looking like a short seller's rhetoric.
 
 ## Catalysts
+
+Request an organic diagnostic and data bridge excluding Personalis and a net reimbursement bridge by assay family; compare diluted share count after issuance and actual cash receipts with reported EBITDA.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 - **Q3 2026 results, late October or early November 2026** — the guide of $405M to $410M implies 22% to 24% growth, so the number itself is low-stakes; what matters is whether management quantifies the 2027 hereditary PAMA exposure alongside the ADLT uplift, and whether the implied Q4 acceleration to roughly 25% is attributed to Personalis consolidation or to organic volume.
 - **CMS preliminary 2027 clinical laboratory fee schedule, autumn 2026** — the rate determinations that set the offset against the $85M ADLT uplift. Negative for the hereditary book; the magnitude is the whole question.
@@ -147,6 +165,8 @@ The structural version is worse and slower. Illumina's platform approval moves c
 - **Litigation and privacy.** A Genetic Information Privacy Act action is outstanding, and a securities action followed the 2025 short report. Neither is likely to be financially material; both consume management attention and provide headline risk at inopportune moments.
 
 ## Conviction Triggers
+
+9 December review: the first HIGH conjunction cannot pass as written because consideration was predominantly stock. The other HIGH requires persistence and customer evidence through FY27. Q3 oncology unit growth of 32% is above the <15% CLOSE threshold for that period, not a two-quarter series; shares issued as acquisition consideration do not by themselves establish a discounted financing.
 
 - **→ HIGH if**: management discloses a net 2027 reimbursement bridge in which the ADLT uplift survives the PAMA reset at $60M or better, AND disclosed organic growth excluding Personalis holds above 25% for two consecutive quarters, AND the Personalis consideration is settled predominantly in cash or debt rather than stock.
 - **→ HIGH if**: Data and Applications sustains growth above 30% with net revenue retention at or above 120% through FY2027 while Tempus discloses a sole-source or exclusive structure with a top-ten pharmaceutical account, establishing pricing power in the segment that carries the multiple.
@@ -215,3 +235,6 @@ The structural version is worse and slower. Illumina's platform approval moves c
 ### 2026-09-07
 - Initial thesis created. Conviction: low — the Value Layer Monopoly disqualifiers both bite (Illumina sets COGS, CMS sets price, and TSO 500 platform approval lets hospitals in-source the assay that feeds the corpus), and the guided profitability inflection is a reimbursement-price event whose 2027 PAMA offset on the Ambry hereditary book is undisclosed; the surviving bull leg, a mechanical ~$500 ASP migration on a compounding oncology volume base plus a genuine Epic ordering-interface position, is real but does not clear the [G-10] base rate for administered-pricing laboratory businesses at ~7.9x forward revenue with -$239M LTM free cash flow.
 - Sector update skipped per user confirmation at Step 5 — no Sectors/*.md matches "Precision Oncology & Molecular Diagnostics"; sector note can be created manually later and reconciled with /graph last.
+
+### 2026-12-09
+- Underwriting review: Personalis closed with ~60% stock consideration; first HIGH conjunction failed — conviction unchanged: the low rating already recognises acquisition and reimbursement risk.

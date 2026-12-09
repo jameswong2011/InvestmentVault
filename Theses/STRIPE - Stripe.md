@@ -18,7 +18,7 @@ source: Stripe 2025 annual letter (Feb 2026), Sessions 2026, Bridge OCC charter,
 
 ## Summary
 
-Treated as listed at the February 2026 $159B tender (~23x 2025 net revenue of ~$6.8B, ~2.0% FCF yield on $3.2B), Stripe is priced as a faster Adyen with an AI and stablecoin story attached, which is the wrong layer: the Collison brothers have spent fifteen years turning a developer payments API into the programmable financial operating system of the internet economy ($1.9T TPV, +34%; 5 million+ businesses; 90% of the DJIA; 80% of the Nasdaq 100), and the duration that is not in an acquirer multiple is the mix shift off a 36 bp net take toward Billing/Tax/Metronome software (on track for $1B ARR in 2026), Treasury/Issuing/Capital embedded-bank economics, and Bridge/Tempo settlement that does not pay Visa/Mastercard rent. Agentic commerce is the same company doing the same job for a new user (Shared Payment Tokens, Issuing-for-agents, Agentic Treasury, x402/MPP, Privy wallets, OpenRouter token metering), not a new TAM slide, and Instant Checkout's March 2026 retreat plus x402's still-tiny dollar pool (~$41–73M lifetime) are why we refuse to pay the AI narrative as if it were already revenue. Conviction is medium because the existing OS at 33% net-revenue growth and 47% FCF conversion compounds even if Tempo and ACP contribute zero, while the $159B mark versus Adyen's ~€29B on comparable TPV already capitalises a large Collison/optionality premium; HIGH requires the mix shift and Tempo volume to show up as numbers in the next annual letter, not as a Sessions feature list.
+Stripe is private: the February $159bn tender is a transaction reference, not a continuously observable public market capitalisation. Against the note’s ~$6.8bn estimate of 2025 net revenue this implies about 23×, requiring substantial non-processing growth; the company’s annual letter put businesses’ volume at $1.9tn, but TPV and the amount retained after network and partner costs are different denominators. [Stripe annual update and tender announcement](https://stripe.com/newsroom/news/stripe-2025-update)
 
 ## Key Non-consensus Insights
 
@@ -166,9 +166,14 @@ Pricing power is strengthening on software, fraud and Connect attach, and weaken
 
 ## Key Metrics
 
+**9 December review.** No public closing price. The $159bn February employee tender is a completed transaction reference; [November discussions above $200bn](https://qz.com/stripe-tender-offer-valuation-200-billion-112426) are not a completed tender. Against the thesis estimate of $6.8bn FY25 net revenue the two references imply about 23× and over 29× equity value to net revenue, respectively; neither is a live EV multiple.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $159B tender (24 Feb 2026); secondary ~$175–196B | Forge $72.45 / Hiive $70.14 as of 11 Sep 2026, versus $62.47 tender. Treated as listed at $159B |
+| Market Cap | $159B tender (24 Feb 2026); secondary ~$175–196B | Forge $72.45 / Hiive $70.14 as of 11 Sep 2026, versus $62.47 tender. Private transaction reference at $159B |
 | EV/Revenue | ~23× 2025 net (~$6.8B); ~8× estimated gross (~$19B) | Adyen ~10× net sales; PayPal ~1.4–2.5×; Shopify ~15× TTM |
 | Revenue Growth | +33% net (2025); TPV +34% to $1.9T | 2024 net $5.1B; 2023 $3.8B. 2025 cohort grew ~50% faster than 2024 |
 | Gross Margin | Not disclosed on net | Net revenue is already post-interchange; Sacra ~$1.2B EBITDA does not reconcile with $3.2B FCF |
@@ -185,13 +190,19 @@ Patrick Collison (CEO) and John Collison (President) remain founder-operators wi
 
 ## Bull Case
 
-The listed stock compounds at high-20s net-revenue growth through 2028 as TPV grows mid-20s, Revenue suite and money-management mix lifts net take even as SMB acquiring bps fade, and FCF margin holds in the 40s because Radar, Billing and Connect are software on an already-paid KYC graph. Tempo and Bridge take a low-single-digit share of Stripe TPV onto a rail that does not pay V/MA; 1.5% stablecoin acceptance on that slice is a mix upgrade, not a forecast that 1.5% is the terminal rate if cards die (that thought experiment, §Business Model → Terminal take, blends to 20–40 bp on commerce TPV with the cash save in FCF conversion and Jevons volume). Agentic volume accrues to SPTs and Issuing-for-agents regardless of whether UCP or ACP 'wins', and OpenRouter plus Metronome become the default meter for the token economy the way Payments became the default meter for SaaS. Shopify deterrence holds, so the $378B GMV pipe stays. In that world $159B is 23× a number that is $12–14B of net revenue by 2028 with FCF $5B+, and the multiple compresses while the cash grows, which is how quality compounders pay from a full starting price. Adyen remaining at ~10× on 20% growth is the relative-value support: a public Stripe would be the growth-and-mix story US payments investors have not had since PayPal peaked.
+Stripe’s 24 November Deel Card rollout for contractor stablecoin spending, alongside Stripe Treasury for agents, gives Stripe more ways to participate in one merchant relationship, whether the transaction settles on a card or blockchain. A named partner or a live product reduces distribution uncertainty; retained fees and repeat paid usage determine how much incremental value accrues to Stripe. [Stripe product announcements](https://stripe.com/newsroom/news)
+
+The private equity value could compound at high-20s net-revenue growth through 2028 as TPV grows mid-20s, Revenue suite and money-management mix lifts net take even as SMB acquiring bps fade, and FCF margin holds in the 40s because Radar, Billing and Connect are software on an already-paid KYC graph. Tempo and Bridge take a low-single-digit share of Stripe TPV onto a rail that does not pay V/MA; 1.5% stablecoin acceptance on that slice is a mix upgrade, not a forecast that 1.5% is the terminal rate if cards die (that thought experiment, §Business Model → Terminal take, blends to 20–40 bp on commerce TPV with the cash save in FCF conversion and Jevons volume). Agentic volume accrues to SPTs and Issuing-for-agents regardless of whether UCP or ACP 'wins', and OpenRouter plus Metronome become the default meter for the token economy the way Payments became the default meter for SaaS. Shopify deterrence holds, so the $378B GMV pipe stays. In that world $159B is 23× a number that is $12–14B of net revenue by 2028 with FCF $5B+, and the multiple compresses while the cash grows, which is how quality compounders pay from a full starting price. Adyen remaining at ~10× on 20% growth is the relative-value support: a public Stripe would be the growth-and-mix story US payments investors have not had since PayPal peaked.
 
 ## Bear Case
+
+The company may grow payment volume without improving net take if large platforms bargain away processor economics or route transactions to more than one provider. A secondary indication above a prior tender is not a company financing, and private share classes, liquidity and information rights limit comparison with public Adyen.
 
 The $159B mark already capitalises the Collison premium, the AI story, and the stablecoin option, and the next three years deliver Adyen's P&L shape: TPV growth into the high teens, blended take grinding from 36 bp toward 25 then 20 as the 2025 cohort negotiates, software stuck near $1B, Tempo a captive chain, x402 still a rounding error, OpenRouter an $8B cultural artefact. Instant Checkout already failed conversion; the next agent-commerce print is more of the same. Shopify dual-sources Adyen. Visa harvests Tempo as one of nine settlement networks and keeps identity and disputes. A public listing forces segment disclosure that shows the mix shift is small, and the multiple compresses from 23× toward Adyen's 10× on a slowing top line, which is a 40–50% drawdown without the operating story being 'broken'. OpenRouter plus a revived PayPal-class bid would be the capital-allocation tell that founders with $3.2B of FCF and no public-market constraint have started buying narratives. Base rates at $7B net revenue say few firms hold >20% CAGR for a decade ([G-10]); 33% is the outlier that has to keep being one.
 
 ## Catalysts
+
+The HIGH test requires the FY2026 annual letter’s Revenue suite ARR, net revenue growth and a material disclosed Treasury/Issuing or Bridge/Tempo figure; those conditions are not established by product launches. The mid-2027 checkout-conversion test is future, not missed.
 
 - **2026 annual letter / next tender (Feb 2027):** TPV, any segment mix, Revenue suite versus $1B, Tempo/Bridge volume, OpenRouter close. The single highest-signal print in a still-private (here: newly-listed) name.
 - **Bridge charter conversion (2026–27):** Conditional → operating OCC trust. Product-launch speed and Open Issuance scale sit behind it.
@@ -271,3 +282,6 @@ The $159B mark already capitalises the Collison premium, the AI story, and the s
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Private tender distinguished from a listing; product integrations validate distribution, not net take — unchanged pending annual letter.

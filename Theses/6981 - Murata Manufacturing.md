@@ -15,7 +15,7 @@ quartr_id: 15060
 # 6981 - Murata Manufacturing
 
 ## Summary
-Consensus models Murata as a saturated passive-components supplier with growth pegged to smartphone units and a slow erosion in commodity MLCC share to Chinese suppliers. The non-consensus read: small-form-factor MLCC mix shift (008004, 0201) into AI server boards and EVs is decoupling Murata's volume and ASP trajectory from smartphone units entirely. A GB200 NVL72 rack consumes ~440,000 MLCCs versus ~1,300 per iPhone: one AI rack equals ~340 smartphones of MLCC content, and Murata holds the dominant share precisely in the small-case parts AI boards require. Add 50% Murata share of EV MLCCs at 3-5x ICE content and the structural unit ramp is more durable than the trailing-multiple price implies. At ¥10.31T market cap and ~35.8x trailing earnings (~44x on FY2026 net income of ¥234B), the market has still re-rated Murata well past the smartphone-cycle name it was priced as at thesis inception (¥4.66T, ~20x), though the multiple has more than halved from the July ¥17.95T/~77x print (¥9,860→~¥5,665) on price rather than earnings (FY26 NI unchanged at ¥234B), so the AI-server/EV durability case is now a partly digested premium rather than a fully capitalised one. The live question is whether mid-30s trailing is still too much to pay for a durability that must compound for years to justify the multiple.
+9 December 2026. Murata’s October outlook lifts FY3/27 group sales to ¥2.26T, up 23.4%, with data-centre components an explicit driver. The advantage is the ability to make very small capacitors at acceptable yields, but a customer pays for capacitance at its operating voltage and temperature rather than a fixed number of parts per GPU [Company disclosure](https://corporate.murata.com/en-us/ir/financial/forecast). The qualification advantage has value at the manufacturing frontier; it will not insulate commodity handset parts from a cyclical price correction, and a high-margin server mix is not a change in competitive share.
 
 ## Key Non-consensus Insights
 - **AI server MLCC volume swamps smartphone weakness: the math is structural rather than cyclical.** Conventional servers used 1,000-3,000 MLCCs per board. GB200 NVL72 uses ~440,000 per rack across 72 GPUs (≈6,100 MLCCs per accelerator socket including power delivery, decoupling, and CoWoS-S substrate filtering). At NVIDIA's projected ~30k-40k Rubin/Blackwell rack shipments through 2027, AI servers alone add ~15-18 billion MLCC units of annual demand, equivalent to ~12-15% of Murata's current annual MLCC volume on top of the smartphone base. Consensus is modeling MLCC growth at 4-6% off smartphone units; AI design-ins suggest 10%+ unit CAGR through 2028 driven by board-content scaling that does not appear in handset shipment forecasts.
@@ -237,6 +237,11 @@ Because the capex super-cycle brings capacity online ~18-24 months after the FY2
 
 ## Key Metrics
 
+**9 December review.** [6981.T price history](https://finance.yahoo.com/quote/6981.T/history/): JPY 5,489 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/6981.T/financials/), twelve months to 2026-09-30: operating revenue JPY 2.02tn, operating income JPY 363bn (18.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/6981.T/cash-flow/) was JPY 210bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ¥10.31T | TSE: 6981; ~1.82B shares × ~¥5,665 |
@@ -289,13 +294,19 @@ The shortage hump pulls forward EV/EBIT down to ~10.6x as early as FY28 (vs ~12.
 Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 is weak (AI-MLCC, 800VDC, RF, silicon-cap optionalities exist, but the franchise is a process-chemistry scale business, not a high-frequency new-venture feed); Gate 2 fails (~64× trailing already prices AI-durability). Grade the name on [G-7] and cycle models. [MC-7] matches the Japanese-industrial product-org archetype: ceramic-capacitor, components, comm-sensor, and energy BUs, 74,302 employees (31 Mar 2026); form aligned, no matrix transition. [MC-2] Jun-2025 PSU redesign (president mix ~28/25/33/14 basic / OP-bonus / PSU / RS; PSU 50% post-tax ROIC / 30% relative TSR) is duration-positive vs TSR-only; Nakajima FY25 pay ¥177M, holdings 4.6× fixed; no clustered open-market buys. Family residual is board-level, not control: Tsuneo left the chair Mar 2024; Takaki Murata (board Jun 2024, 常務 Jun 2026, Tech & Business Development) holds 3.04M shares vs Nakajima’s 96k; first non-family CEO is a 1985 lifer. [MC-6]/[G-10]: 74k product org is the entropy base rate; capex under-build (¥330B vs ¥550–700B) and silicon-cap cession are the conversion tests the org is not beating. Swing: FY28 capex ≥¥550B.
 
 ## Bull Case
+At ¥5,489 on 8 December and the note’s ~1.82B shares, equity is ~¥10.0T, roughly 4.4× guided annual sales before adjusting for net cash. A premium to peers needs scarce small-case capacity to retain price as competitors add capable lines, not just higher revenue from yen translation.
+
 AI server design-ins compound through 2028 as Rubin/Rubin Ultra ramp; MLCC content per accelerator scales further with higher-bandwidth memory subsystems (HBM4/5) requiring more decoupling. EV ramp executes globally with BYD, Tesla, and legacy OEMs at projected unit run-rates; Murata holds 50% share with 3-5x ICE content. Small-form-factor mix shift drives consolidated GM to 33-34% by FY2029. Smartphone units stabilize or accelerate modestly on a 2027 AI-iPhone supercycle. Revenue CAGR through FY2029 at 11-13%; EPS CAGR at 15-17% on margin expansion. Multiple re-rates to 28-30x as growth durability becomes consensus. Implied price target: ¥10,500-11,500 vs current ~¥7,640 (~40-50% upside). ¥6.5-7T market cap.
 - **AI MLCC price/LTA confirmation (Aug 2026)**: Korea Herald: SEMCO +30% price hike, Taiyo Yuden second hike, Murata already raised in March; SEMCO ~10 hyperscaler LTAs; Rubin ~800k / Feynman ~1M MLCCs per rack class ([[Research/2026-08-12 - 6981 VICR - MLCC AI Demand Price Hikes Premiums - news]], [[Research/2026-08-04 - MPWR Vicor MLCC Power Delivery Bottleneck - deep-dive]]). Validates AI-server content thesis; cycle-risk (2022 template) remains if consumer recovery + capacity overlap.
 
 ## Bear Case
+An accelerator redesign can increase power density while reducing component count through integration or larger packages. A customer's revised bill of materials and contracted price are more probative than a distributor quoting a shortage in another case size.
+
 Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year horizon); pricing on small-case parts compresses 10-15% by FY2028. Smartphone weakness persists through 2027 (no AI-iPhone supercycle; Chinese smartphone unit growth reverses); Murata's smartphone exposure drags on consolidated growth. EV unit volumes disappoint on tariff escalation, demand fatigue, or pricing wars; auto MLCC growth slows from +18% to +8%. AI capex cycle peaks in 2026 and contracts in 2027 (hyperscaler capex digestion); MLCC unit pull moderates. JPY appreciates from 145 to 125 against USD on BOJ normalization, compressing reported margins by 250-300bps without any unit-economics deterioration. Revenue growth slows to 3-5%; GM compresses back to ~28%. Multiple de-rates to 16-18x. Implied price target: ¥4,500-5,000 (~35-40% downside). ¥3T market cap.
 
 ## Catalysts
+The compounded HIGH requires ≥5,000 MLCCs per accelerator, ≥95% utilisation and absent rival qualification through FY27. None follows from the group forecast. LOW requires two quarters of >5% small-part price declines plus lead-time and margin tests; CLOSE needs a >90%-yield competitor and named OEM design-in, not an engineering sample.
+
 - **Q1 FY2027 earnings (Jul/Aug 2026):** Book-to-bill ratio, lead time updates, segment-level MLCC growth, AI/datacenter mention frequency. First clean read on whether the AI MLCC ramp is sustaining.
 - **NVIDIA Rubin platform launch (2H 2026):** Volume ramp begins late CY2026; first-quarter MLCC pull commentary expected in Murata Q3 FY27 (Oct-Dec 2026 results).
 - **FY2027 capex guidance (May 2026 results):** Acceleration would signal AI demand pull confirmation; flat capex would imply share donation to Samsung Electro-Mechanics.
@@ -490,3 +501,6 @@ Chinese suppliers close 008004 chemistry gap faster than expected (3-5 year hori
 
 ### 2026-12-03
 - Metrics synced: 5 clusters updated across 7 locations in 5 sections (all via refreshed Key Metrics table). Largest: Market Cap reconciled across 3 locations. Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Underwriting review: separated group revenue growth from small-case yield and pricing power — conviction unchanged.

@@ -24,6 +24,11 @@ quartr_id: 5150
 
 ## Summary
 
+Marvell’s December call raised the value of its interconnect business without establishing the identity or economics of a particular GPU customer. Scale-up optics is guided above a $1bn annualised run rate at the end of FY28, across multiple products; against $146.79 a share on 8 December we would value recurring gross profit per deployed rack and then subtract the cost of warrants and acquisition consideration, rather than capitalising the run rate as a full year of Celestial sales. [Primary disclosure](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm)
+
+### Earlier underwriting and dated assumptions
+
+
 At ~$153.67 (2 Dec, ~$135B cap) MRVL is -53% off its June 22 peak of $329.88 and below the $163.40 Jul 29 trough, after a derate round-trip whose August retrace has not held: the July capex-reset selloff (ASML's warning, then TSMC pairing a raised ~40% revenue-growth outlook with a capex reset to $60–64B that compresses hyperscaler-FCF math, plus an Erste Buy→Hold on valuation and customer concentration) ran from $188.30 (Jul 16) to $163.40 (Jul 29, -50% off peak), then the FMS AI-memory portfolio launch (Aug 4, +13% single day) and hyperscaler 2026 capex raises (Alphabet $205B, Amazon ~$220B) retraced +36% in two weeks; no thesis pillar moved in either leg. The business itself ran ahead of the April thesis: record Q1 FY27 $2.418B (+28%, DC $1.83B / 76% of revenue), Q2 guide $2.7B (+35%), FY27 target $11.5B, FY28 $16.5B, custom silicon >$10B by FY29 from ~$1.5B FY26. The structure of the case is a three-engine story: a **rented** custom-ASIC second seat (procurement slot, ~60% GM ceiling, seats churn: Trainium 3 went to Alchip, Microsoft is talking to Broadcom on Maia, Google runs Marvell fourth behind Broadcom/MediaTek), an **owned** electro-optics layer (80%+ 800G DSP, the one durable franchise), and a **bought** memory-fabric option (Celestial + XConn + Polariton, three fabric/photonics bolt-ons in five months) that is the single largest binary in the thesis. The August rally has been given back: the refreshed forward P/E is ~36x (consensus, 29 analysts, FY28), the same multiple the August print showed at $222.02, so a 31% price decline coincided with lower consensus EPS rather than a cheaper multiple; the 55x FY27E and $4.05/$6.24 EPS pair is therefore superseded, and the Jul-9 euphoria comparison (54x) no longer describes the stock. Medium conviction: the froth leg the derate had cleared is partially rebuilt, and the fundamental variance (custom-seat economics, Celestial validation by 2027–2028, digestion vs regime on capex) lands unresolved into the Aug 27 Q2 print. Damnang marks the Aug 20 tape at $251 / ~$220B with a base implied price of $239 [est.] if FY28 merely delivers $16.5B — harsher than the vault's $222.02 / 55× FY27E read, and in the same direction: guide delivery is the priced base, further estimate revisions are required [1×: Damnang]. Custom Silicon should be modeled as **system content** (Google 8-K spans inference + storage + NIC + memory-interface + near-memory; NVLink Fusion attaches custom XPU and scale-up networking together), not a single accelerator socket.
 
 ## Key Non-consensus Insights
@@ -60,6 +65,8 @@ At ~$153.67 (2 Dec, ~$135B cap) MRVL is -53% off its June 22 peak of $329.88 and
 
 
 ## Outstanding Questions
+
+The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] calls out upside from photonics and indirect Lumentum exposure. Before closing, the shares convey no ownership of Lumentum cash flow and the acquisition term works both ways: an all-stock consideration can buy optical capacity while diluting the earnings of the existing design franchise.
 
 **1. ~~Is the Google engagement a signed contract or exploratory talks?~~ → Resolved 2026-08-22:** the Aug 19 8-K discloses a July 29 commercial agreement spanning inference accelerators, storage controllers, NICs, memory-interface controllers, and near-memory compute, plus a warrant (up to 58.97M shares at $206.58; 1.36M time-vest; rest 1/240 per $500M of purchases FY27 Q3–FY33) [1×: Damnang / 8-K]. $120B is the vesting *ceiling*, not a PO or minimum — purchasing is entirely at Google's discretion. Remaining open: what share of Google's inference-silicon spend is contractually available to the fourth seat behind Broadcom Sunfish and MediaTek Zebrafish? Resolution signal: Aug 27 Interconnect/Q3-guide print and Oct 6 Investor Day FY28 segment estimates.
 
@@ -236,22 +243,29 @@ Comparable scale references: Nvidia NVLink franchise generates ~$3–4B in fabri
 
 ## Key Metrics
 
+**9 December review.** [MRVL price history](https://finance.yahoo.com/quote/MRVL/history/): USD 146.79 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/MRVL/financials/), twelve months to 2026-07-31: operating revenue USD 9.45bn, operating income USD 1.59bn (16.8% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/MRVL/cash-flow/) was USD 1.72bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$135B | ~$153.67 live (2 Dec 2026), -53% off $329.88 peak (Jun 22); below the $163.40 Jul 29 trough |
-| EV/Revenue (TTM) | ~24.0x | EV $166B / TTM revenue $8.7B |
-| Revenue Growth | +42.09% | FY27 and FY28 outlooks raised on 27 Aug call; FY28 ~$18B (+$1.5B vs prior-quarter outlook); custom silicon >$10B FY29 still Investor Day |
-| Gross Margin | 52.5% | Custom-mix + LPO transition compressing; Insight #1 mix-drag now a dated Q3 observable |
+| Market Cap | ~$128.9bn basic | $146.79 on 8 Dec × 878.2m actually outstanding on 24 Nov per the [10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm); excludes unvested warrants and pending merger shares. |
+| Equity value / management FY28 sales outlook | ~5.9× | $128.9bn basic equity / ~$22bn expected sales; excludes net debt, unissued consideration and any merger synergies. Not an EV/TTM multiple. |
+| Revenue Growth | +52% YoY | Q3 FY27 net revenue $3.155bn, with data-centre sales +75% and communications/other −9%. |
+| Gross Margin | 52.8% GAAP / 58.4% adjusted | Q3 FY27 ended 31 October. |
 | FCF Yield | ~1.4% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
 | Forward P/E | 36.07x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
 | Data Center Revenue | Q2 FY27 $2.172B (+46% YoY / +18% QoQ, 79% of sales); Q1 $1.83B (76%) | Communications and Other $567.8M (+10% YoY / −3% QoQ) |
-| Consensus FY28 Revenue | Street was ~$16.7B on the prior $16.5B company outlook; call now ~$18B | Second consecutive FY28 raise; Investor Day 6 Oct 2026 will reset the long-term model |
+| Management FY28 revenue outlook | ~$22bn | December investor presentation; $2bn above the previous outlook, not a consensus estimate. |
 
 ## Management and culture
 
 Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom silicon, electro-optics, Celestial photonic fabric); Gate 2 is partial: at $222 custom/optics sit inside 55× FY27E with consensus on the $16.5B guide, residual ≤0 pricing confined to Celestial ($0 revenue, $3.25B). [MC-2] professional-manager: FY26 AIP 50% revenue / 15% non-GAAP GM / 35% non-GAAP OM (no ROIC, no product-volume); CEO LTI 70% PSU on relative TSR vs S&P 500 plus a peer EPS-CAGR multiplier (max 250%). Murphy 0.09% (guideline 6× salary); clustered open-market buys 25 Sep 2025 (Murphy 13,600 @ $77.09, Koopmans 6,800 and Bharathi 3,400 @ $78.03) predate the 2026 run; subsequent 10b5-1 7,500-share monthly sales are not catalysts. Say-on-pay 55.9% on 25 Jun 2026 vs 83.4% a year earlier. [MC-7] 7,480 employees (1/31/26) past the ~5,000 matrix heuristic; functional org to the CEO-as-CODM, with a 15 Jul 2025 product overlay (Bharathi President, Data Center Group; Koopmans President and COO) and a Q3-FY25 Fiscal 2025 Plan that cancelled non-DC product releases to fund data-center R&D. [MC-5]: Raghib Hussain (Cavium co-founder, President Products & Technologies) left 2 May 2025 for Altera CEO; Levels analog T5 ~$354k vs Broadcom hardware median ~$500k; 5-day RTO from 2 Jun 2025. [MC-6]/[G-10]: TSR-primary incentives and originator exit have not beaten the entropy/new-venture-destruction base rate. Swing: FY27 proxy re-tie to ROIC/custom-program volume, and whether Bharathi's DC P&L converts seats after the originator exit.
 
 ## Bull Case
+
+A cloud operator can design its own accelerator and still buy Marvell’s links, controllers and offload silicon. The portfolio earns more if the next rack contains more paid Marvell content even when computing migrates away from merchant GPUs. Measure attachments on accepted systems, not the percentage growth of captive ASIC units across the industry.
 
 **Core thesis**: MRVL compounds through FY28–FY30 as the custom-silicon category outruns seat churn, the owned optics layer rides 1.6T + DCI, and the scale-up fabric option validates: revenue $8.2B (FY26) → $11.5B (FY27) → $16.5B (FY28) → $20B+ (FY29–30), with custom + attach exceeding $10B FY29 and Celestial adding $1B run-rate by end CY28.
 
@@ -267,6 +281,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 
 ## Bear Case
 
+Google’s agreement makes Marvell eligible to compete; discretionary purchases and a warrant ceiling do not make it a take-or-pay customer. The proposed 4.5-for-one Lumentum exchange also gives acquired shareholders roughly one-third of combined equity if it closes. More optics revenue and less earnings per existing share can occur together. [Transaction filing](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133358/tm2630233-1_s4.htm)
+
 **Core thesis**: MRVL prices management's raised guide as base case while four contested assumptions decay; when two break, the stock de-rates from ~36x FY28E to 18–22x sector trough (consistent with [[Compute & AI Compute Accelerators]] derate framing), and the capex cycle does the rest.
 
 **Specific drivers**:
@@ -279,6 +295,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 **Valuation target**: FY28 revenue $13–14B (guide walked back), EPS $4.30–5.00, 18–22x trough multiple → **$80–110**, 50–64% downside from $222.02.
 
 ## Catalysts
+
+Look for repeat shipments on the first scale-up programme, the first disclosed production allocation and the next named qualification. The closing-dependent Lumentum economics are separate from existing Marvell product sales.
 
 - **Q2 FY27 earnings, Aug 27 2026**: $2.7B guide (+35%). Damnang names the live variables as **FY27 Interconnect growth** and the **Q3 guide** [1×: Damnang]; custom-silicon mix vs GM print remains Insight #4's first test; Celestial tape-out still a HIGH-leg-3 watch, not a print expectation.
 - **October 6 2026 Investor Day**: FY28 segment estimates — the event that can re-cut Custom vs Interconnect after the market has already priced the $16.5B company total [1×: Damnang].
@@ -296,6 +314,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - **Penguin Solutions CXL + Photonic Fabric samples, late 2027** (added 2026-11-18): Marvell and Penguin will pair CXL memory expansion with Celestial Photonic Fabric optical memory pooling, photonic samples late 2027 [web: semidoped.com citing Marvell]. A named partner, not a tier-1 PO, so a modest touch on the Photonic Fabric HIGH-trigger leg, not a fire. See [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]] and [[Macro & Technology/CXL Memory Disaggregation Framework]].
 - **Q3 FY27 earnings, 1 Dec 2026 (added 2026-11-21):** first test of the scale-up optics customer mix. Murphy says scale-up ramps next year with in-domain optical content 'much larger' than today's out-of-domain network [1×: joint call via PhotonCap]; PhotonCap infers the 2027 ramp is Google and custom-chip-first, not Nvidia (author inference) ([[Research/2026-11-20 - MRVL NVDA LITE COHR AVGO - PhotonCap Wiring of the Inference War 72 on Copper 1000 on Light - deep-dive]]).
 - **Lumentum deal proxy/S-4, shareholder vote and SAMR (added 2026-11-21):** Hurlston argues much of the ~40% drop is holder-mismatch selling despite ~80% shareholder overlap and should partly reverse once filings disclose the economics; the MAC is 'very limited', so the off-ramps are the vote and US/China (SAMR) approval. If the filings show no new hyperscaler commitments, the 'system-sell' rationale stays a story and the derating is fair. Exchange ratio, close date and synergies not yet disclosed ([[Research/2026-11-21 - MRVL LITE - Lumentum CEO on 115 Billion Marvell Deal - news]]).
+- **Q1 2027 / 2027 (added 2026-12-09):** Marvell-branded AEC general availability in Q1 2027 — the first window for a disclosed hyperscaler qualification against Credo; first ESUN/Ethernet scale-up switch revenue and Tier 1 conversions in 2027; Lumentum close timing (coverage says end-2027 vs the vault's 1H28) to reconcile against the S-4 text ([[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]; [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]).
 
 ## Risks
 
@@ -323,8 +342,11 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - **MediaTek entrenching in Google custom-silicon blocks (added 2026-11-29):** KGI names MediaTek for SerDes, HBM base die and EMIB-T integration on Google TPU v9t/v10t (the XPU-attach and custom-HBM-interface blocks Marvell markets), and DIGITIMES names Broadcom + MediaTek (~393k 2027 CoWoS wafers) as the ASIC consumers with no Marvell mention; absence of evidence, no lost socket reported [1× broker origin] ([[Research/2026-11-29 - 000660 MRVL - Google TPU v10t Custom HBM5 512GB MediaTek Base Die TSMC A14 Intel EMIB-T 2028 - news]]; [[Research/2026-11-29 - NVDA TSM MRVL AVGO - DIGITIMES 2027 CoWoS Demand 2p165M Wafers TSMC 85p8pct of AI Accelerator Packaging Broadcom MediaTek 393k - news]]).
 - **Cloudlight channel conflict inside the Lumentum deal (added 2026-12-08):** Irrational Analysis (openly short) argues Lumentum's in-house transceiver arm Cloudlight puts Marvell in competition with shared transceiver customers (Innolight, Eopto, AAOI, Accelink), who could move optical DSP sockets to Broadcom or Credo, and that China and joint customers may not tolerate the merger as structured `[1×: IA opinion, no figures]`. Falsifiable ask: any management comment on spinning out or shrinking Cloudlight, and any China regulatory conditions ([[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]]).
 - **Optics ramp is equity-funded and unattributed (added 2026-12-08):** the 'first $1B run-rate by end FY28, orders in hand' scale-up optics figure bundles near-package modules, Marvell designs and Celestial CPO, names no customer, and in effect absorbs the original $500M Celestial-alone Q4 FY28 promise, while the 10-Q calls Celestial revenue since close 'not material' `[filings via The Inference]`. The Celestial earnout liability rose from $316M to $702M in eight months, and Amazon/Google warrants (Google 59M shares) plus up to $2.25B of milestone shares and the all-stock Lumentum deal vest or settle on the same ramp, so per-share upside from success is lower than headline revenue implies. Watch for a segment breakout, a named customer and the first Amazon warrant tranche vesting ([[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]]).
+- **Scale-up hedge collapsed to Ethernet (added 2026-12-09):** Murphy confirmed on the Q3 FY27 call that Marvell stopped native UALink switch development because leading customers 'decisively shifted' to Ethernet scale-up, keeping only UALink-over-Ethernet [web: tomshardware.com]. Bull #4's fabric-agnostic optionality becomes a two-legged bet (NVLink Fusion plus ESUN on Teralynx T100), with first Ethernet scale-up revenue 'as early as 2027' against the Arista ESUN read of trials in 2027 and production in 2028. XConn's ~$540M UALink switch rationale now rests on CXL and IP reuse — a potential write-down flag, not yet a datapoint ([[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]).
 
 ## Conviction Triggers
+
+9 December review: the disclosed Google agreement establishes commercial access but not the named MPU/TPU production scope required by HIGH. Neither the ≥400k Trainium units nor a disclosed Celestial PO or dated tape-out is established by the earnings call. No evidence here proves two LOW legs; revisit at end-2026 tape-out and OFC 2027 rather than interpreting an unnamed customer as either confirmation or cancellation.
 
 **→ HIGH if** all three of these materialise within FY27:
 1. Marvell Q2 or Q3 FY27 earnings confirms signed Google custom silicon contract (not talks, not MOU — a disclosed commercial agreement) for the MPU or inference TPU; AND
@@ -530,6 +552,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]] — Semi Doped 3 Dec: GC Teter testimony — no real owner of export compliance, undisclosed Mellanox China commitment; >10M RTX PRO 5500 orders; TPU7x 2.3x per-token cost gap, Meta ~375 MW TPU lease; IDC device cuts; Terafab first EUV slips to early 2027
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: $1B scale-up optics bundle names no customer and no Celestial attribution (10-Q: 'not material'); earnout $316M→$702M; Amazon/Google warrants vest on the same ramp
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: NA CSP custom ASIC shipments +85% YoY in 2027 vs GPU ~30%; vendors not named
+- [[Research/2026-12-08 - NBIS 000660 MRVL NVDA - BIS Interim Final Rule Restricts Remote Access To Advanced SI Chips - news]] — Jones Day via Legal 500, 8 Dec: BIS remote-access IFR — exporter presumed to know of a violation if a data centre won't document ownership screening; >12M TPP (~750 H100) threshold; no license exceptions; incumbent licences due 17 Feb 2027; US-HQ carve-out; AI Diffusion tiers repealed
+- [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
+- [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]] — Korea Herald 6 Dec: SK hynix Japan division-head post, US/Japan/Taiwan AI R&D hubs, TSMC logic base die from HBM4; Counterpoint HBM revenue share 50% in Q2 2026 vs 64% a year earlier
+- [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -896,3 +922,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]]: Custom-silicon share shift supported (Meta TPU lease, ASICs > GPUs 2027 chatter); no attribution to Marvell — conviction unchanged (medium).
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]]: $1B optics bundle quietly absorbs the $500M Celestial-alone promise; earnout doubled to $702M — new Risks bullet; disclosure/dilution point, not a broken leg; Trigger touch: none met (flag only) — conviction unchanged (medium).
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]]: NA CSP ASIC +85% vs GPU ~30% in 2027 supports the custom-silicon mix leg; Marvell's share not stated — supportive — conviction unchanged (medium).
+
+### 2026-12-09
+- Underwriting review: FY28 optics guidance spans several products; volume, allocation and after-warrant returns remain open — conviction unchanged: improved revenue visibility does not establish the three HIGH conditions.
+- [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: native UALink exit — CLOSE #4's UALink leg moves away from firing; Bull #4 contradiction flagged; new Risks and Catalysts bullets — conviction unchanged (medium): PT cuts are multiple events and Q3/Q4 do not miss custom-silicon guidance.
+- [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]: turnkey AEC entry is a small, margin-accretive connectivity option outside every HIGH/LOW/CLOSE leg — conviction unchanged (medium).
+- [[Research/2026-12-08 - NBIS 000660 MRVL NVDA - BIS Interim Final Rule Restricts Remote Access To Advanced SI Chips - news]]: custom-ASIC work for US hyperscalers sits inside the US-HQ carve-out — neutral — conviction unchanged.
+- [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]]: indirect — custom HBM base dies back hyperscaler-specific memory interfaces in the custom-XPU pipeline — conviction unchanged.

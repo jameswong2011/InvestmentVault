@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc, fuel-cells, natural-gas, SOFC, BE]
 status: draft
 sector: Natural Gas Fuel Cells
@@ -11,7 +11,7 @@ sector: Natural Gas Fuel Cells
 Stationary fuel cells that run on pipeline methane (solid-oxide/SOFC, molten-carbonate/MCFC, phosphoric-acid/PAFC) sit in a different industry from hydrogen PEM (Plug, Ballard, automotive). The investable object in 2026 is a **factory-built, non-combustion, behind-the-meter generator** sold into a temporary hole in gas-turbine and grid interconnect supply. It is not a layer monopoly, not a hydrogen story, and not yet a proven Tier-IV primary-power architecture at 100 MW–1 GW.
 
 ## Active Theses
-- [[Theses/BE - Bloom Energy]]: only scaled commercial SOFC OEM; draft / low conviction; time-to-power arbitrage into AI-datacenter BTM, not a durable toll
+- [[Theses/BE - Bloom Energy]]: scaled commercial SOFC OEM; active / low conviction; time-to-power arbitrage into AI-datacenter BTM, not a durable toll
 
 Adjacent (not in-sector, demand or fuel):
 - [[Theses/VRT - Vertiv Holdings]]: white/grey-space power and cooling downstream of the electron; complementary
@@ -37,6 +37,8 @@ Adjacent (not in-sector, demand or fuel):
 **AI time-to-power window (2023–present).** Grid interconnect queues (PJM 8+ years, transformer 128 weeks) and gas-turbine backlogs (GE Vernova, Siemens, Mitsubishi sold out into 2028) turn a C&I microgrid vendor into an AI-infrastructure tape. Bloom Q3 2026: $1.24B revenue, +138% YoY (Q2 $1.07B, +166%), GAAP operating income $225M, FY26 guide raised for the third time in October to $4.4–4.6B; Brookfield framework $5→$25B; named prints (Oracle 2.8 GW framework, of which ~1.2 GW reported firm; AEP 1 GW, already slipped 2028→"no later than 2030" and now carrying a 20-year ~700 MW PPA with Google as end-user; Nebius Vineland first block ready ~5 months after signing). Oracle's Project Jupiter in New Mexico swapped its rejected turbine plan for up to 2.45 GW of Bloom SOFC in April 2026, the largest single-site fuel-cell filing on record and still unpermitted at December 2026. Doosan starts Ceres-licensed SOFC mass production at 50 MW/yr (Jul 2025) and books its first export stack order (Reverion, Germany, ~KRW 108.7B / ~£60M, Aug 2026). Elcogen opens a 360 MW European cell/stack plant (Sep 2025). SK Eternix + Bloom announce an 80 MW single-site SOFC (Sep 2025), still two orders of magnitude below a 1 GW AI campus. The sector's commercial history in one line: **twenty years to put ~1.5 GW of SOFC in the field, then eighteen months of AI-tape multiple on the hope that the next 20 GW ships before turbines do.**
 
 ## Competitive dynamics
+
+Oracle and Bloom announced up to 2.8 GW, of which 1.2 GW was initially contracted across US projects. We distinguish the signed quantity from the 1.6 GW difference and both from the MW a customer can actually use; a utility connection or an available engine can still win a later phase even if fuel cells deliver the first one sooner. [Bloom and Oracle April supply agreement](https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/).
 
 The sector is a **specialist oligopoly inside a much larger BTM-generation melee**. Bloom is the only scaled SOFC system OEM. That is not the same as owning on-site gas power.
 
@@ -69,6 +71,8 @@ The sector is a **specialist oligopoly inside a much larger BTM-generation melee
 **Share-shift mechanics to watch, not celebrate.** Bloom can "win" 2026–2027 BTM awards and still be a cyclical hardware print in 2029. Doosan+Ceres+Elcogen is the first credible **second-source SOFC stack** complex: it does not need to beat Bloom's field reliability in 2026 to cap 2029 pricing. Engine OEMs do not need to become fuel-cell companies; they need to keep shipping 1–20 MW blocks into the same ERCOT BYOG / PJM large-load window.
 
 ## Product level analysis
+
+The time saved by factory assembly is worth the cash contribution of accelerated billable compute less the higher lifetime power and servicing costs. If fuel delivery, environmental approvals or the customer’s hall sit on the critical path, shortening module installation saves no billable days. At Nebius, first power-block readiness therefore tests the vendor’s delivery capability; customer acceptance of the completed hall tests the economic benefit to the holding.
 
 **How a natural-gas SOFC actually makes a watt.** Air (oxygen) and internally-reformed methane (hydrogen + CO) meet across a yttria-stabilised zirconia ceramic at 700–1,000 °C. Oxide ions transit the electrolyte; electrons go around the external circuit. No flame, so nitrogen from air never mixes with carbon from fuel; the exhaust is high-purity CO₂ plus unused fuel and steam, which is why Bloom's CCUS slide is chemically not crazy and why NOx is near zero without SCR. Internal reforming is the NG-specific trick: the stack is the reformer. PEM cannot do this; it wants 99.999% H₂ and platinum. That is the whole reason this sector exists as something other than a hydrogen-vehicle cousin.
 
@@ -117,6 +121,8 @@ Net effect on incumbent pricing power: **the 2026 window strengthens Bloom's vol
 - **Duration mismatch.** Highest AI willingness-to-pay may be 6–12 months; a fuel-cell plant is a 10–20 year LTSA / project-finance object. Soft backlog and cancellable frameworks are the rational offtaker response to that mismatch, and the reason audited RPO, not "$20B backlog," is the sector's tell. Bloom's Q3 2026 print sharpens it: two customers were 43% and 26% of quarterly revenue (related-party exposure included) and operating cash flow was −$27M in a quarter of $250M GAAP net income, as receivables, contract assets and inventory absorbed the growth.
 
 ## Investor heuristics
+
+For each campus record contracted MW, permitted MW and customer-accepted MW with the dates for each; a repeat order after the first installation has operated through maintenance is stronger evidence for a durable power franchise than an extension of the framework ceiling. A converted project that switches to grid or engine supply for its second phase would narrow the addressable period even if electricity demand kept growing.
 
 - **Consensus:** Bloom is the natural-gas fuel-cell sector; SOFC is a scarce AI-power platform; ~11–12× guided FY26 sales / ~27–30× book (market cap $51–57B at $173–194 in mid-November 2026, after a ~20% fall from 13 October; book $1.93B at Q3) is a "toll" multiple, now with S&P 500 inclusion behind it; hydrogen and biogas are free upside; ITC repeal is the risk; listed peers (FCEL/PLUG) are irrelevant because Bloom "won."
 - **What is priced in:** 2026–2027 volume (the guide), the Brookfield wrapper, the idea that turbine backlogs last long enough to fill a multi-year funnel, and a re-rating from hardware manufacturer to infrastructure platform.
@@ -181,3 +187,6 @@ Net effect on incumbent pricing power: **the 2026 window strengthens Bloom's vol
 
 ### 2026-12-03
 - Refreshed: Bloom Q3 2026 ($1.24B, +138%, GAAP-profitable, FY26 guide $4.4–4.6B), Jupiter 2.45 GW SOFC swap still unpermitted, GEV slots to 2032, Texas permit freeze, valuation 12×→11–12× sales / 55×→27–30× book — sector view unchanged: turbine-major window lengthened but engine/refurb tail and political permits cap the SOFC premium.
+
+### 2026-12-09
+- Oracle/Bloom terms: separated 1.2 GW contracted from 2.8 GW maximum and customer-accepted capacity; tied time-to-power value to the actual site schedule.

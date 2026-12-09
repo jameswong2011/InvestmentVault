@@ -24,6 +24,11 @@ quartr_id: 10088
 
 ## Summary
 
+Aehr’s first FY27 quarter removed the immediate funding-of-the-order-book bear case: $46.7m bookings and $100.9m quarter-end backlog against $33m revenue, with $109.3m effective backlog including later orders. FY27 revenue guidance rose to $150m; at $43.29 × the note’s estimated 32.66m shares, the stock commands about 9.4× that guided revenue on an equity-value basis, requiring repeatable demand well beyond the original anchor customer. [Primary disclosure](https://staging.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/)
+
+### Earlier underwriting and dated assumptions
+
+
 AEHR has been re-classified from a SiC burn-in pure play (SiC was ~90% of revenue two years ago and under 10% of FY26's $50.0M) into the burn-in vendor for AI processors and data-centre optics, and the mispricing has moved with it: the tape, having taken the stock to $147.40 and back to ~$54, now treats the FY27 ramp as two customers' capacity builds, where we see a wafer-level platform whose adoption curve has barely started. Q1 FY27 (reported 2 November 2026) printed record revenue of $33.0M (+200% YoY) at a 47.5% GAAP gross margin, bookings of $46.7M (book-to-bill ~1.4, down from >3.5x two quarters earlier) and backlog of $100.9M ($109.3M effective at 1 November), and FY27 guidance moved to a $150M point (3x FY26) with non-GAAP net income of at least 20% of revenue. The growth runs through two architectures: FOX-XP wafer-level burn-in (WLBI), optimised for high power (3,500W/wafer) and high parallelism (9x300mm) and still the only commercially deployed multi-wafer platform, and Sonoma package-level burn-in (PLBI), which carries the lead hyperscaler's ramp and which Teradyne's Titan HP now contests from the system-level-test side. The non-consensus claim has therefore narrowed to the wafer stage: multi-die AI packages cannot be held at a uniform burn-in condition after assembly, so the screen migrates upstream to the one vendor that has it in production, before Advantest or Teradyne build native WLBI. Conviction is medium: effective backlog covers ~93% of the $117M still to ship against the guide and the margin objection broke in Q1, but the Q1 FY27 10-Q puts 72.6% of revenue in two customers (47.5% and 25.1%), the second merchant AI customer is a single evaluation cell with no production decision before roughly mid-CY2027, silicon photonics carries no disclosed dollar figure, and the stock still trades at ~11x EV/sales on the FY27 guide and ~33x on printed FY26.
 
 ## Key Non-consensus Insights
@@ -146,6 +151,11 @@ See [[Sectors/Semiconductor Capital Equipment.md]] for full sector context: AEHR
 
 ## Key Metrics
 
+**9 December review.** [AEHR price history](https://finance.yahoo.com/quote/AEHR/history/): USD 43.29 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/AEHR/financials/), twelve months to 2026-05-31: operating revenue USD 50m, operating income USD -14.1m (-28.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/AEHR/cash-flow/) was USD -5.38m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---|---|
 | Market Cap | ~$1.77B | At ~$54.02 (2 Dec 2026 refresh) × 32.66M shares [est.]; was ~$59 after hours on 2 Nov 2026 (close $51.47); 52w high $147.40 |
@@ -169,6 +179,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]], with Gate 2 back in play
 
 ## Bull Case
 
+A second independently funded processor or photonics customer that commits to production systems would spread support costs across more installations. Repeated consumable contactor purchases per installed system are better evidence of durable economics than the first equipment purchase.
+
 The bull case needs revenue well beyond the guided year or a re-rating on sales; on the guided numbers alone the earnings are already in the price.
 
 **Mechanism**: FY27 delivers $150M or better (Q1 printed $33.0M, effective backlog covers ~93% of the remainder, and management says it is not supply limited and has infrastructure in place for more). The merchant 'AI accelerators, CPUs, and network processors' supplier converts its Taiwan OSAT evaluation into HVM orders by mid-CY2027 across several product lines, which on management's arithmetic (5-10 FOX-XP cells, $35-70M with consumables, per million units a year) is the largest opportunity the company has pursued; the lead hyperscaler's second processor ramps on Sonoma through CY2027 at volumes above the first; SiPh holds 15-20% of a larger base as CPO engines scale; and each installed cell throws off a WaferPak re-buy with every device change. By FY28 AEHR runs at $200M+ revenue with a 48-50% gross margin and 25-30% operating margin, generating $50-60M of operating income, with HBM base-die WLBI as unpriced optionality.
@@ -185,6 +197,8 @@ The bull case needs revenue well beyond the guided year or a re-rating on sales;
 
 ## Bear Case
 
+Backlog can be genuine and concentrated. If the lead processor customer buys ahead of deployment, the following fiscal year can fall while warranty and engineering costs remain. Compare repeat bookings from other buyers at gross margin, not the growth rate against the $50m FY26 trough.
+
 The bear case is twofold: a digestion air pocket after two customers' capacity builds, and competitive dilution working inward from the package level.
 
 **Mechanism (cycle)**: FY27's $150M is delivered and proves to be the peak of a build. The lead hyperscaler's Sonoma fleet reaches the capacity its two processors need, the WLBI lead customer pauses once the August follow-on has shipped, and bookings stay below revenue (book-to-bill was already ~1.4 in Q1 against >3.5x two quarters earlier, with ~$8.4M booked in the five weeks after quarter-end). The merchant evaluation ends in a small order or none, either because yield at the wafer improves (less burn-in needed) or because the customer settles for package-level or SLT screening. SiPh stays unquantified, and GaN and memory never scale. FY28 revenue falls back to ~$100M, the consumable stream cushions margin but not growth, and a stock at ~11x EV/sales on a growth story reprices to 5-6x on a cyclical one: $500-600M of EV, roughly $18-21 a share including cash, 61-67% below ~$54 [est.].
@@ -200,6 +214,10 @@ The bear case is twofold: a digestion air pocket after two customers' capacity b
 4. Equipment lumpiness creates a 2-3 quarter air pocket between the FY27 capacity builds and the next customer's production decision
 
 ## Catalysts
+
+Use quarter-end backlog consistently, not effective backlog after the cut-off; request the dollar size and production purpose of optical orders before attributing processor bookings to photonics.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 **Resolved since the thesis was written**:
 - **Q4 FY26 earnings (14 July 2026)**: revenue $18.8M, record bookings of $60.7M and a first FY27 guide of $130-150M, against the $80-100M the bull case required.
@@ -249,6 +267,8 @@ The bear case is twofold: a digestion air pocket after two customers' capacity b
 9. **Index/ETF mechanical risk**: AEHR's small float and rapid market cap expansion create entry risk for index funds that drives volatility.
 
 ## Conviction Triggers
+
+The September CLOSE conjunction (<$15m bookings and <$40m backlog) is definitively false. The $150m guide does not retrospectively satisfy every condition of the earlier Q4 HIGH; a ≥$10m optical systems order remains a separate, dollar-specific test.
 
 → **HIGH if**: (a) Q4 FY26 (June-July 2026) discloses a second AI customer at >$5M order size AND (b) gross margin recovers to >42% in Q4 FY26 AND (c) FY27 guide implied at $80M+ revenue. All three conditions signal platform-not-customer, margin durability, and demand visibility.
 
@@ -483,3 +503,6 @@ The bear case is twofold: a digestion air pocket after two customers' capacity b
 
 ### 2026-12-08
 - [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]]: Author long, calls AEHR asymmetric on systolic-array reliability burn-in need; no numbers (details deferred to 31 Dec post) — supportive, low data — conviction unchanged (medium).
+
+### 2026-12-09
+- Underwriting review: Q1 backlog and bookings rule out the dated CLOSE case; customer diversity still determines platform value — conviction unchanged.

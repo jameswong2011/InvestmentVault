@@ -14,7 +14,7 @@ quartr_id: 10447
 
 ## Summary
 
-World's largest product tanker owner (90 vessels). Chokepoint infrastructure play: Hormuz closure since February 28, 2026 blocked ~14% of global refined product trade with no pipeline bypass (unlike crude), sending LR2 rates from $36,767 to $120,000/day: ton-mile demand shock 3x larger than 2022-23 Russian rerouting. Q1 2026 TCE: LR2 $51,000/day, MR $32,000/day. Annualized EPS $8-12+ at current rates. Stock repriced ~$30s to ~$77 but trades at 7-10x crisis-era earnings with fortress balance sheet (net cash $334M, $11,000/day breakeven). Key remaining asymmetry is duration: April 8 ceasefire collapsed April 12, US counter-blockade in effect, ceasefire expires April 21, and even full reopening requires until July for normalization (600-800+ stranded vessels, mine-clearing, insurance repricing). Conviction medium: core scenario playing out, but further upside depends on crisis persistence and headline risk from diplomatic resolution is real.
+9 December 2026. Scorpio reported $224.3M of Q3 net income and raised the quarterly dividend to $0.75. The cash generation is realised; whether it recurs depends on product tonne-miles, fleet availability and the rate at which charter days reset, not a mechanical link from a geopolitical headline to the earnings of every vessel [Company disclosure](https://www.scorpiotankers.com/scorpio-tankers-inc-announces-financial-results-for-the-third-quarter-of-2026-and-an-increase-to-its-quarterly-dividend/). The company need not call the geopolitical outcome correctly to realise already-booked freight; its equity duration comes from the rate at which the remaining open days are fixed and how much of the windfall survives the eventual normalisation.
 
 ## Key Non-consensus Insights
 
@@ -82,7 +82,7 @@ Every $1,000/day change in fleet-wide TCE translates to ~$31.6M in annualised re
 
 STNG has undergone the most dramatic balance sheet transformation in the product tanker sector. Net debt collapsed from $3.1B in 2021 to net cash of ~$334M as of early 2026. Total debt stands at ~$589M against $974M in cash and a $747M undrawn revolving credit facility, providing ~$1.7B in total liquidity. All bank amortisation has been prepaid through 2027, with no debt maturities until 2028. Cash breakeven has fallen to ~$11,000/day, the lowest in company history and among the lowest in the product tanker sector.
 
-In April 2026, STNG raised $375M in 1.75% convertible senior notes due 2031 (conversion price ~$100.39/share, 35% premium), using ~$100M immediately for share repurchases (1.34M shares at $74.36). Cumulative buybacks now exceed $860M. Combined with a $0.45/quarter dividend (~2.4% yield), total shareholder yield is approximately 8.6%.
+In April 2026, STNG raised $375M in 1.75% convertible senior notes due 2031 (conversion price ~$100.39/share, 35% premium), using ~$100M immediately for share repurchases (1.34M shares at $74.36). Cumulative buybacks now exceed $860M. Combined with a $0.75/quarter dividend (Q3 declaration, previously $0.45) (~2.4% yield), total shareholder yield is approximately 8.6%.
 
 **Strategic Signals**
 
@@ -157,6 +157,11 @@ During the Iran-Iraq Tanker War, 451 attacks were carried out on merchant vessel
 
 ## Key Metrics
 
+**9 December review.** [STNG price history](https://finance.yahoo.com/quote/STNG/history/): USD 82.38 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/STNG/financials/), twelve months to 2026-09-30: operating revenue USD 1.24bn, operating income USD 602m (48.6% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/STNG/cash-flow/) was USD 624m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$4.00B | As of April 13, 2026 |
@@ -173,7 +178,7 @@ During the Iran-Iraq Tanker War, 451 attacks were carried out on merchant vessel
 | FY2025 Adj. EBITDA | ~$568M | Q4: $151.6M |
 | FY2026E EPS | $3.06-$11.10 | Wide range reflects scenario dependence |
 | P/NAV | ~0.9-1.05x | Compressed from 0.7-0.85x discount |
-| Dividend | $0.45/quarter | ~2.4% yield at current price |
+| Dividend | $0.75/quarter | Q3 declaration; ~3.6% indicated on $82.38 (8 Dec) |
 | Total Shareholder Yield | ~8.6% | Dividend + buyback |
 | Orderbook | ~19% of fleet | 146 MR + 88 LR2 deliveries in 2026 |
 | Analyst Consensus | Strong Buy | Median PT $79 (range $54-$90) |
@@ -184,16 +189,20 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 
 ## Bull Case
 
+At $82.38 on 8 December the new payout would yield ~3.6% annualised, not the old $0.45 dividend calculation. Q3 diluted EPS of $4.60 annualised would imply only ~4.5× earnings, precisely why the recurring-rate assumption matters more than the headline multiple.
+
 - **Sustained Hormuz disruption through Q3+ 2026** pushes blended fleet TCE to $40-60k+/day, generating $15-30+/share in annualised EPS. At current price, stock trades at 3-5x annualised crisis-era earnings, historically cheap for a net-cash company with the lowest breakeven in the sector
 - **Dual blockade escalation**: the April 12 peace talk collapse and US naval counter-blockade create a regime where even partial reopening is complex and slow. Nuclear issue (Iran's enriched uranium) is a deep structural disagreement, not a tactical negotiating point; resolution could take months or years
 - **Recovery timeline alone supports rates**: even full, immediate reopening requires until July for flow normalisation given 600-800+ stranded vessels, mine-clearing, and insurance repricing. Q2 and likely Q3 2026 rates are structurally elevated regardless of diplomatic outcomes
 - **Product spread widening amplifies tanker demand**: diesel cracks at $44-50/bbl incentivise maximum refinery throughput, generating more refined cargo. Product tankers capture the tighter barrel that crude plays miss
 - **Hafnia-TORM consolidation is bullish for sector pricing discipline**: fewer independent operators, more rational chartering, higher structural rates
 - **Shadow fleet crackdown tightens compliant pool**: UK/EU sanctions on shadow tonnage, port state inspections, and insurer withdrawal shrink the non-compliant fleet, pushing more cargoes onto STNG's vessels
-- **Capital return continues**: $860M+ cumulative buybacks, $375M convertible at $100 conversion, $0.45/quarter dividend. Management has proven willingness and ability to return cash aggressively
+- **Capital return continues**: $860M+ cumulative buybacks, $375M convertible at $100 conversion, $0.75/quarter dividend (Q3 declaration, previously $0.45). Management has proven willingness and ability to return cash aggressively
 - **Fleet renewal positions for next cycle**: 10 newbuilds including VLCCs provide growth optionality; sales of older vessels lock in high S&P values
 
 ## Bear Case
+
+A disruption can lengthen voyages but also remove cargoes, raise insurance costs or reduce utilisation. Fixed charters protect near-term cash yet cap upside if rates tighten. Compare class-specific rates and booked days against cash break-even rather than treating a single spot fixture as a fleet average.
 
 - **Rapid diplomatic resolution collapses the thesis overnight**: Pakistan-hosted talks could resume any day; Trump has stated talks "could be happening over the next two days." A full ceasefire with Hormuz reopening would crater rates within weeks, and the stock would retrace to $50-60 range (still above pre-crisis levels on balance sheet strength)
 - **Orderbook delivers into weakening demand**: 19% orderbook-to-fleet ratio is the highest in years. If 234 new vessels deliver in 2026 while geopolitical premium fades, utilisation falls below the ~85% threshold where the supply curve goes vertical, and rates collapse
@@ -205,6 +214,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 - **Chinese refinery throughput slowdown**: reduces intra-Asia product flows, offsetting rerouting benefits
 
 ## Catalysts
+
+No formal conviction-trigger section. Compare charter coverage for the next quarter with spot exposure, fleet disposals and cash retained after debt, drydocks and distributions. Renewals at falling rates together with lower utilisation would weaken the duration case even if political uncertainty remains.
 
 - **April 21 ceasefire expiry**: if the ceasefire lapses without extension or deal, the geopolitical premium re-escalates sharply. This is the single most important near-term binary event
 - **Q1 2026 earnings (expected May 1)**: at reported TCEs of $32-51k/day, earnings will demonstrate the rate leverage in real time. Guidance on Q2 forward bookings (currently $101k/day LR2 at 16% booked) sets expectations
@@ -354,3 +365,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: product ta
 
 ### 2026-11-25
 - [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]: prolonged-disruption framing fits the Iran playbook's extended scenario; nothing quantitative on tankers — Related Research only — unchanged; conviction unchanged (medium).
+
+### 2026-12-09
+- Underwriting review: updated dividend yield and separated realised voyage earnings from crisis-rate extrapolation — conviction unchanged.

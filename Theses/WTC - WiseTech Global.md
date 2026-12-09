@@ -25,7 +25,7 @@ quartr_id: 5832
 
 ## Summary
 
-CargoWise: 24 of 25 top freight forwarders, 43 of 50 top 3PLs, 18,000+ organizations across 170+ countries, processing ~75% of global customs transaction data: the closest thing to a natural monopoly in enterprise software. The $2.1B E2open acquisition (closed August 2025) extends the monopoly upstream into shipper-side planning, adding 500,000+ trading partners. H1 FY2026: integration 18 months ahead of schedule, US$50M annualized synergies achieved, E2open at A$249.4M revenue and 34% EBITDA margins (+6pp vs. pro forma). The market is pricing the governance crisis, not the business: founder Richard White's October 2024 ouster, February 2025 forced return (four directors resigned), and October 2025 ASIC/AFP insider trading raid have driven the stock from ~A$100 to a ~A$37 trough, since rebounded to ~A$61.10 (~A$20.4B market cap), trading at ~11x EV/Revenue vs. Descartes at ~15x on a smaller, less dominant asset. The market has conflated a governance discount (resolvable, non-operational) with business impairment (not occurring): an opportunity to acquire a monopoly at a valuation still below its closest peer while the business accelerates through AI automation and E2open integration.
+CargoWise grew 11% through October while WiseTech guided to $1.48–1.54bn of FY27 group sales and $725–780m of underlying EBITDA. At A$54.87 on 8 December the earlier A$37 governance-panic comparison is historical: ASIC closed the governance and trading investigations without action, and AFP also concluded its founder investigation. The remaining underwriting issue is whether large forwarders accept Value Pack economics as E2open integration savings mature. [WiseTech AGM, trading and regulatory updates](https://www.wisetechglobal.com/media/vqijtvy2/wtc-2026-agm-presentation.pdf)
 
 ## Key Non-consensus Insights
 
@@ -41,13 +41,13 @@ CargoWise: 24 of 25 top freight forwarders, 43 of 50 top 3PLs, 18,000+ organizat
 
 ## Outstanding Questions
 
-- **What is the likely outcome of the ASIC/AFP investigation?** Range spans civil penalty (manageable) to criminal insider trading charges (severely damaging). White's 37% stake gives effective control. Key questions: (a) criminal vs. civil resolution probability, (b) whether White could be forced to divest under court order, (c) whether institutional investors will tolerate the current governance structure with four independent directors having resigned.
+- **What governance discount survives the no-action decisions?** Assess founder influence, board independence and contract oversight separately from investigations now closed.
 
 - **Is CargoWise's organic growth decelerating, and does the 9% organic growth in H1 FY2026 signal a maturation problem?** Core CargoWise revenue grew 12% overall but only 9% organically in H1 FY2026. Management guided 14-21% CargoWise growth for the full year, implying a significant acceleration in H2. A skeptical IC would ask: what drives the H2 acceleration? Is it the CargoWise Value Packs (new commercial model launched December 2025)? Price increases? New module adoption? If CargoWise organic growth is settling into single digits, the "monopoly compounder" narrative weakens considerably, and the entire growth story becomes dependent on E2open integration and new product development rather than organic platform expansion.
 
 - **Can 2,000 job cuts (~1/3 of workforce) execute without degrading product quality?** Includes up to 50% of product development and customer service teams. The R&D intensity that built the monopoly (34% of revenue, 1,226 enhancements/year) was driven by large engineering teams; cutting 50% of product dev bets AI-augmented teams can maintain output. What H1 evidence exists that cuts haven't impacted product velocity or customer satisfaction?
 
-- **How does the $2.1B acquisition debt affect financial flexibility and risk profile?** E2open was entirely debt-funded via a new syndicated facility. WiseTech went from a fortress balance sheet (net cash ~A$300-350M) to carrying ~A$3.2B in net debt. At current stock prices, that's an EV of ~A$23.6B vs. market cap of A$20.4B: net debt is now ~14% of EV (~19% at A$37), so the re-rating has diluted the leverage but not the fixed debt service. If integration stumbles, revenue disappoints, or interest rates remain elevated, the debt burden could constrain the organic investment and acquisition strategy that built the monopoly. What are the debt covenants, maturity profile, and management's plan for deleveraging?
+- **How does the $2.1B acquisition debt affect financial flexibility and risk profile?** E2open was entirely debt-funded via a new syndicated facility. WiseTech went from a fortress balance sheet (net cash ~A$300-350M) to carrying ~A$3.2B in net debt. At the earlier reference price, that was an EV of ~A$23.6B vs. market cap of A$20.4B: net debt is now ~14% of EV (~19% at A$37), so the re-rating has diluted the leverage but not the fixed debt service. If integration stumbles, revenue disappoints, or interest rates remain elevated, the debt burden could constrain the organic investment and acquisition strategy that built the monopoly. What are the debt covenants, maturity profile, and management's plan for deleveraging?
 
 - **How defensible is the "platform vs. best-of-breed" position as CargoWise expands beyond its forwarding monopoly?** CargoWise's dominance in freight forwarding is unassailable, but expansion into trucking (vs. specialist TMS providers like MercuryGate, Trimble), warehousing (vs. Manhattan Associates at ~$17B market cap, Blue Yonder), supply chain planning (vs. Kinaxis, o9 Solutions), and visibility (vs. project44, FourKites) puts it against entrenched leaders in each segment. The ERP lesson is instructive: SAP attempted to do everything; Workday, ServiceNow, and Salesforce won by being best-of-breed in specific domains. Are large forwarders actually adopting CargoWise's landside, warehousing, and planning modules at meaningful rates? Or are they using CargoWise for core forwarding and best-of-breed tools for everything else?
 
@@ -324,11 +324,16 @@ Last-Mile / Delivery → Consignee
 
 ## Key Metrics
 
+**9 December review.** [WTC.AX price history](https://finance.yahoo.com/quote/WTC.AX/history/): AUD 54.87 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/WTC.AX/financials/), twelve months to 2026-06-30: operating revenue USD 1.4bn, operating income USD 313m (22.4% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $61.10 | As of December 2, 2026; down ~40% from 2024 highs |
 | Shares Outstanding | 336.1M | |
-| Market Cap | $20.4B | Governance-driven discount; was ~A$33B pre-scandal |
+| Market Cap | ~A$18.44bn [estimate] | A$54.87 on 8 December × 336.1m shares in this table. |
 | Net Debt | ~A$3.2B | E2open acquisition entirely debt-funded |
 | Enterprise Value | ~A$16.5B (~US$10.7B) | |
 | EV/Revenue (FY2026E) | ~7.5x | On guided US$1.39-1.44B; historically traded 20-30x |
@@ -363,7 +368,9 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 
 ## Bull Case
 
-- **Governance discount compresses as ASIC investigation resolves and operational results prove the business is unimpaired.** At A$37 vs. analyst consensus of A$80-90, the stock is priced for existential governance risk while the business posts 76% revenue growth and 38% EBITDA margins. If the investigation resolves as a civil penalty (fines, enforceable undertaking) rather than criminal prosecution, the governance overhang lifts and the stock re-rates toward intrinsic value. Every positive quarterly result widens the gap between the stock price and the fundamentals, compressing the discount.
+The company reported ~US$64m annualised E2open cost synergies against the earlier $50m target. The stronger outcome is expanding organic customer spend across both shipper and forwarder workflows; removing duplicated overhead improves margins but cannot produce that cross-sell by itself.
+
+- **Governance discount:** the October ASIC no-action decisions and November AFP conclusion resolved these investigations. Further re-rating needs operating evidence rather than another assumed legal clearance.
 
 - **E2open integration succeeds, creating the only unified shipper-to-forwarder-to-carrier platform in existence.** US$50M in synergies achieved 18 months early; EBITDA margins expanding; product teams aligned. If WiseTech's "native rewrite" playbook works at E2open scale, the combined entity doubles the addressable market from ~$5B (forwarding) to $30B+ (full supply chain), cross-sells execution capabilities to 500,000+ shipper-side trading partners, and builds an unassailable two-node network effect.
 
@@ -371,13 +378,15 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 
 - **Trade complexity is a secular, counter-cyclical demand tailwind.** US-China tariffs, CBAM, sanctions, ESG reporting, de minimis changes: every regulatory escalation increases the value of CargoWise's compliance automation and widens the moat. This is recession-resistant: compliance requirements don't decrease in a downturn.
 
-- **Industry consolidation accelerates platform standardization.** Every forwarder M&A deal (DSV-Panalpina, CMA CGM-Bollore, Maersk Logistics) standardizes the combined entity on CargoWise. As top-25 market share grows, CargoWise's revenue per forwarder grows as acquirers migrate subsidiaries onto the platform.
+- **Industry consolidation accelerates platform standardization.** Prior consolidations often standardised on CargoWise, but DSV–Schenker’s Tango decision is the counterexample; consolidation increases the potential value of a win and the cost of a loss. As top-25 market share grows, CargoWise's revenue per forwarder grows as acquirers migrate subsidiaries onto the platform.
 
 - **Data network monetization is a free call option.** 18,000+ logistics organizations + 500,000+ trading partners = the most comprehensive real-time global trade dataset in existence. Analytics, benchmarking, trade finance, carbon tracking, predictive logistics: none currently monetized. Any announcement catalyzes re-rating from "logistics software" to "logistics data platform."
 
 ## Bear Case
 
-- **ASIC investigation escalates to criminal insider trading charges against Richard White, triggering a full governance crisis.** Criminal charges could force White to step down as executive chairman, creating a power vacuum. His 37% stake makes a clean resolution complex: a forced sale at scale would depress the stock, while retention of a convicted insider as largest shareholder would be toxic for institutional investors. The worst case is prolonged legal uncertainty combined with ongoing board instability.
+A package can cover more than 95% of logos while strategically important legacy enterprise contracts remain on old terms; one large forwarder moving core workflow in-house can erode transaction revenue long before the logo disappears. Governance risks persist without an open ASIC/AFP case.
+
+- **Governance downside:** customer losses or poor related-party governance can damage the franchise independently of the concluded investigations. A new regulatory action needs fresh evidence.
 
 - **E2open integration stalls, consuming management attention and delaying the organic CargoWise roadmap.** E2open was assembled from 14 unfinished acquisitions; WiseTech is integrating a holding company, not a unified product. If the product consolidation phase (harder than cost synergies) takes longer than expected, management bandwidth gets stretched, the organic innovation cadence (1,226 enhancements/year) slows, and the market re-rates the $2.1B acquisition as value-destructive.
 
@@ -393,7 +402,9 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 
 ## Catalysts
 
-- **ASIC investigation resolution:** Any clarity (civil settlement, charges dropped, or even charges filed) removes uncertainty. Civil resolution would be the most bullish near-term catalyst, potentially triggering a 30-50% re-rating toward analyst consensus.
+Track the share of CargoWise revenue, not accounts, on Value Packs; compare customer-level transaction volume and realised price with the FY27 group guide and check competition matters separately from resolved governance inquiries. No registered trigger section.
+
+- **ASIC and AFP catalysts resolved:** October and November no-action notices retire the earlier prosecution-risk scenario; remaining competition issues have their own scope.
 - **FY2026 full-year results (August 2026):** First full year with E2open. Revenue, EBITDA margins, organic CargoWise growth rate, and integration commentary will set the narrative.
 - **CargoWise Value Packs ARPU impact:** First full quarter of new commercial model data (H2 FY2026) will show whether Value Packs drive pricing uplift or customer friction.
 - **E2open product unification milestones:** Announcements of native platform consolidation (beyond cost synergies) de-risk the acquisition thesis.
@@ -405,7 +416,7 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 
 ## Risks
 
-1. **ASIC/AFP investigation:** Potential criminal insider trading charges against founder Richard White. Range of outcomes from civil penalty (manageable) to criminal prosecution (severely damaging to stock and governance). White's 37% stake makes clean resolution complex.
+1. **Governance:** founder concentration remains relevant after the closed ASIC/AFP investigations; monitor board independence, related-party disclosures and contract execution.
 2. **Governance instability:** Four independent directors resigned in February 2025. Australian Shareholders' Association has flagged lack of board independence. Institutional investor confidence not fully restored. White's dual role as 37% shareholder and executive chairman creates conflicts.
 3. **E2open integration execution:** Largest acquisition in WiseTech history ($2.1B), absorbing 14 prior undigested acquisitions. Cost synergies ahead of schedule, but product unification (the harder phase) is still underway. Revenue was declining pre-acquisition.
 4. **Workforce reduction risk:** 2,000 job cuts (~1/3 of workforce), including up to 50% of product development and customer service. If AI cannot fully replace human output, product quality and customer experience degrade.
@@ -558,3 +569,6 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (logist
 
 ### 2026-12-03
 - Metrics synced: 5 clusters updated across 12 locations in 6 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap reconciled across 6 locations. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- AGM: no-action outcomes resolved, YTD CargoWise +11% — unchanged; large-account monetisation matters more than cost synergies.

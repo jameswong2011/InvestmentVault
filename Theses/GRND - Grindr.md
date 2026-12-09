@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Grindr owns a near-monopoly liquidity pool in gay male social/dating (15.0M MAU, ~1.3M paying users, 67 min/day engagement, second only to TikTok) and converts it into rare economics: FY25 revenue $440M (+28%), $103M net income (first GAAP profit), $196M adj. EBITDA (44% margin), $133M FCF. At ~$17.34 (~$3.1B mcap, ~15x FY26E EV/EBITDA, ~6x forward sales) it screens cheap for 20%+ growth. The non-consensus point is that the durable-monopoly framing is probably wrong in the direction that matters, not the short-squeeze the WSB crowd is pitching: individual switching costs are near-zero, management is strip-mining the network via "enshittification" (ad flood + paywalls) to drive price-led ARPPU, a now-Match-funded Sniffies is taking share, and the paying-user metric the entire multiple rests on is the subject of an alleged undisclosed SEC probe (NINGI Research, Sept 2025, into APU double-counting). The $18 Zage/Lu take-private that once floored the stock was withdrawn March 2026. This is a convex, downside-bounded trade on a genuinely profitable asset with an unverified core metric, sized as optionality, not a compounder. Conviction low until the APU/SEC question resolves and paying-user growth proves volume-led rather than price-led.
+Grindr reported Q3 average paying users up 10.9%, slightly ahead of app-based ARPPU growth of 9.9% ($27.15 versus $24.70); the volume-led condition cleared narrowly, not decisively. At $15.33 on 8 December, roughly $2.8bn of equity on the note’s ~185m shares represents about 12× management’s $236m FY26 adjusted EBITDA before debt, tax or capital expenditure, a less generous valuation than comparing an enterprise multiple with equity value suggests. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1820144/000182014426000042/grnd-20260930.htm)
 
 ## Key Non-consensus Insights
 
@@ -182,9 +182,14 @@ Three reads: (1) the bull's "double penetration toward Tinder's ~19%" is arithme
 
 ## Key Metrics
 
+**9 December review.** [GRND price history](https://finance.yahoo.com/quote/GRND/history/): USD 15.33 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/GRND/financials/), twelve months to 2026-09-30: operating revenue USD 535m, operating income USD 111m (20.7% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/GRND/cash-flow/) was USD 143m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$2.4B | ~$17.34 (Jul 31 2026) × ~185M sh; 52-wk high $18.69; ATH $36.50 (Nov 2022) |
+| Market Cap | ~$2.84bn [estimate] | $15.33 on 8 December × prior ~185m-share reference. |
 | EV/Revenue | ~6.3x | EV ~$3.4B (incl. ~$250M net debt) / $535M FY26E revenue; ~7.7x on FY25 $440M |
 | EV/EBITDA | ~23.2x | On $227M adj. EBITDA guide; screens ~in line with Match (~11x) despite ~2x growth |
 | Revenue Growth | +27.6% | FY26 guide ≥$535M implies ~+22% |
@@ -201,6 +206,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 
 ## Bull Case
 
+With the network already dense, a larger base of paying users can improve earnings without proportional acquisition spend. An initial 2027 outlook of at least $705m revenue and $275m adjusted EBITDA supports growth but implies ~39% adjusted margin at those two floors, below Q3’s 44%; monetisation therefore need not translate one for one into operating leverage. [Shareholder letter](https://www.sec.gov/Archives/edgar/data/1820144/000182014426000039/shl2026_q3.htm)
+
 - **Genuinely profitable, capital-light compounder at a value multiple.** $103M net income, $133M FCF, 44% EBITDA margin, 30% FCF margin, ~$2.7M revenue/employee: it prints cash; this is not a story stock. At ~15x EV/EBITDA / ~6x forward sales for 20%+ growth, it trades in line with Match Group despite roughly double the growth and higher margins.
 - **Category monopoly with the best engagement in the industry.** 15.0M MAU, 67 min/day (2nd to TikTok), ~60% of gay/bi men have used it, "port of entry" for every new 18-year-old cohort. Brand is the category (a verb).
 - **Near-zero-CAC monetization runway the market gives away.** Woodwork (ED/GLP-1/peptides into a base where ~30% already use ED meds) + EDGE ($100–500/mo) = MS's ~60%-of-growth-through-2028 engine; MS bull case $29 (~+67%).
@@ -214,6 +221,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 
 ## Bear Case
 
+Average paying users include eligible à-la-carte spending as well as subscriptions. A higher count need not represent a recurring subscriber and does not resolve concerns about the measurement method; customer retention and subscription versus consumable mix can weaken without an immediate headline revenue miss.
+
 - **The core metric may be fiction.** If the NINGI/whistleblower allegation is even partly right (SEC probe into APU double-counting, fired engineer, inflated paying users), then reported EBITDA is on inflated units, "cheap" is a mirage, and the equity is impaired regardless of the squeeze. A metric-integrity break is uninvestable at any multiple.
 - **Enshittification → churn spiral.** The revenue "sugar high" is being bought by degrading the product (ad flood, paywalled core features, bot-infested grid). Downloads −12% while Scruff +47% and Sniffies scales; users describe a "collapsing, ad-saturated toxic wasteland." Once liquidity thins below the critical threshold in dense metros, the network effect runs in reverse, fast.
 - **Competition just got funded.** Match's $100M Sniffies stake + option to buy is the Hinge playbook; a better-product, well-capitalized, sex-positive challenger attacking the exact multi-homing wedge Grindr created. Grindr defends with a ~80%-attrited engineering team.
@@ -222,6 +231,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 - **It has already run 75% into a binary print.** ~$9.73 → ~$17.34 (near the 52-wk high) two days before Q2 earnings (Aug 6): much of the good news is priced; the risk/reward into the event is poor.
 
 ## Catalysts
+
+HIGH: Q3 payer growth exceeded ARPPU growth, but EDGE attach at ≥0.5% of MAU and ≥$100 monthly ARPU and the full-year audit condition remain unverified. The <10% payer-growth LOW limb did not fire in Q3; an allegation is not a regulatory finding.
 
 | Catalyst | Approx. date | Direction |
 |---|---|---|
@@ -329,3 +340,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails (niche dati
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (3 callouts in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Q3 payers +10.9% versus ARPPU +9.9% — unchanged; EDGE and audited metric conditions outstanding.

@@ -24,6 +24,11 @@ quartr_id: 4689
 
 ## Summary
 
+
+Intel Foundry reported $6.7bn of Q3 segment revenue, up 58%, while Intel also reported its strongest datacentre revenue growth in 15 years. Much foundry activity is supplied to Intel’s own product groups; strong Xeon demand can improve fab utilisation without showing that an external customer will entrust its main production design to Intel rather than TSMC. [Intel Q3 results](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results).
+
+### Earlier underwriting and evidence
+
 Intel under Lip-Bu Tan (CEO since March 2025) is the most consequential turnaround story in semiconductors, and the market has rerated another 30–60% on top of the earlier rally. The stock closed ~$109 May 9 inside a 52-week range of $18.97–$133.48 against a $585–628B market cap (data-provider variance post Nvidia/SoftBank/USG issuance), trading at ~117x forward P/E vs TSMC 22x and AMD 45x. Q1 2026 printed $13.58B revenue (sixth consecutive beat, +7% YoY) and $0.29 non-GAAP EPS (+123% YoY) on 41.0% non-GAAP gross margin (+180bps) and 12.3% non-GAAP operating margin (+690bps); GAAP EPS was $(0.73) after a $4.07B Mobileye goodwill impairment. Q2 2026 guidance bracketed $13.8–14.8B revenue (consensus $13.06B) with $0.20 EPS vs consensus $0.06: magnitude of the beats is the principal sentiment-positive datapoint. CFO Zinsner disclosed at Q1 that 18A yields are tracking to hit the year-end-2026 cost target by mid-2026 (two quarters ahead of plan, ~7%/month gain per Pitzer RBC TMT Nov 2025); revised EMIB external packaging revenue guidance from "a few hundred million" to >$1B annually per customer ("close to closing some deals that are in the billions", Morgan Stanley TMT, March 2026). Apple preliminary multi-year 14A deal reported by WSJ May 8 catalyzed a 14% single-day rally. The bull narrative is now comprehensive: 18A entered HVM Oct 2025 with Microsoft Maia 2/3 ("Griffin") on 18A/18A-P under a $15B contract + AWS AI Fabric; Tesla committed to 14A in April 2026 (Terafab, 2029 first volume); Nvidia took a $5B equity stake (4.4%) in December 2025 for Xeon-6-as-Vera-Rubin-NVL72-host-CPU; SoftBank took $2B at $23 (Aug 2025); the US government holds 10% (433.3M shares at $20.47, $8.9B basis) plus a 5-year warrant for 5% additional shares at $20; agentic-AI CPU TAM expansion + ASIC revenue >$1B run-rate (doubled YoY Q1 2026) reframe DCAI as AI infrastructure; Intel closed the $14.2B buyback of Apollo's 49% Fab 34 (Ireland) minority on April 1, 2026 funded $7.7B cash + $6.5B new debt. The non-consensus tension intensifies as the rally extends. The Jaykihn leak (April 2026) shows Diamond Rapids slipped from 2026 to mid-2027, ceding another full P-core server cycle to AMD Venice (Zen 6, TSMC N2, on track 2026) while Intel's first competitive SMT-restored P-core Xeon (Coral Rapids) does not arrive until mid-2028; AMD took record Q4 2025 server share at 28.8% units / 41.3% revenue (Mercury), first quarter ever above 40% with a 12.5-point unit-vs-revenue gap signalling AMD wins the highest-margin SKUs. >90% of Intel's own Nova Lake (2027 client) is on TSMC N2 per SemiWiki/Mark Webb, confirming Zinsner's prior Citi admission that Intel "will be putting products on TSMC, you know, forever, really"; External Foundry Q1 2026 was $174M (up from $31M Q1 2025) vs internal $5.2B, so external is still 3.2% of segment revenue. A new shareholder lawsuit (Paisner, filed March 2025, Bloomberg Law coverage, names Lutnick + Yeary) seeks to void the USG 10% stake on fiduciary-breach grounds tied to Trump's August 7, 2025 demand for Tan's resignation: remote but discrete legal overhang. Sell-side consensus target sits at ~$66 (range $25–$118); HSBC's $95 (the most bullish target) is ~15% below the May 9 close; SOTP arithmetic yields $43–73/share, lower-bound 60%+ below current. The 117x forward multiple at ~$110–130 implies $1.20–1.50 2028 EPS, requiring DCAI 15–20% sustained growth + foundry op-margin breakeven + 35%+ gross margin: a near-perfect outcome path. Conviction medium with bearish lean strengthening: government backstop still bounds downside but the additional 30–60% rally has pushed the valuation gap to its widest of the cycle; the first execution stumble (18A yield disappointment, an IFS customer slip, Diamond Rapids further delay) now compresses the multiple from a 117x base, with the AMD 50% server-share trigger likely arriving sooner given the 41.3% Q4 2025 print.
 
 ---
@@ -191,6 +196,11 @@ The structural conflict (IDM running merchant foundry while competing with found
 
 ## Key Metrics
 
+**9 December review.** [INTC price history](https://finance.yahoo.com/quote/INTC/history/): USD 55.35 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/INTC/financials/), twelve months to 2026-09-30: operating revenue USD 59.9bn, operating income USD 6.03bn (10.1% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/INTC/cash-flow/) was USD 3.77bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$275B | Post NVDA/SoftBank/USG issuance; May 2026 |
@@ -244,6 +254,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 
 ## Bull Case
 
+
+At [USD 55.35 on 08 December](https://finance.yahoo.com/quote/INTC/history/) the earlier May $109 reference substantially overstates the valuation hurdle. The first leg of the recovery can come from better utilisation and product margins on internally supplied wafers; the more valuable merchant foundry case needs a non-Intel design, volume qualification and a disclosed economic commitment rather than a discussion about customer financing.
+
 - **18A reaches profitable yield by end-2026** as guided. CFO Zinsner Q1 2026 disclosed 18A yield is "**two quarters ahead of plan**" with the cost-target landing mid-2026 vs the industry-standard 2027: a tangible credibility datapoint rather than a generic "tracking" statement. Enables IFS breakeven in 2027 and turns the foundry from -$2.4B/quarter operating drag into a positive contributor. Cumulative IFS losses through 2026 (~$10B+) become non-recurring; 2027 IFS revenue scales to $30B+ at 5–10% operating margin = $1.5–3B operating income reversal. External Foundry revenue ($174M Q1 2026, up 5.6x from $31M Q1 2025; CFO "close to closing deals in the billions") is the trailing indicator of conversion.
 - **External foundry customer scale materializes**: Microsoft Maia 2 + AWS AI Fabric ramp through 2026; Google "follows" by H2 2026; Tesla 14A launches 2028 with anchor-customer revenue; Apple commits to 14A entry-level M-series; Nvidia expands beyond Feynman supporting silicon. Cumulative external lifetime deal value >$30B by end-2027; external IFS revenue ~$10–15B annually by 2028.
 - **Coral Rapids restores SMT and recovers Intel's agentic-AI competitive position** by 2028, with thread density returning to 256+ threads on a 192-core configuration. Stops AMD EPYC share advance at ~50% (rather than 60%+); Intel server CPU share stabilizes at parity by 2028–2029 rather than continuing to decline.
@@ -254,6 +267,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - **Compound rerating**: combining the above scenarios at 30–35x forward earnings on $5–7 EPS in 2028 implies $150–245 share price, 1.8x–3.0x upside on 2-year horizon. Wedbush / HSBC bull-case targets in the $95–115 range understate the compound scenario.
 
 ## Bear Case
+
+
+A customer prepayment would fund equipment but might carry priority capacity or price concessions. If next-generation process investment rises before externally billed wafers do, new depreciation can absorb the product recovery. Do not add internal transfer revenue to consolidated sales or value an unpaid design memorandum as secured backlog.
 
 - **18A yield disappoints at end-2026 review.** Yields plateau at 70–75% rather than reaching 80%+ profitable threshold; foundry losses persist at $2–3B/quarter through 2027; Lip-Bu Tan extends the breakeven timeline to 2028. Microsoft Maia 2 + AWS AI Fabric customers reduce wafer commitments; Tesla "Terafab" 14A commitment slips. IFS standalone revaluation drags blended multiple from 145x forward to 50x as growth rerates to single digits.
 - **Diamond Rapids slip + SMT regression compounds AMD share gains**. The Jaykihn leak (April 2026) slipped Diamond Rapids from 2026 to mid-2027, leaving Clearwater Forest E-cores as Intel's only new high-end socket in 2026 vs AMD Venice (Zen 6, TSMC N2) shipping on schedule. AMD already printed 41.3% Q4 2025 server revenue share (Mercury, first quarter ever above 40%) with a 12.5-point unit-vs-revenue quality gap; 50% by mid-2026 is now a realistic baseline, not a 2026 year-end terminal scenario. The Coral Rapids SMT-restored Xeon does not arrive until mid-2028; there is no competitive Intel P-core response available in 2026 or 2027. DCAI growth flattens or reverses; "AI CPU inflection" thesis breaks publicly.
@@ -268,6 +284,11 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - **Revenue now capped from both ends (added 2026-11-01):** servers are supply-gated (Intel 3 yields, advanced organic substrates for EMIB, Fab 28) "throughout 2027 and into 2028", while client is demand-gated by memory prices (industry PC units −12% 2026 / −10% 2027; client revenue down >20% QoQ in Q4). Capex keeps rising (~$20B FY26, "up strongly" 2027) and the CFO does not expect positive FCF in 2027 — the turnaround is being financed through both constraints. STH channel colour has demand shifting toward AMD 192-core Turin with no direct Intel answer ([[Research/2026-10-30 - INTC 000660 SNDK DRAM AMAT LRCX KLAC NVDA - Intel Q3 2026 Earnings Data Center Up 78pct PC Units Down 12pct on Memory Q4 Guide Miss Fab 28 - earnings]]).
 
 ## Catalysts
+
+
+Watch external wafer and packaging revenue separately at the next filing. The original four-part HIGH test requires the specified yield, Maia commercial launch, additional named 14A customer and both $500m revenue legs; Q3 segment revenue does not establish them. The Q4 foundry-loss CLOSE cutoff is period-specific and remains a future test.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 | Date | Catalyst | Direction |
 |---|---|---|
@@ -594,3 +615,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (18A/14A +
 - [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]]: Graviton cost-per-core pressure on x86 in cloud-native — challenges server-CPU share — conviction unchanged (low).
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]]: Terafab leaning on Intel's 14A licence and engineers — constructive for INTC as process licensor — conviction unchanged (low).
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]]: Claimed 9x-reticle packaging lead vs TSMC (still in development) supportive; sub-20% yields on a Google/MediaTek TPU `[chatter]` and AWS 'no second foundry' — packaging and wafers are two different stories — conviction unchanged (low).
+
+### 2026-12-09
+- Intel Q3 results: separated product-driven factory absorption from externally contracted foundry demand — conviction unchanged; see the revised case and catalyst assessment.

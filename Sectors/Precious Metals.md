@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc, gold, silver, precious-metals]
 status: active
 sector: Precious Metals
@@ -11,9 +11,11 @@ sector: Precious Metals
 ## Active Theses
 
 - [[Theses/GLD - SPDR Gold Shares]] (status: monitoring, conviction: medium): physical gold proxy: central-bank reserve rotation (750–850 t/yr structural bid), 1974 mid-cycle retrace analog; the thesis's Basel III Tier 1 HQLA leg was struck as factually void on 2026-07-10, and its April price frame ($5,400–6,300 sell-side YE 2026 targets vs $4,792 spot) is superseded by spot at ~$3,660 (2 Dec 2026)
-- [[Theses/BTC-CRYPTO - Bitcoin & Digital Assets]] (status: monitoring, conviction: medium): cross-sector: digital gold comparison, stock-to-flow framework, monetary premium contest
+- [[Theses/BTC-CRYPTO - Bitcoin & Digital Assets]] (status: active, conviction: medium; Full short in the 9 December holdings table): cross-sector: digital gold comparison, stock-to-flow framework, monetary premium contest
 
 ## Sector Summary
+
+Global physically backed gold funds lost $1.6bn in November, their first monthly outflow in five months, although holdings remained 225 tonnes above the start of the year. This weakens the case that private investors will absorb every round of selling alongside central banks; it does not establish a reversal of official buying, a separate flow with a different reporting lag. [World Gold Council, November ETF flows](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12).
 
 Gold and silver are simultaneously the oldest monetary assets and, in 2026, the two commodities where the gap between structural flow data and price has widened furthest. Three regime shifts are running concurrently: (1) a **central-bank bid** that became structural after Russia's 2022 FX-reserve freeze, lifting official-sector purchases from ~400-500 t/year pre-2022 to >1,000 t/year in 2022-2024 and ~863 t in 2025 (WGC-consistent figure; the 1,237 t originally carried here was corrected in [[Theses/GLD - SPDR Gold Shares]] on 2026-07-10), with 2026 running at 675 t through Q3 (+6% YoY, Q3 alone 321 t, +42% YoY, roughly two-thirds unreported per WGC); (2) a **paper-physical dislocation** that peaked in the January 2026 squeeze (Shanghai silver at a 13-29% premium to COMEX/LBMA, Tokyo and Dubai physical at up to $130/oz, COMEX registered silver inventory down ~70% since 2020); (3) a **hiking-Fed drawdown** far deeper than the ~20% retrace framed in April: the Fed hiked in September 2026 (first since 2023, to 3.75-4.00%), the 10Y real yield peaked at 2.94% on 5 October and was back at 2.88% on 18 November, markets price another hike at the 8-9 December FOMC (CME FedWatch at roughly 90-99% in late November) with >70% odds for January, the dollar sits near a 21-month high, and gold lost more than 8% in November (a ~9% week into a 14-month low near $3,503-3,518 on 20 November, with margin calls tied to AI-equity losses cited alongside the hike bets) before recovering to ~$3,660 (2 Dec, the level carried from the prior refresh and not independently re-confirmed), still ~35% below its $5,595 peak. Silver fell further, from a $121.64 January high to ~$44.5 (-63%, gold/silver ratio ~82), because its ~59% industrial share amplifies cyclical fear while its monetary bid left with the leveraged futures money.
 
@@ -21,13 +23,15 @@ Gold and silver are simultaneously the oldest monetary assets and, in 2026, the 
 
 ## Market Snapshot (December 2026)
 
-| Metal | Spot (2 Dec 2026) | Move | Key Driver | April 2026 reading → now |
+On 8 December at 09:57 GMT, [Reuters reported spot gold at $3,778.92 and silver at $45.73](https://www.marketscreener.com/news/gold-subdued-as-markets-await-fed-decision-ce7851d3d18af524), a spot ratio of 82.6. Both metals had recovered from the 2 December observations below; their relative price had barely moved, so that rebound supplies no evidence of silver taking over leadership.
+
+| Metal | 2 Dec snapshot unless dated otherwise | Move | Key Driver | April 2026 reading → now |
 |-------|------|-----|------------|--------------------------|
 | **Gold** | ~$3,660/oz | ~-35% from Jan ATH $5,595; -6.9% over the past month; -12.9% YoY; October one-year low $3,869.85 already broken | Fed hiking (Sept hike, Dec priced, Jan >70%), 10Y real yield 2.66% (9 Nov) to 2.88% (18 Nov), dollar near 21-month high vs central-bank buying | ~$4,792 → ~$3,660; the $4,400 March low that anchored the April note failed in October, and the 20 Nov low near $3,503-3,518 was ~4% below the 2 Dec level |
 | **Silver (COMEX)** | ~$44.5/oz | ~-63% from Jan ATH $121.64; -10.6% over the past month (~-12% in November); -23.9% YoY | Leveraged-money exit and industrial-cycle fear outweighing deficit narrative | $62-70 → ~$44.5; Q3 2026 average was $62.73, so the break came in Q4 |
 | **Silver (Shanghai, SHFE)** | 13-29% premium to COMEX at April 2026; current premium not verified | Decoupled from Western paper at the January peak | China export licensing (Jan 1 2026) ring-fencing 65% of refined supply | Premium did not stop Western price collapse; persistence unconfirmed |
 | **Gold/Silver Ratio** | ~82 | Widened from ~60 in April | Silver underperformance as the monetary bid unwound | ~60 → ~82: the April 'below 60 at a peak = silver exhaustion' reading proved correct |
-| **Gold ETF holdings (global)** | Record 4,275 t (end Oct 2026) | Q3 2026 inflows 211 t, reversing Q2 outflows | Fund holders kept buying into the October low while futures traders sold 94 t | 4,171 t ATH (Feb 2026) → 4,275 t; AUM in dollars lower on price |
+| **Gold ETF holdings (global)** | 4,254 t (end Nov 2026) | −21 t in November after four months of inflows; +225 t year to date | Redemptions led by North America and Europe | October record 4,275 t; AUM fell 7% to $502bn, which includes the gold-price change |
 
 **Analyst year-end 2026 targets:** the H1 2026 cluster (JP Morgan $6,300/oz; UBS $6,200; BofA and Deutsche Bank $6,000; Goldman Sachs $5,400) now sits $1,700-2,600 above spot with four weeks left, and the cuts have begun (UBS to $4,250 from $4,500 in late November); silver consensus of $55-70/oz set in April is likewise ~$10-25 above spot. Mining and royalty guidance still embeds $4,500 gold and $60-75 silver (Newmont, Franco-Nevada FY26 assumptions), which leaves 2027 guidance resets as the next mechanical catalyst for the equities.
 
@@ -69,7 +73,7 @@ The tightening phase has since run longer than the April framing allowed: the Fe
 
 ### Gold ETF dynamics: the Eastern offset
 
-Global gold ETF AUM reached $701B in February 2026 with holdings at an all-time 4,171 t, following nine consecutive months of inflows. March 2026 broke the streak: $12B outflow from North America (largest monthly outflow on record), while Asian ETFs recorded their largest quarterly inflow ever. The East-vs-West bifurcation is a leading indicator: Asian demand tracks physical market stress (SGE premiums, LBMA delivery delays) while Western demand tracks Fed policy expectations. When these re-couple (either via Fed cuts or Western rotation back into gold), the combined flow could dwarf the 2020 record year. The streak break proved temporary: Q3 2026 brought 211 t of ETF inflows and fund holdings hit a record 4,275 t at end-October, the month of gold's one-year low, so October's selling came from futures (-94 t) rather than fund liquidation [1×: TSCS via WGC/CFTC]; whether November's further ~7% fall pulled ETF holders out is the next datapoint to check.
+Global gold ETF AUM reached $701B in February 2026 with holdings at an all-time 4,171 t, following nine consecutive months of inflows. March 2026 broke the streak: $12B outflow from North America (largest monthly outflow on record), while Asian ETFs recorded their largest quarterly inflow ever. The East-vs-West bifurcation is a leading indicator: Asian demand tracks physical market stress (SGE premiums, LBMA delivery delays) while Western demand tracks Fed policy expectations. When these re-couple (either via Fed cuts or Western rotation back into gold), the combined flow could dwarf the 2020 record year. The streak break proved temporary: Q3 2026 brought 211 t of ETF inflows and fund holdings hit a record 4,275 t at end-October, the month of gold's one-year low, so October's selling came from futures (-94 t) rather than fund liquidation [1×: TSCS via WGC/CFTC]; the November report now confirms 21 t of net redemptions rather than a continuation of October’s buying.
 
 ## Silver: The Dual-Nature Asset
 
@@ -112,6 +116,8 @@ The critical dynamic: **thrifting** (reducing silver per unit) can reduce PV sil
 Direct data-center silver use (silver-plated contacts, connectors, solders, thermal materials) scales with IT capacity: ~97 GW of new data center capacity 2025-2030 at 0.3-3.0 kg Ag/MW implies ~0.9-9.4 Moz cumulative direct demand. More significant is **indirect demand via solar PV** powering new data centers: IEA projects ~485 TWh/year incremental data-center electricity by 2030, with ~50% from renewables, ~40-70% of which is solar. At current silver intensities, this implies ~10-38 Moz cumulative PV-silver attributable to AI/data-center power growth. Combined incremental: **~15-50 Moz cumulative**, meaningful enough to tighten an already-deficit market at the margin. See [[Research/2026-01-26 - Silver Demand and Data Centers]] for the full bottoms-up model.
 
 ## Physical vs. Paper Market Structure
+
+Track tonnes as well as dollars: the November 7% decline in fund assets included the price move, while the 21 tonnes redeemed amounted to roughly 0.5% of October holdings. Persistent redemptions alongside narrowing physical premia would weaken the shortage argument; another decline in dollar AUM on unchanged vaulted ounces would tell us little about bullion leaving the funds. [World Gold Council, November ETF flows](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12).
 
 The paper-physical disconnect is the 2026 precious metals story. It matters because the LBMA/COMEX system is fundamentally a fractional-reserve credit system dressed as a bullion market: paper gold and silver (futures, unallocated claims) dwarf physical. Normally, arbitrageurs stabilize the basis. In 2025-2026, arbitrage broke down on both sides.
 
@@ -354,3 +360,6 @@ Both likely coexist. The question is whether BTC captures additional monetary pr
 
 ### 2026-12-03
 - Refreshed: April price frame replaced with Dec 2026 tape (gold ~$4,792 → ~$3,660 after a 20 Nov low near $3,510, silver $62-70 → ~$44.5, GSR ~60 → ~82; Sept hike, Dec priced), 2025 CB buying 1,237 → ~863 t, Q3 WGC/NEM/AEM/FNV data and Kazakhstan's planned gold sales added — weakened: 'mid-cycle retrace' framing failed; CB floor holds on volume, not price, and now has a named seller.
+
+### 2026-12-09
+- World Gold Council November: replaced October ETF record with holdings and redemption data; weakened the private-demand floor without inferring central-bank sales.

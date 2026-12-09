@@ -14,6 +14,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+MediaTek’s first AI accelerator has entered volume production and management targets Q1 2028 volume for a second project. Those are separate programmes, not necessarily separate paying customers. The Q3 group gross margin was 46.3%; the Q4 guide of 45% ±1.5 points as accelerator volumes rise provides a test of dilution, although neither blended figure reveals the accelerator’s margin. At NT$3,775 and the note’s 1.59bn approximate shares, equity value is around NT$6.0tn, not US$5.8tn. [Primary disclosure](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Transcript.pdf)
+
+### Earlier underwriting and dated assumptions
+
+
 MediaTek, the world's #1 smartphone-chip vendor by volume, has been re-rated from a US$70B mobile-cyclical (end-2024) to a US$190B "custom-AI-silicon winner" (~55x trailing P/E on FY25 net income that fell 1% YoY). The entire move is multiple expansion, and it embeds ASIC success the economics have not yet proven. The differentiated read: MediaTek is Google's designated **cost-down vehicle** to break Broadcom's TPU pricing power: it designs the inference-optimized TPU v8i "Zebrafish" at 20-30% below Broadcom's training part, and has escalated into the leading-edge v9 "Triggerfish." That is a genuine, multi-billion-dollar convex option on AI-inference volume, funded by a still-cash-generative mobile base. But MediaTek is the commoditizer of a custom-ASIC layer it does not own: its economics are structurally second-seat, single-customer-concentrated on Google, and likely margin-dilutive as they scale, while the mobile cash cow funding the bet erodes under OEM vertical integration (Xiaomi XRing) and a ~200% memory-cost squeeze. Own it as a convex bet on inference-silicon volume at a sensible price, not as a toll-layer compounder at 55x.
 
 ## Key Non-consensus Insights
@@ -49,6 +54,8 @@ MediaTek, the world's #1 smartphone-chip vendor by volume, has been re-rated fro
 - **Fails if:** Google cuts TPU volume or defers v8i/v9 in a capex pullback → cost-leadership does not insulate MediaTek; its ASIC backlog reprices like any other second-source.
 
 ## Outstanding Questions
+
+Management’s 30 October call guided to US$2.5bn of accelerator revenue in Q4 alone and the high end of roughly US$16bn for the programme in 2027. Guidance is already well past the old US$8bn tracking hurdle, but customer concentration and programme margin become more important as the promised scale increases. Net convertible proceeds of US$3.9bn help fund capacity and may dilute existing owners; they are not a second operating customer.
 
 1. **What is the actual gross margin of data-center ASIC revenue?** Is "ASIC surpasses mobile by 2027" accretive or dilutive at the group level? Answered by segment disclosure, or inferred from group GM as mix shifts through 2026-27. This is the single most thesis-determinative unknown.
 2. **How concentrated is the ASIC book on Google, and is a second hyperscaler anchor credible?** A near-sole-anchor program is a binary survival test (Semi #10), not "concentration to monitor." A signed second anchor (Meta / Amazon / Microsoft) would de-risk materially.
@@ -92,12 +99,17 @@ MediaTek (founded 1997, spun out of UMC; Hsinchu, Taiwan) is a fabless SoC desig
 
 ## Key Metrics
 
+**9 December review.** [2454.TW price history](https://finance.yahoo.com/quote/2454.TW/history/): TWD 3,775 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/2454.TW/financials/), twelve months to 2026-09-30: operating revenue TWD 620bn, operating income TWD 94.7bn (15.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/2454.TW/cash-flow/) was TWD 27.3bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5822B | Up from US$69.5B end-2024 (~2.7x); ~world's 100th-largest company. Shares out ~1.59B |
+| Market Cap | ~NT$6.0tn | NT$3,775 on 8 Dec × ~1.59bn shares; equity value in Taiwan dollars. |
 | EV/Revenue | ~13.0x | EV ~US$181B (net-cash balance sheet) / ~US$19.5B TTM revenue |
-| Revenue Growth | +12.3% YoY | Q2'26 +1.2% YoY; data-center ASIC is the FY27+ swing factor |
-| Gross Margin | 44.2% YoY | Memory-BOM inflation + mix; ASIC-mix dilution the forward risk |
+| Revenue Growth | +18% YoY | Q3 2026 group; mobile declined 17% while Smart Edge grew 63%. |
+| Gross Margin | 46.3% | Q3 2026 reported group gross margin; Q4 guidance 45% ±1.5 points; neither is ASIC-only. |
 | FCF Yield | ~0.7% | FY25 operating cash flow NT$98.3B; low yield = growth premium; dividend yield ~2.5% |
 | P/E (trailing) | ~55x | vs ~15-20x historical; entire re-rate is multiple expansion (FY25 net income NT$106.1B, −1% YoY; EPS ~NT$66) |
 
@@ -109,14 +121,20 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (TPU v8i/v
 
 ## Bull Case
 
+An incumbent’s willingness to add a price-disciplined second source can keep a programme alive across chip generations; the attractive case requires MediaTek to reuse high-speed IP across independent buyers and retain the engineering savings rather than rebate them all to its anchor.
+
 Data-center ASIC compounds from ~$2B (2026) toward $7-12B (2027, at a 10-15% share of an $80B SAM) and beyond, as MediaTek's TPU scope escalates v8i → v9 and Google's explicit cost-down mandate entrenches it as the durable low-cost partner. ASIC + Nvidia-PC + automotive diversify the group away from mobile cyclicality, structurally justifying a higher multiple. Mobile stabilizes as Dimensity flagships reach Snapdragon parity outside the US and MediaTek pushes toward 40% share. The fabless model, net-cash balance sheet, and ~46% gross margin fund the entire build without dilution. Framework: the bull needs the aspirational end of the range (2027 data-center revenue near $8-10B vs the ~$3.2B in current sell-side models, at even 35-40% gross margin, with mobile holding) for group revenue to reach ~US$27-30B growing 20%+ and a sustained 40-50x multiple to leave room above US$190B. The bull requires ASIC to become a durable, margin-respectable $10B+ franchise: the outcome that retroactively earns the 55x.
 
 ## Bear Case
+
+Mobile sales fell 17% year on year in Q3. A second such decline could overwhelm mix improvements, but customer insourcing, handset unit demand and the cost of memory must be disentangled before attributing the fall to lost sockets. At 30× earnings the share price requires NT$126 EPS; this is a hurdle rather than a forecast.
 
 The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross margin (HBM/CoWoS pass-through), diluting group GM toward the low-40s; "ASIC > mobile by 2027" proves revenue-vanity with flat EPS. Google (the near-sole anchor, and by design the party whose whole purpose in hiring MediaTek is to cap silicon pricing) dual-sources aggressively and, in the 2028-29 AI-capex digestion ([[Macro & Technology/Sustainability of AI Capex]]), trims TPU volume; MediaTek's single-customer design-services backlog reprices like every other second-source. Simultaneously the mobile base erodes: Xiaomi XRing plus Chinese self-development (30%→60%) strip flagship sockets, the ~200% memory-cost surge and 10-15% price declines compress margins, and China subsidy-fade triggers an inventory correction. Growth decelerates, margins fall, and the multiple compresses from 55x toward its 15-20x history: the stock halves even if revenue grows. The $5B financing — now with Nvidia named as a $3.5B convertible-bond taker into the MediaTek NVLink Fusion custom-XPU channel [web: datacenterknowledge.com] — amplifies the downside if ASIC ROIIC disappoints. The convert is also a Fusion-containment payment: it does not name a second hyperscaler ASIC anchor (OQ#2 still open) and it rents Nvidia's scale-up fabric beside Arm above and TSMC below (Insight #3).
 - **'Sole TPU v9/v10 partner' is not settled, and the partner's scope shrinks over time (added 2026-11-17).** Damnang's accounts say the v9/v10 design split is still under discussion and Broadcom keeps existing supply, contradicting Kuo's sole-partner read. Google also plans to coordinate directly with TSMC after 2030 and to add Marvell and AMD beyond TPU 10 [1×: Damnang industry accounts]. He restates the ~$16B 2027 first-program figure and a 1Q28 second project, but warns that reported ASIC revenue can be inflated by HBM pass-through. Touches the LOW leg (MediaTek share of 2027 TPU units below ~15%) without tripping it ([[Research/2026-11-16 - NVDA AVGO MRVL AMD 2454 000660 - Damnang The ASIC Era Is Coming NVIDIA and Its Rivals After Jensen - deep-dive]]).
 
 ## Catalysts
+
+Compare Q4 actual group margin against guidance and mobile against the prior-year quarter, then look for independently identified production awards rather than counting project numbers.
 
 - **Q4 2026 (Oct-2026 print → Jan-2027):** first MediaTek AI accelerator mass production; data-center revenue toward the $2B FY26 target; initial FY27 ASIC guidance. (+/−)
 - **Jan-Feb 2027:** hyperscaler calendar-2027 capex guidance, the key window in the AI-capex-sustainability framework; Google TPU volume/mix signal. (+/−)
@@ -141,6 +159,8 @@ The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross marg
 - **TPU 8i/8t mapping conflict (added 2026-11-24):** Kuo's survey and the 22 Nov 456X brief both attribute the ~20% 2027 TPU 8i cut to the Broadcom-designed part and say Google will lean more on MediaTek's 8t; this thesis maps v8i 'Zebrafish' to MediaTek and v8t 'Sunfish' to Broadcom [2 sources: Kuo via Semi Doped; 456X]. Under the sources' mapping the datapoint moves away from the LOW and CLOSE legs; under the thesis mapping it is a direct hit to 2027 die volume. Broadcom's −12% says the market chose the sources' mapping. Unresolved: settle the mapping before reading either leg ([[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]]).
 
 ## Conviction Triggers
+
+HIGH not established: a second project is not a second hyperscaler, and no ≥45% ASIC-only margin was disclosed. Group margin remains above the 43% LOW threshold; Q3 mobile meets the magnitude of one quarter only, without establishing two quarters caused by insourcing.
 
 - **→ HIGH if:** data-center ASIC gross margin is disclosed/inferable at ≥45% AND a second hyperscaler ASIC anchor beyond Google is signed AND 2027 data-center revenue tracks ≥$8B — the franchise is durable, margin-respectable, and diversified.
 - **→ LOW if:** group gross margin drifts below 43% as ASIC mix rises (turnkey-dilution confirmed), OR MediaTek's share of 2027 TPU units lands below ~15% (Broadcom re-consolidation), OR mobile revenue declines >15% YoY for two consecutive quarters on OEM in-sourcing.
@@ -317,3 +337,6 @@ The ~2.7x re-rate reverses. ASIC revenue scales but at 30-40% turnkey gross marg
 ### 2026-12-08
 - [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]]: MediaTek NT$45B loan funds the custom-ASIC push already in the thesis — side note — conviction unchanged (medium).
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]]: Ayar Labs–MediaTek optical-engine tape-out on COUPE is a merchant CPO foothold — mildly supportive side note — conviction unchanged (medium).
+
+### 2026-12-09
+- Underwriting review: first accelerator in volume, gross-margin and customer-diversity tests remain open — conviction unchanged.

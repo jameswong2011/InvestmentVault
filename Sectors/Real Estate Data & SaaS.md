@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -29,7 +29,7 @@ The sector sits at the intersection of enterprise SaaS economics (subscription r
 
 - Can CoStar's CRE data monopoly (~80% market share, 92% CoStar-product renewal, Commercial segment adjusted EBITDA margin 37% in Q3 2026 against the 43-47% CRE-information read of 2025) survive the Crexi antitrust trial on restrictive contracting practices, and why did CoStar product revenue growth slow to +8% in Q3 2026 while subscribers grew 17%?
 - Does the August 2026 FTC settlement of the Zillow-Redfin case (partnership preserved on a non-exclusive basis through at least June 2030, Redfin required to resume independent rental advertising) crystallise a multifamily ILS duopoly (Apartments.com + Zillow) with 50% pricing-power uplift, or does a re-entering Redfin restore three-player competition at the margin, and inside the duopoly, is Zillow (multifamily revenue +35% in Q3 2026) taking the incremental share rather than Apartments.com (+6%)?
-- Is CoStar's 2026 acquisition cadence (Zonda $815M closed August 2026, Vexcel $730M signed October 2026) building new proprietary data primitives or recycling the Homes.com pattern of buying growth while core net new bookings fell to $37M from $84M a year earlier?
+- Is CoStar's 2026 acquisition cadence (Zonda $815M closed August 2026, Vexcel $730M signed October 2026) building new proprietary data primitives or recycling the Homes.com pattern of buying growth while group net new bookings fell to $37M from $84M a year earlier?
 - Is the DOJ's RealPage settlement (Nov 2025) the high-water mark of algorithmic-pricing enforcement, or the start of broader antitrust scrutiny that reshapes multifamily revenue management?
 - Does AI-native data (CanaryAI, Cherre Agent.STUDIO, Reonomy AI) disrupt incumbent CRE databases built on hand-verified research, or do proprietary datasets compound faster than AI inference improves?
 - Can spatial data (Matterport 3D, LiDAR digital twins) become the next CRE data primitive, or remains a marketing tool with limited enterprise monetization?
@@ -221,6 +221,8 @@ Six structural barriers explain why this hasn't happened and why the threat is n
 
 ## Product level analysis
 
+Vexcel’s proposed contribution is a time series of survey-grade aerial images, allowing an insurer or lender to check whether a building changed rather than relying on an owner’s description. The [October agreement](https://www.sec.gov/Archives/edgar/data/1057352/000105735226000078/exhibit992-vexcelpressre.htm) identifies customer concentration and extraction cost as risks, and management expects closing in Q1 2027. Coverage or the number of fields generated is not a unit of revenue: compare annual contract uplift and retention for customers using the imagery against the continuing cost of flights, verification and data refresh.
+
 | Product | Operator | Function | Pricing | Key technical edge |
 |---|---|---|---|---|
 | **CoStar Suite** | CoStar | CRE property database + analytics | ~$9,600-$30K+/seat/year; enterprise 6-7 figures | ~4 decades hand-verified data; 100+ fields/property; integrated comps, supply pipeline, tenant intel |
@@ -384,6 +386,8 @@ Cotality (née CoreLogic) is the strategic wildcard: privately held by Stone Poi
 
 ## Investor heuristics
 
+CoStar reported [$37m of group net new bookings and $952m of quarterly revenue](https://investors.costargroup.com/static-files/4b44819a-9fc8-4e31-9d15-764854b51b69). The former measures incremental contracting, the latter includes existing contracts and acquired businesses; neither is a standalone renewal measure for CRE data or Homes.com. A residential traffic increase counts towards the investment case only when agent cohorts renew at a price that pays for lead acquisition. In CRE the test is renewal and seat expansion through a weak transaction market, so deterioration in both would carry more weight than a single weak group bookings print.
+
 ### Consensus views (priced in)
 
 - **Real estate data is cyclically sensitive**: markets apply CRE-cyclicality discount to CoStar despite 93% recurring subscription economics. CSGP trading at ~3.6x trailing P/S (~$33, late November 2026; it was 4.7x at April 2026) vs 5-year average ~14x and peer software at 8-12x reflects this conflation.
@@ -448,3 +452,6 @@ Cotality (née CoreLogic) is the strategic wildcard: privately held by Stone Poi
 
 ### 2026-12-03
 - Refreshed: Q3 2026 prints (CSGP bookings $37M vs $84M, Vexcel $730M; Zillow multifamily +35% vs Apartments.com +6%), FTC-Zillow-Redfin settled Aug 22, 2026 with deal preserved, RealPage settlement approved May 2026 — weakened: 2025 CRE inflection paused and ILS duopoly share accruing to Zillow, not CoStar.
+
+### 2026-12-09
+- Q3 results and Vexcel merger filing: corrected bookings scope and identified the recurring cost of aerial data — proprietary coverage alone does not establish incremental margin.

@@ -18,7 +18,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Bloom Energy is the only scaled commercial solid-oxide fuel-cell (SOFC) platform, and the market prices it (~$50B, ~12x forward / ~16x trailing sales, ~55x book) as a durable winner-take-most toll on AI-datacenter power. The non-consensus read is that Bloom sells a **time-to-power arbitrage rather than a layer monopoly**: its decisive edge is 50–90-day deployment while gas turbines carry 5–7-year backlogs and the grid does not materially improve until ~2035. That arbitrage is real and lucrative today (Q2 2026 revenue +166% to $1.07B, non-GAAP gross margin 34%, FY26 guide $3.9–4.2B), but it is a wasting asset: GE combined-cycle turbines match Bloom's ~54% efficiency at ~1/100th the unit count and lower fueled cost, and turbine/SMR/grid supply all normalize into 2028–2030, the same window the [[Website/2026-07-29 - Sustainability of AI Capex|AI-capex digestion]] is most likely to reprice financed AI capacity. The thesis lives or dies on backlog quality: Bloom cites a $20B "contracted backlog" against just **$492.6M of audited remaining performance obligations** (a >40x gap a short-seller has attacked; the AEP 1GW order has already slipped from 2028 to "no later than 2030"). We own the real bottleneck; we distrust the valuation and the backlog until audited numbers and hyperscale-scale (Tier-IV, primary-power) proof catch up. Low conviction, draft: a watch-for-digestion-trough entry rather than a frenzy-phase buy.
+Bloom generated $1.236bn Q3 revenue, up 138%, at a 33.8% GAAP gross margin and raised its 2026 sales guide to $4.4–4.6bn. Primary power is selling, but the $188.74 close on 8 December still prices the duration of the time saved against a grid or turbine, not simply the number of first installations; deployment announcements do not count as audited remaining performance obligations. [Bloom Q3 results, 22 October](https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Third-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx) [[Website/2026-07-29 - Sustainability of AI Capex|AI-capex digestion]]
 
 ## Key Non-consensus Insights
 
@@ -214,6 +214,11 @@ Bloom is the only scaled commercial SOFC; that fact is real and is why Rystad co
 
 ## Key Metrics
 
+**9 December review.** [BE price history](https://finance.yahoo.com/quote/BE/history/): USD 188.74 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/BE/financials/), twelve months to 2026-09-30: operating revenue USD 3.83bn, operating income USD 567m (14.8% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/BE/cash-flow/) was USD 437m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$42.6B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
@@ -230,13 +235,19 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (datacente
 
 ## Bull Case
 
+A repeat order at a facility where management can demonstrate contracted uptime, delivery time and a competitive all-in cost would convert the original emergency purchase into a repeatable fleet decision. The Q3 gross-margin gain of 453bp gives the first sale more value while that question is tested.
+
 The power bottleneck is **structural and durable** (grid to ~2035, turbines to ~2030), and Bloom is the only scaled platform delivering primary/bridge power in <90 days. If even a fraction of the AI datacenter buildout adopts on-site SOFC as primary power, TAM dwarfs Bloom's ~2GW capacity. Drivers: (1) Brookfield $25B financing removes the customer-capex barrier; Oracle 2.8GW + AEP 1GW validate hyperscaler and utility primary-power adoption. (2) Margin inflection is real: non-GAAP GM 28%→34% in a year, non-GAAP operating income $800–900M guide, positive FCF. (3) Favorable 30% ITC locked to 2034. (4) Capacity doubling 1GW→2GW (claimed supply visibility to 25GW/yr) converts backlog to revenue. (5) The LTSA service annuity compounds on a growing installed base. If the backlog is real and SOFC entrenches as primary power during its 2026–2030 window, Bloom becomes a multi-GW/yr annuity machine and the "platform" multiple is defensible; Street bulls target $346–390 (JPMorgan $346 high; range to $390).
 
 ## Bear Case
 
+An accelerated install is most valuable to a buyer that has funded its IT fit-out and secured gas. A finance-delayed campus can defer equipment even where grid scarcity persists, so the neocloud capex cut is a delivery warning, not proof Bloom lost a contract.
+
 Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled from its asset base** (~55x book, 60x+ forward P/E, 24-year GAAP loss history, $3.99B accumulated deficit) on a backlog that is 40x its audited RPO. The world where it loses money: (1) **Backlog proves soft**: the $20B is cancellable framework/financing capacity; AEP already slipped 2028→2030; the Brookfield JV is related-party round-tripping; audited RPO stays sub-$1B; conversion disappoints. (2) **The timing arbitrage evaporates 2028–2030** as GE/Siemens work down turbine backlogs, and combined-cycle turbines match efficiency at lower fueled cost and Tier-IV reliability, so Bloom loses primary-power bids to proven turbines. (3) **The AI-capex digestion** ([[Website/2026-07-29 - Sustainability of AI Capex]]) hits in 2028–29; the market reprices financed AI capacity on the cyclical template; Bloom, levered ($2.5B converts), dilutive, GAAP-unprofitable, reprices hardest. (4) **Gas-emissions permitting** blocks flagship sites (Project Jupiter precedent); hydrogen/biogas cannot decarbonize at scale. (5) **China/scandium FEOC** allegation impairs the 30% ITC. Re-rating to a fuel-cell-manufacturer multiple (<2x sales, like FCEL/PLUG) implies 70–90% downside. Redburn Atlantic's **$10 bear case** is the tail version; more moderate bears sit $142–160.
 
 ## Catalysts
+
+No verified audited >$3bn RPO plus repeat Tier-IV order in the cited results; the compound HIGH test remains unconfirmed. Do not count the $4.4–4.6bn sales guide as RPO or an analyst’s sector cut as the cancellation required by LOW.
 
 - **DoD / Fluidstack financing colour (Semi Doped 11 Sep 2026):** Pentagon talks of a ~$5B direct loan to Fluidstack for a private AI-cloud campus (Cameron County, TX, ~$4B groundbreaking) — unprecedented DoD-as-creditor framing; demand-floor adjacency for onsite power solutions if projects clear. Not a BE contract print. [1×: Semi Doped] *(propagated 2026-09-17)*
 
@@ -420,3 +431,6 @@ Bloom is a **Perez frenzy-phase hardware manufacturer whose equity has decoupled
 
 ### 2026-12-06
 - Status change: status draft→active, set by rule (1 callout in the note) — conviction unchanged (status only)
+
+### 2026-12-09
+- Q3 sales and margins advanced — unchanged; repeat primary-power economics and audited RPO still decide duration.

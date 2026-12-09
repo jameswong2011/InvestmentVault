@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, batteries-energy-storage]
 status: draft
 sector: Batteries & Energy Storage
@@ -28,6 +28,9 @@ sector: Batteries & Energy Storage
 - **2026, bifurcation + consolidation**: US halts EV purchase subsidies (end-2025) and walls off Chinese cells (FEOC, 1260H, tariffs); Korean makers post first-ever simultaneous quarterly losses (Q1 2026) then recover on AMPC + ESS pivot; Beijing's anti-involution campaign begins forcing low-end capacity exit; ESS demand (grid + AI datacenters) becomes the sector's marginal growth engine; in H2 Beijing moves from moral suasion to tax while carbonate round-trips below CNY 90k/t. Pricing power arc: buyers → leaders (2021–22) → buyers (glut) → tentatively re-floored by policy (2026), with the floor now funded partly by producers' own margins through tax.
 
 ## Competitive dynamics
+
+LG Energy Solution booked ₩416.9bn of North American production incentives alongside ₩756bn of Q3 operating profit; deducting the disclosed incentive as a simple sensitivity leaves ₩339.1bn before other adjustments. Local production and eligibility can thus win North American stationary-storage orders without establishing a comparable unsubsidised cell margin versus CATL. [LG Energy Solution Q3 release](https://news.lgensol.com/company-news/press-releases/5549/).
+
 **Global EV battery share (Jan–Sep 2026, SNE; market 994.5 GWh, +19.7% YoY):**
 
 | Rank | Player | Share | GWh | Note |
@@ -60,6 +63,9 @@ sector: Batteries & Energy Storage
 - **New-entrant vectors that could matter**: Lyten's lithium-sulfur (if it converts Northvolt's shell into a chemistry leapfrog rather than inheriting its cost problem); Chinese tier-2 (CALB, EVE, Sunwoda, SVOLT) consolidating or exiting under anti-involution; Indian entrants (Reliance giga-ambitions) licensing rather than inventing. Net effect on incumbent pricing power so far is strengthening: every failed entrant validates the moat.
 
 ## Macro shifts
+
+The 8 December tracker captured the initial LG stoppage, but the company subsequently said 13 of 15 plants had resumed after checks. A temporary interruption alone does not establish a sustained shift of share to CATL: the material evidence would be a missed customer delivery, renewed qualification of a second source, or higher safety stocks maintained after normal output resumes. [[Daily Intel/2026-12-08 - Theme Tracker]]; [company update reported by Yonhap, 8 December](https://en.yna.co.kr/view/AEN20261208001651320).
+
 - **AI datacenter electricity demand** → BESS as grid-balancing + on-site power infrastructure: global storage capacity projected ~6x 2025→2030 (42% CAGR); datacenter consumption toward ~945 TWh by 2030. Cross-refs: [[Sectors/Data Center Power & Cooling]], [[Macro & Technology/800VDC Adoption]].
 - **China EV maturity**: NEV retail −12.9% Jan–Oct 2026 (CPCA) even as penetration hit a record 67.5% in Oct, purchase tax reinstating, trade-in subsidies scaled back; the historical volume engine is decelerating structurally, with exports now the swing volume; UBS sees China EV growth halving.
 - **US bifurcation**: FEOC credit exclusions, Pentagon 1260H (direct DoD ban live since 30 Jun 2026, indirect from 30 Jun 2027), Section 301 storage tariffs 7.5% → 25% (the ~54% stack fell to ~28–38% after SCOTUS struck the IEEPA layers, Feb 2026), EV purchase subsidies halted end-2025, ~$32bn/21 GWh US storage projects cancelled, 50+ municipal BESS moratoria. The US is simultaneously the highest-margin storage market and the least accessible.
@@ -68,6 +74,9 @@ sector: Batteries & Energy Storage
 - **Anti-involution**: state-directed capacity exit is the deliberate engineering of a capital-cycle turn, the single largest swing variable for sector-wide margins 2026–27; the toolkit has moved from January's summons of battery makers to tax (export VAT rebate 9% → 6% Apr 2026, zero Jan 2027; domestic lithium-ion consumption tax 2% Sep 2026, 4% Sep 2027), while H1 2026 ESS cell output (>420 GWh, +110% YoY per MIIT) shows capacity still being added faster than retired.
 
 ## Investor heuristics
+
+For stationary storage we would compare delivered GWh and gross profit per GWh after incentives, not announced GWh alone. LG targets over 70 GWh of North American ESS battery capacity by end-2027; an underused converted EV line can add available supply before it produces enough shipments to earn the cost of conversion. [LG Energy Solution Q3 release](https://news.lgensol.com/company-news/press-releases/5549/).
+
 - **Consensus**: cell manufacturing is a commodity cyclical: own upstream lithium in upcycles or OEMs with captive supply, avoid the middle; China names deserve a structural discount (CATL ~20x vs Western clean-energy peers ~45x); Korean names are valued as IRA/AMPC-protected Western share plays; ESS is a lower-quality volume filler.
 - **What is priced in**: China EV deceleration, the glut, US exclusion of Chinese cells, Korean margin dependence on subsidy.
 - **Where consensus could be wrong**:
@@ -112,3 +121,6 @@ sector: Batteries & Energy Storage
 
 ### 2026-12-02
 - Refreshed: lithium round-tripped to ~CNY 87k/t yet CATL Q3 GM fell to ~20.7% on ESS mix + new consumption tax/export-rebate cut; SNE 9M share, ESS 2026 ~1 TWh, Korean Q3, IAA, Debrecen, Ford LRS updated — weakened: ESS volume thesis confirmed but leader-margin falsifier partially firing.
+
+### 2026-12-09
+- LG Energy Solution: distinguished incentive-backed profitability from cost leadership and corrected the global stoppage narrative against the restart report.

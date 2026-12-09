@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 sector: Ski Resorts & Destination Leisure
@@ -9,7 +9,7 @@ sector: Ski Resorts & Destination Leisure
 # Ski Resorts & Destination Leisure
 
 ## Active Theses
-- [[Theses/MTN - Vail Resorts]]: Vail Resorts (governance-constrained public operator vs Alterra private capex gap / impossible trinity: dividend + capex + affordability, now with an Oasis proxy fight putting an event floor under the equity / status monitoring, conviction medium)
+- [[Theses/MTN - Vail Resorts]]: Vail Resorts (governance-constrained public operator vs Alterra private capex gap / impossible trinity: dividend + capex + affordability, now with an Oasis proxy fight testing the board’s capital-allocation mandate / status monitoring, conviction medium)
 
 ## Key industry questions
 - Can the Epic-Ikon duopoly defend pricing power as climate convexity compounds, demographic narrowing accelerates, and private capital (Alterra) outpaces public capital (Vail) ~3.5-4:1 on per-resort capex, and is "ski resort operator" the right unit of analysis vs the broader destination-leisure real estate these players increasingly monetize through base-village development, heli-ski, and fractional ownership?
@@ -30,6 +30,8 @@ sector: Ski Resorts & Destination Leisure
 **2025-2026: Structural inflection:** Alterra commits $400M+ capex for 2025-26 season; Deer Valley "Expanded Excellence": 3,700 acres new terrain via Mayflower/Extell partnership (tripling Deer Valley to 5,726 skiable acres), 7 new lifts for 2025-26, 10-seat East Village Express gondola, $600M+ East Village real estate with 1,000+ residences and 250,000 sq ft of retail. Aspen reorganizes under "Aspen One" umbrella (2023); ~$80M Snowmass capex for summer 2025. **Vail FY2026 Rockies snowfall 40% below FY2012's previous 30-year low; guidance cut twice (to $735-755M by June) before FY2026 closed at $745.7M resort EBITDA (-11.7%) on skier visits -13% and net income $147.5M vs $280.0M.** Rob Katz returns as Vail CEO May 2025; introduces 20% Epic Pass discount for ages 13-30 in March 2026, which failed to bend the curve: 2026-27 Epic units -12%, dollars -6%, the third straight unit decline and the first in dollars. NSAA reports 61.5M US skier visits for 2024-25 (second-best on record, +1.7% YoY; participation 3.1% of Americans, ~10.7M people), then 52.6M for 2025-26 (-14.5%, 32nd of 48 recorded seasons), with the Northeast carrying a season the Rockies lost. The second half of 2026 moved the fault lines to governance and courts: Oasis Management (~9.6% of Vail) runs two nominees (Bob Chapek, M. Ashton Hudson) for the 14 December 2026 vote, and three pass-pricing antitrust class actions sit in Colorado federal court. Alterra named Kelly Vohs CEO from 19 October 2026 and trimmed its 2026-27 capital plan to $350M+ from $400M+. Entabeni Systems (acquired Indy Pass 2023) moves HQ to Black Mountain, NH March 2026 and takes Indy past 300 resorts for 2026-27.
 
 ## Competitive dynamics
+
+Vail’s [September pass update](https://investors.vailresorts.com/news-releases/news-release-details/vail-resorts-reports-fourth-quarter-and-full-year-fiscal-2026) recorded units down 12%, days sold down 10% and dollars down 6%. Dollars per unit thus rose about 7% (0.94 ÷ 0.88), but a larger share of full passes can lift that ratio when occasional destination skiers stop buying day bundles, even if no comparable guest pays more. The distinction matters beyond ticket revenue: a missing destination visit can also cost the resort lodging, rentals and ski-school spend, whereas a local buyer trading up a pass need not replace those sales.
 
 North American duopoly with private-capital asymmetry and a fragmenting long tail:
 
@@ -143,6 +145,8 @@ North American duopoly with private-capital asymmetry and a fragmenting long tai
 
 ## Investor heuristics
 
+The [9 December US earnings call](https://investors.vailresorts.com/events-and-presentations) is still ahead as of the Sydney review. Check final pass units, committed days and sales dollars on comparable cut-offs before judging whether delayed purchases caught up; then compare winter destination visits and ancillary spend, since a guest who switches to a lift ticket may preserve yield but removes the preseason cash and weather protection that made the pass attractive. The 14 December proxy vote can change who allocates capital without furnishing a bid for every resort.
+
 **Consensus perception:**
 - Duopoly is stable (Vail + Alterra = 50% N.A. share)
 - Climate risk is a slow-moving tail event
@@ -157,7 +161,7 @@ North American duopoly with private-capital asymmetry and a fragmenting long tai
 - $20/hour labor cost permanence plus ~4% blended labour/expense inflation in the FY2027 guide
 - Alterra competitive pressure
 - Elevated financial leverage (3.9x net debt/EBITDA at July 2026, guided to 3.5x)
-- An event floor from the Oasis campaign (~9.6%) and the Park City bid, priced as optionality although Baron (~18%) and Glass Lewis back management
+- Potential transaction optionality from the Oasis campaign (~9.6%) and the Park City bid, priced as optionality although Baron (~18%) and Glass Lewis back management
 - Antitrust litigation, largely ignored with no rulings or damages quantified
 
 **Non-consensus insights (what is not priced in):**
@@ -200,3 +204,6 @@ North American duopoly with private-capital asymmetry and a fragmenting long tai
 
 ### 2026-12-02
 - Refreshed: FY2026 outcome ($745.7M EBITDA), 2026-27 Epic units -12%, NSAA 52.6M visits (-14.5%), Ikon $1,399/$949, Alterra capex $350M+ and new CEO Vohs, Oasis proxy fight (14 Dec vote), Colorado antitrust suits added — sector view weakened: pass pricing now contested in court while units shrink.
+
+### 2026-12-09
+- Vail pass disclosures: separated ticket mix from comparable pricing and visits — proxy contest supplies a catalyst, not a valuation floor.

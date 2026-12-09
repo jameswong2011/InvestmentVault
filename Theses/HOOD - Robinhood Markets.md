@@ -14,6 +14,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+October ended with 28.9m funded customers, up 7% year on year; Robinhood’s separate estimate of 5.9bn event contracts, up 136%, illustrates the gulf between customer growth and trading intensity. The equity earns an annuity only to the extent the same customers leave assets, pay subscriptions or borrow after excitement fades. At $69.38 and the older approximate 899m-share denominator, equity value is about $62.4bn, subject to dilution, rather than either of the inconsistent $50bn and $82.5bn marks in the older analysis. [Primary disclosure](https://investors.robinhood.com/static-files/f0d68991-e589-4582-8a6a-1595e486c9f2)
+
+### Earlier underwriting and dated assumptions
+
+
 Robinhood at ~$92 (~$82.5B market cap, ~40x trailing P/E, ~15x EV/FY26E revenue) is priced by the market as a high-beta retail-trading proxy: a bet on volatile options/crypto/event-contract volumes that mean-revert with risk appetite, as the −51% round-trip from $147 to $71.83 in Feb–Apr 2026 demonstrated. The non-consensus thesis is that underneath the cyclical transaction line (59% of Q2 revenue), a compounding platform-asset annuity is forming (net deposits +27% TTM to $75.7B, total platform assets $369B (+32% YoY), ARPU $187 (+24%), Gold subscribers 4.8M (+39%)) that is quietly converting trading customers into net-interest, subscription, and advisory payers whose revenue is far less cyclical. Robinhood is simultaneously the highest-operating-leverage brokerage ever built (57% adjusted-EBITDA margin, near-fully-automated stack running $369B and 28.4M customers on a fraction of incumbent headcount) and is porting that automation into 13 business lines now exceeding $100M annualized (up from one in 2019): banking, advisory (Strategies/Cortex), the Gold/Platinum cards, prediction markets, tokenization, and federally-seeded Trump Accounts. Conviction is **medium**, not high: the ~40x multiple prices in continued flawless execution, and the genuine risk is that the "diversified" transaction mix is really one correlated retail-risk-appetite factor that collapses together in a risk-off while Fed cuts simultaneously compress net interest income: a live 40%+ drawdown scenario the early-2026 tape already rehearsed.
 
 ## Key Non-consensus Insights
@@ -99,13 +104,18 @@ Robinhood is best understood as **a consumer-attention business wearing a broker
 
 ## Key Metrics
 
+**9 December review.** [HOOD price history](https://finance.yahoo.com/quote/HOOD/history/): USD 69.38 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/HOOD/financials/), twelve months to 2026-09-30: operating revenue USD 4.62bn, operating income USD 2.32bn (50.3% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$50.0B | $92.15/sh (Aug 3 2026); ~899M shares (790M Class A + 109M Class B); 52-wk range $63.52–$153.86 |
+| Approximate equity value | ~$62.4bn | $69.38 on 8 Dec × ~899m historical shares; not a fresh diluted share count. |
 | EV/Revenue | ~24.4x | EV ~$79.3B (net of $5.4B cash, +$2.17B LT debt); FY25 rev $4.5B, FY26E ~$5.2B |
 | Revenue Growth | +51.6% YoY | FY2025 +53% ($2.95B→$4.5B); Q2'26 transaction +44%, NII +9%, other +54% |
-| Gross Margin | 83.3% | Net margin ~44% Q2'26 ($573M/$1.31B); brokers don't report a gross margin |
-| FCF Yield | ~5.9% | FY25 net income $1.9B / market cap; true FCF noisy from broker balance-sheet flows |
+| Gross Margin | Not comparable | Brokerage revenues and funding costs do not map to a manufacturer’s gross margin; compare net interest yield, transaction economics and operating earnings instead. |
+| Cash yield | Not established | Net income / market capitalisation is earnings yield; brokerage customer cash and collateral movements complicate reported operating cash flow. |
 | P/E (trailing) | ~40x | vs. incumbent brokers/exchanges ~15–25x; prices in continued execution |
 | Funded Customers | 28.4M (+7% YoY) | Investment accounts 29.9M (+9%); ~1M net-new in Q2 (best in 5 yrs); ARPU $187 annualized (+24%) |
 | Total Platform Assets | $369B (+32% YoY) | Net deposits $21.7B Q2 / $75.7B TTM (+27%); Gold 4.8M (+39%), 17% adoption |
@@ -119,6 +129,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (brokerage
 
 ## Bull Case
 
+In a lower-volume quarter, sticky net deposits, Gold subscriptions and interest-earning balances can cushion transaction fees. Separate net deposits from market appreciation and rate-sensitive net interest from subscription income to identify where durable revenue actually resides.
+
 The super-app compounds and the market re-rates HOOD from cyclical broker to secular platform. Drivers that have to go right:
 1. **Platform assets compound from $369B toward $1T+** on 25–30% net-deposit growth, as the under-40 base ages into higher balances and Trump Accounts / banking pull in new households (funded customers 28.4M → 40M+).
 2. **The annuity outgrows the cyclicality:** NII + subscriptions + advisory + banking scale into a majority of revenue, so through-cycle earnings rise and the multiple holds even as transaction revenue oscillates.
@@ -131,6 +143,8 @@ The super-app compounds and the market re-rates HOOD from cyclical broker to sec
 
 ## Bear Case
 
+The same customer can switch between options, crypto and event contracts without creating independent demand. A falling policy rate can reduce interest revenue just when transactions cool; historical net income divided by market cap is an earnings yield, not broker free-cash-flow yield.
+
 Robinhood is a cyclical financial dressed as a compounder, and the diversification is one factor presenting as several. What the world looks like where this loses money:
 1. **The transaction mix is one correlated retail-risk-appetite factor.** In a broad risk-off, options + event contracts + equities + crypto fall together (they are all engagement/volatility/leverage bets), and transaction revenue (59% of the total) drops 40–50% in a couple of quarters, exactly as the 2022 retail winter did to the pre-diversification business.
 2. **Fed cuts compress NII into the same downturn.** At −$40M/quarter per 25bp, a multi-cut easing cycle takes a chunk out of the 30% of revenue that was supposed to be the stabilizer: the annuity and the cyclical roll over at once.
@@ -138,6 +152,10 @@ Robinhood is a cyclical financial dressed as a compounder, and the diversificati
 4. **Multiple compression does the rest.** At ~40x P/E the stock is priced for perfection; a normalization to broker-normal 15–20x on mid-cycle earnings implies the stock round-trips to **$50–70**: it already printed $71.83 in April 2026 (−51% from the $147 peak), so this is not hypothetical. Add SBC dilution and founder dual-class control (Vlad Tenev's Class B), and the downside is a well-rehearsed 40%+ drawdown.
 
 ## Catalysts
+
+Robinhood schedules November operating metrics for 10 December US time. Check net deposits, funded accounts and trading by product together; wait for the quarterly revenue bridge before assigning an annualised fee to contract counts. [Company calendar](https://investors.robinhood.com/events)
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 | Catalyst | Timeline | Direction |
 |---|---|---|
@@ -165,6 +183,8 @@ Robinhood is a cyclical financial dressed as a compounder, and the diversificati
 7. **High-beta reflexivity**: the stock is a sentiment amplifier; crypto and retail risk-appetite drawdowns hit price before fundamentals.
 
 ## Conviction Triggers
+
+October volume does not test the required quarter with transaction revenue down ≥15% and deposits growing ≥25%. Nor does weakness in one product establish the >30% simultaneous fall in all four required for the risk-off LOW leg.
 
 - **→ HIGH if:** across a quarter where transaction revenue falls ≥15% QoQ, total revenue still grows YoY because NII + subscription + advisory + banking more than offset (i.e., the platform annuity demonstrably de-cyclicalizes the model) **and** net deposits sustain ≥25% growth.
 - **→ LOW if:** a broad retail risk-off shows options + event contracts + equities + crypto falling together >30% in a single quarter (proving one correlated factor), **or** net-deposit growth decelerates below ~15% while adj-EBITDA margin compresses below ~45%.
@@ -236,3 +256,6 @@ Robinhood is a cyclical financial dressed as a compounder, and the diversificati
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 2 fail after 2024–26 SuperApp re-rate); founder dual-class 58% recorded. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Underwriting review: account growth and trading growth diverge; the through-cycle revenue test still needs a down quarter — conviction unchanged.

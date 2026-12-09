@@ -15,7 +15,7 @@ quartr_id: 3477
 
 ## Summary
 
-325M subscribers, $45.2B FY2025 revenue (+16% YoY), operating margins expanding from 21% (2023) to 29.5% (2025, 31.5% guided 2026). Netflix now monetizes attention through three engines: subscriptions (March 2026 hikes to $26.99 Premium/$19.99 Standard/$8.99 Ad-tier), advertising ($1.5B in 2025, targeting $3B in 2026 with in-house ad tech and only ~45% fill rate), and live events (WWE Raw $5B/10-year deal, NFL Christmas games, boxing). The WBD walkaway ($82.7B TEV, $2.8B breakup fee pocketed, $8B buyback resumed) signals management focused on organic growth over empire-building. At ~$61 post-split (~$251B market cap, ~17x forward P/E), the ~42% de-rate from ~$106 (through the July ~$73 print, so the compression has extended rather than bounced) has cheapened the same three-engine model, international content moat across 50+ countries, and 2030 targets ($80B revenue, ~38.5% operating margin): strengthening, not weakening, the case that the profitability trajectory (not subscriber counts) is underappreciated.
+Netflix’s Thanksgiving Eve football broadcast averaged 16.5m US viewers, establishing an audience that advertisers can buy in one window, but management’s FY26 ad-sales outlook was reduced to about $2.7bn from $3bn. At $59.46 on 8 December the relevant premium is for monetising that audience after rights and production costs; applying May’s 250m global monthly ad viewers to a US sporting-event CPM overstates the inventory that can be sold at that price. [Netflix/Nielsen, 1 December](https://about.netflix.com/en/news/nfl-thanksgiving-eve-game-draws-16-million-us-viewers) · [[Sectors/Video Streaming]]
 
 ## Key Non-consensus Insights
 
@@ -176,6 +176,11 @@ Cumulative pricing increases of 30–35% over four years with negligible permane
 
 ## Key Metrics
 
+**9 December review.** [NFLX price history](https://finance.yahoo.com/quote/NFLX/history/): USD 59.46 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/NFLX/financials/), twelve months to 2026-09-30: operating revenue USD 49.7bn, operating income USD 15.6bn (31.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/NFLX/cash-flow/) was USD 11.4bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $61.02 | Post 10-for-1 split (Nov 2025) |
@@ -204,6 +209,8 @@ Cumulative pricing increases of 30–35% over four years with negligible permane
 Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, games, live, password-sharing remain a high-frequency feed), Gate 2 fails because those optionalities sit inside the 2030 $80B/38.5% sell-side targets and the 2009 culture deck is consensus reputation, not a pipeline priced at ≤0. Grade the name on [G-7] economics and engagement. [MC-2] 16 Apr 2026 DEF 14A: Sarandos/Peters $53.9M/$53.2M; LTI 50% relative-TSR PSUs (55th-percentile S&P 500 for target) / 50% three-year RSUs, no ROIC or product-volume metric; cash bonus 200% of $3M salary on FX-neutral revenue/margin; 6x/3x ownership guidelines; single-class; D&O 1.24% (6 Apr 2026); Hastings trust 21.2M (<1%). Form 4s are 10b5-1 sales (Sarandos 133,162 shares 3–4 Aug 2026 at ~$73), not clustered buys. Related-party: Sarandos’s son (editor, >$120k) and wife (producer, up to $500k) on 2025 titles. [MC-7] 16,000 FTEs at 31 Dec 2025 (14,000 YE2024, 13,000 YE2023), 3× the ~5,000 matrix heuristic, plus $149M advertising-sales personnel-cost growth in 2025; dual co-CEO (content vs product/ops) is a product/functional split past the keeper-test form. Hastings left Executive Chairman 17 Apr 2025 and exits the board June 2026: founder-exit, not a §4 re-jig. The 2024 Culture Memo (keeper-test language softened) is Tier 4 theater. [MC-6]/[G-10]: entropy is the default at this scale; gaming ~10% trial and unmeasured live-rights ROI have not beaten the new-venture destruction base rate. Swing variable: whether Sarandos/Peters convert live-linear/bundling without Hastings, or whether TSR-benchmarked incentives recreate the WBD-bid expansionism the walkaway only reversed after the fact.
 
 ## Bull Case
+
+If holiday-event households remain into the next billing periods and Netflix sells inventory at premium rates, the same rights fee can support subscription and advertising economics. Q3 operating margin of 34.6% establishes capacity to fund experimentation but does not disclose the event profit.
 - **Profitability is the story, not subscriber growth.** Operating margin expanded ~1,000bps in three years (21% → 29.5%) while content spend grew by billions. FY2026 guide of 31.5% operating margin on ~$51B revenue implies ~$16 billion in operating income, a figure that transforms DCF-based valuation. 2030 targets of $80B revenue / ~38.5% margin are achievable at 11% revenue CAGR.
 - **Advertising is an inflection-point revenue stream with massive embedded optionality.** $1.5B → $3B → $9B (2030) trajectory, with only ~45% fill rate and a brand-new in-house ad tech stack. Each percentage point of fill rate improvement adds hundreds of millions in high-margin revenue. Netflix's premium content environment commands higher CPMs than UGC platforms.
 - **International content moat has no structural competitor.** 50+ country production network, 14x cost efficiency on non-English hits, 70% of subscribers outside North America. Competitors have largely retreated from non-English original production.
@@ -212,7 +219,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, game
 - **Live events (WWE, NFL, boxing) create appointment viewing that structurally reduces churn** and justifies price increases by broadening the value proposition beyond scripted content.
 
 ## Bear Case
-- **Valuation demands flawless execution.** At ~32x forward P/E (vs media industry median ~14x), any deceleration in margin expansion or revenue growth triggers a multiple compression. The stock is priced for the 2030 targets to be achieved.
+
+The old ~32× forward P/E bear anchor no longer describes the valuation reference in Key Metrics; the more credible downside is that rising rights and production costs offset advertiser renewals even after the stock has de-rated. Social impressions and peak audiences cannot measure this.
+- **Valuation demands flawless execution.** At the historical ~32× forward P/E (not the December multiple), any deceleration in margin expansion or revenue growth triggers a multiple compression. The stock is priced for the 2030 targets to be achieved.
 - **Revenue growth is decelerating.** FY2026 guide of 12–14% is down from 16% in FY2025, and the password-sharing conversion tailwind has faded (resubscribe rate returned to 40%+, US gross adds down 25.7% YoY from crackdown peak).
 - **YouTube is winning the attention war.** 9.7% of US TV viewership vs Netflix's 7.6%, with 10x the user base and superior ad monetization infrastructure. YouTube's CTV growth directly competes for both consumer attention and advertising dollars.
 - **Disney's bundle strategy is working.** Combined Disney+/Hulu/ESPN+ at 26% US market share (vs Netflix 19–20%) with approaching profitability creates a credible integrated competitor that Netflix cannot match on franchise IP.
@@ -221,9 +230,11 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, game
 - **Subscriber disclosure opacity.** Stopping quarterly subscriber reporting creates an adverse inference: companies typically obscure metrics when those metrics are deteriorating.
 
 ## Catalysts
+
+Compare event ad fill, realised sponsorship and post-event retention with rights costs and the revised FY26 ad outlook, without treating the next Christmas broadcast as evidence of a profitable event. No registered trigger section.
 - **Q1 2026 earnings (April 17)**: Revenue expected $12.18B, net income $3.26B, operating margin 32.1%. First quarter reflecting March 2026 price hikes and full-year in-house ad tech operation. Net adds consensus ~4.56M.
 - **FIFA World Cup 2026 (June–July)**: Netflix's exclusive FIFA game launch + potential live content around the tournament. Test case for sports-gaming convergence strategy.
-- **Ad revenue milestones**: Each quarterly update on the path to $3B in 2026 will signal whether the doubling trajectory is on track. Fill rate improvement above 45% is the key metric.
+- **Ad revenue milestones**: Each quarterly update against the revised ~$2.7bn FY26 ad-sales outlook will signal whether the doubling trajectory is on track. Fill rate improvement above 45% is the key metric.
 - **Buyback acceleration**: With $8B authorization and $11B in projected FCF, the cadence of repurchases will signal management's conviction in the stock's value.
 - **Content hits**: Squid Game spin-offs, Stranger Things final season, and the 2026 Korean content slate (Culinary Class Wars S2, Single's Inferno S4) as engagement catalysts.
 - **2030 guidance update**: Any narrowing or reaffirmation of the $80B revenue / 38.5% margin targets, potentially at the annual shareholder meeting, would crystallize the long-term story.
@@ -342,3 +353,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (ads, game
 
 ### 2026-12-03
 - Metrics synced: 3 clusters updated across 3 locations in 3 sections (all via refreshed Key Metrics table). Largest: Stock Price / Market Cap / Forward P/E reconciled across 1 locations. Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Holiday NFL reach demonstrated; revised ~$2.7bn ad outlook and unknown rights economics limit inference — unchanged.

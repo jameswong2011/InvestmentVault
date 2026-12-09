@@ -20,6 +20,11 @@ quartr_id: 5111
 
 ## Summary
 
+
+KLA reported $4.14bn September-quarter revenue and $1.18 diluted EPS, following $3.66bn and $1.04 in June. The inspection business gains when customers spend more per wafer start on defect detection, but an expanding fab budget can produce similarly strong results without KLA gaining share; higher inspection intensity must be demonstrated over more than one node transition. [KLA FY27 Q1 results](https://www.sec.gov/Archives/edgar/data/319201/000031920126000032/exhibit991earningsrelease0.htm).
+
+### Earlier underwriting and evidence
+
 KLA is the only WFE business with two compounding growth vectors instead of one: wafer-fab-equipment dollars and process-control intensity (PC% of WFE rising 100-200bp every node from 12% at 16/14nm to projected 16-17% at 2nm and 17-19% at 1.4nm), sitting on top of a 56-63% process-control share that has risen through every architectural transition in the past 15 years. The $13.58B June-FY26 print (+11.7%) that the August pass read as a $1.3B miss was a basis artefact, the $14.9B it was measured against being a calendar-2026 number (CY25 $12.745B plus 17%): calendar 2026 is tracking ~$15.9B (+25%) at the $4.7B December-quarter guide midpoint, after a September quarter of $4.14B (+29% YoY) and an H1 that management says was gated by long-lead optics supply and not by demand, which leaves a 13% CAGR to the $26B calendar-2030 model against the 15.4% it started with. What 2026 did not deliver is the intensity term in aggregate: KLA gave up ~20bp of WFE share in a market that went from ~$130B expected in January to the mid-$150Bs, because DRAM equipment spend rose ~60% (UBS) and DRAM is where its share is structurally lowest, so the algorithm is evidenced by segment (N2 a higher share of wallet than N3, HBM intensity 'pretty close' to logic per the CFO on 1 December) and not yet in the total. The stock is ~$153 / ~$199B after the Jun 12 10-for-1, half its $307 52-week high on a group de-rating with no estimate cut: ~41x FY26 EPS of $3.68, ~38x LTM to September, ~28x FY27E $5.48, and that FY27 figure is now mostly underwritten by guidance (H1 FY27 non-GAAP EPS of $2.66 at the December midpoint, ~$5.54 if the March and June quarters merely hold $1.44), so the stock sits below the original 30-36x 'quality-cheap vs Visa/Moody's' band on forward earnings and the question has moved from whether the EPS arrives to what multiple the market pays for a supply-gated 2027 in which memory rises from ~30% to 37-40% of the mix. Layered on top: a $3.13B FY26 service annuity (23% of FY26 revenue, 20% of the September quarter as systems outgrew it) guided to ~$6B by 2030 (13-15% CAGR, capex-cycle-insensitive; ~$47-56B today at 25-30x service EBITDA, ~24-28% of cap) and an advanced-packaging franchise of ~$1.4-1.5B in calendar 2026 ($1.1B of process-control systems, +~70%, plus ~$300M of process tools) whose share of a $14-15B market has gone from a couple of percent in 2023 to ~8%. 73% ROIC, 61% gross margin, 42% operating margin, 17 consecutive years of dividend increases, $8.8B of buyback authorisation remaining at 30 September (~4.4% of cap): operationally the highest-quality compounder in the equipment universe, structurally a hidden subscription business in a cyclical wrapper, priced as one on trailing earnings only. The costs that have appeared since April sit on the other side of the ledger: memory input prices take slightly more than 100bp off gross margin until new product variants reprice, China was still 34.5% of September-quarter revenue with the MATCH Act's servicing restrictions aimed at the installed base, and Applied Materials is pushing into optical and packaging inspection.
 
 ## Key Non-consensus Insights
@@ -128,13 +133,18 @@ KLA sits in a category, process control, that is structurally distinct from the 
 
 ## Key Metrics
 
+**9 December review.** [KLAC price history](https://finance.yahoo.com/quote/KLAC/history/): USD 139.71 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/KLAC/financials/), twelve months to 2026-09-30: operating revenue USD 14.5bn, operating income USD 6.19bn (42.6% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/KLAC/cash-flow/) was USD 4.04bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |:---|:---|:---|
 | Market Cap | ~$198.9B | 2026-12-02; ~$153/share post 10:1 (Jun 12); 1.31B sh |
 | Enterprise Value | ~$200B | As of 2026-12-02: cap $198.9B + net debt ~$1.2B (debt ~$5.95B less cash and marketable securities $4.74B at 30 Sep 2026); the ~$4.5B net debt below counts cash and equivalents only |
 | EV/Revenue (FY25) | ~15.7x | As of 2026-12-02 on $12.745B, which is calendar-2025 revenue (June-FY25 was $12.16B) |
 | EV/Revenue (FY26E) | ~14.7x | As of 2026-12-02 on FY26 (June) $13.58B as printed; ~13.8x on LTM to Sep-26 $14.51B |
-| Forward P/E (FY26E) | ~41.5x | As of 2026-12-02 at ~$153: FY26 GAAP EPS $3.68 has printed, so this is trailing; ~38x LTM to Sep-26 ($4.00); ~28x FY27E $5.48 (~$5.54 if the Mar/Jun quarters hold the $1.44 Dec guide) |
+| Price / FY26 GAAP EPS | 38.2× | $139.71 (8 Dec) / reported $3.66 on the 10-for-1 post-split basis; trailing fiscal-year measure. Prior $5.48 FY27 estimate implies 25.5× |
 | Revenue Growth (FY25) | +17% | $12.745B; AP +70%; service +14% |
 | Revenue Growth (FY26E) | +11.7% | FY26 actual $13.58B; missed $14.9B / +16-18% |
 | Revenue CAGR FY25→FY30 (target) | 15.4% | $12.7B → $26B Investor Day target |
@@ -156,6 +166,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (GAA/HBM/p
 
 ## Bull Case
 
+
+On the post-split basis, [USD 139.71 on 08 December](https://finance.yahoo.com/quote/KLAC/history/) divided by [FY26 reported EPS of $3.66](https://ir.kla.com/news-events/press-releases/detail/518/kla-corporation-reports-fiscal-2026-fourth-quarter-and-full) is 38.2×, or 25.5× the earlier $5.48 FY27 estimate if achieved. The difference already assumes roughly 50% earnings growth; recurring service revenue and advanced packaging wins must carry more of the earnings bridge if WFE slows.
+
 KLA executes the Investor Day algorithm ($26B revenue, $84 pre-split / $8.40 post-split EPS, $10.7B FCF by calendar 2030) ahead of schedule, with the WFE leg already in front of the model and the other three catching up:
 
 (a) **WFE supercycle holds through 2028**: the April bar (CY2027 WFE above SEMI's $156B) was cleared a year early, 2026 itself landing in the mid-$150Bs with vendors guiding 2027 above $200B; TSMC's 2026 capex went from $52-56B to $60-64B with UBS and Goldman at $85-90B for 2027 and $98-105B for 2028, Samsung and SK hynix hold ₩329T of cash, and SEMI's fab-by-fab 300mm outlook reaches $227B in 2029; the bull case is now that 2028 prints the brokers' $266-270B and does not roll over;
@@ -172,6 +185,9 @@ KLA executes the Investor Day algorithm ($26B revenue, $84 pre-split / $8.40 pos
 
 ## Bear Case
 
+
+Model-based inspection can displace selected measurement passes without displacing KLA from an entire fab. If advanced-node volume grows but inspection revenue per wafer flattens, the stock can lose its premium before the company reports an absolute share loss. The key risk is a slowdown in spending intensity, not a competing machine appearing everywhere.
+
 KLA, already back inside the ~25-28x band this section once called LRCX-like, derates further to 22-25x on three concurrent stresses:
 
 (a) **WFE peaks in 2027-28 and then digests**: the April version of this leg (a 2027 inflection taking CY2028 WFE to $115-120B) has been overtaken, with 2027 guided above $200B and SEMI's fab-by-fab outlook taking 300mm equipment to $227B in 2029 from $149B in 2026, already above the ~$215B in the $26B 2030 model [1×: SEMI via Igor'sLAB; [[Research/2026-10-17 - AMAT LRCX KLAC - SEMI 300mm Fab Outlook 149B 2026 227B 2029 - news]]]. The live form is a later, higher peak followed by an air pocket: SemiAnalysis has cut its 2030 accelerator-capex forecast by 40%, Morgan Stanley reads hyperscaler capex growth as peaking and memory as late-cycle, TrendForce has DRAM contract prices falling across all product types from 1Q28, and 2027 is the year KLA's mix tilts furthest toward memory (37-40%), the end-market with the sharpest capex cuts in every prior cycle; orders placed against 12-month lead times and 2028 delivery slots would then unwind as pushouts, the failure Industry model #19 describes;
@@ -187,6 +203,11 @@ KLA, already back inside the ~25-28x band this section once called LRCX-like, de
 **The grindingly painful bear** (most likely real-world bear): WFE steps up to ~$200B in 2027 and then plateaus at $200-220B through 2030, the Investor Day model's own input with nothing beyond it, where consensus now carries $266-270B for 2028; KLA's share of WFE recovers to ~8% and not 9%; service grows at 12% (slightly below guide); gross margin stays at 62.5-63%; the $26B target becomes ~$22B, which at a ~45% operating margin and ~1.24B shares is ~$6.70 of EPS [est.]; at an unchanged 28x that is ~$187, +22% over four years or ~5% a year. In October this scenario was a -14% outcome; after the de-rating it is a positive but sub-market return while the business itself compounds, still the high-probability adverse outcome most theses fail to model.
 
 ## Catalysts
+
+
+The June-quarter repurchase was $571m, not the $2bn HIGH leg. The remaining three legs would all need independent confirmation to satisfy the three-of-four rule; September consolidated results do not establish a 150bp share gain or the June service and packaging cutoffs. Use like-for-like split-adjusted EPS for subsequent valuation tests.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 | Date | Event | Direction | Significance |
 |:---|:---|:---|:---|
@@ -205,6 +226,7 @@ KLA, already back inside the ~25-28x band this section once called LRCX-like, de
 | **Ongoing** | Buyback execution pace | Positive bias | $8.81B available at 30 Sep 2026; $936M in the September quarter against ~$570M a quarter in FY26 |
 
 Resolved since April: the April and July prints closed FY26 at $13.58B, supply-gated; TSMC raised 2026 capex to $60-64B in July and guided 2026-28 'even more significantly higher' in October; KLA and Lam put CY27 WFE above $200B, against the $156B this table treated as the bar; the 28 October print ($4.14B, $4.7B December guide) was the first read on the catch-up; no N2 tool-of-record share figure was disclosed; TSMC dated High-NA to 2030, removing the reticle read this table expected from ASML in Q4.
+- **MATCH Act vote, expected mid-December 2026 (added 2026-12-09):** the Dutch trade minister is in Washington on 9–10 Dec (US) to stop the bill, which would extend US export controls to allied toolmakers' China sales and to servicing of the installed base; a servicing ban would accelerate domestic process-control substitution in China. No trigger is touched before a vote. [2 sources: Reuters, NL Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
 
 ## Risks
 
@@ -413,6 +435,7 @@ Resolved since April: the April and July prints closed FY26 at $13.58B, supply-g
 - [[Research/2026-12-04 - LRCX AMAT KLAC 000660 DRAM - Semi Doped Why The MATCH Act Could Help Build Chinas ASML - video-transcript]] — Semi Doped 4 Dec (Lithos guest): MATCH Act targets ASML immersion + servicing; immersion-only China raises multi-patterning process intensity (dep/etch/overlay) [inference]; CXMT capped ~18nm on 1980i; servicing ban could seed a Chinese ASML via SMEE
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]] — Semi Doped 4 Dec: three chip bills ride the NDAA; MiniMax M4 2.74T on 1/8 GB300 FP4 compute; OpenAI revenue plateau; Nscale raise at ~half sought valuation; SEMI China $16.95B of $48.84B qtr; Kioxia buyback up to ~25% + US listing; Intel 9x-reticle packaging lead
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]] — SemiAnalysis 4 Dec: $12.58B AI-cloud business delayed/cancelled under remote-access rule; MATCH bans all DUV + TSV dep/etch for listed fabs; SK hynix Wuxi (~30% DRAM wafers) capped at 1a, Solidigm IPO delayed, V10 NAND needs MOFCOM licence; installed compute appreciates
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Log
 ### 2026-11-26
@@ -718,3 +741,7 @@ Resolved since April: the April and July prints closed FY26 at $13.58B, supply-g
 - [[Research/2026-12-04 - LRCX AMAT KLAC 000660 DRAM - Semi Doped Why The MATCH Act Could Help Build Chinas ASML - video-transcript]]: More multi-patterning passes add overlay metrology steps [inference] — supportive near term; Chinese tool-stack localisation the long-run risk — conviction unchanged (high).
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]]: China the largest, fastest-moving WFE region under MATCH; Korea memory build the offset — ambiguous — conviction unchanged (high).
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]]: MATCH blanket version would hit China revenue on a 1–2yr view; final text may narrow toward subcomponents/3D integration — conviction unchanged (high).
+
+### 2026-12-09
+- KLA FY27 Q1 results: repriced post-split earnings and identified the failed June buyback leg — conviction unchanged; see the revised case and catalyst assessment.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote expected mid-December with installed-base servicing in scope — dated event risk for the China exposure; no trigger touched before a vote — conviction unchanged.

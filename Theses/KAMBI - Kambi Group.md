@@ -16,7 +16,7 @@ quartr_id: 3752
 
 ## Summary
 
-Kambi (~SEK 3.6B / ~€320M market cap) powers 45+ operators across 60+ regulated markets, processing over one billion wagers annually against €17B+ of trading liquidity. The market has over-extrapolated the DraftKings vertical-integration narrative into a thesis that B2B sportsbook is structurally impaired, but the industry is bifurcating: a handful of scaled operators build in-house while tier-2/3 operators worldwide increase reliance on specialist providers. Kambi's pivot to a modular product suite (Odds Feed+, Tzeract AI trading, Bet Builder) expands its TAM to operators who have already built proprietary sportsbooks but need best-in-class components: FDJ UNITED returned to Kambi for traded odds after departing to build in-house. AI prices nearly 50% of all bets on the network, customer concentration halved over five years (top-3 at 35%), and the 2026 World Cup is a near-term catalyst. The business model transition risk is priced in; the operating leverage from AI automation and modular distribution is not.
+Kambi earned €5.1m operating profit on €46m Q3 revenue, an 11.1% margin versus 4.3% a year earlier, while operating costs rose only 0.7%. At SEK169.40 on 7 December and roughly 27m shares, equity value is about SEK4.57bn, not €4.2bn; the case is whether growth in modular odds and turnkey customers can sustain profit through the sports calendar without relying on one unusually favourable trading quarter. [Kambi Q3 report](https://www.kambi.com/investors/news-pr/kambi-group-plc-q3-report-2026/)
 
 ## Key Non-consensus Insights
 
@@ -94,9 +94,14 @@ Kambi is the "arms dealer" of the sports betting industry: a pure B2B technology
 
 ## Key Metrics
 
+**9 December review.** [KAMBI.ST price history](https://finance.yahoo.com/quote/KAMBI.ST/history/): SEK 169.40 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/KAMBI.ST/financials/), twelve months to 2026-09-30: operating revenue EUR 178m, operating income EUR 23m (12.9% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/KAMBI.ST/cash-flow/) was EUR 21m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€4.2B | Nasdaq First North Stockholm, 27M shares |
+| Market Cap | ~SEK4.57bn | SEK169.40 on 7 December × approximately 27m shares; not a euro-denominated market capitalisation. |
 | Revenue (FY2025) | €162.0M | Down 8.2% YoY; down 1.2% ex-transition fees |
 | Revenue (FY2024) | €176.4M | Includes one-off transition fees |
 | Adj. EBITA (FY2025) | €17.6M (ex-FX); €15.5M reported | Down from €25.3M in FY2024 |
@@ -119,6 +124,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (B2B sp
 
 ## Bull Case
 
+New turnkey arrangements with Pure Casino Entertainment and QuinnBet and an Odds Feed+ partnership with RETABET show two ways to monetise the same trading network. Nine-month operating margin of 11.2% strengthens the evidence beyond a single event; the next question is profit contribution as the new clients go live.
+
 - **Modular pivot expands TAM from "operators who fully outsource" to "every operator that needs best-in-class components."** Odds Feed+ makes Kambi relevant to operators with proprietary sportsbooks: the FDJ UNITED and Hard Rock Digital deals prove this. If Kambi captures even 10-15% of the in-house operator segment through component sales, the revenue opportunity exceeds the legacy turnkey business lost to vertical integration.
 - **AI trading flywheel creates compounding moat.** Tzeract's pricing on €17B+ of liquidity across 45+ operators is a dataset advantage that compounds with scale. No standalone operator (except Flutter) can match this. The first fully AI-traded World Cup in 2026 is both a proof point and a catalyst: success would accelerate Odds Feed+ adoption across the industry.
 - **Debt-free balance sheet + share buybacks signal management confidence at trough earnings.** Kambi is buying back stock at €15.5M adjusted EBITA while guiding to €20-25M in 2026. If the modular transition delivers operating leverage from AI cost reduction, normalized EBITA of €30-40M is achievable by 2027-2028, implying the stock trades at 8-10x forward EBITA at current levels.
@@ -127,6 +134,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (B2B sp
 
 ## Bear Case
 
+FX and sportsbook trading outcomes can lift total revenue independently of contract economics. Operators taking technology in-house may still buy odds, but lower revenue per migrated customer could offset logo growth and reverse operating leverage.
+
 - **Revenue-share compression is structural and ongoing.** Revenue-share rates have halved from 20-25% to 10-12% over a decade. If operators continue extracting pricing concessions, particularly as Sportradar's ORAKO provides a competitive alternative, Kambi's top-line may stagnate or decline even as industry volumes grow.
 - **Sportradar's 900+ operator relationships dwarf Kambi's 45+.** If Sportradar successfully transitions ORAKO from data-feed to full sportsbook platform, Kambi faces competitive encirclement: losing both turnkey customers (to ORAKO) and Odds Feed+ customers (to Sportradar's native data). Sportradar's $9B market cap gives it vastly more resources for R&D and commercial investment.
 - **The 2025 earnings deterioration may not be fully one-off.** Adjusted EBITA fell from €25.3M to €15.5M (-39%), with management attributing it to transition fees, Colombia taxes, and FX. But operating profit dropped even more severely (€18.8M → €8.1M, -57%). If 2026 reacceleration disappoints, missing the €20-25M EBITA guidance, the stock faces a de-rating as the market concludes the modular pivot is not compensating for turnkey erosion.
@@ -134,6 +143,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (B2B sp
 - **Werner Becher is unproven as Kambi CEO.** While his Sportradar pedigree is relevant, he was appointed in July 2024 and presided over a year of declining revenue and earnings. The strategic pivot is sound in theory, but execution under a new CEO with no tenure track record at Kambi adds risk. The simultaneous departure of founding CEO Nylén after 14 years is a cultural transition that could create execution gaps.
 
 ## Catalysts
+
+Compare matched-partner revenue before and after migration, new-feed contribution and cash conversion after capitalised development. No registered trigger section; contract announcements prove distribution, not retention of the old take rate.
 
 - **2026 FIFA World Cup (June-July 2026)**: First fully AI-traded major tournament. ~€5M incremental revenue (~3% lift). A showcase for Tzeract's AI trading capabilities that could accelerate Odds Feed+ adoption.
 - **Q1-Q2 2026 earnings**: Key test of management's €20-25M EBITA guidance and return-to-growth narrative. OLG Ontario ramp and Brazil market development will be visible in these results.
@@ -235,3 +246,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (B2B sp
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; founder-chair 22.6% + Becher clustered open-market buys, but SOP is price-only and FTE 1,061→995 via redundancies is the modal decay path. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Q3 operating margin rose to 11.1%; corrected market-cap currency — strengthened execution, unchanged conviction pending modular contribution.

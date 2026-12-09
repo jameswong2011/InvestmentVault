@@ -14,6 +14,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+
+Datacentre royalty revenue doubled year on year, yet all royalty revenue rose only 8% to $670m while licensing and other revenue increased 50% to $773m. Arm can collect more per server from higher-volume customers without improving the blended royalty per chip, and a large licence quarter can flatter group growth without producing the same recurring economics. [Arm Q2 FY27 shareholder letter](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm).
+
+### Earlier underwriting and evidence
+
 The market is celebrating ARM crossing ~50% hyperscaler CPU share and launching its first in-house chip (the AGI CPU, codenamed Phoenix) as a clean datacenter-AI growth story, tripling the stock to ~$412 (+277% YTD) at ~200x forward EPS, ~80x EV/sales, and ~38% above the $245 mean analyst target. This re-rating conflates **ISA share with royalty capture** and prices the vertical-integration pivot as pure upside while ignoring that ARM is funding it by spending the one asset that made the IP model work: ecosystem neutrality. ARM's highest-value datacenter customers (NVIDIA's custom Olympus core, Qualcomm's Nuvia-derived Oryon, Apple, and increasingly Google/Amazon in-house silicon) are designing away from stock Neoverse onto Architecture Licenses that pay lower per-chip royalties, so the 50%-share headline overstates dollar capture per high-end socket. The AGI CPU competes head-on with the same Graviton/Axion/Cobalt/Vera licensees that drive the share; the FTC opened a formal antitrust probe (May 15, 2026) into whether ARM is degrading those licenses; and ARM lost the Qualcomm/Nuvia case meant to force higher royalties. Conviction is **low**: the franchise is elite (98.3% gross margin, 22M+ developers, 350B+ cumulative chips, third straight year of 20%+ revenue growth) and the rate×content royalty engine (Armv9 ~5% vs ~2.5–3% for v8; CSS >10%) is genuinely durable, but at ~200x forward earnings with operating margin already declining (43.0% from 46.7%) and $882M FCF (~0.2% yield), the price embeds flawless multi-year execution of a strategy that is simultaneously antagonizing the ecosystem and inviting RISC-V defection. Negative skew at this entry; a great franchise at a broken price.
 
 ## Key Non-consensus Insights
@@ -98,14 +103,19 @@ See [[Sectors/Compute & AI Compute Accelerators]] for the full CPU-layer competi
 
 ## Key Metrics
 
+**9 December review.** [ARM price history](https://finance.yahoo.com/quote/ARM/history/): USD 153.43 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/ARM/financials/), twelve months to 2026-09-30: operating revenue USD 5.46bn, operating income USD 930m (17.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/ARM/cash-flow/) was USD 1.18bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$173B | At ~$412/share (early Jun 2026); 52-wk high $427.99 (Jun 2); +277% YTD. companiesmarketcap cited ~$373.5B at an earlier-June price |
-| EV/Revenue | ~58.7x | On FY26 $4.92B; minimal net debt (~$3B net cash): extreme vs any semi peer |
+| Market cap sensitivity | ~$164bn | $153.43 at 8 Dec × [1.070bn ordinary shares at 30 Sep](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/arm-20260930.htm); $412 early-June price not used |
+| Equity value / FY26 revenue | ~33.4× | $164bn / FY26 $4.92bn; before net cash, not EV/revenue |
 | Revenue Growth | +22.8% | Third straight year >20%; Q1 FY27 guide $1.26B ±$50M |
 | Gross Margin | 95.4% | Pure-IP economics; AGI CPU silicon will dilute blended GM toward 40–50% on that revenue |
-| FCF Yield | ~0.7% | $882M non-GAAP FCF on ~$410B+ cap |
-| Fwd P/E | ~72.2x | Trailing P/E ~480x; priced for perfection + a successful pivot |
+| FCF yield sensitivity | ~0.54% | FY26 non-GAAP FCF $882m against illustrative $164bn December equity value; not a forecast |
+| Forward P/E | Not re-struck | June’s ~200× and a later ~72× estimate use different prices and EPS vintages; neither establishes the December trigger level |
 | Royalty / Licensing | $2.61B (+21%) / $2.31B (+25%) | Datacenter royalty >2x YoY |
 | Operating Margin | 17.0% | Declining: 33% opex growth (R&D hiring for AGI CPU) |
 | Mean Analyst PT | ~$245 (range $120–$500) | ~38% below the ~$412 price; 28 buy / 10 hold / 2 sell (~40 analysts); Mizuho high $360→$500 |
@@ -121,13 +131,24 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (Armv9 mix
 
 ## Bull Case
 
+
+The [USD 153.43 on 08 December](https://finance.yahoo.com/quote/ARM/history/) quote replaces the early-June $412 reference. A lower entry valuation and rising datacentre royalties restore the possibility of upside without a move into merchant CPUs; a separately disclosed customer and meaningful AGI shipments would add a distinct product profit stream rather than another valuation multiple on the existing ISA.
+
 ARM compounds revenue 20%+ for years as the Armv9 mix (still only 31% of royalties) plus CSS (>10% rate) plus datacenter (royalty >2x, ~50% share) override flat smartphone units; the rate×content engine grows through any handset cycle. The AGI CPU adds a genuinely new TAM at chip-scale dollars: CEO Haas is accelerating a ~$15B proprietary-silicon ambition, with >$2B already booked for FY27–28 (double the initial forecast) and Meta co-developing. The 98.3%-GM IP base plus a 22M-developer / 350B-chip ecosystem means RISC-V cannot displace ARM where software incumbency exists (servers, phones); it stays contained to greenfield. Agentic AI structurally lifts CPU:GPU ratios (Sekar), and x86 self-harm (Intel) hands ARM datacenter share without ARM needing flawless execution. If ARM holds ~20–25% revenue CAGR to ~$10B+ by FY29 and the AGI CPU proves the vertical model is additive rather than ecosystem-destructive, the multiple is "earned" by growth + optionality and the equity compounds with earnings. ~$10B revenue FY29 at a sustained premium multiple supports the Street-high ~$500 target; the bull does not need multiple expansion, only continued execution.
 
 ## Bear Case
 
+
+Management describes up to $2bn of AGI CPU revenue over FY27–28, a target rather than booked sales. If a first-party CPU displaces a licensee design or adds working capital without earning comparable returns, sales can increase while blended margins and the willingness of licensees to co-invest deteriorate.
+
 At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) ARM is priced for perfection plus a successful pivot that is actively destroying the conditions for perfection. Royalty-dollar capture compresses as the frontier (NVIDIA Olympus, Qualcomm Oryon, Apple, hyperscaler custom) migrates to lowest-royalty ALAs: "50% share" becomes a vanity metric while blended $/socket falls. The AGI CPU triggers three simultaneous problems: (i) **margin dilution**: 40–50% chip GM vs 98% IP, with operating margin already down 46.7%→43.0%; (ii) **channel conflict**: Graviton/Axion/Cobalt customers slow-walk ARM IP and accelerate RISC-V (Meta/Rivos, Qualcomm/Ventana); (iii) the **FTC probe** (May 15, 2026), which can impose license-term remedies that hit both the rate-uplift story and the chip economics. Smartphone units go negative and DRAM scarcity caps high-end device adoption into FY27. FCF is $882M, a ~0.2% yield on a ~$410B+ cap. When AI multiples compress (the sector already wobbled on Broadcom's cautious outlook plus rates), a 90%-SoftBank-owned, 10%-float momentum stock retraces violently, and a SoftBank secondary to fund OpenAI/Stargate adds supply. A re-rating to even ~60–80x forward (still rich) on normalized ~20% growth roughly halves the stock toward the $200–245 analyst range; an FTC remedy or a flagship RISC-V defection takes it lower.
 
 ## Catalysts
+
+
+The Q2 report supersedes the July catalyst. Royalties doubling is not two disclosed increases in royalty per chip, and the up-to-$2bn target is not two named hyperscaler endorsements beyond Meta. The full HIGH test remains unconfirmed; do not infer the >150× LOW multiple from the obsolete $412 price or a competing ISA commitment from discussion alone.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 **Positive:**
 - **Q1 FY27 print (~late Jul / early Aug 2026)**: datacenter royalty-per-chip disclosure, AGI CPU order book, Armv9/CSS mix; first read on whether share is converting to dollars.
@@ -308,3 +329,6 @@ At ~$412 (~200x forward, ~80x EV/sales, +277% YTD, ~38% above the mean target) A
 
 ### 2026-12-08
 - [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]]: Graviton's main IP cost is Arm royalties (supportive), but Arm's own AGI CPU described as weak on cost — mixed — conviction unchanged (low).
+
+### 2026-12-09
+- Arm Q2 FY27 shareholder letter: separated recurring royalty capture, lumpy licensing and the still-unproven merchant CPU — conviction unchanged; see the revised case and catalyst assessment.

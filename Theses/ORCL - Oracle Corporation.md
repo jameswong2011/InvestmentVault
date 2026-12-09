@@ -14,9 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-**Sep 11 Semi Doped reframe:** Beyond financing/OpenAI-concentration scare, the daily treats the Q1 FY27 AI-cloud print (OCI +121%, RPO $664B, 300k GPUs delivered in-quarter, ~$90B FY revenue guide) as evidence OCI is operating as a hyperscaler peer whose commitments pull a continuous, bottleneck-prone GPU/power/packaging chain — cross-check [[Research/2026-09-11 - PLTR NVDA NBIS - Oracle Q1 FY27 Cloud AI Ontology - earnings]]. *(propagated 2026-09-17)*
-
-Oracle is two businesses the market keeps pricing as one, and it owns the wrong one for the story it is being sold on. The consensus trades Oracle as "the 4th hyperscaler": a single AI-infrastructure growth engine re-rated to a record ~$345 in late 2025 on a $638B RPO, then cut in half (to ~$120, −50%) through 2026 as OpenAI concentration and a −$24B free-cash-flow hole turned euphoria to panic. The variant view: the durable, mispriced asset is the ~70%-gross-margin Oracle Database franchise now enveloping rival clouds via multicloud (Database@Azure/@AWS/@Google, +531% YoY), a system-of-record layer monopoly extending into the AI-inference era. The risk everyone is trading, the OCI GPU-rental business, is a ~16%-gross-margin, negative-FCF, single-counterparty (OpenAI ≈ half of RPO) layer-renter with neocloud economics. Conviction is medium, not high, because the honest disconfirming case is strong: Oracle's interest/revenue is ~7%, nowhere near CoreWeave's 25.8% break-line, so a 70%-margin database annuity funds the build in a way no neocloud can, and the database layer-monopoly is a genuine long hiding inside the AI-capex fear.
+9 December 2026. Oracle’s next report is scheduled for 14 December US time. The economic question is whether commitments translate into timely customer payments before funded servers and leased buildings absorb cash: even a binding multiyear cloud order can transfer financing duration to Oracle if the customer pays only after delivery [Company disclosure](https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx). The database franchise supplies cash flow that standalone rental providers lack, but that protection is finite. We would give the cloud backlog full economic credit only where customers fund or accept capacity on terms that preserve incremental return after financing. Prior research: [[Research/2026-09-11 - PLTR NVDA NBIS - Oracle Q1 FY27 Cloud AI Ontology - earnings]].
 
 ## Key Non-consensus Insights
 
@@ -91,6 +89,11 @@ Structural forces reshaping the field: (1) the AI-capex supercycle (Perez frenzy
 
 ## Key Metrics
 
+**9 December review.** [ORCL price history](https://finance.yahoo.com/quote/ORCL/history/): USD 97.18 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/ORCL/financials/), twelve months to 2026-08-31: operating revenue USD 71.8bn, operating income USD 24.6bn (34.2% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/ORCL/cash-flow/) was USD -28.7bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$314B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
@@ -108,13 +111,19 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (OCI/AI-cl
 
 ## Bull Case
 
+At $97.18 on 8 December the earlier $8.05 FY27 adjusted EPS would imply ~12.1×, down from ~15× in the note, but that calculation excludes the cash spent building capacity. Evaluate customer advances and cash receipts against construction payments and new debt; a shrinking equity multiple need not compensate for an expanding financing obligation.
+
 The RPO converts and the two-Oracles thesis resolves bullish. $638B backlog ramps Oracle to the guided ~$90B FY27 and toward $160B+ by FY30; OpenAI stays financed (it is the single most strategically-backstopped company in AI, with Microsoft, NVIDIA, and sovereigns incentivized to keep it solvent); OCI delivered gross margin scales to the guided 30-40% as utilization and contract-life amortization kick in; and the multicloud database compounds at 70%+ margins as AI inference pulls governed enterprise data onto Oracle. In that world Oracle is a genuine 4th hyperscaler with a database moat, a combination none of the pure neoclouds possess, and at ~15x FY27 non-GAAP EPS for 30%+ growth the equity re-rates back toward $250-400 (Simply Wall St intrinsic ~$306; high sell-side PT $400). The $75B of prepaid/customer-supplied hardware materially de-risks the balance sheet the bears fixate on. Ellison's founder control funds a land-grab timid public-company CEOs would abandon, exactly the asymmetry that produced outlier capital-allocation returns historically ([[Mental Models/Generalist - Overview]] [G-8]).
 
 ## Bear Case
 
+The existing thesis is sceptical of the financing tranche, so lower OCI margins or a missed payment strengthen rather than falsify it. The opposing case is that database profits and customer deposits fund OCI scale without impairing returns, even when conventional reported FCF is temporarily negative.
+
 OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, or defaults on a ramp that is ~half of RPO, Oracle is left holding purpose-built datacenter leases that "can neither be easily terminated nor transferred to other customers on comparable terms" (S&P). A −$42B FY27E FCF company carrying ~$130B+ debt then faces the reflexive doom loop: a second downgrade to junk forces IG-mandated selling, reprices the entire capital plan, and makes each incremental $20-30B raise more dilutive at a depressed price, value transferred from equity to fund a build whose anchor tenant is failing. Even without a blowup, the bear wins on economics: OCI margins stay pinned near 20% (NVIDIA above, neocloud/hyperscaler price competition below), so the $55-70B/yr capex earns below WACC and revenue growth destroys value ([G-7]); the 2028-29 AI-capex digestion ([[Macro & Technology/Sustainability of AI Capex]]) slows RPO conversion; and the circular NVDA/OpenAI/Oracle financing is revealed as capital recycling rather than end-demand. Downside re-rates the equity toward the low sell-side PT ($110) or below, the "holdable carry-leg short" thesis of [[_Archive/Docs/Semiconductor bear market hedges 2]].
 
 ## Catalysts
+
+HIGH is a bearish-evidence rule here: no confirmed OpenAI deferral or qualifying two-quarter OCI margin plus cash-deficit pair was established. LOW requires the favourable ≥30% margin/on-time servicing/multicloud combination; CLOSE needs sustainable positive FCF, >30% OCI operating margin and falling leverage. Do not score these using backlog growth alone.
 
 - **2026-09 (Q1 FY27 earnings):** OCI cloud-growth guide 58-64%; watch for separate OCI IaaS *margin* disclosure, OpenAI commentary, and non-Azure multicloud ramp. (Both directions.)
 - **2026 H2:** execution of the ~$20B equity raise + ~$25B bond offering: dilution/leverage at a depressed price. (Negative-leaning.)
@@ -324,3 +333,6 @@ OpenAI misses, and the concentration detonates. If OpenAI defers, renegotiates, 
 ### 2026-12-08
 - [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]]: Project Jupiter carried as delayed — adds to financing and force-majeure concerns; challenges delivery timing — conviction unchanged (medium).
 - Cross-thesis signal via [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]]: capex-delivery assumption contradicted — TrendForce flags Oracle as the NA CSP most likely to cut 2027 capex on debt/equity reliance; bears on the 15 Dec call. Review §Risks/§Bear Case — conviction unchanged (medium).
+
+### 2026-12-09
+- Underwriting review: repriced the old earnings denominator and preserved the bearish direction of the trigger rules — conviction unchanged.

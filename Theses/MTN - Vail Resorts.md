@@ -15,7 +15,7 @@ quartr_id: 5883
 
 ## Summary
 
-$5.4B market cap (~9.5x forward EV/EBITDA, 5.9% dividend yield on an unchanged $8.88/share payout): market cap up from $4.6B, yield down on price appreciation alone not improved safety. Still prices as a low-growth utility with climate tail risk, now at a richer multiple over the same payout risk. The investment case is a governance-architecture problem disguised as a competitive-dynamics story: Vail, as a public company, structurally cannot match Alterra's $400M+ annual guest-facing capex ($21M per owned resort vs Vail's ~$5M) while defending a ~$320M annual dividend, maintaining buybacks, and hitting quarterly EBITDA targets. FY2026 has been catastrophic: Rockies snowfall at 30-year lows, visits down 20% through early January, EBITDA guidance slashed from $842-898M to $745-775M, layered atop a second consecutive year of Epic Pass unit sales declines. Rob Katz's return as CEO signals strategic exhaustion, not renewal.
+9 December 2026. Vail’s December US reporting date matters more than the apparent dividend yield: FY26 resort EBITDA of $745.7M was below $844.1M a year earlier; FY27 guidance of $805–865M assumes some recovery before a new skier has redeemed that prepaid pass. The early-season cash receipt protects working capital, not demand for food, rentals and lessons across a short snow season [Company disclosure](https://investors.vailresorts.com/news-releases/news-release-details/vail-resorts-announces-fiscal-2027-first-quarter-earnings). The legacy resort network spreads snow and destination exposure, but long-run pricing power depends on the quality of the next visit; capital diverted from the on-mountain product to distributions can erode the prepaid-pass franchise before cancellations appear.
 
 ## Key Non-consensus Insights
 
@@ -134,6 +134,11 @@ Climate change is a present, compounding structural headwind for the ski industr
 
 ## Key Metrics
 
+**9 December review.** [MTN price history](https://finance.yahoo.com/quote/MTN/history/): USD 137.63 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/MTN/financials/), twelve months to 2026-07-31: operating revenue USD 2.84bn, operating income USD 433m (15.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/MTN/cash-flow/) was USD 248m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$5.3B | At ~$130/share (April 2026) |
@@ -160,6 +165,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: ski/destin
 
 ## Bull Case
 
+At $137.63 on 8 December the historical $8.88 annual dividend would yield ~6.5% if sustained. Compare EBITDA less interest, normal maintenance and guest-experience capex with the cash payout; a pass-price increase can improve near-term yield coverage while weakening next season’s unit retention.
+
 - **Deep cyclical trough with mean-reversion potential:** FY2026 Rockies snowfall at 30-year lows is historically anomalous. A return to normal weather could snap EBITDA back toward $850M+, making the stock look cheap at ~8.5x normalized EBITDA with a 6.9% dividend yield. The worst-in-decades snow year is arguably already priced in at ~$130.
 - **Irreplaceable real asset portfolio:** 42 resort properties including Vail, Whistler, Park City, Stowe: these are among the most valuable recreational real estate assets in the world and cannot be replicated. Real estate optionality likely provides a meaningful floor on intrinsic value.
 - **Epic Pass ecosystem creates switching costs despite competitive pressure:** 2.3M pass holders with multi-year usage habits, social skiing networks, and sunk commitment represent a sticky base. Even with Ikon as an alternative, the practical switching cost (losing access to 42 resorts, disrupting family ski traditions) is non-trivial.
@@ -169,6 +176,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: ski/destin
 
 ## Bear Case
 
+Competitors can deploy private capital into lifts and queues during a weak winter while Vail defends the payout. Fewer pass units at higher prices would support reported dollars but weaken the repeat-visitor base and ancillary contribution.
+
 - **Alterra's compounding capex advantage is potentially insurmountable:** $400M+ annual investment vs $215-220M across 2.2x more resorts creates a 4x per-resort spending gap that widens every year. The Deer Valley expansion alone (17 lifts, 3 gondolas) exceeds Vail's entire annual capex budget. Guest experience divergence may become irreversible.
 - **Epic Pass saturation is structural, not cyclical:** Two consecutive years of unit declines suggest the 2.3M holder base is near the ceiling of convertible North American skiers. Volume growth requires expensive new market creation (international, demographic expansion) with uncertain returns.
 - **Climate change creates stranded-asset risk:** Lower-elevation eastern resorts (Peak Resorts portfolio, $264M acquisition) and Midwest properties face potential permanent viability questions. Seasons shortening 27-62 days by 2050s under high-emission scenarios would structurally impair the portfolio.
@@ -177,6 +186,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: ski/destin
 - **FY2026 guidance cut may not be the last:** If spring/summer 2026 weather doesn't rescue the season, actual EBITDA could come in below even the reduced $745-775M range. Multiple compression below 8x EBITDA would put the stock at $100-110.
 
 ## Catalysts
+
+[Results are scheduled after the US close on 9 December](https://investors.vailresorts.com/news-releases/news-release-details/vail-resorts-announces-fiscal-2027-first-quarter-earnings); no Q1 print was assumed. Separate unit count, dollars and renewal by product tier from snowfall and visit timing. No dedicated conviction-trigger section was found.
 
 - **Q3 FY2026 earnings (March quarter):** The make-or-break quarter that determines whether late-season snowfall rescued the year. A beat vs reduced guidance could trigger a relief rally; a further miss would intensify the sell-off.
 - **Epic Pass 2026-27 early sales data:** The spring selling period (starting March 2026) is the first real test of whether the under-30 discount and Katz's pricing changes reignite unit growth. A return to positive unit growth would be a meaningful inflection signal.
@@ -286,3 +297,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails: ski/destin
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert (Gate 1 fail: ski leisure is not a high-frequency optionality feed). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Underwriting review: rebased the indicative payout yield and kept the pending US print out of actuals — conviction unchanged.

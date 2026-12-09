@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-On has been re-priced from a hyper-growth compounder (~$54, ~30x forward earnings) to a decelerating premium sneaker brand (~$37, ~21-25x, near its 52-week low of $31.41), yet the business that produced the de-rating grew Q1 2026 net sales +26.4% constant-currency, expanded gross margin 430bps to 64.2%, and took share while every large peer stalled. The sell-off was an expectations reset, not a demand event: FY2026 guidance of "≥23% cc" implied CHF 3.44B against CHF 3.67B consensus, and a CHF 173M non-cash FX loss cut reported FY2025 net income 15.9% even as operating profitability hit records. The investable question is narrow and unresolved: whether a founder-controlled, debt-free brand compounding 23%+ at a 64% gross margin off a ~CHF 3B base is a justified outlier to the brutal footwear base rate, or the first step of a taste-cycle fade now dressed up as "de-risked." At ~3x EV/revenue and ~16x EBITDA the price no longer demands the bull case, which is what makes the name interesting after a 32% drawdown; the founders re-took the CEO seats and bought stock at $36.64 into that drawdown. Medium conviction: the operating momentum, margin, balance sheet, and owner alignment are real, but the durability data that would earn "high" (cohort retention, LTV/CAC) is not disclosed, and low switching costs plus intensifying competition leave the base-rate bear fully alive.
+On grew Q3 sales 17.8% at constant currency to CHF931.4m, below Q2’s 21.6%, while DTC reached 42.2% of sales and management guided to roughly 66% FY26 gross margin excluding US tariff refunds. At $30.93 on 8 December, the premium-brand case depends on full-price repeat demand and mix rather than the >25% growth trajectory used at launch; the CHF52.6m tariff refund is not recurring product margin. [Q3 report, 10 November](https://press.on-running.com/on-reports-results-for-the-third-quarter-and-nine-month-period-ended-september-30-2026)
 
 ## Key Non-consensus Insights
 
@@ -86,6 +86,11 @@ On sits in the design/brand layer of a ~$19-20B global running-shoe market growi
 
 ## Key Metrics
 
+**9 December review.** [ONON price history](https://finance.yahoo.com/quote/ONON/history/): USD 30.93 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/ONON/financials/), twelve months to 2026-09-30: operating revenue CHF 3.36bn, operating income CHF 514m (15.3% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/ONON/cash-flow/) was CHF 413m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$10.5B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
@@ -100,13 +105,19 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes on a hi
 
 ## Bull Case
 
+Q3 DTC sales grew 24.8% in constant currency, faster than total growth, giving On more control over price and customer history. If those customers buy again without promotion, a slower aggregate growth rate can still produce good earnings on the expanded store base.
+
 On sustains 23-28% constant-currency growth through 2028 on four independent runways: APAC/China (triple-digit, "very much at the beginning"), apparel (+50%+, toward >10% of revenue), US white space (in only ~40% of key wholesale doors; ~75% of its own markets still don't know the brand), and DTC premiumization, while holding a 64%+ gross margin and pushing EBITDA margin above 20%. LightSpray scales from halo to mass models, localizing production and converting the tariff drag into a cost advantage. The "fade" fear proves wrong, and the market re-rates the multiple back toward its own consensus. Framework: if FY2027 revenue reaches ~CHF 4.2-4.5B (~$5.3-5.6B) at a 20%+ EBITDA margin (~$1.1B EBITDA) and durability re-rates the stock to 20-22x EBITDA, EV moves to ~$22-24B, roughly +90% from ~$11.3B EV, consistent with the $57-58 consensus target and the $70-85 bull-case targets (BTIG $70). The de-rating means the bull case now requires only that On keep doing what it is already doing, not a re-acceleration.
 
 ## Bear Case
 
-23% is the first visible step of a fade, and the footwear base rate reasserts. Growth decelerates to mid-teens (2026) → low-teens (2027) → high-single-digits (2028) as the ~CHF 3B base scales and the "status symbol" taste cycle rolls over, the exact path that cooled Under Armour, Skechers, and Nike's own cycles. Competitive intensity does the rest: Nike's running recovery (+5 share points already), Adidas's momentum, New Balance's premium pull, and a defending Hoka force On off full-price discipline; markdowns rise, and the 64% gross margin unwinds toward the high-50s. FX (weak USD) keeps suppressing reported CHF results and sentiment; the double management change plus a new CFO produces an execution stumble under founders who have been Chairmen, not operators, for years; the Vietnam tariff stays a live earnings drag and LightSpray stays a sub-1% halo. In that world, the multiple compresses further: a decelerating brand loses its growth multiple. If cc growth falls to low-teens and the stock re-rates to ~15x P/E on ~$1.30 EPS, the shares are ~$20 (roughly −45%), and a broken growth narrative can take it below the $31.41 low well before that. The absence of any disclosed cohort/LTV data means neither On nor the investor can prove the retention that would refute this; the burden of proof sits with the bull.
+High DTC growth can reflect new stores or distribution switching from wholesale rather than repeat demand. Slower footwear growth and a margin flattered by refunds matter more than the original comparison with the $54 high; normalised margin must absorb store costs and working capital.
+
+23% is the first visible step of a fade, and the footwear base rate reasserts. Growth decelerates to mid-teens (2026) → low-teens (2027) → high-single-digits (2028) as the ~CHF 3B base scales and the "status symbol" taste cycle rolls over, the exact path that cooled Under Armour, Skechers, and Nike's own cycles. Competitive intensity does the rest: Nike's running recovery (+5 share points already), Adidas's momentum, New Balance's premium pull, and a defending Hoka force On off full-price discipline; markdowns rise, and the 64% gross margin unwinds toward the high-50s. FX (weak USD) keeps suppressing reported CHF results and sentiment; the double management change plus a new CFO produces an execution stumble under founders who have been Chairmen, not operators, for years; the Vietnam tariff stays a live earnings drag and LightSpray stays a sub-1% halo. In that world, the multiple compresses further: a decelerating brand loses its growth multiple. If cc growth falls to low-teens and the stock re-rates to ~15x P/E on ~$1.30 EPS, the shares are ~$20 (about 35% below $30.93); the historic $31.41 low has already been crossed. The absence of any disclosed cohort/LTV data means neither On nor the investor can prove the retention that would refute this; the burden of proof sits with the bull.
 
 ## Catalysts
+
+The >25% two-quarter HIGH growth test was not met; Q3 is one sub-20% quarter for LOW, since [Q2 was +21.6% cc](https://investors.on-running.com/news/news-details/2026/On-Reports-Results-for-the-Second-Quarter-and-Six-Month-Period-Ended-June-30-2026/default.aspx). No broad discounting or qualifying LightSpray unit economics established.
 
 - **Q2 2026 earnings (~mid-Aug 2026)**: the key near-term test: Americas/US cc growth trajectory, whether ≥23% is beaten/raised again, inventory and discounting discipline under the new co-CEOs. Both directions.
 - **LightSpray Cloudboom Strike 2 launch (2026-07-30)** and subsequent LightSpray mass-model signals: read on whether the platform moves beyond halo.
@@ -197,3 +208,6 @@ On sustains 23-28% constant-currency growth through 2028 on four independent run
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Weak fit; Gate 1 product/brand feed passes, Gate 2 only partial and [MC-6]/[G-10] entropy/fade base rate still live. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Q3 cc growth slowed below 20%; only one qualifying quarter — weakened growth evidence, conviction unchanged pending full-price repeat demand.

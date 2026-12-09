@@ -15,6 +15,11 @@ quartr_id: 4652
 
 ## Summary
 
+Intuit agreed to sell Mailchimp to Bending Spoons for $3.68bn, including $3.31bn cash, after an acquisition that had been central to its cross-selling case. Management intends to use the cash for repurchases after closing: at $283, $3.31bn would retire about 11.7m shares before fees, taxes and price changes. That is a potential per-share benefit and an admission that the combined franchise was less useful than expected, not evidence that QuickBooks AI monetisation has worked. [Proceeds and intended use](https://investors.intuit.com/news-events/press-releases/detail/1331/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons) [Primary disclosure](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm)
+
+### Earlier underwriting and dated assumptions
+
+
 INTU is the dominant consumer-and-SMB financial software franchise (TurboTax 60%+ DIY-prep share, QuickBooks ~62% U.S. SMB accounting share, Credit Karma 130M+ MAU) being mispriced as an *AI casualty* when the data substrate behind those franchises makes it the most defensible vertical-AI training set in finance. Sell-side has compressed the multiple from ~30x to ~11.9x forward earnings, back within reach of the ~11.5x June-trough print now that the $95B rebound has retraced to a ~$72B market cap, still through the 14-16x band this thesis flagged, on the assumption that ChatGPT/Claude collapse switching costs in tax prep and bookkeeping. The non-consensus read is that two recent data points, (i) Intuit's own AI products are monetizing as paid SKUs (QuickBooks AI, Intuit Assist) rather than being given away to defend ARR, and (ii) the IRS Direct File program was shut down in April 2026, removing the regulatory overhang that bear cases were pricing, suggest the franchise has more pricing power, not less, in the AI era. Mid-market expansion via Intuit Enterprise Suite (IES, $89B TAM) and Credit Karma's Lightbox embedded-finance evolution add two distinct growth options the current multiple does not reflect.
 
 ## Key Non-consensus Insights
@@ -75,6 +80,11 @@ The Accounting & ERP Software category, at the SMB / consumer-tax tier, sits at 
 
 ## Key Metrics
 
+**9 December review.** [INTU price history](https://finance.yahoo.com/quote/INTU/history/): USD 283 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/INTU/financials/), twelve months to 2026-10-31: operating revenue USD 21.9bn, operating income USD 6.52bn (29.8% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/INTU/cash-flow/) was USD 9.01bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$72.1B | ~$346/share (16 Aug 2026) |
@@ -94,6 +104,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 
 ## Bull Case
 
+QuickBooks can retain pricing power where the accountant, payroll workflow and audit record make migration costly. Q1 QuickBooks Online accounting revenue grew about 19%, but existing customer price increases, mix and new customers can explain growth without a separate paid AI attach rate.
+
 **Setup**: AI is misread by sell-side as a cost/disruption headwind when it's an ARPU/moat-deepening tailwind. The Direct File political risk has resolved permanently. IES and Lightbox each represent multi-billion-dollar incremental TAM that the model doesn't credit.
 
 **Drivers**:
@@ -108,6 +120,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 **What has to go right**: AI doesn't commoditize tax/accounting at the consumer level (or does so slower than INTU's own AI monetization curve outpaces); IES wins at least 0.5-1% of mid-market TAM on the 3-year view; Mailchimp doesn't get worse; macro/credit cycle doesn't impair Credit Karma for an extended period.
 
 ## Bear Case
+
+At a 25× earnings hurdle the $283 close requires about $11.32 of sustainable earnings per share. Buybacks can lift the denominator-adjusted result while underlying customer units weaken, and the retained Bending Spoons stock introduces a separate valuation exposure.
 
 **Setup**: The market has already delivered the bear case. INTU fell **~62% from its July-2025 high** ($813.70) to a June-2026 trough of **~$267**, sitting at **~$275 (July 2026), ~$75B market cap, ~10x forward P/E**: the **worst S&P 500 performer YTD (-51%)**, with **~$130B+ of market value erased from the 2025 peak**. The drop broke clean through this thesis's own prior bear band ($265-335) on a **beat-and-raise** quarter. So the live question has moved on from whether the bear case will happen: was the de-rating founded, or did the market stamp a franchise-wide AI-casualty multiple on a company whose largest segment is accelerating? The drivers that have empirically fired have to be separated from those the price is front-running.
 
@@ -133,6 +147,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 **What confirms the bear (kill signals to monitor)**: QBO Accounting decelerating below ~15% or Online Ecosystem below ~12% for two quarters (core disintermediation beginning); QBO customer/seat growth below 5% YoY; the August consumption-pricing launch failing to show net ARPU uplift, or net retention slipping below ~110%; TurboTax units declining a second consecutive season with ARPU no longer offsetting; Credit Karma below 10% with still no Lightbox traction; a Mailchimp impairment. Any two firing together move the sell-off from over-extrapolation to vindication.
 
 ## Catalysts
+
+Check actual closing proceeds, repurchases net of stock compensation, the new continuing-business perimeter and IES customers and ACV. Measure AI income against support and inference costs rather than assigning all online pricing growth to AI.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 **Near-term (next 6-12 months)**:
 - **Q3 FY2026 earnings (May 2026)**: first full tax season post-Direct File shutdown; TurboTax ARPC and unit count are the print-moving numbers. Live Assisted attach rate disclosure if provided.
@@ -166,6 +184,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 8. **Macro/credit cycle**: Credit Karma is procyclical; a 2026-27 recession cuts lender marketing budgets and slows the segment regardless of Lightbox progress.
 
 ## Conviction Triggers
+
+Mailchimp divestiture is real, but the existing LOW leg specifies no clear redeployment plan; announced FY27 repurchases are a plan, not execution. The Q4 paid-attach threshold and IES count/ACV are not demonstrated by aggregate online revenue. No automatic change.
 
 ```
 → HIGH if:
@@ -302,3 +322,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AI/IES
 
 ### 2026-12-07
 - Status change: conviction high→medium, set by rule (evidence since 2026-10-08 runs -7 against the case across 5 of the note's points) — conviction weakened (the desk's evidence against the note's own points)
+
+### 2026-12-09
+- Underwriting review: Mailchimp sale has a stated use of proceeds; QuickBooks growth does not isolate AI attachment — conviction unchanged.

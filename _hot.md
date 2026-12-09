@@ -1,37 +1,37 @@
 ---
 publish: false
-date: 2026-12-08
+date: 2026-12-09
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-08
+# Hot Cache — 2026-12-09
 
 ## Active Research Thread
 
-2026-12-08: $surface (unscoped, section-targeted, active-book, delta vs 1 Dec) — top insight: the 5 Dec rebalance put a Full BTC short on a long-framed thesis with no Triggers, and the cryptanalytic factor it shares with ANT/NET/PANW lost on all four legs in two sessions; ANT's optional GPU tier is NBIS's short-end price (two Full longs as a partial pair); MRVL Q3 and PANW prints unfiled. Next: `$deepen BTC-CRYPTO` before FOMC 10 Dec 06:00 AEDT, `$ingest` MRVL Q3 before AVGO 10 Dec 09:00 AEDT. [[Research/2026-12-08 - Insight Surface Scan]]
-*Previous 2026-12-08 17:02:* $sync 170231 — 9 Daily Intel notes → 19 theses; `/graph last` next
-*Previous 2026-12-08 13:34:* $sync 133445 — 21 email notes → 35 theses, 14 sectors, 8 macro
-*Previous 2026-12-07:* event sweep — 6 highlights, top flag [[NBIS - Nebius Group]]
-*Previous 2026-12-06:* catalyst calendar — FOMC 9 Dec, AVGO Q4, book prints 000660 28 Jan and NBIS 12 Feb
-*Previous 2026-12-05:* $thesis ANT — draft, medium, Full weight, 15 Dec unlock
+2026-12-09: [[Theses/SAIL - SailPoint]] created at medium conviction; verify paid cloud-suite renewals against bundled alternatives.
 
+*Previous 2026-12-09:* Portfolio scan flagged missing BTC triggers and divergent NBIS/ANT GPU pricing.
 
 ## Latest Sync
 
-- **NBIS**: mgmt funding stack $17–20B prepay > >$10B ABF (partly reverses 16 Nov qualification); short-long contract spread now the binding risk as B300/GB300 −10% m/m (Risks new bullet); NJ slip + $7B run-rate to Feb-27 (Catalysts new bullet); TrendForce names it funded — Log/RR — unchanged (medium)
-- **000660**: Beijing draft export rule on bonded-NAND IP (Xtacking, V10 1H27) and Solidigm drops $45B NY fab — tariff leg up, capex leg down (2 Risks new bullets); FT Nvidia ~1/5 revenue — Log/RR — unchanged (low)
-- **CRWV**: Jane Street units at effective 5–36% discount, 3–6 month post-Sep contracts (Risks new bullet) — Log/RR — unchanged (medium)
-- **MRVL**: $1B optics bundle names no customer, absorbs $500M Celestial promise; earnout $316M→$702M (Risks new bullet); ASIC +85% supports mix — Log/RR — unchanged (medium)
-- **Log/RR only**: 285A, SNDK, MU, NVDA, TSM, MOD, IREN, LITE, AVGO, COHR, 2454, ORCL, AMD, ANT, META
-- **Sectors** (6): NAND, DRAM & HBM, Neoclouds (+heuristic #26), DC Power, Custom Silicon, Optical. **Macro** (2): AI DC Financing, Sustainability
+- **ANT / SPCX**: SpaceX bill ~$9.3B/quarter, ~55% of Q3 revenue [derived] — ANT Risks bullet, trigger touch on the ≤50%/>60% compute legs (not fired); SPCX single-tenant concentration Risks bullet — unchanged
+- **000660**: CXMT HBM3E ~40% yield and YMTC NAND wafer pass by Q4 2027 (two Risks bullets, Q2 2027 Catalyst); CLOSE leg 1, HIGH Namics, LOW Samsung legs evidence-touched; Insight #4 yield anchor flagged — unchanged (low)
+- **MRVL**: native UALink exit (Risks bullet; CLOSE #4 UALink leg weakened; Bull #4 flagged), AEC GA Q1 2027 + Lumentum timing (Catalysts) — unchanged (medium)
+- **NBIS**: BIS exporter presumption + 17 Feb 2027 licence deadline (Risks/Catalysts) — unchanged
+- **CRDO / ALAB / NET / SNDK**: Marvell turnkey AEC (LOW dual-source touched); sole native-UALink vendor; PQC migration reliability + milestones; YMTC dates the NBM reversal test — one Risks bullet each — unchanged
+- **Log/RR only**: AVGO, NVDA, CRWV (HIGH Hopper re-rent conjunct directional; Insight #2 flagged), MU, 285A, PANW, TSM
+- **Sectors** (8): Custom Silicon, DRAM & HBM, NAND (Tier A paragraphs), Frontier Labs, Neoclouds, Compute, Cybersecurity, Foundries. **Macro** (3): DRAM Memory Cycle (+China supply-response tell), AI Supply-Demand, AI DC Financing
 
 ## Sync Archive
 
-<!-- 2026-12-08 (sync-2026-12-08-170231): ART continuation (133445 line → *Previous*, oldest *Previous* dropped at cap 5); step 1 (outgoing Latest Sync → one-line archive entry; 2026-11-30 entry and 12-07 provenance comment dropped to hold 3 items). -->
-<!-- 2026-12-08 (sync-2026-12-08-133445): ART new-topic compression (outgoing event-sweep thread → *Previous*, oldest *Previous* dropped at cap 5); step 1 (outgoing Latest Sync → one-line archive entry; two oldest provenance comments dropped to hold 3 items). -->
-<!-- 2026-12-08 ($surface): _hot.md over soft cap (contract step 1) — oldest Sync Archive entry (2026-12-08 13:34 sync 133445) dropped whole; its content lives in the sync log and thesis Logs. -->
+- 2026-12-09 13:44 (sync-2026-12-09-134427): 2 Semi Doped notes → 19 theses + IREN cross-thesis signal; 000660/NVDA/MU/TSM/semicap Risks/Catalysts bullets — all unchanged; 9 sectors, 4 macro.
+- 2026-12-08 17:02 (sync-2026-12-08-170231): 9 Daily Intel notes → 19 theses; NBIS funding stack/contract spread, 000660 bonded-NAND rule, CRWV Jane Street discount, MRVL optics bundle — all unchanged; 6 sectors, 2 macro.
+<!-- 2026-12-09 (sync-2026-12-09-170712): ART continuation (134427 line → *Previous*, oldest *Previous* dropped at cap 5); step 1 (outgoing Latest Sync → one-line archive entry; two older provenance comments dropped to hold 3 items). -->
+
 
 ## Recent Conviction Changes
+
+- 2026-12-09: SAIL initiated at medium; renewal pricing unproven.
 
 - **2026-12-08 flags (not crossed, sync-2026-12-08-170231):** Trigger touches — NBIS → CLOSE GPU-collateral leg (stated mix leans away; definition pending), NBIS → CLOSE Meta $15B leg (supported: take-or-pay per mgmt), NBIS → HIGH exit-ARR ≥$8B leg ($7B run-rate moved to Feb-27). Contradictions to reconcile: 000660 Section 301 onshoring Risk vs Solidigm NY drop; MRVL $500M Celestial guide vs $1B bundle. Proposals only; conviction/status untouched.
 - **2026-12-08 flags (not crossed, sync-2026-12-08-133445):** NVDA ⚠️ conviction drift — 4/5 recent Log entries headwinds (threshold 3/5; no stress test in 30d): governance filing event, Teter testimony, remote-access cancellations, NDAA bills. Reassess; to acknowledge: /status NVDA reaffirm [rationale]. 000660 📈 positive drift — majority of the 11 entries after the 12-07 medium→low rule change supportive (Samsung hikes, IDC multiyear coverage, CXMT cost cap). MU 📈 3/5 supportive (low). Trigger touches: 000660 → CLOSE (CXMT HBM3E ~40% yield, chatter); LRCX → CLOSE China-cliff leg (MATCH blanket ban); ALAB → LOW (Amazon concentration). Proposals only; conviction/status untouched.- **2026-12-05 ($thesis ANT): new thesis, initial conviction medium, status draft:** Anthropic (Nasdaq: ANT, $126.00, ~$1.68T basic / ~$2.2–2.3T fully diluted), already Full (25%+) in the Live Portfolio since 5 Dec. Medium rather than high because the frontier premium is contested (GPT-6 Astra leads GDPx at lower cost per task, the open-weight lag is ~4 months and halving, ~$600M of Q3 price concessions), 303M shares unlock on 15 Dec with up to ~1.6B by 2 Feb, and the open-weight-ban catalyst behind the entry runs against a White House vetting framework that exempts open weights; rather than low because the S-1/A barbells the $900.9B book ($186.2B contingent or terminable, SpaceXAI cancellable on 90 days after Q1 2027) and compute fell from 160% to 57% of revenue with +$6.6B of 9M26 operating cash flow. Sizing flag: a Full weight sits above what medium conviction normally supports. New sector note [[Sectors/Frontier AI Model Labs]] (user chose option (a)). [theses: ANT]
@@ -176,7 +176,10 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
-- **[surface 2026-12-08] Book after the 5 Dec rebalance**: (1) What is the written short case for the Full BTC position, and what covers it (ECC-specific break evidence vs NSA "not immediate" holding; Strategy cost basis refresh)? (2) Are ANT and NBIS one AI-financing factor or a partial pair on the GPU rate (ANT optional GPU tier, SpaceXAI windows Jan/Mar 2027, vs NBIS $45M/MW short end funding prepay)? (3) Do MRVL Q3 FY27 (Celestial tape-out, FY28 >$22B basis) and PANW FY27 organic guide clear the legs dated to them? (4) Does Micron FQ1 (17 Dec US) evidence the 000660 low, or only the count? [theses: BTC-CRYPTO, ANT, NBIS, MRVL, PANW, 000660, NET]
+- SAIL: Do AI-suite renewals retain the price uplift? Do auditors accept bundled alternatives?
+
+- **[sync 2026-12-09] Touches, none fired**: ANT Q4 compute ≤50% with SpaceX ~$9.3B/qtr? CXMT ≥50% HBM3E yield + repeat customers by Q2 2027 (000660 CLOSE 1)? Marvell AEC hyperscaler qual after Q1 2027 GA (CRDO LOW)?
+- **[surface 2026-12-09] Book rules gap**: (1) What HIGH/LOW/CLOSE governs the Full BTC short (custody/insurance terms, coin-denominated net creations, squeeze level)? (2) Do NBIS contract renewals follow Crusoe list (+10–26%) or SemiAnalysis contract (−10%), and is ANT the price-setter? (3) Does NET's R2 +23% signal pricing power or a withdrawn subsidy? [theses: BTC-CRYPTO, NBIS, ANT, NET]
 - **[sync 2026-12-08] Filing, financing, China caps**: (1) Does Nvidia file the 10-Q by 9 Dec without restatement, and what does it say about the Taiwan controlled-product re-check? (2) How much of NBIS's $40–45B 2027 plan is prepayment/ABS-funded after BI's −40% financing-led cut? (3) Does MATCH pass in the blanket DUV + TSV form, and does SK hynix disclose a Wuxi node plan or Solidigm IPO date? (4) Does Marvell say anything on Cloudlight's future?- **NBIS event sweep (2026-12-07):** Gili says the Q3 slips are not structural and the path is months or weeks, with no active-MW figure against the LOW >20% and CLOSE >30% power legs. Nick restates Meta's up-to-$15B purchase commitment at pre-agreed prices (CLOSE is an amendment down or a failure to draw) and describes 2027 funding as prepayments plus asset-backed financing of the Microsoft and Meta contracts, not as GPU-collateral debt. UBS the next day: no NVIDIA guarantees, backstops or revenue share. Test = `$transcript NBIS --event 821452` and `$transcript NBIS --event 821453`. [theses: NBIS, CRWV, NVDA]
 - **MRVL event sweep (2026-12-07):** Murphy is moving dedicated UALink switch silicon onto Ethernet and says UALink may persist as a protocol over Ethernet (CLOSE leg 4 is UALink winning ≥50% of CY28 rack commitments and the XConn/ESUN hedge failing). The Google warrant is unvested at quarter-end; Trainium units and a Celestial tape-out date are absent; Celestial CPO is described with orders and a path to a $1B run-rate next year. Lumentum exchange is 4.5 shares, close targeted by end-2027. Test = `$transcript MRVL --event 740045`. [theses: MRVL, LITE]
 - **CRWV event sweep (2026-12-07):** Agrawal says the 2025 interruptible $6B NVIDIA capacity contract was fully interrupted and reallocated, and that there are no current data-center capacity backstops. Hopper and Ampere re-contracting is described at 30–50% higher ASP than the first contracts (HIGH re-rent leg is a named Hopper cluster at >70% of the original rate). Test = `$transcript CRWV --event 808358`. [theses: CRWV, NBIS, NVDA]

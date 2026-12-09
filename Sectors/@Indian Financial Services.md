@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 sector: Indian Financial Services
@@ -32,6 +32,8 @@ India's financial services sector is unusual among EM peers for having been shap
 
 ## Competitive dynamics
 
+EAAA’s first [post-listing quarterly release](https://nsearchives.nseindia.com/corporate/EAAA_11112026133647_EAAAOutcome.pdf) puts September fee-paying assets at ₹49,164 crore, up from ₹38,552 crore a year earlier. That is the better starting point for comparing a fund manufacturer with a distributor: a commitment may enter the headline AUM figure before it earns the same fee as invested capital, and a single institutional ticket can support reported growth without establishing that the next vintage will raise at the same fee. For listed managers we would reconcile opening fee-paying assets, subscriptions, deployment, realisations and the effective management-fee rate before attributing a change in earnings to pricing power.
+
 Indian financial services sits at the intersection of five overlapping competitive layers, each with distinct pricing power trajectory:
 
 | Sub-sector | Top 3-5 players | Structure | Pricing power (direction) |
@@ -50,7 +52,7 @@ Indian financial services sits at the intersection of five overlapping competiti
 
 **Mutual fund industry economics remain a near-utility**, but competition has shifted from alpha generation to distribution and product innovation. Index funds/ETFs grew to ~16% of AUM (from <5% in 2019); Bharat Bond ETF at 0.01% expense ratio defines the floor. Active equity managers compete on SIP persistency (SIP folios >8 crore, 21% YoY inflow growth) and tier-2/3 penetration. P/E multiples for listed AMCs (Nippon, HDFC AMC, UTI) had compressed from 2021 peaks of 50-70× toward 35-45× by April 2026 as the "fee compression" narrative took hold, but the volume compounding has more than offset. The fee narrative became regulation on 1 April 2026, when SEBI's new MF regulations cut the largest equity schemes' expense cap from 1.05% to 0.95% and the cash brokerage ceiling to 6 bps with any excess borne by the AMC, so the 10-15 bps average charge cut SEBI expects lands on margins in a year when SIP inflows have stopped growing. AUM/GDP ratio rose from 12.6% (2015) to 33% (2025), structural secular growth that has ~15 years of runway based on developed-market ratios.
 
-**Alternatives / AIF is where pricing power is most durable and also most contested.** EAAA's GP model (direct management of CDPQ's $1.3B, institutional LPs) generates management fees on committed capital regardless of deployment cycle: recurring, decade-duration revenue. Wealth-led AIF sourcing (360 ONE) monetizes HNI allocation decisions and scales via acquisitions (UBS India ₹3.07bn, Batlivala & Karani ₹1,884 cr). Both compound fast; the question is whether they converge (360 ONE building GP capability; EAAA ever needing India wealth distribution) or bifurcate permanently. Global alt managers (KKR, Blackstone, TPG) are increasing India deployment: KKR's Asia credit raise closed at $2.5B in January 2026 ($1.8B in Asia Credit Opportunities Fund II plus $700M of SMAs), but have historically preferred to partner with local GPs rather than build Indian teams from scratch. The EAAA listing in November 2026 (₹1,200 crore OFS at ₹1,665, 4.17× subscribed, QIB 13.79×, Norges Bank and Schroders in the book) gave the GP model its first clean public mark at ₹10,765 crore, ~41× FY26 PAT of ₹265 crore, and the first post-listing results showed fee-paying AUM of ₹49,164 crore (+28% YoY) and a 29.4% Q2 ROE.
+**Alternatives / AIF is where pricing power is most durable and also most contested.** EAAA's GP model (direct management of CDPQ's $1.3B, institutional LPs) earns recurring management fees under fund-specific terms; deployment, exits and the step-down after an investment period determine the fee base. Wealth-led AIF sourcing (360 ONE) monetizes HNI allocation decisions and scales via acquisitions (UBS India ₹3.07bn, Batlivala & Karani ₹1,884 cr). Both compound fast; the question is whether they converge (360 ONE building GP capability; EAAA ever needing India wealth distribution) or bifurcate permanently. Global alt managers (KKR, Blackstone, TPG) are increasing India deployment: KKR's Asia credit raise closed at $2.5B in January 2026 ($1.8B in Asia Credit Opportunities Fund II plus $700M of SMAs), but have historically preferred to partner with local GPs rather than build Indian teams from scratch. The EAAA listing in November 2026 (₹1,200 crore OFS at ₹1,665, 4.17× subscribed, QIB 13.79×, Norges Bank and Schroders in the book) gave the GP model its first clean public mark at ₹10,765 crore, ~41× FY26 PAT of ₹265 crore, and the first post-listing results showed fee-paying AUM of ₹49,164 crore (+28% YoY) and a 29.4% Q2 ROE.
 
 ## Product level analysis
 
@@ -116,6 +118,8 @@ Indian financial services sits at the intersection of five overlapping competiti
 
 ## Investor heuristics
 
+[AMFI recorded ₹32,160 crore of SIP contributions in October](https://www.amfiindia.com/mutual-fund). These are gross scheduled mutual-fund purchases; redemptions, the retail versus institutional mix and managers’ fee schedules sit between that number and earnings. A persistent rise in SIP contributions alongside falling net subscriptions or fee yield would weaken the earnings argument even as more households invest, and offers no direct evidence on the economics of EAAA’s private funds.
+
 **Consensus view (formed April 2026; December 2026 movement noted inline):**
 - *Indian financials are a long-duration structural compounder*. SIP flows, demographic middle-class formation, and digital distribution are priced as 10-15 year tailwinds. This supports premium multiples on AMCs (HDFC AMC ~40-50× P/E), insurers (HDFC Life 69.6× P/E), and private banks (HDFC Bank 16.2× P/E, 45% premium to peer median).
 - *Scale-based regulation favors top-10 in every sub-sector*. Middle-tier compression is widely accepted; consolidation is expected and priced.
@@ -169,3 +173,6 @@ Indian financial services sits at the intersection of five overlapping competiti
 
 ### 2026-12-02
 - Refreshed: EAAA listed Nov 2026 at ₹10,765cr (~41× FY26 PAT, ~27% above pre-IPO mark), Nido closed (₹581cr to EFSL), RBI hiked to 5.50%, SIPs plateaued ~₹32k cr, H1 2026 India PC deployment -61% with overseas LPs 68%→26%; Mental Models populated — sector view weakened: financialisation flows and foreign LP rotation both underdelivered, GP mispricing now closed at subsidiary level.
+
+### 2026-12-09
+- EAAA interim results and AMFI: separated recurring fee assets, commitments and gross SIP collections — fundraising strength better evidenced than fee pricing.

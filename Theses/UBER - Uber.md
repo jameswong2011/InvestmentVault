@@ -15,7 +15,7 @@ quartr_id: 5981
 
 ## Summary
 
-Capital-light platform monopoly disguised as a rideshare company. At ~$66 (~$135B market cap), ~34% below the October 2025 ATH ($100 close) and under the $77.60 200-day, despite record results: $10.1B TTM FCF (6.5% yield), 20%+ gross bookings growth, expanding margins in every segment. At ~19.6x FY2026E earnings and a PEG below 1.0, the market still prices a mature utility rather than an accelerating multi-sided platform: the $70→$76 bounce has fully retraced to ~$66, below the $70 Aug-6 print, so the de-rating of duration has resumed rather than been repaired. Uber One (46M members), $2.5B+ advertising run-rate, and asset-light AV strategy (25+ partnerships across 10+ live cities, $1.25B Rivian deal for 50,000 exclusive robotaxis) create structural advantages not reflected in the price. Key debate: whether Uber's AV distribution strategy entrenches dominance or vertically integrated players (Waymo, Tesla) bypass the platform.
+Uber’s Q3 adjusted EBITDA reached 5.0% of gross bookings from 4.5% a year earlier, but non-GAAP operating profit was a lower 3.9%; we underwrite the spread between what riders pay and what the platform must return to drivers, fleets, insurers and regulators rather than a permanent software margin on autonomous miles. At $62.38 on 8 December against the note’s $3.36 FY26 non-GAAP EPS assumption, the illustrative multiple is ~18.6×. [Uber Q3 results, 4 November](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/)
 
 ## Key Non-consensus Insights
 
@@ -171,6 +171,11 @@ This orchestration position becomes more valuable, not less, in an AV future, be
 
 ## Key Metrics
 
+**9 December review.** [UBER price history](https://finance.yahoo.com/quote/UBER/history/): USD 62.38 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/UBER/financials/), twelve months to 2026-09-30: operating revenue USD 56.5bn, operating income USD 7.03bn (12.4% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/UBER/cash-flow/) was USD 10.4bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $65.96 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
@@ -202,6 +207,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 
 ## Bull Case
 
+Trip pooling across delivery, human drivers and autonomous fleets can increase utilisation and reduce pickup time; an AV partner that routes additional supply through Uber can use that distribution without Uber buying the vehicles. The test is contribution per trip after fleet incentives, not the number of cities announced.
+
 - **Platform monopoly at utility pricing:** PEG below 1.0 on $10B annual FCF: the market prices Uber as a mature utility despite 35% EBITDA growth and 20%+ bookings growth, an anomaly for a dominant platform compounder
 - **AV distribution platform wins regardless of technology winner:** 25+ partnerships across 7 cities mean Uber benefits from AV adoption without bearing development risk; the "Android of autonomy" strategy favours the platform over any single vertically integrated player
 - **Uber One creates irreplicable multi-modal lock-in:** 46M members with 4x spend uplift and 60% of Delivery bookings create behavioural stickiness that no single-modal competitor (Lyft or DoorDash) can replicate
@@ -212,6 +219,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 
 ## Bear Case
 
+A high-density city is also where an AV owner has the strongest reason to acquire demand directly. If Uber must fund minimum revenue guarantees, infrastructure or fleet investment to retain allocation, a conventional ride-share EPS multiple overstates how asset-light marginal supply will be.
+
 - **Waymo disintermediation is a when-not-if risk:** Waymo's independent expansion (Dallas, D.C., Miami without Uber) signals decreasing dependence on Uber's demand platform; at sufficient fleet scale, Waymo's own app may generate enough demand to bypass Uber
 - **Worker classification is existential in tail scenarios:** EU Platform Workers Directive, FTC surveillance pricing probe, California AG investigation, and congressional scrutiny could force reclassification in major markets, increasing costs 20-30%
 - **Insurance reserves are an opaque risk:** Growth from $2.7B to $3.3B with undisclosed actuarial assumptions creates potential for adverse reserve development, particularly as AV rides create novel liability frameworks
@@ -221,6 +230,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 - **Tesla robotaxi wildcard:** Tesla's unsupervised Austin fleet (~10 Model Ys, expanding geofence, Cybercab production starting April 2026) represents a faster-than-expected progression. If Tesla's camera-only approach works at scale and its fleet of millions of consumer vehicles becomes ride-hailable, it would represent a category disruption that Uber's partnership model cannot address: Tesla would be the first AV player with both the technology and the fleet to bypass Uber entirely
 
 ## Catalysts
+
+Compare partner and directly distributed AV trips, capital commitments per deployment and segment contribution on a consistent basis; Q4 bookings guidance of $63.25–65.25bn is a forecast, not completed rides. No registered trigger section.
 
 - **Q1 2026 earnings release (May 6, 2026, after close):** First quarter to reflect the Uber Autonomous Solutions launch, Uber One benefit changes, Rivian deal announcement, and WeRide Dubai commercial launch; will reveal bookings trajectory, AV partnership economics, and post-benefit-reduction Uber One retention
 - **Uber One membership update** above 50M: Would validate that benefit reductions haven't impaired growth trajectory
@@ -364,3 +375,6 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (AV, ad
 
 ### 2026-12-03
 - Metrics synced: 3 clusters updated across 5 locations in 2 sections (all via refreshed Key Metrics table) (EV/Revenue input via stockanalysis.com, per Numbers refresh). Largest: Stock Price / Market Cap reconciled across 2 locations. Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Q3 adjusted EBITDA/bookings rose to 5.0% — unchanged; economics retained per autonomous trip remain unreported.

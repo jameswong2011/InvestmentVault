@@ -16,7 +16,7 @@ quartr_id: 12530
 
 ## Summary
 
-World's largest independent compound semiconductor epitaxial wafer manufacturer: the only scaled provider spanning all major III-V material systems (GaAs, InP, GaN, GaSb) across three deposition platforms (MBE, MOCVD, CBE). SiPh foundries cannot generate their own light, creating structural demand for III-V laser sources that IQE supplies from its Western (UK/US) base. Evaluate primarily as an M&A special situation overlaid on a structural InP demand story: formal UK Takeover Code offer period active since September 2025, board negotiating non-binding bids while separately marketing Taiwan operations for sale. Stock surged from 4.7p (November 2025) to a ~52.5p April-2026 peak (>1,000% at the high) and now trades at ~28.1p, ~30% below analyst consensus (~40p) and below the peer EV/Revenue band (Win Semi 6.7x / Coherent 6.9x). Standalone financials remain fragile: five years of revenue decline, quarterly covenant waivers, margins a fraction of competitors'. Risk/reward finely balanced between strategic acquisition value and severe downside if the review fails.
+IQE ended its strategic review and formal offer period with the MACOM-backed financing in April. The November trading update now points to >40% revenue growth, adjusted EBITDA in the mid-teens of millions of pounds, £41.5m cash and no bank debt; at 26.3p on 8 December and ~1.33bn shares, equity is ~£350m, or ~£308m less disclosed cash before other claims. The investment stands on photonics utilisation and cash generation, not a pending takeover bid. [Review conclusion](https://www.iqep.com/media/press-releases/2026/conclusion-of-strategic-review/) · [17 November trading update](https://www.iqep.com/media/press-releases/2026/trading-update-2/)
 
 ## Key Non-consensus Insights
 
@@ -26,14 +26,14 @@ World's largest independent compound semiconductor epitaxial wafer manufacturer:
 
 - **The global InP supply gap validates scarcity pricing.** Demand projected at 2M pieces (2025) against production capacity of only 600K, a 70% shortfall. LandMark Optoelectronics trades at ~$4.77B market cap on ~$60M trailing revenue (~79x revenue), demonstrating the extreme multiples the market assigns to InP capability when paired with growth.
 
-- **The Taiwan sale and defense demand acceleration could transform IQE into a pure-play Western defense/photonics company at the exact moment sovereign supply chain demand is accelerating.** Taiwan sale proceeds fully repay the HSBC facility and convertible loan notes; the remaining UK/US operations (defense GaN, InP photonics, microLED) become a cleaner acquisition target. H2 2025's beat was partly driven by faster-than-expected US defense funding releases. Trade-off: Taiwan contributed meaningfully to H2 revenue recovery, so the remaining entity would be smaller.
+- The former Taiwan-sale scenario is retired. Without disposal proceeds or a live bid, returns depend on factory utilisation, product mix and demand from qualified photonics and defence programmes.
 
 - **At ~28.1p, the stock has retraced ~46% from the ~52.5p April print and ~61% from the 72.9p June high; the M&A premium that justified the position at 19p has largely re-deflated, and at ~1.5x the 19p entry it is no longer stretched against peers.** EV/Revenue has fallen back below Win Semiconductors (6.7x) and Coherent (6.9x). Analyst consensus remains ~40p; the stock now trades ~30% below it.
 
 ## Outstanding Questions
 
-1. Will the strategic review produce a firm offer, and at what price? At ~28.1p, a bid clearing ~60-80p now implies +114-185% upside (wider than at 38.8p or 46.6p); with the review closed and MACOM choosing a stake over a bid, who has the strategic rationale AND balance sheet to pay that?
-2. Taiwan sale valuation: what multiple do the Taiwan operations command? Does the transaction close the balance sheet gap entirely, or does a residual debt position remain?
+1. What standalone operating margin and cash conversion can the expanded share base support without a takeover premium?
+2. Can the retained Taiwan business earn its cost of capital through a handset cycle without reducing the cash available for photonics investment?
 3. Post-Taiwan-sale, can the remaining UK/US business achieve standalone profitability? H1 2025 UK/US operations alone were unprofitable.
 4. How much InP epiwafer demand will IQE actually capture from the CPO/SiPh buildout? Coherent's new 6-inch InP platform, IntelliEPI's CHIPS-funded expansion, and the Eindhoven 6-inch InP fab (EUR 150M, operational 2028) are all adding III-V capacity.
 5. What is the real impact of China's gallium (98% of global primary production) and indium (59%) export controls on IQE's input cost structure?
@@ -135,6 +135,11 @@ Silicon photonics is on the cusp of a significant growth surge as data centers s
 
 ## Key Metrics
 
+**9 December review.** [IQE.L price history](https://finance.yahoo.com/quote/IQE.L/history/): GBp 26.30 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/IQE.L/financials/), twelve months to 2026-06-30: operating revenue GBP 117m, operating income GBP -18.7m (-16.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/IQE.L/cash-flow/) was GBP -11.5m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $28.10 | Up ~500% from Nov 2025 low of 4.7p; ~30% below analyst consensus (40p) |
@@ -142,11 +147,11 @@ Silicon photonics is on the cusp of a significant growth surge as data centers s
 | EV/Revenue | ~5.6x | Below peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p; cell not refreshed at 28.1p (FMP field null) |
 | FY2025 Revenue | ~£97.3M | Upper end of £90-100M guidance; five consecutive years of decline from FY2020 peak |
 | Adj. EBITDA | ~£2.0M | Returned to positive after H1 2025 was -£0.4M; vs Win Semi ~33% margin |
-| Net Debt | ~£70M | Quarterly HSBC covenant waivers required; CLNs maturing 2026 |
+| Bank debt and cash | No bank debt; £41.5m cash | 17 November trading update; not an assertion that lease liabilities or all other claims are zero. |
 | Cash | £15.6M | As of 31 December 2025 |
 | Analyst Target Range | 20-61p | Consensus ~40p; stock is ~30% below consensus |
 | 52-Week Range | 4.66p – 72.90p | ~61% below the 72.9p June high; lower third of the range |
-| Status | Under strategic review | Offer period active; negotiating non-binding bids; Taiwan sale in progress |
+| Strategic review | Concluded 27 April 2026 | Formal offer period ended. No active tender price. |
 
 ## Management and culture
 
@@ -154,7 +159,9 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 
 ## Bull Case
 
-- Strategic review delivers a bid at 60-80p+ reflecting strategic premium for Western III-V epitaxy capability; the InP supply gap (70% shortfall) and NVIDIA's $4B dual-vendor investment validate scarcity pricing
+At a £15m illustrative adjusted EBITDA midpoint, equity less disclosed cash is roughly 20.5× that measure before lease and other adjustments. Higher utilisation at existing fabs can bring that multiple down if customer orders convert to shipments and operating cash without another dilutive raise.
+
+- A new approach for the business is an unpriced upside scenario only; the former sale process no longer supports a price target.
 - Taiwan operations sale eliminates balance sheet risk, repays HSBC facility and CLNs, transforms IQE into a pure Western defense/photonics company with a cleaner acquisition profile
 - CPO/SiPh inflection 2026-2027 creates structural demand growth for InP/GaAs epiwafers that flows directly to IQE as the sole independent Western multi-material epi supplier
 - Defense spending acceleration continues: GaN RF for radar, satellite, and electronic warfare has national security barriers to entry favoring IQE's UK/US footprint
@@ -163,17 +170,21 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 
 ## Bear Case
 
-- At ~52p (EV/Revenue ~6.1x), the stock has rallied past analyst consensus and trades at approximate peer multiples; the valuation discount that defined the M&A special situation has largely evaporated
-- If the strategic review fails to produce a bid, downside is severe: standalone profitability is unproven, the balance sheet remains stressed, and the stock was 4.7p just five months ago
+MACOM financing removed the near-term banking crisis but also expanded the share count. A faster InP epitaxy ramp may require growth capex before the customer qualifies delivered wafers, leaving the return to existing shareholders below reported EBITDA growth.
+
+- At the historical ~52p high (then ~6.1× EV/revenue), the stock had rallied past analyst consensus and trades at approximate peer multiples; the valuation discount that defined the M&A special situation has largely evaporated
+- Weak standalone cash generation would damage the valuation even with no immediate bank refinancing requirement.
 - Coherent's 6-inch InP platform, IntelliEPI's CHIPS-funded expansion, and the Eindhoven fab are all adding III-V capacity; IQE's scarcity premium may erode over 2-3 years
 - Extreme customer concentration on the Apple/Lumentum VCSEL supply chain, where Coherent is an increasingly formidable alternative supplier (Apple awarded Coherent a major Face ID VCSEL contract)
-- Taiwan sale removes a significant revenue-generating operation (H2 2025 handset recovery contributed meaningfully), potentially leaving subscale UK/US operations
+- Continued Taiwan exposure leaves part of revenue tied to handset and customer inventory cycles.
 - Win Semiconductors at 50%+ GaAs foundry share with 33% EBITDA margins reveals the structural scale gap; even an acquired IQE would require heavy investment to reach competitive margins
 - China's export controls on gallium (98% of global primary production) and indium (59%) create upstream input cost risk that IQE cannot easily mitigate
 
 ## Catalysts
 
-- **Strategic review conclusion**: firm bid announcement or lapse of offer period (timeline uncertain; Lazard advising)
+Watch the full-year audited cash bridge and margin on the higher production volume. There is no live bidder deadline or registered trigger section; renewed takeover speculation needs a new issuer disclosure.
+
+- **Former bid catalyst resolved:** the board ended the review without a takeover in April; next test is the audited FY26 trading and cash outcome.
 - **Taiwan operations sale**: completion and proceeds deployment; critical for balance sheet de-risking
 - **FY2025 audited results**: expected ~May 2026; will reveal margin trajectory and order book visibility
 - **CPO volume deployment**: Broadcom Bailly, NVIDIA Spectrum-X/Quantum-X CPO, TSMC COUPE driving InP epiwafer orders through 2026-2027
@@ -183,12 +194,12 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 
 ## Risks
 
-1. **Takeover failure**: If the strategic review produces no firm bid, the stock faces significant downside; the 4.7p November 2025 level represents the market's assessment of standalone value without M&A optionality
-2. **Balance sheet**: Net debt ~£70M with quarterly HSBC covenant waivers; £18M CLNs maturing 2026; Taiwan sale proceeds are essential but not guaranteed
+1. **Execution without a bid:** the equity now bears standalone operating risk; the November 2025 distressed price is not comparable without adjusting for new shares and cash.
+2. **Balance sheet:** bank debt was eliminated and £41.5m of cash reported in November; capex, customer qualification and cash conversion, rather than a required Taiwan sale, determine how long the funding lasts.
 3. **Customer concentration**: Apple/Lumentum VCSEL chain is the revenue anchor; Coherent's growing VCSEL capability and Apple's direct engagement with Coherent represent a secular competitive threat
 4. **Scale disadvantage**: Win Semi at 50%+ share with 33% margins vs IQE's 2%; the competitive gap is structural, not cyclical, and persists regardless of end-market growth
 5. **New III-V capacity**: Coherent's 6-inch InP platform, IntelliEPI's CHIPS-funded expansion, and the EUR 150M Eindhoven fab could erode IQE's scarcity premium over 2-3 years
-6. **Valuation at ~28.1p**: Stock is ~30% below analyst consensus (~40p) and below the Win Semi 6.7x / Coherent 6.9x EV/Revenue band (~3.8x market cap to FY2025 revenue); the discount reflects standalone and dilution risk with the M&A leg dead, rather than a reopened special-situation entry
+6. **Valuation at ~28.1p**: At that historical mark the stock was ~30% below the then ~40p consensus and below the Win Semi 6.7x / Coherent 6.9x EV/Revenue band (~3.8x market cap to FY2025 revenue); the discount reflects standalone and dilution risk with the M&A leg dead, rather than a reopened special-situation entry
 7. **Gallium/indium supply risk**: China's export controls on primary feedstock (98% Ga, 59% In) create upstream cost and availability risk
 8. **Post-Taiwan-sale revenue gap**: Remaining UK/US operations may be subscale and unprofitable as a standalone entity
 
@@ -337,3 +348,6 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]]. Gate 1 passes (InP/Ga
 
 ### 2026-12-03
 - Metrics synced: 2 clusters updated across 9 locations in 6 sections (all via refreshed Key Metrics table). Largest: Stock Price reconciled across 7 locations. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- April review termination and November trading upgrade: replaced stale takeover premise with standalone earnings and cash test — unchanged; accelerated growth still needs cash conversion.

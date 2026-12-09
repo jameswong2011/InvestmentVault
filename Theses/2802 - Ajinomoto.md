@@ -30,7 +30,7 @@ quartr_id: 15806
 
 ## Summary
 
-Ajinomoto is a hidden ~95%-share monopoly on ABF dielectric film (the single material that gates every CoWoS / Foveros / EMIB / SoIC / I-Cube advanced-packaging substrate globally), buried inside a ¥1.6T consumer-staples food + amino-acid conglomerate that the market values on a ~27× trailing (~30× forward) P/E, a modest premium to the 20-25× Japanese food peer band and well short of a semi-monopoly multiple. The Electronic Materials segment booked FY2025 sales of ¥100.7B (+31% YoY) at >50% operating margin and contributed ~30% of consolidated business profit despite being <7% of consolidated revenue. The segment has gone from invisible to financially material in two years on AI substrate body-size growth, and the inflection is still in inning 3-4. Sell-side already knows ABF exists; the non-consensus angle is that the segment's standalone EBIT is now compounding 35-50% annually inside a parent whose narrative, capital allocation, and equity story are still 75% controlled by the food business, meaning the segment's economics are systematically under-modeled by both food analysts (who treat ABF as a small contributor to a defensive staple) and semi analysts (who can't own Ajinomoto cleanly because 70% of revenue is MSG and broth). Three credible competitive entrants (Hanwha E-ssential's HBF launching 2026, Sekisui Chemical SAP build-up film at ~5% share, glass substrates at TSMC R&D) plus single-facility Kawasaki seismic risk cap the conviction at MEDIUM; the pullback to ~¥4,385 from ¥5,269 in May leaves the stock inside the ¥4,288-4,939 sell-side range (Morningstar fair value ¥8,178) and has partly reopened the SOTP arbitrage the rally had absorbed, so this is a 3-5 year compounder bet on a structurally tightening AI-substrate cycle, not a 12-month re-rating trade.
+9 December 2026. Ajinomoto raised its FY3/27 group business-profit outlook from ¥202B to ¥210B in November. ABF pricing can lift the return on an existing coated-film line faster than volume grows, but the group guide also contains food and healthcare; it is not a disclosure of film margins [Company disclosure](https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111116/teaserItems1/01/linkList/01/link/FY26-2Q_Results_E.pdf#page=1). The opportunity remains a high-share dielectric franchise inside a food conglomerate: more package area and build-up layers can raise film consumption per accelerator, but the competitive break is a substitute dielectric qualified at a large substrate customer, not a change in the core material.
 
 ## Key Non-consensus Insights
 
@@ -230,6 +230,11 @@ This directionally insulates Ajinomoto's ABF franchise from the 2030+ glass-subs
 
 ## Key Metrics
 
+**9 December review.** [2802.T price history](https://finance.yahoo.com/quote/2802.T/history/): JPY 4,337 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/2802.T/financials/), twelve months to 2026-09-30: operating revenue JPY 1.68tn, operating income JPY 212bn (12.6% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |---|---|---|
 | Market Cap | ~¥4.17T | 2 Dec 2026; stock ~¥4,385; ~957M shares outstanding |
@@ -291,6 +296,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (the fe
 
 ## Bull Case
 
+At ¥4,337 on 8 December the note’s ¥140 EPS assumption implies 31× earnings. The premium requires electronic materials to add enough profit to reprice the entire food conglomerate; an accelerating film line with flat group earnings does not satisfy that test.
+
 A genuine 2-3× equity return scenario over a 3-5 year horizon, not impossible given the segment trajectory, but requires several structural conditions to hold simultaneously:
 
 **Mechanism**: Electronic Materials segment compounds at 30-40% annual revenue growth for FY2025-2028 (consistent with current run-rate +31% YoY and AI substrate body-size scaling), expanding from ¥101B FY2025 to ¥250-300B by FY2028. Segment operating margin holds at 50-55% (consistent with FY2025 entry margin and continued AI-class mix shift), driving FY2028 segment operating profit to ¥125-165B. At that scale, Electronic Materials is the dominant earnings driver of consolidated Ajinomoto (vs ¥55B FY2025), and the conglomerate-multiple discount partially closes.
@@ -351,6 +358,8 @@ The directional point survives even at 25-30% realization: by FY2030, ABF is the
 
 ## Bear Case
 
+A permanent glass core can still carry build-up dielectric. [DNP’s ¥43B Kuki project](https://www.global.dnp/en/news/detail/2026/12/03/) targets FY2030 volume, not 2028; it is neither TSMC’s commercial roadmap nor a rival dielectric qualified at Ibiden.
+
 A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry or end-demand reset:
 
 **Mechanism 1 (Competitive: Hanwha)**: Hanwha E-ssential HBF qualifies at Simmtech for SK Hynix HBM-base-die substrate by H2 2027 + at Korean substrate vendor Samsung Electro-Mechanics by H1 2028, taking 8-12% global share within 2-3 years of commercial launch. Ajinomoto market share drops from 95% to 83-87% by FY2029. The visible competitive entry breaks the monopoly-multiple narrative: segment operating margin compresses from 50%+ to 38-42% as Ajinomoto absorbs pricing concessions on Korean-domestic accounts and lowers ASP on substrate-vendor contracts to retain Western share. Electronic Materials operating profit growth flatlines or compresses; consolidated business profit growth reverts toward food-segment cyclicality (~3-5% annually). Equity multiple compresses to ~28-32× P/E (closer to food peer multiples).
@@ -370,6 +379,8 @@ A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry
 **Probability assessment**: combined bear-mechanism probability 20-30% over 3 years; tail catastrophic ~5%.
 
 ## Catalysts
+
+HIGH: confirm >¥150B electronic-materials sales, >50% margin and the H2 2027 Hanwha qualification condition. Neither the rival-qualification plus margin LOW rule nor TSMC volume/≥10% competing-film share CLOSE rule is verified. Compare serial production purchase orders for the film itself.
 
 | Date / window | Event | Direction | Significance |
 |---|---|---|---|
@@ -560,3 +571,6 @@ A 30-40% drawdown scenario over 18-36 months, driven by either competitive entry
 
 ### 2026-12-03
 - Metrics synced: 3 clusters updated across 7 locations in 3 sections (all via refreshed Key Metrics table). Largest: Stock Price reconciled across 4 locations. Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Underwriting review: group guide raised; glass-core capex does not demonstrate film replacement — conviction unchanged.

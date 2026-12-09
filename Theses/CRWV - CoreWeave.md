@@ -15,7 +15,7 @@ quartr_id: 20310
 
 ## Summary
 
-CoreWeave is the cleanest equity proxy for the bet that hyperscaler AI capex cannot keep pace with foundation-lab training demand through 2027, and that NVIDIA will systematically redistribute allocation to non-hyperscaler operators to keep the cloud layer fragmented. The operating story is best-in-class (56% adj EBITDA margin Q1 2026, $99.4B backlog, first IG-rated GPU-collateralized debt). The non-consensus question is whether the business is a structurally independent compounder or a high-quality levered derivative on NVIDIA chip economics and a 3-counterparty hyperscaler capex cycle. Consensus prices it as the former; the analytical evidence (67% Microsoft revenue, $40B+ in new commitments in a single quarter from Meta + Anthropic, NVIDIA's 13% equity stake, $46B liabilities against $3.3B equity) favours the latter. The position is sized around credit risk and counterparty disclosure cadence, not the AI demand story.
+CoreWeave raised 2026 sales guidance to $13.0–13.3bn, but also guided to $37–39bn of capex and $1.05–1.15bn of interest expense in Q4 alone. At $44.87 on 8 December the underwriting question is whether the spread between signed rent and all-in capital cost survives refinancing; the $132.5bn September backlog includes estimates beyond accounting RPO and depends on delivery and availability. We cover CoreWeave as a comparator to held Nebius, not as a live position. [Q3 results and backlog definition](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/)
 
 ## Key Non-consensus Insights
 
@@ -109,11 +109,16 @@ September 2026 operating colour: $5B revenue milestone with GB300 NVL72 (6.5× D
 
 ## Key Metrics
 
+**9 December review.** [CRWV price history](https://finance.yahoo.com/quote/CRWV/history/): USD 44.87 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/CRWV/financials/), twelve months to 2026-09-30: operating revenue USD 9.89bn, operating income USD -76m (-0.8% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/CRWV/cash-flow/) was USD -20.4bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$28.4B | Refreshed 2 Dec 2026; the $43-200 12-month analyst target range dates from Mid-Q2 2026 and predates the credit-led de-rating, so it brackets the current cap loosely |
-| EV/Revenue (FY26E) | ~6.5x ($59B equity + $21.6B debt - $1.6B cash = $79B EV / $12-13B FY26 revenue) | Premium to AWS/Azure-comp (3-5x) but discount to early Snowflake-comparable hypergrowth (12-15x) |
-| Revenue Growth (FY25→FY26E) | $5.13B → $12-13B = +134-153% | Q1 2026 +112% YoY; backlog 17x current revenue suggests multi-year continuation |
+| EV/Revenue (FY26E) | Prior 6.5× sensitivity retired | Earlier numerator used $59bn equity and pre-expansion debt; use same-date borrowings, cash and share count against $13.0–13.3bn FY26 sales guidance. |
+| Revenue Growth (FY25→FY26E) | $5.13bn → $13.0–13.3bn (+153–159%) | FY26 is company guidance, not recognised revenue. |
 | Gross Margin (FY25) | 71.7% | Pre-D&A and pre-interest; the 56% adj EBITDA margin is post-SG&A but pre-D&A/interest |
 | Operating Margin (FY25) | -0.9% | Post-D&A; $2.5B+ annualized depreciation |
 | Net Margin (FY25) | -23% | Post-interest; interest expense ramping from $311M Q3'25 to $650-730M Q2'26 guide |
@@ -121,7 +126,7 @@ September 2026 operating colour: $5B revenue milestone with GB300 NVL72 (6.5× D
 | Debt / EBITDA (FY25 trailing) | $21.6B / $2.4B = 9.0x | Levered for a hypergrowth name; DSCR covenants reference contracted rates |
 | Total Liabilities / Equity | $46B / $3.3B = 14.0x | Aggressive even by REIT standards; vs. Equinix at ~2.5x |
 | Backlog Coverage | $99.4B / $12-13B FY26E revenue = ~8x | RPO-to-current-year multiplier; longest of any public AI infrastructure name |
-| NVIDIA Equity Stake | 13% ($4.7B at current price) | Up from 7% at IPO, 1.2% three years ago |
+| NVIDIA Equity Stake | 13% ($4.7bn at the earlier valuation snapshot) | Up from 7% at IPO, 1.2% three years ago |
 | Microsoft Concentration | 67% FY25 revenue | Management guides <50% by 2027 (mix-shift, not absolute decline) |
 
 ## Management and culture
@@ -129,6 +134,8 @@ September 2026 operating colour: $5B revenue milestone with GB300 NVL72 (6.5× D
 Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (neocloud offtake/SKU/power/siting is a high-frequency feed); Gate 2 fails after the 11 Aug 2026 Q2 print ($104B backlog, Meta +$21B, Jane Street $6B): the MW pipeline is the sell-side compounder narrative this thesis already disputes, not priced at ≤0. Grade conversion on [G-7]/[G-8]/credit. [MC-2] 15 Apr 2026 DEF 14A: Class B 10-vote, Intrator 38.70% / three founders ~73.6% of votes; FY25 cash bonus 100% of target on discretionary corporate performance; LTI four-year time-based RSUs, no ROIC/EPS/product-volume metric; 10b5-1 sales, not clustered open-market buys (0 Form 4 purchases in the prior six months). [MC-7] 2,189 employees 31 Dec 2025 (881 YE2024). Q2 converted ~+500 MW to 1.5 GW / 51 sites; COO Jain (Aug 2024, Oracle/Google/Amazon) is the ops professionalisation. Debt-funded pace is founder-duration fighting mechanism for conversion speed; leverage vs [[Theses/NBIS - Nebius Group]] is [G-8], not MC. [MC-6]/[G-10]: Core Scientific termination 30 Oct 2025 and Q1 2026 Microsoft delivery misses are the entropy the dual-class claim has not retired.
 
 ## Bull Case
+
+Scarcer financed supply supports rent on operating clusters. The positive case needs realised renewals on the same equipment after installation and debt service, since selling new compute at higher rates can reflect a more capable system instead of improved residual value for old GPUs.
 
 CoreWeave is structurally the best-positioned non-hyperscaler GPU operator in a market that is supply-constrained through at least 2027 and where the dominant customer cohort (hyperscalers + frontier labs) is signing 5-7 year take-or-pay contracts that lock in revenue visibility. The base case for 2030 is annualized revenue of $40-60B at adj EBITDA margins of 50-55%, implying $20-30B adj EBITDA, and a re-rating to specialty-REIT multiples (8-12x EV/EBITDA on stabilized operations) yields equity value of $160-360B vs. current $59B market cap.
 
@@ -143,6 +150,8 @@ The drivers that have to play out:
 
 ## Bear Case
 
+The prior 6.5× EV/sales illustration used $59bn of equity, $21.6bn of debt and a lower revenue guide; it is not a current multiple. Financing is a claim ahead of common equity even if all contracts perform; a delayed acceptance while debt draws continue is enough to cut the cash return without any fall in AI task demand.
+
 CoreWeave is a textbook late-cycle infrastructure-bubble vehicle whose business model assumes (a) NVIDIA chip economics hold up against custom silicon competition, (b) hyperscaler AI capex continues compounding at 30%+ annually for 4+ more years, (c) GPU rental rates do not compress faster than the DDTL amortization schedule, and (d) Microsoft / OpenAI / Anthropic / Meta all renew contracts in 2028-2031 without forcing rate compression. Each of these is contested, and the probability of all four holding simultaneously is structurally lower than the sum-of-parts narrative suggests.
 
 The drivers that break the thesis:
@@ -155,6 +164,8 @@ The drivers that break the thesis:
 **Downside scenario.** Revenue plateaus at $10-15B (vs. $30B target), gross margins compress to 50%, operating margins remain negative through 2028, debt refinancing happens at 200bps higher coupon, and equity dilutes 30-40% to service the next refinancing tranche. Outcome: -60-80% drawdown from $59B market cap to $15-25B over 18-24 months. Comparable to Nortel 2001-2002 trajectory: not a zero, but a permanent capital impairment for late-cycle entrants.
 
 ## Catalysts
+
+Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note’s pre-technology/infrastructure-cost basis, above the explicit <65% LOW condition. The vault cites secondary reports of Hopper renewals around par, but the [company’s 17 September pricing release](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx) describes new three-to-six-month commitments, not a named Hopper renewal against original rent. The Microsoft renewal and first Hopper re-rent at >70% need contract-specific evidence; the combined HIGH gate is unconfirmed and no covenant breach is inferred from an analyst capex cut.
 
 | Catalyst | Approximate timing | Direction |
 |---|---|---|
@@ -432,6 +443,9 @@ The drivers that break the thesis:
 - [[Research/2026-12-08 - NBIS CRWV - Nebius Auctions GPUs and Asks for Up to Half the Cash Up Front - news]] — The Inference 8 Dec: Nebius GPU auction with up to 50% cash up front; CRWV ~$40M/MW short-term rate, 130,000+ GPUs renewing at November rates
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: CRWV grouped with NBIS as funded neoclouds able to hold 2027 capex broadly flat
 - [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]] — Blockspace 8 Dec: Nebius SOFR+250 contract-backed facility vs CRWV SOFR+450 GPU-resale paper
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: CFO at Nasdaq conference — Ampere/Hopper pricing +30–50% q/q, qualified demand ~10x remaining 2027 capacity, some older GPUs contracted into a seventh year past depreciable life; Jane Street $3B at $60 vs $109 in April; new $4.3B term loan, backlog capital covered through 2027 [IR / transcript]
+- [[Research/2026-12-09 - NBIS CRWV - Crusoe Cloud GPU Price Increase - news]] — explainx.ai 8 Dec: Crusoe on-demand list +10–26% from 1 Dec (H100 $4.50, H200 $5.40, B300 $9.90; B200 newly listed $8.50) [tracker-reported, confirmed on vendor page]; list ≠ contract
+- [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
 
 ## Log
 ### 2026-11-26
@@ -788,3 +802,9 @@ The drivers that break the thesis:
 - [[Research/2026-12-08 - NBIS CRWV - Nebius Auctions GPUs and Asks for Up to Half the Cash Up Front - news]]: 130,000+ GPUs renewing at November rates make CRWV the direct test of short-term pricing after the first B300/GB300 monthly decline (−10%) — challenges — conviction unchanged (medium).
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]]: TrendForce groups CRWV with NBIS as funded, able to hold 2027 capex flat — supportive relative read — conviction unchanged (medium).
 - [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]]: Nebius SOFR+250 vs CRWV SOFR+450 confirms the funding-cost gap on management numbers — relative negative — conviction unchanged (medium).
+
+### 2026-12-09
+- Q3 results: backlog $132.5bn, delivery conditional; gross-margin LOW leg not met on the stated basis — unchanged; renewal economics remain unverified.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: vintage repricing and seventh-year contracts are evidence toward Open Questions 1 and 6 and evidence-touch the HIGH re-rent leg (>70% of original rate) without a disclosed re-rent ratio, so it does not fire; equity still raised well below April's strategic price — conviction unchanged.
+- [[Research/2026-12-09 - NBIS CRWV - Crusoe Cloud GPU Price Increase - news]]: peer Hopper list +15–26% (and SemiAnalysis's H100 1-yr contract index ~+70% y/y [1×]) challenges Insight #2's '50–70% spot decline' premise — flagged for reconcile; Trigger touch on HIGH conjunct #2 (Hopper re-rent >70%), directional, not satisfied — conviction unchanged (medium).
+- [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: BI's ~−41% 2027–30 neocloud capex cut citing financing first — sector build-pace negative, corroborates the 8 Dec BI note — conviction unchanged.

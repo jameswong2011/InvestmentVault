@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-The vault already reached a verdict on Camtek: [[Sectors/Advanced Semi Metrology]] (2026-05-27) flagged it as the "most contestable moat, highest China exposure" specialist priced "~33x, near KLA," arguing the multiple gap "should be wider." Since then the market did the work: CAMT has de-rated from a ~$190 spring peak / ~49x forward to ~$144 / ~37x forward on repeated "sell-the-news" pullbacks (down ~7% on Q1 results, down ~7.5% on a $105M order win). So the live question is no longer "is it overpriced" (that excess has largely bled off) but "is the HBM4-metrology tool-of-record franchise plus a hybrid-bonding option worth a roughly-KLA multiple on the single most China-concentrated, most cyclically-levered, most competitively-squeezed member of the process-control field." Within HBM 3D metrology Camtek holds a **qualification-gate-like lock** the "contestable specialist" label understates (tool of record at all three HBM makers, >$260M of committed 2026-27 orders, 2027 delivery discussions already underway), but that franchise sits on a business where China is 49% of revenue and rising, KLA is invading the high end (Morgan Stanley models Camtek HBM growth decelerating 31%→23% on KLA competition), Nova out-invests it from a larger base, and a thin recurring-revenue cushion makes it de-rate hardest in any digestion. Medium conviction: a genuinely strong niche franchise and a fair-not-cheap price, but a semi-cyclical you time, not a compounder you hold.
+Camtek reported $161.3m Q3 revenue and 51.1% non-GAAP gross margin, guided to about $180m in Q4 and offered an initial 2027 outlook above $800m, well ahead of the $663–716m forecasts cited in the older case. At $95.98 on 8 December, using roughly 51m diluted shares inferred from the Q3 non-GAAP earnings release gives about $4.9bn of equity, or ~6.1× the $800m sales floor before net cash, not the July trading multiple. [Camtek Q3 results, 4 November](https://www.camtek.com/news-and-events/camtek-announces-results-for-the-third-quarter-of-2026/) [[Sectors/Advanced Semi Metrology]]
 
 ## Key Non-consensus Insights
 
@@ -89,12 +89,17 @@ Camtek sits in **advanced-packaging process control**, the inspection + 3D-metro
 
 ## Key Metrics
 
+**9 December review.** [CAMT price history](https://finance.yahoo.com/quote/CAMT/history/): USD 95.98 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/CAMT/financials/), twelve months to 2026-09-30: operating revenue USD 544m, operating income USD 126m (23.2% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |:---|:---|:---|
 | Market Cap | ~$4.4B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
 | Enterprise Value | ~$6.26B | Net cash ~$362M (~$670M cash − ~$488M convertibles) |
 | EV/Revenue | ~14.6x | On ~$499M TTM revenue |
-| Forward P/E | ~26.3x | NTM; on rising 2027 estimates (consensus $663M, MS $716M) |
+| Forward P/E | ~26.3x | Historical NTM estimate; November management outlook above $800m supersedes those revenue forecasts |
 | Trailing P/E | ~192x | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
 | EV/EBITDA | ~249x | ~$130-140M EBITDA TTM |
 | Revenue Growth | +15.6% | $429M (FY24) → $496.1M (FY25) → ~$560-570M (FY26E implied by H2 >25% vs H1) |
@@ -113,6 +118,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (advanced-
 
 ## Bull Case
 
+High-bandwidth memory and advanced packaging can lift inspections per wafer before wafer starts grow; the stronger guide matters if those steps enter a recurring process of record rather than one generation’s equipment refresh.
+
 Camtek compounds through 2027-28 as the purest, highest-torque AP/HBM-inspection winner, and the market re-rates the quality of growth it de-rated on cyclical fear:
 
 (a) **HBM4 tool-of-record converts to durable share.** The >$260M VPA from two HBM makers ramps, Camtek holds tool-of-record 3D-metrology status across all three HBM manufacturers into HBM4 HVM, and 2027 revenue reaches the Morgan Stanley $716M (vs consensus $663M) as Q1-Q2 2027 delivery discussions convert to firm orders. HBM metrology becomes a genuine per-node qualification gate.
@@ -123,9 +130,11 @@ Camtek compounds through 2027-28 as the purest, highest-torque AP/HBM-inspection
 
 (d) **Margins hold and the multiple re-rates.** Non-GAAP GM stays ~51-52%, OM recovers toward ~30% as volume returns in H2'26, and the market reclassifies CAMT from "cyclical priced near KLA" to "structural HBM-metrology gate," holding ~37-40x on compounding earnings.
 
-**Valuation framework:** if 2026 lands ~$565M (+14%) and 2027 reaches ~$700M (+24%) at ~30% OM, non-GAAP EPS approaches ~$4.50-5.00 in 2027. Holding ~37x → ~$165-185 (+15-29% from ~$144); a quality-of-growth re-rate to ~42x on proven HBM4-gate durability → ~$190-210 (+32-46%). The bull case is the market paying up again for a franchise it just marked down on cycle fear that did not materialize.
+**Valuation framework:** the pre-Q3 scenario assumed ~$565m in 2026 and ~$700m in 2027; November guidance now exceeds $800m for 2027. If the prior $700m case is retained as a stress at ~30% OM, non-GAAP EPS approaches ~$4.50-5.00 in 2027. Holding ~37x → ~$165-185 (roughly +72–93% from $95.98; this requires the high historical multiple as well as the assumed earnings); a quality-of-growth re-rate to ~42x on proven HBM4-gate durability → ~$190-210 (+32-46%). The bull case is the market paying up again for a franchise it just marked down on cycle fear that did not materialize.
 
 ## Bear Case
+
+An initial sales outlook does not identify the mix supplied to China, customer concentration or whether KLA can qualify on the next stack. A lower equity/sales multiple reduces downside from rerating without preventing an orders-led earnings reset.
 
 CAMT de-rates further and estimates crack as the HBM order surge digests and the competitive/geographic reality reasserts:
 
@@ -137,11 +146,13 @@ CAMT de-rates further and estimates crack as the HBM order surge digests and the
 
 (d) **Thin recurring revenue = margin-reversion trap (model #6).** Without KLA's ~$4B annuity, Camtek's ~30% OM reverts hard in digestion (Q1'26 already showed 25.5%); the semi-cyclical downcycle compresses margin and multiple together, the classic high-beta semi-cap drawdown.
 
-(e) **The multiple is still not cheap after the de-rate.** ~37x forward / ~45x EV/EBITDA on a near-pure-cyclical specialist prices in the H2 acceleration and the 2027 ramp; a base-rate-consistent reversion to the mid-20s forward on flat 2027 estimates is another ~-30% to -40% from ~$144.
+(e) **The multiple is still not cheap after the de-rate.** ~37x forward / ~45x EV/EBITDA on a near-pure-cyclical specialist prices in the H2 acceleration and the 2027 ramp; a base-rate-consistent reversion to the mid-20s forward on flat 2027 estimates is a risk quantified from July’s ~$144 entry, not another automatic 30–40% decline from the December close.
 
 The world where CAMT loses money: you buy a "de-rated" ~37x specialist, the HBM order book proves front-loaded, Samsung's digestion drags into 2027, KLA confirms high-end AP dominance, China revenue erodes on controls and substitution, and a ~$144 stock re-rates to the mid-20s on cut estimates, a compounding -40%+.
 
 ## Catalysts
+
+The Q3 gross-margin threshold of 51% was passed on the specified adjusted basis. The 29.5% non-GAAP operating margin missed the 30% limb. Two consecutive quarters of >25% AP-plus-HBM growth and ≥30% operating margin, all-three named HBM customers and hybrid-bonding displacement are separate conditions, not established by group guidance.
 
 | Date | Event | Direction | Significance |
 |:---|:---|:---|:---|
@@ -282,3 +293,6 @@ The world where CAMT loses money: you buy a "de-rated" ~37x specialist, the HBM 
 
 ### 2026-11-29
 - [[Research/2026-11-29 - LRCX AMAT KLAC - Senate MATCH Act Would Coordinate Tool Curbs With Allies Morgan Stanley NDAA Path - news]]: Process control explicitly inside the MATCH scope debate; ~49% China revenue directly exposed to FDPR if Israeli controls fall short — weakened (event risk); conviction unchanged (medium).
+
+### 2026-12-09
+- Q3 gross margin passed 51%; initial 2027 outlook >$800m — strengthened operating case, unchanged conviction pending customer and product-level gates.

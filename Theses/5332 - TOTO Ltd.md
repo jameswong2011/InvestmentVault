@@ -13,6 +13,11 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
+TOTO’s [30 October factory announcement](https://toto-jp.pro/company/press/2026_10_30/) schedules next-generation chuck and deposition-component production at Buzen for the first half of FY2029. Group first-half profit rose to ¥25.2bn on ¥364.7bn of sales; the factory decision makes the ceramics opportunity more credible while putting capital at risk several years before customers absorb it. A ceramics win and a housing recovery are two different ways the ¥5,368 share price can work. [Primary disclosure](https://tdnet-pdf.kabutan.jp/20261030/140120261030561506.pdf)
+
+### Earlier underwriting and dated assumptions
+
+
 TOTO trades as a Japanese sanitary-ware conglomerate on a housing-cycle multiple, yet the Ceramics segment (electrostatic chucks and other etch-tool consumables sold to Applied Materials, Lam Research, and Tokyo Electron) already supplies ~55% of group operating profit at ~43% segment margins. The non-consensus mispricing is that 60% of group revenue (sanitary ware) anchors valuation while the asset that compounds with 3D NAND layer count (400→1000 layers on Lam's Cryo 3.0 roadmap) and HBM logic-side etch intensity is buried inside it. PE 26.4 vs Semiconductor Capital Equipment sector ~17.8 has begun to reflect this, but the bundling discount has not collapsed. Conviction `medium` because the re-rating is partway done (+46.5% YTD, RSI 70.7), Shinko's JIC-backed private accelerator is the credible incremental competitor, and AMAT/LRCX in-housing optionality is a permanent overhang on this entire merchant niche.
 
 ## Key Non-consensus Insights
@@ -99,6 +104,11 @@ Structural forces reshaping the industry:
 
 ## Key Metrics
 
+**9 December review.** [5332.T price history](https://finance.yahoo.com/quote/5332.T/history/): JPY 5,368 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/5332.T/financials/), twelve months to 2026-09-30: operating revenue JPY 753bn, operating income JPY 58.2bn (7.7% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/5332.T/cash-flow/) was JPY 14bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ¥847.93B | At ¥6,820 spot, 160 JPY/USD |
@@ -119,6 +129,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. FY3/2026 s
 
 ## Bull Case
 
+A customer that qualifies a chuck to a particular process has to requalify a replacement. The best evidence of an annuity would be aftermarket replacement revenue rising with the already installed base in a flat tool-shipment year, rather than another order for initial chamber fitting.
+
 The bull scenario assumes (1) the earnings mix continues to flip and Ceramics OP reaches ¥45–55B by FY28 driven by NAND layer-count ramp and HBM-related etch intensity, (2) the market re-rates the group at a blended multiple between Japanese consumer (~14x) and Semi Cap Equipment (~22x), landing 19–20x forward earnings, and (3) the chiplet-fixture optionality begins to contribute ¥3–5B of revenue by FY27.
 
 Numerical sketch under bull: FY28 group OP ¥75–85B (Ceramics ¥50B + housing ¥20B + new businesses + overseas ~¥10–15B), apply ~16x EV/EBIT mid-point, EV ≈ ¥1.25–1.36T, equity ~¥1.4–1.5T, share price ~¥8,500–9,100: a 25–35% IRR over ~3 years against the ¥6,820 entry. The bull case is not heroic; it requires the mix shift the company has already disclosed to continue, plus modest multiple expansion.
@@ -131,6 +143,8 @@ Drivers required for bull case to land:
 
 ## Bear Case
 
+Apply separate returns to housing and ceramics before assigning the whole company a semiconductor multiple. An illustrative 20× through-cycle P/E at ¥5,368 needs ¥268 EPS; the relevant comparison is profit after Buzen depreciation and normal replacement rates, not a peak ceramics margin applied across the group.
+
 The bear scenario reverses on three fronts simultaneously and is genuinely possible, not a strawman. **First**, Shinko under JIC adds ¥100B+ of ESC capacity by 2027 with negative-NPV pricing to grab share, dragging merchant ESC ASP down 15–25%. TOTO Ceramics OP margin compresses from 43% to 30–32% on volume that doesn't fully offset. **Second**, AMAT and LRCX both publicly disclose ESC in-housing programs aimed at 30–40% internal capacity by 2028 (precedent: AMAT brought endpoint detection in-house in 2017–2019 with similar messaging): the merchant TAM contracts by a third. **Third**, the Japan housing market accelerates its decline as the 2030 demographic cliff arrives early; sanitary-ware OP swings from ¥20B to ¥5–8B and the dividend comes under pressure, triggering Japan-domestic income-fund liquidation that is largely indifferent to the semiconductor narrative.
 
 Numerical sketch under bear: FY28 group OP ¥30–35B (Ceramics ¥18–22B compressed + housing ¥6–10B + other ~¥5B), apply 14x forward EBIT, EV ≈ ¥420–490B, equity ~¥500–570B, share price ~¥3,000–3,500: a 50–55% drawdown from ¥6,820. The bear case lives if the merchant ESC supply discipline breaks, which is a real risk under Shinko's new private-equity-like ownership structure.
@@ -138,6 +152,10 @@ Numerical sketch under bear: FY28 group OP ¥30–35B (Ceramics ¥18–22B compr
 This is the genuine downside rather than a polite "what if growth slows". The bear case here is "what if structure breaks AND demographics accelerate".
 
 ## Catalysts
+
+Next results: reconcile new-machine versus replacement demand and ceramics operating margin; distinguish factory construction from a customer publicly qualifying a named aluminium nitride chuck.
+
+### Earlier catalyst calendar (past dates retained as forecast history)
 
 **Q1 2026 (calendar)**: TOTO FY3/2026 Q3 results; first read on Ceramics segment trajectory after the 2025 NAND layer ramp. Watch Ceramics segment OP and management commentary on customer mix.
 
@@ -168,6 +186,8 @@ This is the genuine downside rather than a polite "what if growth slows". The be
 **Position risk: RSI 70.7 / +46.5% YTD entry timing.** Stock has run hard already. A modest disappointment in any Q-results print or a sector rotation out of Japan Semi Cap could see a 15–25% drawdown before the thesis has time to play out. Not a reason not to own, but a reason to scale in.
 
 ## Conviction Triggers
+
+Buzen capex does not meet either named-customer HIGH condition or establish rival insourcing. Period-specific ceramics margins, rather than consolidated profit or a half-year average, are required for the single- and two-quarter LOW/CLOSE tests.
 
 → **HIGH if**: TOTO confirms AlN ESC qualification at TSMC N2 or N2P, OR at Samsung V10 NAND, in an earnings call or SEMICON Japan disclosure within 12 months. (Specific, observable, single-day re-rating event.)
 
@@ -259,3 +279,6 @@ This is the genuine downside rather than a polite "what if growth slows". The be
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis inert; Gate 1 fails (static sanitary-ware parent; ceramics optionalities are discrete qualifications). Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Underwriting review: expansion scheduled for FY2029; qualification and post-depreciation profit matter more than the plant announcement — conviction unchanged.

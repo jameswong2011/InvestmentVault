@@ -15,7 +15,7 @@ quartr_id: 4109
 
 ## Summary
 
-~22x forward P/E, still the cheapest Magnificent 7 name per the refreshed table, ~3% below the July $669 print after the rebound to $647.97, despite the highest-growth ad business among mega-caps (Q2 +28% YoY / ads +27%; H1 +30%), 3.60B DAP, ~82% gross margins, and an AI monetization flywheel still banking conversion as +12% price-per-ad. Meta is still projected to dethrone Google as the #1 global digital ad platform in 2026: $243B net ad revenue (26.8% share) vs Google's $240B (26.4%). The market now discounts the capex escalation to **$130-145B** (floor raised $5B at Q2 off FY2025's $72B) as an FCF story, not just a guide story: Q2 company FCF was **$784M** on $31.1B of capex, TTM operating margin is **32.9%** (FY2025 41.4%), and Q2 headline margin was 31% (≈37% ex $3.6B legal + severance). Reality Labs still runs at ~$17B+/yr. The non-consensus view: the ad engine is intact (FoA still prints ~$23B of quarterly operating income), Llama / Ray-Ban (7M+ units) / Meta AI (1B MAU) remain unpriced options, but the multiple is now paying for cash conversion, not denying the flywheel.
+Meta’s Q3 advertising engine is working, with impressions up 10% and price per ad up 14%, enough together to explain ~25% growth without separately attributing the gain to AI. At $660.62 on 8 December against the note’s $32 FY26 earnings assumption, the resulting ~20.6× is a sensitivity; with 2026 capex guided to $135–145bn, free cash flow rather than that earnings multiple determines how much of the auction improvement belongs to shareholders. [Q3 results, 28 October](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)
 
 ## Key Non-consensus Insights
 
@@ -189,11 +189,16 @@ The value chain dynamics are important: Meta owns the software/AI layer, Essilor
 
 ## Key Metrics
 
+**9 December review.** [META price history](https://finance.yahoo.com/quote/META/history/): USD 660.62 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/META/financials/), twelve months to 2026-09-30: operating revenue USD 238bn, operating income USD 79.4bn (33.4% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/META/cash-flow/) was USD 28.6bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $647.97 | Down ~19% from ATH $796 (Aug 2025); −3% since the July $669 print |
 | Market Cap | ~$1.66T | 9th most valuable company globally |
-| Forward P/E | ~22.3x | Cheapest Magnificent 7 name; $589.85 / FY2026E EPS $32.00 |
+| FY26 earnings sensitivity | ~20.6× | $660.62 on 8 December / $32.00 FY26 EPS assumption already in this note; not a revised consensus estimate. |
 | P/E (TTM) | ~27.0x | EPS (TTM) $26.91 |
 | EV/Revenue (FY2025) | ~8.0x | EV ~$1.60T on $201B FY2025; TTM 7.0x on $228B |
 | FY2025 Revenue | $201B | +22.2% YoY; first year above $200B |
@@ -218,6 +223,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 
 ## Bull Case
 
+Measured advertiser lift can support higher auction prices even if audience growth slows; the case is strongest where holdouts show more incremental purchases at similar ad load and the resulting revenue outweighs the depreciation and serving cost of the ranking system.
+
 - **About to become #1 in global digital advertising**: overtaking Google at $243.5B in ad revenue (26.8% share) while growing at 24.1% vs Google's 11.9%, creating compounding market share gains
 - **Cheapest Mag 7 at ~21x forward P/E** despite the fastest revenue growth (+22-24%) and strongest operating margins (41.4%) among mega-cap peers: a valuation anomaly driven by capex narrative rather than business fundamentals
 - **AI monetization is real and measurable**: Advantage+/Andromeda delivering 30% higher conversion rates, $60B+ run rate, with AI improvements flowing directly to the ad P&L rather than requiring new product adoption
@@ -227,7 +234,9 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 
 ## Bear Case
 
-- **$115-135B capex in 2026 (~2x FY2025) is the largest capital commitment in advertising industry history**: depreciation impact on 3-5 year horizon could compress operating margins even if revenue grows, particularly if GPU obsolescence cycles shorten further
+Q3 free cash flow crossed below zero while reported revenue grew 26%. High infrastructure outlays can coexist with excellent ad execution, and a supplier financing delay is not a disclosed reduction in Meta’s own capex plan.
+
+- **The revised $135–145bn FY2026 capex guide is the largest capital commitment in advertising industry history**: depreciation impact on 3-5 year horizon could compress operating margins even if revenue grows, particularly if GPU obsolescence cycles shorten further
 - **Reality Labs burning $17B+/yr with $73B+ cumulative losses** and no disclosed profitability path: Bloomberg reported 30% budget cuts for 2026 but the division remains years from breakeven
 - **Dual-class governance risk**: Zuckerberg's 61% voting control means $115-135B capex was set without meaningful institutional pushback; "Zuckerberg discount" may be partially structural, not a mispricing
 - **Tariff/recession risk**: ~97% ad revenue concentration; if tariff escalation triggers a recession that cuts digital ad budgets 10-15%, Meta's 24% growth could decelerate sharply (precedent: FY2022 revenue declined 1.1% during ATT + rate hike shock)
@@ -235,6 +244,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 - **Regulatory escalation**: EU DMA fines (€200M in April 2025), potential collective fines exceeding €100B across big tech, FTC antitrust proceedings, and Trump-EU trade tensions over digital service taxes create a multi-front regulatory environment with uncertain but meaningful cost/product implications
 
 ## Catalysts
+
+Demand a 2027 capex range and a comparable realised ad-price and impression bridge; a forecast that Meta overtakes Google on an external definition of ad sales cannot by itself establish AI return on capital. No registered trigger section.
 
 - **Q1 2026 earnings (April 29)**: first read on whether 2026 ad budget environment is holding up amid tariff uncertainty; revenue guidance for Q2 will signal full-year trajectory
 - **Threads ad monetization ramp**: global ad rollout in 2025-2026; any disclosed revenue attribution or faster-than-expected ad load will rerate the incremental revenue narrative
@@ -490,3 +501,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 passes (ads, wear
 ### 2026-12-08
 - [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]]: TrendForce books only ~3.3 GW of Hyperion's 5 GW by 2030 — haircut worth carrying in capex models — conviction unchanged (high).
 - [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]]: Meta's $15B Nebius tranche described as take-or-pay — an off-balance-sheet capacity commitment worth carrying in obligations analysis — neutral — conviction unchanged (high).
+
+### 2026-12-09
+- Q3 ad volumes and prices both advanced; infrastructure spending crossed cash generation — unchanged; incremental return remains unproven.

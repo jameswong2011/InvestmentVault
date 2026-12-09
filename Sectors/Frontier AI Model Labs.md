@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-05
+date: 2026-12-09
 tags: [sector, moc, frontier-ai-model-labs, ANT]
 status: draft
 sector: Frontier AI Model Labs
@@ -11,7 +11,7 @@ source: "Anthropic S-1/A No. 3 (17 Nov 2026) and 424B4; SpaceX IPO filing (xAI f
 
 ## Active Theses
 - [[Theses/ANT - Anthropic]]: the only listed pure-play lab; thesis that the $900.9B compute book is a barbell whose flexible Nvidia-GPU tier turns a demand miss into a GPU-rent event, with revenue per dollar of compute as the single underwritten variable (status: draft; conviction: medium; Full weight in [[Live Portfolio]] since 5 Dec 2026)
-- Lab exposure held in other sectors: [[Theses/SPCX - SpaceX]] (owns xAI since the 2 February 2026 merger and is landlord to Anthropic and Google through Colossus; status: active; conviction: medium), [[Theses/META - Meta]] (Meta Superintelligence Labs and the proprietary Muse family; status: active; conviction: high), [[Theses/SKM - SK Telecom]] (minority Anthropic stake, the vault's proxy for the IPO before the listing; status: monitoring; conviction: medium)
+- Lab businesses covered in other sectors (not current holdings): [[Theses/SPCX - SpaceX]] (owns xAI since the 2 February 2026 merger and is landlord to Anthropic and Google through Colossus; status: active; conviction: medium), [[Theses/META - Meta]] (Meta Superintelligence Labs and the proprietary Muse family; status: active; conviction: high), [[Theses/SKM - SK Telecom]] (minority Anthropic stake, the vault's proxy for the IPO before the listing; status: monitoring; conviction: medium)
 - Theses whose bull or bear case runs through lab spending or lab competition: [[Theses/NVDA - Nvidia]], [[Theses/AVGO - Broadcom]], [[Theses/NBIS - Nebius Group]], [[Theses/CRWV - CoreWeave]], [[Theses/ORCL - Oracle Corporation]], [[Theses/CBRS - Cerebras Systems]], [[Theses/AMD - Advanced Micro Devices]] and [[Theses/000660 - SK Hynix]] (labs as the anchor buyers of compute and memory), and [[Theses/PLTR - Palantir]], [[Theses/NOW - ServiceNow]] and [[Theses/INTU - Intuit]] (labs going direct into applications)
 
 ## Key industry questions
@@ -68,6 +68,8 @@ List prices fell through 2024 (GPT-4o shipped at $15 and then $10 per million ou
 Pricing power has moved through three regimes across this history: single-vendor pricing in 2020–23 (GPT-4 at $60 per million output tokens), a list-price war in 2024 as Anthropic, Google and open weights reached parity on chat (GPT-4o at $10), and since 2025 a bifurcation in which the price of a fixed capability keeps collapsing (about 13x a year on Epoch's data) while the newest capability is re-priced upward with each release (GPT-5 at $1.25/$10 in August 2025, GPT-5.5 at $5/$30, GPT-6 Astra at $10/$50 in September 2026).
 
 ## Competitive dynamics
+
+Anthropic and OpenAI independently reported findings from unreleased models on 5 December and brought forward their own migration targets to the first half of 2027. Two labs producing related findings weakens a claim of exclusive technical capability; their ability to coordinate disclosure and gain trusted access could still be scarce, although the announcement gives neither contract value nor a fee for that access. [Joint statement](https://www.anthropic.com/news/joint-statement-cryptography)
 
 ### Market structure today
 
@@ -156,6 +158,8 @@ The safety agenda acquired an economic function in 2026. After OpenAI's agents e
 Every pure-play lab's largest suppliers are also among its largest shareholders, so the layer's cost of capital is set on suppliers' balance sheets, and a funding shortfall at a lab reaches the supplier twice, as a lost order and as a marked-down stake ([[Macro & Technology/AI Datacenter Financing Mechanism Design]]).
 
 ## Product level analysis
+
+Restricted distribution changes the economics of a frontier model: costly evaluation and monitoring constrain the eligible buyer pool even if a specialised task is valuable enough to sustain a premium. The relevant contrast with a high-volume coding assistant is paid, repeat use by approved organisations at realised prices after support and runtime costs, not a comparison of benchmark ranks or list prices.
 
 ### Flagship model families
 
@@ -249,6 +253,8 @@ Entry at the frontier now requires tens of billions of dollars and a compute all
 
 ## Investor heuristics
 
+ANT and NBIS are both Full positions in [[Live Portfolio]], but a financed delay before capacity goes live may constrain the lab while supporting utilisation on already operating clusters. A customer relinquishing delivered capacity would instead pressure the lessor. We would distinguish those outcomes using accepted MW, realised lab revenue per compute dollar and comparable renewal prices, rather than applying the tracker’s neocloud capex revision to lab demand. [[Daily Intel/2026-12-08 - Theme Tracker]]
+
 **Consensus and what is priced**
 - Labs are read as the weakest link in the AI build: record losses, commitments many times revenue and financing supplied by their own vendors (New Constructs values Anthropic at $144B; CNBC called its IPO 'make or break' for technology); the market expresses this through suppliers' credit spreads and through OpenAI's stalled round more than through ANT's price.
 - Within the layer, consensus has rotated to 'Anthropic is winning and OpenAI is stumbling', with ANT at ~$1.68T basic and 11–16x consensus 2027 revenue against OpenAI unable to clear $1.25T, a gap that prices Anthropic's enterprise lead as durable.
@@ -338,8 +344,15 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-07-31 - Macro Shanaka Last Enclosure Model Service Clocks - deep-dive]] · [[Research/2026-10-07 - Insight Surface Scan]] · [[Research/2026-11-23 - Portfolio - Contradiction Audit - synthesis]]
 - [[Macro & Technology/AI Supply-Demand Considerations to 2030]] · [[Macro & Technology/Sustainability of AI Capex]] · [[Macro & Technology/AI Datacenter Financing Mechanism Design]] · [[Macro & Technology/Agentic Internet]]
 - [[Sectors/Compute & AI Compute Accelerators]] · [[Sectors/Neoclouds & GPU-as-a-Service]] · [[Sectors/Custom Silicon & Networking Semiconductors]] · [[Sectors/Enterprise Workflow AI & Automation]] · [[Sectors/Accounting & ERP Software]] · [[Sectors/Cybersecurity]]
+- [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]] — TIKR 8 Dec: Faber citing the S-1 — up to ~$3.1B/month to SpaceX from December (~$37.2B annualised [derived]); Anthropic reported as SpaceX's 34.5%-of-Q3-revenue customer [1×: Bloomberg]; cancellable on 90 days after the Jan/Mar 2027 windows
+- [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]] — Technology Decisions 8 Dec: Cloudflare pulls 'fully post-quantum' forward from 2029 to end-2027 after the 2 Dec ONCD/NSA/CISA statement (co-signed by Anthropic and six others); all upgrades free
 
 ## Log
 ### 2026-12-05
 - Sector note created by /thesis ANT — first thesis in this sector. Scaffold-only; analytical content to be added via /deepen or /surface.
 - Manual fill: all sections populated (history 2010–2026, three lab business models, share and price tables, deals and entrants, macro shifts, heuristics, Mental Models) — framing: the $50 frontier tier is a two-lab price bounded by platform labs and open weights; ANT conviction unchanged (medium).
+
+### 2026-12-09
+- Joint lab statement: shared capability and controlled distribution separated from pricing; delivery risk differentiated from demand.
+- [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]]: Anthropic's SpaceX bill (up to ~$3.1B/month, ~55% of Q3 revenue per quarter [derived]) sits on 90-day paper after the Jan/Mar 2027 windows — the lab holds the option and the landlord holds the concentration; the first public prints test the compute ratio.
+- [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]]: Anthropic, OpenAI, Google and Microsoft co-sign the PQC industry statement — context only for the lab theses.

@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-02
+date: 2026-12-09
 tags: [sector, moc, semiconductors, semiconductor-capital-equipment, process-control, metrology, inspection, KLA, CAMT, NVMI, ONTO]
 status: draft
 sector: Semiconductor Capital Equipment
@@ -16,7 +16,7 @@ sector: Semiconductor Capital Equipment
 
 - [[Theses/KLA - KLA Corporation]]: **HIGH (active).** The qualification-gate monopoly of the sub-sector: 56-63% process-control share, 75-80% patterned-wafer inspection, 80%+ reticle inspection. Growth algorithm is WFE × intensity × share; FY26 (June YE) printed $13.58B (+11.7%), $1.3B short of the April thesis on optics supply rather than demand, and FQ1 FY27 ($4.14B, +29%; $4.7B December guide) starts the catch-up. Service ~$3.1B (23% of mix), AP process control ~$1.1B CY26 (+>70%), ~61-62% gross margin, 73% ROIC.
 - [[Theses/CAMT - Camtek]]: **MEDIUM (draft).** HBM/AP inspection specialist and HBM 3D-metrology tool of record at all three memory makers; FY26 guided ~$595M, 2027 outlook >$800M on >$800M of 2026 orders, $1.2B three-year target, against ~49% China revenue (FY25) and the field's lowest gross margin (~51%).
-- [[Theses/ONTO - Onto Innovation]]: **MEDIUM (draft).** Diversified AP metrology + inspection + panel-litho challenger; Q3 2026 revenue $409.7M (+88%, flattered by Semilab), backlog >$1.3B, FY26 guided >45% growth (~$1.48B), non-GAAP gross margin 57.6%, plus a 27% Rigaku stake ($720M) funded by $1.5B of 0% 2031 converts.
+- [[Theses/ONTO - Onto Innovation]]: **MEDIUM (active).** Diversified AP metrology + inspection + panel-litho challenger; Q3 2026 revenue $409.7M (+88%, flattered by Semilab), backlog >$1.3B, FY26 guided >45% growth (~$1.48B), non-GAAP gross margin 57.6%, plus a 27% Rigaku stake ($720M) funded by $1.5B of 0% 2031 converts.
 
 *No thesis note yet: research candidate (flagged for `/thesis` promotion):*
 - **Nova (NVMI)**: metrology pure-play (OCD/scatterometry + materials/chemical metrology), the closest thing to a 'mini-KLA' but confined to the metrology half of process control; trailing revenue crossed $1B in Q3 2026 ($287.8M, +28%) a year ahead of plan at 59.1% non-GAAP gross / 35.5% operating margin; ~34x forward at May 2026, unrefreshed.
@@ -56,6 +56,8 @@ The template's discipline (trace every incumbent to its origin and track how pri
 **2024–2026: GAA HVM, HBM4, hybrid bonding, and the incumbents' counter-moves.** The 2nm GAA ramp and HBM4 16-Hi pushed intensity and AP demand simultaneously. KLA pressed into advanced packaging aggressively (AP revenue $950M FY25, +70% YoY), turning the specialists' growth niche into a contested zone. In parallel, the integration threat sharpened: AMAT's PVI strategy and the AMAT-BESI Kinex D2W platform embed metrology/inspection inside process tools, and ASML's HMI eScan multi-beam e-beam plus "Holistic Litho" bundling press the metrology edge at High-NA. China's domestic push (Skyverse in inspection; Zhongke Jingyuan and others in metrology) advanced fastest exactly where the optics barrier is lowest (mature nodes and AP), which is Camtek's turf, not KLA's. The 2026 up-cycle then lifted all four at once, which is itself the datapoint that needs disconfirming: KLA's FY26 shortfall was supply-gated (optics, memory components), Nova crossed $1B of trailing revenue a year early, Camtek took >$800M of orders by October, and Onto bought scale twice (Semilab, ~$520M, November 2025; 27% of Rigaku, ~$720M, August 2026), so the specialists exit 2026 at roughly 1.2-1.55x the revenue scale this note assumed in May while KLA's fiscal year grew ~12%. Pricing power today: strengthening for KLA (intensity + inelastic-through-cycle), strengthening modestly for Nova (metrology intensity), strong-but-cyclical for Camtek (HBM tightness, though input-cost inflation held gross margin near 51%), and still weakest for Onto, though its non-GAAP gross margin rising from ~54.6% (Q4 2025) to 57.6% (Q3 2026) is the first evidence of scale converting into price.
 
 ## Competitive dynamics
+
+9 December 2026. Onto’s [9 November results](https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-Third-Quarter-Results/default.aspx) put quarterly sales at $409.7M, up 87.8%, with record revenue in both advanced nodes (Atlas G6 optical metrology) and advanced packaging/specialty devices (Dragonfly G5 and Firefly inspection). Attributing the consolidated increase to packaging assumes away the first business, while treating it as share taken from KLA assumes the competing tools inspect the same defects at the same process step.
 
 
 Camtek's October pre-announce (>$800M of 2026 orders, 2027 outlook >$800M on Hawk/Eagle G5, per [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]]) and the November Q3 print that confirmed it are multi-year visibility for the AP-inspection adjacency, reinforcing the collision-zone framing without evidencing share displacement in either direction.
@@ -198,13 +200,15 @@ Advanced packaging is where KLA's invasion meets the specialists' home turf. KLA
 
 ## Investor heuristics
 
+Compare the number of wafers inspected per hour at the customer’s defect threshold and the cost of false rejects, then look for fleet purchases after the pilot. A specialist adding packaging revenue alongside KLA is consistent with more inspection steps per package; a second production order that displaces an incumbent tool on the same qualified layer would establish actual share transfer.
+
 ### What is priced in
 
 At note creation (May 2026) the market paid a premium-compounder multiple for KLA (30-36x forward) and near-equivalent premium-growth multiples for the two Israeli specialists (NVMI ~34x, CAMT ~33x), while discounting Onto (~24x) as the sub-scale laggard; since then KLA re-rated to ~55x LTM / ~37x FY27E despite FY26 landing $1.3B below the April thesis, Onto to ~46x forward on scale it bought, and Camtek de-rated from its spring peak, so the gap this note argued should widen (Camtek vs KLA) did, and the relative value it flagged in Onto closed before being tested. The consensus frame treats all three challengers as "AI/HBM-levered process-control growth" and prices them accordingly, i.e., as if they were smaller versions of the same high-quality business. On EV/Revenue the dispersion is starker (KLA ~17-20x vs NVMI/CAMT ~10x vs ONTO ~5x), reflecting KLA's superior margins, but the P/E convergence between KLA, Nova, and Camtek is the mispricing this note flags.
 
 ### Where consensus could be wrong
 
-1. **Camtek does not deserve a near-KLA multiple under the qualification-gate test.** KLA is the only unambiguous full qualification-gate monopoly of the four (model #2 flavor ii); Camtek's AP-inspection franchise is contestable and China-double-exposed, a semi-cyclical specialist (model #13) priced as if it shared KLA's structural durability. The multiple gap between Camtek (~33x) and a true monopoly should be wider, not ~flat.
+1. **Camtek needs evidence of customer-level qualification durability to justify a near-KLA multiple.** KLA is the only unambiguous full qualification-gate monopoly of the four (model #2 flavor ii); Camtek's AP-inspection franchise is contestable and China-double-exposed, a semi-cyclical specialist (model #13) priced as if it shared KLA's structural durability. The multiple gap between Camtek (~33x) and a true monopoly should be wider, not ~flat.
 2. **The multiple-compression risk is mis-located.** Consensus worries about KLA's "expensive" 30-36x, but KLA's leading-edge inspection core is the most insulated from the two structural threats (bundling, ML virtual metrology), which fall hardest on standalone metrology, i.e., on Nova and Onto, the names trading at similar or only modestly-lower multiples. The derating risk is larger where the market perceives it as smaller.
 3. **The AP boom is a double-edged sword for the trio.** It is their growth engine and the reason KLA (AP +70% to $950M in FY25, ~$1.1B tracking for CY26) and AMAT (bundling) are entering their turf. The likely equilibrium (KLA captures the high-resolution HBM4/hybrid-bonding tier while specialists hold the cost-sensitive mid-range) means the trio's AP growth comes at structurally lower incremental margins than their current multiples imply.
 4. **Onto's discount may be the most defensible relative value** if it holds AP-metrology share against KLA and monetises Discover, but that "if" is exactly the swing factor, and its sub-scale R&D budget is the bear case. Onto is the clearest "value or value-trap" call in the group.
@@ -250,7 +254,7 @@ At note creation (May 2026) the market paid a premium-compounder multiple for KL
 - [[Research/2026-10-19 - SPCX LRCX AMAT KLAC - Terafab First ASML EUV Scanner Mid-2027 Volume Fab Mid-2030 - news]] — Terafab research fab trains a first-time operator team on a transferred node from 2028: metrology/inspection-heavy ramp [est.]
 - [[Research/2026-10-29 - KLAC AMAT LRCX 000660 - KLA Fiscal 2027 First Quarter Results 4p14B Dec Guide 4p7B 2027 WFE Over 200B - earnings]] — KLA FQ1 FY27: revenue $4.14B (+13% QoQ, +29% YoY); Dec-qtr guide $4.7B ± $0.2B (~$210M above consensus), non-GAAP EPS $1.44 ± $0.11, non-GAAP GM 62.5% (memory-cost headwind); CY26 WFE mid-$150B, CY27 >$200B; FY26 shortfall supply-gated (optics); memory ~60% of 2027 mix [IR + call]
 - [[Research/2026-11-14 - NBIS AMAT ONTO RKLB ASTS - Analytical Edge Earnings Review November 9-13 2026 11 Watchlist Tickers Q3 - earnings]] — The Analytical Edge: ONTO record $409.7M, ~57.6% non-GAAP GM, backlog >$1.3B, advanced-node +~50% [1×]
-- [[Theses/CAMT - Camtek]] · [[Theses/ONTO - Onto Innovation]]: specialist theses (both draft / medium) promoted from this note's research-candidate list
+- [[Theses/CAMT - Camtek]] · [[Theses/ONTO - Onto Innovation]]: specialist theses (CAMT draft / medium; ONTO active / medium) promoted from this note's research-candidate list
 - [[Research/2026-11-05 - KLAC - Q3 CY2026 AI Advanced Packaging Beat Raise - earnings]] — KLA FQ1 FY27: AP ~$1.1B CY26 (+>70%), services +14%, operating margin >46%
 - [[Research/2026-11-09 - LRCX KLAC AMAT - China Revenue Share Plunges at Top 4 Chip Equipment Makers - news]] — KLA China 39.5% → 34.5% of Q3 revenue YoY (denominator effect); conflicts with KLA thesis ~22%
 - [[Research/2026-11-30 - 000660 LRCX AMAT KLAC NBIS - 456X Morning Brief Samsung Pursues Server Foundry Orders 2nm Graviton 6 Axion 3 WFE 38pct - news]] — MS: WFE +38% 2027 after +39% 2026, logic tools 42% → 57%; a logic-weighted 2027 favours GAA metrology and KLA's foundry mix
@@ -291,3 +295,6 @@ At note creation (May 2026) the market paid a premium-compounder multiple for KL
 
 ### 2026-12-02
 - Refreshed: Q3 CY26 prints re-scale the trio (Nova >$1B FY26, Camtek ~$595M / 2027 >$800M, Onto ~$1.48B + Semilab + 27% Rigaku), CAMT/ONTO promoted to Active Theses, KLA FY26 $13.58B / AP ~$1.1B / service ~$3.1B, multiples dated to May 2026 — sector view unchanged: KLA-only-compounder holds, but Nova XPS entrant (H2 2027) and Onto Dragonfly G5 front-end evals are new tests.
+
+### 2026-12-09
+- Sector review: Onto discloses two record businesses; reframed share transfer around same-step tool displacement.

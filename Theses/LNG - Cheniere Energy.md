@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-~53 mtpa operational liquefaction capacity (growing toward 75+ mtpa), ~95% take-or-pay contracts averaging 16 years remaining, $120B+ contracted revenues through 2050, zero Hormuz transit exposure: toll-road economics generating $6.9B FY2025 EBITDA with infrastructure-grade downside protection. The March 2026 Ras Laffan attack (12.8 mtpa damaged, 3-5 year repair timeline) transformed a secular growth story into an acute geopolitical hedge, sending the stock to ~$284 (+45% YTD at the April print); it now trades ~$272 after the Q1 MTM selloff to ~$259 and a partial rebound, still off the $301 year-high. The April 8 ceasefire introduces near-term uncertainty but does not resolve the structural supply gap: replacement gas turbines face 2-4 year lead times, Qatar has declared long-term force majeure to four countries, and the insurance mechanism that killed commercial Hormuz transit normalizes far slower than the ceasefire implies. At 10.0x trailing EV/EBITDA (in line with the five-year avg ~9.8x), five credit upgrades to BBB+, $10B+ buyback targeting ~175M shares, and a path to >$30/share DCF by decade's end: the crisis premium is already in the multiple, not a cheap overlay on the contracted floor.
+Cheniere’s Corpus Christi Stage 3 is complete, so the underwrite shifts from commissioning to LNG production, maintenance reliability and the split between fixed liquefaction fees and merchant cargo value. Q3 generated ~$1.9bn adjusted EBITDA and $1.2bn distributable cash flow; at $325.79 on 8 December and ~210m shares, four quarters at the Q3 DCF rate would yield ~7% of equity value, an illustrative run rate, not a claim that spot-market windfalls recur. [Q3 results and Stage 3 completion](https://lngir.cheniere.com/news-events/press-releases/detail/349/cheniere-reports-third-quarter-2026-results-raises-full)
 
 ## Key Non-consensus Insights
 
@@ -139,6 +139,11 @@ Asian demand provides the structural growth driver. Japan and South Korea (combi
 
 ## Key Metrics
 
+**9 December review.** [LNG price history](https://finance.yahoo.com/quote/LNG/history/): USD 325.79 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/LNG/financials/), twelve months to 2026-09-30: operating revenue USD 22.9bn, operating income USD 6.52bn (28.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/LNG/cash-flow/) was USD 3.79bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $295.53 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
@@ -167,6 +172,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 
 ## Bull Case
 
+Fees can protect the existing asset base even if European spot prices normalise, while debottlenecking an operating plant can add capacity at lower marginal capital cost. New long-term contracts signed at adequate spreads would give more confidence in the next expansion than another spike in delivered LNG.
+
 - **~95% take-or-pay contracts with $120B+ remaining fixed-fee revenue through 2050**: toll-road economics with inflation-linked escalators provide a cash flow floor regardless of commodity prices or geopolitical outcomes
 - **Zero Hormuz transit exposure**: the only major LNG supplier with 53+ mtpa of capacity entirely outside any conflict zone, providing structural supply security that commands a premium in post-crisis contracting
 - **Ras Laffan damage absorbs the projected global oversupply**: 12.8 mtpa offline for years, with replacement gas turbines facing 2-4 year lead times; even under optimistic repair scenarios, the supply gap persists through 2028-2029
@@ -177,6 +184,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 
 ## Bear Case
 
+Not crossing Hormuz does not eliminate feedgas inflation, freight dislocation, plant outages or a narrowing of the international spread on uncontracted cargoes. Q3 DCF is a non-GAAP distribution measure, not cash remaining after every growth project.
+
 - **Ceasefire holds and Ras Laffan repairs faster than expected**: if Qatar restores full capacity within 2 years rather than 3-5, the supply gap narrows and spot premiums compress, potentially removing $500M-1B of incremental EBITDA from 2027-2028
 - **European LNG demand is structurally declining**: IEA/IEEFA project 10-20% declines by 2030 as renewables surge. Cheniere's largest market is shrinking, and the crisis has merely borrowed forward demand through panic restocking
 - **Competitor capacity wave**: Venture Global (60+ mtpa pipeline), Sempra (26 mtpa), NextDecade (30 mtpa), Woodside (16.5 mtpa). US LNG export capacity could roughly double by 2030, creating genuine oversupply regardless of Ras Laffan
@@ -185,6 +194,8 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 - **Regulatory risk**: future administration changes could tighten LNG export policy, delaying SPL Expansion or constraining future brownfield development
 
 ## Catalysts
+
+Track production from the completed trains and realised merchant versus contracted margins, with third-party purchases separated from own production. No registered trigger section; Hormuz headlines affect marginal cargoes more directly than the fixed fee base.
 
 - **Q1 2026 earnings release (May 7, 2026)**: first quarter to fully reflect crisis-period economics; guidance update could raise 2026 EBITDA range above $7.25B
 - **CCL Stage 3 Trains 6-7 substantial completion** (expected by end 2026): adds final ~3 mtpa of Stage 3 capacity, marking completion of the largest US LNG construction project
@@ -332,3 +343,6 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 fails. US LNG exp
 
 ### 2026-11-25
 - [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]]: European winter balance hinges on LNG import volume — Catalysts — strengthened (mild, confirms priors more than tests them); conviction unchanged (medium).
+
+### 2026-12-09
+- Stage 3 completed; Q3 DCF ~$1.2bn — unchanged; throughput and merchant spread replace construction timing as the near-term test.

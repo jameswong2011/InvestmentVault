@@ -13,6 +13,11 @@ quartr_id: 14887
 
 ## Summary
 
+SK Telecom earned ₩552.3bn of Q3 operating income, its third consecutive quarter above ₩500bn, and declared ₩830 per share. The H1 operating recovery is therefore observable. Anthropic’s [November listing](https://ipo.anthropic.com/documents/us/prospectus.pdf) also removed the IPO timing uncertainty; the relevant comparison at $29.98 per SKM ADR is the equity value of the carrier plus the after-tax realisable value of its actual shares, not a private-company valuation multiplied by an undiluted historical percentage. [Primary disclosure](https://www.sktelecom.com/img/eng/qua/2026/PressRelease3Q26_Eng.pdf)
+
+### Earlier underwriting and dated assumptions
+
+
 The market values SK Telecom as a damaged Korean wireless incumbent at ~5.2x core EV/EBITDA, a discount to Western telecoms (7-9x) and only a slight premium to depressed Korean peers (KT, LG U+ at ~4x), and grudgingly awards a ~$1B option value to its 0.3% Anthropic stake. The non-consensus mark: at Yuanta's mark of $2.4B (₩3.5T using Anthropic IV $800B-$1T from secondary markets and rejected VC offers), the Anthropic stake is **16-22% of SKM's $14.5B market cap**. With Anthropic targeting an Oct 2026-Q1 2027 IPO at consensus $643B-$1.04T, IFRS will force a mark-to-market step-up that adds ₩2-3T (~$1.5-2B) to SKT equity book value, a ~10-15% NAV step. Layer in: (a) FY26 operating recovery (Yuanta forecasts +71% YoY OP after the USIM breach + restructuring drag laps), (b) the May 29 2026 SK Broadband full absorption (cash squeeze-out, no SKT dilution) that dismantles the parent-sub holdco discount, (c) AIDC revenue growing 35% YoY with 1GW Ulsan capacity contracted into Stargate Korea (OpenAI MOU signed Oct 2025) and the Anthropic relationship, and (d) a ≥50% adjusted profit shareholder return policy that could support 7-8% total yield post-recovery. The skeptical IC view that this is "Korea discount + holdco trap + AI bubble option" misses three structural facts: SKT executed a clean chaebol unwind in 2021 (SK Square absorbed all non-telecom holdings), the breach impact is fading with H2 2025 churn already stabilized, and the Anthropic stake's mark-to-market sensitivity means **every $100B Anthropic re-rate moves SKT NAV by ~3% of market cap**, asymmetry that compresses sharply at IPO.
 
 ## Key Non-consensus Insights
@@ -43,7 +48,7 @@ Compare SKM's setup to SoftBank Group's Arm stake: SoftBank's 90% Arm holding is
 
 2. **What is SKT's diluted Anthropic ownership %, accounting for Series F ($183B post, June 2025), Series G ($380B post, Feb 2026), and any Series H/IPO pricing?** Public sources cluster around 0.3-0.4% but the dilution math from initial 2% at $5B Series C → $380B Series G implies ~0.026% if no follow-on participation. SKT likely participated in subsequent rounds to preserve stake near 0.3%; confirm in proxy/earnings call disclosure or check Anthropic cap-table aggregator services. Material because the gap between 0.026% and 0.3% is a 10x difference in stake value: ~$100M vs. ~$1B at $380B Anthropic IV.
 
-3. **At what Anthropic IPO valuation does SKT's stake become large enough to force material capital allocation decisions (special dividend, buyback acceleration, M&A funding)?** Korean tax treatment of unrealized gains differs from realized: if SKT plans to monetize via secondary sale pre-IPO, what's the lockup structure and tax leakage? If SKT holds through IPO, the unrealized gain doesn't generate cash for capital return, but it does support credit-rating upgrades and dividend cover ratios. Korean regulators may scrutinize a sudden ₩2-3T cash unlock at a domestic carrier given strategic-sector implications.
+3. **How much of the now-public Anthropic stake could reach shareholders?** Reconcile share ownership, restrictions, deferred tax and any announced uses for realised proceeds. An external quote establishes a mark but cannot establish a payout.
 
 4. **How fragile is the SKT-Anthropic relationship if Anthropic prioritizes hyperscaler partnerships (Amazon, Google) post-IPO?** TelClaude was a meaningful joint product (58% accuracy improvement on telecom queries) but Anthropic has since opened a Seoul office and could compete with SKT in Korean enterprise AI directly. Risk: SKT becomes a "passive financial holder" rather than strategic partner, eliminating the AI Pyramid 2.0 strategic narrative that contributes to current valuation. Watch: how is TelClaude being commercialized in 2026, sole SKT distribution or open-Korea licensing?
 
@@ -128,6 +133,11 @@ Korean telecom trio collectively trades at a 50%+ EV/EBITDA discount to global c
 
 ## Key Metrics
 
+**9 December review.** [SKM price history](https://finance.yahoo.com/quote/SKM/history/): USD 29.98 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/SKM/financials/), twelve months to 2026-09-30: operating revenue KRW 17.6tn, operating income KRW 1.72tn (9.8% margin).
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap (NYSE ADR) | ~$14.5B | $38 ADR price × ~382M ADR equivalent shares (Apr 23 2026) |
@@ -156,6 +166,8 @@ Hypothesis: Anti-fit on [[Lens - Management and Culture]] for converting AI/infr
 
 ## Bull Case
 
+If the cash-generating network can maintain distributions after investment and SKT monetises part of the Anthropic stake without offsetting reinvestment, the discount could narrow. Published marks help price discovery, but only cash realised or a credible capital-return decision changes what minority shareholders receive.
+
 **Anthropic IPO clears $700B at Q1 2027 + operating recovery to Yuanta forecast + AIDC re-rating + dividend resumption.**
 
 Specific drivers:
@@ -175,6 +187,8 @@ Specific drivers:
 **Aggressive bull case (Anthropic at $1.04T, base of secondary trading)**: stake = $3.1B = 21% of current market cap. Add full operating recovery + IDC multiple unlock = **$60-65 ADR (+58-71%)**. This requires Anthropic IPO clearing high-end of 2026 secondary trading + sovereign AI award + no execution stumbles: low probability individually but the disjunction is plausible.
 
 ## Bear Case
+
+A gain on the stake can coincide with poor total returns if subscribers leave or sovereign AI capex consumes network cash. Reconcile the actual number and class of shares held, lock-up, taxes and the ADR conversion before treating the difference from asset value as arbitrage.
 
 **Anthropic dilution / IPO disappoints + Korean wireless margin compression intensifies + USIM tail liabilities expand + Korean Won weakens.**
 
@@ -198,14 +212,16 @@ Specific drivers:
 
 ## Catalysts
 
-**Near-term (next 90 days)**:
+Track reported stake fair value and subsequent cash realisation separately, alongside network ARPU, churn and capital returns. Watch the US$50 ADR condition as written, not an equivalent percentage gain from a later low.
+
+**Prior April–June calendar (historical):**
 - **May 12 2026, Q1 2026 earnings**: first fully-clean post-breach quarter. Watch: ARPU stability (target: ₩30,500+), AIDC revenue growth (target: +30%+ YoY), MNO subscriber base (target: stable to slight growth), capex guidance, FY26 OP guidance.
 - **May 29 2026, SK Broadband full absorption closes**: cash squeeze-out completes. Watch: any deal-related disclosure on fixed-line synergies or restructuring, post-deal capital allocation update.
 - **Late June 2026, Sovereign AI Phase 2 evaluation results**: SKT advancement (or elimination) from 3-finalist pool (LG, SKT, Upstage). Material for AIDC narrative.
 
-**Medium-term (3-12 months)**:
-- **Q3 2026, possible Anthropic IPO filing**: S-1 filing would crystallize valuation range. Watch: any disclosed lockup terms for SKT's stake.
-- **Q4 2026, possible Anthropic IPO pricing** (October target per Bloomberg, more likely Q1 2027): stake mark-to-market event.
+**From the November listing onward:**
+- **Anthropic prospectus:** replace the former S-1 watch with SKT’s actual ownership, lock-up and disposal policy.
+- **IPO completed 19 November:** subsequent price movements change the unrealised asset mark, not underlying carrier operating cash.
 - **December 2026, Korean Sovereign AI final award**: 2 of 3 finalists selected. Determines multi-year government revenue stream for SKT AIDC.
 - **FY26 results (February 2027)**: Yuanta forecasts ₩1.8T OP (+71%). Watch: dividend declaration vs. shareholder return policy commitment, capital return announcement, FY27 capex guidance (sustained AIDC build vs. moderation).
 
@@ -236,6 +252,8 @@ Specific drivers:
 8. **Conglomerate / chaebol governance event**: SK Group-wide event (e.g., Chey family dispute, SK Hynix-related governance issue, sister-company financial distress) could pull SKT down on association even though SKT itself is post-spinoff clean.
 
 ## Conviction Triggers
+
+Two legs of the first HIGH case are supported: the IPO exceeded the $700bn reference and first-half operating income exceeded ₩900bn. The [August ministry selection reported by Yonhap](https://en.yna.co.kr/view/AEN20260818004700320) advanced SKT, LG AI Research and Upstage. Three survivors do not meet the specified June final-two test; neither was SKT eliminated; the $50 ADR CLOSE condition was not met at the 8 December mark. The IPO-delay LOW case is obsolete.
 
 → **HIGH if**: Anthropic IPO prices ≥$700B AND SKT FY26 H1 OP runs ≥₩900B (Yuanta-implied half-year pace) AND Sovereign AI Phase 2 (June 2026) advances SKT to final 2.
 
@@ -337,3 +355,6 @@ Specific drivers:
 ### 2026-08-20
 - Lens backfill: ## Management and culture from [[Lens - Management and Culture]] — hypothesis Anti-fit; SKT is a unionized harvest telco (zero 2025 PSU/share grants; lawyer-CEO; AI CIC VRP) converting 15GW as group-directed capex, not optionality capture. Conviction unchanged.
 - Voice pass: de-LLM-speak on body prose (em-dashes, inversion closers, labelled insight, decorative colour). No analytical delta — conviction unchanged
+
+### 2026-12-09
+- Underwriting review: IPO leg and carrier earnings recovery confirmed; residual holding-company discount remains real — conviction unchanged.

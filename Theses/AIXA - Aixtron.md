@@ -25,7 +25,7 @@ quartr_id: 12503
 
 ## Summary
 
-Aixtron is being repriced from a cyclical SiC/GaN power-equipment supplier into the dominant MOCVD toolmaker for the InP photonics buildout, but the market has not yet underwritten how complete the application mix has flipped: optoelectronics moved from 12% of equipment revenue in 2024 to 23% in 2025, and Q1 2026 order intake hit 65% optoelectronics, a structural transition compressed into four quarters. The thesis is that AIXA captures a near-monopolistic share of a multi-year InP capacity wave (Lumentum Greensboro, Coherent, Nokia G10-AsP, SMART Photonics, plus three undisclosed leading laser makers) at the same time GaN-on-Si data-center power demand layers on as an independent second leg via NVIDIA's 800V transition expected in 2027. After a rally to €41 that has since retraced to ~€28.54 (~€3.2B), and with Q1 2026's -38% EBIT operating deleverage (revenue €59.4M) still in the base, NTM P/E is ~40x on trough FY2026E €0.71 EPS: the mix-shift is still in the NTM multiple. On FY2027E €1.34 consensus the stock is ~21x, below the SiC-equipment 30-40x band and well under LITE/COHR at 48-60x: the gap is a 2027-earnings claim, and the retracement has turned it from an in-band valuation into a discount to the SiC-equipment band. The market still prices AIXA as a SiC equipment cycle name with a photonics call option rather than a photonics enabler with a SiC tail. Initial conviction medium pending Apr 30 Q1 2026 results validating mix-shift durability, FY guide reaffirmation, and free cash flow trajectory.
+9 December 2026. Aixtron’s Q3 order intake of €274.9M included roughly 68% optoelectronics; nine-month optoelectronics equipment revenue exceeded 61%, and Q3 EBIT margin reached 31% versus 14% year to date. The mix shift has reached recognised earnings, although a quarter of concentrated laser orders can build a tool glut at precisely the point that photonic component volumes accelerate [Company disclosure](https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf#page=3). The investable distinction is between scarce qualified 6-inch InP reactors and a temporary rush to reserve tools: rising optical-component output after shipments slow is good for users of the reactors without necessarily benefiting Aixtron’s next equipment order.
 
 ## Key Non-consensus Insights
 
@@ -157,6 +157,11 @@ This is disruption-immunity through small-TAM specialization, the inverse of the
 
 ## Key Metrics
 
+**9 December review.** [AIXA.DE price history](https://finance.yahoo.com/quote/AIXA.DE/history/): EUR 27.94 at the 2026-12-07 local close. [Standardised accounts](https://finance.yahoo.com/quote/AIXA.DE/financials/), twelve months to 2026-09-30: operating revenue EUR 545m, operating income EUR 113m (20.8% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/AIXA.DE/cash-flow/) was EUR 360m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~€3.2B | XETRA: AIXA, ~€28.54/share, retraced from the ~€41 level carried through 2026 |
@@ -202,6 +207,8 @@ Reference comparables (multiples on FY2026E consensus; Kerrisdale Nov-2025 compa
 Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (SiC/GaN/InP/photonics tool optionalities); Gate 2 fails because the photonics pipeline is already in the multiple and the sell-side narrative (NTM ~55x trough FY26, Kerrisdale public Nov-2025, H1 2026 opto 54% of equipment revenue). Grade the name on other models. [MC-2] 2025 Vergütungsbericht: two-person Vorstand (Grawert CEO since Mar-2021, contract to Aug-2030); LTI 50% relative TSR / 35% net profit / 15% ESG from 2025 (TSR weight raised from 40%); STI 70% net profit with no ROIC or product-volume metric; 1×-base ownership guideline; one-share-one-vote SE, no founder control; open-market buys 27-Feb-2025 Grawert €66k at €11.84 and Danninger €69k at €12.36, SB deputy van Hout €114k 31-Oct-2025, all predate the 2026 rally. [MC-7] headcount 1,207 YE2024 → 1,035 mid-2026, product/functional org far below the ~5,000 ceiling. [MC-6]/[G-10] entropy and new-venture-destruction base rates are not the live constraint while Gate 2 is closed.
 
 ## Bull Case
+
+At €27.94 on 7 December, the earlier note’s €3.2B equity mark at €28.54 scales to ~€3.13B on unchanged shares; against €560M reaffirmed sales guidance that is ~5.6× equity/sales, not the stale 7.5× EV/sales. The distinction matters before assigning a monopoly multiple to reactor deliveries.
 
 Base bull case (12-18 month horizon, 40-60% upside):
 
@@ -314,6 +321,8 @@ What has to go right (rank-ordered by probability):
 
 ## Bear Case
 
+The factory making laser chips can fill inventory with its first order and meet later end-demand through higher reactor utilisation. A second 6-inch reactor purchase from a producing customer, and margin on that delivery, are stronger evidence of recurring industry spend than initial backlog.
+
 Base bear case (12-18 month horizon, 30-50% downside):
 
 **Q1 2026 -38% EBIT margin signals customer push-out, not seasonality**: Apr 30 results call discloses that Q2 backlog conversion is below historical run-rate, and FY2026 €560M guide is at risk by 5-10%. Stock prices a guide cut at the next print (Q2 results in late July). H1 cash flow turns materially negative, raising questions about FY2026 free cash flow. Multiple compresses from ~32x to ~22-25x on guide cut and execution doubt.
@@ -333,6 +342,8 @@ What does the world look like where AIXA loses money:
 - The +138% YTD rally fully reverses; multiple compression to 18-22x on suppressed €2 EPS prints = €40-45/share, ~50% downside.
 
 ## Catalysts
+
+HIGH has the April ≥60% order-mix evidence, reaffirmed €560M guide and Q3 margin above 20%; the published >61% equipment revenue mix is nine-month, not a standalone Q3 figure. Verify the remaining quarter-specific leg before declaring the rule fired. No ≥5% guide cut was evidenced; full-year CLOSE tests await results.
 
 **Apr 30 2026: Q1 2026 earnings call (immediate, near-term high-stakes)**: Confirmation of preliminary €171M order intake, application split breakdown for Q1 orders, FY2026 guide reaffirmation or revision, gross margin trajectory commentary, customer concentration disclosure. This is the single most important near-term datapoint for the thesis. A reaffirmed FY guide + 65%+ optoelectronics order share + improving Q2 backlog visibility validates the mix-shift thesis. A guide cut or Q2 backlog softness rapidly reverses the bull narrative.
 
@@ -460,3 +471,6 @@ Sector and macro context:
 
 ### 2026-12-03
 - Metrics synced: 2 clusters updated across 7 locations in 3 sections (all via refreshed Key Metrics table). Largest: Market Cap / Stock Price reconciled across 4 locations. Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-deepen-metrics-sync 2026-12-02-215119)]]
+
+### 2026-12-09
+- Underwriting review: operating evidence strengthens but quarter-specific revenue mix must match the written trigger — conviction unchanged.

@@ -14,7 +14,7 @@ key_metrics_last_refreshed: 2026-11-26
 
 ## Summary
 
-Astera Labs is mid-flip from a PCIe/CXL retimer analog into a second merchant switching P&L below Broadcom, and the market has already partly repriced it as such. Q2 FY2026 (Aug 4) printed $392.4M revenue (+104% YoY, +27% sequential), non-GAAP EPS $0.80 (eighth straight beat), with PCIe 6 products crossing 50% of revenue and management guiding Scorpio to become the largest product family in Q3, a quarter ahead of plan. The mechanism is a dollar-content step-function: content per XPU moves from $50–100 at IPO toward "multiple $1,000s," the 320-lane Scorpio X scale-up switch alone worth ~$1,000/XPU. The category flip is real; the non-consensus tension is that at ~150x forward earnings / ~21x forward sales the switch-company outcome is priced while the two facts that would break it are not: one customer was >70% of 2025 revenue (the Feb-2026 Amazon $6.5B warrant deepens the dependence, not diversifies it), and the vault's own SAN-for-DRAM analog assigns Astera the QLogic/Emulex role, a layer that commoditized within ~5 years of the build-out peak as Broadcom, Marvell, and Microchip crowd both the retimer and the switch. Low conviction reflects a high-quality franchise at a price with no margin of safety and a binary anchor: a name to own on a valuation reset plus qual-conversion + customer-diversification proof, not at 150x into a single socket.
+Scorpio became Astera’s largest revenue family in Q3 as sales reached $584.9m, up 49% sequentially; the switch transition thus has a production quarter behind it, but not the independent customer base needed to value it like a diversified merchant switch maker. At the 8 December close of $181.20, applying the note’s older $3.08 FY26 non-GAAP EPS estimate gives ~59×, a sensitivity rather than a refreshed consensus multiple, and materially below the summer 150× argument. [Astera Q3 report, 3 November](https://www.asteralabs.com/news/astera-labs-reports-third-quarter-2026-financial-results/)
 
 ## Key Non-consensus Insights
 
@@ -154,14 +154,19 @@ Astera's stated strategy against Broadcom is to ship smaller, fewer-port switche
 
 ## Key Metrics
 
+**9 December review.** [ALAB price history](https://finance.yahoo.com/quote/ALAB/history/): USD 181.20 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/ALAB/financials/), twelve months to 2026-09-30: operating revenue USD 1.56bn, operating income USD 397m (25.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/ALAB/cash-flow/) was USD 345m on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$33.4B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
 | EV/Revenue | ~50.1x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
-| Revenue Growth | +115.1% YoY | Q3 guide $540–560M (+40% seq mid) |
+| Revenue Growth | +154% YoY | Q3 revenue $584.9m, +49% sequential. |
 | Gross Margin | ~73.9% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
-| FCF Yield | ~1.0% | LTM FCF ~$246M / ~$56B market cap: growth-stage, not a cash-return story |
-| Forward P/E | ~44.0x | Non-GAAP FY26E EPS ~$3.08; ~185M diluted shares; sector median ~32x |
+| FCF yield sensitivity | ~0.7% | Prior LTM FCF $246m / ~$33.5bn illustrative equity value ($181.20 × ~185m diluted shares); denominator is diluted-share proxy. |
+| Forward P/E | ~59× on original EPS assumption | $181.20 on 8 December / historic FY26E non-GAAP EPS of $3.08; not a current consensus estimate. |
 | Q2 FY26 non-GAAP EPS | $0.80 | Beat $0.69; 8th consecutive beat |
 | Customer concentration | One customer >70% of 2025 revenue | Amazon $6.5B warrant (Feb 2026); several >10% customers in 2026 |
 
@@ -171,13 +176,17 @@ Hypothesis: Inert on [[Lens - Management and Culture]]: Gate 1 passes (UALink/PC
 
 ## Bull Case
 
-- **The category flip is confirmed, not hypothetical.** Scorpio becomes the largest product family in Q3 2026 (a quarter early), PCIe 6 >50% of revenue, content/XPU stepping $50–100 → multiple $1,000s. Eight consecutive beats; +104% YoY at ~73% gross margin.
+Switch content per accelerator can grow even without more merchant sockets if customers adopt larger fabrics, and the first quarter with Scorpio leading makes the product mix argument stronger. A named non-AWS production system matters more than a second quarter of aggregate revenue beats.
+
+- **The category flip is confirmed, not hypothetical.** Scorpio became the largest product family in Q3 2026 (a quarter early), PCIe 6 >50% of revenue, content/XPU stepping $50–100 → multiple $1,000s. Eight consecutive beats; +104% YoY at ~73% gross margin.
 - **A genuinely new, ~$20B-by-2030 TAM.** Merchant scale-up switching is a layer that did not have a merchant P&L before; Astera is the first mover with software (COSMOS) differentiation and direct hyperscaler sales, in a layer Tomahawk does not serve.
 - **The anchor is contractually locked and the pipeline is real.** The Amazon $6.5B warrant secures primary Trainium/Inferentia connectivity through the Trainium ramp; 10 customers in pre-production/qualification plus neoclouds and add-in-card GPU vendors (SambaNova, d-Matrix) form the diversification pipeline.
 - **Structural tailwind compounds.** Rack-as-unit-of-compute (Semis #8) + PCIe Gen6→7 cadence + Jevons interconnect demand ([G-14]) grow content per rack faster than ASP erodes; CXL (Leo, 2027) and optics (NPO 2027) are un-priced optionality.
 - **Valuation framework:** at ~21x forward sales the bull needs Scorpio TAM capture + qual conversion to compound into the multiple; consensus PT ~$391 (range to $500) reflects that path being taken as the base case.
 
 ## Bear Case
+
+Module mix and large orders can raise sales while making the largest customer harder to replace. A lower share price reduces multiple risk, but does not remove the buyer’s ability to use Broadcom, Marvell or internal silicon on a subsequent generation.
 
 The world where this loses money is a great business bought at a price that already assumes the best outcome, on top of a single customer, rather than a demand collapse.
 
@@ -190,6 +199,8 @@ The world where this loses money is a great business bought at a price that alre
 - **Standard risk.** If Broadcom SUE (Ethernet scale-up) or UALink wins the intra-rack socket over PCIe scale-up, Scorpio X is stranded on the wrong protocol.
 
 ## Catalysts
+
+HIGH: one of two required Scorpio-leading quarters observed; three named production conversions, a non-AWS scale-up socket and concentration below 55% are not established by the Q3 release. The FY26/Q2 FY27 LOW test has not run its full period. Evaluate the disclosed socket-loss CLOSE rule separately from press coverage of new competing chips.
 
 - **Q3 FY2026 earnings (~early Nov 2026):** Scorpio-largest-family confirmation; qual-conversion commentary; gross-margin trajectory; the first real test of the switch-company reclassification in the mix. (±)
 - **AWS re:Invent (Nov–Dec 2026):** Trainium 4 connectivity scope and Scorpio attach: the anchor-customer decider. (±)
@@ -213,6 +224,7 @@ The world where this loses money is a great business bought at a price that alre
 6. **TSMC / Taiwan tail.** Fabless, ~100% leading-edge on TSMC; a kinetic escalation is a permanent impairment shared with the whole complex.
 7. **Insider-selling / lockup flow overhang.**
 - **Merchant in-network compute entrants on open scale-up standards (added 2026-11-25):** Cornelis's Active Compute Fabric targets the same utilisation pitch as COSMOS on UALink/ESUN, and a vendor committing to both standards is another datapoint that scale-up converges on Ethernet-adjacent fabrics, which raises the bar for a PCIe-native fabric to benchmark its utilisation gains independently. CLOSE leg (Broadcom Atlas / Marvell) not touched ([[Research/2026-11-25 - ALAB NVDA AMD AVGO - Semi Doped Cornelis Active Compute Fabric KV Cache MoE - video-transcript]]).
+- **Native UALink switch is now a solo independent bet (added 2026-12-09):** with Marvell exiting native UALink switches and Broadcom and Cisco never supporting them, Astera is the only prominent independent native UALink switch builder [web: tomshardware.com]. The UALink line becomes either a captive niche, if AMD/AWS-class native demand survives, or stranded R&D if adopters follow UALink-over-Ethernet. Consistent with the Industry Context verdict that the Ethernet physical layer wins; no HIGH/LOW/CLOSE leg touched ([[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]).
 
 ## Conviction Triggers
 
@@ -258,6 +270,8 @@ The world where this loses money is a great business bought at a price that alre
 - [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]] — Semi Doped 30 Nov: SK hynix Ohio DRAM fab timed to the 31 Dec 35% US credit deadline (plan, unapproved); HBM4 base die >20% of HBM4 cost at TSMC `[1×: 36Kr chatter]`; Gigabyte GB300 rack traced to Shanghai; PMC Solutions spin-off; Ibiden ¥2T substrate plan
 - [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]] — Irrational Analysis 2 Dec: Marvell/Credo 4QCY26 roundup — Lumentum value narrowed to micro-VCSEL/OCS co-design; Cloudlight risks shared transceiver customers (Innolight, Eopto, AAOI, Accelink) moving DSP sockets; Credo DSP > Ara; author short MRVL
 - [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]] — SemiAnalysis 3 Dec: Amazon to sell Annapurna silicon — Trn3SR SRAM decode 'no longer needs Cerebras', Graviton vs Vera/x86 cost-per-core, Trainium4 8x HBM4 12-Hi, Astera Scorpio/Leo/Aries content; NVLink Fusion option on Trainium4
+- [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
+- [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
 
 ## Log
 ### 2026-11-26
@@ -330,3 +344,8 @@ The world where this loses money is a great business bought at a price that alre
 - [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]]: PMC Solutions spin-off (~$500M 2026 revenue, Gen6 3nm switch, IPO in 12–18 months) creates a listed PCIe-switch comparable and a funded competitor — challenges a Broadcom–Astera duopoly framing — conviction unchanged (low).
 - [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]]: Restates IA's OCP view against UALink-dependent scale-up, consistent with the switch pivot — no new evidence — conviction unchanged (low).
 - [[Research/2026-12-03 - NVDA 000660 ALAB CBRS AMD - SemiAnalysis The Everything Store Now Sells Annapurna Silicon - deep-dive]]: Trn3SR sleds carry 4 Scorpio 48L + 4 Leo CXL each and Trainium4 copper tray uses Aries 7 — broadens Amazon content, pushes → CLOSE out, but raises → LOW concentration; NPO Plus switch vendor unnamed — conviction unchanged (low).
+
+### 2026-12-09
+- Q3 Scorpio led revenue for the first quarter — strengthened on product, unchanged on conviction; multi-customer and concentration gates remain open.
+- Cross-thesis signal via [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: Astera's UALink-switch hedge contradicted by MRVL evidence — Marvell exits native UALink, leaving Astera the sole independent native vendor; new Risks bullet. Review §Risks/§Bear Case. Conviction unchanged (low).
+- [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]: Marvell turnkey AECs contest the Taurus AEC socket — weak sector match — conviction unchanged.

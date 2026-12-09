@@ -15,6 +15,11 @@ quartr_id: 3677
 
 ## Summary
 
+
+TSMC made 66.4% gross margin and US$4.60 per ADR in Q3, sustaining extraordinary economics as 2nm enters volume production. This supports the view that customers will pay for qualified output, but it cannot distinguish permanent pricing power from exceptionally full utilisation; what matters to held Marvell and SK Hynix is that scarce leading-edge logic and base-die capacity can constrain their unit shipments even while TSMC earns a premium. [TSMC Q3 results](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1).
+
+### Earlier underwriting and evidence
+
 TSMC is a functional monopoly on leading-edge compute, and the market has now largely paid for it, which moves the question from recognition to durability. 92% share of advanced nodes (≤7nm), a record 67.7% gross margin in Q2 2026 (+910bps YoY), and a sold-out N2 at a 10–20% premium confirm monopoly rents are being harvested rather than still arriving. The non-consensus angle remains CoWoS and COUPE as separable revenue lines (advanced-packaging + photonics TAM expansion) plus A16 backside-power-rail exclusivity to NVDA Feynman (2027) that deepens customer lock-in beyond the wafer contract. High conviction (since 2026-05-22) with a fully-priced caveat: the 2028 bull-case earnings (~$16–17 EPS) are landing in 2026 (~$17.5/ADR FY26E derived), and the July 2026 beat-and-raise (FY26 growth >40%, capex $60–64B, US commitment $265B) raised the fundamental ceiling yet the price has gone nowhere since: $378.32 close 2026-12-02 (~22x FY26E on the ~$17.5 derived EPS, ~$1.96T mcap, −21% off the $479 high), back at the $374.67 trough of hyperscaler-print week, with big-4 2026 capex guides (~$655-685B aggregate) and July revenue +44.7% YoY raising estimates against the flat price, so the remaining edge is durability-beyond-2028 (packaging annuity, photonics, A14 cadence) plus the market's new margin-peak fear being dilution arithmetic rather than pricing erosion. Taiwan tail risk is real, NVDA (~22%) + AAPL (~18%) ≈ 40% concentration is now AI-capex-cyclical, and the $265B US buildout dilutes margins 2–3pts early-stage widening to 3–4pts by guidance. The investment case is durability-of-monopoly over 5 years, not the next print.
 
 ## Key Non-consensus Insights
@@ -167,6 +172,11 @@ At every step TSMC either produces (wafer, packaging) or enables (hybrid bonding
 
 ## Key Metrics
 
+**9 December review.** [TSM price history](https://finance.yahoo.com/quote/TSM/history/): USD 337.64 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/TSM/financials/), twelve months to 2026-09-30: operating revenue TWD 4.94tn, operating income TWD 2.87tn (58.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/TSM/cash-flow/) was TWD 1.46tn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap (ADR TSM) | ~$1.96T | $378.32 close 2026-12-02; −20% from $474.71 high |
@@ -194,6 +204,9 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (N2/A16
 
 ## Bull Case
 
+
+At [USD 337.64 on 08 December](https://finance.yahoo.com/quote/TSM/history/), Q3 ADR earnings multiplied by four imply 18.4×, explicitly a spot run-rate rather than a forecast, and the older FY26 $17.50 ADR estimate implies 19.3×. If 2nm combines higher realised wafer prices with strong utilisation, capacity investment can grow absolute profits even as overseas fabs initially dilute the gross margin.
+
 **Target: $380-420 TSM (≈25x 2028 EPS), OVERTAKEN at spot ~$426 (2026-08-14): the +40-55% upside from the ~$270 April basis has been realized; incremental upside now rests on the durability legs below, not the original re-rate**
 
 The bull case is the monopoly-rents thesis fully realized over 2026-2028:
@@ -218,6 +231,9 @@ The bull case is the monopoly-rents thesis fully realized over 2026-2028:
 
 ## Bear Case
 
+
+The same quote is approximately 24.5× annualised Q3 earnings after a 25% earnings haircut. Fixed-cost absorption at less utilised new sites, currency and a packaging customer qualifying a genuine alternative can reduce owner returns well before TSMC loses leading-edge share overall.
+
 **Target: $170-200 TSM (≈14x depressed EPS, -53-60% downside from ~$426; the 2026 re-rate widened the bear gap from the original -25-35%)**
 
 Bear case is a combination of customer concentration shock + Arizona margin drag + geopolitical re-rating:
@@ -237,6 +253,11 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 **2028 EPS in bear case: $8-9 per ADR share.** At 14x, that's $110-126, but high-quality monopoly franchises tend to find floor at 16-18x. Realistic floor: $170-200.
 
 ## Catalysts
+
+
+The re-armed HIGH test has one verified leg, Q3 gross margin ≥66%. Actual full-year USD growth >40% and first 2027 capex guidance ≥$70bn remain pending; an announced multi-year US investment envelope cannot substitute for a one-year guide. Track gross margin for two quarters and production-scale customer migration, not evaluation of a competing package.
+
+Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### Near-term (next 6 months)
 
@@ -297,6 +318,7 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 - **China ≤16nm now presumed controlled (added 2026-11-20):** after the BIS rule effective 19 Nov, TSMC is halting affected Chinese orders at 16nm and below unless licensed and limiting them to 28/40nm without HBM or advanced packaging. Self-verification and third-party packaging/test certification no longer clear designs, the smartphone exemption is gone, and KYC now covers parents, major shareholders, intermediaries and shipping routes [2 sources: Reuters, FT via TradingView] ([[Research/2026-11-20 - TSM NVDA 000660 2454 AMAT LRCX KLAC - TSMC Tightens China AI Chip Curbs as New US Rules Close Manufacturing Loophole - news]]). Affected revenue is not sized. The FT's source expects smartphone licences, so handset orders (Xiaomi, Oppo, Vivo) are a timing risk, while Chinese AI-design business is lost for good. Not an AI-demand item; no trigger touched.
 - **Eligibility-based allocation and reallocation lag (added 2026-11-21):** the FT reports TSMC and Samsung have told Chinese clients some shipments will wait for licences, and even Xiaomi/Oppo/Vivo phone chips are caught (licences expected) [1×: FT via Semi Doped] ([[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]]). SEMIVISION frames the curb as control moving from chip specs to eligibility to use the manufacturing ecosystem: freed ≥16nm capacity is likely absorbed by NVIDIA, AMD, smartphone and HPC demand, and balance-sheet-rich, compliance-ready buyers become preferred, which fits the credit-limit report; but capacity is not fungible across qualifications and libraries, so absorption takes time ([[Research/2026-11-20 - TSM NVDA 000660 6857 AMAT LRCX KLAC - SEMIVISION The New 16nm Divide US Export Controls Redrawing the Manufacturing Map - deep-dive]]). Framing layer on the 20 Nov Reuters note, not independent confirmation; Chinese revenue at stake is not quantified. Unconfirmed chatter that Google found Intel EMIB-T yields short of target for next TPUs and asked TSMC for help again [1×: MoneyDJ / Newsquawk; unconfirmed] touches the LOW leg 'named production-scale CoWoS-alternative win (Google TPU on EMIB-T)' in the opposite direction; flag only.
 - **Export control moves from the chip to the customer relationship (added 2026-11-22):** the 19 Nov BIS rule text requires a licence for any data centre giving >12M aggregate TPP to D:5/Macau-headquartered firms, adds licence requirements for Indonesia, Malaysia, Singapore, Thailand and Brazil unless the buyer is US-HQ and the exporter files monthly reports, and stops D:1/D:4/D:5 designers clearing the foundry presumption through fabricator or OSAT attestation; 21 Dec savings clause, 90-day window [1×: Federal Register via casrai]. Supports Risk #8's 'small direct impact' (China HQ ~6.8% of H1 revenue) but turns it into an ongoing KYC cost (parents, shareholders, packagers, routes) and licence-timing risk on Xiaomi/Oppo/Vivo phone volume; BIS's ~100 additional licences a year looks low for the SKUs now covered. Accelerates OQ #6 (Chinese designers pushed onto SMIC). No LOW leg touched; watch the mid-Jan Q4 print for licence commentary ([[Research/2026-11-22 - TSM NVDA NBIS - TSMC and Samsung Suspend Some Chip Shipments to China as New US Export Rule Takes Effect - news]]).
+- **Unlicensed Chinese wafer-start freeze (added 2026-12-09):** after the 19 Nov rule removed the licence-free route for Chinese 4/5nm car chips, TSMC paused some Chinese automotive projects and could freeze wafer starts for unlicensed orders from Q1 2027; a small revenue line, with the cost concentrated in design-service partners (Progate −48.6% y/y in November). [1×: LatePost via CnEVPost; Commercial Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
 
 ## Conviction Triggers
 
@@ -511,6 +533,8 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]] — Chip Briefing 8 Dec: Arizona $100B is a relabel, not new capex; FT Nvidia-concentration point
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Ayar Labs–MediaTek optical-engine tape-out on TSMC COUPE (2 Dec); Marvell $1B optics bundle names no customer
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: TSMC and Samsung pause some Chinese 4/5nm automotive projects after the 19 Nov rule; >100 firms / >300 chips awaiting US review; possible unlicensed wafer-start freeze from Q1 2027; Progate Nov revenue −48.6% y/y [1×: LatePost via CnEVPost; Commercial Times]
+- [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]] — Korea Herald 6 Dec: SK hynix Japan division-head post, US/Japan/Taiwan AI R&D hubs, TSMC logic base die from HBM4; Counterpoint HBM revenue share 50% in Q2 2026 vs 64% a year earlier
 
 ## Log
 ### 2026-11-26
@@ -851,3 +875,8 @@ Bear case is a combination of customer concentration shock + Arizona margin drag
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]]: 'No more wafers' plus possible second 2027 price hike `[chatter]` support pricing; −5.31% day shows TSMC trades on Nvidia governance news — supportive with contagion — conviction unchanged (high).
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]]: Arizona $100B is a relabel, not new capex; Nvidia concentration applies — low signal — conviction unchanged (high).
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]]: Ayar Labs–MediaTek tape-out on COUPE supports a merchant CPO path on TSMC photonics regardless of vendor — mildly supportive — conviction unchanged (high).
+
+### 2026-12-09
+- TSMC Q3 results: repriced ADR earnings and retained the distinction between annual capex guidance and a multi-year commitment — conviction unchanged; see the revised case and catalyst assessment.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Chinese automotive pause and a possible Q1 2027 unlicensed wafer-start freeze are a small negative falling mostly on design-service partners; supports Industry - Semiconductors #16 rather than any TSM trigger — new Risks bullet — conviction unchanged.
+- [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]]: SK hynix deepens Taiwan R&D around the TSMC HBM4 logic base die — reinforces the base-die revenue stream already in the thesis; low signal — conviction unchanged (high).

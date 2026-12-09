@@ -14,7 +14,7 @@ quartr_id: 5734
 
 ## Summary
 
-~$1.63T diversified semiconductor + infrastructure software company operating through two AI vectors: custom XPUs co-designed with Google, Meta, ByteDance, OpenAI, and Anthropic, and Ethernet networking silicon (Tomahawk/Jericho at 80-90% merchant switching share) as the open-standards backbone of AI data center fabrics. VMware ($69B acquisition) anchors a software annuity now ~32% of revenue (mix falling only because AI semis grow faster), supporting 69% adjusted EBITDA margins. Q2 FY2026: AI revenue $10.8B (+143% YoY), six XPU customers, $73B disclosed AI backlog, Hock Tan reiterating ">$100B" in 2027 AI chip revenue with supply chain secured, but the Jun 3 print paired record results with a $16.0B FQ3 AI guide ($17.2B consensus) and a chips-only pivot away from full-rack sales, triggering a 12% one-day derate. The April 2026 Anthropic-Google deal locks Broadcom as Google's primary silicon partner through 2031 (3.5GW TPU capacity by 2027), transforming forward visibility from aspirational to contractual. At ~17.7x forward earnings (FY2026E consensus basis; the ~34x carried previously rested on a different EPS base) with AI growth of +143% (guided +200% YoY for FQ3), the valuation sits below thesis inception (28x) rather than above it, so the optimism embedded at the June derate has been more than worked off and the demand pipeline, the most visible in semiconductor history, is priced closer to a mature semiconductor multiple.
+9 December 2026. Broadcom’s last reported AI semiconductor revenue was $16.7B in Q3; the $21.7B Q4 figure was its forecast, not a reported result as of this Sydney-morning review. A custom accelerator award and the switching silicon attached to that deployment generate different gross profit, and neither is guaranteed by the cloud customer’s total capex [Company disclosure](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial). Hyperscalers can own architecture and pay Broadcom for high-speed I/O, physical implementation and networking; with Broadcom covering several of those functions, custom-chip share is a poor standalone measure of its bargaining power.
 
 ## Key Non-consensus Insights
 
@@ -171,6 +171,11 @@ The pre-vs-post operating margin delta of **13–22% → 78% in 24 months** is t
 
 ## Key Metrics
 
+**9 December review.** [AVGO price history](https://finance.yahoo.com/quote/AVGO/history/): USD 312.04 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/AVGO/financials/), twelve months to 2026-07-31: operating revenue USD 89.1bn, operating income USD 43.2bn (48.5% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/AVGO/cash-flow/) was USD 39.4bn on the same trailing basis, before acquisitions and financing.
+
+Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
+
+
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$1.63T | As of 2 December 2026 (FMP refresh) |
@@ -206,6 +211,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 
 ## Bull Case
 
+At $312.04 on 8 December versus the $341.86 metrics reference, an unchanged forward EPS denominator would reduce the earlier 17.7× to ~16.2×; that is a sensitivity on the note’s estimates, not an independently updated consensus. A lower multiple can be justified if more AI revenue passes through as packaging and memory costs.
+
 - **AI revenue trajectory is parabolic and contractually visible**: $10.8B AI revenue in Q2 (+143% YoY) → $16.0B guided for FQ3 (+200%+ YoY) → line of sight to >$100B in 2027 on a $73B disclosed AI backlog. Six XPU customers with multi-year committed roadmaps and secured supply chain through 2028. The Anthropic-Google deal alone could generate $21B in AI revenue in 2026 and $42B in 2027 per Mizuho estimates.
 - **Ethernet is winning the AI networking war, and Broadcom owns the switching silicon layer**: Tomahawk 6 at 102.4 Tbps in volume production 2+ quarters ahead of Nvidia's Spectrum-X1600. UEC 1.0 standard closes the InfiniBand performance gap. Every AI cluster, regardless of compute vendor, needs switching silicon. Broadcom's 80-90% share makes it the "picks and shovels" play on the entire AI buildout.
 - **VMware creates a software annuity that decouples Broadcom from semiconductor cyclicality**: Even in a hypothetical AI spending slowdown, the software segment (~32% of revenue) generates high-margin recurring revenue from enterprise customers with decades-long switching costs. This is the insurance policy that makes AVGO a "growth at a reasonable price" story for large-cap mandates.
@@ -215,6 +222,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - **Laser self-supply widens the CPO edge after 2028 (added 2026-11-24):** Broadcom makes the switch chip, the optical engine and its own CW laser, and its Singapore InP fab is expected to reach nearly 10x today's capacity by 2030 [1×: Damnang, experts]. Outside laser makers' switch-CPO revenue therefore depends on Nvidia volume, and non-laser vendors (Nvidia, Marvell until the Lumentum close) face a cost and supply gap. This conflicts with the 2026-05-31 SemiAnalysis read that Broadcom is resetting its engine and packaging process toward TSMC COUPE, so the 'proven process' advantage is contested; keep the two reads separate ([[Research/2026-11-23 - AVGO NVDA LITE COHR MRVL - Damnang CPO Update Company-by-Company Map to 2030 - deep-dive]]). No Conviction Triggers section exists to test this against.
 
 ## Bear Case
+
+The threat from held Marvell is attrition of a high-margin attach socket even where Broadcom retains the accelerator design. VMware cash flow can cushion consolidated margins and mask a fall in incremental semiconductor gross profit.
 
 **InferenceX Peeled Apple (BEP, Sep 2026):** If buyers standardize on best-vs-best tokens/$ (NVL72 as shipped vs TPU7x), the measured ~8–12× NVIDIA rack lead undercuts the narrative that externalized Ironwood already wins the buyer metric — pressuring the *share-of-open-inference* leg for custom TPU programs even while AVGO still collects near-term ASIC build fees. Volume-where-tokens-run remains the open falsifier. [1×: BEP] *(propagated 2026-09-17)*
 
@@ -227,6 +236,8 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - **Long-end fee compression on the Google relationship (added 2026-11-17).** Damnang's industry accounts say Google plans to coordinate implementation, validation and production directly with TSMC after 2030 and to add Marvell and AMD on programs beyond TPU 10 (~2030), on top of MediaTek [1×: Damnang industry accounts]. The same source defuses the near-term TPU-share bear: the v9/v10 split is still under discussion, Broadcom keeps existing supply, and he ranks Broadcom second only to Nvidia on secured 2028 supply. His scorecard is chip, switch and optical content per customer program (Anthropic, OpenAI Jalapeño), not TPU design share. The FY26 $58B → FY27 ~$115B → FY28 ~$230B AI path is management's, restated, not new ([[Research/2026-11-16 - NVDA AVGO MRVL AMD 2454 000660 - Damnang The ASIC Era Is Coming NVIDIA and Its Rivals After Jensen - deep-dive]]).
 
 ## Catalysts
+
+The 9 December US earnings release is pending; compare actual AI sales against $21.7B, next-year design ramps, semiconductor margin and cash conversion, not percentage growth alone. No standalone conviction-trigger section exists; forecast outperformance is not an automatic rating decision.
 
 - **Q2 FY2026 earnings** (reported June 3): $22.2B revenue (+48%), AI $10.8B (+143%) beat the $22.0B guide, but the $16.0B FQ3 AI guide (consensus $17.2B), chips-only pivot, and unraised 2027 target drove a 12% selloff. Next print: **Q3 FY2026 earnings September 2, 2026**, guided $29.4B total / $16.0B AI; first quarter reported on the chips-only revenue basis
 - **Anthropic-Google TPU deployment milestones**: 1GW committed by end of 2026, scaling to 3.5GW by 2027; execution against these targets will validate the demand trajectory
@@ -415,6 +426,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]] — Irrational Analysis 2 Dec: Marvell/Credo 4QCY26 roundup — Lumentum value narrowed to micro-VCSEL/OCS co-design; Cloudlight risks shared transceiver customers (Innolight, Eopto, AAOI, Accelink) moving DSP sockets; Credo DSP > Ara; author short MRVL
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]] — Semi Doped 3 Dec: GC Teter testimony — no real owner of export compliance, undisclosed Mellanox China commitment; >10M RTX PRO 5500 orders; TPU7x 2.3x per-token cost gap, Meta ~375 MW TPU lease; IDC device cuts; Terafab first EUV slips to early 2027
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Marvell + Lumentum bundle argued to narrow the standalone case for other scale-up optics suppliers; Marvell's $1B claim names no customer
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Toppan's Broadcom-backed FC-BGA substrate line in Singapore from fiscal 2028; OpenAI says it will sell its chips to others (chatter) [2 sources: PR Times, Nikkei]
+- [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]] — TIKR 8 Dec: Faber citing the S-1 — up to ~$3.1B/month to SpaceX from December (~$37.2B annualised [derived]); Anthropic reported as SpaceX's 34.5%-of-Q3-revenue customer [1×: Bloomberg]; cancellable on 90 days after the Jan/Mar 2027 windows
+- [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
+- [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
 
 ## Log
 ### 2026-11-26
@@ -771,3 +786,10 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (custom
 - [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]]: Possible optical-DSP share gainer if Marvell keeps Cloudlight; slight caution that its 1.6T AEC data was simulation — mildly supportive — conviction unchanged (high).
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]]: Meta as a TPU tenant at Crux scale and ASICs passing GPUs in 2027 `[chatter]` support the custom-silicon shift; partner attribution not given — conviction unchanged (high).
 - Cross-thesis signal via [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]]: scale-up optics share assumption contradicted at the margin by a Marvell + Lumentum vertical bundle that shrinks the merchant alternative — hypothesis, AVGO not named; Marvell's own figure is unattributed. Review §Risks — conviction unchanged (high).
+
+### 2026-12-09
+- Underwriting review: identified the pending Q4 guide hurdle and separated design from attach margins — conviction unchanged.
+- [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Broadcom-backed Toppan FC-BGA capacity from fiscal 2028 is low-signal supply colour; OpenAI's resale ambition is context for custom-silicon competition — conviction unchanged.
+- [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]]: Anthropic expected to be Broadcom's largest custom-chip customer in 2027; the 9 Dec print's FY27 AI outlook (~$115B) is the read on Anthropic spend durability — conviction unchanged.
+- [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: Marvell's native-UALink exit means Ethernet scale-up wins the standards contest, favouring Tomahawk Ultra/SUE — supportive, low weight — conviction unchanged.
+- [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]: Marvell turnkey AECs contest the Credo socket; Broadcom is a weak match via DSP supply to the Cisco programme — conviction unchanged.

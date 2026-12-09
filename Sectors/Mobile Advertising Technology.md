@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [sector, moc]
 status: active
 ---
@@ -44,9 +44,11 @@ The mobile ad-tech industry has cycled through five distinct power regimes since
 
 ## Competitive dynamics
 
+AppLovin’s Q3 revenue rose 55% to $2.18bn, with 84% adjusted EBITDA margin and 66% net margin, which establishes the economics of the existing platform but does not identify what a marginal e-commerce advertiser earned after attribution and returns. The incremental budget will go to whichever channel can raise merchant gross profit against a credible untreated audience, even if a rival reports lower attributed sales. [AppLovin Q3 results](https://investors.applovin.com/news/news-details/2026/AppLovin-Announces-Third-Quarter-2026-Financial-Results/)
+
 The stack has polarized into a mediation oligopoly (MAX, AdMob, LevelPlay control ~90% of mobile gaming mediation per GameBiz/Gamesforum) paired with a fragmenting demand-side where ML-native DSPs (Moloco, Liftoff Cortex, Apple Ads) are taking share from legacy walled gardens.
 
-**AppLovin.** Dual-side control is the moat competitors cannot replicate: MAX sees competitor bid prices and clearing rates in real time, feeding AXON's predictive models at 2M+ auctions/second. Wedbush (April 2026) notes "training data learned exponentially more" vs peers, raising PT to $725. MAX's ~5% fee is charged to advertisers, not publishers, and sits **below Unity LevelPlay's 10–12% rev-share**: AppLovin is the cheapest major mediation option, inverting the standard "incumbent rent extraction" narrative. The 2026 operating record cuts both ways, since Q2 landed just below guidance on slower model improvements and the stock lost a quarter of its value overnight, before a partial rollout of a larger, more compute-hungry model architecture (aimed at advertisers with sparse data) drove a Q3 beat with gaming re-accelerating to nearly 50% growth; management now refuses to give a rollout timetable, turning AXON's progress into lumpy model releases priced quarter by quarter. The SEC identifier-bridging inquiry closed with no recommended action (disclosed August 2026), leaving tying-style exposure (MAX refuses to run ROAS optimization for non-MAX users, a defensive mechanic that creates antitrust exposure) and platform-owner enforcement as the residual vulnerabilities.
+**AppLovin.** Dual-side control gives AppLovin distinctive auction data; its exclusivity outside gaming remains unproven: MAX sees competitor bid prices and clearing rates in real time, feeding AXON's predictive models at 2M+ auctions/second. Wedbush (April 2026) notes "training data learned exponentially more" vs peers, raising PT to $725. MAX's ~5% fee is charged to advertisers, not publishers, and sits **below Unity LevelPlay's 10–12% rev-share**: AppLovin is the cheapest major mediation option, inverting the standard "incumbent rent extraction" narrative. The 2026 operating record cuts both ways, since Q2 landed just below guidance on slower model improvements and the stock lost a quarter of its value overnight, before a partial rollout of a larger, more compute-hungry model architecture (aimed at advertisers with sparse data) drove a Q3 beat with gaming re-accelerating to nearly 50% growth; management now refuses to give a rollout timetable, turning AXON's progress into lumpy model releases priced quarter by quarter. The SEC identifier-bridging inquiry closed with no recommended action (disclosed August 2026), leaving tying-style exposure (MAX refuses to run ROAS optimization for non-MAX users, a defensive mechanic that creates antitrust exposure) and platform-owner enforcement as the residual vulnerabilities.
 
 **Google AdMob.** Ecosystem leverage and AdWords demand aggregation. Outperforms LevelPlay on top-downloaded iOS by ~2x (GameBiz 2025). Weaknesses: ATT dependency on a rival platform (Apple), DMA enforcement accelerating, not first in performance ROI rankings.
 
@@ -116,6 +118,8 @@ Rent today accrues to the layer owning both auction outcome data and user-level 
 - **APAC ex-China:** Moloco's structural strength; Korea/Japan IAP dominance; SEA CPM range $0.50–$2 (vs US $5–15) caps ML-engine LTV signal density. Apple Ads' Search-Ads expansion penetrates strongly here as the dominant non-walled-garden ML-native option.
 
 ## Product level analysis
+
+MAX mediation and AXON demand optimisation solve different problems: clearing a publisher’s inventory reveals auction prices, while predicting purchases outside the app requires reliable merchant outcomes. The first dataset does not by itself establish exclusive access to the second; Meta already offers an advertiser test comparing exposed and control groups. [Meta Conversion Lift](https://secure.facebook.com/business/measurement/conversion-lift)
 
 ### Why mobile-ad bidding is not market clearing — the actual ML problem
 
@@ -201,6 +205,8 @@ Retail media convergence (**Amazon Ads $56B 2024, +18% YoY, ~$69B run rate**) th
 
 ## Investor heuristics
 
+We would look for repeat non-gaming budgets after a merchant tests incremental orders against a holdout, net of discounts, fulfilment and returns. If reported return on ad spend stays attractive but those budgets fail to renew, the missing asset is measurement credibility rather than another model release.
+
 **Consensus has stopped pricing AppLovin as AI-software-infrastructure and now prices it as a lumpy model-release story at ~26x forward earnings.** APP fell from ATH $745 (Sep 2025) to ~$411 (April 2026), recovered to ~$507 before the Q2 print, lost 28% after hours on the Q2 2026 near-miss and soft Q3 guide (5 August 2026) despite the same call disclosing the SEC's no-action close, slid to ~$245 by 5 November, then re-rated ~75% on the Q3 beat to ~$428 in early December (~43% below ATH). The tape punished one quarter of slower model improvement harder than it rewarded the removal of the largest regulatory overhang, so the marginal holder is underwriting AXON release cadence rather than the legal tail. At April 2026 the sell-side was bruised but not broken: 24 Buy / 4 Hold / 0 Sell of 36 covering analysts; median PT $655, range $340 (Hedgeye short) to $860 (Jefferies); Benchmark "2026 Top Idea" at $775; Wells Fargo cut Feb 13 2026 from $735 → $543. Institutional ownership had fallen 13% from December 2024; Whale Rock held but retail was the marginal long.
 
 **Three non-consensus insights:**
@@ -271,3 +277,6 @@ Retail media convergence (**Amazon Ads $56B 2024, +18% YoY, ~$69B run rate**) th
 
 ### 2026-12-03
 - Refreshed: SEC inquiry closed with no action (Aug 2026), Liftoff IPO priced at ~4x not ~7.5x, Vector +126%, APP Q3 +55%, TTD ~$7B, Google €890M DMA fine, ChatGPT Ads $1B run-rate; comps table re-dated Dec 2026 — sector view unchanged: regulatory tail removed but the comp anchor printed lower and partial-loop rivals are accelerating.
+
+### 2026-12-09
+- AppLovin Q3 and Meta measurement: existing margins proven, merchant incrementality outside gaming unresolved.

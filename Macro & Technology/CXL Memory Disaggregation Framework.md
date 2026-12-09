@@ -1,6 +1,6 @@
 ---
 publish: true
-date: 2026-12-03
+date: 2026-12-09
 tags: [macro, technology, CXL, memory-disaggregation, photonics, mental-model, MRVL, AVGO]
 status: active
 sector: Custom Silicon & Networking Semiconductors
@@ -13,11 +13,11 @@ source: vault synthesis — conversation about memory-disaggregation framework +
 
 # CXL Memory Disaggregation Framework
 
-*SAN-for-DRAM mental model + April 2026 vendor + thesis mapping, with dated updates through 2026-12-03 (latest: §Evidence → Incremental delta, December 2026). Builds on [[Research/2026-03-14 - CXL Technology Adoption.md]].*
+*SAN-for-DRAM mental model + April 2026 vendor + thesis mapping, with dated updates through 2026-12-09 (latest: §Evidence → Incremental delta, December 2026). Builds on [[Research/2026-03-14 - CXL Technology Adoption.md]].*
 
 ## Thesis Delta
 
-- **MRVL:** Celestial AI Photonic Fabric is the physical-layer enabler for CXL.mem at rack scale (1–10 m reach vs ~30 cm electrical PCIe). Memory disaggregation is the single largest binary upside lever in the MRVL thesis: multi-bagger upside on $3.25B Celestial purchase if 2027–2028 architectural primitive validates ($6–12B FY30 revenue at 30–40% TAM capture); $300M ceiling + goodwill impairment if not. Strengthens existing Non-consensus Insight #2 (Celestial as memory-disaggregation, not CPO re-skin) with the historical-pattern framing: Marvell Celestial is the Brocade/Cisco-MDS analog of the SAN era, with the same multi-decade compounding pattern.
+- **MRVL, 9 December:** We give Marvell credit for the controller opportunity when a customer buys host-attached expansion, and reserve the multi-rack revenue case for a customer actually deploying shared memory across machines. The $6–12B FY30 case in the April sensitivity table assumes 30–40% capture; neither Marvell’s aggregate optics guidance nor a Penguin appliance sample establishes a market of that size.
 	- **Update 2026-07-10:** Celestial gen-1 chiplet "already selected by a tier 1 hyperscaler for its next-generation XPU scale-up networks" (May 27 call, the note's flagged milestone, landed positive; scale-up optics outlook >2× the prior ~$150M). UBS (Jun 30, PT $230→$340) is the first sell-side underwriting of MRVL CXL as a P&L line: ~$1B CY27 / ~$2B CY28 via XPU-attach at two US hyperscalers. Offsets: the Dec-2025 ">$2B CXL+NIC by FY29" guide was NOT restated (replaced by ambiguous ">$1B" XPU-attach phrasing), XConn guided to only ~$100M FY28, Structera has zero disclosed customers with sampling starting CQ3 2026, and the stock re-rated first (~70x fwd P/E, consensus PT ~$249 below price, S&P 500 add Jun 22). Full detail: §Evidence → Incremental delta, July 2026.
 	- **Update 2026-12-03:** the Dec 1 Q3 FY27 print ($3.155B, +52% YoY; FY28 outlook raised to >$22B from $20B at the Oct 6 Investor Day) moved the Celestial leg from option to scheduled ramp (scale-up optics 'preproduction', >$1B run-rate by end FY28, multiple $B in FY29; CPO from Celestial 'more meaningfully in 28'), while the CXL leg stayed unrestated: the call did not mention CXL, Structera or Photonic Fabric by name, and memory expansion now appears only as semi-custom XPU-attach at all four US hyperscalers. The Nov 16 Penguin pairing (Structera X cards by YE26, Photonic Fabric appliance sampling 2H27) is the first named channel partner for both tiers. Two overhangs the note did not carry: the pending Lumentum combination (announced Nov 2, close expected 2027) makes Photonic Fabric one optical leg among several inside a much larger optics story, and the thesis frontmatter now reads medium / active, not the 'HIGH' recorded in the July opportunity map. Full detail: §Evidence → Incremental delta, December 2026.
 
@@ -42,13 +42,9 @@ source: vault synthesis — conversation about memory-disaggregation framework +
 
 ## Summary
 
-CXL (Compute Express Link) is the open cache-coherent protocol for memory disaggregation, the architectural primitive that lets compute servers access pooled DRAM/HBM over a fabric, with hardware-maintained cache coherence and load/store semantics. After absorbing Gen-Z (Nov 2021) and OpenCAPI (Aug 2022), CXL is the consolidated industry standard with no fragmentation risk; the 2025–2028 trajectory runs from CXL 2.0 memory expansion (production today, Microsoft Azure Nov 2025 first cloud deployment) → CXL 3.x fabric-attached memory pooling at scale (2027–2028 primary inflection).
+A server that runs out of local DRAM can buy more capacity over CXL (Compute Express Link) without changing processor; the supplier earns a controller sale even if that memory never serves a second machine. Buying one pool for several servers requires something harder: while requests contend for the same links, the operator must save enough idle memory or avoid enough recomputation to cover the appliance, optics and software without missing the response-time guarantee sold to customers.
 
-The decisive mental model: **CXL is SAN for DRAM/HBM**. The architectural pattern is identical: a pool of memory devices in dedicated chassis, accessed by compute servers over a switched fabric, sharing across many consumers, with independent scaling. The historical parallel is exact: SAN did this for NAND/SSD storage 25 years ago (1995–2005), enabled by Fibre Channel and later iSCSI/NVMe-oF; CXL is doing this for DRAM/HBM 25 years later, enabled by PCIe 5.0/6.0 and (for rack-scale reach) photonic interconnect. The two-decade gap reflects the physics tax: DRAM access latency is ~1,000× tighter than NAND latency, so the fabric overhead had to come down to nanosecond scale before disaggregation worked. CXL + photonic fabric is the moment that latency budget closes.
-
-The key sub-distinction: CXL is the **protocol/software** layer (CXL.mem subprotocol on PCIe physical), while the **physical** layer for rack-scale reach is photonic. Marvell Celestial Photonic Fabric is the photonic substrate that extends CXL.mem from ~30 cm electrical PCIe reach to 1–10 m rack-scale reach. CXL and Photonic Fabric are complementary, not substitutes; together they enable rack-scale disaggregation. Standalone CXL on copper PCIe is limited to in-chassis memory expansion (Microsoft's Azure deployment today); CXL+photonic is the rack-scale primitive that captures the trillion-dollar memory-wall workload set.
-
-Investment translation: the same disaggregation cycle that produced the $30B+ SAN switching/array franchise (EMC, NetApp, Brocade, Cisco MDS, QLogic, Emulex) over 1998–2010 is now playing out for memory. **Marvell Celestial is the Brocade/Cisco-MDS analog** (the fabric switch silicon enabling the disaggregation pattern at scale); the photonic interconnect is the Fibre Channel analog (the physical layer that makes the latency tradeoff workable); **Astera Labs is the QLogic/Emulex analog** (HBA / retimer / cable assembly franchise). If the analogy holds, the photonic-fabric-for-memory franchise compounds for a decade once the primitive validates, same as the SAN switching franchise compounded from 1998 onward.
+[Penguin and Marvell’s November roadmap](https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html) separates Structera X add-in cards targeted for qualification by year-end 2026 from photonic memory servers targeted for sampling in the second half of 2027. The [appliance research](https://arxiv.org/abs/2607.27187) puts a useful workload around the claim: the 6.6× improvement in time to first token was simulated for multi-turn conversations, not measured on a paying customer’s fleet. For our Marvell holding we would change the revenue case on a repeat order from a named operator reporting lower cost per served conversation at a matched tail-latency target against local DRAM and flash tiering; broad optical sales can rise without that order ever arriving. The storage-area network analogy explains why sharing idle capacity is attractive, but disk storage could tolerate access delays that the frequently reused part of an inference cache cannot.
 
 ## Framework / Mental Model
 
@@ -427,3 +423,6 @@ Cross-references:
 
 ### 2026-12-08
 - [[Research/2026-11-30 - 000660 NVDA MU ALAB AVGO TSM - Semi Doped Daily Update November 30 - news]]: Log only (note has no Related Research section). Macro framework unchanged. SK hynix Ohio DRAM fab timed to the 31 Dec 35% US credit deadline (plan, unapproved); HBM4 base die >20% of HBM4 cost at TSMC `[1×: 36Kr chatter]`; Gigabyte GB300 rack traced to Shanghai; PMC Solutions spin-off; Ibiden ¥2T substrate plan
+
+### 2026-12-09
+- Penguin roadmap and appliance paper: separated host expansion from multi-rack sharing — merchant pooling remains unproven until a customer demonstrates workload economics.
