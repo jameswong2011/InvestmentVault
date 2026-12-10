@@ -7,7 +7,7 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VRT
 source: https://investors.vertiv.com/news/news-details/2025/Vertiv-Reports-Strong-Third-Quarter-Results-including-Organic-Orders-60-Diluted-EPS-122-Adjusted-EPS-63-Raises-2025-Guidance/default.aspx
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 10744
 ---
 
@@ -127,14 +127,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$78.0B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
+| Market Cap | ~$69.7B | At $258.73 (Apr 2026), 52wk range $59.34-$312.46 |
 | Stock Performance | +336% TTM, +59.7% YTD | Down 17% from ATH of $312.46 (Apr 14, 2026) |
 | P/E on FY26 guidance | ~28.4× GAAP / 25.0× adjusted | $178.85 close / $6.29 GAAP or $7.15 adjusted midpoint; historical sales multiples below use earlier capital structures. |
 | P/E (2026E) | ~43x | On $6.02 midpoint adj EPS guide |
 | Revenue Growth (2026 guide) | 27-29% organic | Total ~22-24% (FX drag); 2025 was ~19% |
 | Gross Margin | ~38.1% | Stable; liquid cooling mix-accretive |
 | Operating Margin (2026 guide) | 22.0-23.0% | Up from ~20% in 2025, ~17% in 2024 |
-| FCF Yield | ~4.0% | ~$3.1B FCF implied by the 4.0% yield on the $78.0B cap (the earlier ~$2.1B figure was struck against the $117.6B cap); working capital drag from backlog |
+| FCF Yield | ~4.5% | ~$3.1B FCF implied by the 4.0% yield on the $78.0B cap (the earlier ~$2.1B figure was struck against the $117.6B cap); working capital drag from backlog |
 | Backlog | $15.0B | +109% YoY; book-to-bill ~2.9x Q4 |
 | Organic Order Growth (Q4 2025) | +252% YoY | Largest single quarter in company history |
 | Adjusted EPS (2026 guide) | $5.97-$6.07 | +42-45% YoY |
@@ -244,6 +244,9 @@ Q3 order growth does not retrospectively satisfy a Q2 HIGH test requiring coolin
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems: diamond chip-to-cold-plate interface claims ~10°C junction delta, 120°F rooms with capped fans and no liquid plumbing for small inference deployments; OEM retrofit route (MiTAC, Supermicro), not Nvidia; vendor-reported
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$78.0B→~$69.7B (-10.6%); FCF Yield ~4.0%→~4.5% (+0.48pp). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~4.2%→~5.0% (Δ0.79). Snapshot: [[_Archive/Snapshots/VRT - Vertiv Holdings (pre-numbers 20261126-013354)]]
 

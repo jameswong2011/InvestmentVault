@@ -11,7 +11,7 @@ conviction: medium
 sector: Video Game Publishing
 ticker: TTWO
 source: Multi-source synthesis (Claude conversation export, RockstarINTEL, web research, earnings transcripts)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 4254
 ---
 
@@ -105,8 +105,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $240.78 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
-| Market Cap | ~$45.1B | ~187M shares |
+| Stock Price | $238.25 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
+| Market Cap | ~$44.6B | ~187M shares |
 | EV/Revenue (TTM) | ~6.0x | FMP km evToSales 7.14x (EV ~$47.8B / TTM GAAP ~$6.69B); stockanalysis 7.07x. Pre-GTA-VI: event multiple rather than finished-publisher |
 | FY2026 Net Bookings | $6.72B | FY2026 actual (+19%); beat $6.65-6.7B guide |
 | FY2026 Q3 Net Bookings | $1.76B | +28% YoY; beat guidance |
@@ -240,6 +240,9 @@ Replace the 19 November launch-date watch with the first post-launch bookings an
 - [[Research/2026-04-24 - GTA 6 Creator Economy and FiveM Monetization - web-clip]]: Cfx Marketplace live Jan 12, 2026 ($389.99 bundles); Tebex creators average €5K+/mo within 90 days; Claude-Lua removes scripting barrier (AI-assisted creator TAM expansion)
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $240.78→$238.25 (-1.1%); Market Cap ~$45.1B→~$44.6B (-1.1%). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261210-013809).md]]
+
 ### 2026-12-02
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $218.14→$240.78 (+10.4%). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261202-214057)]]
 

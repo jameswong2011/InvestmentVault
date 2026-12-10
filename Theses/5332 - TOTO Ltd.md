@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: TOTO
 fmp_symbol: 5332.T
 source: TOTO Ltd. FY3/2025 Integrated Report + IR briefings (https://jp.toto.com/en/ir/); Nikkei Asia coverage on Ceramics segment; Trendforce ESC supplier coverage 2024–2025
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 ## Summary
@@ -111,13 +111,13 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥847.93B | At ¥6,820 spot, 160 JPY/USD |
+| Market Cap | ¥878.19B | At ¥6,820 spot, 160 JPY/USD |
 | EV/Revenue | ~1.2x | Trailing FY3/2025 revenue ¥740B; modest net cash |
 | Revenue Growth | +1.8% YoY | Group; Ceramics segment +18% YoY |
 | Gross Margin | ~36.0% | Ceramics carries the group |
 | FCF Yield | ~0.0% | After ¥30B+ annual capex bias to Ceramics expansion |
 | P/E (trailing) | 26.4 | Sector mean ~17.8: implies re-rating begun but incomplete |
-| Dividend Yield | ~2.3% | ¥120/share annual (corrected 2026-07-10 from ¥110); stable payer |
+| Dividend Yield | ~2.2% | ¥120/share annual (corrected 2026-07-10 from ¥110); stable payer |
 | Net Debt / Equity | 0.13 | Underlevered relative to industrial-products peers |
 | Ceramics Segment OP | ¥28.9B (FY25) | ~55% of group OP |
 | Ceramics Segment OP Margin | ~43% | Vs ~3% group ex-Ceramics |
@@ -226,6 +226,9 @@ Buzen capex does not meet either named-customer HIGH condition or establish riva
 - [[_hot.md]]: running context
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ¥847.93B→¥878.19B (+3.6%); Dividend Yield ~2.3%→~2.2% (-0.05pp). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Dividend Yield ~2.2%→~2.3% (Δ0.13). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261126-013354)]]
 

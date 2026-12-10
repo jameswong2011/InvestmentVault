@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Foundries
 ticker: TSM
 source: https://pr.tsmc.com/english/news/3264
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 3677
 ---
 
@@ -196,7 +196,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Revenue Concentration Top 2 | ~40% | NVDA ~22% (#1), AAPL ~18% (per 07-09 pass) |
 | US investment commitment | $265B | +$100B Jul 2026; open to bond issuance: new capital-structure signal |
 | Net Cash | ~$70B+ | pre-Q2 estimate; refresh via `/numbers TSM` |
-| Dividend Yield | ~1.0% | per 07-12 /numbers |
+| Dividend Yield | ~1.1% | per 07-12 /numbers |
 
 ## Management and culture
 
@@ -537,6 +537,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]] — Korea Herald 6 Dec: SK hynix Japan division-head post, US/Japan/Taiwan AI R&D hubs, TSMC logic base die from HBM4; Counterpoint HBM revenue share 50% in Q2 2026 vs 64% a year earlier
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Dividend Yield ~1.0%→~1.1% (+0.13pp). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 0 metrics updated, 0 material. Largest Δ: Dividend Yield ~1.1%→~1.1% (Δ0.02). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261126-013354)]]
 

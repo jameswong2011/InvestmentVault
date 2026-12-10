@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: BE
 source: "Synthesis — [[Website/2026-07-29 - Sustainability of AI Capex]] + BE Q2 2026 earnings/10-Q + Brookfield/Oracle/AEP deal disclosures + Hunterbrook short report (2026-07-08) + web research (2026-07-29)"
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 > [!question] 2026-08-16 → Addressed 2026-08-16
 > **Prompt:** *Who are the main competitors to Bloom Energy. Benchmark the technology / cost and functionality / and manufacturing volume capacity differences between each of these vendors. Also provide valuation and growth benchmark if these companies are listed.*
@@ -221,12 +221,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$42.6B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
+| Market Cap | ~$56.9B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
 | EV/Revenue | ~27.0x | EV ~$50–54B (net debt roughly neutral); FY26E rev ~$4B; TTM ~$3.1B |
 | Revenue Growth | +37.3% YoY | FY25 $2.02B → FY26E $4.4–4.6B guide (raised again at Q3, Oct-2026 [1×: blockspace.media]; prior $3.9–4.2B) |
 | Gross Margin | ~32.3% | Install segment negative; product margin flattered by PPA deconsolidation |
-| FCF Yield | ~1.0% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
-| Forward P/E | ~46.2x | FY26 non-GAAP EPS guide $3.10–3.40 (raised at Q3, Oct-2026 [1×: blockspace.media]; prior $2.55–2.85; multiple not recomputed); GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
+| FCF Yield | ~0.8% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
+| Forward P/E | ~60.5x | FY26 non-GAAP EPS guide $3.10–3.40 (raised at Q3, Oct-2026 [1×: blockspace.media]; prior $2.55–2.85; multiple not recomputed); GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
 | Price/Book | ~50–55x | Book ~$2.75/sh; ~293M shares (+36% over 3yr — dilution) |
 
 ## Management and culture
@@ -327,6 +327,9 @@ No verified audited >$3bn RPO plus repeat Tier-IV order in the cited results; th
 - [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]] — Musk (DealBook/TomorrowX, 18 Nov): Anthropic 'extremely likely' to keep renting and wants an incremental 10 GW, against last week's report of no extension past Q2 2027; exit still on 3–6 months' notice; SpaceX adds ~0.5 GW/month (~220k GB300s), targets ~13 GW by end-2027 at ~$30B/GW; plant-level power is the binding constraint [1×: Musk via Wccftech/Benzinga]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 2 material. Market Cap ~$42.6B→~$56.9B (+33.5%); Forward P/E ~46.2x→~60.5x (+30.8%). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$51.3B→~$42.6B (Δ-17.0). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261126-013354)]]
 

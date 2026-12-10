@@ -7,7 +7,7 @@ conviction: medium
 sector: Telecommunications Services
 ticker: SKM
 source: https://www.anthropic.com/news/skt-partnership-announcement
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 14887
 ---
 
@@ -153,7 +153,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Capex (FY25) | ₩2.13T (-11.1%) | AIDC-weighted; declining wireless capex |
 | Cash (year-end 2025) | ₩772B (~$580M) | Heavy capital outlay + debt repayment |
 | Net Debt | ~₩5.5T (~$3.9B) | Total liab ₩13.16T less cash; modest leverage |
-| Dividend Yield | 2.5% | $0.85/ADR; ₩1,660/common share 2025 |
+| Dividend Yield | 3.5% | $0.85/ADR; ₩1,660/common share 2025 |
 | Dividend Payout Ratio | 86.6% (2025) | Inflated by depressed denominator; normalizes ~50% on FY26 OP |
 | Shareholder Return Policy | ≥50% adj. profit (FY24-26) | Cash + buyback combined |
 | Anthropic Stake | ~0.3% diluted | Cost basis ₩~1.3T; Yuanta mark ₩3.5T ($2.4B) |
@@ -297,6 +297,9 @@ Two legs of the first HIGH case are supported: the IPO exceeded the $700bn refer
 - [[Research/2026-08-14 - 000660 - SK Group Governance and Minority Cashflow Risk - deep-dive]]: SK Group control-pyramid (Chey→SK Inc→SK Square→Hynix) deep-dive; the ₩738.4B SKT→SK hynix transfer already flagged in Risk #8 / Mental Models is one instance of the shared minority-cashflow-diversion vector both SK-Group theses now carry
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 1 material. Dividend Yield 2.5%→3.5% (+0.97pp). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Dividend Yield 2.0%→2.5% (Δ0.5). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261126-013354)]]
 

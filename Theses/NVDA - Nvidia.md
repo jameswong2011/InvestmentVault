@@ -7,7 +7,7 @@ ticker: NVDA
 conviction: high
 sector: Compute & AI Compute Accelerators
 source: Consolidated — Gemini Canvas (Omniverse/PhysX, AI Ecosystem, TurboQuant), ChatGPT (CES 2026, HBM4, AI Bubble, Silicon Photonics), Claude (PhysX competitive dynamics), Grok (Omniverse deep-dive, interconnects), web research (FY2026 earnings, GTC 2026, sovereign AI, ASIC competition, export controls)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 3624
 ---
 
@@ -207,9 +207,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | <$4T | 13 Nov 2026 close [web: CNBC]; ~$1.7T lost since start of Oct [1×: Moneywise] |
-| Stock Price | ~$156.67 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
+| Stock Price | ~$131.77 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
 | EV/Revenue (TTM) | 10.5x |  |
-| Forward P/E | ~16.3x | Down from 45x+ in 2024 |
+| Forward P/E | ~13.7x | Down from 45x+ in 2024 |
 | Trailing P/E | ~16.8x |  |
 | EV/EBITDA | ~13.7x |  |
 | FY2026 Revenue | $215.9B | +65% YoY |
@@ -225,7 +225,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Operating Margin | 66.1% |  |
 | Net Income | $120.1B | |
 | Free Cash Flow | $96.7B | +59% YoY |
-| FCF Yield | ~3.9% | $96.7B / $5.1T market cap |
+| FCF Yield | ~4.7% | $96.7B / $5.1T market cap |
 | AI Accelerator Market Share | ~75% | Declining from 87% peak; absolute revenue still growing |
 | CUDA Developers | 6M | 20-year ecosystem |
 | Sovereign AI Revenue | ~$30B | 3x YoY; UK, Germany, France, UAE, others |
@@ -933,6 +933,9 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]] — M Today 8 Dec: Morgan Stanley (5 Dec) — CXMT HBM3E mass production from November at ~40% initial yield vs 20–30% expected [1×]; China 2027 HBM3E enough for only ~800k accelerators, shortage through 2027
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Forward P/E ~16.3x→~13.7x (-16.1%); Stock Price ~$156.67→~$131.77 (-15.9%). Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~16.5x→~14.8x (Δ-10.1). Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-numbers 20261126-013354)]]
 

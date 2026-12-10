@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: 2454
 source: MediaTek Q2 2026 earnings (2026-07-31) + web research (TrendForce, SemiAnalysis, Digitimes, companiesmarketcap); internal synthesis with [[Macro & Technology/Sustainability of AI Capex]]
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # 2454 - MediaTek
@@ -106,10 +106,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$6.0tn | NT$3,775 on 8 Dec × ~1.59bn shares; equity value in Taiwan dollars. |
+| Market Cap | ~NT$5.8tn | NT$3,775 on 8 Dec × ~1.59bn shares; equity value in Taiwan dollars. |
 | EV/Revenue | ~13.0x | EV ~US$181B (net-cash balance sheet) / ~US$19.5B TTM revenue |
-| Revenue Growth | +18% YoY | Q3 2026 group; mobile declined 17% while Smart Edge grew 63%. |
-| Gross Margin | 46.3% | Q3 2026 reported group gross margin; Q4 guidance 45% ±1.5 points; neither is ASIC-only. |
+| Revenue Growth | +12% YoY | Q3 2026 group; mobile declined 17% while Smart Edge grew 63%. |
+| Gross Margin | 44.2% | Q3 2026 reported group gross margin; Q4 guidance 45% ±1.5 points; neither is ASIC-only. |
 | FCF Yield | ~0.7% | FY25 operating cash flow NT$98.3B; low yield = growth premium; dividend yield ~2.5% |
 | P/E (trailing) | ~55x | vs ~15-20x historical; entire re-rate is multiple expansion (FY25 net income NT$106.1B, −1% YoY; EPS ~NT$66) |
 
@@ -226,6 +226,9 @@ HIGH not established: a second project is not a second hyperscaler, and no ≥45
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Ayar Labs–MediaTek optical-engine tape-out on TSMC COUPE (2 Dec)
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Revenue Growth +18% YoY→+12% YoY (-5.68pp); Market Cap ~NT$6.0tn→~NT$5.8tn (-4.0%). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6293B→~$5822B (Δ-7.5). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261126-013354)]]
 

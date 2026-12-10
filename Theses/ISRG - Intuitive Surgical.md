@@ -13,7 +13,7 @@ conviction: medium
 sector: Surgical Robotics
 ticker: ISRG
 source: Vault synthesis (3 research notes, 4 LLM archive exports) + web research
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 6078
 ---
 
@@ -336,8 +336,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $428.50 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
-| Market Cap | ~$149B |  |
+| Stock Price | $423.53 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
+| Market Cap | ~$147B |  |
 | Forward P/E (2026) | ~45x | Based on consensus EPS ~$10.22; Q1 consensus $2.08 |
 | EV/Revenue (FY2025) | ~15x | |
 | FY2025 Revenue | $10.06B | +21% YoY |
@@ -349,7 +349,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Gross Margin (non-GAAP) | 67.2% | Down ~250bps from FY2024 (dV5 mix shift) |
 | Operating Margin (non-GAAP) | ~28.4% | Expense growth (11-13%) below revenue growth (21%) |
 | FCF | ~$2.5B | |
-| FCF Yield | ~2.4% | On ~$165B market cap |
+| FCF Yield | ~2.5% | On ~$165B market cap |
 | Cash & Investments | $9.03B | Fortress balance sheet |
 | Instrument Revenue | $6.02B | 60% of total; ~80% gross margin |
 | Ion Procedure Growth | +52% | FY2025; system placements -28% (utilization focus) |
@@ -452,6 +452,9 @@ Look for procedures per installed system, new versus replacement placements, and
 - [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: PhotonCap medical-robot-engineer dialogue: automating da Vinci beats humanoid surgery; instrument use-count limits (10, 12–18 since 2020); force-feedback 24-year path; Hugo general surgery (17 Nov 2026) and Ottava De Novo (Jul 2026)
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$149B→~$147B (-1.5%); Stock Price $428.50→$423.53 (-1.2%). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Stock Price $430.53→$428.50 (Δ-0.5). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261126-013354)]]
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: Cloud Infrastructure
 ticker: ORCL
 source: "Web research — Oracle Q4/FY2026 results (2026-06-10), S&P downgrade to BBB- (2026-07-09), OCI margin/RPO disclosures — synthesized against the vault coverage-gap flag in [[_Archive/Docs/Semiconductor bear market hedges 2]]"
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # ORCL - Oracle Corporation
@@ -96,11 +96,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$314B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
+| Market Cap | ~$306B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
 | EV/Revenue | ~7.2x | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
 | Revenue Growth | +17.4% | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
 | Gross Margin | ~64.0% | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
-| FCF Yield | -9.2% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
+| FCF Yield | -9.4% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
 | Valuation cross-check | ~15x FY27 non-GAAP EPS ($8.05) | Optically cheap for 30%+ growth, but the EPS excludes the capex/FCF drain and assumes RPO converts |
 | Balance sheet | ~$130B gross debt; BBB- | S&P cut to BBB- (one notch above junk) 2026-07-09; adj. leverage ~mid-4x FY27E |
 | RPO | $638B | +363% YoY; OpenAI ≈ half; $75B prepaid/customer-supplied hardware offsets some capital need |
@@ -219,6 +219,9 @@ HIGH is a bearish-evidence rule here: no confirmed OpenAI deferral or qualifying
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: Oracle flagged as the NA CSP most likely to cut 2027 capex given reliance on debt and equity financing
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$314B→~$306B (-2.4%); FCF Yield -9.2%→-9.4% (-0.18pp). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -8.2%→-9.2% (Δ-0.95). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261126-013354)]]
 

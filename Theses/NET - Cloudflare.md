@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: NET
 source: Multi-source synthesis (Claude, ChatGPT, Gemini Canvas, Grok, web research)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 4297
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -257,8 +257,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $332.64 | Above the $330.83 Aug 13 peak and the prior 52wk high of $332.22; $284.65 at the Aug 26 close [FMP]; prior 52wk range $158.83-$332.22; ~$197 at 2025 year-end |
-| Market Cap | ~$119.2B | Up from ~$112B at the Aug 15 refresh and ~$101B at the Aug 26 close; now above the Aug 13 peak level, so the software-complex de-rating and convert dilution read-through have fully reversed |
+| Stock Price | $357.70 | Above the $330.83 Aug 13 peak and the prior 52wk high of $332.22; $284.65 at the Aug 26 close [FMP]; prior 52wk range $158.83-$332.22; ~$197 at 2025 year-end |
+| Market Cap | ~$116.3B | Up from ~$112B at the Aug 15 refresh and ~$101B at the Aug 26 close; now above the Aug 13 peak level, so the software-complex de-rating and convert dilution read-through have fully reversed |
 | EV/Revenue (Forward) | ~40x | As of 2 Dec 2026 [est.]: EV ~$118.6B (market cap ~$119.2B + $4.5B converts − $5.13B cash at 30 Sep) on the FY2026 guide midpoint of $2.9635B |
 | Trailing P/S | ~44x | As of 2 Dec 2026 [est.]: ~$119.2B market cap on $2.733B TTM revenue through Q3 2026; the prior 40.2x was struck at the Aug 26 price |
 | FY2025 Revenue | $2.17B | +30% YoY |
@@ -429,6 +429,9 @@ The stress test’s 118% retention warning was not met by the 122% Q3 figure. Re
 - [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]] — Technology Decisions 8 Dec: Cloudflare pulls 'fully post-quantum' forward from 2029 to end-2027 after the 2 Dec ONCD/NSA/CISA statement (co-signed by Anthropic and six others); all upgrades free
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $332.64→$357.70 (+7.5%); Market Cap ~$119.2B→~$116.3B (-2.4%). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $284.79→$275.23 (Δ-3.4). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261126-013354)]]
 

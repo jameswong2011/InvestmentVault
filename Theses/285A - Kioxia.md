@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: 285A.T
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 19501
 ---
 
@@ -132,10 +132,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ¥9,644 | Up ~1,888% from the split-adjusted Dec 2024 IPO price of ¥485 (¥1,455 pre-split) |
-| Market Cap | ~¥15.9tn [estimate] | ¥9,942 on 8 December times the share base implied by the 2 December ¥15.41tn mark; excludes any future share repurchases. |
+| Stock Price | ¥9,377 | Up ~1,888% from the split-adjusted Dec 2024 IPO price of ¥485 (¥1,455 pre-split) |
+| Market Cap | ~¥15.0tn [estimate] | ¥9,942 on 8 December times the share base implied by the 2 December ¥15.41tn mark; excludes any future share repurchases. |
 | Trailing P/E | ~5.8x | Trailing earnings now include the record FY2026 quarters, so the multiple no longer reflects the LBO-era base; cheapness is peak-cycle earnings, not a low base |
-| Forward P/E | ~2.8x | Earnings inflection already in the base; ~2.8x prices the guided run-rate as near-permanent |
+| Forward P/E | ~2.7x | Earnings inflection already in the base; ~2.8x prices the guided run-rate as near-permanent |
 | FY2025 Revenue (guided) | ¥1706.5B | +28–33% YoY |
 | Q3 FY2025 OP Margin | 26.6% | Non-GAAP; record quarter |
 | NAND Market Share | ~14% | 3rd globally |
@@ -392,6 +392,9 @@ Measure net shares retired after any ADS issue, contracted enterprise SSD volume
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~¥15.9tn [estimate]→~¥15.0tn [estimate] (-5.7%); Stock Price ¥9,644→¥9,377 (-2.8%). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price ¥8,025→¥6,895 (Δ-14.1). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261126-013354)]]
 

@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Mobile Advertising Technology
 ticker: APP
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 10403
 ---
 > [!tip] 2026-04-28 → Addressed 2026-04-28
@@ -130,9 +130,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $427.82 | Down ~43% from ATH $745 (Sep 2025); 52wk range $222–$746 |
-| Market Cap | ~$128.9B |  |
-| Forward P/E | ~26.3x | On FY2026E EPS ~$14–15 |
+| Stock Price | $438.39 | Down ~43% from ATH $745 (Sep 2025); 52wk range $222–$746 |
+| Market Cap | ~$132.1B |  |
+| Forward P/E | ~26.9x | On FY2026E EPS ~$14–15 |
 | PEG Ratio | ~0.51 | Undervalued relative to growth rate |
 | FY2025 Revenue | $5.48B | +70% YoY |
 | FY2025 Net Income | $3.33B | +111% YoY |
@@ -222,6 +222,9 @@ Review repeat non-gaming advertiser cohorts and tests of incremental gross profi
 - [[Research/2026-05-26 - FTC Cox Media Active-Listening Ad Fraud Settlement - news]]: FTC action on deceptive ad-tech data-practice claims; adjacent to (legally distinct from) APP's open SEC data-practice probe: fabricated-capability deception vs improperly-sourced real targeting
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $427.82→$438.39 (+2.5%); Market Cap ~$128.9B→~$132.1B (+2.5%). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261210-013809).md]]
+
 ### 2026-12-02
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~23.4x→~26.3x (Δ12.5%). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261202-214057)]]
 

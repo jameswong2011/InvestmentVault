@@ -7,7 +7,7 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: META
 source: Consolidated from Claude, ChatGPT, Grok, Gemini conversation exports; supplemented with April 2026 web research
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 4109
 ---
 
@@ -196,8 +196,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $647.97 | Down ~19% from ATH $796 (Aug 2025); −3% since the July $669 print |
-| Market Cap | ~$1.66T | 9th most valuable company globally |
+| Stock Price | $661.15 | Down ~19% from ATH $796 (Aug 2025); −3% since the July $669 print |
+| Market Cap | ~$1.69T | 9th most valuable company globally |
 | FY26 earnings sensitivity | ~20.6× | $660.62 on 8 December / $32.00 FY26 EPS assumption already in this note; not a revised consensus estimate. |
 | P/E (TTM) | ~27.0x | EPS (TTM) $26.91 |
 | EV/Revenue (FY2025) | ~8.0x | EV ~$1.60T on $201B FY2025; TTM 7.0x on $228B |
@@ -330,6 +330,9 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 - [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]] — Blockspace 8 Dec: Nebius describes Meta's $15B as a purchase commitment (buy unsold capacity at pre-agreed prices) it plans to lever against with >$10B ABF
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $647.97→$661.15 (+2.0%); Market Cap ~$1.66T→~$1.69T (+1.8%). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Stock Price $618.87→$570.86 (Δ-7.8). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261126-013354)]]
 

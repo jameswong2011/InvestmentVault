@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: NBIS
 source: Nebius Q1 2026 earnings (May 13 2026 — $399M revenue +684% YoY, $1.92B AI-cloud ARR +54% QoQ, 45% AI-cloud adj EBITDA margin, $621M net income incl $780.6M ClickHouse revaluation gain, $9.3B cash); Meta $27B + Microsoft ~$17.4–19.4B contracts; Deep Research report "Neoclouds, NBIS vs CRWV" (June 2026, in _Inbox pending /ingest)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 10634
 ---
 
@@ -142,14 +142,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$24.9B | 2 Dec 2026 refresh, up from ~$19.4B on the prior mark; 52-wk high $299.86 (22 Jun); EV/Revenue rows below still on the pre-selloff base, as the 2 Dec refresh returned no FMP EV/Revenue field |
+| Market Cap | ~$22.8B | 2 Dec 2026 refresh, up from ~$19.4B on the prior mark; 52-wk high $299.86 (22 Jun); EV/Revenue rows below still on the pre-selloff base, as the 2 Dec refresh returned no FMP EV/Revenue field |
 | EV (if-converted, model close) | ~$62B at $209 × 356M (272M + 18.1M August notes + 15.8M 2029/2031 exchange already out) | Working EV for the 2027–31 EV/EBIT table; (EV / EBIT) × (1 + cumulative dilution to that year). Convert coupons/tax still out |
 | EV/Revenue | ~43.7x | The multiple you pick is the bull/bear crux: ~6–7x EV/exit-ARR ($7–9B) vs ~110x trailing sales; 2028 EV/EBIT at $10 is 7.4× after dilution [est.] |
 | Working Rubin hour | **$10/GPU-hr** (band $8–12); signed $9–11 at Rubin density; Nscale ~$7.30 not the book; $7 BW spot ≥$15 token-equivalent | No named Rubin cash rate on a Nebius contract. Token ceiling ≠ watt parity ($10.60 vs $6 BW) |
 | EV/Revenue (ex-stakes) | ~17–18x FY26E (~$56B core EV / $3.2B) | Strip ~$7.5B non-core stakes + net cash → the "AI cloud is cheaper than it looks" bull framing |
-| Revenue Growth | +4.8% YoY | Exit ARR guided $7–9B; AI-cloud ARR $1.92B at Q1 (+54% QoQ) |
+| Revenue Growth | +479.0% YoY | Exit ARR guided $7–9B; AI-cloud ARR $1.92B at Q1 (+54% QoQ) |
 | Gross Margin | 76.0% | Up from 24% Q4 2025; durability as base scales 4x is Outstanding Q#4 |
-| FCF Yield | -49.9% | $20–25B FY26 capex vs $3.0–3.4B revenue → FCF heavily negative through 2027, like CRWV |
+| FCF Yield | -54.4% | $20–25B FY26 capex vs $3.0–3.4B revenue → FCF heavily negative through 2027, like CRWV |
 | Net income (Q1 2026) | $621M | Incl. $780.6M non-cash ClickHouse gain; adjusted net loss ~$100M |
 | Cash / debt | ~$8B cash + $1.1B restricted (30 Jun); $4.3B converts (Mar) + $5.75B converts (closed 24 Aug: $3.45B 0.50% 2030 @ $313.46, $2.3B 4.50% 2034 @ $324.65) + $2B prefunded warrants + $775M secured facility (SOFR+2.50%); $2.8B ATM issued (12.7M sh @ $223.6); 2029-note exchange into Class A shares announced | Pro forma cash ~$13.7B vs ~$14.4B of converts; vs CRWV ~$35.6B principal debt (30 Jun) |
 | Backlog | $40B customer commitments (Q2 2026) | Microsoft ~$17.4–19.4B (~$7B prepaid) + Meta $27B ($12B dedicated / $15B flexible) |
@@ -644,6 +644,9 @@ Reconcile advances actually collected, project debt actually drawn, customer acc
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 2 material. Revenue Growth +4.8% YoY→+479.0% YoY (+474.22pp); Market Cap ~$24.9B→~$22.8B (-8.3%). Snapshot: [[_Archive/Snapshots/NBIS - Nebius Group (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF Yield -48.8%→-64.0% (Δ-15.21). Snapshot: [[_Archive/Snapshots/NBIS - Nebius Group (pre-numbers 20261126-013354)]]
 

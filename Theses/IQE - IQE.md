@@ -8,7 +8,7 @@ sector: Optical Networking & Photonics
 ticker: IQE
 fmp_symbol: IQE.L
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok conversations; web research April 2026)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 12530
 ---
 
@@ -142,8 +142,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $28.10 | Up ~500% from Nov 2025 low of 4.7p; ~30% below analyst consensus (40p) |
-| Market Cap | ~£370.9M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
+| Stock Price | $26.65 | Up ~500% from Nov 2025 low of 4.7p; ~30% below analyst consensus (40p) |
+| Market Cap | ~£351.8M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
 | EV/Revenue | ~5.6x | Below peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p; cell not refreshed at 28.1p (FMP field null) |
 | FY2025 Revenue | ~£97.3M | Upper end of £90-100M guidance; five consecutive years of decline from FY2020 peak |
 | Adj. EBITDA | ~£2.0M | Returned to positive after H1 2025 was -£0.4M; vs Win Semi ~33% margin |
@@ -241,6 +241,9 @@ Watch the full-year audited cash bridge and margin on the higher production volu
 - [[Research/2026-11-10 - NVDA MRVL - Nvidia 4B Laser Bets InP Wafer Crunch Tightens - news]] — Yole: ~35% usable 2026 InP coverage (~65% gap); $4B of $21B announced is real fab spend
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $28.10→$26.65 (-5.2%); Market Cap ~£370.9M→~£351.8M (-5.2%). Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261210-013809).md]]
+
 ### 2026-12-02
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $26.00→$28.10 (Δ+8.1%). Native-unit refresh, cell currency symbol kept as written: Stock Price. Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261202-214057)]]
 

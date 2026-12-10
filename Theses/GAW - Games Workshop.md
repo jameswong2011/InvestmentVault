@@ -8,7 +8,7 @@ sector: Hobby & Tabletop Gaming
 ticker: GAW
 fmp_symbol: GAW.L
 source: Vault research synthesis + web search (investor.games-workshop.com, License Global, Spikey Bits, Collider, Stockopedia, Bell of Lost Souls)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 12473
 ---
 
@@ -144,8 +144,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share Price | £16,160.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
-| Market Cap | £5.3B | FTSE 100 constituent |
+| Share Price | £14,930.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
+| Market Cap | £4.9B | FTSE 100 constituent |
 | FY2024/25 Revenue | £617.5M | +17.5% YoY |
 | H1 FY2025/26 Revenue | £332.1M | +34% YoY (record half-year) |
 | Core Operating Margin | 37.5% | FY2024/25; +220bps YoY |
@@ -244,6 +244,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ---
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Share Price £16,160.00→£14,930.00 (-7.6%); Market Cap £5.3B→£4.9B (-6.8%). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price £17,030.00→£16,230.00 (Δ-4.7). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261126-013354)]]
 

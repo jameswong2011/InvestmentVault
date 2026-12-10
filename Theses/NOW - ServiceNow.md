@@ -7,7 +7,7 @@ conviction: high
 sector: Enterprise Workflow AI & Automation
 ticker: NOW
 source: Consolidated from ChatGPT, Gemini Canvas, Claude deep-dive, web research
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5954
 ---
 
@@ -126,7 +126,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$94.0B | Post 5-for-1 split (Dec 18, 2025); stock at ~$90.58, down ~54% from July 2025 ~$195 peak |
+| Market Cap | ~$88.1B | Post 5-for-1 split (Dec 18, 2025); stock at ~$90.58, down ~54% from July 2025 ~$195 peak |
 | EV/Revenue | ~6.5x | TTM; multiple compressed as the fall from $124 to ~$90.58 outran TTM sales growth, returning to the July trough level |
 | Revenue (FY2025) | $13.28B (+21% YoY) | $3.466B Q4 subscription revenue (+19.5% YoY) |
 | Revenue Guide (FY2026) | $15.53-15.57B sub rev | 19.5-20% CC growth; includes ~1pt from Moveworks |
@@ -236,6 +236,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-07-12 - Enterprise AI Adoption - Gating Factors Critique, 2030 Trajectory, Winners-Losers - synthesis]]: Macro synthesis (adversarial-verified Gemini critique): the binding gate on enterprise AI adoption is workforce/process redesign (organizational, decade-scale), not model capability; NOW's governance/orchestration layer is the beneficiary. Gartner $234B agentic-arbitrage (2026-07-01) reframed as "metamorphosis not apocalypse" (spend redirects to orchestration); ranks NOW a Tier-3 consumption-converted winner (~50% of new ACV non-seat, CFO Apr 2026)
 - [[Research/2026-08-12 - NVDA AVGO MRVL NOW - Damodaran Situational Awareness Blow-up - news]]: Conviction/leverage blow-up framework; positioning hygiene
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~$94.0B→~$88.1B (-6.3%). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261210-013809).md]]
+
 ### 2026-12-02
 - Numbers refresh: 3 metrics updated, 1 material. Largest Δ: EV/Revenue ~9.8x→~6.5x (-34%); P/E ~83.2x→~64.7x. Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261202-214057)]]
 

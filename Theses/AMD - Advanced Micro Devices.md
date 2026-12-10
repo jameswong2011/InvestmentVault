@@ -7,7 +7,7 @@ conviction: medium
 sector: Compute & AI Compute Accelerators
 ticker: AMD
 source: AMD Q4 2025 earnings (Feb 2026), MLPerf Inference v6.0 (Apr 1 2026), OpenAI 6GW deal (Oct 2025), Meta 6GW deal (Feb/Mar 2026)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 4705
 ---
 
@@ -109,12 +109,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$761B | Implied ~$467/share ($761B ÷ ~1.63B diluted shares), below the July $560 print and well above the Apr $278 mark |
+| Market Cap | ~$690B | Implied ~$467/share ($761B ÷ ~1.63B diluted shares), below the July $560 print and well above the Apr $278 mark |
 | EV/Revenue | ~16.8x | TTM revenue ~$41B; FY2026 consensus ~$51B implies forward EV/Rev ~13.5x |
 | Revenue Growth | +34.3% YoY | Data Center +40%+ YoY; guided >60% CAGR 3–5 years |
 | Gross Margin | ~53.7% | 45–55% client/embedded, 55–60% data center, 15–25% gaming drag |
-| FCF Yield | ~0.9% | Elevated capex for TSMC/HBM prepayments; OpenAI warrant dilution adds shadow cost |
-| Forward P/E | 57.4x | Sector median ~31x; 57.4x is ~1.9× median; still embeds execution |
+| FCF Yield | ~1.0% | Elevated capex for TSMC/HBM prepayments; OpenAI warrant dilution adds shadow cost |
+| Forward P/E | 52.1x | Sector median ~31x; 57.4x is ~1.9× median; still embeds execution |
 | AI Revenue Guidance | "Tens of billions" FY2027; $100B cumulative with hyperscaler bucket | OpenAI management framing, not formal guidance |
 | Data Center share of revenue | >50% | First quarter in AMD history |
 | Server CPU market share | 41% Q2 2025 | Tracking to parity with Intel by 2026 (Mercury Research) |
@@ -339,6 +339,9 @@ The dated third-hyperscaler ≥2GW leg by Q3 is not proved by the Vultr announce
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems names AMD GPUs among those it retrofits with diamond thermal interfaces; vendor-reported
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$761B→~$690B (-9.3%); Forward P/E 57.4x→52.1x (-9.3%). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E 62.4x→51.1x (Δ-18.0). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20261126-013354)]]
 

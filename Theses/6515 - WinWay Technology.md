@@ -8,7 +8,7 @@ sector: Semiconductor Test Equipment
 ticker: 6515
 fmp_symbol: 6515.TW
 source: Web research June 2026 — WinWay investor materials (winwayglobal.com), Digitimes, Taipei Times, CommonWealth, stockanalysis.com (TPE:6515), Simply Wall St, Goldman Sachs note (via Investing.com). Disambiguated from MA-tek / 3587.
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # 6515 - WinWay Technology
@@ -86,11 +86,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$125.5bn [illustrative] | NT$3,485 on 8 December × ~36.0m historical shares; confirm current shares before using for per-share targets. |
+| Market Cap | ~NT$124.1bn [illustrative] | NT$3,485 on 8 December × ~36.0m historical shares; confirm current shares before using for per-share targets. |
 | EV/Revenue | ~20.1x | EV ~NT$298.6B; net cash ~NT$3.4B; EV/EBITDA ~126x: rich on any horizon |
 | Revenue Growth | +35.5% | TTM ~NT$8.54B; Q1'26 ~NT$2.98B; FY24 was +57%. 2026/27E per Goldman |
 | Gross Margin | ~40.6% | Operating margin ~24.8%; net margin ~20.6%; EBITDA margin ~30%; EPS (TTM) ~NT$48.9 |
-| FCF Yield | ~1.2% | FCF ~NT$596M (OCF ~NT$1.12B) vs ~NT$302B cap: suppressed by capacity-expansion capex. Quality offsets: ROIC ~49.7%, ROE ~29.8%; div NT$25 (~0.3% yield) |
+| FCF Yield | ~1.1% | FCF ~NT$596M (OCF ~NT$1.12B) vs ~NT$302B cap: suppressed by capacity-expansion capex. Quality offsets: ROIC ~49.7%, ROE ~29.8%; div NT$25 (~0.3% yield) |
 
 ## Management and culture
 
@@ -161,6 +161,9 @@ The >30% growth leg is met for November, not sustained through 2027; named top-t
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections. Do NOT hand-edit. To exempt a callout from sweeping, add [[pinned]] to its header in-place. -->
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~NT$125.5bn [illustrative]→~NT$124.1bn [illustrative] (-1.1%); FCF Yield ~1.2%→~1.1% (-0.11pp). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~NT$129.3B→~NT$109.5B (Δ-15.3). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261126-013354)]]
 

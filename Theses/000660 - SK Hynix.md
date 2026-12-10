@@ -7,7 +7,7 @@ conviction: low
 sector: DRAM & HBM Memory
 ticker: 000660.KS
 source: vault synthesis + Q1 2026 earnings (SK Hynix filings, 2026-04-23) + sell-side consensus (Mirae, Samsung Securities, IBK, UBS, BofA, Goldman)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 15483
 ---
 
@@ -118,7 +118,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~₩910.4T | 2026-12-02 refresh, KRX close |
+| Market Cap | ~₩866.7T | 2026-12-02 refresh, KRX close |
 | Enterprise Value | ~$778B | Net cash position ~$96B post-Q1 2026 |
 | EV/Revenue (LTM) | 5.8x | On $87B LTM revenue |
 | EV/EBITDA (LTM) | 6.9x | On ~$60B LTM EBITDA |
@@ -131,7 +131,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Gross Margin (HBM) | 60%+ | Contributes 54% of DRAM operating profit |
 | Gross Margin (commodity DRAM) | ~80%+ at peak (30-35% at thesis creation) | Cycle-dependent; peer Nanya 3Q26 85.7% GM / 80% OM on one-time LTA re-strike (ASP +>60% QoQ, bits −MSD) [1×: investing.com] |
 | Gross Margin (NAND) | 25-30% | Cycle-peak |
-| FCF Yield | ~13.5% | On $35B 2025 FCF; suppressed by $20.5B 2026 capex |
+| FCF Yield | ~14.3% | On $35B 2025 FCF; suppressed by $20.5B 2026 capex |
 | Credit ratings | Moody's A3 / S&P A- / Fitch BBB+ (domestic AA+) | Upgraded from triple-B on ₩98.7T net cash, 88.1% trailing ROE (value-up 6-K, 26 Nov 2026) |
 | HBM Market Share | 57% (2026) | Down from 62% (2024), 57-62% (Q2 2025) |
 | 2026 HBM Revenue | $30B est | >40% of corporate revenue |
@@ -743,6 +743,9 @@ SK Hynix is the cash engine at the bottom of a control pyramid whose controlling
 - [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]] — Korea Herald 6 Dec: SK hynix Japan division-head post, US/Japan/Taiwan AI R&D hubs, TSMC logic base die from HBM4; Counterpoint HBM revenue share 50% in Q2 2026 vs 64% a year earlier
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~₩910.4T→~₩866.7T (-4.8%); FCF Yield ~13.5%→~14.3% (+0.76pp). Snapshot: [[_Archive/Snapshots/000660 - SK Hynix (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 1 material. Largest Δ: FCF Yield ~15.2%→~16.9% (Δ1.68). Snapshot: [[_Archive/Snapshots/000660 - SK Hynix (pre-numbers 20261126-013354)]]
 

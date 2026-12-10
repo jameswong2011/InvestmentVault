@@ -7,7 +7,7 @@ conviction: high
 sector: Video Streaming
 ticker: NFLX
 source: Multi-source synthesis (Claude, Gemini Canvas, web research April 2026)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 3477
 ---
 
@@ -183,9 +183,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $61.02 | Post 10-for-1 split (Nov 2025) |
-| Market Cap | ~$251B |  |
-| Forward P/E | ~17.0x | vs Media industry median 13.7x |
+| Stock Price | $59.94 | Post 10-for-1 split (Nov 2025) |
+| Market Cap | ~$246B |  |
+| Forward P/E | ~16.7x | vs Media industry median 13.7x |
 | EV/Revenue (FY2026E) | ~8.7x | Based on $51.2B midpoint |
 | FY2025 Revenue | $45.2B | +16% YoY (+17% FX-neutral) |
 | FY2026 Revenue Guide | $50.7–51.7B | +12–14% YoY |
@@ -194,7 +194,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | FY2025 FCF | ~$8B | FY2026 guide: ~$11B |
 | Revenue Growth (FY2026E) | 12–14% | Decelerating from 16% in FY2025 |
 | Gross Margin | ~50.7% | Content spend ~45% of revenue |
-| FCF Yield | ~4.5% | On ~$251B market cap |
+| FCF Yield | ~4.6% | On ~$251B market cap |
 | Subscribers | 325M+ | Milestone reporting only (no quarterly disclosure) |
 | Monthly Churn | ~1.8% | vs industry avg 5.5%; competitors 5–7% |
 | Ad Revenue | $1.5B (FY2025) | Targeting ~$3B in FY2026, $9B by 2030 |
@@ -270,6 +270,9 @@ Compare event ad fill, realised sponsorship and post-event retention with rights
 - [[Theses/SPOT - Spotify]]: Parallel "entertainment utility" thesis; audio vs video churn dynamics, ad monetization gap comparison
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 4 metrics updated (FMP), 0 material. Market Cap ~$251B→~$246B (-1.9%); Stock Price $61.02→$59.94 (-1.8%). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: FCF Yield ~4.6%→~4.8% (Δ0.17). Snapshot: [[_Archive/Snapshots/NFLX - Netflix (pre-numbers 20261126-013354)]]
 

@@ -8,7 +8,7 @@ sector: Blockchain & Stablecoins
 ticker: BTC-CRYPTO
 asset_class: commodity/currency
 fmp_symbol: BTCUSD
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # Bitcoin & Digital Assets — Structural Supply Deficit Meets Institutional Adoption Inflection
@@ -195,8 +195,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Bitcoin (BTC) | Ethereum (ETH) | Solana (SOL) | Notes |
 |---|---|---|---|---|
-| **Price** | ~$58139.19 | ~$1,800 (est.) |
-| **Market Cap** | ~$1.17T | ~$240B |
+| **Price** | ~$49706.38 | ~$1,800 (est.) |
+| **Market Cap** | ~$1.00T | ~$240B |
 | **Supply Cap** | 21M (fixed) | Uncapped (net deflationary target) | Uncapped (~570M circulating) | BTC's fixed cap is unique |
 | **Annual Inflation** | 0.85% | ~0.22% (net) | ~5-6% | Post-Merge ETH lowest inflation |
 | **Staking Yield** | N/A (PoW) | 3.6-4.8% | ~6-7% | ETH yield competitive with declining rates |
@@ -358,6 +358,9 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 - [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]] — Damnang 5 Dec: P=NP / P=BQP explainer — no machine can run Shor yet, P=BQP believed false; RSA/ECC deprecation dates 2030/2035 (secondhand); quantum risk on an engineering timeline
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. **Price** ~$58139.19→~$49706.38 (-14.5%); **Market Cap** ~$1.17T→~$1.00T (-14.5%). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Market Cap** ~$1.29T→~$1.17T (Δ-9.3). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261126-013354)]]
 

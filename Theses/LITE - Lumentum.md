@@ -7,7 +7,7 @@ conviction: high
 ticker: LITE
 sector: Optical Networking & Photonics
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 6193
 ---
 
@@ -142,9 +142,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$52.6B | At ~$580 per share |
-| Stock Price | $580.35 | +423% from 52w low ($111); ~47% below $1,086 ATH |
-| Forward P/E | ~23.5x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
+| Market Cap | ~$51.3B | At ~$580 per share |
+| Stock Price | $566.00 | +423% from 52w low ($111); ~47% below $1,086 ATH |
+| Forward P/E | ~23.0x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
 | PEG Ratio | ~0.40 | ~23.5x / +200% Street FY27 EPS (~$24.66) vs FY26 $8.23: Value cell is a custom row and stale, needs manual re-derivation |
 | FY2025 Revenue | $1.65B | FY2026 $3.01B (+83%); Street FY2027E $5.67B |
 | Q2 FY2026 Revenue | $665.5M | +65.5% YoY, +24.7% QoQ (then-record; FQ4 $1,006M) |
@@ -338,6 +338,9 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Marvell $1B optics claim names no customer; confirms 4.500 ratio, >$1B synergies, close by end CY2027; LITE −4.19% AH 7 Dec
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $580.35→$566.00 (-2.5%); Market Cap ~$52.6B→~$51.3B (-2.4%). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~23.1x→~18.3x (Δ-20.9). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261126-013354)]]
 

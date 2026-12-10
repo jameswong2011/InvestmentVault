@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: CRWD
 source: vault synthesis ([[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]) + public filings (Q4 FY26 release, Apr 2026)
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5482
 ---
 
@@ -181,11 +181,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$208B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
+| Market Cap | ~$256B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
 | EV/Revenue | ~49.2x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
 | Revenue Growth | ~+21.7% | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
 | Gross Margin | ~75.5% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
-| FCF Yield | ~0.8% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
+| FCF Yield | ~0.7% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
 | Falcon Flex ARR | $1.69B (+120% YoY) | 27% of ending ARR; consumption-pricing mechanic |
 | Operating Margin | -0.9% | Scaling with gross-margin durability + opex leverage |
 | Net Retention | 115% (FY26 10-K; corrected 2026-07-10 from ">120%") | Exactly on the → CLOSE threshold (sub-115% for 2 consecutive qtrs); module expansion + Flex upsell; post-outage retention >95% |
@@ -297,6 +297,9 @@ Q3 net-new growth is well above the <10% LOW threshold for this quarter only. HI
 - [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$208B→~$256B (+23.2%); FCF Yield ~0.8%→~0.7% (-0.11pp). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Operating Margin -2.2%→-0.9% (Δ1.32). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261126-013354)]]
 

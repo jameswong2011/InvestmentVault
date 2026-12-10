@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: KLA
 fmp_symbol: KLAC
 source: Investor Day Mar 2026 + KLAC FY2025 10-K + Q1 FY26 print + sector vault research base
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5111
 ---
 > [!question] 2026-04-30 → Addressed 2026-04-30
@@ -140,7 +140,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |:---|:---|:---|
-| Market Cap | ~$198.9B | 2026-12-02; ~$153/share post 10:1 (Jun 12); 1.31B sh |
+| Market Cap | ~$182.5B | 2026-12-02; ~$153/share post 10:1 (Jun 12); 1.31B sh |
 | Enterprise Value | ~$200B | As of 2026-12-02: cap $198.9B + net debt ~$1.2B (debt ~$5.95B less cash and marketable securities $4.74B at 30 Sep 2026); the ~$4.5B net debt below counts cash and equivalents only |
 | EV/Revenue (FY25) | ~15.7x | As of 2026-12-02 on $12.745B, which is calendar-2025 revenue (June-FY25 was $12.16B) |
 | EV/Revenue (FY26E) | ~14.7x | As of 2026-12-02 on FY26 (June) $13.58B as printed; ~13.8x on LTM to Sep-26 $14.51B |
@@ -150,10 +150,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Revenue CAGR FY25→FY30 (target) | 15.4% | $12.7B → $26B Investor Day target |
 | Gross Margin | 61.47% | Highest in WFE; expanding |
 | Operating Margin | 42.64% | Highest in WFE; expanding |
-| FCF Yield | ~2.0% | $3.77B FY26 FCF / ~$199B market cap |
+| FCF Yield | ~2.2% | $3.77B FY26 FCF / ~$199B market cap |
 | ROIC | ~73% | Highest in WFE |
 | Net Debt / EBITDA | 0.7x | Net debt ~$4.5B; not net cash |
-| Dividend Yield | ~0.58% | 17 consecutive years of increases; +21% in Mar 2026 |
+| Dividend Yield | ~0.63% | 17 consecutive years of increases; +21% in Mar 2026 |
 | Buyback Authorization | $7B | Mar 2026 announcement; $8.81B available in total at 30 Sep 2026 (10-Q), ~4.4% of ~$199B cap |
 | Service Revenue Mix | 23% | $3.13B FY26; 20% ($851M) in the Sep-26 quarter; targeting $6B by 2030 |
 | AP Revenue (FY25) | ~$950M | CY25 total AP, +70% YoY; CY26 ~$1.4-1.5B ($1.1B process-control systems + ~$300M process tools); 25%+ CAGR guide |
@@ -438,6 +438,9 @@ Resolved since April: the April and July prints closed FY26 at $13.58B, supply-g
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$198.9B→~$182.5B (-8.2%); FCF Yield ~2.0%→~2.2% (+0.21pp). Snapshot: [[_Archive/Snapshots/KLA - KLA Corporation (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$188.4B→~$161.8B (Δ-14.1). Snapshot: [[_Archive/Snapshots/KLA - KLA Corporation (pre-numbers 20261126-013354)]]
 

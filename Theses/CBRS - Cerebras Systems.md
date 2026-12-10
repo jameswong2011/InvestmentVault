@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: CBRS
 source: Cerebras Systems S-1 / IPO prospectus (Apr–May 2026); Q1 2026 results (23 Jun 2026); web research 2026-07-09
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 22515
 ---
 
@@ -178,11 +178,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$26.5B | Down ~70% from 14 May 2026 ATH $386 (~$117 live) and ~72% from ~$95B first-day peak market cap; IPO raised ~$6B (largest semiconductor IPO on record) |
+| Market Cap | ~$22.5B | Down ~70% from 14 May 2026 ATH $386 (~$117 live) and ~72% from ~$95B first-day peak market cap; IPO raised ~$6B (largest semiconductor IPO on record) |
 | EV/Revenue | ~32.9x | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
 | Revenue Growth | +75.7% YoY | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
 | Gross Margin | 29.6% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
-| FCF Yield | -5.3% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
+| FCF Yield | -6.2% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
 
 Supplemental: RPO $24.6B (≈48x FY25 revenue; 15% ≤24mo / 43% mo25–48 / 42% post-2029). Cash $701.7M (YE25). Analyst avg 12-mo PT ~$291 (range $209–$340), 10 buy / 0 sell.
 
@@ -323,6 +323,9 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: 32.5 MW Cerebras inference deployment at Scala São Paulo, first in Brazil; no revenue figure [2 sources: PR Newswire, BNamericas]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$26.5B→~$22.5B (-15.3%); FCF Yield -5.3%→-6.2% (-0.91pp). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$23.6B→~$19.0B (Δ-19.7). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261126-013354)]]
 

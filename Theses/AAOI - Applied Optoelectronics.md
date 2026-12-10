@@ -7,7 +7,7 @@ conviction: low
 sector: Optical Networking & Photonics
 ticker: AAOI
 source: Vault synthesis 2026-05-24 (Semiconductor Portfolio Rebalancing) + AAOI Q1 2026 earnings (2026-05-07) + Culper Research short thesis + sector note positioning
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # AAOI — Applied Optoelectronics
@@ -90,13 +90,13 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$3.5B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
-| Stock Price | $38.40 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
+| Market Cap | ~$3.3B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
+| Stock Price | $35.94 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
 | EV/Revenue | ~12.8x | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
 | Revenue Growth (CFY) | +128.3% | FY25 $455.7M → FY26E $1.1B; +128% YoY |
 | Gross Margin (Q1 2026) | 29.2% non-GAAP | Flat YoY despite 51% revenue growth; margin not scaling |
 | Q2 2026 GM Guide | 29-30% non-GAAP | Persistent flat margin signal |
-| FCF Yield | -20.0% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
+| FCF Yield | -26.8% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
 | ROIC NTM | -22.1% | Highly negative; among worst in vault portfolio |
 | FY26 Revenue Guide | >$1.1B | Raised from prior; assumes Microsoft + Amazon + Oracle ramping |
 | FY26 Non-GAAP OI Guide | >$140M | Implies ~12.5% blended OM; below bull case 18-22% |
@@ -246,6 +246,9 @@ HIGH quarterly sales leg met, margin leg missed. Q2 GAAP gross margin of 27.7% b
 - [[Research/2026-11-30 - COHR MRVL LITE NVDA AAOI - Damnang If I Have to Pick Only One Optical Company - deep-dive]] — Damnang 30 Nov: Coherent as the one optical pick — PhotonLink >$100M Mar-27 qtr, $250M/qtr by end-27, $20B scale-up contract ramp from early 2028; ~$868M Sep-qtr FCF burn vs $333M contract liabilities; Lumentum-under-Marvell supplier-neutrality risk
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 1 material. FCF Yield -20.0%→-26.8% (-6.82pp); Market Cap ~$3.5B→~$3.3B (-6.8%). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 1 material. Largest Δ: FCF Yield -16.9%→-20.0% (Δ-3.07). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261126-013354)]]
 

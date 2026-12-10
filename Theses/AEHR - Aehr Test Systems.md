@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: AEHR
 source: Q3 FY2026 earnings (April 2026) + market data + sell-side coverage
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 10088
 ---
 > [!question] 2026-05-26 → Addressed 2026-05-26
@@ -158,7 +158,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$1.77B | At ~$54.02 (2 Dec 2026 refresh) × 32.66M shares [est.]; was ~$59 after hours on 2 Nov 2026 (close $51.47); 52w high $147.40 |
+| Market Cap | ~$1.41B | At ~$54.02 (2 Dec 2026 refresh) × 32.66M shares [est.]; was ~$59 after hours on 2 Nov 2026 (close $51.47); 52w high $147.40 |
 | EV | ~$1.67B | As of 2 Dec 2026: market cap ~$1.77B less $105.1M cash, equivalents and restricted cash (25 Sep 2026); debt-free per the Q1 FY27 call [est.]. Supersedes ~$1.82B, struck at the ~$59 after-hours price of 2 Nov and above the current market cap despite net cash |
 | 52-week range | $16.38–$147.40 | Massive re-rating on AI WLBI design-ins |
 | EV/Revenue (FY27 guide) | ~11x | As of 2 Dec 2026 on the $150M FY27 point guide [est.]; ~33x on FY26 $50.0M printed. This thesis was written at ~28–33x FY27 |
@@ -168,7 +168,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Bookings (Q1 FY27) | $46.7M | Book-to-bill ~1.4, down from >3.5x in Q3 FY26; Q4 FY26 record $60.7M; ~$8.4M booked 26 Sep–1 Nov [est.] |
 | Backlog (Q1 FY27) | $100.9M | $109.3M effective at 1 Nov; covers ~86–93% of the remaining FY27 guide [est.]. Prior: $80.6M / $100.6M effective (Jul 14) |
 | Gross Margin (Q1 FY27) | 47.5% GAAP / 48.5% non-GAAP | Back inside the 45–50% historical band. Q4 FY26 ~42.6% GAAP [est.: $8.0M / $18.8M from the Q1 FY27 release comparative column; supersedes the 40.6% previously recorded]; FY26 35.3%; Q3 FY26 36.5% |
-| FCF Yield | -0.4% | Path to non-GAAP profitability in Q4 FY26 |
+| FCF Yield | -0.5% | Path to non-GAAP profitability in Q4 FY26 |
 | Operating Cash | Negative on working capital | Q1 FY27 OCF −$3.1M on $7.2M net income (AR +$10.7M, inventory +$9.0M); cash $105.1M (from $116.5M) after $4.5M RSU withholding; DSO ~73 days [est.] |
 | Customer concentration (Q1 FY27) | 47.5% / 25.1% | Q1 FY27 10-Q (filed Nov 2026): Customer A 47.5% and Customer B 25.1% of revenue; Customer A 44.3% of gross receivables. FY26 10-K 26%/14%/11%, top 5 70% (Q3 FY26 10-Q Customer A 42.1%); the ~88% Q3 FY26 thesis figure is retired |
 | Sell-side targets | $90 (Lake Street, Buy) — $140 (Jefferies, Buy) | Cut after the Q1 FY27 print from $110 and $175 [Stocktwits, Nov 2026]; the ~$137 consensus dates from August and is unverified since; the $29.50–$68 April book is retired |
@@ -356,6 +356,9 @@ The September CLOSE conjunction (<$15m bookings and <$40m backlog) is definitive
 - [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]] — Irrational Analysis 30 Nov: DRAM ~1x fwd P/B prices a full -20% GM bust, partial LTA survival enough for upside; discloses longs AEHR/AAOI, shorts MRVL and SNDK (long MU/short SNDK pair); unsourced Hynix N12 base-die failure claim; training-oversupply bear case
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$1.77B→~$1.41B (-20.4%); FCF Yield -0.4%→-0.5% (-0.08pp). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$1.63B→~$1.37B (Δ-15.7). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261126-013354)]]
 

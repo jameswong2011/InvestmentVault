@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: CRDO
 source: Credo Q4/FY2026 results (revenue $1.3B, +206%); company IR; [[Sectors/Custom Silicon & Networking Semiconductors]]; SemiAnalysis, Chipstrat, sell-side (Aug 2026)
-key_metrics_last_refreshed: 2026-12-01
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # CRDO - Credo Technology
@@ -95,11 +95,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | *~$22.6B* | *$120.43 (30 Nov 2026 close), ~188M shares; −60% from ATH $302.52 (22 Jun 2026), −48% from ~$230 at thesis creation; 52-week range $86.49–$308.67* |
+| Market Cap | *~$17.4B* | *$120.43 (30 Nov 2026 close), ~188M shares; −60% from ATH $302.52 (22 Jun 2026), −48% from ~$230 at thesis creation; 52-week range $86.49–$308.67* |
 | EV/Revenue | *~13.8x trailing / ~8.8x FY27E* | *Net cash ~$0.74B ($764M cash, ~$21M debt) after the $679M DustPhotonics outlay; EV ~$21.9B on TTM revenue $1.59B (Q2 FY26–Q1 FY27) and FY27E consensus $2.50B; FY28E $3.86B (~5.7x)* |
 | Revenue Growth | *+115% YoY (Q1 FY27, $479M)* | *Q2 FY27 guide $525–535M (+10% QoQ, +96–100% YoY); FY27 guided >85% (consensus +87%); FY28E consensus +54%* |
 | Gross Margin | *68.0% non-GAAP (Q1 FY27; GAAP 64.5%)* | *Q2 guide 67–69%; FY27 guided 'broadly consistent' with FY26 (~68%), superseding the 64–66% mix-down read carried from August* |
-| FCF Yield | *~1.9%* | *TTM FCF ~$439M on $22.6B; Q1 FY27 FCF $82.9M (OCF $90.2M, capex $7.3M) against $177.5M in Q4 FY26 as inventory rose $62M to $313M* |
+| FCF Yield | *~3.0%* | *TTM FCF ~$439M on $22.6B; Q1 FY27 FCF $82.9M (OCF $90.2M, capex $7.3M) against $177.5M in Q4 FY26 as inventory rose $62M to $313M* |
 | *P/E* | *~43x trailing GAAP / ~19x FY27E / ~12.5x FY28E* | *TTM GAAP EPS $2.81; consensus non-GAAP EPS FY27E ~$6.30, FY28E ~$9.67; Q2 consensus ~$1.28 non-GAAP on ~$532M revenue* |
 
 ## Management and culture
@@ -214,6 +214,9 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 1 material. Market Cap *~$22.6B*→*~$17.4B* (-22.8%); FCF Yield *~1.9%*→*~3.0%* (+1.09pp). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$23.3B→~$18.5B (Δ-20.6). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20261126-013354)]]
 

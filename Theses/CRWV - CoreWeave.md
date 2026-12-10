@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: CRWV
 source: CoreWeave Q1 2026 earnings (May 7 2026, $2.08B revenue, $99.4B backlog), DDTL 4.0 facility disclosure (March 2026, $8.5B IG-rated GPU-collateralized debt), NVIDIA $2B follow-on equity investment (January 2026), [[Research/2025-06-09 - CRWV - CoreWeave Deep Dive]]
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 20310
 ---
 
@@ -116,7 +116,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$28.4B | Refreshed 2 Dec 2026; the $43-200 12-month analyst target range dates from Mid-Q2 2026 and predates the credit-led de-rating, so it brackets the current cap loosely |
+| Market Cap | ~$25.9B | Refreshed 2 Dec 2026; the $43-200 12-month analyst target range dates from Mid-Q2 2026 and predates the credit-led de-rating, so it brackets the current cap loosely |
 | EV/Revenue (FY26E) | Prior 6.5× sensitivity retired | Earlier numerator used $59bn equity and pre-expansion debt; use same-date borrowings, cash and share count against $13.0–13.3bn FY26 sales guidance. |
 | Revenue Growth (FY25→FY26E) | $5.13bn → $13.0–13.3bn (+153–159%) | FY26 is company guidance, not recognised revenue. |
 | Gross Margin (FY25) | 71.7% | Pre-D&A and pre-interest; the 56% adj EBITDA margin is post-SG&A but pre-D&A/interest |
@@ -448,6 +448,9 @@ Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note�
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~$28.4B→~$25.9B (-9.0%). Snapshot: [[_Archive/Snapshots/CRWV - CoreWeave (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~$27.4B→~$21.6B (Δ-21.0). Snapshot: [[_Archive/Snapshots/CRWV - CoreWeave (pre-numbers 20261126-013354)]]
 

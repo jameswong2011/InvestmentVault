@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: SNDK
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 20214
 ---
 
@@ -190,8 +190,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $89.60 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
-| Market Cap | ~$102.0B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
+| Stock Price | $90.69 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
+| Market Cap | ~$103.2B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
 | Q2 FY2026 Revenue | $3.025B | +61% YoY, +31% QoQ; beat by $350M |
 | Q3 FY2026 Revenue (guide) | $4.4–4.8B | Acceleration continuing |
 | Q2 FY2026 Gross Margin | 51.1% | Guided 65–67% for Q3 |
@@ -475,6 +475,9 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $89.60→$90.69 (+1.2%); Market Cap ~$102.0B basic→~$103.2B basic (+1.2%). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 2 material. Largest Δ: Stock Price $797.24→$72.12 (Δ-27.6). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261126-013354)]]
 

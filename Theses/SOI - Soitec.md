@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: SOI
 fmp_symbol: SOI.PA
 source: FY26 full-year results (May 27, 2026) + Q3'26 release (Feb 3, 2026) + Skyworks/POI agreement (Mar 4, 2026) + NSIG/Simgui 10-year extension (Mar 13, 2026) + CEO transition announcements (Oct 2025 / Jan 2026) + sell-side coverage + sector context
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # SOI — Soitec SA
@@ -147,7 +147,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€3.14B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
+| Market Cap | ~€3.72B | At €146.65/share (Jun 7, 2026); 52-week range €22.62 – €200.50; +545% off Nov 2025 trough |
 | EV | ~€6.8B | Net debt minimal; net debt/EBITDA 0.4x |
 | EV/Revenue (FY26) | ~11.5x | On €592M trailing revenue; expensive vs photonics picks-and-shovels basket |
 | EV/EBITDA (FY26) | ~45x | On €151M FY26 EBITDA |
@@ -319,6 +319,9 @@ Named-customer HIGH remains unconfirmed because the half-year release does not i
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~€3.14B→~€3.72B (+18.4%). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 1 material. Largest Δ: Net debt/EBITDA 1.0x→-0.8x (Δ-1.805). Snapshot: [[_Archive/Snapshots/SOI - Soitec (pre-numbers 20261126-013354)]]
 

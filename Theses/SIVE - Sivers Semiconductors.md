@@ -8,7 +8,7 @@ sector: Optical Networking & Photonics
 ticker: SIVE
 fmp_symbol: SIVE.ST
 source: Multi-source synthesis (Sivers press releases, semiconductor-today, Morningstar, Stockanalysis, Simply Wall Street, ad-hoc-news, semiconductor-today, GlobalEquityBriefing, semianalysis, web research May 2026)
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 4747
 ---
 
@@ -136,7 +136,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | EV/Revenue (TTM) | ~35.9x | SEK 9.27B mcap / SEK 270.9m TTM sales. FY25 restated in the Q2 report as SEK 302.8m (was 306.6m in the May thesis). Debt-free from August. [web: stockanalysis.com] [IR] |
 | Revenue Growth | +24.7% YoY | Q2 SEK 53.8m (61.4); H1 SEK 115.6m (144.3). Product/HW +13% (+18% FX). Photonics Q2 -8% / H1 -23%; Wireless Q2 -14% / H1 -19%. Pipeline $1.2bn July, +268% vs YE25, non-binding 2026-2030. [IR] |
 | Gross Margin | 41.5% | Gross profit SEK -19.7m on SEK 53.8m (COGS 73.4). Social-security remeasurement SEK 42.9m sits in opex, so this is not just an option-charge artefact. Adj. EBITDA SEK -35.5m (-20.9). [IR] |
-| FCF Yield | -4.6% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
+| FCF Yield | -6.4% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
 
 ## Management and culture
 
@@ -270,6 +270,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-11-11 - TEL COHR LITE SIVE MRVL - SEMIVISION Last Electrical Inches Near-Package Optics - deep-dive]] — SEMIVISION (TE-aligned): external-laser NPO as the serviceable architecture; no laser die supplier named
 - [[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]] — Semi Doped 25 Nov: AOI second hyperscaler deal includes ~$0.7B laser diodes 2028–29, partly for CPO light sources (cross-thesis signal)
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 1 material. FCF Yield -4.6%→-6.4% (-1.8pp). Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield -3.8%→-4.6% (Δ-0.82). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261126-013354)]]
 

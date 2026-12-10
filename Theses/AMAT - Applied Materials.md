@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: AMAT
 source: Vault research synthesis (2026-02-26 Lam vs AMAT canvas, 2026-03-20 LRCX/AMAT evaluation, 2026-03-20 WFE Equipment Canvas, 2026-04-10 Hybrid Bonding/BESI, 2026-04-24 Dylan Patel transcript) + web research (Q1 FY26 8-K, sell-side coverage, EPIC Center coverage, WFE share data)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5824
 ---
 
@@ -128,7 +128,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | $274B | Stock ~$345.56 (2026-12-02); ~794M shares; ~−53% from $740 52w high |
+| Market Cap | $253B | Stock ~$345.56 (2026-12-02); ~794M shares; ~−53% from $740 52w high |
 | EV/Revenue (FY25) | 14.2x | EV ~$273B / FY25 $28.37B (~9.6x; Value cell pending /numbers); TTM EV/S ~8.9x on ~$30.8B TTM sales |
 | Revenue Growth (FY25) | +4.4% | $28.37B vs. $27.18B FY24; muted by ICAPS soft + China hit |
 | Revenue (FY26 actual) | $34.45B (+21%) | Q4 FY26 record $10.41B (+53% y/y, ~+14% q/q) vs $10.30B FMP cons / $10.25B guide; Q1 FY27 guide $11.1B ± $0.5B (+6.6% q/q at midpoint [est.]); Semi Systems >40% growth over AMAT's calendar 2026 [web: globenewswire; FMP] |
@@ -139,7 +139,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | PEG | 1.12 | FMP fwd PEG after FY27E reset — cheaper on growth than the 1.73 April print, still not a value screen |
 | Gross Margin (Q4 FY26 Non-GAAP) | 50.6% | +250bp y/y; FY26 50.1%; Semi Systems 55.2% GM / 39.0% OM; Q4 non-GAAP OM 35.3%, incremental OM ~48% y/y [est.] [web: globenewswire] |
 | Operating Margin (FY25 Non-GAAP) | ~30% | TTM 30.5%; lower than ASML (33%) but higher than LRCX (28%) |
-| FCF Yield | ~2.3% | TTM FCF ~$6.2B / ~$274B mcap; supports buyback + dividend |
+| FCF Yield | ~2.4% | TTM FCF ~$6.2B / ~$274B mcap; supports buyback + dividend |
 | Capital Return Yield | ~3.7% | Buyback + dividend combined; consistent program |
 | Net Cash | ~$0.5B | EV ~$273B ≈ mcap $274B; the ~$5B net-cash buffer is gone — BESI/EPIC funded from FCF |
 | WFE Market Share | ~19% | Down from ~20% (peak); ASML #1 at ~22% as of 2024 |
@@ -468,6 +468,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap $274B→$253B (-7.5%); FCF Yield ~2.3%→~2.4% (+0.14pp). Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $277B→$257B (Δ-7.2). Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20261126-013354)]]
 

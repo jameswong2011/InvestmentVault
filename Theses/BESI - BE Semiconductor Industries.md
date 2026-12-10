@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: BESI
 fmp_symbol: BESI.AS
 source: Vault research synthesis + web search (TrendForce, Investing.com, Simply Wall St, Reuters, 36Kr, EE Times, BESI IR)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 4102
 ---
 
@@ -140,8 +140,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€11.4B | ~56% below €328.4 52-wk high |
-| Share Price | €144.50 | 2026-08-15; 52-wk €105.40–€328.40 |
+| Market Cap | ~€10.9B | ~56% below €328.4 52-wk high |
+| Share Price | €137.45 | 2026-08-15; 52-wk €105.40–€328.40 |
 | FY2025 Revenue | €591.3M | Down 2.7% YoY — printed trough; 2026E consensus +67.8% |
 | FY2025 Orders | €685M | +16.8% YoY — inflection signal |
 | Q4 2025 Orders | €250.4M | +105.4% YoY — hybrid bonding driven |
@@ -311,6 +311,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-11-26 - 000660 - Huawei May Unveil Custom HBM Architecture with 2x HBM4 Interface Width and Hybrid Bonding - news]] — TrendForce: Huawei ISSCC 2027 paper on 4096-bit, 64-channel HBM with integrated controller, 5-layer W2W hybrid bonding; Ascend 960DT (Q1 2027) still uses Samsung/SK hynix HBM via grey market [1×]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Share Price €144.50→€137.45 (-4.9%); Market Cap ~€11.4B→~€10.9B (-4.7%). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Share Price €149.55→€137.50 (Δ-8.1). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261126-013354)]]
 

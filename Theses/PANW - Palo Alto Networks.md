@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Cybersecurity
 ticker: PANW
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5040
 ---
 > [!question] 2026-05-31 → Addressed 2026-05-31
@@ -334,11 +334,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$326B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
+| Market Cap | ~$374B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
 | EV/Revenue | ~28.4x | On $11.48B FY2026 revenue; EV $326.5B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone) |
 | Revenue Growth | +24.5% | ~15% organic ex-acquisitions (FQ3 raised headline FY26 to +24% / $11.42B); watch for reacceleration to 20%+ |
 | Gross Margin | ~68.9% | Down from ~77%; "platformization tax" + acquisition integration costs |
-| FCF Yield | ~1.3% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
+| FCF Yield | ~1.1% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
 | NGS ARR | $9.73bn (+66% YoY) | FQ1 FY27, includes acquisitions. The earlier organic growth rate is not an organic bridge for this quarter. |
 | RPO | $16.0B (+23% YoY) | Forward contracted revenue backlog; key leading indicator |
 | Operating Margin | 3.9% | Value is FMP GAAP TTM (3.9%), not non-GAAP: cell left as labeled; FQ3 FY26 non-GAAP op-margin guide is 28.9-29.2%. Do not read 3.9% as a ~25pp collapse |
@@ -449,6 +449,9 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]] — Technology Decisions 8 Dec: Cloudflare pulls 'fully post-quantum' forward from 2029 to end-2027 after the 2 Dec ONCD/NSA/CISA statement (co-signed by Anthropic and six others); all upgrades free
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$326B→~$374B (+14.7%); FCF Yield ~1.3%→~1.1% (-0.16pp). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Operating Margin 6.0%→3.9% (Δ-2.13). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261126-013354)]]
 

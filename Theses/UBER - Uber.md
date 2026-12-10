@@ -7,7 +7,7 @@ conviction: high
 sector: Mobility & Ridesharing
 ticker: UBER
 source: Multi-source synthesis (Claude, ChatGPT, Grok, web research)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5981
 ---
 
@@ -178,9 +178,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $65.96 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
-| Market Cap | ~$135B | 2.04B shares outstanding |
-| Forward P/E | ~19.6x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x was measured at the $76 mid-August print and is not refreshed |
+| Stock Price | $61.53 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
+| Market Cap | ~$126B | 2.04B shares outstanding |
+| Forward P/E | ~18.4x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x was measured at the $76 mid-August print and is not refreshed |
 | EV/Revenue | ~2.6x | TTM on $55.2B; ~2.5x on FY2026E $57.9B |
 | Adj. EBITDA Growth | +35% | FY2025 adj. EBITDA $8.7B |
 | Annual FCF | ~$10.1B | TTM; 6.5% yield; Q2 2026 $2.8B |
@@ -285,6 +285,9 @@ Compare partner and directly distributed AV trips, capital commitments per deplo
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang census: Waymo ≥500k paid rides/week in 15 US cities; Tesla paid robotaxi in parts of TX/FL [1×: Damnang]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$135B→~$126B (-6.9%); Stock Price $65.96→$61.53 (-6.7%). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$141B→~$132B (Δ-6.7). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261126-013354)]]
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: Industrial IoT & Connected Operations
 ticker: IOT
 source: Vault research synthesis + web search (investor.samsara.com, G2, SaaStr, MIT News, IDC, Samsara Safety Report)
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 11346
 ---
 
@@ -155,8 +155,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $38.70 | Down ~40% from 52-wk highs |
-| Market Cap | ~$22.7B |  |
+| Stock Price | $42.38 | Down ~40% from 52-wk highs |
+| Market Cap | ~$24.8B |  |
 | FY2026 ARR | $1.89B | +30% YoY |
 | FY2026 Revenue | $1.6B | +30% YoY |
 | Q4 FY2026 Revenue | $444.3M | +28% YoY |
@@ -260,6 +260,9 @@ No standalone trigger rules were found. Track cohort expansion after the initial
 ---
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $38.70→$42.38 (+9.5%); Market Cap ~$22.7B→~$24.8B (+9.3%). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Stock Price $39.27→$38.70 (Δ-1.5). Snapshot: [[_Archive/Snapshots/IOT - Samsara (pre-numbers 20261126-013354)]]
 

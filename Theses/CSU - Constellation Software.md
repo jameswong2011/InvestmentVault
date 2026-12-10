@@ -8,7 +8,7 @@ sector: Vertical Market Software
 ticker: CSU
 fmp_symbol: CSU.TO
 source: Q1 2026 earnings release (csisoftware.com), Q3 2025 MD&A, FY2025 shareholder report, multiple sell-side and independent research substacks (Speedwell, Expanse Stocks, MBI Deep Dives, Pinegrove, Eagle Point), Mark Leonard letters archive
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # CSU — Constellation Software
@@ -148,16 +148,16 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~C$64.7bn | 8 Dec C$3,052.76 × historical 21.19m shares; currency CAD, whereas consolidated results are reported in USD. |
+| Market Cap | ~C$65.1bn | 8 Dec C$3,052.76 × historical 21.19m shares; currency CAD, whereas consolidated results are reported in USD. |
 | Stock Price (CSU.TO) | ~C$2,802 | -51% peak-to-trough from May 2024 peak; -33% from peak as of May 2026 |
 | EV/Revenue | ~3.7x | On TTM revenue $11.62B |
 | EV/EBITDA (forward) | ~15x | vs 10-year median 22.5x (26% below historical); -34% multiple compression vs decade-median |
 | Revenue (TTM) | $11.62B USD | FY2025 ~$11.5B (+15% YoY); Q1 2026 $3.18B (+20% YoY) |
 | Organic Revenue Growth | 4% FY2025 (3% FXN) | Maintenance recurring 4% FXN Q1 2026 (decelerated from 6% Q4 2025) |
-| Gross Margin | ~25.3% | High-recurring-mix; minimal cost of license/cloud delivery |
+| Gross Margin | ~37.3% | High-recurring-mix; minimal cost of license/cloud delivery |
 | EBITDA Margin | ~24–26% | Stable; reflects operating-group EBITDA expansion playbook |
 | FCFA2S (TTM) | ~$2.0B | Q1 2026: $733M headline (+44%), $657M adjusted (+9%) |
-| FCF Yield | ~5.8% | Cheap by software standards; reflects multiple compression |
+| FCF Yield | ~5.9% | Cheap by software standards; reflects multiple compression |
 | Capital Deployed in M&A (FY2025) | $1.579B | Roughly 80% of FCFA2S; matches historical reinvestment rate |
 | Q1 2026 Capital Deployed (135-day) | $1.59B | Matching full FY2025 in single quarter, fastest pace since 2021 |
 | ROIC | 11.4% (TTM 10.0%) | Down from historical 30%+; reflects larger-deal mix shift |
@@ -316,6 +316,9 @@ The ≥5% FX-neutral maintenance condition did not fire in either Q2 or Q3 (2%, 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries. Do NOT hand-edit. -->
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 1 material. Gross Margin ~25.3%→~37.3% (+12.0pp); Market Cap ~C$64.7bn→~C$65.1bn (+0.6%). Snapshot: [[_Archive/Snapshots/CSU - Constellation Software (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.5%→~5.8% (Δ0.33). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/CSU - Constellation Software (pre-numbers 20261126-013354)]]
 

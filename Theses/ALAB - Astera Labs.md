@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: ALAB
 source: vault synthesis — [[Research/2026-08-06 - ALAB Astera Labs Switch Company Scorpio X - deep-dive]] + Astera Labs Q2 FY2026 results (reported 2026-08-04) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # ALAB — Astera Labs
@@ -161,9 +161,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$33.4B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
+| Market Cap | ~$32.5B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
 | EV/Revenue | ~50.1x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
-| Revenue Growth | +154% YoY | Q3 revenue $584.9m, +49% sequential. |
+| Revenue Growth | +115% YoY | Q3 revenue $584.9m, +49% sequential. |
 | Gross Margin | ~73.9% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
 | FCF yield sensitivity | ~0.7% | Prior LTM FCF $246m / ~$33.5bn illustrative equity value ($181.20 × ~185m diluted shares); denominator is diluted-share proxy. |
 | Forward P/E | ~59× on original EPS assumption | $181.20 on 8 December / historic FY26E non-GAAP EPS of $3.08; not a current consensus estimate. |
@@ -274,6 +274,9 @@ HIGH: one of two required Scorpio-leading quarters observed; three named product
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 1 material. Revenue Growth +154% YoY→+115% YoY (-38.87pp); Market Cap ~$33.4B→~$32.5B (-2.7%). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E ~48.8x→~44.0x (Δ-9.9). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261126-013354)]]
 

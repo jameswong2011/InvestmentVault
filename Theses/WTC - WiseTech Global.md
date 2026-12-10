@@ -8,7 +8,7 @@ sector: Logistics & Supply Chain Software
 ticker: WTC
 fmp_symbol: WTC.AX
 source: Multi-source synthesis (ChatGPT deep research, Grok analysis, WiseTech investor presentations, web research April 2026)
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5832
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
@@ -331,9 +331,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $61.10 | As of December 2, 2026; down ~40% from 2024 highs |
+| Stock Price | $55.06 | As of December 2, 2026; down ~40% from 2024 highs |
 | Shares Outstanding | 336.1M | |
-| Market Cap | ~A$18.44bn [estimate] | A$54.87 on 8 December × 336.1m shares in this table. |
+| Market Cap | ~A$18.36bn [estimate] | A$54.87 on 8 December × 336.1m shares in this table. |
 | Net Debt | ~A$3.2B | E2open acquisition entirely debt-funded |
 | Enterprise Value | ~A$16.5B (~US$10.7B) | |
 | EV/Revenue (FY2026E) | ~7.5x | On guided US$1.39-1.44B; historically traded 20-30x |
@@ -482,6 +482,9 @@ Track the share of CargoWise revenue, not accounts, on Value Packs; compare cust
 - [[Research/2026-08-15 - WTC - Stress Test]]: HIGH monitoring; no triggers; ASIC/governance; /status followup
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $61.10→$55.06 (-9.9%); Market Cap ~A$18.44bn [estimate]→~A$18.36bn [estimate] (-0.4%). Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $15.7B→$15.1B (Δ-3.7). Native-unit refresh, cell currency symbol kept as written: Stock Price, Market Cap. Snapshot: [[_Archive/Snapshots/WTC - WiseTech Global (pre-numbers 20261126-013354)]]
 

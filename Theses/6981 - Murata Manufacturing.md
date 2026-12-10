@@ -8,7 +8,7 @@ sector: MLCC & Power Semiconductors
 ticker: 6981
 fmp_symbol: 6981.T
 source: Murata IR FY2026 results + multi-source web research 2026-05-15
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 15060
 ---
 
@@ -244,12 +244,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥10.31T | TSE: 6981; ~1.82B shares × ~¥5,665 |
+| Market Cap | ¥9.82T | TSE: 6981; ~1.82B shares × ~¥5,665 |
 | EV/Revenue | 4.8x | EV ~¥8.8T; FY2026 revenue ¥1.83T |
 | Revenue Growth | +5.0% YoY | MLCC segment +12.6%; modules +5%; functional devices -2% |
 | Gross Margin | 44.2% | TTM; up from ~28% three years prior on mix shift (FY2026 42.3%) |
 | Operating Margin | 19.8% | TTM; above FY2026 17.4%; mix still lifting through mid-cycle |
-| FCF Yield | 2.2% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
+| FCF Yield | 2.4% | Capex ~¥250-280B/yr; FCF ~¥150-180B |
 | P/E | ~35.8x | TTM basis (~44x on ¥234B FY26 net income); still roughly twice TDK (~18x) and Taiyo Yuden (~16x); 77x→~36x is price/cap compression rather than an earnings reset; part of the AI-MLCC re-rating remains in the price |
 | ROE | ~10% | Capital-intensive but improving on mix shift |
 | Net Cash | ¥800B | Strong balance sheet enables capex flexibility |
@@ -375,6 +375,9 @@ The compounded HIGH requires ≥5,000 MLCCs per accelerator, ≥95% utilisation 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ¥10.31T→¥9.82T (-4.8%); FCF Yield 2.2%→2.4% (+0.16pp). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ¥9.19T→¥8.43T (Δ-8.2). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261126-013354)]]
 

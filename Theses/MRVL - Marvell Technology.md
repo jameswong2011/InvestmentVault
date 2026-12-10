@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: MRVL
 source: vault synthesis — [[Research/2026-04-23 - Insight Surface Scan.md]] Opportunity 5
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5150
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -250,12 +250,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$128.9bn basic | $146.79 on 8 Dec × 878.2m actually outstanding on 24 Nov per the [10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm); excludes unvested warrants and pending merger shares. |
+| Market Cap | ~$130.8bn basic | $146.79 on 8 Dec × 878.2m actually outstanding on 24 Nov per the [10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm); excludes unvested warrants and pending merger shares. |
 | Equity value / management FY28 sales outlook | ~5.9× | $128.9bn basic equity / ~$22bn expected sales; excludes net debt, unissued consideration and any merger synergies. Not an EV/TTM multiple. |
 | Revenue Growth | +52% YoY | Q3 FY27 net revenue $3.155bn, with data-centre sales +75% and communications/other −9%. |
 | Gross Margin | 52.8% GAAP / 58.4% adjusted | Q3 FY27 ended 31 October. |
 | FCF Yield | ~1.4% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
-| Forward P/E | 36.07x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
+| Forward P/E | 34.36x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
 | Data Center Revenue | Q2 FY27 $2.172B (+46% YoY / +18% QoQ, 79% of sales); Q1 $1.83B (76%) | Communications and Other $567.8M (+10% YoY / −3% QoQ) |
 | Management FY28 revenue outlook | ~$22bn | December investor presentation; $2bn above the previous outlook, not a consensus estimate. |
 
@@ -562,6 +562,9 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 
 - [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI call — HBM/memory fab ops context only; no Marvell custom-silicon content
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Forward P/E 36.07x→34.36x (-4.7%); Market Cap ~$128.9bn basic→~$130.8bn basic (+1.4%). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Forward P/E 35.32x→29.05x (Δ-17.8). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261126-013354)]]
 

@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: ASMI
 fmp_symbol: ASM.AS
 source: https://www.asm.com/investors
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 11356
 ---
 
@@ -96,13 +96,13 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | €31.0B | Spot ~€634 (2 Dec 2026); ~49.0M shares; €/$ ~1.16 |
+| Market Cap | €29.8B | Spot ~€634 (2 Dec 2026); ~49.0M shares; €/$ ~1.16 |
 | EV/Revenue | ~8.0x | TTM (FMP EV €42.7B); 2026E €4.11B → ~10.4x |
-| Forward P/E | ~26.2x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
+| Forward P/E | ~25.3x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
 | Revenue Growth | +8.2% YoY | FY25 LFY; Street 2026E +29.4% on €4.11B after H2 guide >+20% vs H1 (Q2 €1,003M / Q3 €1,100M ±5%) |
 | Gross Margin | 51.9% | TTM (Q2 51.9%; Q1 53.3%); up from ~45% in 2018; mgmt target 50-55% |
 | Operating Margin | 31.1% | TTM; Q2 adj 33.0% / Q1 33.1%; mgmt medium-term target 35% |
-| FCF Yield | ~2.5% | TTM; Q2 FCF record €355M; FCF/NI ~64%; net cash ~€1.1B |
+| FCF Yield | ~2.6% | TTM; Q2 FCF record €355M; FCF/NI ~64%; net cash ~€1.1B |
 | China Revenue Mix | >30% (FY25) | Q2 China still solid mature-LF; H2 mix shifts to memory/power: MATCH Act sensitivity higher than the old ~20% fade tape |
 | ALD Market Share | ~55% (single-wafer) | TEL/Kokusai dominate batch |
 | Patents | ~3,395 | Defensive moat in process chemistry |
@@ -215,6 +215,9 @@ The €5.7bn outlook and first 1.4nm sales do not establish additive slot counts
 - [[Research/2026-10-28 - AVGO 000660 ORCL CBRS ASMI - Semi Doped Daily Update October 28 - news]] — Semi Doped 28 Oct roundup: Broadcom $63B Anthropic XPU RVS reframed as collateral quality (custom-XPU resale market is a handful of buyers vs merchant GPU); CXMT HBM3E at 20–30% yield, China-only, 4F² vs SK hynix EUV 6F²; SK hynix $75B return programme (Bloomberg $45B, unreconciled); Oracle adds TPU/Cerebras/SambaNova for 2027 plus expanded Vera Rubin; SEMCO 8x AI MLCC demand and ABF pricing lever; ASMI 2027 target +~24% [1×: Semi Doped]
 - [[Research/2026-11-12 - MU 000660 DRAM LRCX AMAT KLAC ASML - Damnang When Will Next Generation DRAM Make Economic Sense - deep-dive]] — Damnang expert call: 3D DRAM needs a low-leakage crystalline channel on every layer; slow single-crystal Si epi × hundreds of layers is the cost gate — an epi-franchise lever [1×: Damnang]
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap €31.0B→€29.8B (-3.8%); Forward P/E ~26.2x→~25.3x (-3.4%). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261210-013809).md]]
+
 ### 2026-12-02
 - Numbers refresh: 4 metrics updated (all FMP), 1 material. EV/Revenue ~12.6x→~8.0x (-37%, from key-metrics-ttm evToSales; prior cell was stale); Market Cap €29.8B→€31.0B (+3.9%). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261202-214057)]]
 

@@ -7,7 +7,7 @@ conviction: low
 sector: MLCC & Power Semiconductors
 ticker: VSH
 source: Vishay Q2 2026 results (record adj. rev $919M, +20.5%); company IR + Q2 2026 call; [[Sectors/MLCC & Power Semiconductors]]; sell-side + trade press (Aug 2026)
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # VSH - Vishay Intertechnology
@@ -74,11 +74,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$2.9B | ~$36/share (Aug 2026); ~+124% off the cyclical low; ~153M shares (incl. Class B) |
+| Market Cap | ~$3.3B | ~$36/share (Aug 2026); ~+124% off the cyclical low; ~153M shares (incl. Class B) |
 | EV/Revenue | ~1.0x | EV ~$5.0B; net cash ~$0.2-0.35B after $830M raise, $950.9M total debt incl. $750M convert |
 | Revenue Growth | +4.5% YoY | 2028 target ~$4B (9-11% CAGR off 2023 base $3.4B) |
 | Gross Margin | 22.5% | Trough ~19%; target 31-33% by 2028 |
-| FCF Yield | 4.0% | $400-440M capex in 2026; $2.6B through 2028; FCF positive only as capex normalises post-2027 |
+| FCF Yield | 3.5% | $400-440M capex in 2026; $2.6B through 2028; FCF positive only as capex normalises post-2027 |
 
 ## Management and culture
 Hypothesis: Inert on [[Lens - Management and Culture]]. Gate 1 fails: broad-line passives/discretes is a mature, capacity-cyclical, low-differentiation industry, not the high-frequency-optionality environment (SpaceX, Stripe, Cloudflare) the lens calibrates against, and Vishay 3.0 is a capacity/margin reset within the existing business, not a new-optionality pipeline; grade on other models, chiefly [G-7]/[G-8] (ROIIC on the $2.6B capex, already this thesis's central question). [MC-2] 13 May 2025 Form 4s: CEO Smejkal and newly-named COO-Semiconductors Roy Shoshani each bought 10,000 shares on the open market at $14.70-14.95, dated evidence predating the ~124% run to ~$36 and clean of the halo guard. Founder-family control is durable and dated: Class B carries 10 votes/share (~45% of voting power), held via a Zandman family trust (Marc Zandman, Ruta Zandman, Ziv Shoshani co-trustees) since founder Felix Zandman's death, Marc Zandman Executive Chairman since 2011. Smejkal is a 33-year internal veteran (joined 1990; CEO since Jan 2023), so this is a textbook internal-promotion turnaround, not a prodigal-founder-return; two 2024-2025 C-suite hires (O'Sullivan, Shoshani) accompany the plan, but three years in is early to score against the calibration test (blocking stakeholders removed, high performers promoted, processes re-examined). Swing: whether German-fab and Newport ROIIC (2027-2028) shows capital allocated by a management team that has actually changed decision quality, not just balance-sheet capacity.
@@ -145,6 +145,9 @@ Neither HIGH operating condition is present in Q3 (25.5% versus ≥28% margin; 1
 - [[Research/2026-11-10 - NVDA AMD TSM ONTO AVGO - Semi Doped Daily Update November 10 - news]] — Semi Doped 10 Nov: Infineon AI power demand unmet, >€10B capacity reservations, €3.0–3.5B fab spend
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$2.9B→~$3.3B (+14.8%); FCF Yield 4.0%→3.5% (-0.52pp). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield 3.2%→4.0% (Δ0.77). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20261126-013354)]]
 

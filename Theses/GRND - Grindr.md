@@ -7,7 +7,7 @@ conviction: low
 sector: Social Platforms & Digital Advertising
 ticker: GRND
 source: _Inbox WSB DD "The best setup in the market right now is a gay dating app" (2026-08-03) + multi-source web research (earnings, NINGI Research short report, FTC settlement, take-private filings)
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 ---
 
 # GRND — Grindr
@@ -189,12 +189,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$2.84bn [estimate] | $15.33 on 8 December × prior ~185m-share reference. |
+| Market Cap | ~$2.73bn [estimate] | $15.33 on 8 December × prior ~185m-share reference. |
 | EV/Revenue | ~6.3x | EV ~$3.4B (incl. ~$250M net debt) / $535M FY26E revenue; ~7.7x on FY25 $440M |
 | EV/EBITDA | ~23.2x | On $227M adj. EBITDA guide; screens ~in line with Match (~11x) despite ~2x growth |
 | Revenue Growth | +27.6% | FY26 guide ≥$535M implies ~+22% |
 | Gross Margin | ~74.9% | App-store take + hosting + payments; 44% adj. EBITDA margin, 30% FCF margin |
-| FCF Yield | ~6.1% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
+| FCF Yield | ~5.3% | $133M FY25 FCF / ~$3.1B mcap; capital-light |
 | Paying Users | ~1.3M avg (FY25) | ~8–9% of 15.0M MAU; APU +19% Q1'26: **the metric NINGI alleges is under SEC review** |
 | ARPPU | $25.63 (Q1'26, +12%) | Price-led growth component |
 | Net Debt / Leverage | ~$250M / ~1.1x | $400M term loan, revolver undrawn, maturity Jan 2031 |
@@ -288,6 +288,9 @@ HIGH: Q3 payer growth exceeded ARPPU growth, but EDGE attach at ≥0.5% of MAU a
 - [[Research/2026-08-13 - GRND - Grindr Short Squeeze Retail Setup WSB - web-clip]]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$2.84bn [estimate]→~$2.73bn [estimate] (-3.8%); FCF Yield ~6.1%→~5.3% (-0.75pp). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: FCF Yield ~5.8%→~6.1% (Δ0.34). Snapshot: [[_Archive/Snapshots/GRND - Grindr (pre-numbers 20261126-013354)]]
 

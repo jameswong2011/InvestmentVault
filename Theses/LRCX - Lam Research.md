@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: LRCX
 source: Synthesis of Q3 FY26 print (2026-04-22), 2025 Investor Day, multi-source vault research, primary web research
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 3483
 ---
 
@@ -113,14 +113,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$259B | Spot ~$207/share, ~1.25B shares post-split |
+| Market Cap | ~$236B | Spot ~$207/share, ~1.25B shares post-split |
 | EV/Revenue | ~9.8x | As of 2026-12-02: EV ~$255B (cash $7.45B vs debt $3.7B) on TTM revenue $26.1B to Sep 2026 (FY26 $23.2B); FY27 cons. ~$35B |
 | Revenue Growth | +26.0% YoY | Above 5-yr average; raised CY26 WFE forecast to $140B |
-| Gross Margin | ~51.1% | Q3 FY26 above guide; 2028 IDay target 50% |
-| FCF Yield | ~2.5% | FCF ~$4.9B trailing; capex light |
-| Forward P/E | ~21.5x | +13% above 5Y average ~19x (NTM FY27 $9.38; LTM ~36x) |
+| Gross Margin | ~51.0% | Q3 FY26 above guide; 2028 IDay target 50% |
+| FCF Yield | ~2.8% | FCF ~$4.9B trailing; capex light |
+| Forward P/E | ~19.6x | +13% above 5Y average ~19x (NTM FY27 $9.38; LTM ~36x) |
 | Beta | 1.78 | Reflects historical memory-cycle exposure; thesis argues for compression to 1.4-1.5 with 50/50 mix |
-| Dividend Yield | ~0.57% | $1.15B FY25; 12% CAGR over 5 years |
+| Dividend Yield | ~0.62% | $1.15B FY25; 12% CAGR over 5 years |
 | Buyback | $3.85B FY26 | FY25 $3.31B; $1.0B in the Sep 2026 quarter; new $25B authorisation (5 Nov 2026) on top of ~$3B remaining, as of 2026-12-03; long-term target 85% of FCF returned |
 
 ## Management and culture
@@ -409,6 +409,9 @@ The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previousl
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 5 metrics updated (FMP), 0 material. Forward P/E ~21.5x→~19.6x (-9.0%); Market Cap ~$259B→~$236B (-8.8%). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 4 metrics updated, 0 material. Largest Δ: Market Cap ~$263B→~$227B (Δ-13.5). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20261126-013354)]]
 

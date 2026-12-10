@@ -7,7 +7,7 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VICR
 source: https://www.vicorpower.com/about-the-company/fact-sheet
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5326
 ---
 > [!question] 2026-04-28 → Addressed 2026-04-28
@@ -161,7 +161,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | *~$6.8B* | *At $138.35 (30 Nov 2026 close, +5.5% on the day); 46.15M shares outstanding (34.43M common + 11.72M Class B at 19 Oct 2026)* |
+| Market Cap | *~$6.3B* | *At $138.35 (30 Nov 2026 close, +5.5% on the day); 46.15M shares outstanding (34.43M common + 11.72M Class B at 19 Oct 2026)* |
 | Stock Performance | *−64% from the $382.65 July high; −41% in the 30 days to 25 Nov ($125.45)* | *52w $86.75–$382.65; 50-day avg ~$209, 200-day ~$226; post-Q3 high $213.42 (21 Oct); 20 Nov −11% on a tech-sector selloff with no Vicor news* |
 | EV/Revenue (FY26E) | *~9.2x* | *EV ~$5.9B (cash $513M, no debt) on FY26E ~$640M (9M actual $453.4M + Q4 guide ≥$187M; Street $641.9M); ~9.7x TTM ($606M)* |
 | P/E (Trailing TTM) | *~36x* | *$138.35 / TTM EPS $3.82 (Q4 2025 $1.01 + Q1 $0.44 + Q2 $1.04 + Q3 $1.33); the FY25-basis row (~90x at $234.74) is retired* |
@@ -374,6 +374,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - *External sources for the 2026-12-01 refresh (no vault research note yet; candidates for /ingest or /transcript VICR --event 711036): Q3 2026 8-K ex-99.1 and 10-Q (sec.gov, 20 Oct 2026); Q3 2026 earnings call (Motley Fool transcript, 20 Oct 2026); 'Vicor Announces New VPD License' (GlobeNewswire, 30 Nov 2026); Fed Circuit Blog argument preview, Vicor v. ITC 2025-1616 (28 Oct 2026); CV Research 'Vicor Update, Part Four' (8 Nov 2026); SemiAnalysis 'Vera Rubin: extreme co-design' (25 Feb 2026); Zacks 'Vicor Stock Drops 36% in a Month' (24 Nov 2026); secondary account of JPMorgan's 25 Nov 2026 data-centre model (techflowpost); FMP quote 30 Nov 2026.*
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap *~$6.8B*→*~$6.3B* (-7.6%). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.7B→~$5.2B (Δ-22.6). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261126-013354)]]
 

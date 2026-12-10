@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Blockchain & Stablecoins
 ticker: CRCL
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 20576
 ---
 
@@ -271,8 +271,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| **Stock Price** | $49.52 | April 14, 2026; IPO at $31 (June 5, 2025) |
-| **Market Cap** | ~$12.7B |  |
+| **Stock Price** | $49.78 | April 14, 2026; IPO at $31 (June 5, 2025) |
+| **Market Cap** | ~$12.8B |  |
 | **EV/Revenue (FY25)** | ~7.8x | On $2.7B revenue |
 | **P/S (TTM)** | ~11.2x | vs peer average 10.3x |
 | **FY2025 Revenue** | $2.7B | +64% YoY |
@@ -394,6 +394,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. **Market Cap** ~$12.7B→~$12.8B (+0.6%); **Stock Price** $49.52→$49.78 (+0.5%). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: **Stock Price** $54.63→$45.79 (Δ-16.2). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261126-013354)]]
 

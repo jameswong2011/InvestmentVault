@@ -6,7 +6,7 @@ status: active
 conviction: high
 sector: Custom Silicon & Networking Semiconductors
 ticker: AVGO
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 5734
 ---
 
@@ -178,9 +178,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.63T | As of 2 December 2026 (FMP refresh) |
-| Stock Price | $341.86 | As of 2 December 2026 (FMP refresh) |
-| Forward P/E | 17.7x | FY2026E consensus earnings |
+| Market Cap | ~$1.51T | As of 2 December 2026 (FMP refresh) |
+| Stock Price | $315.94 | As of 2 December 2026 (FMP refresh) |
+| Forward P/E | 16.4x | FY2026E consensus earnings |
 | Trailing P/E | ~42.4x | Inflated by VMware acquisition accounting |
 | Q1 FY2026 Revenue | $19.3B | +29% YoY (record quarter) |
 | Q1 AI Revenue | $8.4B | +106% YoY; ~44% of total revenue |
@@ -432,6 +432,9 @@ The 9 December US earnings release is pending; compare actual AI sales against $
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $341.86→$315.94 (-7.6%); Market Cap ~$1.63T→~$1.51T (-7.5%). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Market Cap ~$1.63T→~$1.37T (Δ-16.0). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261126-013354)]]
 

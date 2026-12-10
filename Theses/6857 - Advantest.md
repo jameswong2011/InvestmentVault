@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: 6857.T
 source: Q4 FY2025 results (8 May 2026), sell-side reports, vault sector note [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 15570
 ---
 
@@ -149,7 +149,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥20.11T | At ~¥27,860/share, 724M shares outstanding |
+| Market Cap | ¥19.32T | At ~¥27,860/share, 724M shares outstanding |
 | Enterprise Value | ¥19.8T (~$124B at ¥160/USD) | As of 2 Dec 2026: market cap ¥20.11T less net cash ~¥0.30T (30 Sep 2026 balance sheet) [est.] |
 | EV/Revenue (FY2026e) | 12.2x | As of 2 Dec 2026: EV ¥19.8T over consensus FY2026e revenue ¥1.62T (FMP, 18 analysts), which lags the 28 Oct company guide of ¥1.863T (10.6x on guide); TTM EV/Sales ~13.7x [est.] |
 | EV/EBITDA (FY2026e) | ~20x | As of 2 Dec 2026: EV ¥19.8T over guided FY2026 OP ¥967B plus FY25 D&A ¥25.6B [est.]; TTM ~26x [est.] |
@@ -338,6 +338,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Advantest HA1210 prober tests individual dies before chiplet stacking [2 sources: Advantest, RTTNews]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ¥20.11T→¥19.32T (-3.9%). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ¥19.63T→¥17.14T (Δ-12.7). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20261126-013354)]]
 

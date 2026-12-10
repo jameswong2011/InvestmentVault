@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: AIXA
 fmp_symbol: AIXA.DE
 source: https://www.aixtron.com/en/investors
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 12503
 ---
 > [!question] 2026-04-30 [[pinned]] → Addressed 2026-04-30
@@ -174,7 +174,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | EBIT Margin Q1 2026 | -38% | Light-revenue quarter, €59.4M revenue / €135M fixed-cost run-rate = operating deleverage |
 | FCF Yield FY2025 | ~3.5% | FY2025 trough on then-smaller cap; TTM already ~5.9% after H1 €162M FCF; the 5-7% FY2027 expansion is already here on the €3.2B cap |
 | Net Cash | ~€467M | H1 net financial assets after €450M convertible; cash+STI €816M; 4-6 quarters runway |
-| Forward P/E | ~40.4x | Trough-year NTM on €0.707 FY26E EPS; FY2027E ~21x on €1.34 consensus, below the SiC-equipment (~25-30x) band and well under photonics (~40-55x) |
+| Forward P/E | ~40.5x | Trough-year NTM on €0.707 FY26E EPS; FY2027E ~21x on €1.34 consensus, below the SiC-equipment (~25-30x) band and well under photonics (~40-55x) |
 
 Reference comparables (multiples on FY2026E consensus; Kerrisdale Nov-2025 comparable set updated to current consensus where available):
 
@@ -427,6 +427,9 @@ Sector and macro context:
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Forward P/E ~40.4x→~40.5x (+0.2%). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~€3.6B→~€3.0B (Δ-17.6). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261126-013354)]]
 

@@ -7,7 +7,7 @@ ticker: PLTR
 conviction: high
 sector: Enterprise Workflow AI & Automation
 source: Consolidated from Gemini Canvas (2), ChatGPT (2), Claude (4), Grok (1) research conversations + web research April 2026
-key_metrics_last_refreshed: 2026-12-02
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 3538
 ---
 
@@ -210,8 +210,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$416B | 2026-12-02 refresh; ~13% below the $207.52 ATH after the June 2026 drawdown and Q2 rebound; volatile |
-| Share Price | $180.55 | 2026-12-02 refresh; up from $154.04 at the prior pass and ~70% above the $106 June 2026 low; highly volatile |
+| Market Cap | ~$420B | 2026-12-02 refresh; ~13% below the $207.52 ATH after the June 2026 drawdown and Q2 rebound; volatile |
+| Share Price | $182.19 | 2026-12-02 refresh; up from $154.04 at the prior pass and ~70% above the $106 June 2026 low; highly volatile |
 | EV/Revenue (trailing) | ~56x | As of 2026-12-02: EV ≈ $406B (table market cap less $10.4B cash and Treasuries, no debt) on TTM revenue $7.29B (Q4 2025–Q3 2026) |
 | EV/Revenue (forward) | ~47.5x | As of 2026-12-02: EV ≈ $406B on FY2026 guide midpoint $8.532B; ~49x on market cap, the basis used in the body |
 | Revenue Growth | +56.2% YoY | Q2 2026 actual +93% YoY to $1.935B; FY26 guide raised to $8.150–$8.158B (+82%) |
@@ -411,6 +411,9 @@ The ≥100% US commercial growth leg and the $8B guide/130% Rule-of-40 sizing th
 - [[Research/2026-11-29 - PLTR - Poland Signs 300m Deal With Palantir for Maven AI Battlefield Software Platform - news]] — Notes from Poland: MoD signs ~$300M (PLN 1.2B) five-year national, all-services Maven Smart System deal (27 Nov); sovereignty met contractually (Polish-held servers and keys, no Palantir access); domestic AIRON/NEFRYT successors funded; ~$60M/yr [est.] [1×]
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$416B→~$420B (+1.0%); Share Price $180.55→$182.19 (+0.9%). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$361B→~$355B (Δ-1.6). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20261126-013354)]]
 

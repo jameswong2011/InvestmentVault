@@ -6,7 +6,7 @@ status: monitoring
 conviction: high
 sector: Real Estate Data & SaaS
 ticker: CSGP
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 3755
 ---
 
@@ -102,8 +102,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $33.02 | Down 62% from 52-week high $97; near 52-week low $34.75 |
-| Market Cap | ~$13.3B |  |
+| Stock Price | $34.49 | Down 62% from 52-week high $97; near 52-week low $34.75 |
+| Market Cap | ~$13.9B |  |
 | Trailing P/S | ~4.7x | vs 5-year avg ~14x |
 | Forward EV/EBITDA | ~20x | On 2026E adj. EBITDA $770M midpoint |
 | PEG Ratio | ~0.69 | |
@@ -206,6 +206,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-08-15 - CSGP - Stress Test]]: Zonda $800M inverted capital-discipline pillar; /status followup
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $33.02→$34.49 (+4.5%); Market Cap ~$13.3B→~$13.9B (+4.4%). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$12.3B→~$13.3B (Δ8.0). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261126-013354)]]
 

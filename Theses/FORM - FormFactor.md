@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: FORM
 source: https://www.formfactor.com
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-10
 quartr_id: 10704
 ---
 
@@ -111,11 +111,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5.3B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
+| Market Cap | ~$6.0B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
 | EV/Revenue | ~12.6x | Premium to historical 2-3x; reflects HBM growth premium |
 | Revenue Growth | +2.8% | HBM4 ramp + foundry recovery driving |
-| Gross Margin | ~49.5% | HBM mix + scale leverage; 200bps short of historical peak |
-| FCF Yield | ~3.4% | Light by historical standards; capex cycle elevated for HBM4 capacity |
+| Gross Margin | ~49.2% | HBM mix + scale leverage; 200bps short of historical peak |
+| FCF Yield | ~3.0% | Light by historical standards; capex cycle elevated for HBM4 capacity |
 | Trailing P/E | ~99.0x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
 | Net Cash | ~$300M | No debt; capacity for $400-500M tuck-in M&A |
 | Top Customer Concentration | ~22.9% (Samsung) | Top 3 (SK Hynix + Samsung + Micron) >50% |
@@ -226,6 +226,9 @@ The original Q1 <40% LOW condition was met on GAAP gross margin (38.4%) but not 
 - [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]] — SEMIVISION: ficonTEC INS-2/WLT-D2 double-sided 300 mm wafer-level E-O test, WLT-S2, INS-3/DLT-D1; HTSI Hsinchu assembly/FAT from 16 Nov 2026
 
 ## Log
+### 2026-12-10
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$5.3B→~$6.0B (+13.6%); FCF Yield ~3.4%→~3.0% (-0.39pp). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261210-013809).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap ~$6.5B→~$5.3B (Δ-17.9). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261126-013354)]]
 
