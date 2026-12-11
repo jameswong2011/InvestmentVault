@@ -390,6 +390,7 @@ Measure net shares retired after any ADS issue, contracted enterprise SSD volume
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]] — Tom's Hardware 8 Dec: China draft export rule on bonded 3D NAND design IP; only Samsung/SK hynix named as YMTC licensees
 - [[Research/2026-12-08 - 000660 285A NVDA - SK Hynix Drops NY Fab Plans - news]] — Chip Briefing 8 Dec: Solidigm drops $45B NY fab; US NAND onshoring favours no Korean producer
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
+- [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]] — The Inference 10 Dec: BOK projects a record ₩363T of 2026 unspent cash at Samsung + SK hynix (~8× 2025) and calls low payouts structural; Hynix payout 0.4% → 8.4%, ₩14T Q3 payout; buyback ~700k shares/day; Nov NAND contract ~−8%; 2027 capex est. ~₩62.4T (plan due late January)
 
 ## Log
 ### 2026-12-10
@@ -750,3 +751,6 @@ Measure net shares retired after any ADS issue, contracted enterprise SSD volume
 ### 2026-12-09
 - 4 December repurchase and ADS notices: headline share count overstates plausible net retirement — unchanged; enterprise pricing and mid-cycle cash conversion dominate.
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]]: YMTC's 13% revenue share against 16% of bits supports enterprise/QLC insulation for now; the open variable is YMTC enterprise-SSD qualification — conviction unchanged.
+
+### 2026-12-11
+- Cross-thesis signal via [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]]: NAND contract-pricing assumption contradicted by 000660 evidence — benchmark NAND contract ~−8% in November (first drop in nearly two years), TrendForce flat to −5% for early 2027, Bernstein nearly halving memory targets (Kioxia named). Review §Risks/§Bear Case.

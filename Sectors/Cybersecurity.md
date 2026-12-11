@@ -428,6 +428,8 @@ Track an enterprise or government contract that names the migration, identifies 
 - [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]] — Damnang 5 Dec: P=NP / P=BQP explainer — no machine can run Shor yet, P=BQP believed false; RSA/ECC deprecation dates 2030/2035 (secondhand); quantum risk on an engineering timeline
 - [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
 - [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]] — Technology Decisions 8 Dec: Cloudflare pulls 'fully post-quantum' forward from 2029 to end-2027 after the 2 Dec ONCD/NSA/CISA statement (co-signed by Anthropic and six others); all upgrades free
+- [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]] — CCB / Help Net Security / BleepingComputer 10 Dec: PAN-OS SAML signature flaw CVE-2026-0342 (CVSS 8.3) under exploitation attempts — unauthenticated DoS reboots firewalls into maintenance mode; SAML-configured estates only; Cloud NGFW unaffected; older-train patches 16 Dec; OpenAI a co-discoverer
+- [[Research/2026-12-09 - NET - Delaware Court Blocks Cloudflare Stock Restructuring Plan - news]] — LAWS.com 9 Dec: Chancery (Laster) summary judgment and permanent injunction — the charter's Two-Thirds Provision applies to the Class C / New Preferred recap; the June vote (~58–59%) fell short; independent of the fiduciary appeal before the Delaware Supreme Court
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -533,3 +535,7 @@ Track an enterprise or government contract that names the migration, identifies 
 ### 2026-12-09
 - 5 December joint statement: migration timetable advanced; adoption, paid contracts and hardware refresh distinguished.
 - [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]]: Cloudflare fully post-quantum by end-2027 and free — distribution advantage at the edge and a zero-price anchor for PQ networking (PANW, CRWD context only; neither thesis carries a PQ-premium assumption); the migration raises NET's reliability watch.
+
+### 2026-12-11
+- [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]: PAN-OS CVE-2026-0342 alongside Fortinet and F5 in-the-wild exploits in one week — edge appliances as recurring attack surface supports cloud-delivered SASE (NET, PANW Prisma/Cloud NGFW) and agent/cloud-first vendors (CRWD).
+- [[Research/2026-12-09 - NET - Delaware Court Blocks Cloudflare Stock Restructuring Plan - news]]: Delaware Chancery blocks Cloudflare's recap on charter supermajority grounds — governance overhang for NET; no operating-leg impact.

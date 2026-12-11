@@ -403,6 +403,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - 000660 - China Draft Export Rule Threatens Samsung SK Hynix Patent Licensing Deals 3D NAND Wafer Bonding - news]] — Tom's Hardware 8 Dec: China draft export rule on bonded 3D NAND/DRAM design IP; Micron not named as a YMTC licensee
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Bernstein (Mark Li) downgrades Micron; NAND peak within 6 months, DRAM within 12, gradual decline from 2028; falling Chinese cloud orders under export controls [1×: Seoul Economic Daily, chatter]
 - [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]] — M Today 8 Dec: Morgan Stanley (5 Dec) — CXMT HBM3E mass production from November at ~40% initial yield vs 20–30% expected [1×]; China 2027 HBM3E enough for only ~800k accelerators, shortage through 2027
+- [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]] — The Inference 10 Dec: BOK projects a record ₩363T of 2026 unspent cash at Samsung + SK hynix (~8× 2025) and calls low payouts structural; Hynix payout 0.4% → 8.4%, ₩14T Q3 payout; buyback ~700k shares/day; Nov NAND contract ~−8%; 2027 capex est. ~₩62.4T (plan due late January)
 
 ## Log
 
@@ -623,3 +624,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - Micron FY26 results and Q1 FY27 guide: tested the dated earnings multiple at half-cycle profits and kept Rubin-share evidence separate — conviction unchanged; see the revised case and catalyst assessment.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Bernstein downgrade on an earlier peak and falling Chinese cloud orders challenges the case; a forecast does not touch the CLOSE handle; 17 Dec results are the next observable — new Risks bullet — conviction unchanged.
 - [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]]: same read as 000660 — 2027 CXMT HBM3E volume substitutes inside a China market Micron cannot serve — conviction unchanged (low).
+
+### 2026-12-11
+- [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]]: November NAND contract decline and Bernstein's memory target cuts are context; the BOK cash framing is Korea-specific — context only — conviction unchanged.

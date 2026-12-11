@@ -325,6 +325,7 @@ No verified audited >$3bn RPO plus repeat Tier-IV order in the cited results; th
 - [[Research/2026-11-12 - NBIS - Nebius Signs 12bn Q3 Deals Prepayments Cover 100pct of Capex Microsoft Vineland Delay - news]] — DCD: Nebius expediting Bloom fuel-cell generators at Microsoft Vineland after DataOne wound down temporary generation faster than expected
 - [[Research/2026-11-13 - NBIS NVDA CRWV PLTR - MVC Investing Nebius Group NBIS Q3 Earnings Review - deep-dive]] — MVC Investing: Bloom fuel cells as Vineland replacement power, possibly more than originally planned
 - [[Research/2026-11-20 - SPCX NVDA NBIS 000660 - Musk Says Anthropic Wants an Additional 10 GW of Compute From SpaceX, Power Is the Limiting Factor - news]] — Musk (DealBook/TomorrowX, 18 Nov): Anthropic 'extremely likely' to keep renting and wants an incremental 10 GW, against last week's report of no extension past Q2 2027; exit still on 3–6 months' notice; SpaceX adds ~0.5 GW/month (~220k GB300s), targets ~13 GW by end-2027 at ~$30B/GW; plant-level power is the binding constraint [1×: Musk via Wccftech/Benzinga]
+- [[Research/2026-12-10 - NBIS ANT - Nscale and Anyscale End Acquisition Talks Construction Paused at Anthropic Monarch Campus - news]] — DCD 10 Dec: Nscale drops the $1.65bn Anyscale deal and begins a 'managed ramp-down' at Anthropic's Monarch campus until project financing closes (expected Q1 2027); IPO pushed to 2027; Bloomberg: ≥$30bn needed, contract terminable on a funding or delivery slip; the Nvidia guarantee was never finalised
 
 ## Log
 ### 2026-12-10
@@ -437,3 +438,6 @@ No verified audited >$3bn RPO plus repeat Tier-IV order in the cited results; th
 
 ### 2026-12-09
 - Q3 sales and margins advanced — unchanged; repeat primary-power economics and audited RPO still decide duration.
+
+### 2026-12-11
+- [[Research/2026-12-10 - NBIS ANT - Nscale and Anyscale End Acquisition Talks Construction Paused at Anthropic Monarch Campus - news]]: Monarch used Caterpillar gensets; BE traded lower on sentiment only — no direct read — conviction unchanged.

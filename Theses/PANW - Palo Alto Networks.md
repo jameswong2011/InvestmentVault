@@ -400,6 +400,7 @@ Watch organic net new ARR, gross-margin recovery and retention after free platfo
 - **Wiz IPO (expected 2026)**: Crystallizes CNAPP competitive dynamics and valuations.
 - **Regulatory catalysts**: SEC enforcement of cyber disclosure rules, NIS2 compliance deadlines, DORA enforcement: all drive security spending toward platform vendors who simplify compliance.
 - **Potential CrowdStrike competitive stumble**: Another reliability incident or integration misstep with LogScale SIEM could reopen the competitive window that the July 2024 outage was expected to create.
+- **16 December 2026 (added 2026-12-11):** PAN-OS patches for older maintenance trains for CVE-2026-0342; watch for any update confirming successful exploitation or a CISA KEV listing ([[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]).
 
 ## Risks
 
@@ -413,6 +414,7 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - **Management bandwidth and key person risk**: CEO Nikesh Arora is executing a transformation equivalent to running four companies simultaneously. Key person risk is elevated.
 - **Valuation multiple compression**: At ~102x forward non-GAAP P/E (~96x GAAP forward), any deceleration in NGS ARR growth triggers violent multiple contraction: the 44x "perfection" bar is already more than doubled.
 - **Hyperscaler-native security maturation**: As AWS Security Hub, Azure Defender, and GCP Chronicle improve, the multi-cloud overlay argument weakens for single-cloud enterprises.
+- **Own-appliance attack surface (added 2026-12-11):** CVE-2026-0342, a remotely reachable, unauthenticated SAML signature flaw (CVSS 8.3) in PAN-OS, is under exploitation attempts; repeated attempts reboot PA/VM-Series firewalls into maintenance mode and take down GlobalProtect VPN `[CCB advisory; PANW statement]`. No successful compromise is disclosed, Cloud NGFW is unaffected, Prisma Access is mitigated by default, and Fortinet and F5 had in-the-wild attacks the same week, so the reputational cost is shared; a confirmed breach or CISA KEV listing would turn patch noise into a trust event ([[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]).
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -447,6 +449,8 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
 - [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
 - [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]] — Technology Decisions 8 Dec: Cloudflare pulls 'fully post-quantum' forward from 2029 to end-2027 after the 2 Dec ONCD/NSA/CISA statement (co-signed by Anthropic and six others); all upgrades free
+- [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]] — CCB / Help Net Security / BleepingComputer 10 Dec: PAN-OS SAML signature flaw CVE-2026-0342 (CVSS 8.3) under exploitation attempts — unauthenticated DoS reboots firewalls into maintenance mode; SAML-configured estates only; Cloud NGFW unaffected; older-train patches 16 Dec; OpenAI a co-discoverer
+- [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]] — ZeroHedge/Cointelegraph via NYT 10 Dec: Anthropic told government and internet firms an AI-devised classical attack on ECC could cost hundreds of millions to billions — no quantum computer needed; curves undisclosed; Claude barred from new cryptanalysis; 10 Bitcoin developers propose a SHRINCS/P-521 output
 
 ## Log
 ### 2026-12-10
@@ -568,3 +572,7 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 ### 2026-12-09
 - Q1 and lab migration statement: acquisition-inclusive ARR is growing faster than demonstrated organic cross-sell — unchanged; the ~27× forward equity/sales proxy already prices substantial capture.
 - [[Research/2026-12-08 - NET - Cloudflare to Accelerate Post-Quantum Transition to 2027 - news]]: Cloudflare's free PQ SASE on-ramps and MTC issuance set a zero-price anchor for quantum-safe networking (vault inference; the thesis carries no PQ-premium assumption) — low signal — conviction unchanged.
+
+### 2026-12-11
+- [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]: CVE-2026-0342 (CVSS 8.3) SAML DoS under exploitation attempts, no confirmed compromise, Cloud NGFW unaffected — the mildest form of the §Risks 'failure at Palo Alto itself' bucket; mild support for appliance-to-SASE migration — no registered triggers — new Risks and Catalysts bullets — conviction unchanged (medium).
+- [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]]: AI-found classical ECC attack priced for governments — shared cryptanalytic factor with ANT, NET and the BTC short; possible migration-services demand, unquantified — conviction unchanged.

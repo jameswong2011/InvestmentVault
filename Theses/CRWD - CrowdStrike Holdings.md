@@ -295,6 +295,7 @@ Q3 net-new growth is well above the <10% LOW threshold for this quarter only. HI
 - [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]] — SemiAnalysis 30 Nov: CVE volume 4x in ten months, RSA re-signing risk; neoclouds the 'densest concentration of booty' with security now the top ClusterMAX line item; Fireworks breach churn (Cursor, Notion); lab cyber-defence $50B+ 2027 estimate
 - [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
 - [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
+- [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]] — CCB / Help Net Security / BleepingComputer 10 Dec: PAN-OS SAML signature flaw CVE-2026-0342 (CVSS 8.3) under exploitation attempts — unauthenticated DoS reboots firewalls into maintenance mode; SAML-configured estates only; Cloud NGFW unaffected; older-train patches 16 Dec; OpenAI a co-discoverer
 
 ## Log
 ### 2026-12-10
@@ -394,3 +395,6 @@ Q3 net-new growth is well above the <10% LOW threshold for this quarter only. HI
 
 ### 2026-12-09
 - Underwriting review: kept Zscaler consideration separate from Falcon organic ARR and per-share earnings — conviction unchanged.
+
+### 2026-12-11
+- [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]: edge-appliance exploits at PANW, Fortinet and F5 in one week support the agent/cloud-first pitch — directional only — conviction unchanged.

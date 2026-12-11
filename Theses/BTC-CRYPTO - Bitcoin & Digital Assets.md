@@ -313,6 +313,7 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 | **RWA tokenisation reaching $100B** | 2026-2027 | High: proves digital asset rails are embedding in traditional finance |
 | **Tether regulatory action or audit** | Ongoing risk | High negative: USDT underpins global crypto liquidity |
 | **Sovereign Bitcoin reserve announcements** | Ongoing | Medium per country; cumulative effect is significant |
+| **Fed hiking cycle (added 2026-12-11)** | 9 Dec hike to ~4.1%; median 4.6% end-2027 | High negative for the liquidity leg: replaces the 100bp-cuts assumption; supports the BTC short ([[Research/2026-12-09 - MACRO BTC NBIS - Federal Reserve Lifts Key Rate a Quarter Point - news]]) |
 
 ## Risks
 
@@ -327,6 +328,7 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 | **Altcoin narrative collapse** | Medium-High | Medium | Strict position sizing in Tier 3-4 tokens; favour revenue-generating protocols |
 | **Smart contract exploit** | Medium (DeFi) | Variable | Favour battle-tested protocols; avoid novel yield structures at scale |
 | **Mining centralisation** | Low | Medium | PoW decentralisation metrics trending positive (geographic distribution) |
+| **Classical (AI-found) ECC attack, not quantum (added 2026-12-11)** | Low-Medium (unvalidated; curves undisclosed) | High: sets the migration window by nation-state budgets rather than CRQC timing; slow BIP governance | Track Anthropic/NSA curve disclosure and the SHRINCS/P-521 output proposal; secp256k1 not confirmed affected ([[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]]) |
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -356,6 +358,8 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 - [[Research/2026-11-30 - NET NBIS CRWD PANW - SemiAnalysis Cybersecurity Monday The COVID Moment Is Here - deep-dive]] — SemiAnalysis 30 Nov: CVE volume 4x in ten months, RSA re-signing risk; neoclouds the 'densest concentration of booty' with security now the top ClusterMAX line item; Fireworks breach churn (Cursor, Notion); lab cyber-defence $50B+ 2027 estimate
 - [[Research/2026-12-03 - MRVL NET NVDA LSCC LAES - Damnang How Post-Quantum Cryptography Changes Semiconductors - deep-dive]] — Damnang 3 Dec: PQC money sits in silicon (secure elements, TPM, RoT, HSM) not already-hybrid software; Cloudflare >65% hybrid ML-KEM already shipped; Marvell in OCP server-HSM working group; NSA AI-cryptanalysis premise undisclosed
 - [[Research/2026-12-05 - Macro Quantum - Damnang What on Earth Are P=NP and P=BQP and Why All the Fuss - deep-dive]] — Damnang 5 Dec: P=NP / P=BQP explainer — no machine can run Shor yet, P=BQP believed false; RSA/ECC deprecation dates 2030/2035 (secondhand); quantum risk on an engineering timeline
+- [[Research/2026-12-09 - MACRO BTC NBIS - Federal Reserve Lifts Key Rate a Quarter Point - news]] — AP via Transport Topics 9 Dec: Fed (Warsh) hikes 25bp to ~4.1%, unanimous; median dot 4.6% for end-2027 (≥2 more hikes; 8 of 19 see ≥3); core PCE at a three-year high of 3.3%
+- [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]] — ZeroHedge/Cointelegraph via NYT 10 Dec: Anthropic told government and internet firms an AI-devised classical attack on ECC could cost hundreds of millions to billions — no quantum computer needed; curves undisclosed; Claude barred from new cryptanalysis; 10 Bitcoin developers propose a SHRINCS/P-521 output
 
 ## Log
 ### 2026-12-10
@@ -434,3 +438,7 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 ### 2026-12-09
 - Holdings reconciliation: retained the long adoption thesis but identified the actual Full short and quantified its squeeze exposure — conviction unchanged; no entry price or complete flow series.
 - Manager rationale reconciled to 5 December Trades: cryptographic confidence is the short thesis; ETF liquidity is a transmission channel — conviction unchanged; no Bitcoin signature failure or entry price was disclosed.
+
+### 2026-12-11
+- [[Research/2026-12-09 - MACRO BTC NBIS - Federal Reserve Lifts Key Rate a Quarter Point - news]]: Fed hiked to ~4.1% with a 4.6% end-2027 median — falsifies the Catalysts 'Fed rate cuts, 100bps through 2026' row and the matching Bull Case driver for the horizon (flagged for rewrite); supports the book's BTC short on the liquidity leg; ETF-absorption risk to the short untouched — no Conviction Triggers section — new Catalysts row — conviction unchanged.
+- [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]]: Anthropic's AI-found classical ECC attack (hundreds of millions to billions; curves undisclosed) moves the signature clock from quantum hardware to nation-state budgets; 10 developers propose a SHRINCS/P-521 output — challenges the 3–5 year CRQC timing premise and supports the short's confidence channel; secp256k1 not confirmed affected — new Risks row — conviction unchanged.

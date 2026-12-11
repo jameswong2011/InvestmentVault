@@ -1,32 +1,35 @@
 ---
 publish: false
-date: 2026-12-09
+date: 2026-12-11
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-09
+# Hot Cache — 2026-12-11
 
 ## Active Research Thread
 
-2026-12-09: [[Theses/SAIL - SailPoint]] created at medium conviction; verify paid cloud-suite renewals against bundled alternatives.
+2026-12-11: Surface scan (unscoped, section-targeted, active book): top insight is that Broadcom's lease-end hardware guarantees ($1.5B → ~$50B by FY27 end, ~1.1× FCF) sit under ANT's ~$161.2B TPU finance-lease base load while Nscale's Nvidia guarantee never closed and NBIS has none; AVGO Q4 is unfiled. Next: `$ingest` AVGO Q4 → `$stress-test ANT` (NBIS control leg) before the 15 Dec lock-up; `$deepen BTC-CRYPTO` Triggers. [[Research/2026-12-11 - Insight Surface Scan]]
 
+*Previous 2026-12-11:* 10-note Daily Intel sync: Monarch pause, Meta take-or-pay backstop, Fed hike and classical ECC attack read to the BTC short.
+*Previous 2026-12-09:* [[Theses/SAIL - SailPoint]] created at medium conviction; verify paid cloud-suite renewals against bundled alternatives.
 *Previous 2026-12-09:* Portfolio scan flagged missing BTC triggers and divergent NBIS/ANT GPU pricing.
 
 ## Latest Sync
 
-- **ANT / SPCX**: SpaceX bill ~$9.3B/quarter, ~55% of Q3 revenue [derived] — ANT Risks bullet, trigger touch on the ≤50%/>60% compute legs (not fired); SPCX single-tenant concentration Risks bullet — unchanged
-- **000660**: CXMT HBM3E ~40% yield and YMTC NAND wafer pass by Q4 2027 (two Risks bullets, Q2 2027 Catalyst); CLOSE leg 1, HIGH Namics, LOW Samsung legs evidence-touched; Insight #4 yield anchor flagged — unchanged (low)
-- **MRVL**: native UALink exit (Risks bullet; CLOSE #4 UALink leg weakened; Bull #4 flagged), AEC GA Q1 2027 + Lumentum timing (Catalysts) — unchanged (medium)
-- **NBIS**: BIS exporter presumption + 17 Feb 2027 licence deadline (Risks/Catalysts) — unchanged
-- **CRDO / ALAB / NET / SNDK**: Marvell turnkey AEC (LOW dual-source touched); sole native-UALink vendor; PQC migration reliability + milestones; YMTC dates the NBM reversal test — one Risks bullet each — unchanged
-- **Log/RR only**: AVGO, NVDA, CRWV (HIGH Hopper re-rent conjunct directional; Insight #2 flagged), MU, 285A, PANW, TSM
-- **Sectors** (8): Custom Silicon, DRAM & HBM, NAND (Tier A paragraphs), Frontier Labs, Neoclouds, Compute, Cybersecurity, Foundries. **Macro** (3): DRAM Memory Cycle (+China supply-response tell), AI Supply-Demand, AI DC Financing
+- **NBIS**: Monarch pause, Meta $15B take-or-pay backstop, no Nvidia backstop, Fed hike — Risks + Catalysts bullets; touches on LOW dilution and both CLOSE legs (none fired) — unchanged
+- **ANT**: Monarch capacity slip (Risks), Q1 2027 Nscale financing close (Catalysts); LOW #2 watch if Anthropic prefunds — unchanged
+- **000660**: NAND contract −8% vs RBC spot-only read (Risks), late-Jan 2027 capex vs ~₩62.4T (Catalysts) — unchanged (low)
+- **MRVL**: 'like $33B' is consensus arithmetic; 2028 capex deceleration (Risks), Q4 early March (Catalysts) — unchanged (medium)
+- **NET / PANW / BTC-CRYPTO**: recap blocked on Two-Thirds Provision; CVE-2026-0342; Fed hiking + classical ECC attack rows (Fed-cuts row and NET recap wording flagged) — unchanged
+- **285A / SNDK**: cross-thesis signal (NAND contract decline)
+- **Log/RR only**: CRWV, IREN, NVDA, BE, VRT, META, LITE, COHR, CRDO, MU, CRWD
+- **Sectors** (5, Tier B): Neoclouds, Custom Silicon, DRAM & HBM, Cybersecurity, Blockchain. **Macro**: none
 
 ## Sync Archive
 
+- 2026-12-09 17:07 (sync-2026-12-09-170712): 9 Daily Intel notes → 16 theses; ANT SpaceX bill, 000660 CXMT/YMTC, MRVL UALink exit, NBIS BIS IFR — all unchanged; 8 sectors, 3 macro.
 - 2026-12-09 13:44 (sync-2026-12-09-134427): 2 Semi Doped notes → 19 theses + IREN cross-thesis signal; 000660/NVDA/MU/TSM/semicap Risks/Catalysts bullets — all unchanged; 9 sectors, 4 macro.
-- 2026-12-08 17:02 (sync-2026-12-08-170231): 9 Daily Intel notes → 19 theses; NBIS funding stack/contract spread, 000660 bonded-NAND rule, CRWV Jane Street discount, MRVL optics bundle — all unchanged; 6 sectors, 2 macro.
-<!-- 2026-12-09 (sync-2026-12-09-170712): ART continuation (134427 line → *Previous*, oldest *Previous* dropped at cap 5); step 1 (outgoing Latest Sync → one-line archive entry; two older provenance comments dropped to hold 3 items). -->
+<!-- 2026-12-11 (sync-2026-12-11-170039): ART new topic (outgoing line → *Previous*, 2 of max 5); step 1 (outgoing Latest Sync → one-line archive entry; prior provenance comment dropped). -->
 
 
 ## Recent Conviction Changes
@@ -176,6 +179,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- **[surface 2026-12-11] Vendor backstops and founder control**: (1) Do Broadcom's ~$50B lease-end guarantees cover the lessors on ANT's ~$161.2B TPU finance leases, and with what caps? (2) Does NET founders' voting power fall below 50% after Zatlyn's 26% sale and the 9 Dec Two-Thirds ruling? (3) Can MRVL's 'custom triples in 2028' coexist with Broadcom's trimmed 2028 outlook? [theses: ANT, NBIS, NET, MRVL]
 - SAIL: Do AI-suite renewals retain the price uplift? Do auditors accept bundled alternatives?
 
 - **[sync 2026-12-09] Touches, none fired**: ANT Q4 compute ≤50% with SpaceX ~$9.3B/qtr? CXMT ≥50% HBM3E yield + repeat customers by Q2 2027 (000660 CLOSE 1)? Marvell AEC hyperscaler qual after Q1 2027 GA (CRDO LOW)?

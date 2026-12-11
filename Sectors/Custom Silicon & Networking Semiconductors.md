@@ -499,6 +499,7 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-08 - NBIS 000660 MRVL NVDA - BIS Interim Final Rule Restricts Remote Access To Advanced SI Chips - news]] — Jones Day via Legal 500, 8 Dec: BIS remote-access IFR — exporter presumed to know of a violation if a data centre won't document ownership screening; >12M TPP (~750 H100) threshold; no license exceptions; incumbent licences due 17 Feb 2027; US-HQ carve-out; AI Diffusion tiers repealed
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
+- [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]] — TIKR 10 Dec (UBS conference, 2 Dec): Murphy's pro forma CY27 'like $33B' vs ~$26B three months earlier ≈ consensus MRVL FY Jan-28 $22.0B + LITE FY Jun-28 $10.5B; ≥$4B of the jump is Marvell's own raises; Lumentum lasers running 'more output than expected'; BI sees 2028 capex growth at high single digits
 
 ## Log
 ### 2026-04-22
@@ -773,3 +774,6 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: Marvell exits native UALink switches — Competitive dynamics paragraph added (Tier A, snapshot). Cross-thesis: ALAB UALink hedge contradicts (Log appended), AVGO validates, MRVL Bull #4 challenged.
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]: Marvell turnkey AEC line — CRDO → LOW dual-source leg touched, not fired; ALAB Taurus faces the same contested socket.
 - [[Research/2026-12-08 - NBIS 000660 MRVL NVDA - BIS Interim Final Rule Restricts Remote Access To Advanced SI Chips - news]]: US-HQ carve-out keeps hyperscaler custom-ASIC flows outside the new remote-access licence burden — neutral for the sector.
+
+### 2026-12-11
+- [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]]: Marvell–Lumentum 'like $33B' CY27 is consensus arithmetic; revision velocity is the signal; Credo +101.5% with no squeeze yet; BI sees 2028 capex growth at high single digits — the out-year risk for the group.

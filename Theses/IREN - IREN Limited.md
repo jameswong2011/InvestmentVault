@@ -221,6 +221,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
 - [[Research/2026-12-08 - CRWV NBIS - CoreWeave Slides After 3B Jane Street Rescue Financing Premium Really Discount - news]] — ZeroHedge 8 Dec: CRWV Jane Street equity at an effective discount; IREN fell >11% in the same NeoClouds basket
 - [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]] — DCD 8 Dec: BI cuts 2027–30 neocloud spend ~40% on financing/permitting; IREN in BI's universe
+- [[Research/2026-12-10 - NBIS ANT - Nscale and Anyscale End Acquisition Talks Construction Paused at Anthropic Monarch Campus - news]] — DCD 10 Dec: Nscale drops the $1.65bn Anyscale deal and begins a 'managed ramp-down' at Anthropic's Monarch campus until project financing closes (expected Q1 2027); IPO pushed to 2027; Bloomberg: ≥$30bn needed, contract terminable on a funding or delivery slip; the Nvidia guarantee was never finalised
 
 ## Log
 ### 2026-12-10
@@ -340,3 +341,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-09
 - IREN Q1 FY27 results and share filings: marked the first accepted site, calculated observed dilution and separated historical from new trigger evidence — conviction unchanged; see the revised case and catalyst assessment.
 - Cross-thesis signal via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: rent-level assumption contradicted at the margin by NBIS/CRWV evidence — ~300 MW of neocloud capacity serving Chinese tenants needs a licence, exemption or new tenant by ~mid-Feb 2027 and may re-enter as non-China supply (offset: CoreWeave reports older-GPU pricing +30–50% q/q). Review §Risks/§Bear Case.
+
+### 2026-12-11
+- [[Research/2026-12-10 - NBIS ANT - Nscale and Anyscale End Acquisition Talks Construction Paused at Anthropic Monarch Campus - news]]: Monarch pause reads to customer-financing risk at the neocloud tier for a powered-capacity seller; −3.5% in sympathy — directional only — conviction unchanged.

@@ -212,6 +212,7 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 - [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]] — Irrational Analysis 2 Dec: Marvell/Credo 4QCY26 roundup — Lumentum value narrowed to micro-VCSEL/OCS co-design; Cloudlight risks shared transceiver customers (Innolight, Eopto, AAOI, Accelink) moving DSP sockets; Credo DSP > Ara; author short MRVL
 - [[Research/2026-12-02 - NVDA MRVL MU 000660 AMD 285A - Semi Doped Daily Update December 2 - news]] — Semi Doped 2 Dec: Tencent/Alibaba/ByteDance shift 2027 compute budgets home; Huang sworn diversion concession; MRVL beat (DC +75%, FY28 >$22B) then −6% AH; Micron low-20% supply growth to 2028; Kioxia price-floor LTAs >50% of 2028 `[chatter]`; 512Gb TLC spot −8.18% w/w
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
+- [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]] — TIKR 10 Dec (UBS conference, 2 Dec): Murphy's pro forma CY27 'like $33B' vs ~$26B three months earlier ≈ consensus MRVL FY Jan-28 $22.0B + LITE FY Jun-28 $10.5B; ≥$4B of the jump is Marvell's own raises; Lumentum lasers running 'more output than expected'; BI sees 2028 capex growth at high single digits
 
 ## Log
 ### 2026-12-10
@@ -307,3 +308,6 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 ### 2026-12-09
 - Underwriting review: Q2 sales doubled, but published group margins cannot resolve product-margin triggers — conviction unchanged.
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]: most capable named AEC challenger yet — new Risks and Catalysts bullets; Trigger touch → LOW 'hyperscaler dual-sources a Credo 224G AEC socket' (touched, not fired); → HIGH >80% share leg harder — conviction unchanged (low).
+
+### 2026-12-11
+- [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]]: Credo's +101.5% to $540.2M shows no squeeze yet; the 'harder fight' against a combined Marvell–Lumentum is author opinion, not evidence; stock −45% y/y at ~11x forward — conviction unchanged.

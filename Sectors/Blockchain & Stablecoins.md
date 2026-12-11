@@ -502,6 +502,7 @@ By December 2026 the stablecoins-as-infrastructure half of this synthesis has he
 - x402 AI-agent payment protocol explained (Coinbase + Linux Foundation): https://cryptoslate.com/what-is-x402-the-http-402-payments-standard-powering-ai-agents-explained/
 - PayPal PYUSD global expansion to 70 markets (March 2026): https://www.fintechweekly.com/news/paypal-pyusd-stablecoin-70-markets-global-expansion-march-2026
 - JPMorgan Kinexys JPM Coin (JPMD) native on Canton Network (Jan 2026): https://www.coindesk.com/tech/2026/01/07/jpmorgan-to-issue-its-jpm-stablecoin-directly-on-privacy-focused-canton-network
+- [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]] — ZeroHedge/Cointelegraph via NYT 10 Dec: Anthropic told government and internet firms an AI-devised classical attack on ECC could cost hundreds of millions to billions — no quantum computer needed; curves undisclosed; Claude barred from new cryptanalysis; 10 Bitcoin developers propose a SHRINCS/P-521 output
 
 ## Cross-Sector Links
 - [[Sectors/Precious Metals]]: Digital-gold comparison; BTC stock-to-flow ~120 vs gold ~60; sovereign reserve substitution dynamics
@@ -533,3 +534,6 @@ By December 2026 the stablecoins-as-infrastructure half of this synthesis has he
 
 ### 2026-12-09
 - Circle network data, Q3 filing and lab disclosures: after-hours utility established; recurring fees and custody impairment require separate evidence.
+
+### 2026-12-11
+- [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]]: AI-found classical ECC attack priced at hundreds of millions to billions moves the signature clock from quantum to nation-state budgets; Bitcoin SHRINCS/P-521 proposal, Ethereum pq-devnet-2, Solana hash-based validator signatures by end-2027 — migration coordination cost is the priced risk.

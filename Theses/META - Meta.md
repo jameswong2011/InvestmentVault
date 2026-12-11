@@ -328,6 +328,7 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 - [[Research/2026-11-30 - 000660 SNDK 285A DRAM MU - Goldman Sees Memory Taking Nearly 40pct of Hyperscaler Capex in 2028 Good News for Micron - news]] — TIKR on Goldman: 2028 conventional DRAM −19% (was −5%), NAND −21% (was −14%); memory ~40% of $1.2–1.3T 2028 hyperscaler capex; SK hynix and Sandisk hit hardest `[1×: Goldman via TIKR]`
 - [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]] — TrendForce DC Tracker 003: 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030
 - [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]] — Blockspace 8 Dec: Nebius describes Meta's $15B as a purchase commitment (buy unsold capacity at pre-agreed prices) it plans to lever against with >$10B ABF
+- [[Research/2026-12-10 - NBIS META CRWV - Meta Deal Up to 27 Billion Over 5 Years Bigger Than Microsoft - news]] — TIKR 10 Dec (BofA LevFin conference, 1 Dec): Nebius VP corporate development puts Meta at 'up to ~$27B' over five years — $12B dedicated plus up to $15B take-or-pay backstop on unsold merchant capacity at pre-agreed prices; the IG commitment anchors >$10B of 2027 financing; verbal, not contract text
 
 ## Log
 ### 2026-12-10
@@ -507,3 +508,6 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 
 ### 2026-12-09
 - Q3 ad volumes and prices both advanced; infrastructure spending crossed cash generation — unchanged; incremental return remains unproven.
+
+### 2026-12-11
+- [[Research/2026-12-10 - NBIS META CRWV - Meta Deal Up to 27 Billion Over 5 Years Bigger Than Microsoft - news]]: Meta carries up to $15B of residual-capacity purchase obligation at Nebius on top of its own capex — an off-balance-sheet compute commitment that confirms continued outside-capacity demand — low signal — conviction unchanged.
