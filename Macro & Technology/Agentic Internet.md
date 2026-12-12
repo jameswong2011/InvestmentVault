@@ -379,6 +379,7 @@ The short case against cards or incumbent aggregators requires merchants to surr
 - [[Research/2026-11-07 - NET - Cloudflare Q3 2026 Beat Raise 39pct Growth - earnings]] — Cloudflare Q3 beat/raise; growth/opex leverage without Act IV disclosure
 - [[Research/2026-11-19 - NET - Cloudflare at RBC Conference AI Traffic Drives Growth and Margins - news]] — CFO at RBC: machine traffic ~68%, coverage 29.9%, first Act IV revenue (OpenAI Signals pilot), Pay Per Crawl called insufficient
 - [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
+- [[Research/2026-12-10 - NET - Cloudflare Will Extend Page Data Sharing For AI To Every Site - news]] — Search Engine Journal 10 Dec: 'Share site and page insights' default-on for all existing sites from 15 Jan 2027 (new sites since 8 Dec); OpenAI pilot on ~1% of the network surfaced hundreds of millions of unseen pages; no pricing, no named recipient beyond OpenAI; Cloudflare-Verifier ignores wildcard robots.txt disallows
 
 ## Log
 ### 2026-08-28 (/sync NET)
@@ -440,3 +441,6 @@ The short case against cards or incumbent aggregators requires merchants to surr
 
 ### 2026-12-09
 - Shopify holiday orders and Visa purchase mandates: AI discovery strengthened; autonomous GMV undisclosed and card displacement no longer assumed.
+
+### 2026-12-12
+- [[Research/2026-12-10 - NET - Cloudflare Will Extend Page Data Sharing For AI To Every Site - news]]: Cloudflare's default-on page-insights feed for AI discovery (15 Jan 2027): the network operator becomes a supply-side discovery layer for AI crawlers; no monetisation yet.

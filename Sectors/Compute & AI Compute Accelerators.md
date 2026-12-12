@@ -610,6 +610,7 @@ Our holdings span three sides of that contest: Anthropic can gain from lower inf
 - [[Research/2026-12-08 - NBIS 000660 MRVL NVDA - BIS Interim Final Rule Restricts Remote Access To Advanced SI Chips - news]] — Jones Day via Legal 500, 8 Dec: BIS remote-access IFR — exporter presumed to know of a violation if a data centre won't document ownership screening; >12M TPP (~750 H100) threshold; no license exceptions; incumbent licences due 17 Feb 2027; US-HQ carve-out; AI Diffusion tiers repealed
 - [[Research/2026-12-09 - NBIS CRWV - Crusoe Cloud GPU Price Increase - news]] — explainx.ai 8 Dec: Crusoe on-demand list +10–26% from 1 Dec (H100 $4.50, H200 $5.40, B300 $9.90; B200 newly listed $8.50) [tracker-reported, confirmed on vendor page]; list ≠ contract
 - [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]] — M Today 8 Dec: Morgan Stanley (5 Dec) — CXMT HBM3E mass production from November at ~40% initial yield vs 20–30% expected [1×]; China 2027 HBM3E enough for only ~800k accelerators, shortage through 2027
+- [[Research/2026-12-10 - NBIS NVDA - Nvidia Scandal Reshaping Chipmakers Business Model - news]] — WIRED 10 Dec: Huang tells House Intelligence Nvidia will keep title to Vera Rubin systems sold to 'regional cloud providers' (end-user disclosure, Fleet Intelligence, provider-held Commerce licence); WIRED says Nebius 'seemingly' in scope; NBIS −10–14% [1×]
 
 ## Log
 
@@ -1084,3 +1085,6 @@ Our holdings span three sides of that contest: Anthropic can gain from lower inf
 - [[Research/2026-12-08 - NBIS 000660 MRVL NVDA - BIS Interim Final Rule Restricts Remote Access To Advanced SI Chips - news]]: remote-access IFR leaves the China control framework open-ended (presumption clause, more countries possible) while repealing Diffusion tiers — NVDA Outstanding Question reads 'evolving'.
 - [[Research/2026-12-09 - NBIS CRWV - Crusoe Cloud GPU Price Increase - news]]: Hopper/Blackwell list repricing upward at Crusoe — supply-constrained demand for Nvidia compute; token-price deflation the counter-current.
 - [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]]: CXMT HBM3E feeds China-local accelerators, capped near ~800k units in 2027 — marginal for the Western cohort.
+
+### 2026-12-12
+- [[Research/2026-12-10 - NBIS NVDA - Nvidia Scandal Reshaping Chipmakers Business Model - news]]: Nvidia keeps title on Vera Rubin for 'regional' clouds: leasing economics for that slice (balance-sheet assets, residual value) in exchange for diversion control. Cross-thesis: challenges NVDA's asset-light sell-and-done assumption (Risks bullet added).

@@ -222,6 +222,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - CRWV NBIS - CoreWeave Slides After 3B Jane Street Rescue Financing Premium Really Discount - news]] — ZeroHedge 8 Dec: CRWV Jane Street equity at an effective discount; IREN fell >11% in the same NeoClouds basket
 - [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]] — DCD 8 Dec: BI cuts 2027–30 neocloud spend ~40% on financing/permitting; IREN in BI's universe
 - [[Research/2026-12-10 - NBIS ANT - Nscale and Anyscale End Acquisition Talks Construction Paused at Anthropic Monarch Campus - news]] — DCD 10 Dec: Nscale drops the $1.65bn Anyscale deal and begins a 'managed ramp-down' at Anthropic's Monarch campus until project financing closes (expected Q1 2027); IPO pushed to 2027; Bloomberg: ≥$30bn needed, contract terminable on a funding or delivery slip; the Nvidia guarantee was never finalised
+- [[Research/2026-12-11 - NBIS ANT - Nscale Weighs Selling Monarch Campus Holding Anthropic Contract - news]] — StockAnalysis/FT 11 Dec: Nscale's board weighs bridge financing, Nvidia credit support or (last resort) a sale of the 8GW Monarch campus; Anthropic's $45B lease (40% of Nscale's contracted-unearned revenue) can walk if full financing misses the February 2027 deadline
+- [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]] — 24/7 Wall St. 11 Dec: Broadcom's Kawwas (Barclays, 10 Dec): top 5 customers ~80% of demand, their neocloud slice 'starting to shrink', no neocloud deal unless 1 of the 5 owns the demand; IREN −8%, NBIS −6%, CRWV −5%
 
 ## Log
 ### 2026-12-10
@@ -344,3 +346,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-11
 - [[Research/2026-12-10 - NBIS ANT - Nscale and Anyscale End Acquisition Talks Construction Paused at Anthropic Monarch Campus - news]]: Monarch pause reads to customer-financing risk at the neocloud tier for a powered-capacity seller; −3.5% in sympathy — directional only — conviction unchanged.
+
+### 2026-12-12
+- [[Research/2026-12-11 - NBIS ANT - Nscale Weighs Selling Monarch Campus Holding Anthropic Contract - news]]: Nscale, which IREN lists as a competitor, faces a February 2027 financing deadline on its Anthropic campus — same financing-access frame — conviction unchanged.
+- [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]]: Cross-thesis: IREN −8% to $12.62 on Kawwas's 'not 1 of the 5'; net debt $4.43B (from $216M), ~$6B FY27 capex unfunded, $20.3B backlog mostly IG — challenges the uncontracted-capacity absorption assumption; closing the funding gap is the test — conviction unchanged.

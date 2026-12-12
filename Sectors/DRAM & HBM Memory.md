@@ -946,6 +946,7 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]] — Korea Herald 6 Dec: SK hynix Japan division-head post, US/Japan/Taiwan AI R&D hubs, TSMC logic base die from HBM4; Counterpoint HBM revenue share 50% in Q2 2026 vs 64% a year earlier
 - [[Research/2026-12-09 - 000660 - RBC Says SK Hynix Chinese NAND Weakness Contained to Consumer and Spot - news]] — TheFly/TipRanks 9 Dec: RBC (Outperform, $200 on SKHY) after an IR call — China NAND weakness 'contained largely to consumer/spot'; clean-room-first flexible capex; ₩100T 2026 return well covered by FCF; no outlook update
 - [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]] — The Inference 10 Dec: BOK projects a record ₩363T of 2026 unspent cash at Samsung + SK hynix (~8× 2025) and calls low payouts structural; Hynix payout 0.4% → 8.4%, ₩14T Q3 payout; buyback ~700k shares/day; Nov NAND contract ~−8%; 2027 capex est. ~₩62.4T (plan due late January)
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 
 ## Related Sectors and Macro
 
@@ -1481,3 +1482,6 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 ### 2026-12-11
 - [[Research/2026-12-09 - 000660 - RBC Says SK Hynix Chinese NAND Weakness Contained to Consumer and Spot - news]]: RBC: SK hynix sees China NAND weakness confined to consumer/spot; ₩100T return well covered — low signal.
 - [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]]: BOK: record ₩363T unspent cash at Samsung + SK hynix, low payouts called structural; Nov NAND contract ~−8% and TrendForce flat to −5% early 2027 — the late-January 2027 capex plans decide cash-to-shareholders vs capacity.
+
+### 2026-12-12
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]]: Amazon negotiating Trainium4 HBM4/4E (2H27, 2x capacity) with SK hynix and Samsung, Micron not named, nothing signed: custom-silicon HBM pull into the 2027–28 window, with dual-source buyer leverage on price. Cross-thesis: contradicts any MU default-third-source assumption (2028 design-in risk).

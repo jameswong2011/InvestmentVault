@@ -293,6 +293,8 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 - [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]] — TIKR 8 Dec: Faber citing the S-1 — up to ~$3.1B/month to SpaceX from December (~$37.2B annualised [derived]); Anthropic reported as SpaceX's 34.5%-of-Q3-revenue customer [1×: Bloomberg]; cancellable on 90 days after the Jan/Mar 2027 windows
 - [[Research/2026-12-09 - NBIS CRWV - Crusoe Cloud GPU Price Increase - news]] — explainx.ai 8 Dec: Crusoe on-demand list +10–26% from 1 Dec (H100 $4.50, H200 $5.40, B300 $9.90; B200 newly listed $8.50) [tracker-reported, confirmed on vendor page]; list ≠ contract
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
+- [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]] — 24/7 Wall St. 11 Dec: Broadcom's Kawwas (Barclays, 10 Dec): top 5 customers ~80% of demand, their neocloud slice 'starting to shrink', no neocloud deal unless 1 of the 5 owns the demand; IREN −8%, NBIS −6%, CRWV −5%
 
 ## Log
 
@@ -341,3 +343,7 @@ For GPU-hours the load-bearing fact is the decoupling: at a flat contracted rate
 - [[Research/2026-12-09 - NBIS CRWV - Crusoe Cloud GPU Price Increase - news]]: Crusoe list rates +10–26% on H100/H200/B300 — supply-side scarcity signal at the list layer, against an ~83% OpenRouter token-price drop on the demand side; glut weights unchanged.
 - [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]]: Anthropic's ~$3.1B/month SpaceX compute bill and Musk's ~10 GW incremental claim size frontier-lab demand; 90-day cancellability after Q1 2027 makes it flexible demand, not locked.
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: BI cuts 2027–30 neocloud capex ~41% to $754.8B on financing, permitting and construction — supply-build constraint, not demand; corroborates the 8 Dec BI note.
+
+### 2026-12-12
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]]: Amazon Trainium4 HBM4/4E talks (2H27, 2x capacity): an independently funded HBM demand leg in the late-2027/2028 window bears doubt most.
+- [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]]: Broadcom: top-5 buyers own ~80% of demand and route a shrinking share to neoclouds: demand concentration shifts where marginal capacity is absorbed.

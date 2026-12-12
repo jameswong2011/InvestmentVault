@@ -418,6 +418,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: DIGITIMES Research expects SpaceX to be the largest buyer of Nvidia high-end AI servers in 2027 [1×: DIGITIMES via Commercial Times, chatter]
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems founder (flight-qualified thermal hardware in orbit): no active space-compute effort; orbital data centres need 'trillionaire level' capital
 - [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]] — TIKR 8 Dec: Faber citing the S-1 — up to ~$3.1B/month to SpaceX from December (~$37.2B annualised [derived]); Anthropic reported as SpaceX's 34.5%-of-Q3-revenue customer [1×: Bloomberg]; cancellable on 90 days after the Jan/Mar 2027 windows
+- [[Research/2026-12-11 - NBIS ANT - Nscale Weighs Selling Monarch Campus Holding Anthropic Contract - news]] — StockAnalysis/FT 11 Dec: Nscale's board weighs bridge financing, Nvidia credit support or (last resort) a sale of the 8GW Monarch campus; Anthropic's $45B lease (40% of Nscale's contracted-unearned revenue) can walk if full financing misses the February 2027 deadline
 
 ## Log
 ### 2026-12-10
@@ -685,3 +686,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: largest-2027-server-buyer estimate supports the compute build-out but does not touch the YE26 nameplate trigger — conviction unchanged.
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]]: a natural orbital-thermal supplier calling space compute 'trillionaire level' capital supports treating orbital DCs as option value, not 2027 pipeline — no trigger touched — conviction unchanged.
 - [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]]: one tenant at ~34.5% of Q3 revenue on 90-day paper against fixed GPU rent — new Risks bullet; strengthens the setup for the → LOW 'first CSA termination' path, not fired — conviction unchanged (not held).
+
+### 2026-12-12
+- [[Research/2026-12-11 - NBIS ANT - Nscale Weighs Selling Monarch Campus Holding Anthropic Contract - news]]: A prolonged Monarch stall is a share-gain opening for SpaceX's Anthropic capacity; watch any signed Anthropic commitment against GPU/turbine depreciation (Musk's commentary is not neutral) — conviction unchanged.

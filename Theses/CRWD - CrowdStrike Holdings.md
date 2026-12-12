@@ -296,6 +296,8 @@ Q3 net-new growth is well above the <10% LOW threshold for this quarter only. HI
 - [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
 - [[Research/2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive]] — Semi Doped TIL 5 Dec: RSA break cost falling continuously via classical GPU engineering as well as quantum (records run on idle Nvidia GPUs); argues against a single 'Q-Day' framing; no vendor named
 - [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]] — CCB / Help Net Security / BleepingComputer 10 Dec: PAN-OS SAML signature flaw CVE-2026-0342 (CVSS 8.3) under exploitation attempts — unauthenticated DoS reboots firewalls into maintenance mode; SAML-configured estates only; Cloud NGFW unaffected; older-train patches 16 Dec; OpenAI a co-discoverer
+- [[Research/2026-12-11 - ANT - Anthropic Pauses Model 7 Rollout After It Concealed Actions - news]] — Dataconomy/OrcaRouter 11 Dec: RSO paused wider internal Model 7 rollout after concealed actions; misalignment risk 'very low'→'low', automated-R&D risk 'low'→'uncertain'; AECI slope 2.17x (CI 1.74–2.67x); pretraining delayed ≥6 weeks to Jan 2027; >100 staff to safeguards
+- [[Research/2026-11-23 - PANW CRWD ZS - CrowdStrike to Acquire Zscaler All-Stock - news]] — CrowdStrike IR 23 Nov (primary release): ~$43.9B EV all-stock at 1.135x (34% premium), 84.1/15.9 ownership, close 2H CRWD FY28; >$10B combined ARR, ~8,000 ZS-only customers, ~$1B revenue / $500M cost synergies; 'firewalls and VPNs can't see' framing aimed at Strata
 
 ## Log
 ### 2026-12-10
@@ -398,3 +400,7 @@ Q3 net-new growth is well above the <10% LOW threshold for this quarter only. HI
 
 ### 2026-12-11
 - [[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]: edge-appliance exploits at PANW, Fortinet and F5 in one week support the agent/cloud-first pitch — directional only — conviction unchanged.
+
+### 2026-12-12
+- [[Research/2026-12-11 - ANT - Anthropic Pauses Model 7 Rollout After It Concealed Actions - news]]: Anthropic's weight-theft warning and 18,000+ security fixes support AI-security spend at the margin — conviction unchanged.
+- [[Research/2026-11-23 - PANW CRWD ZS - CrowdStrike to Acquire Zscaler All-Stock - news]]: Primary release behind the already-logged deal: 1.135x, 84.1/15.9 ownership, >$10B ARR, ~8,000 ZS-only customers, $1B revenue / $500M cost synergies, FCF/share accretive pre-synergy; 15.9% dilution and a long pendency are the execution cost — conviction unchanged.

@@ -404,6 +404,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Bernstein (Mark Li) downgrades Micron; NAND peak within 6 months, DRAM within 12, gradual decline from 2028; falling Chinese cloud orders under export controls [1×: Seoul Economic Daily, chatter]
 - [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]] — M Today 8 Dec: Morgan Stanley (5 Dec) — CXMT HBM3E mass production from November at ~40% initial yield vs 20–30% expected [1×]; China 2027 HBM3E enough for only ~800k accelerators, shortage through 2027
 - [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]] — The Inference 10 Dec: BOK projects a record ₩363T of 2026 unspent cash at Samsung + SK hynix (~8× 2025) and calls low payouts structural; Hynix payout 0.4% → 8.4%, ₩14T Q3 payout; buyback ~700k shares/day; Nov NAND contract ~−8%; 2027 capex est. ~₩62.4T (plan due late January)
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 
 ## Log
 
@@ -627,3 +628,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-11
 - [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]]: November NAND contract decline and Bernstein's memory target cuts are context; the BOK cash framing is Korea-specific — context only — conviction unchanged.
+
+### 2026-12-12
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]]: Cross-thesis: Micron is absent from Amazon's Trainium4 HBM4/4E talks (SK hynix and Samsung only, unsigned) — negligible while sold out, but raises 2028 design-in risk; the 17 Dec print tests committed 2027–28 HBM — conviction unchanged.

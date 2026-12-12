@@ -430,6 +430,8 @@ The 9 December US earnings release is pending; compare actual AI sales against $
 - [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]] — TIKR 8 Dec: Faber citing the S-1 — up to ~$3.1B/month to SpaceX from December (~$37.2B annualised [derived]); Anthropic reported as SpaceX's 34.5%-of-Q3-revenue customer [1×: Bloomberg]; cancellable on 90 days after the Jan/Mar 2027 windows
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]] — ad-hoc-news / Tom's Hardware 7 Dec: Marvell stops native UALink switches ('Ethernet always wins'), keeps UALink-over-Ethernet, Teralynx T100 as ESUN base; Q3 FY27 $3.155B (+52%), Q4 guide $3.90B ±5%; BI 2027–30 neocloud capex $1.27T → $754.8B
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
+- [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]] — 24/7 Wall St. 11 Dec: Broadcom's Kawwas (Barclays, 10 Dec): top 5 customers ~80% of demand, their neocloud slice 'starting to shrink', no neocloud deal unless 1 of the 5 owns the demand; IREN −8%, NBIS −6%, CRWV −5%
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 
 ## Log
 ### 2026-12-10
@@ -796,3 +798,7 @@ The 9 December US earnings release is pending; compare actual AI sales against $
 - [[Research/2026-12-08 - ANT SPCX - Anthropic Will Pay SpaceX as Much as 3.1 Billion a Month - news]]: Anthropic expected to be Broadcom's largest custom-chip customer in 2027; the 9 Dec print's FY27 AI outlook (~$115B) is the read on Anthropic spend durability — conviction unchanged.
 - [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: Marvell's native-UALink exit means Ethernet scale-up wins the standards contest, favouring Tomahawk Ultra/SUE — supportive, low weight — conviction unchanged.
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]: Marvell turnkey AECs contest the Credo socket; Broadcom is a weak match via DSP supply to the Cisco programme — conviction unchanged.
+
+### 2026-12-12
+- [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]]: Kawwas (Barclays, 10 Dec): no neocloud deal unless one of the top 5 (~80% of demand) owns it — confirms demand-owner discipline; low signal — conviction unchanged.
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]]: Trainium4 HBM talks; the source names no design partner — no AVGO read — conviction unchanged.

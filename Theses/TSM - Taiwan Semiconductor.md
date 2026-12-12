@@ -535,6 +535,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Ayar Labs–MediaTek optical-engine tape-out on TSMC COUPE (2 Dec); Marvell $1B optics bundle names no customer
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: TSMC and Samsung pause some Chinese 4/5nm automotive projects after the 19 Nov rule; >100 firms / >300 chips awaiting US review; possible unlicensed wafer-start freeze from Q1 2027; Progate Nov revenue −48.6% y/y [1×: LatePost via CnEVPost; Commercial Times]
 - [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]] — Korea Herald 6 Dec: SK hynix Japan division-head post, US/Japan/Taiwan AI R&D hubs, TSMC logic base die from HBM4; Counterpoint HBM revenue share 50% in Q2 2026 vs 64% a year earlier
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 
 ## Log
 ### 2026-12-10
@@ -883,3 +884,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - TSMC Q3 results: repriced ADR earnings and retained the distinction between annual capex guidance and a multi-year commitment — conviction unchanged; see the revised case and catalyst assessment.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Chinese automotive pause and a possible Q1 2027 unlicensed wafer-start freeze are a small negative falling mostly on design-service partners; supports Industry - Semiconductors #16 rather than any TSM trigger — new Risks bullet — conviction unchanged.
 - [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]]: SK hynix deepens Taiwan R&D around the TSMC HBM4 logic base die — reinforces the base-die revenue stream already in the thesis; low signal — conviction unchanged (high).
+
+### 2026-12-12
+- [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]]: Amazon reportedly keeps Trainium4 (2H27) at TSMC — removes a foundry-switch question and adds to the leading-edge custom-silicon leg — conviction unchanged.

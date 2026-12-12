@@ -363,6 +363,7 @@ HIGH has not fired: positive cash generation for two quarters, a ~44% adjusted m
 - [[Research/2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive]] — Irrational Analysis 2 Dec: Marvell/Credo 4QCY26 roundup — Lumentum value narrowed to micro-VCSEL/OCS co-design; Cloudlight risks shared transceiver customers (Innolight, Eopto, AAOI, Accelink) moving DSP sockets; Credo DSP > Ara; author short MRVL
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Marvell + Lumentum bundle argued to narrow the standalone case for merchant scale-up optics suppliers
 - [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]] — TIKR 10 Dec (UBS conference, 2 Dec): Murphy's pro forma CY27 'like $33B' vs ~$26B three months earlier ≈ consensus MRVL FY Jan-28 $22.0B + LITE FY Jun-28 $10.5B; ≥$4B of the jump is Marvell's own raises; Lumentum lasers running 'more output than expected'; BI sees 2028 capex growth at high single digits
+- [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 
 ## Log
 ### 2026-12-10
@@ -505,3 +506,6 @@ HIGH has not fired: positive cash generation for two quarters, a ~44% adjusted m
 
 ### 2026-12-11
 - [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]]: Coherent's +50% to $2.37B in the September quarter is cited as industry-wide optical demand; Lumentum lasers bundled with Marvell DSPs is a potential share opening for Coherent on neutrality — directional — conviction unchanged.
+
+### 2026-12-12
+- [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]]: Cross-thesis: a faster copper-to-optics shift supports the secular call, but a combined Marvell–Lumentum selling chips plus lasers could take scale-up sockets Coherent would bid on — merchant scale-up share assumption challenged (mechanism only) — conviction unchanged.

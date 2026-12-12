@@ -1,14 +1,16 @@
 ---
 publish: false
-date: 2026-12-11
+date: 2026-12-12
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-11
+# Hot Cache — 2026-12-12
 
 ## Active Research Thread
 
 2026-12-11: Surface scan (unscoped, section-targeted, active book): top insight is that Broadcom's lease-end hardware guarantees ($1.5B → ~$50B by FY27 end, ~1.1× FCF) sit under ANT's ~$161.2B TPU finance-lease base load while Nscale's Nvidia guarantee never closed and NBIS has none; AVGO Q4 is unfiled. Next: `$ingest` AVGO Q4 → `$stress-test ANT` (NBIS control leg) before the 15 Dec lock-up; `$deepen BTC-CRYPTO` Triggers. [[Research/2026-12-11 - Insight Surface Scan]]
+
+2026-12-12: 9-note Daily Intel sync (sync-2026-12-12-165958) extends the neocloud/ANT funding thread: Nvidia rent-not-sell for "regional" clouds (NBIS "seemingly" in scope), Broadcom's top-5 squeeze on neocloud demand, Nscale's February 2027 Monarch deadline, Model 7 pause, ANT unlock sizing, Trainium4 HBM, NET page insights, CRWD–ZS primary. Next: `/graph last`; reconcile ANT February unlock (~1.6B vs ~1.77B).
 
 *Previous 2026-12-11:* 10-note Daily Intel sync: Monarch pause, Meta take-or-pay backstop, Fed hike and classical ECC attack read to the BTC short.
 *Previous 2026-12-09:* [[Theses/SAIL - SailPoint]] created at medium conviction; verify paid cloud-suite renewals against bundled alternatives.
@@ -16,23 +18,25 @@ tags: [meta, hot-cache]
 
 ## Latest Sync
 
-- **NBIS**: Monarch pause, Meta $15B take-or-pay backstop, no Nvidia backstop, Fed hike — Risks + Catalysts bullets; touches on LOW dilution and both CLOSE legs (none fired) — unchanged
-- **ANT**: Monarch capacity slip (Risks), Q1 2027 Nscale financing close (Catalysts); LOW #2 watch if Anthropic prefunds — unchanged
-- **000660**: NAND contract −8% vs RBC spot-only read (Risks), late-Jan 2027 capex vs ~₩62.4T (Catalysts) — unchanged (low)
-- **MRVL**: 'like $33B' is consensus arithmetic; 2028 capex deceleration (Risks), Q4 early March (Catalysts) — unchanged (medium)
-- **NET / PANW / BTC-CRYPTO**: recap blocked on Two-Thirds Provision; CVE-2026-0342; Fed hiking + classical ECC attack rows (Fed-cuts row and NET recap wording flagged) — unchanged
-- **285A / SNDK**: cross-thesis signal (NAND contract decline)
-- **Log/RR only**: CRWV, IREN, NVDA, BE, VRT, META, LITE, COHR, CRDO, MU, CRWD
-- **Sectors** (5, Tier B): Neoclouds, Custom Silicon, DRAM & HBM, Cybersecurity, Blockchain. **Macro**: none
+- **NBIS**: Nvidia keeps title on Rubin for regional clouds; Broadcom top-5 demand squeeze (Risks); Nscale Feb 2027 deadline (Catalysts); touches CLOSE GPU-collateral + LOW margin legs (none fired) — unchanged
+- **ANT**: Model 7 rollout pause (Risks); Feb 2027 Nscale deadline, Amazon Q4 mark, ~1.77B Feb unlock (Catalysts); unlock count vs thesis flagged — unchanged
+- **000660**: Trainium4 HBM4/4E dual-source talks (Catalysts + Risks); LOW pricing-leg mechanism touch — unchanged (low)
+- **NET / PANW**: page insights default-on 15 Jan 2027 (Risks + Catalysts); CRWD–ZS ends PANW platform scarcity (Risks + Catalysts) — unchanged
+- **MRVL**: $1B CY27 scale-up optics run rate, Log/RR only — unchanged; **NVDA**: rent-not-sell Risks bullet — unchanged
+- **Log/RR only**: AVGO, COHR, CRDO, CRWD, CRWV, IREN, LITE, META, MU, SPCX, TSM
+- **Sectors** (8, Tier B): Neoclouds, Frontier AI Labs, DRAM & HBM, Optical, Custom Silicon, Cybersecurity, Compute, Foundries. **Macro** (3): Datacenter Financing, AI Supply-Demand, Agentic Internet
 
 ## Sync Archive
 
+- 2026-12-11 17:00 (sync-2026-12-11-170039): 10 Daily Intel notes; NBIS Monarch pause/Meta backstop/no Nvidia backstop/Fed, ANT Monarch slip, 000660 NAND contract, MRVL $33B, NET recap, PANW CVE — all unchanged; 5 sectors.
+<!-- 2026-12-12 (sync-2026-12-12-165958): hot-md-contract steps 1 and 4 — dropped oldest Sync Archive entry (2026-12-09 13:44); compressed the 2026-11-24..27 Open Questions cohorts to pointers. -->
 - 2026-12-09 17:07 (sync-2026-12-09-170712): 9 Daily Intel notes → 16 theses; ANT SpaceX bill, 000660 CXMT/YMTC, MRVL UALink exit, NBIS BIS IFR — all unchanged; 8 sectors, 3 macro.
-- 2026-12-09 13:44 (sync-2026-12-09-134427): 2 Semi Doped notes → 19 theses + IREN cross-thesis signal; 000660/NVDA/MU/TSM/semicap Risks/Catalysts bullets — all unchanged; 9 sectors, 4 macro.
 <!-- 2026-12-11 (sync-2026-12-11-170039): ART new topic (outgoing line → *Previous*, 2 of max 5); step 1 (outgoing Latest Sync → one-line archive entry; prior provenance comment dropped). -->
 
 
 ## Recent Conviction Changes
+
+- **2026-12-12 flags (not crossed, sync-2026-12-12-165958):** Trigger touches — NBIS → CLOSE GPU-collateral and LOW <35% margin legs (Nvidia rent-not-sell, NBIS scope unconfirmed); 000660 → LOW HBM-pricing leg (Trainium4 dual-source, mechanism only). None fired; no `/status`.
 
 - 2026-12-09: SAIL initiated at medium; renewal pricing unproven.
 
@@ -179,6 +183,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- **[sync 2026-12-12] Touches, none fired**: (1) Is NBIS inside Nvidia's "regional cloud provider" scope, and at what Rubin rental rate/term? (2) Does Nscale fund Monarch by February 2027 or does Anthropic re-source? (3) ANT February unlock: ~1.6B by 2 Feb (thesis) vs ~1.77B around earnings (TIKR)? (4) Trainium4 HBM split and price between SK hynix and Samsung; does Micron show 2027–28 HBM commitments on 17 Dec?
+
 - **[surface 2026-12-11] Vendor backstops and founder control**: (1) Do Broadcom's ~$50B lease-end guarantees cover the lessors on ANT's ~$161.2B TPU finance leases, and with what caps? (2) Does NET founders' voting power fall below 50% after Zatlyn's 26% sale and the 9 Dec Two-Thirds ruling? (3) Can MRVL's 'custom triples in 2028' coexist with Broadcom's trimmed 2028 outlook? [theses: ANT, NBIS, NET, MRVL]
 - SAIL: Do AI-suite renewals retain the price uplift? Do auditors accept bundled alternatives?
 
@@ -201,26 +207,11 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **CRWD event sweep (2026-11-30):** HIGH Flex new-logo leg not printed (re-Flex above 20% of customers is the analyst's question, not adopted; Burt's figure is nearly 900 Flex customers, up 3.5x). ARR +27% is one quarter, not through Q2. LOW and CLOSE unfired on this extract (no new incident, DBNR absent). The OQ megadeal test is what Kurtz named: network security and zero-trust SASE. Test = `$transcript CRWD --event 739395`. [theses: CRWD, PANW]
 - **WTC event sweep (2026-11-30):** second-forwarder LOW leg (described in §Mental Models; no formal Conviction Triggers section) not named. CargoWise +11% through October is the organic question, still under the old 14–21% band, and the shareholder's 12–21% reading is not a management sentence. Test = `$transcript WTC --event 768886`. [theses: WTC]
 - 2026-11-29 (sync): MRVL / KLA — does the 2 Dec AEDT MRVL print give a CoWoS allocation and Google custom-HBM/SerDes read vs MediaTek, and does the final MATCH text (NDAA conference) cover servicing of installed inspection/metrology tools?
-- 2026-11-27 (surface): NBIS / SPCX — with a modelled Trainium3 chip-hour at $1.05 vs GB300 $2.31 (AgentX, preview), what re-rent rate do uncontracted 2028+ halls clear once buyers compare against in-house silicon, and does the CRWV ~7% Meta-backed loan set a usable benchmark for NBIS's 75–85% prepay-plus-secured mix?
-- 2026-11-27 (surface): 285A / SNDK / 000660 — does XL-FLASH/SCADA win a disclosed design before end-2027 samples (Kioxia-only route through SanDisk-gated JV fabs), and does the USTR 301 subsidy finding turn into a US-fab ask that competes with SK hynix's unauthorised ~₩25T of the ₩90T return floor?
-- 2026-11-27 (sync): NVDA — is the SEA four-country halt temporary (lifted inside the ~late-Feb 2027 licence window) and how much of the $104B Singapore-booked revenue is physical SEA deployment? Does the custom-silicon perf/$ gap persist at Rubin vs Trn4 on AgentX (Insight #1 test: within ~1.5x weakens it)? [theses: NVDA, AVGO, AMD]
-- 2026-11-26 (surface): NBIS / SPCX — at a $10–12 marginal GPU-hour, how much capex/MW creep (OEM delivery repricing up to 45%) does the Rubin screen absorb before 2028+ uncontracted halls fail it (~10% headroom at $10 [est.])? Do NBIS hardware orders carry fixed prices?
-- 2026-11-26 (surface): 285A / SNDK — does SanDisk consent to any SK hynix production role in Flash Ventures before 2034, and does SanDisk disclose SLC conversion at ≥1% of industry capacity against TrendForce 25–30% 2027 bit growth?
-- 2026-11-26 (sync): 6857 — `/numbers 6857` (¥36,870 / 45.5x stale); do Jan–Feb 2027 V93000 bookings support ~23x?
-- 2026-11-26 (sync): NBIS — reconcile '$7 BW spot' with SemiAnalysis' ~$15→$10–12 (unit basis); does spot reach renewals (→ LOW)?
-- 2026-11-26 (sync): NVDA — does the board meet S&P's asks (independence, oversight, succession) inside the ~late-Feb 2027 window? Recheck House 1 Dec / Senate Banking 3 Dec vs the Catalysts GC Teter 2 Dec entry.
-- 2026-11-25 (surface): NVDA — does the reinstatement pass the §4 calibration test (blocking stakeholders, who chairs the new National Security and Export Control Committee, who is CCO), and do the 1 Dec House / 3 Dec Senate sessions or the 4 Dec 10-Q widen the SEC scope?
-- 2026-11-25 (surface): NBIS — do NBIS's signed hardware orders carry fixed prices, or are they exposed to the OEM delivery repricing (up to 45%) now hitting signed AI-server contracts, and what does +10/+25/+45% do to the 2027 funding gap?
-- 2026-11-25 (sync): NVDA — who is named Chief Compliance Officer, what is the National Security and Export Control Committee's remit, and does Huang's congressional questioning (wk of 30 Nov) or the 4 Dec 10-Q move the SEC/customer-financing tracks the +31.5% did not price?
-- 2026-11-25 (sync): 000660 / MU / SNDK — what share of each vendor's 2028 profit is HBM vs commodity DRAM/NAND, and which of Goldman (2028 roll-over) or HPE (shortage through 2H28) is right? Also: does Huang's return revive the Huang-relational HBM4 discount?
-- 2026-11-25 (sync): GLD — test the forced-Gulf-seller hypothesis (SAMA reserves, Saudi CDS, KSA ETF) before it changes the retrace attribution.
+- questions [theses: NBIS, SPCX, 285A, SNDK, 000660, NVDA] (2026-11-27 cohort, 15 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
+- questions [theses: NBIS, SPCX, 285A, SNDK, 6857, NVDA] (2026-11-26 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
+- questions [theses: NVDA, NBIS, 000660, MU, SNDK, GLD] (2026-11-25 cohort, 17 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
 - questions (2026-11-09 cohort, 29 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
-- 2026-11-24 (surface): What advance rate does NBIS get on GPU or contract collateral after lenders cut neocloud LTV to 50–60%, and what prepay share per MW closes the 2027 gap at $81 equity? Resolve in `$stress-test NBIS`.
-- 2026-11-24 (surface): Does the NVDA 10-Q (due 4 Dec US) name revenue geography or customer financing in the SEC legal-proceedings note, and is Q3 DSO above 60 days? Write these as Triggers via `$deepen NVDA` before the filing.
-- 2026-11-24 ($thesis LMND): What rate increase does pet actually require, and does the book survive it? Pet is 39% of IFP at a 75% gross loss ratio against 86% annual dollar retention, and Trupanion's policyholders absorbed ~46.7% then ~33.7% in consecutive years. Resolving data = sequential pet GLR alongside retention and premium/customer through Q2 2027. Ties to LMND → LOW trigger.
-- 2026-11-24 ($thesis LMND): Is the claimed 50% CAC IRR real, and knowable before the Synthetic Agents facility amortises? 9M 2026 adjusted FCF of $63.2M against conventional −$10.2M makes the cash statement structurally uninformative on exactly this question, since financing inflow and growth spend net to a flattering figure whatever the underlying return.
-- 2026-11-24 ($thesis LMND): Does agentic distribution reach US personal lines inside the 2027–30 window the valuation depends on? The vault's own agentic read is that traffic has inflected while value capture has not; first external test is any personal-agent platform disclosing carrier placement or win-rate data.
-- 2026-11-24 (sync): AVGO drift 3/5 — reassess or `$status AVGO reaffirm`. Settle the TPU 8i/8t vendor mapping in [[2454 - MediaTek]] (sources: 8i = Broadcom, 8t = MediaTek; thesis: reverse) before reading its LOW/CLOSE legs. Reconcile CRWD's architectural-purity Insight and FORM Insight #4 against this run's evidence (flagged, not merged).
+- questions [theses: NBIS, NVDA, LMND, AVGO] (2026-11-24 cohort, 18 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
 - questions (2026-11-23 cohort, 15 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
 
 - What catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-11-22; merged 2026-12-02) [theses: [[INTU - Intuit]], [[AIXA - Aixtron]], [[CRCL - Circle Internet Group]], [[DUOL - Duolingo]], [[IQE - IQE]], [[CSGP - CoStar Group]], [[HIMS - Hims & Hers Health]], [[EINK - E Ink Holdings]], [[BTC-CRYPTO - Bitcoin & Digital Assets]]]
