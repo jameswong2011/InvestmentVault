@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-09-26 - INTC TSM AMAT - SemiAnalysis Intel Panther Lake Teardown - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-09-26 - INTC TSM AMAT - SemiAnalysis Intel Panther Lake Teardown - deep-dive</h1>
+<p><span class="chip">Ticker: AMAT</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-09-26" title="Date recorded in the note">2026-09-26</time></p>
+<p class="small">File modified 28 Sep 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (5)</h2>
+
+
+
+<details open><summary>Sectors (2)</summary>
+<ul><li><a href="note-52f8906c334394a6b15f8236.html">Semiconductor Capital Equipment</a> <span class="small">· Linked note cites the research</span></li><li><a href="note-427da9f74f50bc78a15b16a6.html">Semiconductor Foundries</a> <span class="small">· Linked note cites the research</span></li></ul></details>
+
+<details open><summary>Theses (3)</summary>
+<ul><li><a href="name-AMAT.html#company-thesis">AMAT - Applied Materials</a> <span class="small">· Linked both ways</span></li><li><a href="name-KLAC.html#company-thesis">KLA - KLA Corporation</a> <span class="small">· Linked both ways</span></li><li><a href="name-LRCX.html#company-thesis">LRCX - Lam Research</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus still prices Intel's 18A &quot;shipped[quotation omitted]GAA is here&quot; CAPEX spike. Conviction/status unchanged (teardown substrate; no named HIGH/LOW/CLOSE print; INTC/TSM used as research tickers only).</p>
+<h2 id="s-summary">Summary</h2>
+<p>SemiAnalysis's STEEL lab tore down Intel Core Ultra 7 365 (Panther Lake) to evaluate how far Intel's manufacturing recovery has actually progressed once silicon ships rather than slides. The package is a Foveros-S 2.5D assembly: one compute tile and one GPU tile plus one I/O tile on a passive silicon base. Both compute-tile variants use Intel 18A. GPU options split — a 4-core GT1 tile on Intel 3 versus a larger 12-core GT2 tile on TSMC N3E. Both I/O variants use TSMC N6. Analysis centers on the PTL-U compute tile, both GPU tiles, and the 12-lane I/O tile.</p>
+<p>The process story has three interlocking claims. First, PowerVia (Intel's BSPDN) moves the main power network to a BM0–BM5 backside stack connected through Mo-lined W nano-TSVs to local source/drain contacts, freeing frontside M0–M14 for signal. That separation improves gate control and reduces power-path resistance relative to congested frontside rails, but adds capacitance, thermal resistance (carrier + dielectric bond stack replaces the classical backside heat path), and process complexity (frontside via etch, carrier bond, substrate remove, backside metallization, double AlOₓ etch stops). Second, RibbonFET (Intel GAA) stacks four silicon nanosheets per device — one more than Samsung SF2's three-sheet MBCFET in the compared fields — with La dipole tuning and polarity-specific TiAl/TiN work-function stacks to manage threshold without filling the narrow intersheet gap with thick metal. Third, library and floorplan measurements show 18A as a five-track logic library with PowerVia enabling compact cell height plus wider M0, while N3E and Intel 3 GPU logic sit at seven-track geometries. Under the Bohr representative-cell model (60:40 NAND2/SFF weighting), 18A compute logic density is similar to TSMC N3E GPU logic and ~18.6% denser than the Intel 3 GPU example — competitive with N3E, not ahead of N3P/N2/SF2.</p>
+<p>Product architecture is evolutionary, not revolutionary. Panther Lake-U floorplan closely follows Lunar Lake (4P + 4 LP E-cores, NPU/media/display placement). Cougar Cove P-cores keep nearly the same footprint while fitting 20% more L2 (2.5 → 3 MiB); shared P-core L3 shrinks ~14.8%. Darkmont LP E-core cluster is ~5% smaller than Skymont, mostly in L2 regions. The NPU is the largest area win: NPU 5 consolidates the same total INT8 MAC count into half as many neural compute engines (3 vs prior 12-engine topology), cutting NPU area ~36.9% while still clearing Microsoft's ≥40 TOPS Copilot+ bar. Unlike Meteor/Arrow Lake, there is no separate SoC tile — NPU, LP E-cores, memory controllers, PHYs, media and display share the 18A compute tile, removing a die-to-die hop for CPU memory traffic at the cost of parking analog/PHY circuits on leading-edge silicon that does not shrink like dense logic.</p>
+<p>GPU and packaging chapters reinforce the &quot;milestone ≠ leadership&quot; frame. Xe3 appears in two physical implementations: GT1 (Intel 3, 4 Xe cores) vs GT2 (TSMC N3E, 12 Xe cores). An Xe core on GT1 is ~69% larger than Lunar Lake's and ~55% larger than GT2's — Intel 3 burns substantially more area per Xe core than N3E even for the same architecture. N3E L2 macros store 16 KiB at only ~54% larger area than Intel 3's 8 KiB macros (~23.7 vs ~18.3 Mbit/mm² macro density; ~16.9 vs ~10.4 Mbit/mm² including bank circuitry). Foveros-S uses a passive base with TSVs and microbumps; Intel's nominal pitch is 36 µm, but STEEL measures local compute-tile-edge microbump spacing ~25.24 µm (feature width ~12.33 µm) — tighter than the brief. Wildcat Lake (Core Series 3, launched 16 April 2026) shows the complementary commercialization path: keep 18A, drop the passive base, consolidate CPU/GPU/NPU onto one die, and attach a platform-controller die over UCIe — simpler assembly for value SKUs, less GPU-swap modularity.</p>
+<p>The closing manufacturing-recovery chapter is the investment thesis wrapper. Intel once led with high-k metal gate and FinFET; the lead broke at 10 nm; five-nodes-in-four-years restored a client roadmap (Intel 4 → Intel 3 → 18A) and made advanced packaging a foundry product, but servers remain catch-up and process-technology leadership vs TSMC/Samsung is not restored. RibbonFET + PowerVia together are two of the decade's largest transistor-integration changes, taken concurrently. Sustained competitive lead still depends on performance, cost, yield, and the next implementation — not on the existence of a teardown-worthy shipping part.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p><strong>Name:</strong> STEEL Panther Lake evaluation stack — a lab teardown methodology that separates (1) process-feature novelty (GAA + BSPDN shipped), (2) measured density competitiveness (Bohr representative-cell model vs peer nodes), (3) product-architecture delta vs prior gen (floorplan/block area), and (4) packaging/node-economics modularity (which functions stay on leading-edge wafers). Distinct from marketing node names, slide-deck density claims, or foundry-customer win tallies.</p>
+<p><strong>Components.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Axis</th>
+<th>Definition</th>
+<th>How the source applies it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PowerVia vs alternatives</td>
+<td>BSPDN via nano-TSVs to local contacts vs buried power rails vs direct backside contact</td>
+<td>PowerVia frees frontside routing but recovers less cell area than direct backside contact; lateral landing still occupies standard-cell area</td>
+</tr>
+<tr>
+<td>Frontside/backside split</td>
+<td>M0–M14 signal vs BM0–BM5 power; M0/BM0 nearest devices</td>
+<td>Hierarchy: fine BM0–BM2 near cells, coarse BM3–BM5 for current; largest pitch jump BM2→BM3</td>
+</tr>
+<tr>
+<td>RibbonFET vs MBCFET</td>
+<td>Four-sheet Intel GAA vs three-sheet Samsung SF2; width as continuous drive knob</td>
+<td>Sheet count + width set channel perimeter; NMOS/PMOS WFM + La dipoles tune Vt without thick intersheet metal</td>
+</tr>
+<tr>
+<td>Bohr density model</td>
+<td>60:40 weighted NAND2 (3 pitches) + scan flip-flop (19 pitches) density</td>
+<td>Compares representative cell geometries; ±1 nm cell-height/gate-pitch sensitivity reported; not whole-die density</td>
+</tr>
+<tr>
+<td>Track-height library</td>
+<td>Cell height / M0 pitch → track count</td>
+<td>18A ≈ 5-track; N3E &amp; Intel 3 GPU ≈ 7-track; PowerVia enables compact height + wider M0</td>
+</tr>
+<tr>
+<td>Tile modularity / node economics</td>
+<td>Which functions consume leading-edge wafer area</td>
+<td>18A confined to compute; GT2 GPU on N3E; I/O on N6; Foveros-S passive base enables SKU mix</td>
+</tr>
+<tr>
+<td>Wildcat vs Panther packaging</td>
+<td>Same leading-edge node, two commercialization modes</td>
+<td>Panther = modular multi-tile + base; Wildcat = monolithic 18A + UCIe platform controller, no passive base</td>
+</tr>
+<tr>
+<td>Thermal path trade</td>
+<td>BSPDN removes classical backside heat path</td>
+<td>~150 µm retained Si carrier + SiN/SiOx/SiON bond stack raise thermal resistance; expect iteration</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Methodology.</strong> Physical XTEM/EDS/X-ray of shipping silicon; measure cell height, gate pitch, M0 geometry, ribbon dimensions, block areas vs Lunar Lake; compare materials stacks to Samsung SF2; place density on Bohr model against N3E/Intel 3; read floorplans for architectural consolidation (NPU 5, SoC-tile removal); cross-section Foveros-S microbumps/TSVs; situate results in Intel's post-10 nm recovery narrative. Job of <code>/sync</code> is to surface AMAT/LRCX/KLAC WFE-complexity color and the &quot;18A ships ≠ process lead&quot; INTC/TSM relative frame — not to auto-fire Conviction Triggers.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p><strong>Supports (with named targets).</strong> Strongly supports a WFE-complexity read on <a href="name-AMAT.html#company-thesis">AMAT - Applied Materials</a>: named Endura Cu-wetting thermal control, Co/Ru/Co/Nb liner-barrier stratification, Mo-lined W contacts, and double AlOₓ etch-stop choreography are exactly the multi-step ALD/PVD/etch/clean content that GAA + BSPDN add beyond &quot;a new transistor shape.&quot; Softly supports <a href="name-LRCX.html#company-thesis">LRCX - Lam Research</a> and <a href="name-KLAC.html#company-thesis">KLA - KLA Corporation</a> as co-travelers in the same process-complexity / process-control sleeve (Mo metallization and etch-stop integrity are industry-wide; Lam's Mo messaging is cited in the source references). Supports a TSMC-still-critical read for high-value Panther Lake SKUs (GT2 on N3E; I/O on N6) — useful color for any TSM research framing even though TSM is not a live holding. Supports the vault's general Semiconductor / Logic Foundry caution that <strong>shipping a node ≠ leading the density table</strong>.</p>
+<p><strong>Challenges (with named targets).</strong> Challenges consensus that treats Panther Lake / 18A as restored Intel process leadership or as proof Intel Foundry has reclaimed the density frontier: STEEL's own Bohr-model result is parity with N3E, explicit non-leadership vs N3P/N2/SF2, incremental CPU cores, and continued TSMC dependence for the halo GPU. Challenges any AMAT (or WFE-sleeve) narrative that treats GAA/BSPDN as a one-time, already-fully-priced CAPEX event — the teardown's materials stack is an argument for <strong>ongoing</strong> process intensity (more films, more interfaces, tighter etch windows, thermal-path iteration on the carrier bond). Challenges bullish Intel Foundry external-customer extrapolation from client-CPU success alone: recovery chapter states client + packaging progress while servers remain behind. Challenges a simplistic &quot;Intel 3 vs TSMC N3E&quot; equivalence for graphics — same Xe3 architecture, large area/density gaps favoring N3E.</p>
+<p><strong>Honest low-signal admission.</strong> This source does not print Intel Foundry wafer ASP, 18A yield %, IFS external revenue bridges, AMAT segment orders tied to PowerVia tools, or TSMC N2/N3P volume mix. It is a <strong>physical teardown + density/architecture</strong> substrate. A note that only says &quot;Intel shipped GAA&quot; without the consensus contrast (milestone vs leadership; N3E parity not N2 lead; TSMC still on GPU/I/O; AMAT content via materials stack not via Intel equity beta) would be low-signal. No conviction or status change implied — unchanged.</p>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

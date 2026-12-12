@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="on">Search</a>
+    <a href="notes.html" class="">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<h1>Search</h1>
+<p class="lede">Everything the desk has on file in one box: covered names, narrative changes, recommendations, themes, news stories and the X digests. Every word typed has to appear; the newest come first.</p>
+<div class="filters">
+  <input id="sq" type="search" placeholder="A company, a ticker, a product, a person, a phrase" aria-label="Search the desk" autocomplete="off" style="min-width:34ch; flex:1">
+</div>
+<div class="filters">
+  <span class="small">Look in</span>
+  
+  <label class="small"><input type="checkbox" data-type="name" checked> names <span class="muted">96</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="call" checked> calls <span class="muted">15</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="change" checked> changes <span class="muted">236</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="evidence" checked> evidence <span class="muted">534</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="past change" checked> past changes <span class="muted">81</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="theme" checked> themes <span class="muted">229</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="theme link" checked> theme links <span class="muted">6</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="story" checked> stories <span class="muted">10,985</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="x" checked> X digests <span class="muted">3,236</span></label>
+  
+  <label class="small"><input type="checkbox" data-type="note" checked> Notes</label>
+  
+</div>
+<p class="small" id="smeta"></p>
+<div class="card" style="padding:0" id="sres" data-src="search.json"></div>
+<p class="small">A past change is one the backfill found in the weeks before the desk's report started on 5 December 2026. A story opens the timeline of the first covered name it was labelled against, with the outside source beside it.</p>
+<noscript><p>Search runs in the page and needs JavaScript.</p></noscript>
+<script src="static/search.js"></script>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

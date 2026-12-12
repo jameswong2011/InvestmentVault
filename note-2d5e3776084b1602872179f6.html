@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-09-21 - NVDA TSM AVGO - SemiAnalysis Computation Data Movement Inference - deep-dive</h1>
+<p><span class="chip">Ticker: NVDA</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-09-21" title="Date recorded in the note">2026-09-21</time></p>
+<p class="small">File modified 24 Sep 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (11)</h2>
+
+
+
+<details open><summary>Sectors (5)</summary>
+<ul><li><a href="note-6f6e31729c3df9e5acf3c1fc.html">Compute &amp; AI Compute Accelerators</a> <span class="small">· Linked note cites the research</span></li><li><a href="note-a7a29119834bb05aeac9e7eb.html">Custom Silicon &amp; Networking Semiconductors</a> <span class="small">· Linked note cites the research</span></li><li><a href="note-5d90784a6e6c707f00bae206.html">DRAM &amp; HBM Memory</a> <span class="small">· Linked note cites the research</span></li><li><a href="note-52f8906c334394a6b15f8236.html">Semiconductor Capital Equipment</a> <span class="small">· Linked note cites the research</span></li><li><a href="note-427da9f74f50bc78a15b16a6.html">Semiconductor Foundries</a> <span class="small">· Linked note cites the research</span></li></ul></details>
+
+<details open><summary>Theses (6)</summary>
+<ul><li><a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a> <span class="small">· Research cites the linked note</span></li><li><a href="name-AMAT.html#company-thesis">AMAT - Applied Materials</a> <span class="small">· Linked both ways</span></li><li><a href="name-AVGO.html#company-thesis">AVGO - Broadcom</a> <span class="small">· Linked note cites the research</span></li><li><a href="name-LRCX.html#company-thesis">LRCX - Lam Research</a> <span class="small">· Linked both ways</span></li><li><a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> <span class="small">· Linked both ways</span></li><li><a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> <span class="small">· Research cites the linked note</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus still prices <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> inference upside primarily as a monolithic GPU FLOPS / HBM-capacity race — more Blackwell/Rubin sockets, thicker HBM stacks, bigger NVL domains — and treats Mixture-of-Experts (MoE) serving as “same transformer, just sparse weights.” This 21 September 2026 SemiAnalysis deep-dive implies a different bottleneck stack: useful inference is a four-regime token factory (prefill, midfill, decode attention, decode experts) whose binding constraints flip between compute, KV-cache bandwidth, expert all-to-all fabric, and orchestrated KV-blob movement — so the scarce assets are memory <em>bandwidth</em> and tightly synchronized scale-up domains (NVL72-class), not idle HBM <em>capacity</em>, and HBM supply (touching <a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a>) earns revenue only while holding the active working set. Consensus that “disaggregate everything” or “one all-around GPU for every stage” is a universal answer is challenged: aggregation vs disaggregation is a machine-design bet under stranded-capacity economics, and Vera Rubin NVL72 is projected to crush midfill arithmetic intensity while under-exercising compute on memory-bound long-context decode. Networking (scale-up NVLink vs scale-out NIC/switch fabric where <a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> and AVGO-class silicon sit) becomes a first-order placement variable, not a residual. Hybrid-bonded / 3D RAM and advanced packaging paths that <a href="name-AMAT.html#company-thesis">AMAT - Applied Materials</a> and <a href="name-LRCX.html#company-thesis">LRCX - Lam Research</a> enable matter insofar as they raise bytes/s per watt without stranding capacity. Conviction/status unchanged (no named HIGH/LOW/CLOSE print; framework substrate for NVDA inference + HBM bandwidth thesis).</p>
+<h2 id="s-summary">Summary</h2>
+<p>SemiAnalysis opens with a service-level claim rather than a chip claim: Mixture of Experts did more than raise parameter counts. It changed which tensors are active per token, which transfers need strong local bandwidth, which can tolerate weaker links, and how memory movement, storage, and scheduling contribute to useful throughput. Inference is framed as a cluster coordinated by an orchestration layer (NVIDIA Dynamo, Mooncake, or custom) feeding inference servers (vLLM, SGLang) that themselves carry orchestration features. A user or agent conversation proceeds in turns; tool intercepts and agent loops can produce thousands of turns per hour; context (KV cache) is the distillation that lets each new request make forward progress; conversations can pause and resume hours or days later. When a request arrives, the orchestrator queues it into an input-fill worker (with system prompts and prior-turn context), converts the query into new context, then moves that state to a decode worker that repeatedly reads accumulated state and emits tokens. Prefill, midfill, decode attention, and decode experts are four distinct operating regimes with different arithmetic intensity, reuse patterns, and natural hardware mappings — treating them as one “memory-bound vs compute-bound” blob gives away MoE’s structural advantages.</p>
+<p>The essay’s backbone is a progression from global service → layer-group crêpes → accelerator peer-set nodes → racks → parallelism (pipeline / tensor / expert) → KV-cache memory limits → regime-specific batching → scheduling in a many-rack token factory. KV state is modeled as immutable blobs in a shared scale-out memory/storage pool (network-attached DRAM, then SSD), not as a file glued to one machine; HBM is the expensive hot working tier that should hold only active prefixes/suffixes earning revenue. Prefill starts with little reusable KV and processes a large new-token block at high arithmetic intensity (often compute-constrained). Midfill appends hundreds-to-thousands of new tokens onto a long cached prefix (AgentX traces show contexts racing toward 250k–1M tokens with compaction), mixing high weight reuse with tens-of-GB KV reads. Decode attention advances one or a few tokens per pass and is dominated by private KV scans — batching queries does not raise attention’s arithmetic intensity. Decode experts are context-free given the activation: routers select a few experts per token from banks that may hold hundreds per layer and ~15,000 layer-experts model-wide; sharing expert weight loads across coincident tokens is why NVIDIA invests in tightly connecting 72 GPUs so experts can be divided (e.g., 256 experts / 72 GPUs → ~3–4 experts per GPU per layer) at the cost of heavy all-to-all traffic. An SRAM-resident expert / disaggregated attention-FFN extreme can turn single-token energy toward the efficiency of a ~100-token HBM queue, but may spend more money and power on the network than on the experts.</p>
+<p>Parallelism is three decisions, not one: pipeline follows the vertical layer stack (compact activations between stages); tensor parallelism belongs where one operation is intrinsically broad (attention heads, context ranges, large dense transforms) and should not auto-spread into small expert tensors; expert parallelism distributes the independent, context-free expert bank widely. The placement rule is to put throughput boundaries where the flow is smallest — frequent, latency-sensitive attention partials and expert routing inside the strongest scale-up fabric; thinner pipeline activations and amortized KV blobs on weaker scale-out links. Pipeline depth ends at a KV-cache crossover: deeper pipelining divides weights by P but multiplies live streams, so once weights per stage fall to the same order as KV + working state, further depth adds latency without capacity benefit. A 2027-ish design target sketched from ~70 kB KV/token × 2M aggregate live tokens ≈ 140 GB, doubled for buffering toward ~280 GB, plus weights/buffers/margin → roughly 400–500 GB local fast memory per stage.</p>
+<p>Economically, capacity and bandwidth are not independent scalars to maximize. Data earns revenue when it moves and incurs cost while idle; past the fit point for active weights + KV + slack, extra local HBM can raise cost without revenue and tempt operators into large slow batches of inferior interactive value. Aggregation (one all-around worker that owns a whole turn) avoids schedule gaps and KV network hops but requires a magic all-around star on both compute and memory throughput with nowhere to hide stranded functions; disaggregation lets prefill invest in compute and decode invest in memory, at the price of orchestration complexity and oscillation risk from delayed feedback loops (retirement-gated admission). Scheduling — ready buffers, smoothed backlog admission, hysteresis on reconfiguration, reserved interactive capacity, separated microsecond-to-day control loops — is what makes disaggregation useful at cloud scale.</p>
+<p>The worked example projects Kimi K3 on B200 / B300 / GB200 from 16–64 GPUs per rack (SemiAnalysis Inference Simulator; not measured benchmarks). Decode frontiers at 8k/32k contexts show GB200 strong across much of the Pareto set; midfill (127k cache + 1k append) has GB200 leading low-TTFT without pipeline parallelism (TP=4 or 2), while B200/B300 lean on PP=4 with stage-local expert all-to-all; prefills (8k/32k) converge across GPU types on PP=4 with TP=4/2. Energy is dominated by decode (~1,000 output tokens → ~1,000 model passes). Peak HBM residency on most projected frontiers stays below ~80 GB/GPU once practical KV-transfer buffers are allowed — supporting the bandwidth-over-max-capacity read. Prefill/midfill network peaks are expert-parallel heavy; GB200 NVL72’s rack-wide scale-up lets more GPUs participate in one synchronized layer without crossing a weaker boundary. Closing claim: the useful unit of analysis is active flow joined to the machine’s memory/communication/timing hierarchy, not total parameter count alone.</p>
+<p>For the live <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> book, the useful compression is not a new data-center revenue bridge. It is a reclassification of what “inference exposure” means. The thesis already treats CUDA/NVLink/software orchestration and rack-scale domains as the owned residual that commodity FLOPS peers cannot easily copy. SemiAnalysis pushes that residual from a feature checklist into a falsifiable placement method: if MoE decode-expert sharing requires synchronized 72-GPU domains, then NVL72 is not optional packaging — it is the condition under which sparse experts become economically interactive. If HBM only earns while holding the active batch, then capacity-max silicon that strands idle gigabytes is a margin tax, and the memory sleeve (<a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a>) is a bandwidth story first. If prefill/midfill and decode want different parallelism and different investment mixes, then “one SKU wins all inference” is the wrong planning assumption — whether the operator answers with disaggregated pools or with an aggregated all-around worker that must not be “meh” on either axis. Hybrid-bonded and 3D memory paths matter as the projected way to raise midfill and long-context decode efficiency at ~500k caches without multiplying chip count into networking waste — a packaging/equipment color for <a href="name-AMAT.html#company-thesis">AMAT - Applied Materials</a> and <a href="name-LRCX.html#company-thesis">LRCX - Lam Research</a>, not a near-term orders print. Scale-out NIC and switch silicon (AVGO-class and <a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> sleeve) sit on the weak-link side of the hierarchy by design: they carry pipeline activations, KV torrents, and inter-worker traffic, while the innermost expert all-to-all stays on NVLink-class fabric whenever practical.</p>
+<p>The essay is also explicit about what it will not do. It surveys process and reasons for features rather than prescribing which orchestrator to buy. It treats aggregation as a special case of always making the current node available when a prior stage finishes, then returns with a full section arguing that aggregation still has advocates once midfill-centered machines exist. It labels simulator charts as projections with Pareto frontiers, not bake-off winners. That restraint is why the note should propagate as Mental Models substrate — four regimes, smallest-flow boundaries, KV-pipeline crossover, bandwidth-over-capacity — and not as a conviction-status event.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p><strong>Name:</strong> Four-regime MoE token factory (prefill / midfill / decode-attention / decode-experts) mapped onto a hierarchical machine (peer-set node → rack → shared KV storage → orchestrator), with communication placed where flows are smallest and pipeline depth stopped at the KV-memory crossover.</p>
+<p><strong>Components.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Axis</th>
+<th>Definition</th>
+<th>How the source applies it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prefill</td>
+<td>Large new-token block, little/no prior KV; high arithmetic intensity; often compute-bound</td>
+<td>Classic chatbot one-shot; weight reuse across many tokens; expert route-sorting into dense buckets</td>
+</tr>
+<tr>
+<td>Midfill</td>
+<td>Append hundreds–thousands of new tokens onto long cached prefix; mixed intensity</td>
+<td>Agent/tool turns; AgentX traces to 250k–1M with compaction; more KV traffic than equal-size prefill</td>
+</tr>
+<tr>
+<td>Decode attention</td>
+<td>1–few new tokens; private KV scan dominates; batching does not raise attention AI</td>
+<td>Long-context agent decode; attention can exceed weight tensor ops despite experts holding most params</td>
+</tr>
+<tr>
+<td>Decode experts</td>
+<td>Context-free expert tensors selected by router; sharing needs coincident tokens + sync</td>
+<td>~8–16 routed experts/token; banks of hundreds/layer, ~15k layer-experts; NVL72 sync to divide experts</td>
+</tr>
+<tr>
+<td>Immutable KV blobs</td>
+<td>Forward-only context as shared object-store objects, not machine-local files</td>
+<td>System prompts, turns, tool output as separate blobs; rebuild from text if discarded; radix-cache class systems</td>
+</tr>
+<tr>
+<td>Hot vs cold memory</td>
+<td>HBM = active earning set; DDR/SSD = staging and durable pool</td>
+<td>HBM too expensive/supply-constrained for idle KV; RDMA into accelerator memory; CPU DRAM staging</td>
+</tr>
+<tr>
+<td>Layer-group crêpe</td>
+<td>Wide, shallow repeating algorithmic unit (attention + transforms + experts)</td>
+<td>Maps onto wide accelerator surface; plan once, reuse across depth</td>
+</tr>
+<tr>
+<td>Peer-set node</td>
+<td>Logical ~16-accelerator ring on scale-up fabric + CPU + NIC</td>
+<td>Not literal ring topology; bounded low-latency peer set (SGX-8 or NVL72 rack-wide)</td>
+</tr>
+<tr>
+<td>Pipeline / tensor / expert PP</td>
+<td>Vertical stack / broad indivisible ops / independent experts</td>
+<td>PP for compact inter-layer activations; TP for attention; EP for expert bank; do not conflate</td>
+</tr>
+<tr>
+<td>Smallest-flow boundaries</td>
+<td>Put weak links where traffic is compact or amortized</td>
+<td>Attention partials + expert A2A inside scale-up; pipeline activations + KV on scale-out</td>
+</tr>
+<tr>
+<td>KV-pipeline crossover</td>
+<td>Deeper PP cuts W/P but multiplies live streams’ KV</td>
+<td>Stop when stage weights ≈ KV + working; ~400–500 GB/stage 2027 target at ~70 kB/token × 2M</td>
+</tr>
+<tr>
+<td>Bandwidth vs capacity</td>
+<td>Revenue when data moves; cost when idle</td>
+<td>Fit-point then flatten; excess capacity can justify inferior large batches</td>
+</tr>
+<tr>
+<td>Aggregation vs disaggregation</td>
+<td>One worker owns whole turn vs specialized pools + movable KV</td>
+<td>Agg: no handoff gap, shared experts, needs all-around silicon; Disagg: stage-tuned machines + oscillation risk</td>
+</tr>
+<tr>
+<td>Control timescales</td>
+<td>Separate µs arithmetic from ms tokens, s buffers, min reconfig, day demand</td>
+<td>Do not chase slow noise with fast loops; ready buffers + hysteresis</td>
+</tr>
+<tr>
+<td>Mapping method</td>
+<td>Measure regimes → describe layer group → active state → natural parallel dims → map broadest first → place experts → stop at crossover → design storage/scheduler with worker</td>
+<td>Repeatable placement procedure; no universal topology</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Methodology.</strong> Separate the four regimes and measure each (optionally by workload class: agents, coding, media). Describe the repeating layer group and active state (stage weights, active experts, live activations, KV, buffers) rather than total parameter count. Choose the natural parallel dimension per operation. Map the broadest operation (often long-context attention) first for memory striping and minimum scale-up participation. Place expert weights in regular local destinations (~15k layer-experts placed for even bandwidth use). Keep high-frequency cooperation inside the strongest fabric; stop pipeline depth at the KV crossover; sort prefill/midfill routes into expert batches while preserving small-batch decode interactivity; design KV movement, admission, ready buffers, and reconfiguration as part of the same system. Apply the method to a named frontier model (worked example: Kimi K3 on Blackwell family) and read Pareto frontiers for interactivity, energy, HBM residency, and network peaks — not a single “best GPU” ranking. When comparing accelerators, normalize throughput per GPU so 16- vs 64-GPU racks are commensurable, and separate decode time-per-output-token from prefill/midfill time-to-first-token. Treat network charts as distinguishing instantaneous NVLink burst rate from interval-averaged traffic so fabric sizing is not misread from smoothed utilization. Job of <code>/sync</code> is to surface bandwidth-over-capacity, four-regime serving, and NVL-domain sync as Mental Models / Key Non-consensus color on <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> and HBM-bandwidth color on <a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a>, with secondary fabric/packaging color for networking and WFE names only where the hierarchy actually places them — not to auto-fire Conviction Triggers.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p><strong>Supports (with named targets).</strong> Strengthens <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> non-consensus that the inference moat is system software + scale-up fabric + memory hierarchy (Dynamo/orchestration, NVLink/NVL72 sync for expert division, CUDA/ecosystem scheduling), not raw FLOPS alone — the essay’s entire method is “active flow + communication hierarchy,” which is the owned-stack framing. Supports the view that NVL72-class domains are load-bearing for MoE decode-expert sharing (~15k layer-experts; 72-way division), not a marketing SKU. Supports <a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a> (and HBM sleeve generally) insofar as the scarce, revenue-earning resource is HBM <em>bandwidth</em> on the active working set under long-context midfill/decode, with idle capacity explicitly framed as cost — aligning with a bandwidth-constrained, supply-tight HBM bull case rather than “just sell more GB.” Softly supports networking names in the book (<a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a>, AVGO-tagged sleeve) because scale-out NIC/switch fabric and expert all-to-all placement are first-order in the mapping method, even though the essay does not print MRVL/AVGO tickers. Softly supports advanced packaging/memory-equipment exposure (<a href="name-AMAT.html#company-thesis">AMAT - Applied Materials</a>, <a href="name-LRCX.html#company-thesis">LRCX - Lam Research</a>) via hybrid-bonded DRAM / 3D RAM / BEOL memory paths as the projected way to raise midfill+decode efficiency at ~500k contexts without drowning in chip swarms.</p>
+<p><strong>Challenges (with named targets).</strong> Challenges any NVDA consensus that equates inference TAM with “more HBM capacity per GPU” or “bigger batches always better”: frontiers cluster toward lower HBM residency (~&lt;80 GB/GPU projected) and decode optima nearer small batches (1–5), with interactive token value prioritized over bulk delayed throughput. Challenges a pure “disaggregate by default” hyperscaler narrative: aggregation of a whole turn onto one midfill-capable all-around worker is presented as a coherent alternative that eliminates handoff gaps and KV hops — but only if the silicon is a genuine compute+bandwidth star (Rubin’s midfill strength vs decode memory intensity is the caution). Challenges treating MoE as “free sparsity”: expert parallelism demands synchronized scale-up and can make the network the dominant cost/power center (SRAM-DAF extreme). Challenges equipment bulls who read every “3D RAM / hybrid bond” mention as near-term billings: the essay uses those as projected accelerator memory options inside a 2027-ish stage-memory design target, not as a named tool or WFE order print.</p>
+<p><strong>Honest low-signal admission.</strong> This source does not move NVDA quarterly data-center revenue, Rubin ASP/attach, HBM ASP/bit growth, CoWoS allocation, or any Conviction Trigger that requires an operating print. It is mechanism substrate. A note that only restates “inference needs memory and networking” without the consensus contrast (FLOPS/capacity race vs four-regime bandwidth + fabric placement race) would be low-signal; the contrast is the ingestable edge. No conviction or status change implied — unchanged.</p>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

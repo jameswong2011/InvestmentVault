@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-22 - AVGO NVDA MRVL - Semi Doped TIL Ethernet Ran at 294 Megabits - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-11-22 - AVGO NVDA MRVL - Semi Doped TIL Ethernet Ran at 294 Megabits - deep-dive</h1>
+<p><span class="chip">Ticker: AVGO</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-11-22" title="Date recorded in the note">2026-11-22</time></p>
+<p class="small">File modified 22 Nov 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(2)</span></h3>
+
+<details open><summary>Research (2)</summary><ul>
+<li><a href="note-e9839cc1374a1617111ea06a.html">2026-09-19 - Semis - Semi Doped MPC79 Conway Foundry Origins - deep-dive</a></li><li><a href="note-9cfe72791b7512eaede49b0e.html">2026-11-14 - Semis - Semi Doped Radio With a Suction Pump Frequency Hopping - deep-dive</a></li>
+</ul></details>
+
+
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-2421009ca4aba33e24353cf1.html">2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (4)</h2>
+
+
+
+<details open><summary>Sectors (1)</summary>
+<ul><li><a href="note-a7a29119834bb05aeac9e7eb.html">Custom Silicon &amp; Networking Semiconductors</a> <span class="small">· Linked both ways</span></li></ul></details>
+
+<details open><summary>Theses (3)</summary>
+<ul><li><a href="name-AVGO.html#company-thesis">AVGO - Broadcom</a> <span class="small">· Linked both ways</span></li><li><a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> <span class="small">· Linked both ways</span></li><li><a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (3)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus frames the AI back-end fabric contest (Ethernet/UEC vs InfiniBand) as a fight over headline bandwidth and latency, with Tomahawk 6 vs Spectrum-6 vs Teralynx judged on terabits per second. Semi Doped's 2026-11-22 origin story implies the more durable variable is different: Ethernet was never the fastest design in the room (Simonyi's SIGNET sketch targeted 50 Mb/s; Ethernet shipped at 2.94 Mb/s because a board ran out of space for a clock), and its defining contribution was the contention-and-backoff rule plus a cheap shared medium that fit on a card. The hard problem Metcalfe actually solved was <em>how long to wait before retrying</em>, because a badly set retry interval makes the channel unstable at almost any load. That is the same problem UEC's congestion management, packet spraying and link-layer retry are attacking today, which supports the vault's existing read in <a href="name-AVGO.html#company-thesis">AVGO - Broadcom</a> and <a href="note-a7a29119834bb05aeac9e7eb.html">Custom Silicon &amp; Networking Semiconductors</a> that Ethernet wins on openness, cost and &quot;good enough&quot; engineering rather than on peak speed. Soft historical relevance only: no price call, no conviction or status change, and no Conviction Trigger variable is observed.</p>
+<p>Mental-model triggers for a later <code>/sync</code> (ingest does not write thesis or sector bodies): <span class="note-ref">Lens - Value Layer Monopoly</span> — neither inventor captured the protocol rent (Abramson never patented ALOHAnet and published instead; the network was a Xerox PARC project), so value in an open standard migrates to whoever owns the hard-to-copy implementation layer, today merchant switch silicon (Broadcom's Tomahawk, Nvidia's Spectrum-X, Marvell's Teralynx); Generalist [G-6] pricing power and monopoly characteristics — an open, unpatented-at-the-core protocol is the opposite of a software-like moat at the protocol level, so the moat has to sit in silicon cadence and SerDes, not the standard; Generalist [G-10] base rates — the reference class of &quot;elegant faster design loses to the cheaper, shippable one&quot; (SIGNET's 50 Mb/s ambition vs a 2.94 Mb/s board that fit inside an Alto) is a useful prior when the market prices InfiniBand-style performance leadership as decisive.</p>
+<h2 id="s-summary">Summary</h2>
+<p>Semi Doped's &quot;Today I Learned[quotation omitted]too busy surfing&quot;) and published instead, which is how his paper ended up in a blue 1970 conference volume beside a foldout couch in Washington.</p>
+<p>The couch belonged to ARPA program manager Steve Crocker, and Bob Metcalfe slept on it when ARPA work brought him to town. Metcalfe had failed his Harvard PhD defence in May 1972 because the committee judged his thesis on building the ARPANET to be engineering rather than theory; the author adds an aside that engineers know this bias well, with theory credited with nuance and engineering accused of brute force, however good the result. Metcalfe went to Xerox PARC anyway. Jetlagged on Crocker's couch, he read Abramson's paper (Metcalfe says he found it himself; Crocker recalls handing it to him; either way it was Crocker's copy). The maths annoyed him: Abramson modelled infinite users who keep typing regardless, while real terminals sent a card image, saw a light go off, and waited for the computer's reply. Metcalfe rebuilt the model with a few users who wait for the light and found the gap that mattered: the original never specified how long a terminal should wait before retrying, and setting that interval too short made the channel unstable under almost any traffic. That gave Harvard its theory, and he received the PhD in June 1973.</p>
+<p>At PARC, the Alto workstation and the laser printer needed a network. Charles Simonyi had sketched SIGNET (&quot;Simonyi's Infinitely Glorious Network[quotation omitted]Alto ALOHA Network&quot; the Ether Net, after the luminiferous ether that Michelson and Morley searched for and failed to find; the first two machines were named Michelson and Morley.</p>
+<p>The payoff explains the number. The board filled up until Boggs had to hang the error-checking chip off an extension at the edge, leaving no room for a dedicated clock. The Alto already had one, ticking every 170 nanoseconds, so they borrowed it. At two ticks per bit, the link ran at 2.94 Mb/s, and Metcalfe refused for years to round it to 3, because the rounding error was larger than an entire ARPANET trunk line. The scope of the piece is historical: it makes no market or company claims, but its implicit argument is that Ethernet's founding parameters came from constraints (board area, buffer memory cost, a borrowed clock) and from a stability insight about retry timing, not from a race for peak speed.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p><strong>Supports (named targets), soft and structural, not a price catalyst:</strong></p>
+<ul>
+<li><a href="name-AVGO.html#company-thesis">AVGO - Broadcom</a> §Key Non-consensus Insights (&quot;The Ethernet vs. InfiniBand battle has already tipped&quot;) and §Industry Context → The Ethernet Architectural Transition: the origin story reinforces that Ethernet's advantage has always been openness, low cost and shippability over peak performance, which is the same basis on which the thesis argues Ethernet/UEC takes back-end AI. It also sharpens why the moat sits in the silicon, not the protocol: the protocol was effectively given away (ALOHA unpatented; Ethernet became a multi-vendor standard), so rents accrue to the merchant switch implementer with 80–90% share. No change to the Outstanding Question on whether InfiniBand keeps a frontier-training niche.</li>
+<li><a href="note-a7a29119834bb05aeac9e7eb.html">Custom Silicon &amp; Networking Semiconductors</a> §Macro shifts → Ethernet vs InfiniBand protocol-level compare (&quot;Loss model: historically lossy; UEC adds credit-based flow control + link-layer retry&quot;): the essay supplies the root of that &quot;historically lossy&quot; row. Ethernet was born as a collide-and-back-off medium, and Metcalfe's own contribution was the retry-interval stability insight. UEC 1.0/1.0.1's congestion management is the fiftieth-anniversary version of the same problem. Candidate one-line footnote for §Industry history, next to the existing hopping-radio footnote from <a href="note-9cfe72791b7512eaede49b0e.html">2026-11-14 - Semis - Semi Doped Radio With a Suction Pump Frequency Hopping - deep-dive</a>.</li>
+<li><a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> §Business Model → Networking (Spectrum-X Ethernet) and <a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> §Ethernet switching (Teralynx): context only. Nvidia's move to offer an Ethernet stack beside InfiniBand fits the historical pattern of the open, cheaper fabric absorbing the proprietary one, but the source says nothing about either company.</li>
+</ul>
+<p><strong>Challenges / does not challenge:</strong></p>
+<ul>
+<li>Mildly challenges any framing (in the market, not in the vault) that peak bandwidth leadership alone decides fabric share: SIGNET's 50 Mb/s ambition lost to a 2.94 Mb/s design that fit the board and the budget.</li>
+<li>Does <strong>not</strong> challenge conviction or status on any holding, and touches no Conviction Trigger variable on AVGO, NVDA or MRVL.</li>
+<li>Honest read: low-signal ingest for cash flows. Value is a reusable reference-class example (constraint-driven, open, good-enough engineering beats the elegant spec, and contention/retry control is the hard part of a shared fabric), in the same series as <a href="note-e9839cc1374a1617111ea06a.html">2026-09-19 - Semis - Semi Doped MPC79 Conway Foundry Origins - deep-dive</a>. If <code>/sync</code> propagates, prefer a Related Research link on AVGO and a history footnote on the Custom Silicon sector, not Bull/Bear edits.</li>
+</ul>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

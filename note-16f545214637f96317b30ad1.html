@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-08-24 - NVDA AMD - SemiAnalysis AgentX InferenceXv3 CUDA Moat - deep-dive</h1>
+<p><span class="chip">Ticker: NVDA</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-08-24" title="Date recorded in the note">2026-08-24</time></p>
+<p class="small">File modified 27 Aug 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-cb4ca0fb12d45ed05ddcc46a.html">2026-11-16 - NVDA MRVL NBIS AMD - Claude Mythos Onboards AMD MI355X in Three Days Almost 100pct Kernels Autonomous - news</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (7)</h2>
+
+
+
+<details open><summary>Sectors (3)</summary>
+<ul><li><a href="note-6f6e31729c3df9e5acf3c1fc.html">Compute &amp; AI Compute Accelerators</a> <span class="small">· Linked both ways</span></li><li><a href="note-e46d3274e0eaf9da9d1acc52.html">Frontier AI Model Labs</a> <span class="small">· Linked note cites the research</span></li><li><a href="note-c45acd616bef3b6a250e33aa.html">Neoclouds &amp; GPU-as-a-Service</a> <span class="small">· Research cites the linked note</span></li></ul></details>
+
+<details open><summary>Theses (4)</summary>
+<ul><li><a href="name-AMD.html#company-thesis">AMD - Advanced Micro Devices</a> <span class="small">· Linked both ways</span></li><li><a href="name-CRWV.html#company-thesis">CRWV - CoreWeave</a> <span class="small">· Research cites the linked note</span></li><li><a href="name-NBIS.html#company-thesis">NBIS - Nebius Group</a> <span class="small">· Research cites the linked note</span></li><li><a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus still prices the CUDA &quot;moat&quot; as a <em>developer rewrite cost</em> and prices AMD/ASIC displacement off fixed-sequence MLPerf or day-zero tok/s/GPU snapshots — as if agentic production traffic were still 8k/1k single-turn kernel races → SemiAnalysis AgentX / InferenceXv3 shows production inferencing is now a <em>systems</em> workload (multi-turn, ~142k median ISL, ~99% theoretical prefix reuse, sub-agent bursts, KV offload, routing affinity), where NVIDIA's lead is the <em>rate and breadth of upstream stack maturation</em> (vLLM/SGLang/TRT-LLM/Dynamo + DCP/PCP) more than raw FLOPs, and AMD can win individual ATOM/e2e slices yet still lose the customer-relevant upstream comparison and the lifecycle integral of tokens. Consensus-vs-source contrast for <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> Insight #1 (CUDA general-purpose moat) and <a href="name-AMD.html#company-thesis">AMD - Advanced Micro Devices</a> Insight #3 (ROCm inference step-function): the market variable to watch is <em>time-to-first-inference + weeks of stack improvement under AgentX</em>, not a single Pareto point ([G-13]; Industry #8 bottleneck remap to KV/routing/offload).</p>
+<h2 id="s-summary">Summary</h2>
+<p>SemiAnalysis announces <strong>AgentX 1.0</strong> — claimed as the first fully open-source, multi-turn agentic <em>coding</em> inference benchmark at <strong>1M context</strong> (Apache 2.0) — as the new primary scenario inside <strong>InferenceXv3</strong>, alongside the legacy fixed-sequence scenarios (8k1k, 1k1k, 1k8k) that the authors now treat as incomplete for production traffic. The demand backdrop: since the Claude Code inflection (Nov 2025), long-context multi-turn agentic workloads dominate production inferencing; by April 2026 OpenAI Enterprise <em>agentic</em> spending overtook ChatGPT spending. Fixed ISL/OSL benches miss high prefix reuse, sub-agent KV bursts, CPU/DRAM/SSD KV offload, and tool-call timing. AgentX replays anonymized real coding-agent traces (Claude Code, Codex, etc.) collected at <strong>&gt;$3M</strong> token spend; the open subset is on HuggingFace. The live matrix runs on <strong>~2MW</strong> continuous compute across <strong>&gt;1,000 chips</strong> (MI355X, GB300 NVL72, GB200 NVL72, B300, B200, MI325, MI300X, H200, RTX Pro); Rubin is due later the same month as publication, with TPUs and MI455X UALoE72 later in 2026.</p>
+<p>The article's investment-relevant claim is not a single &quot;NVIDIA wins[quotation omitted]part of CUDA moat&quot; because the AMD implementation is not optimized and every AMD backend in the vLLM support matrix is unsupported. A second structural claim is the <strong>lifecycle integral of throughput at fixed interactivity</strong>: day-zero snapshots mis-rank platforms; B200's early readiness and months of flat high throughput can beat a later higher MI355X peak on cumulative tokens. GB300 rack-scale is repeatedly the revenue/MW and lifecycle winner when wide-EP and disaggregation are available — but on AgentX MiniMax M3, single-node B200/B300 can beat rack-scale on TCO-normalized throughput when Dynamo routing and untuned wide-EP/DCP/TP dominate.</p>
+<p>Scope limits the authors stress: configs track recipes.vllm.ai / SGLang cookbook on <em>upstream</em> images (not benchmaxed vendor images); both TPS/user and TTFT must be read together; an experimental <strong>E2E Normalized Interactivity</strong> (= OSL/E2EL) is introduced but flagged imperfect; ATOM often leads AMD's curve but most China/West labs refuse ATOM in production (one small Alibaba advertising BU cited; main Qwen org does not use it); a follow-up AgentX update is promised in 3–4 weeks with more AMD/NVIDIA points. Claim scope for investors: agentic traffic <em>raises</em> the value of a general-purpose, fast-iterating CUDA/upstream software ecology and remaps the competitive surface from FLOPs to KV lifecycle + routing + offload + TTFI — without proving ASICs irrelevant for stable, short-context, or specialist decode.
+Mechanically, the authors collected 393 anonymized SemiAnalysis Claude Code traces (method akin to Qwen-Bailian), partnered with Anthropic on two Claude Code fixes to make replay possible, and use AIPerf to reconstruct request schedules at varying concurrency. Dataset medians — 142k ISL, 444 OSL, 3.84 s inter-turn, 44% of sessions with subagents — set the KV working-set and routing problem that fixed 8k1k never sees. The CUDA-moat question in the title is answered operationally: moat surfaces that AgentX stresses are context-parallelism support, upstream recipe velocity, TTFI, and hybrid KV correctness — not a permanent monopoly on every Pareto point.
+Numerically, the open AgentX corpus is small in session count (393) but large in context (median ISL 142k; tails to 1M; 1,697 subagent rollouts), which is exactly the regime where HBM working sets (22M tokens on B200 vs 43M on B300 in the DeepSeek offload vignette), write-through DRAM pools, and prefix-aware routing dominate chip-level kernel deltas. That is why SemiAnalysis can simultaneously report 'amazing performance from both NVIDIA and AMD' and still title the piece around whether the CUDA moat holds: the moat under test is the ability to keep the entire agentic serving graph correct and improving under open upstream recipes, not whether MI355X can print a local ATOM win.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p><strong>AgentX workload definition (four elements).</strong> (1) Multi-turn sessions (tens–hundreds of user/assistant turns vs chatbot handfuls); (2) long context (system prompts, tool defs, accumulating history); (3) high prefix reuse (turn <em>n</em> concatenates turn <em>n−1</em> output; cached/uncached ratio → 1 as <em>n</em> grows, conditional on KV storage); (4) sub-agent bursts (short-lived fresh-context agents → bursty KV patterns that can evict the main agent if poorly scheduled). Implication: agentic inference is a <em>systems</em> problem (NIXL/MORI-IO/Mooncake transfers; LLM-d/Dynamo/vLLM/SGLang routers; DRAM/SSD offload via Mooncake Store, LMCache, vLLM Simple Offloading, SGLang HiCache).</p>
+<p><strong>InferenceX Pareto + TCO normalization.</strong> Axes remain interactivity (tok/s/user = 1/TPOT) vs throughput (tok/s/GPU or perf/$ / perf/MW). AgentX adds concurrent-session sweeps against a single deployment with realistic inter-turn delays; frontend now merges allowed optimizations onto one best curve per (model, SKU, engine) while exposing per-point provenance. KV-offload points marked with dotted circles.</p>
+<p><strong>E2E Normalized Interactivity (experimental).</strong> Defined as OSL/E2EL ≈ interactivity (1/TPOT) plus a TTFT penalty. Captures joint responsiveness; heavily penalizes high TTFT; imperfect for PD-disagg nuances. AgentX v1.0 still optimizes TPS and TTFT separately.</p>
+<p><strong>Lifecycle integral of tokens (Q(t,s)).</strong> At fixed interactivity target <em>s</em>, integrate highest validated throughput from first production-ready date <em>t₀</em> to cutoff <em>t₁</em>. Approximated as a step sum between InferenceX measurements (no retroactive credit). Variants: $/M tokens, tokens/MW, revenue/MW. Separates three conflated claims: (i) higher point-in-time result, (ii) earlier production readiness (TTFI), (iii) larger lifecycle integral.</p>
+<p><strong>Distributed inference stack model.</strong> Routers (vLLM router, llm-d, SGLang gateway, ATOM Mesh) → engine schedulers (vLLM, SGLang, TRT-LLM, ATOM) → pluggable KV connectors (MooncakeStoreConnector, etc.) → transfer engines (Mooncake TE, NIXL/UCX/GPUDirect). Platforms (NVIDIA Dynamo, llm-d, AMD Infera) package combinations as k8s distributions. Context parallelism splits as PCP (prefill, compute-bound query chunks) and DCP (decode, BW-bound KV shards, flash-decode merge).</p>
+<p><strong>Fair speculative decoding on synthetic traces.</strong> Anonymized 64-token hash blocks are filled from a synthetic coding/tool pool (preserves KV-reuse timing, not semantics). Acceptance lengths forced from SPEED-Bench averages per (model, speculator, draft length, thinking mode) so vendors cannot game AgentX with unnatural accept rates on synthetic tokens.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p><strong>Supports</strong> <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> Key Non-consensus Insight #1 (CUDA as general-purpose architectural moat, not merely rewrite cost) and Bull Case software/Jevons lines: agentic production traffic expands the <em>systems</em> surface (KV lifecycle, routing, DCP/PCP, hybrid offload) where CUDA-adjacent upstream stacks iterate weekly, and GB300 lifecycle revenue/MW leadership reinforces scale-up + software co-evolution. Supports the TileRT-era read in (unpublished reference) that InferenceX is shifting from fixed sequences to AgentX — this article <em>is</em> that shift shipping. <strong>Challenges</strong> a naive &quot;CUDA moat = permanent tok/s lead on every model[quotation omitted]later this year&quot; on the bench).</p>
+<p>For <a href="name-AMD.html#company-thesis">AMD - Advanced Micro Devices</a>: supports Insight #3's <em>direction</em> (ROCm/vLLM/SGLang path can close gaps fast — 4.8× GLM 5, 8.1× M3 in weeks) but <strong>challenges</strong> treating ATOM headline wins as customer-equivalent to upstream vLLM/SGLang (labs avoid ATOM; hipMemcpyBatchAsync gap; DCP/PCP unsupported; Qwen3.5/GLM 5.3/M3 agentic gaps). Touches AMD Conviction <strong>→ CLOSE if</strong> &quot;ROCm is publicly de-prioritized… in favor of CUDA-only&quot; as an <em>evidence-touched</em> observable in the direction of risk: the article's customer-relevant comparison repeatedly privileges upstream CUDA-centered stacks, while AMD's best points sit on ATOM. Does <strong>not</strong> fire AMD → LOW Helios/MLPerf gap triggers (different benchmark family; Rubin not yet in matrix). For <a href="name-CRWV.html#company-thesis">CRWV - CoreWeave</a> / <a href="name-NBIS.html#company-thesis">NBIS - Nebius Group</a>: lifecycle integral + AgentX TCO pages (hyperscaler own / neocloud own / 3-year rental) raise the option value of fleets that can absorb weekly stack gains and PD/KV software — constructive for residual value — while TTFI gaps and model-specific software holes are utilization/revenue-per-MW risks, not balance-sheet triggers. Adjacent: (unpublished reference), (unpublished reference), <a href="note-6f6e31729c3df9e5acf3c1fc.html">Compute &amp; AI Compute Accelerators</a>, <a href="note-c45acd616bef3b6a250e33aa.html">Neoclouds &amp; GPU-as-a-Service</a>.</p>
+<p>Mental-model triggers to carry into <code>/sync</code> (hypotheses, not verdicts): <span class="note-ref">Generalist - Overview</span> [G-6] software-like monopoly characteristics · [G-11] expensed intangible stack investment · [G-13] mispriced variable = agentic systems-software velocity / TTFI · [G-14] Jevons from longer agentic traces; <span class="note-ref">Industry - Semiconductors</span> #2 qualification/software gate · #8 bottleneck remap (KV/routing/offload vs raw GEMM) · #18 price-vs-volume (tokens/MW vs capex optics); <span class="note-ref">Lens - Value Layer Monopoly</span> toll is workload-conditional — holds inside CUDA-upstream agentic serving, contested on ATOM-only peaks and still-unbenchmarked TPUs.</p>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

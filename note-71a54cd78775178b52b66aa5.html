@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-29 - ARM - Semi Doped TIL The First ARM Chip Ran With Its Power Disconnected - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-11-29 - ARM - Semi Doped TIL The First ARM Chip Ran With Its Power Disconnected - deep-dive</h1>
+<p><span class="chip">Ticker: ARM</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-11-29" title="Date recorded in the note">2026-11-29</time></p>
+<p class="small">File modified 29 Nov 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-2421009ca4aba33e24353cf1.html">2026-12-05 - NET NVDA - Semi Doped TIL Why The Sky Isnt Falling Yet - deep-dive</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (2)</h2>
+
+
+
+<details open><summary>Sectors (1)</summary>
+<ul><li><a href="note-6f6e31729c3df9e5acf3c1fc.html">Compute &amp; AI Compute Accelerators</a> <span class="small">· Linked note cites the research</span></li></ul></details>
+
+<details open><summary>Theses (1)</summary>
+<ul><li><a href="name-ARM.html#company-thesis">ARM - Arm Holdings</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus (and most sell-side &quot;moat&quot; language around <a href="name-ARM.html#company-thesis">ARM - Arm Holdings</a>) treats ARM's power efficiency as an intrinsic, almost genetic property of the ISA, a structural advantage x86 or RISC-V cannot replicate → this source implies the original efficiency was an artifact of design style under a hard cost constraint (a one-watt plastic-package budget at a cash-starved Acorn), not of the instruction set itself, which means any disciplined team designing to the same target can reproduce it, and the durable ARM asset is the customer-pulled ecosystem (Apple's Newton, TI/Nokia's Thumb request), not the silicon trait. That reinforces thesis Insight #4 (neutrality and ecosystem trust are the real moat, and the AGI CPU spends them) and mildly reinforces the RISC-V risk line; it touches no Conviction Trigger and is a low-signal, history-only ingest for conviction purposes.</p>
+<h2 id="s-summary">Summary</h2>
+<p>Semi Doped's &quot;TIL[quotation omitted]Hello World, I am ARM&quot; version). By roughly 3pm a new 32-bit processor was running on its first afternoon. The punchline comes in the power measurement: the design had been built to a one-watt limit, nobody trusted the design tools' power estimates, and when Furber put a meter on the test points it read zero. A broken track meant the chip's power pins were not connected to the supply at all. The ARM1 had been running a BASIC interpreter purely on leakage current through the electrostatic-discharge protection diodes on its input pins.</p>
+<p>The post explains the mechanism precisely. Every CMOS input pin has small diodes to the supply rails to bleed off static. With the supply connected, those diodes are reverse-biased and carry nothing; with the supply pin floating, any input held at 5 V forward-biases its diode and pushes current into the internal supply rail, which settles one diode drop below 5 V. The chip was effectively powered by whichever input lines the board happened to hold high, and it needed so little current that this sufficed. That is the anecdote; the argument is about intent.</p>
+<p>The author then sets the two designers against each other. Wilson has called the low power &quot;a complete accident&quot;; Furber says the results were &quot;to some degree serendipitous but they were not accidental.&quot; The post's resolution is that nobody at Acorn set out to build a low-power chip, but the one-watt ceiling was deliberate: a cheap chip had to ship in a plastic rather than ceramic package, and plastic topped out at around a watt. The team left wide margin under that ceiling, and silicon came back at under a tenth of a watt. The post also rejects the standard explanation that the ARM1 was frugal simply because it was small (~25,000 transistors): Wilson points out that was more than several contemporary 16-bit processors carried, and attributes the low power to design style and targets.</p>
+<p>The second half traces the constraint back to money and forward to customers. Acorn co-founder Hermann Hauser liked to say he gave his team two things Intel and Motorola never gave theirs, &quot;no money and no people.&quot; The company itself was in poor shape: Olivetti bought 49% for about £12 million on 20 February 1985, two months before the power-on, and took control by year-end, without having been told about the ARM and without knowing what to do with it once it found out; as Europe's largest IBM-PC-compatible maker, Olivetti's sales force was told to sell nothing else. ARM's escape route was customers. In November 1990 Acorn moved twelve ARM staff into a joint venture with Apple and VLSI, housed in a converted barn; Apple announced the ARM610 for the Newton in May 1992 and cited low power, small size and low cost. Phones needed one more change: in 1993 TI pitched an ARM-based chip to Nokia, Nokia worried 32-bit instructions would bloat memory, and ARM responded with Thumb, a 16-bit instruction set. The resulting ARM7TDMI went into the Nokia 6110, the first ARM-powered GSM phone. The closing line ties the arc together: two of Apple's three reasons, size and cost, were forced by Hauser's budget, and the third, power, had been there from the first afternoon but went unmeasured until a broken board track made someone look.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p><strong>Constraint-born advantage (the source's implicit framework).</strong> The post frames ARM's defining traits as by-products of binding constraints rather than of strategic intent, and distinguishes three components:</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Definition in the source</th>
+<th>How it showed up at ARM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost constraint</td>
+<td>Hard budget limits on people and money (&quot;no money and no people&quot;)</td>
+<td>Forced a small, simple design team and a cheap package</td>
+</tr>
+<tr>
+<td>Packaging/thermal ceiling</td>
+<td>A physical limit (plastic package ≈ 1 W) set as a design target</td>
+<td>Team designed well under it; chip came back at &lt;0.1 W</td>
+</tr>
+<tr>
+<td>Design style</td>
+<td>How the team designed to the target, not transistor count alone</td>
+<td>Wilson credits style and targets, not the ~25k transistor count</td>
+</tr>
+<tr>
+<td>Customer pull</td>
+<td>A customer need that converts a latent trait into a product requirement</td>
+<td>Apple Newton (power, size, cost); Nokia's memory worry produced Thumb</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Methodology for re-use:</strong> when a semiconductor franchise's &quot;moat trait&quot; is cited, ask (1) which constraint produced it, (2) whether that constraint is unique to the incumbent or available to any entrant, and (3) which customer converted the trait into lock-in. Traits born of generic constraints (budget, package limits) are replicable; lock-in created by customer co-design and software accumulation is not. Applied here, ARM's power efficiency scores as replicable; the Apple/VLSI JV and the TI/Nokia Thumb cycle score as the durable part.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<ul>
+<li><strong><a href="name-ARM.html#company-thesis">ARM - Arm Holdings</a> §Key Non-consensus Insights #4 (ecosystem-trust erosion):</strong> supports. The source's history shows ARM's escape from an Olivetti parent that did not want it came entirely through neutral, customer-led partnerships (Apple and VLSI as JV partners; TI and Nokia defining Thumb). Those customers pulled the architecture into products; ARM's value was created as a partner, not a competitor. That strengthens the thesis framing that the AGI CPU (Phoenix) spends a 35-year neutrality asset rather than adding free optionality.</li>
+<li>**<a href="name-ARM.html#company-thesis">ARM - Arm Holdings</a> §Risks #3 (RISC-V crosses into royalty-bearing markets) and the §Bull Case claim that RISC-V &quot;cannot displace ARM where software incumbency exists[quotation omitted]intrinsic efficiency&quot; as a second leg.</li>
+<li><strong>§Key Non-consensus Insights #1 (ISA share ≠ royalty capture):</strong> consistent but tangential. The history hints that the best power/performance outcomes come from the design team rather than the ISA owner, which is why ALA licensees designing their own cores can beat stock cores while paying ARM less.</li>
+<li><strong>Conviction Triggers:</strong> none touched (no royalty-per-chip, AGI CPU endorsement, FTC, or RISC-V roadmap data). Honest read: this source confirms priors and challenges nothing material; it is low-signal for conviction and is filed for context and framework value.</li>
+<li><strong>Mental-model triggers:</strong> <span class="note-ref">Industry - Semiconductors</span> D. Competitive Dynamics #10 (anchor customer as survival test) fires historically: Apple (Newton) and Nokia (6110) were the anchors that kept ARM alive when its parent had no use for it. <span class="note-ref">Lens - Value Layer Monopoly</span> network/ecosystem effects: the source locates ARM's durable advantage in customer co-design and ecosystem rather than a product trait. Speculative parallel, flagged as such: a controlling parent that does not know what to do with ARM (Olivetti 1985) versus SoftBank's ~90% stake and capital needs today (§Risks #7) is rhyme, not evidence.</li>
+</ul>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-10-31 - Divergence Desk Signal Strength Backtest - synthesis · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-10-31 - Divergence Desk Signal Strength Backtest - synthesis</h1>
+<p><span class="chip">Status: draft</span> <span class="chip">Source type: synthesis</span> </p>
+<p class="small">Research date: <time datetime="2026-10-31" title="Date recorded in the note">2026-10-31</time></p>
+<p class="small">File modified 31 Oct 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-13d1532109010fb5a85ca3f2.html">2026-09-11 - LLM vs Vault Divergence Battery - synthesis</a></li>
+</ul></details>
+
+
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-3ad220855590fae8e3a21d86.html">2026-11-02 - Insight Surface Scan</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (0)</h2>
+
+
+
+
+
+
+<p class="small">Neither this research note nor a macro, sector or thesis note links to the other.</p></section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>The Divergence Desk's published score has no measurable predictive power, and the reason is that a genuinely strong one-month reversal effect is being cancelled by a news term that is both mis-scaled and inverted. Cross-sectional information coefficient at the twenty-one session horizon: the reversal term <code>−R_21</code> scores <strong>+0.159</strong> and is positive on <strong>thirteen of fourteen</strong> formation dates, while <code>shadow_score</code> scores <strong>−0.004</strong>, the on-claim news impulse scores <strong>−0.056</strong>, and the on-claim story count scores <strong>−0.053</strong> and is positive on <strong>one of fourteen</strong> dates. The desk is therefore worse than its own price input, and the component the vault spent the most effort building is the one subtracting value. No conviction or status change on any ticker: this is a finding about our machinery, not about a company. The effective sample is two independent draws, so nothing here is established, and the one thing that does work sits in the horizon <span class="note-ref">Generalist - Overview</span> [G-2] says is the most competitive. Supersedes the figures in <span class="note-ref">Divergence Desk</span> §11.10, which were contaminated by lookahead.</p>
+<h2 id="s-summary">Summary</h2>
+<p>We rebuilt the desk on 31 October and then tested whether the thing it computes predicts anything, which had never been asked of it. The first answer was encouraging and wrong: an early pass showed the target cell beating its base rate by 2.4 points, until we found that <code>score.impulse</code> clamped a negative story age to zero rather than excluding the story, so in a backtest every observation was being fed news dated <em>after</em> the formation date at full weight. Removing the lookahead takes the target cell from +2.39% against baseline to −0.44%, which is to say from a result to nothing, and it is worth recording that the contaminated number looked exactly as plausible as the clean one.</p>
+<p>What survives the fix, and what does not, separates cleanly along the two axes the score combines. The price axis works: ranking names within each formation date by how far they have lagged their sector benchmark over the past month produces a mean cross-sectional rank correlation with the next month's residual of +0.159, a top-minus-bottom quintile spread of +5.79%, and the right sign on thirteen of fourteen dates. It is broad rather than concentrated, holding in every cohort large enough to measure (semiconductors +0.169, software +0.301, communications +0.299, compounders +0.214, semi-cyclicals +0.087, active names +0.132, drafts +0.220), and it strengthens with horizon, from +0.084 at five sessions to +0.159 at twenty-one, which is the signature of a one-month effect rather than a one-week one.</p>
+<p>The fundamental axis does not work, and it is not merely uninformative. Inside every tape tercile, positive on-claim news predicts a <em>lower</em> forward residual than negative on-claim news, by 3.5 points among names that have lagged and 4.8 points among names that have run. The best cell in the entire table is a name that has lagged its benchmark and has <strong>no</strong> on-claim news at all, at +1.96%; the cell the desk is built to buy, lagged with positive on-claim news, is −1.84%. The story count behaves the same way and more consistently than any other variable we tested, with a quintile spread of −6.34% that has the wrong sign on thirteen of fourteen dates, which makes <code>min_stories = 8</code> a filter that selects systematically toward the names that did worse.</p>
+<p>The two findings interact through a scaling defect, and that is what reduces the composite to zero rather than merely weakening it. <code>F_slow_on_claim</code> is an unnormalised sum over on-claim stories, so it grows with coverage: its median absolute value is 2.0 against a median lag-and-chase reward of 0.54, a four-to-one dominance at the median that runs to a hundred-to-one in the tail, where Broadcom carries a shadow score of 193.7 against an entry threshold of 1.5. A term with negative predictive value outweighing a term with positive predictive value by four to one produces a composite indistinguishable from noise, which is precisely what <code>shadow_score</code> is: IC −0.004, quintile spread −1.78%, right sign on four of fourteen dates, and a monotonically <em>worse</em> top quintile. Normalising the news term per story moves its IC from −0.056 to +0.018 and makes it positive on nine of fourteen dates, so the scaling is not cosmetic, it inverts the sign of the contribution; but the normalised version's quintile spread is still −2.06% and non-monotonic, so normalising rescues the term from being actively harmful without making it useful.</p>
+<p>The most likely reading of the news result is not that fundamentals are contrarian. It is that 'on-claim news volume' in this corpus is a disguised crowding factor. Workflow 3's admission rule is ticker-matched and standing-question-matched, so the names that generate the most on-claim stories are the names already most discussed, which over this particular window were the crowded AI-infrastructure trades that gave back the most. That the story count is the single most reliably wrong variable we measured, more consistent in its wrongness than the reversal term is in its rightness, points the same way. One regime cannot separate 'our news signal is inverted' from 'our news signal is a crowding proxy and crowding underperformed this quarter', and the distinction decides whether the term should be repaired or deleted.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p>The result is a clean instance of [G-10]'s discipline turned on our own machinery rather than on a company. The desk was built from an inside-view narrative, that a gap between fundamentals and price is an opportunity, and the narrative was coherent enough that nobody asked the reference-class question until the table existed. Running the outside view adversarially produces the uncomfortable version: of the two things the desk combines, the one with a large literature behind it (short-horizon cross-sectional reversal) works, and the one that is our own idea does not.</p>
+<p>[G-2] then sharpens rather than softens the problem. The surviving effect is a one-month cross-sectional reversal, which is the single most strip-mined anomaly in equity markets and sits squarely in the one-to-six month window the note calls the most competitive regime. We should expect to be paid least for the part that works and should not conclude that the part that does not work is therefore the edge.</p>
+<p>[G-3]'s mean-reversion-versus-trend question gets a measured answer that contradicts the code twice over: reversal is strongest among compounders (IC +0.214) and weakest among semi-cyclicals (+0.087), while <code>shadow_score</code> discounts the chase penalty most for compounders. Held as a hypothesis, not a verdict: one drawdown quarter is exactly the regime in which quality names that lagged snap back hardest, and the opposite regime would plausibly invert it.</p>
+<p>The crowding reading of the news result connects to the sensory-layer critique already recorded in <a href="note-13d1532109010fb5a85ca3f2.html">2026-09-11 - LLM vs Vault Divergence Battery - synthesis</a>: Workflow 3's admission rule is salience-matched, so story volume measures attention rather than information, and the vault's stated edge is the optically insignificant datapoint that such a rule discards by construction. If <code>n_on</code> is a crowding proxy, the desk has accidentally built a consensus-exposure factor and given it a positive weight.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p>Supports the §8.1 limitation already written into <span class="note-ref">Divergence Desk</span> that most of the signal is the tape rather than the news, and strengthens it from 'three times' to 'all of it'. Supports [G-2] and the LLM-proliferation finding that news-driven drift has decayed: Lu, Vulicevic and Xu's 46 to 61 per cent reduction in next-day post-news drift is consistent with a news impulse that prices out before a twenty-one session horizon, though our result is stronger than decay and would need a crowding explanation to account for the negative sign.</p>
+<p>Contradicts the premise of the desk as named. A system built to buy fundamentals-versus-price divergence measures a fundamentals term with negative predictive value, and its best-performing cell is a lagged name with no fundamental news at all.</p>
+<p>Contradicts the regime penalties in <code>shadow_score</code> and the <code>min_stories</code> floor, both twice and from independent tests.</p>
+<p>Does not contradict any ticker thesis, and should not be read as doing so. A negative IC on the aggregate news impulse across 91 names says nothing about whether a specific claim on a specific company is right; it says our method of turning a news corpus into a number does not rank names usefully.</p>
+<p>The result that would overturn this report is a second regime. Everything here rests on two independent draws from one drawdown quarter, and the honest prior is that a reversal IC of +0.159 is too large to persist and a news IC of −0.056 is too strange to be structural. The falsifier to watch is the live <code>outcome</code> table: if <code>−R_21</code> keeps a positive IC through a quarter in which semiconductors rise, the reversal result is real; if the news term's IC crosses zero as crowding unwinds, the crowding explanation is right and the term is repairable rather than wrong.</p>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

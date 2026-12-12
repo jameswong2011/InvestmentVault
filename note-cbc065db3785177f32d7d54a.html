@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-09-16 - CRDO MRVL 000660 - PhotonCap microLED Dispersion Problem - deep-dive</h1>
+<p><span class="chip">Ticker: CRDO</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-09-16" title="Date recorded in the note">2026-09-16</time></p>
+<p class="small">File modified 18 Sep 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(5)</span></h3>
+
+<details open><summary>Research (5)</summary><ul>
+<li><a href="note-b03eb83127f1eddd06f8baef.html">2026-10-19 - MRVL CRDO LITE - Irrational Analysis OCP Global Summit 2026 Recap - deep-dive</a></li><li><a href="note-8855061fa68e4130a57a2073.html">2026-10-20 - CRDO ALAB LITE COHR IQE - Semi Doped MicroVCSELs vs MicroLEDs MicroExplainer - video-transcript</a></li><li><a href="note-c053c34e5b2cc5f4b9c3ad58.html">2026-11-06 - CRDO MRVL AVGO TSM AIXA NVDA - Irrational Analysis Avicena Deep-Dive uLED Optical Interconnect - deep-dive</a></li><li><a href="note-fa3092edc1701b325788b583.html">2026-11-19 - MRVL LITE COHR TSM AVGO NVDA AAPL - PhotonCap Apple Data Center SoC Silicon Photonics Hires - deep-dive</a></li><li><a href="note-11e3116783537971b6e1aaa7.html">2026-12-02 - MRVL CRDO LITE ALAB - Irrational Analysis Earnings Roundup Marvell and Credo 4QCY26 - deep-dive</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (5)</h2>
+
+
+
+<details open><summary>Sectors (1)</summary>
+<ul><li><a href="note-e5b4a78872528ece2f35ff6b.html">Optical Networking &amp; Photonics</a> <span class="small">· Linked note cites the research</span></li></ul></details>
+
+<details open><summary>Theses (4)</summary>
+<ul><li><a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a> <span class="small">· Research cites the linked note</span></li><li><a href="name-CRDO.html#company-thesis">CRDO - Credo Technology</a> <span class="small">· Linked both ways</span></li><li><a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> <span class="small">· Linked both ways</span></li><li><a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> <span class="small">· Research cites the linked note</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus still treats microLED Active LED Cables (ALCs) as physics-blocked past ~10 m — IEEE Spectrum 2022’s “incoherent LED → dispersion restricts reach to ~10 m” line, Counterpoint’s March 2026 chromatic-dispersion objection, and the IEEE Computer Society claim that dispersion is only acceptable under 30 m — and therefore prices <a href="name-CRDO.html#company-thesis">CRDO - Credo Technology</a>’s &gt;40% drawdown (near $257 in early July → ~$150 on 2026-09-14, ~$28B market cap) as ALC-schedule or microLED-feasibility risk. This 16 September 2026 PhotonCap deep-dive implies the opposite sequencing: published measurements (Microsoft MOSAIC SIGCOMM 2025; Avicena LightBundle ECOC 2024) already contain dispersion inside a 20–30 m window with slow lanes, micro-optics, analog equalization, and fiber design, and Brennan’s September 1 Q1 FY2027 call put 30 m into a listed product spec while reconfirming fiscal 2028 first revenue and an October OCP demo. Consensus that “30 m is physically out of reach” is behind the numbers; the non-consensus question that actually decides ticker exposure has moved to <strong>production cost set by the fiber bundle and the DSP-free equalizer</strong>, not the GaN emitter. Live-book <a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> is Mojo Vision’s largest investor and the name whose Xi Wang publicly asked whether the industry can make billions of microLED-specific fiber arrays and connectors — bottleneck signal, not a near-term P&amp;L line. <a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a> and the MU-related memory sleeve get only indirect, years-out optionality (Nature Electronics Fig. 4f microLED array; SK hynix newsroom “massively parallel optical interconnects based on microLED”; all three memory makers on Avicena’s cap table). <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> is named by skeptics as an adoption gate, not as a microLED vendor in this piece. <span class="note-ref">GLW - Corning</span> appears only as AUO’s fiber partner for a development-stage 10 m microLED CPO module — the sole listed fiber name on public record for item-one cost, nowhere near P&amp;L materiality. Conviction/status unchanged; no Conviction Trigger fired — flag for <code>/sync</code> only that the physics-objection → cost-objection handoff is now the CRDO ALC option’s load-bearing frame, with October OCP lane-count / per-lane-speed and December 2 earnings schedule as the next falsifiers.</p>
+<h2 id="s-summary">Summary</h2>
+<p>PhotonCap opens on Credo’s September 1 fiscal Q1 2027 earnings call: CEO Bill Brennan put Active LED Cable reach at 30 m, called it “just step 1,” scheduled an OCP October demonstration, and kept first ALC revenue in fiscal 2028 (year ending late April 2028). The same 30 m / AEC-to-30 m / 75% smaller-by-volume claim was restated at Goldman Sachs on September 10. Over the same stretch that microLED news improved, CRDO fell more than 40% from the early-July ~$257 level cited in PhotonCap’s prior five-ticker pile-in piece to a September 14 close near $150 (~$28B market cap). Q1 revenue was $479M (&gt;2× YoY); full-year optical revenue target &gt;$600M stood; top-two customers were 60% of the quarter. PhotonCap’s first check-off: the drawdown was not caused by the company pulling ALC schedule. The 30 m number matters because scale-up wiring (GPU-to-GPU as one machine) ends in copper inside the rack today; 10–30 m is the row-scale range that has belonged to laser optics, and it is exactly the distance skeptics say chromatic dispersion blocks.</p>
+<p>The skeptics’ case is sorted carefully. Chromatic dispersion (broad-spectrum pulse spreading in glass), modal dispersion (multi-path arrival in thick-core fiber), and spatial crosstalk (neighbor-channel leak) are three different mechanisms; MOSAIC and Avicena LightBundle do not WDM-stack colors on one fiber — they send hundreds of emitters down separate cores in parallel — so the real handicap is one microLED’s &gt;10 nm linewidth versus a laser’s &lt;1 pm (Microsoft paper), compounded by GaN blue ~450 nm sitting where fused-silica material dispersion is largest (~−770 ps/(nm·km) by PhotonCap’s Malitson-based estimate) while data-center lasers sit at 850/1310 nm where silica dispersion is small or near zero. Author arithmetic: 25 nm spectral width × 50 m → ~960 ps smear vs 500 ps bit period at 2 Gbps (~two bits); at 20 m ~385 ps (inside one bit). That arithmetic correctly explains why this camp keeps lane speed ~2 Gbps and why the reach line falls between 20 and 30 m. PhotonCap grants every skeptical sentence as physically right — and then shows that the usual conclusion “so 30 m is out of reach” requires there to be no lever. Levers exist inside the very MOSAIC paper skeptics cite.</p>
+<p>MOSAIC (Microsoft Research, SIGCOMM September 2025) sent 2 Gbps/channel over 20 m on a 100-channel prototype (BER &lt;10⁻⁶, &gt;100× below Ethernet/InfiniBand FEC threshold); at 30 m 2 Gbps edged over threshold so they dropped to 1.6 Gbps. Production-grade simulation: 2 Gbps at 50 m; &gt;8 Gbps/channel within 10 m. Caveat: hand-wiring forced 25 channels at a time, not 100 simultaneous — but any 25 could be chosen, so each channel was validated. Levers: TIR micro-lens collimating ±90° emission into a ±12° cone (wafer-scale nano-imprint claim); imaging fiber (endoscope-class, up to ~10k cores) with one microLED spread across several cores; NRZ + analog equalizers only — no DSP, no ADC/DAC; Ethernet PCS FEC retained plus lightweight Hamming + spare-channel switchover. Power estimate for one end of an 800G link: 3.1–5.3 W vs 9.8–12 W for today’s laser 800G measured the same way; digital backend only 0.4 W. Avicena had already announced 10→30 m LightBundle reach at ECOC September 2024, with CEO color that 100 m+ could be possible — so Brennan’s 30 m is a listed company putting a startup-demonstrated distance into a product spec, not a first breaking of a physical limit. Separately, USPTO published Hyperlume’s “System for Optimizing Propagation and Dispersion of an Optical Signal” on 2026-09-03 (filed 2025-02-28, seven months before Credo’s Hyperlume acquisition); inventors include Hyperlume CEO Mohsen Asad and CTO Hossein Fariborzi. The patent attacks dispersion through fiber design (NA 0.17–0.7, core 2–400 µm, GI index profile, fluorinated polymer / PMMA / silica), not the emitter. FIG. 8 at 10 m: chromatic dispersion bandwidth 2.8 GHz for most samples, 5 GHz best. Critically: 30 m appears nowhere; worked examples are 1/3/10 m. PhotonCap’s read stops at “the team Credo bought had been building fiber-side dispersion IP before the deal” — not “this patent made the ALC’s 30 m.”</p>
+<p>The paid/economic half of the piece is the investment load-bearing section. Physics solved means the link works, not that it wins against InP lasers, VCSELs, and silicon photonics on 5–50 m scale-up cost. Four deciding items: (1) fiber bundle + connector — specialty GI fluorinated polymer, imaging fiber, multicore bundles are not telecom silica; Marvell’s Xi Wang at Display Week 2026 asked whether the industry can make billions of microLED-specific fiber arrays/connectors; industry targets cited ~10 Gbps NRZ/lane, ~1,000 LEDs/bundle, 1–2¢/Gbps; if dispersion engineering is cheap inside the bundle the thesis holds, if it requires expensive specialty fiber the power advantage is eaten back; MOSAIC itself calls detailed cost analysis out of scope; (2) equalizer ceiling — DSP-free is the power advantage, but analog-only lane-speed is limited (MOSAIC sim 2 Gbps@50 m / 8 Gbps@10 m; Avicena eval kit 3 Gbps; ams OSRAM ≥3 Gbit/s at &lt;2 pJ/bit; Avicena Nov demo 4 Gbps; industry target 10 Gbps still 2–3× away). At 2 Gbps an 800G link needs ~400 data lanes (MOSAIC budgeted 460 with spares); at 8 Gbps that drops to 100 — lane count is core count and connector alignment count, so items (1) and (2) are really one item; (3) timing — Counterpoint notes 400G–800G may look dated by 2027–28 when 1.6T/3.2T are mainstream; Nature Electronics roadmap denser arrays + 4–8 Gbps/lane → 1.6–3.2 Tbps is roadmap not measurement; Microsoft commercialization with partners late 2027; (4) reliability qualification — favors microLED (hundreds of lanes + hitless failover to spare; Brennan’s Goldman qualification process). Exposure order: CRDO most direct (option on top of AEC/optical-DSP/ZeroFlap core; ALC lane count, per-lane speed, total bandwidth, connector not yet on product page); MRVL Mojo multi-gen deal + Xi Wang bottleneck question, but ~$200B cap so microLED barely a share-price variable; ams OSRAM component seat for lane-speed rises (Swiss-listed, awkward for US-ticker readers); GLW only listed fiber name on AUO’s Aug 31 SEMICON Taiwan microLED CPO module release (10 m target, Ennostar epi, Tyntek receivers) — watch OFC for multicore/polymer bundle line; Avicena/Mojo private (MRVL is Mojo listed proxy); SKHY/MU indirect via post-HBM fabric power/latency and Avicena shareholding — HBM cycle sets the tape, microLED is a years-out option. Closing falsifiers: OCP October ALC demo (if ~2 Gbps@30 m on specialty imaging fiber → AEC extension, not scale-up candidate; if &gt;4 Gbps on commodity polymer GI → both cost items resolve); Avicena year-end commercial product fiber/connector spec; Microsoft late-2027 partner name; December 2 earnings — another FY2028 first-revenue slip forces option recompute. July watch item (FY2027 sampling / FY2028 revenue) was reconfirmed September 1; schedule held, spec has not appeared — verdict handed to October. No listed pure play appeared in two months; the option-carrying name got cheaper.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p><strong>Name:</strong> Dispersion-physics objection → production-cost objection. Levers that contain chromatic dispersion inside a slow-and-wide architecture, then the four items that decide whether a contained link wins on 5–50 m scale-up economics, then ticker exposure ordered by who holds those cost items.</p>
+<p><strong>Components.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Axis</th>
+<th>Definition</th>
+<th>How the source applies it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three dispersion mechanisms</td>
+<td>Chromatic (wavelength-dependent group delay), modal (multi-path in thick core), spatial crosstalk (neighbor leak)</td>
+<td>Skeptics lump as “color interference”; MOSAIC/Avicena are parallel-core, not WDM — chromatic width of one emitter is the real handicap</td>
+</tr>
+<tr>
+<td>Linewidth handicap</td>
+<td>Laser &lt;1 pm vs microLED &gt;10 nm (~10,000×); GaN blue ~450 nm at peak silica dispersion vs NIR lasers at low-dispersion bands</td>
+<td>Author Malitson calc: −770 ps/(nm·km) at 450 nm; 25 nm × 50 m ≈ 960 ps smear vs 500 ps @ 2 Gbps</td>
+</tr>
+<tr>
+<td>Reach line without levers</td>
+<td>~20–30 m at ~2 Gbps lane speed for silica + broad blue spectrum</td>
+<td>IEEE Spectrum 2022 ~10 m line; IEEE CS “only acceptable under 30 m”; Counterpoint March 2026</td>
+</tr>
+<tr>
+<td>Lever 1 — beam</td>
+<td>TIR micro-lens: ±90° → ±12° cone; wafer-scale nano-imprint claim</td>
+<td>MOSAIC: coupling up, crosstalk down</td>
+</tr>
+<tr>
+<td>Lever 2 — fiber</td>
+<td>Imaging / multicore / GI polymer-or-silica; one emitter across several cores</td>
+<td>MOSAIC imaging fiber; Hyperlume patent NA/core/GI/material; Avicena multicore on 1 Tbps kit</td>
+</tr>
+<tr>
+<td>Lever 3 — signal processing</td>
+<td>NRZ + analog EQ only; no DSP/ADC/DAC; PCS FEC + Hamming + spare switchover</td>
+<td>Dispersion contained, not eliminated; digital backend ~0.4 W</td>
+</tr>
+<tr>
+<td>Contained reach evidence</td>
+<td>Measured 2 Gbps@20 m; 1.6 Gbps@30 m; sim 2 Gbps@50 m / &gt;8 Gbps@10 m; Avicena 30 m (2024)</td>
+<td>Two independent demonstrations; Credo productizes 30 m</td>
+</tr>
+<tr>
+<td>Hyperlume patent bound</td>
+<td>Fiber-side dispersion IP; examples to 10 m; 30 m absent</td>
+<td>Pre-acquisition IP (filed Feb 2025); do not equate patent → ALC 30 m</td>
+</tr>
+<tr>
+<td>Econ item 1 — bundle/connector</td>
+<td>Specialty fiber + alignment at ~1k lanes; 1–2¢/Gbps industry cost test</td>
+<td>Xi Wang question; fluorinated GI ~half silica dispersion at 450 nm (eye-read of patent FIG. 7); Chromis GigaPOF historical not buyable</td>
+</tr>
+<tr>
+<td>Econ item 2 — EQ ceiling</td>
+<td>Analog-only lane-speed limit; lane count ↔ core/connector count</td>
+<td>2→8 Gbps cuts 800G lane need ~400→100; gap to 10 Gbps target still 2–3×</td>
+</tr>
+<tr>
+<td>Econ item 3 — timing</td>
+<td>400/800G vs 1.6/3.2T deployment window 2027–28</td>
+<td>Nature Electronics denser-array roadmap; MSFT late-2027 commercialization</td>
+</tr>
+<tr>
+<td>Econ item 4 — reliability</td>
+<td>Multi-lane + hitless spare failover vs single-laser kill</td>
+<td>Favors microLED; possible hyperscaler willingness-to-pay</td>
+</tr>
+<tr>
+<td>Exposure order</td>
+<td>Who holds light source vs who holds bundle/EQ cost</td>
+<td>CRDO option most direct; MRVL/ams OSRAM analog+component; GLW sole listed fiber name; memory (000660/MU) years-out option; bottleneck names not all public</td>
+</tr>
+<tr>
+<td>Falsifier pair</td>
+<td>OCP Oct lane/speed/fiber type; Dec 2 FY2028 schedule</td>
+<td>~2 Gbps + specialty imaging → AEC extension; ≥4 Gbps + commodity polymer GI → both cost items resolve</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Methodology.</strong> Put the skeptics’ documents next to MOSAIC measured BER-vs-distance and the Hyperlume patent, grant the physics, then ask which levers already moved the reach line. Separate “link works” from “link wins on cost.” Rank tickers by who holds fiber-bundle and equalizer cost, not by who owns the GaN die. Hold Hyperlume patent claims to the distances actually tabulated (≤10 m). Treat AUO–Corning and SK hynix newsroom lines as direction signals, not product announcements. Hand commercial verdict to October OCP demo specs and the next earnings schedule print.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p><strong>Supports, with a named frame shift, on <a href="name-CRDO.html#company-thesis">CRDO - Credo Technology</a>.</strong> If the live thesis still carries any residual “microLED reach physics may not clear row-scale 10–30 m” objection — or prices the July→September &gt;40% drawdown as ALC-feasibility risk — this source challenges that framing: MOSAIC measured 20–30 m, Avicena demonstrated 30 m in 2024, Brennan productized 30 m on 2026-09-01 while reconfirming FY2028 revenue and October OCP. The honest support is for the <strong>option’s technical existence</strong>, not for the option’s NPV. What the source does <em>not</em> clear — and what should sit in Contradiction / Open risk for <code>/sync</code> — is production economics: ALC lane count, per-lane speed, total bandwidth, and connector are still absent from the ZeroFlap MicroLED product page; bundle + EQ cost are outside Credo’s light-source/SerDes seat; Brennan’s “multibillion dollar opportunity” attaches a number larger than today’s revenue to an undated/underspec’d option. Concentration (top-2 = 60% of quarter) and optical-multiple repricing remain the author’s preferred drawdown attribution — not ALC delay. <strong>No conviction/status change.</strong> Falsifiers to watch without writing triggers: OCP October demo prints ~2 Gbps@30 m on specialty imaging fiber → treat as AEC extension; ≥4 Gbps on commodity polymer GI → both econ items resolve; Dec 2 earnings another FY2028 slip → recompute option.</p>
+<p><strong>Touches but does not fire <a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a>.</strong> Mojo Vision multi-gen agreement + largest-investor seat is already known color; Xi Wang’s public fiber-array manufacturing question is new evidence that Marvell is doing the arithmetic on the bottleneck of a technology it invested in. At ~$200B cap, microLED remains a non-driver for share price. No Celestial / SerDes Conviction Trigger named in this source’s observables.</p>
+<p><strong>Indirect, years-out on <a href="name-000660.KS.html#company-thesis">000660 - SK Hynix</a> and MU-sleeve color.</strong> Nature Electronics Fig. 4f + Aug 20 newsroom microLED interconnect language extend the Aug 20 PhotonCap CPO-track reading (Avicena cap table + review paper) without adding a product, partner name, or schedule. Explicit author instruction: do not read as SK hynix building microLED products. HBM cycle still sets the tape. <strong>No-touch</strong> on 000660 HIGH/LOW/CLOSE HBM/Rubin/Namics/Kinex/CXMT handles.</p>
+<p><strong>Adoption-gate color only on <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a>.</strong> Counterpoint’s “hard without NVIDIA and AMD” is restated; no NVDA microLED product, roadmap, or CPO-vs-μLED verdict in this piece. Scale-up wiring context (copper-in-rack today; laser optics for 10–30 m) is ambient NVDA rack architecture color, not a thesis delta.</p>
+<p><strong>Watch-only on <span class="note-ref">GLW - Corning</span> (or GLW watch note if no full thesis).</strong> Sole listed fiber name on AUO’s development-stage 10 m microLED CPO module; no Corning primary release; not P&amp;L material at ~$120B. Useful as the public proxy for econ item 1 — next OFC multicore/polymer bundle line is the watch, not a book add.</p>
+<p><strong>Low-signal confirmation vs priors.</strong> Relative to PhotonCap’s early-July five-listed-ticker microLED pile-in and the Aug 20 SKHY CPO track, this piece does not invent a new pure play and does not move memory names onto an earnings line. What changed is the <strong>objection layer</strong>: physics lost to measurement from two places (Microsoft + Avicena); cost (bundle + EQ) is now the binding constraint. A source that upgrades the objection from “does it work?” to “does it win at production cost?” is high-signal for CRDO option framing and low-signal for near-term live-book P&amp;L on MRVL / 000660 / NVDA / MU.</p>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

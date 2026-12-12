@@ -1,0 +1,59 @@
+/* Website only; layout follows the iframe viewport rather than the parent window. */
+.published-desk main, .published-desk main :is(section, article, aside, .card, .grid2, .grid3, .viz) {min-inline-size:0}
+.published-desk .table-window,.published-desk .chart-window {max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain}
+.published-desk #desk-navigation a:focus-visible,.published-desk :is(button,summary,select,input,.table-window,.chart-window):focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+.published-desk #desk-menu,.note-jump,.chart-tools {display:none}
+.published-desk header.bar {flex-wrap:wrap;gap:.45rem 1rem}
+.published-desk .bar .meta {white-space:normal}
+@media (max-width:1100px) {
+ .published-desk .bar .meta {display:none}
+}
+@media (max-width:850px) {
+ .published-desk header.bar {position:sticky;top:0;align-items:center;padding:.4rem .85rem}
+ .published-desk #desk-navigation {width:100%;min-width:0;display:flex;flex-wrap:wrap}
+ .published-desk.menu-ready #desk-menu {display:block;margin-left:auto;min-height:44px;padding:0 .9rem}
+ .published-desk.menu-ready #desk-navigation {display:none}
+ .published-desk.menu-ready.menu-open #desk-navigation {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:60vh;overflow-y:auto;padding:.2rem 0 .6rem}
+ .published-desk #desk-navigation a,.published-desk .filters .btn,.published-desk summary {min-height:44px;display:inline-flex;align-items:center}
+ .published-desk main {padding: .85rem clamp(.65rem,2.8vw,1.3rem) 2rem;overflow-wrap:anywhere}
+ .published-desk .grid2,.published-desk .grid3 {grid-template-columns:minmax(0,1fr)}
+ .published-desk .card {padding:.75rem;max-width:100%}
+ .published-desk .note-layout {display:flex;flex-direction:column}
+ .published-desk .note-reading {order:0}
+ .published-desk .note-map {order:1;position:static;max-height:none;overflow:visible}
+ .published-desk .note-jump {display:inline-flex;align-items:center;min-height:44px}
+ .published-desk [id] {scroll-margin-top:4rem}
+ .published-desk .note-body {line-height:1.65;font-size:1rem}
+ .published-desk :is(input:not([type=checkbox]),select,button) {max-width:100%;min-height:44px;font-size:16px}
+ .published-desk .filters {flex-wrap:wrap;min-width:0}
+ .published-desk .filters label {max-width:100%;min-width:0}
+ .published-desk #sq {min-width:0!important}
+ .published-desk .table-window table,.published-desk .scroll table {display:table;min-width:100%;width:max-content;max-width:none}
+ .published-desk .table-window td,.published-desk .scroll td {max-width:min(65vw,36rem);overflow-wrap:anywhere}
+ .published-desk .table-window th {white-space:normal}
+ .published-desk .chart-window {width:100%}
+ .published-desk .chart-window>svg {display:block;width:100%!important;min-width:0!important;height:auto}
+ .published-desk .chart-window.chart-detail>svg {min-width:var(--chart-detail,800px)!important}
+ .published-desk .chart-tools {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;margin:.35rem 0;color:var(--ink-2)}
+ .published-desk .chart-tools button {font-size:.9rem}
+ .published-desk .chart-tools output {font-size:.85rem}
+ .published-desk .legend {flex-wrap:wrap}
+ .published-desk .cols {columns:2}
+}
+@media (max-width:540px) {
+ .published-desk {font-size:15px;line-height:1.5}
+ .published-desk h1 {font-size:1.35rem}
+ .published-desk .small {font-size:.84rem}
+ .published-desk #catalog .filters {display:grid;grid-template-columns:minmax(0,1fr)}
+ .published-desk #catalog .filters label {display:grid;gap:.15rem}
+ .published-desk #catalog .filters :is(input,select) {width:100%;max-width:100%!important}
+ .published-desk .cols {columns:1}
+ .published-desk .memo {display:block}
+ .published-desk .memo dt {margin-top:.5rem}
+ .published-desk .scroll.tall {max-height:65vh}
+}
+@media (max-width:850px) {
+ .published-desk .chip,.published-desk .legend .key {max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ .published-desk summary {display:list-item;padding-block:.5rem}
+}
+.published-desk .table-hint:not([hidden]) {display:block;margin:.35rem 0;color:var(--ink-2)}

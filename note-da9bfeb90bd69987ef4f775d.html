@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-10-04 - CBRS TSM - IA Practical Parametric Yield Cerebras - deep-dive</h1>
+<p><span class="chip">Ticker: CBRS</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-10-04" title="Date recorded in the note">2026-10-04</time></p>
+<p class="small">File modified 06 Oct 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(2)</span></h3>
+
+<details open><summary>Research (2)</summary><ul>
+<li><a href="note-c63758b8a77e304976dc35cd.html">2026-08-19 - CBRS NVDA - SemiAnalysis Cerebras CS-4 - deep-dive</a></li><li><a href="note-0bbbc47fe308817bdc14d597.html">2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news</a></li>
+</ul></details>
+
+
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-b13dcabbbc70a09b72a4b87f.html">2026-10-28 - CBRS NVDA AMD MRVL - Irrational Culper Research vs Cerebras Neutral Engineering View - news</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (9)</h2>
+
+
+
+<details open><summary>Sectors (2)</summary>
+<ul><li><a href="note-6f6e31729c3df9e5acf3c1fc.html">Compute &amp; AI Compute Accelerators</a> <span class="small">· Linked note cites the research</span></li><li><a href="note-a7a29119834bb05aeac9e7eb.html">Custom Silicon &amp; Networking Semiconductors</a> <span class="small">· Linked note cites the research</span></li></ul></details>
+
+<details open><summary>Theses (7)</summary>
+<ul><li><a href="name-6857.T.html#company-thesis">6857 - Advantest</a> <span class="small">· Linked both ways</span></li><li><a href="name-AVGO.html#company-thesis">AVGO - Broadcom</a> <span class="small">· Linked both ways</span></li><li><a href="name-CBRS.html#company-thesis">CBRS - Cerebras Systems</a> <span class="small">· Linked both ways</span></li><li><a href="name-LITE.html#company-thesis">LITE - Lumentum</a> <span class="small">· Linked both ways</span></li><li><a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> <span class="small">· Linked both ways</span></li><li><a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> <span class="small">· Linked both ways</span></li><li><a href="name-TSM.html#company-thesis">TSM - Taiwan Semiconductor</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus debates Cerebras as a product question (is wafer-scale inference better or worse than Nvidia and the ASIC field?) and treats hardware gross margin and the supply ramp as functions of demand, customer concentration and TSMC wafer allocation → this source argues the product can be good while supply is bad, because the binding constraint is <strong>parametric (product-level) yield of a fully assembled wafer-scale system</strong>, a test-and-tuning physics problem that Cerebras structurally cannot solve with the industry's normal tools (discard, down-bin into cheaper SKUs, or socket-test before final assembly) [1×: IA]. The author calls this &quot;the only thing that matters for the next 12–18 months&quot; for the stock [1×: IA]. The delta for the vault: CBRS hardware gross margin and unit supply should be modelled as yield-gated, not demand-gated; the CS-4 enclosure (better power delivery and cooling around the same WSE-3 silicon) is the first relief valve, and the author's falsifiable timing is a hardware revenue and gross-margin inflection in <strong>H1 2027</strong> [1×: IA]. Bigger design fixes (per-region voltage domains, DVFS, decoupled clocks, PVT-tolerant custom cells) would only arrive with WSE-4, which turns the next silicon generation from a performance story into a yield/margin story.</p>
+<p>Conviction-trigger touch (flag only, for <code>/sync</code>): bears on whatever CBRS trigger is keyed to hardware gross margin or system shipments; H1 2027 reported hardware GM is the observable. No status or conviction change implied.</p>
+<h2 id="s-summary">Summary</h2>
+<p>The article's core claim is that <strong>clock speed, power draw and final product-level yield are economic choices, not design choices</strong>. Manufacturing variation in lithography, etch and deposition shows up to designers as Gaussian distributions over device attributes — threshold voltage, leakage power, rise time, parasitic resistance. The industry handles this with a standard flow: design simulates and margins circuits at ±2 sigma process variation; the foundry (TSMC, Intel Foundry, Samsung Foundry) runs a deliberately over/under-doped <em>characterization lot</em> whose process corners are known in advance; post-silicon validation finds one set of default configuration parameters that passes at all corners; then mass production starts with each chip's corner unknown. Done properly, parametric yield — the yield left after catastrophic (defect) failures are already discarded — lands around 95% [1×: IA]. Voltage and temperature add further variation, hence &quot;PVT&quot; (process, voltage, temperature). Catastrophic yield decides which cores are alive; parametric yield decides how fast they run and how much power they burn.</p>
+<p>The author shows parametric yield in public SKU stacks. AMD's four 64-core Turin SKUs are the same silicon, separated by base/boost clocks and power (the 9575F draws 33% more power than the 9535) [1×: IA]; the split is parametric, not defect-driven. Illustratively (his numbers are explicitly made up), if only the top ~30% of chiplets qualify for the high-frequency part, the other ~70% are &quot;yield harvested&quot; into slower, cheaper SKUs rather than thrown away. Nvidia's gaming Ti/Super refreshes, roughly six months after launch, are higher bins of the same die (GP104 is cited as one die, two products): the delay is the time needed to stockpile enough top-percentile parts. Process corners (FF/TT/SS plus skewed SF/FS) are a dartboard the fab throws at blindfolded; fast corners hit clock targets easily but leak and run hot. The system integrator has its own dartboard of power-delivery and thermal tolerances. The engineering job is to bake enough margin across PVT that parametric yield, and therefore the economic outcome, is optimal.</p>
+<p>Because post-silicon validation reports what reality looks like and product management then picks clocks and the SKU stack, engineering-sample clock leaks are meaningless without knowing the corner. Every chip has a three-region voltage/frequency (shmoo) response: a linear region with good gains, a diminishing-returns region, and an asymptotic region where 20–25% more voltage buys only 3–5% more speed [1×: IA]. Healthy products ship at the green/yellow edge with opportunistic boost; AMD RX Vega (blamed on Raja Koduri's design group) and Nvidia Ampere gaming (blamed on Samsung Foundry) shipped deep into yellow, sometimes red. DVFS and thermal design power (TDP, the <em>sustained</em> ceiling; instantaneous peaks are much higher) make the problem multidimensional: allocating a power budget across blocks, avoiding hot spots when a workload stresses one block, and deciding whether &quot;race to idle&quot; beats steady efficiency, all on top of PVT variation.</p>
+<p>A long middle section (&quot;be first, be smarter, or cheat[quotation omitted]Jalapeño[quotation omitted]WSE3-turbo&quot;) as evidence that WSE-3 had been running far down the V/F curve, held back by thermals and power-supply ripple, and that CS-4's improved enclosure moved it up the curve.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p><strong>Name:</strong> Parametric yield as an economic dial (the author's &quot;clock, power and yield are economic choices&quot; model), with a wafer-scale penalty overlay.</p>
+<p><strong>Components:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Definition</th>
+<th>Investment read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Catastrophic vs parametric yield</td>
+<td>Catastrophic = defect-killed dice/cores (defect density). Parametric = how many survivors meet clock/power/thermal spec across PVT</td>
+<td>Analysts usually model defect density; parametric yield is the hidden margin variable</td>
+</tr>
+<tr>
+<td>PVT corners</td>
+<td>Process ±2σ (FF/TT/SS, skewed SF/FS); voltage simulated ±10%, characterised ±5% (sometimes ±3% with tighter customer power delivery); temperature -20/+110°C standard, -40/+125°C extended, 0–70/90°C reduced</td>
+<td>A spec is only meaningful with its corner stated</td>
+</tr>
+<tr>
+<td>V/F (shmoo) curve</td>
+<td>Linear → diminishing → asymptotic regions</td>
+<td>Where a product ships on this curve tells you how much headroom design and enclosure left</td>
+</tr>
+<tr>
+<td>Economic levers</td>
+<td>(1) discard out-of-spec parts, (2) down-bin into cheaper SKUs (yield harvesting), (3) tune per-part registers/voltage</td>
+<td>Lever count = how gracefully a vendor monetises the Gaussian tail</td>
+</tr>
+<tr>
+<td>Test flow</td>
+<td>Wafer-level ATE (Teradyne, Advantest) for basic health → system-level test of packaged parts for tuning</td>
+<td>The costlier the item when first truly testable, the worse a parametric miss hurts</td>
+</tr>
+<tr>
+<td>DVFS / TDP</td>
+<td>Dynamic voltage-frequency scaling within a sustained power ceiling across many blocks and sensors</td>
+<td>Granular power control is how you recover parametric yield after manufacturing</td>
+</tr>
+<tr>
+<td>Stepping deltas</td>
+<td>A0→B0 (or vs target) clock/perf-watt miss after characterisation: 5–10% modest, ~15% severe, ~25% catastrophic</td>
+<td>Heuristic for reading tape-out and stepping disclosures</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Methodology (how to re-apply):</strong> For any accelerator story, ask (a) how many independent reticles must all meet spec together, (b) how many of the three economic levers the vendor can pull, (c) at what assembly stage the part first gets realistic system-level test and how much value is sunk by then, (d) where on the V/F curve the shipping clock sits relative to what the enclosure allows, and (e) whether demo/benchmark conditions (temperature, cooling, channel length, voltage) match production. Wafer-scale compute scores worst on (a)–(c) by construction; the remedy sits in (d) via enclosure and in future silicon via finer voltage/clock domains.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p><strong>Anchor: <a href="name-CBRS.html#company-thesis">CBRS - Cerebras Systems</a> — the hardware gross-margin and supply-ramp assumption.</strong> I don't have the thesis text in this drafting context, so this is framed as which element the source tests rather than a quote of the §section. Any CBRS thesis that models hardware gross margin rising with scale, or system shipments limited mainly by demand, TSMC wafer allocation or customer concentration (G42/OpenAI), is <strong>challenged</strong> on mechanism: the source says the cap is per-system parametric yield, which scale alone does not fix because every wafer must pass in all 84 reticles and can be neither binned down nor cheaply pre-tested. It is <strong>supported</strong> on direction if the thesis expects CS-4 to be a margin step-up: the author thinks CS-4 product-level yield will be &quot;significantly better&quot; and that numbers should improve by H1 2027. Net: a timing and mechanism challenge, not a thesis break. The open question to carry into <code>/sync</code>: does CBRS disclose (or let us infer from hardware GM and system unit counts) a CS-3 → CS-4 yield step, and does WSE-4 add sub-wafer voltage/clock domains? If H1 2027 hardware GM does not inflect once CS-4 is in volume, the yield-gated read gets stronger and the margin-recovery path shifts out to WSE-4. This is a falsifiable trigger.</p>
+<p><strong>Cross-check with prior vault notes:</strong> read alongside <a href="note-c63758b8a77e304976dc35cd.html">2026-08-19 - CBRS NVDA - SemiAnalysis Cerebras CS-4 - deep-dive</a> (CS-4 system coverage), <a href="note-0bbbc47fe308817bdc14d597.html">2026-08-19 - CBRS NVDA VICR - Irrational Cerebras Supernova - news</a> (same publication's earlier Cerebras coverage) and (unpublished reference) (workload economics). This note adds the supply-side physics those notes leave open: price-performance can be excellent on a per-system basis while the number of shippable systems, and their cost, is set by parametric yield. Also note the analyst disagreement: IA reads the 25% Jalapeño A0→B0 delta as catastrophic, the reverse of SemiAnalysis' framing. That bears on custom-ASIC competition narratives for <a href="name-NVDA.html#company-thesis">NVDA - Nvidia</a> (a weaker OpenAI ASIC ramp is mildly Nvidia-positive), and on AVGO as the possible design partner, though the author assigns no blame between Broadcom and OpenAI.</p>
+<p><strong>Other cross-reads (low weight):</strong> <a href="name-MRVL.html#company-thesis">MRVL - Marvell Technology</a> — the 3nm 1.6T DSP DesignCon 2025 demo used very aggressive cooling, a reminder to discount demo specs against production thermals ahead of Investor Day claims; no thesis element is contradicted. LITE — the OFC 2026 UHP laser demo ran at 30°C against a ≥40°C norm, the same demo-conditions caveat. <a href="name-6857.T.html#company-thesis">6857 - Advantest</a> — wafer-level ATE is named as standard flow, but the article argues Cerebras' real bottleneck is system-level test that ATE does not solve, so there is no incremental test-intensity read. TSM — N3P PDK described as second-best globally and largely repaired; no foundry blame is assigned for Cerebras' issue, which the author calls inherent to wafer-scale rather than a foundry fault.</p>
+<p><strong>Mental-model triggers (candidate, for <code>/sync</code> to confirm against the vault list):</strong> supply-constrained-not-demand-constrained (the product is good, the output is capped by yield); and an engineering trade-off with no free lunch (wafer-scale removes interconnect overhead but forfeits binning and pre-assembly test). Honest read: this is a high-signal source for CBRS on mechanism, single-source and partly speculative (the clock-doubling and unified power grid points are the author's guesses), so treat it as a hypothesis to test against H1 2027 reported numbers, not as confirmed fact.</p>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

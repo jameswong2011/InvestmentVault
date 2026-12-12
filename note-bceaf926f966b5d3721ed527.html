@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive</h1>
+<p><span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-08-31" title="Date recorded in the note">2026-08-31</time></p>
+<p class="small">File modified 02 Sep 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(0)</span></h3>
+
+<p class="small">None in these collections.</p>
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (4)</h2>
+
+<details open><summary>Macro &amp; Technology (1)</summary>
+<ul><li><a href="note-12d8ed5a2f7b6b7efb6f1ce2.html">Stablecoin Regulation as Geopolitical Infrastructure</a> <span class="small">· Linked both ways</span></li></ul></details>
+
+<details open><summary>Sectors (1)</summary>
+<ul><li><a href="note-592d9a4d23bb08c05b5c7eb9.html">Blockchain &amp; Stablecoins</a> <span class="small">· Linked note cites the research</span></li></ul></details>
+
+<details open><summary>Theses (2)</summary>
+<ul><li><a href="note-a446c2b37464b17714954b9d.html">BTC-CRYPTO - Bitcoin &amp; Digital Assets</a> <span class="small">· Linked both ways</span></li><li><a href="name-CRCL.html#company-thesis">CRCL - Circle Internet Group</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (9)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h3"><a href="#s-1-three-plus-types-of-day-conversion-table-not-a-better-clock">1. Three (plus) types of day — conversion table, not a better clock</a></li><li class="toc-h3"><a href="#s-2-finality-vs-collateral-enforceability-two-questions-one-cash-movement">2. Finality vs collateral enforceability (two questions, one cash movement)</a></li><li class="toc-h3"><a href="#s-3-narrowest-window-reserved-time-identity">3. Narrowest-window / reserved-time identity</a></li><li class="toc-h3"><a href="#s-4-scenario-ordering-and-kill-graph-as-of-2026-08-31">4. Scenario ordering and kill graph (as of 2026-08-31)</a></li><li class="toc-h3"><a href="#s-5-board-allocator-jurisdiction-tests">5. Board / allocator / jurisdiction tests</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus treats near-24x7 wholesale settlement as an operations and liquidity problem — longer CHAPS/RTGS hours, staff coverage, prefunding, and cross-border overlap — and prices legal finality as already solved once a designated system settles in central-bank money. This source implies the opposite sequencing: British law already uses <strong>different temporal units</strong> for linked parts of one collateralised payment (Settlement Finality Regulations regulation 20 follows the <strong>business day of the designated system</strong>; Financial Collateral Arrangements regulation 13(1) still says unqualified <strong>&quot;on the day of&quot;</strong>), the Bank of England's May 2026 consultation makes that unfinished conversion economically reachable via a proposed four-hour calendar-date vs value-date discrepancy under option one (20:00 reopen on the next value date), and the public CHAPS Reference Manual (30 June 2026) still does <strong>not</strong> map future value date → system business cycle. Alpha here is a <strong>diligence and catalyst map</strong>, not a directional FX/rates trade: base case is an explicit legal/rulebook bridge before any cross-midnight 22-hour design goes live; material risk is private workarounds absorbing uncertainty as cutoffs, prefunding, and agent concentration; financial materiality remains <strong>unproved</strong> as of 31 Aug 2026. Not a Live Portfolio holdings thesis — structural adjacency only to payment-rail / tokenised-finance temporal-buffer debates in <a href="note-12d8ed5a2f7b6b7efb6f1ce2.html">Stablecoin Regulation as Geopolitical Infrastructure</a> (and monitoring theses <a href="note-a446c2b37464b17714954b9d.html">BTC-CRYPTO - Bitcoin &amp; Digital Assets</a>, <a href="name-CRCL.html#company-thesis">CRCL - Circle Internet Group</a> on settlement-layer design), none of which are in the current Live Portfolio Holdings book.</p>
+<h2 id="s-summary">Summary</h2>
+<p>Shanaka Anslem Perera's 31 August 2026 deep-dive argues that British settlement-finality and financial-collateral law still contain an <strong>unfinished conversion</strong>: five words added in 2010 tied one insolvency protection to a designated system's own business day (including night settlement and every event in the system cycle), while a parallel collateral saving kept an unqualified &quot;day.[quotation omitted]today&quot; while the system's value date already shows &quot;tomorrow&quot; after a 20:00 reopen — named by the Bank as a &quot;discrepancy between calendar day and value date&quot; for 20:00–00:00. That wording is exact; the equivalence it invites (value date = system business day = collateral &quot;day&quot;) remains unproved in the public rulebook.</p>
+<p>The article's discipline is deliberately narrow. It does <strong>not</strong> claim a failed CHAPS payment, disputed collateral transfer, capital charge, or price dislocation. It does <strong>not</strong> claim that option one creates a demonstrated legal breach. It claims a <strong>joint</strong>: (1) different temporal units in provisions that can touch linked parts of one collateralised payment; (2) an operating proposal that makes the mapping between those units economically relevant; (3) a public CHAPS rulebook that does not yet complete that mapping. Until a future rulebook, amended regulation, or authoritative construction bridges the units, equivalence is an assumption — load-bearing for the narrow night fact pattern, not a holding.</p>
+<p>Three legal &quot;day[quotation omitted]business cycle of a system[quotation omitted]subject to further clarity on legal and regulatory issues&quot;; option two &quot;may avoid identified legal and regulatory issues.&quot; Further work with the FCA on Payment Services Regulations consistency is flagged. None of that states that option one is legally defective — it states the conversion is unfinished.</p>
+<p>The 2010 amendment is the textual core. As made in 1999, Settlement Finality regulation 20(2)(a) required a transfer order to be carried out on the <strong>&quot;same day[quotation omitted]same business day of the designated system[quotation omitted]on the day of, but after the moment of commencement&quot;</strong> wording untouched. The Explanatory Note summarised amended regulation 20 in language that omitted &quot;of the designated system[quotation omitted]on the day of&quot; was never amended by the 2009 Directive) rather than mistake or concealment. Both instruments remain operative on 31 August 2026 even though FSMA 2023 Schedule 1 Part 2 lists them for revocation that has not yet taken effect.</p>
+<p>Finality and collateral enforceability are <strong>different legal objects</strong>. Regulation 20 asks whether a transfer order that entered a designated system after insolvency began can retain finality protection — among other conditions, carried out on the same system business day, with the operator bearing a notice burden (and paragraph (3) deeming notice if the operator deliberately failed to enquire). Regulation 13 asks whether a financial collateral arrangement, secured obligation, or delivery/transfer/holding/registration/designation of financial collateral into the collateral-taker's possession or control that occurs on the day of but after commencement remains enforceable if the collateral-taker was not aware, nor should have been aware, of commencement — a knowledge standard the Financial Markets Law Committee itself describes as ambiguous between implied- and constructive-notice tests. A cash leg can be final in CHAPS while collateral priority remains a separate question, and the reverse. One movement can be a payment transfer order under the Settlement Finality Regulations <strong>and</strong> a regulation 13(2)(c) collateral event if the arrangement and cash qualify — without either provision governing the other. For outcomes to diverge, the cash transfer must satisfy both regimes' scope; insolvency and transfer must share one system business day for regulation 20; the collateral event must fall outside regulation 13's unqualified day on the calendar-day construction tested; no contract, rulebook, statute, or judgment cures the result; and the missing protection must alter an actual right. Dramatic examples fail this chain: Banking Act resolution is not automatically a regulation 13(3) commencement event; rumour is not notice; a payment that is not qualifying financial collateral does not enter regulation 13 because someone calls it margin; a 21:00 timestamp alone proves nothing without a rule that changes what is required.</p>
+<p>The only night scenario worth testing is therefore tightly engineered. Regulation 13(3) commencement for reorganisation measures includes administrator appointment. Rule 3.20 of the Insolvency (England and Wales) Rules 2016 permits out-of-hours filing by a qualifying floating charge holder when the court is closed (email-only from 22 June 2026). Paragraph 14 Schedule B1 appointments take effect when filing requirements are satisfied; out-of-hours appointments take effect from the email-send time. FSMA s.362A consent gates paragraph 22 (company/directors) appointments for authorised persons but does <strong>not</strong> list paragraph 14 — removing a consent gate that might otherwise make out-of-hours appointment implausible. Hypothetical: Monday 23:58 appointment of an English CHAPS direct participant; 23:59 cash-collateral transfer; 00:02 Tuesday second transfer; future CHAPS rules assign all post-20:00 activity to Tuesday's CHAPS Business Day continuing through Tuesday morning, and that day is treated as the designated-system business day for regulation 20. The 23:59 transfer does not demonstrate divergence (both labels can still put linked acts together). The 00:02 transfer is the test: civil Tuesday vs civil Monday commencement; on a calendar-day construction regulation 13(1)'s specific saving may not cover the later event while regulation 20's day condition may still be satisfied. Even then the accurate statement is not &quot;collateral is invalid&quot; — it is that one statutory saving may be available to the transfer order while the parallel collateral saving is unavailable, and counsel must identify what else decides status. Notice races narrow the window further: UK-law system rules require forthwith notification of paragraph 14/22 appointments; CHAPS Manual s.8.6 requires immediate notice to the Bank as operator of administrator appointment; regulation 20's paragraph (2) route fails if the operator had notice at irrevocability. A four-minute cross-midnight sequence is a stronger stress than a transfer hours later, and still depends on proof not in the public record.</p>
+<p>Prior art limits novelty without killing the residual claim. The Financial Markets Law Committee's 25 November 2025 letter to HMT addresses overlapping notice burdens under the collateral regulations, Companies Act 1989 Part VII, and Settlement Finality Regulations, and uses &quot;same day or business day[quotation omitted]disappearing weekend&quot; warning, and the Federal Reserve's October 2025 Fedwire Funds / NSS Sunday-and-holiday decision (implementation no earlier than 2028; Fedwire Securities / FedACH / FedNow not extended) all establish that finance runs multiple clocks and that opening a rail spends reserved time. The British residual is specific: 2010's unfinished statutory conversion plus a 2026 proposal that makes the open rule mapping reachable.</p>
+<p>The operating thesis that rides on top of the legal joint is <strong>narrowest-window governance</strong>. Usable settlement time is the intersection of cash rail, asset rail, liquidity/collateral mobility, authority to act, notice/default procedures, and a defensible legal result. The widest platform hours do not determine service; the narrowest required layer does. CHAPS early-morning opening targeted for September 2027 (01:30 receive into settlement accounts even if sending is optional; other named systems including CREST retain existing schedules) and Sunday/selected holiday settlement no earlier than 2029, then 22-hour six-day operation no earlier than 2031, make this measurable in take-up, client cutoffs, prefunding, exceptions, and agent concentration. An hour users avoid is capacity on paper. Duffie's illustrative parameter set (shifting a tenth of trade into a novel system raising reserve/funding cost ~30% under stated assumptions — model result, not measured universal penalty) frames why <strong>legal</strong> interoperability can matter alongside technical interoperability: two systems can exchange messages perfectly while assigning different legal types to the same event, and the cost appears as retained liquidity, earlier cutoffs, blocked transactions, manual approvals, narrower product sets, or correspondent concentration rather than litigation. Cost channels are ordered: first opinions/rules/controls; second liquidity and access; third network tiering; fourth authority gap (interval from legally relevant event → verified institutional knowledge → authorised response → effective system action, compared with time to irrevocability). Identification before attribution: compare boundary transactions needing the disputed conversion with otherwise similar transactions that do not, controlling for month-end, holidays, stress, participant size, and product mix.</p>
+<p>Scenario ordering as of 31 August 2026 (no numerical probabilities): <strong>base case</strong> — explicit bridge (CHAPS rules, Bank/FCA explanation, legislation, or authoritative construction) before cross-midnight 22-hour design goes live; <strong>leading alternative</strong> — design choice (option two or calendar-aligned treatment) removes the clearest four-hour separation; <strong>material implementation risk</strong> — no single public bridge, private opinions and operational workarounds absorb uncertainty transaction-by-transaction; <strong>tail</strong> — contested event before authoritative reconciliation in which temporal classification changes available protection (not implied systemic loss). Hostile cases that can kill or demote the thesis include: the Bank's consultation already containing the control process; the operator defining the system cycle so no harmful divergence occurs; deliberate different words for different protected objects; judicial construction avoiding incoherence; fact-pattern rarity; negligible economic price of clarification; automation outperforming nightly stops; and international normality of multi-day conventions. Kill conditions are asymmetric: one authoritative source can defeat an absence claim. Until then the correct verdict is <strong>conditional novelty, high-confidence textual divergence, unresolved implementation, and unproved financial materiality</strong>. The board test is operational: pick one real post-20:00-capable transaction; record every temporal field with cited authority; insert a valid out-of-hours appointment and pre-/post-midnight collateral events; vary notice channels; require ops, treasury, collateral, counsel, and risk to answer from the same log. If answers converge and reproduce, conversion is controlled; if they differ only because the future rulebook is unpublished, the dependency is identified; if they differ after the rule exists, implementation is incomplete.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<h3 id="s-1-three-plus-types-of-day-conversion-table-not-a-better-clock">1. Three (plus) types of day — conversion table, not a better clock</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What it answers</th>
+<th>Primary authority in this article</th>
+<th>Can diverge from calendar?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Calendar / civil date</td>
+<td>When the event occurred in civil time</td>
+<td>Civil time / timestamp</td>
+<td>Reference baseline</td>
+</tr>
+<tr>
+<td>Value date</td>
+<td>Which balance-sheet day receives interest on debit/credit</td>
+<td>Payment Services Regulations definition; RTGS/CHAPS value-date roll</td>
+<td>Yes — Bank names 20:00–00:00 discrepancy under option one</td>
+</tr>
+<tr>
+<td>Designated-system business day</td>
+<td>Which statutory finality saving remains available for transfer orders</td>
+<td>Settlement Finality Regulations reg 2 (business cycle; day+night settlement) + reg 20</td>
+<td>Yes — cycle may cross midnight by definition</td>
+</tr>
+<tr>
+<td>CHAPS Business Day / Operating Day</td>
+<td>Whether/when the CHAPS System is operating</td>
+<td>CHAPS Reference Manual glossary + Timetable (+ Extensions)</td>
+<td>Manual does <strong>not</strong> equate these with value date or statutory &quot;business cycle of a system&quot;</td>
+</tr>
+<tr>
+<td>Provider business day</td>
+<td>Whether a payment-service provider is open to execute</td>
+<td>Payment Services Regulations (actor-specific; deeming rules in reg 81)</td>
+<td>Yes — functional and provider-specific</td>
+</tr>
+<tr>
+<td>Unqualified &quot;day&quot; (collateral)</td>
+<td>Whether regulation 13(1)'s post-commencement saving can cover the collateral event</td>
+<td>Financial Collateral Arrangements (No. 2) Regulations 2003 reg 13(1)</td>
+<td>Construction open — calendar-day reading is a <strong>testable hypothesis</strong>, not a reported holding</td>
+</tr>
+</tbody>
+</table>
+<p>Control objective is <strong>explicit interoperability between types</strong>, not forced uniformity. A rule can map them; a statute can set priority; a contract can allocate consequence; a system can <strong>block</strong> the conversion (Mexico SPEI↔SIAC during mismatch); a participant can apply a conservative default until authority is available. The control fails only when a conversion is <strong>reachable, consequential, and implicit</strong>.</p>
+<h3 id="s-2-finality-vs-collateral-enforceability-two-questions-one-cash-movement">2. Finality vs collateral enforceability (two questions, one cash movement)</h3>
+<table>
+<thead>
+<tr>
+<th>Regime</th>
+<th>Protected object</th>
+<th>Temporal unit</th>
+<th>Knowledge / notice burden</th>
+<th>Same-day condition?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Settlement Finality reg 20 (paragraph 2 route)</td>
+<td>Transfer order / system action finality after insolvency begins</td>
+<td><strong>Business day of the designated system</strong> (since 2010)</td>
+<td>System operator must lack notice at <strong>irrevocability</strong>; deemed notice if deliberate failure to enquire</td>
+<td>Yes — same system business day as insolvency event</td>
+</tr>
+<tr>
+<td>Settlement Finality reg 20 (paragraph 4 route)</td>
+<td>CCP operator default-rules transfer of positions/assets</td>
+<td>Different route</td>
+<td>Own conditions</td>
+<td><strong>No</strong> same-day / notice condition of paragraph (2)</td>
+</tr>
+<tr>
+<td>Collateral reg 13(1)</td>
+<td>Arrangement / secured obligation / collateral event enforceability after commencement</td>
+<td>Unqualified <strong>&quot;on the day of&quot;</strong></td>
+<td>Collateral-taker: not aware, nor should have been aware (FMLC: ambiguous implied vs constructive)</td>
+<td>&quot;On the day of, but after the moment of commencement&quot;</td>
+</tr>
+<tr>
+<td>Collateral reg 13(3)</td>
+<td>Defines commencement for reg 13</td>
+<td>Winding-up order / administrator appointment (+ Scottish provisions)</td>
+<td>—</td>
+<td>Banking Act resolution <strong>not</strong> automatically in this list</td>
+</tr>
+</tbody>
+</table>
+<p>Analytical error to avoid: treating settlement finality and collateral enforceability as one question. A system log proves time, sequence, message status, and value date; it does <strong>not</strong> by itself prove a court should classify the event under the same temporal unit.</p>
+<h3 id="s-3-narrowest-window-reserved-time-identity">3. Narrowest-window / reserved-time identity</h3>
+<p>Usable settlement time = intersection of {cash rail open, asset rail open, liquidity &amp; eligible collateral movable, authority present, notice/default path staffed or automated, legal classification defensible}. Opening a rail <strong>spends</strong> a temporal buffer (netting, liquidity mobilisation, verification, official intervention before finality — Adrian; Ramsden weekend-for-resolution). Replacement controls must be named: automated netting, intraday liquidity, delegated authority, continuous notice monitoring, blocked conversion, or explicit legal bridge. Nominal hours ≠ usable hours. Gross benefit (faster completion, shorter exposure, better time-zone overlap, better access to central-bank money) minus gross cost (staffing/tech, lower netting, incremental liquidity, fragmented collateral, complex controls, legal remediation) must be observed across the <strong>complete chain</strong>, not inferred from the central rail's timetable. Risk metric proposed: seconds to settlement vs seconds to lawful and operational response (authority gap).</p>
+<h3 id="s-4-scenario-ordering-and-kill-graph-as-of-2026-08-31">4. Scenario ordering and kill graph (as of 2026-08-31)</h3>
+<p>Ordered scenarios (defensible without fake probabilities): (1) explicit bridge before go-live — base; (2) design removes clearest boundary (option two / calendar-aligned); (3) no public bridge — private workarounds absorb; (4) contested event before reconciliation — tail. Causal graph the thesis must close in sequence: extended hours → cross-midnight system day → divergent statutory classification → unresolved legal consequence → institutional behaviour. Rival arrows at every step. Decisive experiment without waiting for insolvency: publish the mapping, run the cross-midnight default test, disclose aggregate use and liquidity by hour.</p>
+<h3 id="s-5-board-allocator-jurisdiction-tests">5. Board / allocator / jurisdiction tests</h3>
+<p><strong>Board test:</strong> one real transaction × full temporal field matrix × out-of-hours appointment × pre/post-midnight collateral events × varied notice channels × five-function answer comparison from one evidence packet (statutes, current rules, proposed/final value-date design, contracts, opinions, procedures, notice channels, authority matrix, logs, fallback). <strong>Allocator test:</strong> send/receive/credit support in added hours; restricted product types; securities/collateral leg; prefunding; client cutoffs; 03:00 sanctions/fraud/insolvency handling; which rule assigns the day; midnight-crossing default path tested. <strong>Jurisdiction test:</strong> for every market extending hours, map settlement-finality instrument, collateral instrument, payment-services rules, system rulebook, value-date convention, insolvency commencement — then run a cross-midnight default.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<p>No Live Portfolio holding thesis is directly in scope — the book (PLTR, NBIS, 000660, SPCX, NVDA, NET, AVGO, MRVL, SNDK, 285A, 6857) is AI/semiconductor infrastructure, not sterling wholesale payments or UK bank legal opinions. Do <strong>not</strong> change conviction or status on any thesis from this ingest.</p>
+<p>Structural adjacency (weak, for <code>/sync</code> review only): the source's reserved-time / temporal-buffer / legal-interoperability framing overlaps the payment-infrastructure layer of <a href="note-12d8ed5a2f7b6b7efb6f1ce2.html">Stablecoin Regulation as Geopolitical Infrastructure</a> and the settlement-layer design debates in monitoring theses <a href="note-a446c2b37464b17714954b9d.html">BTC-CRYPTO - Bitcoin &amp; Digital Assets</a> and <a href="name-CRCL.html#company-thesis">CRCL - Circle Internet Group</a> — specifically where tokenised or always-on rails are assumed to inherit finality from faster clocks. Consensus in those notes prices regulatory clarity (GENIUS/CLARITY/MiCA) and fee-vs-yield business models; this source adds a different non-consensus cut: <strong>even after a rail is open, the legal type conversion (system day vs value date vs unqualified day) can remain unfinished</strong>, and usable capacity is governed by the narrowest incomplete layer. That is corroborative of &quot;infrastructure completeness &gt; headline hours,&quot; not a falsifier of stablecoin geopolitics or Circle fee-transition theses. No named Conviction Trigger on those notes is printed as touched with a direction here — flag for human review only if a thesis later registers a trigger on settlement-finality / cross-midnight legal mapping.</p>
+<p>Contradiction vs a naive &quot;24x7 = progress[quotation omitted]legal timebomb / short sterling infrastructure&quot; reading: the source itself ranks clarification-before-loss as base case, holds loss/price claims unsupported, and supplies kill conditions (no cross-midnight day in final rules; authoritative construction aligns units; fact pattern fails scope; boundary behaviour shows no attributable friction). Honest low-signal admission for the live book: this is a high-quality structural note with catalyst calendar value for payment-rail underwriting, not a portfolio delta.</p>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

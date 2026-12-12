@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-12T22:30:06.361321+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news</h1>
+<p><span class="chip">Ticker: NET</span> <span class="chip">Source type: news</span> </p>
+<p class="small">Research date: <time datetime="2026-10-28" title="Date recorded in the note">2026-10-28</time></p>
+<p class="small">File modified 28 Oct 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(3)</span></h3>
+
+<details open><summary>Research (3)</summary><ul>
+<li><a href="note-8cdbe1fa1ad975f5f9464920.html">2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive</a></li><li><a href="note-ee30796b9b12025a9934b300.html">2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news</a></li><li><a href="note-65f2eec9b7a84c55bfd2b309.html">2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news</a></li>
+</ul></details>
+
+
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(3)</span></h3>
+
+<details open><summary>Research (3)</summary><ul>
+<li><a href="note-f15881802af9d3e513563bfd.html">2026-08-17 - NET - Cloudflare Gives AI Agents a Wallet 20+ Agents Week Launches - news</a></li><li><a href="note-c6e985616623e5c87a8abfb7.html">2026-10-28 - Insight Surface Scan</a></li><li><a href="note-f76a16320c92e08ef91b5d8f.html">2026-11-02 - Portfolio - Coherence Contradiction Audit - synthesis</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (3)</h2>
+
+<details open><summary>Macro &amp; Technology (1)</summary>
+<ul><li><a href="note-4b267956ea564ac7261e897f.html">Agentic Internet</a> <span class="small">· Research cites the linked note</span></li></ul></details>
+
+<details open><summary>Sectors (1)</summary>
+<ul><li><a href="note-4a468b7a31ddcddf89f163da.html">Cybersecurity</a> <span class="small">· Linked both ways</span></li></ul></details>
+
+<details open><summary>Theses (1)</summary>
+<ul><li><a href="name-NET.html#company-thesis">NET - Cloudflare</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (3)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus, and the vault's own framing in <a href="name-NET.html#company-thesis">NET - Cloudflare</a>, prices Cloudflare's reliability risk as availability (Risk #10: three multi-hour global outages plus the Aug 7-14 cluster of partial incidents) and treats Workers AI as a gross-margin drag with edge-inference optionality served on the in-house Infire engine, so the market will read a 155-response leak as immaterial and move on; this disclosure implies something the thesis has not modelled, namely that Cloudflare now serves frontier-class open models (GLM-5.3 at a 1,048,576-token context) on the open-source SGLang engine in a disaggregated prefill/decode GPU topology, that the first failure of that stack was a confidentiality failure (one customer's prompts and partial generations surfacing in another customer's response) rather than an outage, and that it was shipped on launch day with a known pool/context mismatch that pre-launch testing checked only for HTTP status codes. As such the reliability risk is changing shape a second time, from rare-and-total to frequent-and-partial in August and now to silent tenant-isolation faults in AI serving, which is the failure mode a security vendor can least afford, although the blast radius was small (one model, 13 days, 155 responses, all to prompts above 681,280 tokens, no evidence of deliberate exploitation) and the remediation and coordinated disclosure were handled well. NET has no <code>## Conviction Triggers</code> section, so no named trigger fires; conviction and status are unchanged (Medium thesis).</p>
+<h2 id="s-summary">Summary</h2>
+<p>Cloudflare's post, by Kevin Flansburg and Michelle Chen and published 26 Oct 2026 at 22:01 UTC (27 Oct 09:01 Sydney), is a coordinated disclosure with the SGLang maintainers at RadixArk and the researcher, Gadi Evron of Knostic, who reported the issue through Cloudflare's HackerOne programme on 8 September. The model affected was <code>@cf/zai-org/glm-5.3</code>, Z.ai's agentic-coding model, which Cloudflare launched on Workers AI on 27 August with a 1,048,576-token context window while the KV cache pool (the GPU memory that holds the model's per-token keys and values) on its prefill GPUs had room for only 681,280 tokens. Cloudflare says it knew of the mismatch before launch but expected the engine to return an error for any prompt it could not hold, and because its long-context tests returned HTTP 200 with a streaming body and no error frames, it concluded the gap was harmless; the post concedes that testing validated response codes and performance, not model output or coherence.</p>
+<p>The second cause sat in SGLang itself. When a prompt exceeded the pool, the scheduler marked it rejected and swapped the prompt for a one-token placeholder so it could drain through normal batch machinery, which on a single-node deployment ends with an error to the client. In disaggregated mode the admission queues on both prefill and decode checked whether a request had finished, not whether it had been rejected, so the rejected request was admitted, prefill ran a trivial pass on the placeholder, sent one page of KV to decode and signalled the transfer complete, and decode then attended over all the pages it had reserved for the full prompt, most of which still held earlier requests' data because pages are not zeroed between requests (a common performance choice that leaves ownership tracking to the engine). The client received a coherent HTTP 200 reply, faster than a full prefill should take, containing fragments of other users' GLM-5.3 sessions. The bug had been reported upstream by another user as issue #30233 on 6 July, which Cloudflare only noticed during the investigation, and a fix (#36988) had merged on SGLang <code>main</code> on 6 September for a related path but was not yet released.</p>
+<p>Remediation came in two layers. The configuration fix aligned GLM-5.3 with the GLM-5.2 configuration, which freed enough GPU memory for the prefill pool to hold about 2.04 million tokens, roughly twice the context length, so a valid request can no longer reach the rejection path; the engine fix retires a rejected request at the disaggregation admission queue with its original error before any bootstrap, allocation or KV transfer, proposed upstream as #38704 and adopted in substance by the maintainers as #38935. Cloudflare took the model private 38 minutes after declaring an incident, rolled corrected prefill nodes 90 minutes after declaring, rebuilt the deployment with its patched engine and restored public access the same evening, then spent 11-19 September hardening every SGLang deployment it runs (deferred page release on both roles, bounded Mooncake transfer batches, a load balancer that no longer aborts requests mid-transfer, and a pre-ship check that KV pool size covers context length).</p>
+<p>The post widens from the incident to a class of KV cache memory-safety bugs Cloudflare says it has been chasing for months: pages freed, reused or read while another task (generation, host offload, the transfer receiver, abort paths) or a remote prefill node over RDMA still holds a claim on them, with the result in every case being corrupted output or one user's data in another's response and no error raised. The forward plan is integrity checking at read time, page tags that change on reallocation and are verified before decode reads the cache, which a summer prototype ran at under 1% throughput and tail-latency cost but which Cloudflare disabled shortly after testing it on GLM-5.2 in mid-August for reliability reasons, and further out formal verification of the RDMA KV transfer protocol, borrowing from its DNS and consensus work. The SGLang team's companion post supplies the upstream view: the related aborted-transfer race affected default disaggregated configurations from the v0.4.x line in early 2025 until v0.5.21, the deferred-release fix cost throughput within ±2% (−0.38% in a separate sweep, not significant), and a deployer cannot tell after the fact whether exposure occurred because the corruption leaves no error or log line.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<ul>
+<li><strong>Business Model §Workers AI (&quot;Custom Infire engine (Rust-based, 80%+ GPU utilization)&quot;) is challenged on scope.</strong> The thesis describes Workers AI as running on a proprietary engine, which is part of the 'physics moat plus own stack' argument; this post shows that at least the frontier long-context tier (GLM-5.3, and by implication GLM-5.2, both served in disaggregated prefill/decode with Mooncake RDMA) runs on open-source SGLang, with Cloudflare contributing patches upstream rather than owning the engine. That is a sensible engineering choice, since a community engine tracks new architectures faster than a house engine can, but it means the serving layer for the models customers most want is closer to a commodity that any operator of SGLang can also run, and differentiation in that tier rests on network distribution and bundling rather than engine IP. /sync should qualify the Infire line rather than delete it, since the post says nothing about which models Infire still serves.</li>
+<li><strong>Industry Context §AI Inference (&quot;Cloudflare targets the latter&quot;, lightweight latency-sensitive inference at the edge) and the edge-GPU stranding Outstanding Question are challenged at the margin.</strong> A 1M-token agentic-coding model served across separate prefill and decode GPU pools joined by RDMA is data-centre-style serving, the same pattern centralised providers use, which suggests Cloudflare is competing directly in the centralised open-model API tier as well as at the edge. That cuts both ways for the OQ: it is evidence that Workers AI GPUs are not stranded on small models only, and evidence that the incremental GPU spend is going into the tier where <a href="note-8cdbe1fa1ad975f5f9464920.html">2026-08-21 - NVDA - SemiAnalysis Open Models Catching Up - deep-dive</a> put open TaaS at sub-$30M/MW economics, which bears on Risk #2 (gross-margin trajectory) and the 70% floor.</li>
+<li><strong>Risk #10 (reliability / single point of failure) is extended, and the thesis's own wording, &quot;the failure mode is changing shape&quot;, is confirmed in a new direction.</strong> The stress test's kill trigger is a fourth multi-hour global outage, and this does not fire it; but the thesis lists only availability failures, and a cross-tenant data exposure in a security vendor's own AI product is a different category that belongs in the Risks list. The root-cause admission (a known pool/context mismatch, tests that checked status codes but not output) is a process gap of the kind the thesis already flags as correlated, not yet causally linked, with the May 2026 ~20% headcount cut; we should log it as a second datapoint for that correlation, not as proof.</li>
+<li><strong>Insight #2 and §Bull Case &quot;Full-stack AI developer platform&quot; are modestly supported on execution and challenged on trust.</strong> Supported because the response was fast once the incident was declared (38 minutes to private, same-day restore, fleet-wide hardening within ten days), the disclosure is unusually transparent, and Cloudflare is a named, repeat contributor to the inference engine the open-model ecosystem runs on, which is developer-brand capital. Challenged because Firewall for AI and the agent security stack are sold on Cloudflare being the trustworthy intermediary, and the disclosure also reveals that the read-time integrity check which would have caught this class of bug was switched off in August for reliability, that checksum and canary coverage still excludes GLM-5.3, and that the report sat for almost nine hours before verification began.</li>
+<li><strong>Mental-model triggers for /sync:</strong> Management &amp; Culture [MC-6] bureaucratic entropy, as a hypothesis only, since a launch-day configuration gap caught by an outside researcher rather than internal testing is the type of evidence the lens asks for after a large cut; and Value Layer Monopoly, since the model-serving engine sits below Cloudflare's value layer and is shared with competitors, so the defensible residual in AI inference is distribution, identity and policy, consistent with the Insight #5 'enforcement and neutrality' read rather than a serving-engine moat.</li>
+<li><strong>Q3 print (5 Nov, after the US close) and Act IV falsifier are untouched.</strong> The post discloses no customer count, notification process, credits or regulatory filing, and 155 responses over 13 days on one model is far below anything that shows up in revenue; the observable is whether management is asked about it on the call and whether enterprise Workers AI or AI Gateway commentary changes tone. Honest signal level: low for numbers, moderate for the thesis's description of how Workers AI is built and what kind of failures it can have.</li>
+<li><strong>Related vault context:</strong> Workers AI as the host for small inline decision models (<a href="note-ee30796b9b12025a9934b300.html">2026-10-05 - NVDA SPCX NET TSM - Semi Doped Daily Update October 5 - news</a>) and the move of embedding/rerank off the Workers AI bill into AI Search pricing (<a href="note-65f2eec9b7a84c55bfd2b309.html">2026-10-06 - NET - Cloudflare AI Search Starts Billing November 1 - news</a>) both assume tenants trust the shared inference pool; the (unpublished reference) flagged Workers as the gross-margin drag, and this note adds that the high-context tier is also the operational-risk concentration. Sector context sits in <a href="note-4a468b7a31ddcddf89f163da.html">Cybersecurity</a>, and the agent-security layer in <a href="note-4b267956ea564ac7261e897f.html">Agentic Internet</a> is where a trust deficit would bite first.</li>
+</ul>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 12 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 12 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>
