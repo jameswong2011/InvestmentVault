@@ -9,6 +9,7 @@ ticker: 6976
 fmp_symbol: 6976.T
 source: Taiyo Yuden IR (FY2026 results 8 May 2026 + Q1 FY2027 5 Aug 2026 guidance raise) + multi-source web research 2026-08-14; vault MLCC coverage
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 18711
 ---
 > [!question] 2026-08-14 → Addressed 2026-08-14
 > **Prompt:** *What is the reason that Taiyo Yuden leads in automotive / 800VDC segments of this market, why can SEMCO or Murata not challenge their leadership. Can Taiyo Yuden catch up in high end server MLCCs?*

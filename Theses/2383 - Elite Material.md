@@ -9,6 +9,7 @@ ticker: 2383
 fmp_symbol: 2383.TW
 source: Web research 2026-06-10 (Digitimes, TrendForce, TSPA Semiconductor, Tom's Hardware, sell-side via stockanalysis/Simply Wall St); see Related Research
 key_metrics_last_refreshed: 2026-11-26
+quartr_id: 15776
 ---
 > [!question] 2026-06-10 → Addressed 2026-06-10
 > **Prompt:** *What is the engineering / physics capabilities that differentiates EMC's high grade product from its competitors. How easily are competitors able to catch up in this area. Where does the engineering requirement for high grade CCL products come from and how is the intensity rising in high end AI chips and switch boards to date and where is this projected to go.*

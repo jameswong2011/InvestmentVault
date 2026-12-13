@@ -8,6 +8,7 @@ sector: Data Center Power & Cooling
 ticker: BE
 source: "Synthesis — [[Website/2026-07-29 - Sustainability of AI Capex]] + BE Q2 2026 earnings/10-Q + Brookfield/Oracle/AEP deal disclosures + Hunterbrook short report (2026-07-08) + web research (2026-07-29)"
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 4526
 ---
 > [!question] 2026-08-16 → Addressed 2026-08-16
 > **Prompt:** *Who are the main competitors to Bloom Energy. Benchmark the technology / cost and functionality / and manufacturing volume capacity differences between each of these vendors. Also provide valuation and growth benchmark if these companies are listed.*

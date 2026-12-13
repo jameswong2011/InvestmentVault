@@ -8,6 +8,7 @@ sector: Building & Construction Software
 ticker: PCOR
 source: Multi-source synthesis — Procore FY24/Q1-26 filings, AIA Consensus Construction Forecast, ENR Top 400 contractor reports, sector competitive intelligence (Autodesk ACC, Trimble Viewpoint, SAP Industry Cloud), Davis CEO transition coverage, Datagrid acquisition rationale
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 5041
 ---
 > [!question] 2026-05-24 → Addressed 2026-05-24
 > **Prompt:** *What actual value is there to adding agentic AI to the workflows of a Procore customer. Doesnt the typical Procore customer deal with physical world problems where there cannot really be an end to end automation opportunity available in the software / digital twin of the construction site. Please critically evaluate this assumption.*

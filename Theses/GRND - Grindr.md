@@ -8,6 +8,7 @@ sector: Social Platforms & Digital Advertising
 ticker: GRND
 source: _Inbox WSB DD "The best setup in the market right now is a gay dating app" (2026-08-03) + multi-source web research (earnings, NINGI Research short report, FTC settlement, take-private filings)
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 13812
 ---
 
 # GRND — Grindr

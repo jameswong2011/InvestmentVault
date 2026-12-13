@@ -8,6 +8,7 @@ sector: Batteries & Energy Storage
 ticker: CATL
 source: Web research 2026-08-08 — CATL FY2025 annual report, H1 2026 interim results, SNE Research market-share data, company product disclosures, sell-side (UBS) notes; cross-read against vault Mental Models
 key_metrics_last_refreshed: 2026-11-26
+quartr_id: 14804
 ---
 > [!question] 2026-08-08 → Addressed 2026-08-08
 > **Prompt:** *What is the current share of revenues going to overseas customers? What is the tariff rates in each geography for CATL's products. What is the outlook on exports and tariffs going forward.*

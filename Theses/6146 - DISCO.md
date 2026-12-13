@@ -8,6 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: 6146
 source: vault synthesis — [[Sectors/Semiconductor Capital Equipment]] + [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]] + [[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]] + DISCO Q1 (Apr–Jun 2026) results (reported 2026-07-23) + Aug-2026 web research
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 15573
 ---
 
 # 6146 — DISCO

@@ -8,6 +8,7 @@ sector: Custom Silicon & Networking Semiconductors
 ticker: ALAB
 source: vault synthesis — [[Research/2026-08-06 - ALAB Astera Labs Switch Company Scorpio X - deep-dive]] + Astera Labs Q2 FY2026 results (reported 2026-08-04) + Aug-2026 web research
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 16457
 ---
 
 # ALAB — Astera Labs

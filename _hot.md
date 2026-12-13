@@ -1,20 +1,18 @@
 ---
 publish: false
-date: 2026-12-12
+date: 2026-12-13
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-12
+# Hot Cache — 2026-12-13
 
 ## Active Research Thread
 
-2026-12-11: Surface scan (unscoped, section-targeted, active book): top insight is that Broadcom's lease-end hardware guarantees ($1.5B → ~$50B by FY27 end, ~1.1× FCF) sit under ANT's ~$161.2B TPU finance-lease base load while Nscale's Nvidia guarantee never closed and NBIS has none; AVGO Q4 is unfiled. Next: `$ingest` AVGO Q4 → `$stress-test ANT` (NBIS control leg) before the 15 Dec lock-up; `$deepen BTC-CRYPTO` Triggers. [[Research/2026-12-11 - Insight Surface Scan]]
+2026-12-13: refreshed catalyst calendar — next 2 weeks = 7 catalysts across ANT, ORCL, MU, ONTO, MTN and PANW; 2 no-catalyst theses (IQE, LPKF) flagged for review. Dense week is 27-28 January: FOMC, META, LRCX, then 000660 and KLA.
 
-2026-12-12: 9-note Daily Intel sync (sync-2026-12-12-165958) extends the neocloud/ANT funding thread: Nvidia rent-not-sell for "regional" clouds (NBIS "seemingly" in scope), Broadcom's top-5 squeeze on neocloud demand, Nscale's February 2027 Monarch deadline, Model 7 pause, ANT unlock sizing, Trainium4 HBM, NET page insights, CRWD–ZS primary. Next: `/graph last`; reconcile ANT February unlock (~1.6B vs ~1.77B).
-
+*Previous 2026-12-12:* Neocloud and ANT funding thread: Monarch deadline, unlock sizing, Trainium4 HBM, Broadcom lease guarantees.
 *Previous 2026-12-11:* 10-note Daily Intel sync: Monarch pause, Meta take-or-pay backstop, Fed hike and classical ECC attack read to the BTC short.
 *Previous 2026-12-09:* [[Theses/SAIL - SailPoint]] created at medium conviction; verify paid cloud-suite renewals against bundled alternatives.
-*Previous 2026-12-09:* Portfolio scan flagged missing BTC triggers and divergent NBIS/ANT GPU pricing.
 
 ## Latest Sync
 
@@ -30,7 +28,7 @@ tags: [meta, hot-cache]
 
 - 2026-12-11 17:00 (sync-2026-12-11-170039): 10 Daily Intel notes; NBIS Monarch pause/Meta backstop/no Nvidia backstop/Fed, ANT Monarch slip, 000660 NAND contract, MRVL $33B, NET recap, PANW CVE — all unchanged; 5 sectors.
 <!-- 2026-12-12 (sync-2026-12-12-165958): hot-md-contract steps 1 and 4 — dropped oldest Sync Archive entry (2026-12-09 13:44); compressed the 2026-11-24..27 Open Questions cohorts to pointers. -->
-- 2026-12-09 17:07 (sync-2026-12-09-170712): 9 Daily Intel notes → 16 theses; ANT SpaceX bill, 000660 CXMT/YMTC, MRVL UALink exit, NBIS BIS IFR — all unchanged; 8 sectors, 3 macro.
+<!-- 2026-12-13 ($catalyst): hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-09 17:07). Step 2 dropped the oldest ART *Previous* (2026-12-09 portfolio scan). Soft cap still exceeded; cohorts older than 14 days were already pointers and RCC entries older than 30 days were already roster lines. -->
 <!-- 2026-12-11 (sync-2026-12-11-170039): ART new topic (outgoing line → *Previous*, 2 of max 5); step 1 (outgoing Latest Sync → one-line archive entry; prior provenance comment dropped). -->
 
 
@@ -182,6 +180,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
 ## Open Questions
+
+- [[LPKF - LPKF Laser & Electronics]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-13). Next company date is the 24 Mar 2027 annual report, eleven days outside the window, and the Jun-Oct 2026 order tests are already past.
 
 - **[sync 2026-12-12] Touches, none fired**: (1) Is NBIS inside Nvidia's "regional cloud provider" scope, and at what Rubin rental rate/term? (2) Does Nscale fund Monarch by February 2027 or does Anthropic re-source? (3) ANT February unlock: ~1.6B by 2 Feb (thesis) vs ~1.77B around earnings (TIKR)? (4) Trainium4 HBM split and price between SK hynix and Samsung; does Micron show 2027–28 HBM commitments on 17 Dec?
 

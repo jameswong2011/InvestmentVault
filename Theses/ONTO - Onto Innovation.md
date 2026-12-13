@@ -8,6 +8,7 @@ sector: Advanced Semi Metrology
 ticker: ONTO
 source: Onto Innovation Q1 2026 results (8-K + earnings call, May 5 2026) + FY2025/FY2024 results + vault synthesis ([[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]], [[Sectors/Advanced Semi Metrology]], [[Theses/KLA - KLA Corporation]]); web research 2026-06-22
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 6207
 ---
 > [!question] 2026-06-22 → Addressed 2026-06-22
 > **Prompt:** *What is the current share of CoPoS that ONTO has. Is its equipment uniquely qualified to do panel level process steps. How much could this business grow.*

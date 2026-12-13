@@ -9,6 +9,7 @@ ticker: LPKF
 fmp_symbol: LPK.DE
 source: LPKF Q1 2026 earnings call + AGM 4-Jun-2026 disclosures; cross-referenced against [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]], Intel/Samsung/TSMC glass-substrate roadmaps (Intel NEPCON Jan-2026, TSMC CoPoS C.C. Wei 2026 roadmap, Samsung-Absolics Sejong pilot)
 key_metrics_last_refreshed: 2026-12-10
+quartr_id: 13619
 ---
 > [!question] 2026-06-07 → Addressed 2026-06-07
 > **Prompt:** *Provide a more detailed engineering view into LIDE technology including any competing approaches that can achieve the same objective / why LIDE is the only solution feasible.*
