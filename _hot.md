@@ -8,11 +8,12 @@ tags: [meta, hot-cache]
 
 ## Active Research Thread
 
-2026-12-13: refreshed catalyst calendar — next 2 weeks = 7 catalysts across ANT, ORCL, MU, ONTO, MTN and PANW; 2 no-catalyst theses (IQE, LPKF) flagged for review. Dense week is 27-28 January: FOMC, META, LRCX, then 000660 and KLA.
+2026-12-14: surface scan (unscoped, incremental vs 11 Dec) — ACTIONABLE. Top insight: 000660 13 Dec refresh leaves a ~₩5T cushion (₩73T required vs ₩78T central; < a 6% server DRAM price cut) on a Full position at low conviction, first test MU FQ1 Fri 18 Dec 08:30 AEDT; ANT 303M-share lock-up 15 Dec has no supply trigger. Next: `$stress-test 000660`, `$stress-test ANT` (supply leg), `$stress-test NBIS` before ORCL 15 Dec 09:00. [[Research/2026-12-14 - Insight Surface Scan]]
 
+*Previous 2026-12-14:* event sweep — 6 highlights, top flag AVGO.
+*Previous 2026-12-13:* catalyst calendar refreshed — 7 near-term dates, IQE and LPKF flagged.
 *Previous 2026-12-12:* Neocloud and ANT funding thread: Monarch deadline, unlock sizing, Trainium4 HBM, Broadcom lease guarantees.
 *Previous 2026-12-11:* 10-note Daily Intel sync: Monarch pause, Meta take-or-pay backstop, Fed hike and classical ECC attack read to the BTC short.
-*Previous 2026-12-09:* [[Theses/SAIL - SailPoint]] created at medium conviction; verify paid cloud-suite renewals against bundled alternatives.
 
 ## Latest Sync
 
@@ -27,6 +28,7 @@ tags: [meta, hot-cache]
 ## Sync Archive
 
 - 2026-12-11 17:00 (sync-2026-12-11-170039): 10 Daily Intel notes; NBIS Monarch pause/Meta backstop/no Nvidia backstop/Fed, ANT Monarch slip, 000660 NAND contract, MRVL $33B, NET recap, PANW CVE — all unchanged; 5 sectors.
+<!-- 2026-12-14 ($event-sweep): hot-md-contract step 5 roster-compressed RCC entries older than 30 days (2026-11-13, 2026-11-09, 2026-11-05). Step 4 pointer-compressed Open Questions older than 14 days (2026-11-29 MRVL/KLA, 2026-11-23 INTU and CBRS event sweeps, 2026-11-21 LRCX). Steps 1–2 already applied 2026-12-13; soft cap still exceeded, under hard cap. -->
 <!-- 2026-12-12 (sync-2026-12-12-165958): hot-md-contract steps 1 and 4 — dropped oldest Sync Archive entry (2026-12-09 13:44); compressed the 2026-11-24..27 Open Questions cohorts to pointers. -->
 <!-- 2026-12-13 ($catalyst): hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-09 17:07). Step 2 dropped the oldest ART *Previous* (2026-12-09 portfolio scan). Soft cap still exceeded; cohorts older than 14 days were already pointers and RCC entries older than 30 days were already roster lines. -->
 <!-- 2026-12-11 (sync-2026-12-11-170039): ART new topic (outgoing line → *Previous*, 2 of max 5); step 1 (outgoing Latest Sync → one-line archive entry; prior provenance comment dropped). -->
@@ -69,12 +71,12 @@ tags: [meta, hot-cache]
 - **2026-11-15 13:38 flags (not crossed, sync-2026-11-15-133815):** NVDA ⚠️ conviction drift — 4/5 recent Log entries headwinds (threshold 3/5, post-stress-test suppression: no; no reaffirm anchor); no Conviction Triggers section; reassess or `/status NVDA reaffirm`. SEMIVISION note's pressure on Insight #1 (CUDA moat as self-perpetuating) surfaced for reconciliation, not merged.
 - **2026-11-14 17:06 flags (not crossed, sync-2026-11-14-165811):** NVDA ⚠️ conviction drift — 3/5 recent Log entries headwinds (threshold 3/5, post-stress-test suppression: no); no Conviction Triggers section; reassess or `/status NVDA reaffirm`. NBIS HIGH leg 2 (≥$8B 2026 exit ARR) effectively failed (>$7B only by Feb 2027, ARR guidance retired) — re-spec recommended, not applied; LOW leg 1 / CLOSE leg 1 closer via the Vineland tranche split, unscored (no MW). AMD LOW leg 1 directionally defused by an unaudited AMD-run benchmark, not resolved. No conviction or status changes.
 - **2026-11-14 13:37 flags (not crossed, sync-2026-11-14-133647):** CBRS ⚡ LOW 'OpenAI recognition slips two consecutive quarters' touched by the admitted OpenAI tranche delay (back on schedule 2H27), not fired. NVDA strict drift window now 2/5 headwinds; the 13 Nov 5/5 flag remains unacknowledged (`/status NVDA reaffirm` not applied).
-- **2026-11-13 17:01 flags (not crossed, sync-2026-11-13-170111):** NBIS HIGH leg 2 (exit ARR ≥$8B) pressured by '>$7B by February'; recommendation (not applied) to re-key it to contracted power delivered or revenue run-rate. HIGH leg 1 untestable (no MW printed); LOW margin leg not fired (~47%); LOW dilution leg live into 2027. AMAT LOW China leg touched, not fired. 000660 HIGH HBM4E sole-source leg touched LOW-direction. NVDA ⚠️ headwind drift flag from 13:32 stands (strict last-5 window now 2/5 after supportive Samsung/KCS/Nebius entries, but 6 of today's 9 entries are headwinds); `/status NVDA reaffirm` still recommended. No conviction/status field changed.
-- **2026-11-13 flags (not crossed):** NVDA ⚠️ conviction drift — 5/5 recent Log entries headwinds (threshold 3/5, post-stress-test suppression: no) after the Huang-exit notes; no `## Conviction Triggers` section to fire. Reassess, or `/status NVDA reaffirm [rationale]`. 000660 LOW (HBM price −10% YoY) and AMD LOW (CoWoS <12%) touched in the opposite direction, not fired; NBIS/CRWV funding legs touched as risk direction only.
+- **2026-11-13 17:01 — flags only (NBIS, AMAT, 000660, NVDA touched; none actioned)** → roster-compressed 2026-12-14; see thesis §Log + body.
+- **2026-11-13 — flags only (NVDA drift, 000660, AMD, NBIS, CRWV touched; none actioned)** → roster-compressed 2026-12-14; see thesis §Log + body.
 
-- **2026-11-09 flags (not crossed):** CRDO 📈 positive drift 4/5 supportive since 1 Nov (DSP-share read-across plus Avicena two-sided) — reassess or `/status CRDO reaffirm`; CRDO → LOW (optical GM <64%) evidence-touched by the uLED 5–10 m challenger, not fired.
+- **2026-11-09 — flags only (CRDO positive drift; optical-GM leg touched, not actioned)** → roster-compressed 2026-12-14; see thesis §Log + body.
 
-- **2026-11-05 flags (not crossed):** 6981 HIGH leg (95%+ utilisation through FY2027) challenged by SEMCO's H1 2027 peak date, not fired; MRVL no leg fires (LOW #3 names LPO, IA names rival DSPs; suggest a trigger for Innolight/Eoptolink qualifying a non-Marvell 1.6T DSP as primary); 000660 HIGH (≥60% Rubin) context-touched, no allocation. ⚠️ LITE drift persists (deal-driven headwinds; `$status LITE reaffirm` to acknowledge). No conviction/status change.
+- **2026-11-05 — flags only (6981, MRVL, 000660 touched; LITE drift flagged; none actioned)** → roster-compressed 2026-12-14; see thesis §Log + body.
 - **2026-11-03 — flags only (AEHR, MRVL, SPCX, NBIS, ORCL touched; LITE/META drift flagged; none fired)** → roster-compressed 2026-12-05; see thesis §Log + body.
 - **2026-11-02 (eve) — flags only (NBIS, CRWV, 000660 touched; none fired)** → roster-compressed 2026-12-05; see thesis §Log + body.
 - **2026-11-02 — flags only (MRVL, 000660, INTC, 6981 touched; none fired)** → roster-compressed 2026-12-05; see thesis §Log + body.
@@ -181,6 +183,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- **[surface 2026-12-14] Full-position tests with no written rule**: (1) Does MU FQ1 (18 Dec) show server DRAM contract prices still rising, or does it start to close 000660's ~₩5T cushion (₩60T size-recheck rule)? (2) ANT February unlock: ~1.6B (thesis) vs ~1.77B (TIKR) — reconcile against the 424B4 and draft a supply trigger. (3) Does Russell entry add to the ~$12.7B Nasdaq-100 bid? (4) Is NBIS in Nvidia's 'regional cloud provider' title-retention scope? [[Research/2026-12-14 - Insight Surface Scan]]
+
 - [[LPKF - LPKF Laser & Electronics]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-13). Next company date is the 24 Mar 2027 annual report, eleven days outside the window, and the Jun-Oct 2026 order tests are already past.
 
 - **[sync 2026-12-12] Touches, none fired**: (1) Is NBIS inside Nvidia's "regional cloud provider" scope, and at what Rubin rental rate/term? (2) Does Nscale fund Monarch by February 2027 or does Anthropic re-source? (3) ANT February unlock: ~1.6B by 2 Feb (thesis) vs ~1.77B around earnings (TIKR)? (4) Trainium4 HBM split and price between SK hynix and Samsung; does Micron show 2027–28 HBM commitments on 17 Dec?
@@ -206,7 +210,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **[sync 2026-11-30 17:10] Allocation terms, Korea levers, 2028 deck**: (1) Does Nvidia's reported neocloud reclaim clause appear in any NBIS/CRWV filing or call language? (2) Does Huang's 3 Dec Senate testimony bring a vendor KYC commitment? (3) Does Micron's 17 Dec FQ1 bit outlook side with Goldman's 2028 −19% or with the 2H28-tight supply read? (4) Does TVA file the Colossus 2 500 kV capacity as firm or curtailable?
 - **CRWD event sweep (2026-11-30):** HIGH Flex new-logo leg not printed (re-Flex above 20% of customers is the analyst's question, not adopted; Burt's figure is nearly 900 Flex customers, up 3.5x). ARR +27% is one quarter, not through Q2. LOW and CLOSE unfired on this extract (no new incident, DBNR absent). The OQ megadeal test is what Kurtz named: network security and zero-trust SASE. Test = `$transcript CRWD --event 739395`. [theses: CRWD, PANW]
 - **WTC event sweep (2026-11-30):** second-forwarder LOW leg (described in §Mental Models; no formal Conviction Triggers section) not named. CargoWise +11% through October is the organic question, still under the old 14–21% band, and the shareholder's 12–21% reading is not a management sentence. Test = `$transcript WTC --event 768886`. [theses: WTC]
-- 2026-11-29 (sync): MRVL / KLA — does the 2 Dec AEDT MRVL print give a CoWoS allocation and Google custom-HBM/SerDes read vs MediaTek, and does the final MATCH text (NDAA conference) cover servicing of installed inspection/metrology tools?
+- MRVL / KLA questions (2026-11-29 cohort, 15 days old) — see [[Theses/MRVL - Marvell Technology]] §Outstanding Questions and [[Theses/KLA - KLA Corporation]] §Outstanding Questions. [theses: MRVL, KLA]
 - questions [theses: NBIS, SPCX, 285A, SNDK, 000660, NVDA] (2026-11-27 cohort, 15 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
 - questions [theses: NBIS, SPCX, 285A, SNDK, 6857, NVDA] (2026-11-26 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
 - questions [theses: NVDA, NBIS, 000660, MU, SNDK, GLD] (2026-11-25 cohort, 17 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
@@ -216,13 +220,13 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 - What catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-11-22; merged 2026-12-02) [theses: [[INTU - Intuit]], [[AIXA - Aixtron]], [[CRCL - Circle Internet Group]], [[DUOL - Duolingo]], [[IQE - IQE]], [[CSGP - CoStar Group]], [[HIMS - Hims & Hers Health]], [[EINK - E Ink Holdings]], [[BTC-CRYPTO - Bitcoin & Digital Assets]]]
 
-- **INTU event sweep (2026-11-23):** LOW Mailchimp leg named. Signed sale to Bending Spoons ($3.68bn, early calendar 2027) with a stated redeployment: FY27 buybacks on the Quartr summary, and an AI-native lead-to-cash rebuild inside QuickBooks on the Q&A. Credit Karma +9% is one quarter of the two-quarter below-10% leg. FY27 guide 8–9% is not an FY2028 guide. Test = `$transcript INTU --event 738751`. [theses: INTU]
-- **CBRS event sweep (2026-11-23):** LOW OpenAI-slip leg named. Largest customer, and the interviewer records sequential growth from Q2 to Q3 and again in Q4. HIGH OpenAI-revenue, UAE-concentration and cloud-gross-margin legs are not measured in dollars on this interview. Test = `$transcript CBRS --event 801300`. [theses: CBRS, AMD]
+- INTU event sweep (2026-11-23 cohort, 21 days old) — see [[Theses/INTU - Intuit]] §Outstanding Questions. [theses: INTU]
+- CBRS event sweep (2026-11-23 cohort, 21 days old) — see [[Theses/CBRS - Cerebras Systems]] §Outstanding Questions. [theses: CBRS, AMD]
 
 - questions (2026-11-22 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
 
 - questions (2026-11-21 cohort, 17 days old) — see relevant thesis §Outstanding Questions / prior surface and sync notes.
-- 2026-11-21 (sync): LRCX drift 3/5 — reassess whether 2027 NAND WFE and China enforcement are one theme or two. [theses: LRCX]
+- LRCX questions (2026-11-21 cohort, 23 days old) — see [[Theses/LRCX - Lam Research]] §Outstanding Questions. [theses: LRCX]
 
 - **[surface 2026-11-20] Contract terms and supply caps (4 items)** → pointer only (compressed 2026-12-05, 15d); see [[Research/2026-11-20 - Insight Surface Scan]] and [[Theses/000660 - SK Hynix]] / [[Theses/SNDK - SanDisk]] / [[Theses/LRCX - Lam Research]] / [[Theses/NBIS - Nebius Group]] §Outstanding Questions.
 - **[surface 2026-11-19] Post-print NVDA (4 items; Q3 SpaceX minimums merged into the 2026-12-05 ANT entry)** → pointer only (compressed 2026-12-05, 16d); see [[Theses/NVDA - Nvidia]] + [[Theses/000660 - SK Hynix]] §Outstanding Questions.
