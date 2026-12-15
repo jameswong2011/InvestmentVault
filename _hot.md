@@ -1,33 +1,35 @@
 ---
 publish: false
-date: 2026-12-13
+date: 2026-12-15
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-13
+# Hot Cache — 2026-12-15
 
 ## Active Research Thread
 
-2026-12-14: surface scan (unscoped, incremental vs 11 Dec) — ACTIONABLE. Top insight: 000660 13 Dec refresh leaves a ~₩5T cushion (₩73T required vs ₩78T central; < a 6% server DRAM price cut) on a Full position at low conviction, first test MU FQ1 Fri 18 Dec 08:30 AEDT; ANT 303M-share lock-up 15 Dec has no supply trigger. Next: `$stress-test 000660`, `$stress-test ANT` (supply leg), `$stress-test NBIS` before ORCL 15 Dec 09:00. [[Research/2026-12-14 - Insight Surface Scan]]
+2026-12-15: surface scan (unscoped, section-targeted, incremental vs 14 Dec) — [[Research/2026-12-15 - Insight Surface Scan]]. Top insight: ORCL Q2 defers ~$110B of outlay via customer prepay ($40B), customer-provided hardware ($45B) and vendor finance ($25B) — the largest landlord moving to hardware it does not own, read into NBIS's CLOSE collateral leg; NET's $8.6B / 7-yr frontier-lab compute deal (~$1.15B Q4 capex) turns a cyber hedge into a compute landlord with no Triggers; FT $98B Broadcom-arranged chip debt for ANT vs thesis $63B SPV as the 303M tranche trades Wed 01:30 AEDT. Next: `$stress-test ANT` (supply + financing), `$transcript ORCL --event 749603` → `$stress-test NBIS`, `$stress-test 000660` before MU Fri 18 Dec 08:30, `$transcript NET --event 837534` → `$deepen NET`.
 
+*Previous 2026-12-15:* 9-note Daily Intel sync — ANT unlock vs 18 Dec auction, NBIS index seat kept, 000660 buyback end, PANW Applied Compute, NET Belgium exit.
+*Previous 2026-12-14:* surface scan — 000660 ₩5T cushion vs MU FQ1, ANT lock-up week.
 *Previous 2026-12-14:* event sweep — 6 highlights, top flag AVGO.
 *Previous 2026-12-13:* catalyst calendar refreshed — 7 near-term dates, IQE and LPKF flagged.
 *Previous 2026-12-12:* Neocloud and ANT funding thread: Monarch deadline, unlock sizing, Trainium4 HBM, Broadcom lease guarantees.
-*Previous 2026-12-11:* 10-note Daily Intel sync: Monarch pause, Meta take-or-pay backstop, Fed hike and classical ECC attack read to the BTC short.
 
 ## Latest Sync
 
-- **NBIS**: Nvidia keeps title on Rubin for regional clouds; Broadcom top-5 demand squeeze (Risks); Nscale Feb 2027 deadline (Catalysts); touches CLOSE GPU-collateral + LOW margin legs (none fired) — unchanged
-- **ANT**: Model 7 rollout pause (Risks); Feb 2027 Nscale deadline, Amazon Q4 mark, ~1.77B Feb unlock (Catalysts); unlock count vs thesis flagged — unchanged
-- **000660**: Trainium4 HBM4/4E dual-source talks (Catalysts + Risks); LOW pricing-leg mechanism touch — unchanged (low)
-- **NET / PANW**: page insights default-on 15 Jan 2027 (Risks + Catalysts); CRWD–ZS ends PANW platform scarcity (Risks + Catalysts) — unchanged
-- **MRVL**: $1B CY27 scale-up optics run rate, Log/RR only — unchanged; **NVDA**: rent-not-sell Risks bullet — unchanged
-- **Log/RR only**: AVGO, COHR, CRDO, CRWD, CRWV, IREN, LITE, META, MU, SPCX, TSM
-- **Sectors** (8, Tier B): Neoclouds, Frontier AI Labs, DRAM & HBM, Optical, Custom Silicon, Cybersecurity, Compute, Foundries. **Macro** (3): Datacenter Financing, AI Supply-Demand, Agentic Internet
+- **ANT**: 15 Dec unlock vs ~$12.7B passive bid at the 18 Dec auction (Catalysts); quiet-period catalyst resolved (Tier A); lock-up schedule unreconciled 1.31B/1.6B/1.77B (Risks) — unchanged
+- **NBIS**: Nasdaq-100 seat kept, next-review deletion risk (Catalysts); vendor guarantees ≠ backlog quality (Risks) — unchanged
+- **000660**: buyback bid ends + China 2035 LTAs at policy mercy (Risks rows); JPM 1H27 peak (Catalysts row); HBM 44/35/21 Log only, LOW Rubin trigger not met — unchanged (low)
+- **PANW / NET**: Applied Compute $4.5B (Catalysts + Risks); Belgium 1.1.1.1 exit 2 Jan (Catalysts + Risks) — unchanged
+- **Log/RR only**: MU (📈 positive-drift flag 3/5), NVDA, CRWV, SNDK + 285A (cross-thesis NAND −23% 2028 signal), CRWD, IREN, SPCX
+- **Sectors** (5): DRAM & HBM (Tier A share paragraph), NAND, Frontier AI Labs, Neoclouds, Cybersecurity. **Macro**: none
 
 ## Sync Archive
 
+- 2026-12-12 17:00 (sync-2026-12-12-165958): 9 Daily Intel notes; NBIS Rubin title/Broadcom top-5/Nscale Feb deadline, ANT Model 7 pause + ~1.77B Feb unlock, 000660 Trainium4 HBM, NET page insights, PANW CRWD–ZS — all unchanged; 8 sectors, 3 macro.
 - 2026-12-11 17:00 (sync-2026-12-11-170039): 10 Daily Intel notes; NBIS Monarch pause/Meta backstop/no Nvidia backstop/Fed, ANT Monarch slip, 000660 NAND contract, MRVL $33B, NET recap, PANW CVE — all unchanged; 5 sectors.
+<!-- 2026-12-15 (sync-2026-12-15-165809): ART new topic (outgoing line → *Previous*, 5 of max 5); outgoing Latest Sync archived as one line (2 of max 3). Soft cap still exceeded, under hard cap. -->
 <!-- 2026-12-14 ($event-sweep): hot-md-contract step 5 roster-compressed RCC entries older than 30 days (2026-11-13, 2026-11-09, 2026-11-05). Step 4 pointer-compressed Open Questions older than 14 days (2026-11-29 MRVL/KLA, 2026-11-23 INTU and CBRS event sweeps, 2026-11-21 LRCX). Steps 1–2 already applied 2026-12-13; soft cap still exceeded, under hard cap. -->
 <!-- 2026-12-12 (sync-2026-12-12-165958): hot-md-contract steps 1 and 4 — dropped oldest Sync Archive entry (2026-12-09 13:44); compressed the 2026-11-24..27 Open Questions cohorts to pointers. -->
 <!-- 2026-12-13 ($catalyst): hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-09 17:07). Step 2 dropped the oldest ART *Previous* (2026-12-09 portfolio scan). Soft cap still exceeded; cohorts older than 14 days were already pointers and RCC entries older than 30 days were already roster lines. -->
@@ -182,6 +184,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
 ## Open Questions
+
+- **[surface 2026-12-15] Financing form, not demand**: (1) Who is NET's $8.6B frontier-lab counterparty, is it take-or-pay with prepayment, and how is the ~$2.3B capex funded against $5.1B cash? (2) Does ORCL's $45B customer-provided hardware signal that NBIS's next fleets are customer- or vendor-titled (CLOSE GPU-collateral leg)? (3) Does the FT's $98B Broadcom-arranged chip debt for Anthropic reconcile to the thesis's ~$43B peak on a $63B SPV? (4) Is Samsung's HBM4E pull-forward to March 2027 real, and does it move Rubin Ultra allocation toward 000660's LOW trigger?
 
 - **[surface 2026-12-14] Full-position tests with no written rule**: (1) Does MU FQ1 (18 Dec) show server DRAM contract prices still rising, or does it start to close 000660's ~₩5T cushion (₩60T size-recheck rule)? (2) ANT February unlock: ~1.6B (thesis) vs ~1.77B (TIKR) — reconcile against the 424B4 and draft a supply trigger. (3) Does Russell entry add to the ~$12.7B Nasdaq-100 bid? (4) Is NBIS in Nvidia's 'regional cloud provider' title-retention scope? [[Research/2026-12-14 - Insight Surface Scan]]
 

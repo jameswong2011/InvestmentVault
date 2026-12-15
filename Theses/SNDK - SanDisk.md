@@ -474,6 +474,7 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - [[Research/2026-12-08 - 285A 000660 - Kioxia Shares Surge on Buyback US Listing Plans - news]] — Investing.com 8 Dec: Kioxia buyback + US ADS listing plan; a second US-listed NAND name next to SanDisk
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
 - [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]] — The Inference 10 Dec: BOK projects a record ₩363T of 2026 unspent cash at Samsung + SK hynix (~8× 2025) and calls low payouts structural; Hynix payout 0.4% → 8.4%, ₩14T Q3 payout; buyback ~700k shares/day; Nov NAND contract ~−8%; 2027 capex est. ~₩62.4T (plan due late January)
+- [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 
 ## Log
 ### 2026-12-10
@@ -873,3 +874,5 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 
 ### 2026-12-11
 - Cross-thesis signal via [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]]: NAND contract-pricing assumption contradicted by 000660 evidence — benchmark NAND contract ~−8% in November (first drop in nearly two years), TrendForce flat to −5% for early 2027, Bernstein nearly halving memory targets. Review §Risks/§Bear Case.
+### 2026-12-15
+- Cross-thesis signal via [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]: 'NAND has no downside risk' (Sandisk investor update) contradicted by 000660-sourced JPMorgan evidence — NAND −23% in 2028 after a 1H27 peak, with only >40% of NAND bits under LTA versus >50% for DRAM. Review §Risks/§Bear Case.

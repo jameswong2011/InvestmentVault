@@ -941,6 +941,7 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - [[Research/2026-12-08 - 285A 000660 - Kioxia Shares Surge on Buyback US Listing Plans - news]] — Investing.com 8 Dec: Kioxia ¥2.2T buyback (≈13% of float est.) partly feeding a US ADS; SK hynix biggest shareholder
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Bernstein (chatter) expects NAND prices to peak within six months and DRAM within twelve, gradual decline from 2028; Micron downgraded [1×: Seoul Economic Daily]
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
+- [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 
 ## Log
 
@@ -1250,3 +1251,5 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - Sector review: November wafer contract declines are observed; enterprise contract repricing remains the transmission test.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Bernstein's six-month NAND peak call added as a forecast; the observed-contract transmission test is unchanged.
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]]: YMTC wafer input to pass SK hynix by Q4 2027 — Chinese NAND section updated (Tier A, snapshot). Cross-thesis: SNDK 'structural margin' contradicted on timing (Log appended); 285A enterprise insulation validated for now.
+### 2026-12-15
+- [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]: JPMorgan forecasts NAND −23% in 2028 after a 1H27 peak, with only >40% of NAND bits under LTA. Cross-thesis: contradicts SNDK's 'no downside risk' framing and 285A's LTA-pricing durability (Tier B peer Log entries appended).

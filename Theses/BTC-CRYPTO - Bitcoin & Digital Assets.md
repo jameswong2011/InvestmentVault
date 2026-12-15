@@ -339,6 +339,7 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 
 ## Related Research
 
+- [[Research/2026-12-15 - BTC-CRYPTO - Stress Test]]
 - [[Research/2025-11-24 - BTC - Quantum Computing Threat to Bitcoin Security]]: Shor's algorithm ECDSA timeline, Grover's SHA-256 analysis, mitigation strategies (Grok)
 - [[Research/2025-12-26 - ETH - Gemini Stablecoins Ecosystem Canvas]]: Comprehensive Ethereum institutional dynamics, stablecoin ecosystem, L2 scaling, valuation models (Gemini)
 - [[Research/2026-03-20 - Crypto - Gemini Trading Infrastructure Canvas]]: CLOB/AMM hybrid architectures, MEV strategies, DeFi infrastructure design (Gemini)
@@ -442,3 +443,4 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 ### 2026-12-11
 - [[Research/2026-12-09 - MACRO BTC NBIS - Federal Reserve Lifts Key Rate a Quarter Point - news]]: Fed hiked to ~4.1% with a 4.6% end-2027 median — falsifies the Catalysts 'Fed rate cuts, 100bps through 2026' row and the matching Bull Case driver for the horizon (flagged for rewrite); supports the book's BTC short on the liquidity leg; ETF-absorption risk to the short untouched — no Conviction Triggers section — new Catalysts row — conviction unchanged.
 - [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]]: Anthropic's AI-found classical ECC attack (hundreds of millions to billions; curves undisclosed) moves the signature clock from quantum hardware to nation-state budgets; 10 developers propose a SHRINCS/P-521 output — challenges the 3–5 year CRQC timing premise and supports the short's confidence channel; secp256k1 not confirmed affected — new Risks row — conviction unchanged.
+- Stress test [[Research/2026-12-15 - BTC-CRYPTO - Stress Test]]: confirmed sev 4 (first test) — Full short has no short thesis or cover rule; price below realized $51.8k; PQ signature proposals due end-Jan 2027. Portfolio: [[Research/2026-12-15 - Portfolio - Monthly Stress Test]]. Conviction/status untouched.

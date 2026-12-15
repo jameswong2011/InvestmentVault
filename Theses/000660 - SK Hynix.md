@@ -227,6 +227,7 @@ At 30% of Q3 server pricing, 60% of graphics pricing and 32% of NAND pricing, th
 | FY26 results through annual dividend payment | Actual dividend, shares cancelled, employee allocation, net cash and 2027 equipment budget | Reconcile the remaining ~₩35.4T to board decisions. Separate flexible construction from tools whose delivery cannot be deferred. |
 | H1 2027 | First renewals after the spot correction, custom HBM4E approvals and customer acceptance of shorter versus taller stacks | Compare realised price per bit at an equivalent specification, supplier share and the cost of assembly. A second design award at a lower return per wafer weakens the customisation case. |
 | H2 2027 through 2028 | Trainium4 production sourcing, Yongin and Samsung P5 productive capacity, CXMT customer deployments, YMTC enterprise qualification | Count accepted systems and good bits rather than design announcements, installed wafer starts or a supplier’s internal yield target. |
+| 17 Dec 2026 to 1H27 (added 2026-12-15) | Completion of the ₩20T buyback (~15–16 Dec), then JPMorgan's dated price peak in 1H27 with 2028 conventional DRAM −10%, NAND −23% and HBM ASP +15% `[1×: JPMorgan via BigGo]` | Foreign net flows in the first sessions without the company bid; then whether LTA-plus-HBM earnings hold through the first contract downturn ([[Research/2026-12-14 - 000660 - SK Hynix Roughly 15 Billion Buyback to End Early Testing Market Buying - news]]; [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]). |
 
 ## Risks
 
@@ -249,6 +250,8 @@ At 30% of Q3 server pricing, 60% of graphics pricing and 32% of NAND pricing, th
 | A shift from GPUs to custom accelerators at unchanged total spending | HBM demand can survive, but the new buyer may obtain better terms. | [[Theses/MRVL - Marvell Technology]] can gain design work; [[Theses/NBIS - Nebius Group]] may experience weaker demand for a particular GPU fleet. |
 | A supply-led memory price correction | Margins fall before depreciation rolls off. | Cheaper future hardware can benefit Nebius and [[Theses/ANT - Anthropic]] if usage holds, but repricing existing capacity can hurt the former before replacement costs fall. |
 | End demand disappoints or financing delays deployments | Additional server orders, HBM deliveries and enterprise SSDs can all weaken. | Nebius utilisation, Anthropic monetisation and Marvell programme timing can deteriorate together. [[Macro & Technology/Sustainability of AI Capex]] |
+| Buyback bid ends (added 2026-12-15) | The ₩20T program absorbed 23.69% of 7–11 Dec volume (~₩815.5B/day) and still met an 8.12% fall on 11 Dec; foreigners net sold ₩2.96T in a week, and only about half of repurchased shares are slated for cancellation `[1×: tradingkey.com]` ([[Research/2026-12-14 - 000660 - SK Hynix Roughly 15 Billion Buyback to End Early Testing Market Buying - news]]). | Turnover and foreign net flows after completion; date and size of the next program against the ~₩35.4T still required for the ₩100T framework. |
+| China LTAs at policy mercy (added 2026-12-15) | Alibaba, Tencent and ByteDance reportedly seek server-DRAM agreements to 2035 `[1×: KeyBanc via TIKR]`; the ~24.6% China revenue share then depends on US export policy, and a decade-long fixed or capped price could become a ceiling in a tight market ([[Research/2026-12-14 - 000660 - Alibaba Tencent ByteDance Pursuing SK Hynix Memory Deals Into 2035 per KeyBanc - news]]). | A signed 2030+ LTA and its price terms; any US rule on DDR5/LPDDR5X sales to Chinese hyperscalers; volume shifting to CXMT. |
 
 At exactly 25% exposure the 46.5% local equity downside in the bear case costs roughly 11.6 percentage points of net asset value before currency, changes in sizing and the rest of the portfolio. The table supplies a size band, not an exact weight. The defence therefore depends on the cause of cheaper memory; a change in the winning accelerator architecture offers considerably more protection than a decline in total server installations.
 
@@ -300,6 +303,7 @@ These are additional research checks for 2027–28, not retrospective changes to
 
 ## Related Research
 
+- [[Research/2026-12-15 - 000660 - Stress Test]]
 Source annotations are historical, arranged by publication month. For the current estimates see [[#Key Metrics]]; for allocation and qualification evidence see [[#Conviction Triggers]].
 
 ### Sector and company links
@@ -715,6 +719,10 @@ Source annotations are historical, arranged by publication month. For the curren
 - [[Research/2025-11-27 - Semis - Gemini HBM4 Market Canvas]]: HBM market sizing, vendor-share trajectories 2024-2030
 - [[Research/2025-11-27 - HBM4 Breakthroughs and Yields]]: HBM3E/HBM4 yield benchmarks across vendors
 - [[Research/2025-11-01 - DRAM HBM Competitive Dynamics]]: SK Hynix 2025 Op profit record, 1c DRAM capacity trajectory
+- [[Research/2026-12-14 - 000660 - SK Hynix Roughly 15 Billion Buyback to End Early Testing Market Buying - news]] — TradingKey 14 Dec: SK hynix's ₩20T buyback set to complete as early as 15–16 Dec (Seoul); the program was 23.69% of 7–11 Dec volume (~₩815.5B/day) yet the stock fell 8.12% on 11 Dec; foreigners net sold ₩2.96T in a week; only ~half of repurchased shares slated for cancellation.
+- [[Research/2026-12-14 - 000660 MU NVDA - SK Hynix HBM Crown Looks Less Secure as Samsung Closes the Gap - news]] — BusinessKorea/Counterpoint 13–14 Dec: Q3 2026 HBM revenue share SK hynix 44%, Samsung 35%, Micron 21%; SK hynix's lead fell from 33 to 9 points YoY and 8 points QoQ (58→52→44); Counterpoint expects Samsung's share to keep rising as HBM4 scales; no HBM4-only split.
+- [[Research/2026-12-14 - 000660 - Alibaba Tencent ByteDance Pursuing SK Hynix Memory Deals Into 2035 per KeyBanc - news]] — TIKR/KeyBanc 14 Dec: Alibaba, Tencent and ByteDance reportedly negotiating server-DRAM supply agreements with SK hynix and Samsung running as far as 2035 (vs 3–5-year norm); China entities ~24.6% of SK hynix revenue; Chinese order cuts read as an export-policy supply limit, not a demand fade; price terms unknown.
+- [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 
 ## Log
 ### 2026-12-10
@@ -1349,3 +1357,9 @@ Source annotations are historical, arranged by publication month. For the curren
 
 ### 2026-12-13
 - Full thesis refresh: Q3 server DRAM supplied ~61% of incremental sales; ₩73T required annual cash from 2029 at a 12% hurdle — conviction unchanged (low), contract floors untested.
+### 2026-12-15
+- [[Research/2026-12-14 - 000660 - SK Hynix Roughly 15 Billion Buyback to End Early Testing Market Buying - news]]: ₩20T buyback completes ~15–16 Dec after absorbing 23.69% of volume without stopping an −8.12% day; ~₩815.5B/day bid leaves as foreigners net sell — new Risks row; capital return is a flow cushion, not a floor — conviction unchanged (low).
+- [[Research/2026-12-14 - 000660 MU NVDA - SK Hynix HBM Crown Looks Less Secure as Samsung Closes the Gap - news]]: Counterpoint Q3 HBM share 44/35/21 (lead 33→9 pts YoY) is already in the 13 Dec refresh — Trigger touch (flag only): LOW trigger (Samsung >35% of Rubin allocation) still not met, global revenue share is not Rubin allocation — conviction unchanged.
+- [[Research/2026-12-14 - 000660 - Alibaba Tencent ByteDance Pursuing SK Hynix Memory Deals Into 2035 per KeyBanc - news]]: Chinese hyperscalers reportedly seek DRAM LTAs to 2035 — demand intact, supply a US-policy variable; extends visibility only if price floors exist — new Risks row — Trigger touch (flag only): LTA coverage beyond 2028 / China export exposure — conviction unchanged.
+- [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]: JPMorgan dates the price peak to 1H27 with a shallow 2028 (DRAM −10%, NAND −23%, HBM ASP +15%) and LTAs >50% of DRAM bits as a floor — new Catalysts row; the test becomes LTA-plus-HBM earnings through 2H27–2028 — Trigger touch (flag only): price-peak timing/LTA durability — conviction unchanged.
+- Stress test [[Research/2026-12-15 - 000660 - Stress Test]]: confirmed sev 4 (↑3→4) — Full weight at low conviction; Counterpoint Q3 HBM share 44/35/21 (gap 9 pts), Samsung at the 35% LOW line; forward-review rows are not firing rules. Portfolio: [[Research/2026-12-15 - Portfolio - Monthly Stress Test]]. Conviction/status untouched.
