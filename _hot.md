@@ -9,6 +9,7 @@ tags: [meta, hot-cache]
 ## Active Research Thread
 
 2026-12-15: surface scan (unscoped, section-targeted, incremental vs 14 Dec) — [[Research/2026-12-15 - Insight Surface Scan]]. Top insight: ORCL Q2 defers ~$110B of outlay via customer prepay ($40B), customer-provided hardware ($45B) and vendor finance ($25B) — the largest landlord moving to hardware it does not own, read into NBIS's CLOSE collateral leg; NET's $8.6B / 7-yr frontier-lab compute deal (~$1.15B Q4 capex) turns a cyber hedge into a compute landlord with no Triggers; FT $98B Broadcom-arranged chip debt for ANT vs thesis $63B SPV as the 303M tranche trades Wed 01:30 AEDT. Next: `$stress-test ANT` (supply + financing), `$transcript ORCL --event 749603` → `$stress-test NBIS`, `$stress-test 000660` before MU Fri 18 Dec 08:30, `$transcript NET --event 837534` → `$deepen NET`.
+2026-12-16: surface scan (incremental vs 15 Dec) — [[Research/2026-12-16 - Insight Surface Scan]]. Top insight: the 15 Dec stress test puts all four Full positions at sev 4 on missing rules, not broken prints; ANT schedule now reconciled (next 303M 5 Jan; ~1.7B tranche lands before HIGH/LOW resolve); MU +16.3% vs SMH while 000660 −5.9% before Fri 08:30 print; ClickHouse $25B mark (~$5.5–6.25B NBIS stake) vs $6–11B unfunded 2027 capex. Next: `$deepen ANT` before Sat 19 Dec 08:00, `$deepen 000660` before MU.
 
 *Previous 2026-12-15:* 9-note Daily Intel sync — ANT unlock vs 18 Dec auction, NBIS index seat kept, 000660 buyback end, PANW Applied Compute, NET Belgium exit.
 *Previous 2026-12-14:* surface scan — 000660 ₩5T cushion vs MU FQ1, ANT lock-up week.
@@ -184,6 +185,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
 ## Open Questions
+
+- 2026-12-16 (surface): Can NBIS count the ClickHouse stake ($25B mark) against 2027 funding, or is Insight #3 (no monetisation pre-2028) binding? Does NET's $8.6B counterparty = ANT (third position on one counterparty)?
 
 - **[surface 2026-12-15] Financing form, not demand**: (1) Who is NET's $8.6B frontier-lab counterparty, is it take-or-pay with prepayment, and how is the ~$2.3B capex funded against $5.1B cash? (2) Does ORCL's $45B customer-provided hardware signal that NBIS's next fleets are customer- or vendor-titled (CLOSE GPU-collateral leg)? (3) Does the FT's $98B Broadcom-arranged chip debt for Anthropic reconcile to the thesis's ~$43B peak on a $63B SPV? (4) Is Samsung's HBM4E pull-forward to March 2027 real, and does it move Rubin Ultra allocation toward 000660's LOW trigger?
 
