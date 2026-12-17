@@ -7,7 +7,7 @@ ticker: NVDA
 conviction: high
 sector: Compute & AI Compute Accelerators
 source: Consolidated — Gemini Canvas (Omniverse/PhysX, AI Ecosystem, TurboQuant), ChatGPT (CES 2026, HBM4, AI Bubble, Silicon Photonics), Claude (PhysX competitive dynamics), Grok (Omniverse deep-dive, interconnects), web research (FY2026 earnings, GTC 2026, sovereign AI, ASIC competition, export controls)
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 3624
 ---
 
@@ -207,9 +207,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | <$4T | 13 Nov 2026 close [web: CNBC]; ~$1.7T lost since start of Oct [1×: Moneywise] |
-| Stock Price | ~$131.77 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
+| Stock Price | ~$119.22 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
 | EV/Revenue (TTM) | 10.5x |  |
-| Forward P/E | ~13.7x | Down from 45x+ in 2024 |
+| Forward P/E | ~12.4x | Down from 45x+ in 2024 |
 | Trailing P/E | ~16.8x |  |
 | EV/EBITDA | ~13.7x |  |
 | FY2026 Revenue | $215.9B | +65% YoY |
@@ -225,7 +225,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Operating Margin | 66.1% |  |
 | Net Income | $120.1B | |
 | Free Cash Flow | $96.7B | +59% YoY |
-| FCF Yield | ~4.7% | $96.7B / $5.1T market cap |
+| FCF Yield | ~5.2% | $96.7B / $5.1T market cap |
 | AI Accelerator Market Share | ~75% | Declining from 87% peak; absolute revenue still growing |
 | CUDA Developers | 6M | 20-year ecosystem |
 | Sovereign AI Revenue | ~$30B | 3x YoY; UK, Germany, France, UAE, others |
@@ -945,6 +945,9 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]] — AI Weekly/NYT 14 Dec: Nscale seeks an Nvidia residual-value guarantee to restart the $45B Anthropic Monarch site; it would protect construction lenders, not revenue — Anthropic keeps an SEC-disclosed right to terminate tranches on missed delivery/uptime; Nvidia's disclosed maximum guarantee exposure is $118B ($105B on one OpenAI-linked campus); talks first reported late October.
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Forward P/E ~13.7x→~12.4x (-9.6%); Stock Price ~$131.77→~$119.22 (-9.5%). Left unchanged: Market Cap. Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Forward P/E ~16.3x→~13.7x (-16.1%); Stock Price ~$156.67→~$131.77 (-15.9%). Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-numbers 20261210-013809).md]]
 

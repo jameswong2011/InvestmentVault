@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: NBIS
 source: Nebius Q1 2026 earnings (May 13 2026 — $399M revenue +684% YoY, $1.92B AI-cloud ARR +54% QoQ, 45% AI-cloud adj EBITDA margin, $621M net income incl $780.6M ClickHouse revaluation gain, $9.3B cash); Meta $27B + Microsoft ~$17.4–19.4B contracts; Deep Research report "Neoclouds, NBIS vs CRWV" (June 2026, in _Inbox pending /ingest)
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 10634
 ---
 
@@ -741,6 +741,9 @@ At the next results we would reconcile the $12.50bn of assets not yet in use to 
 - [[Research/2026-12-12 - NET - Cloudflare Stock Faces Belgium DNS Withdrawal After Court Order - news]] — ad-hoc-news/Cloudflare blog 10–12 Dec: a Brussels court order (DAZN, The 12th Player; €100k/day penalties) leads Cloudflare to withdraw the free 1.1.1.1 resolver from Belgium on 2 Jan 2027 pending appeal; Zero Trust/WARP unaffected; first forced exit after favourable outcomes in Germany, Portugal and France; separately, an 8 Dec native Cloudflare security/delivery integration in Nebius Cloud.
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Revenue Growth, Gross Margin, FCF Yield. Snapshot: [[_Archive/Snapshots/NBIS - Nebius Group (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 3 metrics updated (FMP), 2 material. Revenue Growth +4.8% YoY→+479.0% YoY (+474.22pp); Market Cap ~$24.9B→~$22.8B (-8.3%). Snapshot: [[_Archive/Snapshots/NBIS - Nebius Group (pre-numbers 20261210-013809).md]]
 

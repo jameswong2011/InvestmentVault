@@ -8,7 +8,7 @@ sector: Indian Financial Services
 ticker: EDEL
 fmp_symbol: EDELWEISS.NS
 source: Consolidated from Claude, ChatGPT, Gemini conversation exports; ICRA Dec 2025 note; Edelweiss investor presentations; SEBI filings; web research April 2026
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 4533
 ---
 
@@ -112,8 +112,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ₹117.89 | April 2026; 52-wk range ₹73.50 – ₹130.70 |
-| Market Cap | ~₹112B | ~$1.2B |
+| Stock Price | ₹113.77 | April 2026; 52-wk range ₹73.50 – ₹130.70 |
+| Market Cap | ~₹108B | ~$1.2B |
 | Q3 FY26 Net Profit | ₹270 crore | +74% YoY, +105% QoQ; record quarter |
 | 9M FY26 Net Profit | ₹548.50 crore | +45% YoY |
 | ROE | 9.62% | Up from 5-yr avg 5.94%; peers 15%+ |
@@ -210,6 +210,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[@Indian Financial Services]]
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~₹112B→~₹108B (-3.9%); Stock Price ₹117.89→₹113.77 (-3.5%). Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price ₹123.61→₹117.89 (-4.6%); Market Cap ~₹117B→~₹112B (-4.6%). Snapshot: [[_Archive/Snapshots/EDEL - Edelweiss Financial Group (pre-numbers 20261210-013809).md]]
 

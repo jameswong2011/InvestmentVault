@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: 2454
 source: MediaTek Q2 2026 earnings (2026-07-31) + web research (TrendForce, SemiAnalysis, Digitimes, companiesmarketcap); internal synthesis with [[Macro & Technology/Sustainability of AI Capex]]
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # 2454 - MediaTek
@@ -106,7 +106,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~NT$5.8tn | NT$3,775 on 8 Dec × ~1.59bn shares; equity value in Taiwan dollars. |
+| Market Cap | ~NT$5.6tn | NT$3,775 on 8 Dec × ~1.59bn shares; equity value in Taiwan dollars. |
 | EV/Revenue | ~13.0x | EV ~US$181B (net-cash balance sheet) / ~US$19.5B TTM revenue |
 | Revenue Growth | +12% YoY | Q3 2026 group; mobile declined 17% while Smart Edge grew 63%. |
 | Gross Margin | 44.2% | Q3 2026 reported group gross margin; Q4 guidance 45% ±1.5 points; neither is ASIC-only. |
@@ -226,6 +226,9 @@ HIGH not established: a second project is not a second hyperscaler, and no ≥45
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Ayar Labs–MediaTek optical-engine tape-out on TSMC COUPE (2 Dec)
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ~NT$5.8tn→~NT$5.6tn (-3.3%). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Revenue Growth +18% YoY→+12% YoY (-5.68pp); Market Cap ~NT$6.0tn→~NT$5.8tn (-4.0%). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261210-013809).md]]
 

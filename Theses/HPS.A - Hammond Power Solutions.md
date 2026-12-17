@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: HPS.A
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # HPS.A — Hammond Power Solutions
@@ -178,6 +178,9 @@ HIGH’s two-quarter organic backlog acceleration/allocation or >12-month dry-ty
 - [[Research/2026-11-11 - NVDA AMD VRT VICR HPS.A - Viks AI Data Center Constraints Make Efficiency More Valuable 800VDC - deep-dive]] — Vik's: SSTs (MV AC → 800VDC) long-term and gated by MV permitting; row-level power centres move conversion into grey space
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20261217-013644).md]]
+
 ### 2026-11-26
 - Numbers refresh: 2 metrics updated, 0 material. Largest Δ: Market Cap $2.31B→$2.01B (Δ-12.9). Native-unit refresh, cell currency symbol kept as written: Market Cap. Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20261126-013354)]]
 

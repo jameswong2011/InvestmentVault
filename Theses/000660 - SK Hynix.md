@@ -7,7 +7,7 @@ conviction: low
 sector: DRAM & HBM Memory
 ticker: 000660.KS
 source: vault synthesis + Q1 2026 earnings (SK Hynix filings, 2026-04-23) + sell-side consensus (Mirae, Samsung Securities, IBK, UBS, BofA, Goldman)
-key_metrics_last_refreshed: 2026-12-13
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 15483
 ---
 
@@ -113,8 +113,8 @@ On the way up price ceilings can limit what the supplier earns on reserved outpu
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Share price | ₩1,165,000 | [KRX quote via Hankyung](https://markets.hankyung.com/stock/000660), [−8.12% on 11 December](https://www.yna.co.kr/view/AKR20261211046351008) |
-| Market Cap | ₩823.42T | [706,799,093 listed shares](https://stock12.mk.co.kr/price/home/KR7000660001) after November cancellation |
+| Share price | ₩1,176,000 | [KRX quote via Hankyung](https://markets.hankyung.com/stock/000660), [−8.12% on 11 December](https://www.yna.co.kr/view/AKR20261211046351008) |
+| Market Cap | ₩829.28T | [706,799,093 listed shares](https://stock12.mk.co.kr/price/home/KR7000660001) after November cancellation |
 | Outside equity value | ₩808.42T | Approx. 693.93m shares after deducting [12,872,710 treasury shares at 9 December](https://www.sec.gov/Archives/edgar/data/2120882/000119312526492655/d102931d6k.htm); subsequent trading and option deliveries can move the count |
 | Net cash | ₩98.7T | [Management definition](https://news.skhynix.com/en/q3-2026-business-results/): ₩114.5T cash and short investments less ₩15.8T borrowings. Only ₩38.3T was cash and cash equivalents in the financial statements |
 | Enterprise Value | ₩709.72T | Outside equity less September net cash; simplified, before lease and minority adjustments and with no separate credit for long-term investments |
@@ -125,7 +125,7 @@ On the way up price ceilings can limit what the supplier earns on reserved outpu
 | Gross Margin | 85.7% Q3 / 77.4% LTM | ₩89.65T / ₩104.62T and ₩208.42T / ₩269.34T respectively |
 | Operating profit | ₩83.33T Q3 / ₩181.49T 9M | Q3 margin 79.7%; Q2 ₩60.54T on ₩79.32T |
 | Net profit | ₩39.78T Q3 | ₩22.92T negative financial instrument valuation movement and ₩11.63T net FX loss contributed to the difference from EBIT |
-| FCF Yield | 15.0% LTM | ₩123.63T operating cash less cash PP&E ÷ listed market cap, or 15.3% on outside equity |
+| FCF Yield | 14.9% LTM | ₩123.63T operating cash less cash PP&E ÷ listed market cap, or 15.3% on outside equity |
 | FCF yield excluding dividends received | 13.4% LTM | ₩108.68T after stripping dividends received ÷ outside equity; not normalised for taxes, working capital or future capex |
 
 ### How much of the cash is repeatable?
@@ -725,6 +725,9 @@ Source annotations are historical, arranged by publication month. For the curren
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Share price ₩1,165,000→₩1,176,000 (+0.9%); Market Cap ₩823.42T→₩829.28T (+0.7%). Snapshot: [[_Archive/Snapshots/000660 - SK Hynix (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~₩910.4T→~₩866.7T (-4.8%); FCF Yield ~13.5%→~14.3% (+0.76pp). Snapshot: [[_Archive/Snapshots/000660 - SK Hynix (pre-numbers 20261210-013809).md]]
 

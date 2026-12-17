@@ -7,7 +7,7 @@ conviction: medium
 sector: Uranium & Nuclear Fuel
 ticker: CCJ
 source: Vault research synthesis + web search (Sprott, WNA, Motley Fool, Nasdaq, Cameco IR, DOE, TrendForce, Zacks)
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 3720
 ---
 
@@ -141,8 +141,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$28.8B | +169% in 1 year |
-| Share Price | $66.22 | April 13, 2026; 52-wk range $38.98–$135.24 |
+| Market Cap | ~$27.8B | +169% in 1 year |
+| Share Price | $63.81 | April 13, 2026; 52-wk range $38.98–$135.24 |
 | Uranium Spot Price | ~$78–84/lb | April 2026; peaked ~$101.50 in late Jan; LT contract $99/lb end-Oct 2026, 30-yr high [1×: TSCSW 2026-11-12] (was $90/lb) |
 | 12-Month Price Outlook | $100–150/lb | Citi: $100–125; Sprott survey: $100–120 base, $135 upside |
 | FY2025 Revenue | ~$3.5B | Uranium + Fuel Services + Westinghouse |
@@ -248,6 +248,9 @@ No dedicated trigger section. Compare realised price less attributable productio
 - [[Research/2026-11-12 - GLD CCJ - TSCSW Are Commodities The Buy Of The Decade - deep-dive]] — TSCSW: term price $99/lb (30-yr high, end-Oct) vs URA −46% YTD; ~$31/lb realised-to-contract gap with cheapest legacy contracts expiring by mid-2027; UEC six-year uncapped market-price contracts; Rule: Cameco 'not cheap' [1×: TSCSW]
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Share Price $66.22→$63.81 (-3.6%); Market Cap ~$28.8B→~$27.8B (-3.5%). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Share Price $58.03→$66.22 (+14.1%); Market Cap ~$25.3B→~$28.8B (+14.0%). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261210-013809).md]]
 

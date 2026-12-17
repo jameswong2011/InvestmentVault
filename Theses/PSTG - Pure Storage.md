@@ -7,7 +7,7 @@ conviction: medium
 sector: Enterprise Storage Infrastructure
 ticker: PSTG
 source: Consolidated — Gemini Canvas, ChatGPT deep-dive, Claude, web research April 2026
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 5636
 ---
 
@@ -290,6 +290,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-10-19 - 000660 SNDK 285A LRCX - TrendForce Weekly Radar 006 HDD Shortage 2028 - news]] — TrendForce Weekly Radar 006: HDD 50W vs 16W, 2028 HDD shortage expected after 2028 LTAs; first 4Q26 eSSD round capped ~30% QoQ; DRAM module silicon (PMIC/RCD/CKD/EPD) caps RDIMM; ASML +30% 2027/28 not enough; Lam 'sold out' [1×: TrendForce]
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261217-013644).md]]
+
 ### 2026-11-26
 - Numbers refresh: 3 metrics updated, 0 material. Largest Δ: Operating Margin 4.2%→5.9% (Δ1.71). Snapshot: [[_Archive/Snapshots/PSTG - Pure Storage (pre-numbers 20261126-013354)]]
 

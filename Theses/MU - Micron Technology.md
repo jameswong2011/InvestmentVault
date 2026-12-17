@@ -7,7 +7,7 @@ conviction: low
 sector: DRAM & HBM Memory
 ticker: MU
 source: "FQ3-26 8-K (24 Jun, period ended 28 May) + 16 Mar IR (HBM4 12H HVP) + Huang 1 Jun GTC Taipei qualification + vault research (Shanaka queue/rent, PhotonCap, Damnang 8-Hi, TSPA CXMT) + panel re-run 2026-08-13 (Round 1+2: Bull/Bear/Tech/Competition/Value Chain/Historian/Sentiment) replacing the morning draft"
-key_metrics_last_refreshed: 2026-09-02
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # MU - Micron Technology
@@ -640,3 +640,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-14 - 000660 MU NVDA - SK Hynix HBM Crown Looks Less Secure as Samsung Closes the Gap - news]]: Micron HBM share 21% in Q3 (+4 pts QoQ, flat YoY) with 16-high HBM4 sampling — supports a three-way HBM4 split rather than a Korean duopoly — conviction unchanged.
 - [[Research/2026-12-14 - 000660 - Alibaba Tencent ByteDance Pursuing SK Hynix Memory Deals Into 2035 per KeyBanc - news]]: Chinese hyperscalers locking Korean DRAM supply to 2035 would tighten conventional DRAM — mildly supportive of Micron pricing against Bernstein's China-cut downgrade; FQ1 on 17 Dec arbitrates — conviction unchanged.
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]: JPMorgan: 1H27 price peak, 2028 DRAM −10% with HBM ASP +15% — a shallower down-cycle than the ≥50% bust priced at trough multiples — conviction unchanged.
+
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/MU - Micron Technology (pre-numbers 20261217-013644).md]]
+

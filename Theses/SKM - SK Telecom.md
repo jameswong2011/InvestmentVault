@@ -7,7 +7,7 @@ conviction: medium
 sector: Telecommunications Services
 ticker: SKM
 source: https://www.anthropic.com/news/skt-partnership-announcement
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 14887
 ---
 
@@ -297,6 +297,9 @@ Two legs of the first HIGH case are supported: the IPO exceeded the $700bn refer
 - [[Research/2026-08-14 - 000660 - SK Group Governance and Minority Cashflow Risk - deep-dive]]: SK Group control-pyramid (Chey→SK Inc→SK Square→Hynix) deep-dive; the ₩738.4B SKT→SK hynix transfer already flagged in Risk #8 / Mental Models is one instance of the shared minority-cashflow-diversion vector both SK-Group theses now carry
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 1 metrics updated (FMP), 1 material. Dividend Yield 2.5%→3.5% (+0.97pp). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261210-013809).md]]
 

@@ -8,6 +8,7 @@ sector: Application Software
 ticker: BSP
 quartr_id: 22911
 source: "Q3 2026 earnings release, prepared remarks and call Q&A (19-20 Nov 2026); 20 Oct 2026 credit presentation; Q2 2026 results; F-1 / 424B4 (Jun 2026); 6-Ks on the Berkshire placement, TLB add-ons, senior secured notes, Airtable / Miro / Mailchimp; sell-side initiations (Jul 2026); web sweep 2026-12-02"
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # BSP - Bending Spoons
@@ -287,3 +288,7 @@ The 2.1× reported measure precedes Mailchimp and is below the specified leverag
 
 ### 2026-12-09
 - Underwriting review: Mailchimp enlarges the funding and retention test; pre-deal leverage is not post-close cover — conviction unchanged.
+
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Share price. Snapshot: [[_Archive/Snapshots/BSP - Bending Spoons (pre-numbers 20261217-013644).md]]
+

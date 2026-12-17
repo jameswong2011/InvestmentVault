@@ -7,7 +7,7 @@ conviction: medium
 sector: Precious Metals
 ticker: GLD
 source: Vault synthesis — central-bank reserve rotation + debasement trade + Iran-era stagflation retrace
-key_metrics_last_refreshed: 2026-09-24
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # GLD — SPDR Gold Shares (Physical Gold Thesis)
@@ -284,6 +284,9 @@ November’s $1.6bn net outflow is far below the $25bn single-month LOW threshol
 
 ## Log
 
+
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/GLD - SPDR Gold Shares (pre-numbers 20261217-013644).md]]
 
 ### 2026-09-24
 - Numbers refresh: 0 metrics updated, 0 material. No cell changes (values already current).. Snapshot: [[_Archive/Snapshots/GLD - SPDR Gold Shares (pre-numbers 20260924-011202)]]

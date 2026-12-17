@@ -7,7 +7,7 @@ conviction: high
 ticker: LITE
 sector: Optical Networking & Photonics
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 6193
 ---
 
@@ -142,9 +142,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$51.3B | At ~$580 per share |
-| Stock Price | $566.00 | +423% from 52w low ($111); ~47% below $1,086 ATH |
-| Forward P/E | ~23.0x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
+| Market Cap | ~$53.1B | At ~$580 per share |
+| Stock Price | $585.28 | +423% from 52w low ($111); ~47% below $1,086 ATH |
+| Forward P/E | ~23.7x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
 | PEG Ratio | ~0.40 | ~23.5x / +200% Street FY27 EPS (~$24.66) vs FY26 $8.23: Value cell is a custom row and stale, needs manual re-derivation |
 | FY2025 Revenue | $1.65B | FY2026 $3.01B (+83%); Street FY2027E $5.67B |
 | Q2 FY2026 Revenue | $665.5M | +65.5% YoY, +24.7% QoQ (then-record; FQ4 $1,006M) |
@@ -340,6 +340,9 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$51.3B→~$53.1B (+3.5%); Stock Price $566.00→$585.28 (+3.4%). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $580.35→$566.00 (-2.5%); Market Cap ~$52.6B→~$51.3B (-2.4%). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261210-013809).md]]
 

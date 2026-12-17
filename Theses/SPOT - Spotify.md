@@ -7,7 +7,7 @@ conviction: medium
 sector: Music Streaming
 ticker: SPOT
 source: Multi-source synthesis (Claude conversation, web research, earnings data)
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 4267
 ---
 
@@ -315,8 +315,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $645.00 | 2 December 2026; down ~16% from 52-week high ($745) |
-| Market Cap | ~$133B |  |
+| Stock Price | $612.82 | 2 December 2026; down ~16% from 52-week high ($745) |
+| Market Cap | ~$126B |  |
 | EV/Revenue | ~4.6x | On ~€17.2B FY2025 revenue |
 | FY2025 Revenue | ~€17.2B | +10% YoY |
 | Revenue Growth | +9.7% | Q1 2026 guided at ~15% (accelerating) |
@@ -324,8 +324,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Gross Margin | 33.1% | +640bps in two years; FY2025 ~32% |
 | Operating Margin | ~14.6% | From chronic unprofitability |
 | FCF | €2.9B | 17% cash margin; record |
-| FCF Yield | ~2.6% |  |
-| Forward P/E | ~56.0x | Compressed from ~50x at peak |
+| FCF Yield | ~2.7% |  |
+| Forward P/E | ~54.5x | Compressed from ~50x at peak |
 | Premium Subscribers | 290M | +10% YoY; Q1 2026 guide 293M |
 | MAUs | 751M | +38M in Q4: record quarterly net additions |
 | Premium ARPU | €4.57/month | +3% YoY; Q1 2026 guide +5-6% |
@@ -412,6 +412,9 @@ Track paid net adds, FX-adjusted ARPU and gross profit per paid account across a
 - [[Research/2026-08-15 - SPOT - Stress Test]]: Music Pro insight on unlaunched product; deepen section
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 4 metrics updated (FMP), 0 material. Market Cap ~$133B→~$126B (-5.3%); Stock Price $645.00→$612.82 (-5.0%). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 4 metrics updated (FMP), 1 material. Forward P/E ~41.9x→~56.0x (+33.6%); Market Cap ~$128B→~$133B (+3.6%). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261210-013809).md]]
 

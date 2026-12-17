@@ -7,7 +7,7 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: META
 source: Consolidated from Claude, ChatGPT, Grok, Gemini conversation exports; supplemented with April 2026 web research
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 4109
 ---
 
@@ -196,8 +196,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $661.15 | Down ~19% from ATH $796 (Aug 2025); −3% since the July $669 print |
-| Market Cap | ~$1.69T | 9th most valuable company globally |
+| Stock Price | $657.72 | Down ~19% from ATH $796 (Aug 2025); −3% since the July $669 print |
+| Market Cap | ~$1.68T | 9th most valuable company globally |
 | FY26 earnings sensitivity | ~20.6× | $660.62 on 8 December / $32.00 FY26 EPS assumption already in this note; not a revised consensus estimate. |
 | P/E (TTM) | ~27.0x | EPS (TTM) $26.91 |
 | EV/Revenue (FY2025) | ~8.0x | EV ~$1.60T on $201B FY2025; TTM 7.0x on $228B |
@@ -332,6 +332,9 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 - [[Research/2026-12-11 - NBIS ANT - Nscale Weighs Selling Monarch Campus Holding Anthropic Contract - news]] — StockAnalysis/FT 11 Dec: Nscale's board weighs bridge financing, Nvidia credit support or (last resort) a sale of the 8GW Monarch campus; Anthropic's $45B lease (40% of Nscale's contracted-unearned revenue) can walk if full financing misses the February 2027 deadline
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $661.15→$657.72 (-0.5%); Market Cap ~$1.69T→~$1.68T (-0.5%). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $647.97→$661.15 (+2.0%); Market Cap ~$1.66T→~$1.69T (+1.8%). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261210-013809).md]]
 

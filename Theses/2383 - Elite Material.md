@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 2383
 fmp_symbol: 2383.TW
 source: Web research 2026-06-10 (Digitimes, TrendForce, TSPA Semiconductor, Tom's Hardware, sell-side via stockanalysis/Simply Wall St); see Related Research
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 15776
 ---
 > [!question] 2026-06-10 → Addressed 2026-06-10
@@ -262,6 +262,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-11-11 - NVDA CRWV TSM AMD NBIS - Semi Doped Daily Update November 11 - news]] — Semi Doped 11 Nov: SemiAnalysis Kessel rack chatter — SpaceX custom Vera Rubin NVL72 with passive 84-layer PCB midplane; single-source
 - [[Research/2026-11-11 - SPCX NVDA - SpaceX Kessel Rack 72 Rubin GPUs 84-Layer PCB Midplane Replaces NVLink Cables - news]] — Kessel 84-layer M10 CCL midplane (vs Kyber 156-layer M9) — additional top-grade high-layer CCL demand [1×]
 ## Log
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Gross margin. Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261217-013644).md]]
+
 ### 2026-11-26
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: Market Cap ~NT$1.24T→~NT$1.20T (Δ-3.1). Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261126-013354)]]
 

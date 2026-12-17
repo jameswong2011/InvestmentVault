@@ -7,7 +7,7 @@ conviction: medium
 ticker: DE
 sector: Agriculture & Industrial Equipment
 source: Consolidated from Claude, ChatGPT, Gemini, Grok exports + web research
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 5855
 ---
 
@@ -104,8 +104,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $651.44 | Down from ATH $674.19 (Feb 19 intraday) |
-| Market Cap | ~$176B |  |
+| Stock Price | $612.11 | Down from ATH $674.19 (Feb 19 intraday) |
+| Market Cap | ~$165B |  |
 | 52-Week Range | $433 - $674.19 | |
 | Trailing P/E | ~36.3x | At trough earnings |
 | Forward P/E (FY2026) | ~28-33x | On $4.5-5.0B net income guidance |
@@ -200,6 +200,9 @@ No dedicated conviction-trigger section was found. Test independently sold retro
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang: See & Spray >5M acres 2025 season, ~50% herbicide cut (company claim); Komatsu 1,000th autonomous haul truck Apr 2026 [1×: Damnang]
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$176B→~$165B (-6.2%); Stock Price $651.44→$612.11 (-6.0%). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 1 metrics updated (FMP), 0 material. Stock Price $653.14→$651.44 (-0.3%). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261210-013809).md]]
 

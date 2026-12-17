@@ -7,7 +7,7 @@ conviction: high
 sector: Building & Construction Software
 ticker: PCOR
 source: Multi-source synthesis — Procore FY24/Q1-26 filings, AIA Consensus Construction Forecast, ENR Top 400 contractor reports, sector competitive intelligence (Autodesk ACC, Trimble Viewpoint, SAP Industry Cloud), Davis CEO transition coverage, Datagrid acquisition rationale
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 5041
 ---
 > [!question] 2026-05-24 → Addressed 2026-05-24
@@ -124,11 +124,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$11.8B | At ~$59.80/share, ~151M shares outstanding |
+| Market Cap | ~$11.0B | At ~$59.80/share, ~151M shares outstanding |
 | EV/Revenue | ~5.1x | FY26E revenue ~$1.51B; net cash ~$435M; TTM EV/S 6.0x; premium to software median (~2.35x) but discount to vertical-SaaS peers (Veeva 8x, Tyler 9x) |
 | Revenue Growth | +14.8% | Q2 +16%; deceleration is the FY25 print + guide, not a new cliff; mega-project mix improving ARPU |
 | Gross Margin | ~80.0% | Q2 GAAP 80% / non-GAAP 84%; industry-leading pure-SaaS, no services drag |
-| FCF Yield | ~2.4% | FCF margin ~20% TTM / 19.5% FY26 guide on $1.51B; ~$295M FCF |
+| FCF Yield | ~2.6% | FCF margin ~20% TTM / 19.5% FY26 guide on $1.51B; ~$295M FCF |
 | NRR | ~110% | FY25 106% (annual); Q2 GRR 95%; no intra-year NRR: 1pt above 105% LOW line |
 | Customers | ~16,000+ | Total count discontinued; $100K+ ARR customers 2,871 (+14% YoY) as of 2026-06-30 |
 | Operating Margin (non-GAAP) | ~-3.3% | Q2 21%; FY26 guide 18.5–19%; FY27 25%: Ansys lift pulled forward vs prior FY28 20%+ target |
@@ -238,6 +238,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-08-15 - PCOR - Stress Test]]: NRR 106%; customer-count metric retired; /status followup
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$11.8B→~$11.0B (-6.9%); FCF Yield ~2.4%→~2.6% (+0.18pp). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$10.9B→~$11.8B (+8.4%); FCF Yield ~2.6%→~2.4% (-0.2pp). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261210-013809).md]]
 

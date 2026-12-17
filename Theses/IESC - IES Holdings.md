@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: IESC
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # IESC - IES Holdings
@@ -190,6 +190,9 @@ Year-end unenforceable-share LOW limb missed (~30% vs ≥35%). Four consecutive 
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261217-013644).md]]
+
 ### 2026-11-26
 - Numbers refresh: 4 metrics updated, 1 material. Largest Δ: Revenue growth +16.9%→+32.8% (Δ15.92). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261126-013354)]]
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: SPCX
 source: "SpaceX Q2 2026 8-K/10-Q + earnings call; vault research (Shanaka capital-recovery clock, PhotonCap first-earnings reframe, SemiAnalysis 10GW, Terafab filings, Reddit workplace synthesis); web sweep 2026-08-13. Rebuild of superseded panel file (batch thesis-SPCX-2026-08-13-124943)."
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 22710
 ---
 
@@ -107,11 +107,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.74T | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
+| Market Cap | ~$1.97T | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
 | EV/Revenue | ~117x | Q2 annualized $31.3B. Cash + marketable $100.0B; debt + leases $39.4B; net cash ~$60.6B. |
 | Revenue Growth | +33.2% YoY | $7.814B vs $4.071B. Connectivity +66%, AI +247%, Space +29%. H1 $12.508B. |
 | Gross Margin | 56.7% | COGS $3,495M. Group adj. EBITDA margin 45.3%; Connectivity segment 60.5%. |
-| FCF Yield | -2.2% | Q2 capex $18.369B vs adj. EBITDA $3.538B; H1 CFO $3.466B vs investing $(34.487)B. FY25 FCF was $(13.8)B pre-AI-surge. |
+| FCF Yield | -2.0% | Q2 capex $18.369B vs adj. EBITDA $3.538B; H1 CFO $3.466B vs investing $(34.487)B. FY25 FCF was $(13.8)B pre-AI-surge. |
 | Nameplate compute | 1.4 GW | 1.0 GW Q1; 0.4 GW Q2'25. YE26 company target ~2 GW (same-definition print is the trigger); 10 GW = 2027 aspiration. |
 | Starlink | 12.0M subs / ARPU $66 | ARPU flat q/q, −22% YoY (mix). June hike +$5–10 consumer, aviation up to 2×. |
 | Contracted CSA sales | $14.1B Q2 + $6.7B early Q3 | Note 2 non-cancellable window; 90-day post-ramp exits. = 89% of one quarter's AI capex. |
@@ -422,6 +422,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-14 - NBIS ANT CRWV - CoreWeave Exits the Nasdaq-100 After Six Months as Anthropic Fast-Tracks In Nebius Keeps Its Seat - news]] — investingLive/Invezz 14 Dec: CRWV deleted from the Nasdaq-100 at the annual rank review, ANT added via Fast Entry (no deletion required), NBIS retained within the 101st–125th buffer; ~$13B passive ANT buying concentrated into the 18 Dec close (quarterly expiry); Fast Entry gives reduced weight below 20% float.
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$1.74T→~$1.97T (+13.0%); FCF Yield -2.2%→-2.0% (+0.20pp). Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~$1.81T→~$1.74T (-3.9%). Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20261210-013809).md]]
 

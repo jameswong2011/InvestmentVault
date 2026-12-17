@@ -10,6 +10,7 @@ tags: [meta, hot-cache]
 
 2026-12-15: surface scan (unscoped, section-targeted, incremental vs 14 Dec) — [[Research/2026-12-15 - Insight Surface Scan]]. Top insight: ORCL Q2 defers ~$110B of outlay via customer prepay ($40B), customer-provided hardware ($45B) and vendor finance ($25B) — the largest landlord moving to hardware it does not own, read into NBIS's CLOSE collateral leg; NET's $8.6B / 7-yr frontier-lab compute deal (~$1.15B Q4 capex) turns a cyber hedge into a compute landlord with no Triggers; FT $98B Broadcom-arranged chip debt for ANT vs thesis $63B SPV as the 303M tranche trades Wed 01:30 AEDT. Next: `$stress-test ANT` (supply + financing), `$transcript ORCL --event 749603` → `$stress-test NBIS`, `$stress-test 000660` before MU Fri 18 Dec 08:30, `$transcript NET --event 837534` → `$deepen NET`.
 2026-12-16: surface scan (incremental vs 15 Dec) — [[Research/2026-12-16 - Insight Surface Scan]]. Top insight: the 15 Dec stress test puts all four Full positions at sev 4 on missing rules, not broken prints; ANT schedule now reconciled (next 303M 5 Jan; ~1.7B tranche lands before HIGH/LOW resolve); MU +16.3% vs SMH while 000660 −5.9% before Fri 08:30 print; ClickHouse $25B mark (~$5.5–6.25B NBIS stake) vs $6–11B unfunded 2027 capex. Next: `$deepen ANT` before Sat 19 Dec 08:00, `$deepen 000660` before MU.
+2026-12-17: surface scan (incremental vs 16 Dec) — [[Research/2026-12-17 - Insight Surface Scan]]. Top insight: ANT's reported ~$17B Nvidia chip debt talks hit Insight #1's falsifier (flexible GPU tier → fixed obligations; LOW #2) during the N100 auction window (Sat 19 Dec 08:00); MU FQ1 (Fri 18 Dec ~08:30) is a server-DRAM price print for 000660 (server DRAM = ₩15.5T of ₩25.3T Q3 rev increase; 32GB DDR5 spot −39% in two months); CRWV 7.4% IG GPU loan prices NBIS's contract-backed debt 190bp over ORCL; BTC $43.3k below Strategy's $46.4K basis with no cover rule. Next: `$transcript MU --event 832670` Fri morning → `$deepen 000660`; `$deepen ANT`; `$deepen NBIS`; `$deepen BTC-CRYPTO`.
 
 *Previous 2026-12-15:* 9-note Daily Intel sync — ANT unlock vs 18 Dec auction, NBIS index seat kept, 000660 buyback end, PANW Applied Compute, NET Belgium exit.
 *Previous 2026-12-14:* surface scan — 000660 ₩5T cushion vs MU FQ1, ANT lock-up week.
@@ -185,6 +186,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
 ## Open Questions
+
+- 2026-12-17 (surface): (1) Is ANT's ~$17B Nvidia debt recourse to Anthropic PBC, and does it push NTM obligations above 1.25× run-rate (LOW #2)? (2) Does MU FQ1 show server DRAM contract up QoQ, or is the 32GB DDR5 spot drop (~$2,190→~$1,330) reaching contract? (3) Can NBIS borrow on contract-backed GPUs below CRWV's 7.4%? (4) Does NET founder voting power fall below 50% after Zatlyn's 26% sale? [[Research/2026-12-17 - Insight Surface Scan]]
 
 - 2026-12-16 (surface): Can NBIS count the ClickHouse stake ($25B mark) against 2027 funding, or is Insight #3 (no monetisation pre-2028) binding? Does NET's $8.6B counterparty = ANT (third position on one counterparty)?
 

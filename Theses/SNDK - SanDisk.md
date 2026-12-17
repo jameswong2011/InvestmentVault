@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: SNDK
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 20214
 ---
 
@@ -190,8 +190,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $90.69 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
-| Market Cap | ~$103.2B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
+| Stock Price | $82.25 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
+| Market Cap | ~$93.6B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
 | Q2 FY2026 Revenue | $3.025B | +61% YoY, +31% QoQ; beat by $350M |
 | Q3 FY2026 Revenue (guide) | $4.4–4.8B | Acceleration continuing |
 | Q2 FY2026 Gross Margin | 51.1% | Guided 65–67% for Q3 |
@@ -477,6 +477,9 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $90.69→$82.25 (-9.3%); Market Cap ~$103.2B basic→~$93.6B basic (-9.3%). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $89.60→$90.69 (+1.2%); Market Cap ~$102.0B basic→~$103.2B basic (+1.2%). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261210-013809).md]]
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: Live Entertainment & Ticketing
 ticker: LYV
 source: 'https://quartr.com/insights/edge/master-of-tickets-breaking-down-live-nation-entertainment + web research (DOJ settlement, state jury verdict, FY25/Q1-26 results, July 2026)'
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # LYV — Live Nation Entertainment
@@ -88,7 +88,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$45.6B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
+| Market Cap | ~$45.5B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
 | EV/Revenue | ~1.6x | EV ~$44B on $25.2B FY25 rev: reads "commodity promoter"; misleading (3%-margin Concerts dominates revenue). Cash caveat: much of $7.1B cash is client/deferred-event cash ($6.6B deferred rev); true corporate net leverage ~2–2.5x AOI, higher than the ~$1.1B reported net debt implies |
 | Revenue Growth | +8.8% | AOI +10% FY25 to $2.4B; double-digit AOI growth reaffirmed for 2026; deferred revenue $6.6B (+22%) |
 | Gross Margin | 25.4% | No clean GAAP gross margin; segment AOI margins are the real story: Concerts 3.3% / Ticketing ~37% / Sponsorship ~64%. **EV/AOI ~18x** is the more meaningful multiple (~20x EV/EBITDA, 13% above 10Y median 17.7x) |
@@ -186,6 +186,9 @@ A liability verdict is not approval of the federal settlement or a state separat
 - Experiential-spending adjacencies (weak): [[Theses/MTN - Vail Resorts]] (destination-leisure discretionary spend), [[Theses/NFLX - Netflix]] (entertainment wallet-share, live-events push)
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ~$45.6B→~$45.5B (-0.1%). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$42.5B→~$45.6B (+7.4%); FCF Yield ~2.1%→~2.0% (-0.14pp). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20261210-013809).md]]
 

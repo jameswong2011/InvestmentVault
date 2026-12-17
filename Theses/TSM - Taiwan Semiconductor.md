@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Foundries
 ticker: TSM
 source: https://pr.tsmc.com/english/news/3264
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 3677
 ---
 
@@ -196,7 +196,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Revenue Concentration Top 2 | ~40% | NVDA ~22% (#1), AAPL ~18% (per 07-09 pass) |
 | US investment commitment | $265B | +$100B Jul 2026; open to bond issuance: new capital-structure signal |
 | Net Cash | ~$70B+ | pre-Q2 estimate; refresh via `/numbers TSM` |
-| Dividend Yield | ~1.1% | per 07-12 /numbers |
+| Dividend Yield | ~1.3% | per 07-12 /numbers |
 
 ## Management and culture
 
@@ -538,6 +538,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 1 metric updated (FMP), 0 material. Dividend Yield ~1.1%→~1.3% (+0.19pp). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 1 metrics updated (FMP), 0 material. Dividend Yield ~1.0%→~1.1% (+0.13pp). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261210-013809).md]]
 

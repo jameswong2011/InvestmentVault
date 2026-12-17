@@ -8,6 +8,7 @@ sector: Hard Disk Drives
 ticker: STX
 quartr_id: 4162
 source: Seagate FQ1 FY2027 results and earnings call (27 Oct 2026, https://web.quartr.com/m/events/717301); UBS Global Technology and AI Conference (30 Nov 2026, https://web.quartr.com/m/events/806301); FY2026 10-K (https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/stx-20260703.htm); FMP market data and consensus (1 Dec 2026 close)
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # STX - Seagate Technology
@@ -122,7 +123,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | $136.3B | $593.65 close, 1 Dec 2026 (FMP); ~230m shares; 52-week range $250.53–$1,145, −48% from the high |
+| Market Cap | $117.2B | $593.65 close, 1 Dec 2026 (FMP); ~230m shares; 52-week range $250.53–$1,145, −48% from the high |
 | EV/Revenue | 9.9x LTM / 6.7x FY27E | EV ~$137B (net debt ~$0.3B after the October $750M note retirement; net cash guided by end-CY2026); LTM revenue $13.8B; FY27E consensus $20.3B |
 | Revenue Growth | +61% YoY (Q1 FY27) | FY2026 +34% to $12.2B; Q2 FY27 guide $4.8B ±$0.1B (+70% YoY); FY27E +66% |
 | Gross Margin | 57.3% GAAP / 57.8% non-GAAP | +510bps QoQ, +1,770bps YoY; ~60% indicated for Q2 FY27; prior peak 37% (March 2012 quarter, Thai floods); trough 10.2% GAAP (September 2023 quarter) |
@@ -250,3 +251,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Seagate FY27 Q1 results: recomputed the forward multiple at the latest quote and tested density economics against price per TB — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-17
+- Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap $136.3B→$117.2B (-14.0%). Left unchanged: Revenue Growth. Snapshot: [[_Archive/Snapshots/STX - Seagate Technology (pre-numbers 20261217-013644).md]]
+

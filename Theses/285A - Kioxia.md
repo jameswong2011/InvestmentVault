@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: 285A.T
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 19501
 ---
 
@@ -132,10 +132,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ¥9,377 | Up ~1,888% from the split-adjusted Dec 2024 IPO price of ¥485 (¥1,455 pre-split) |
-| Market Cap | ~¥15.0tn [estimate] | ¥9,942 on 8 December times the share base implied by the 2 December ¥15.41tn mark; excludes any future share repurchases. |
+| Stock Price | ¥8,752 | Up ~1,888% from the split-adjusted Dec 2024 IPO price of ¥485 (¥1,455 pre-split) |
+| Market Cap | ~¥14.0tn [estimate] | ¥9,942 on 8 December times the share base implied by the 2 December ¥15.41tn mark; excludes any future share repurchases. |
 | Trailing P/E | ~5.8x | Trailing earnings now include the record FY2026 quarters, so the multiple no longer reflects the LBO-era base; cheapness is peak-cycle earnings, not a low base |
-| Forward P/E | ~2.7x | Earnings inflection already in the base; ~2.8x prices the guided run-rate as near-permanent |
+| Forward P/E | ~2.5x | Earnings inflection already in the base; ~2.8x prices the guided run-rate as near-permanent |
 | FY2025 Revenue (guided) | ¥1706.5B | +28–33% YoY |
 | Q3 FY2025 OP Margin | 26.6% | Non-GAAP; record quarter |
 | NAND Market Share | ~14% | 3rd globally |
@@ -394,6 +394,9 @@ Measure net shares retired after any ADS issue, contracted enterprise SSD volume
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~¥15.0tn [estimate]→~¥14.0tn [estimate] (-6.8%); Stock Price ¥9,377→¥8,752 (-6.7%). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~¥15.9tn [estimate]→~¥15.0tn [estimate] (-5.7%); Stock Price ¥9,644→¥9,377 (-2.8%). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261210-013809).md]]
 

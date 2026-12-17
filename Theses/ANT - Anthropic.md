@@ -8,6 +8,7 @@ sector: Frontier AI Model Labs
 ticker: ANT
 quartr_id: 25192
 source: "Anthropic, PBC S-1 (26 Oct 2026, https://web.quartr.com/m/documents/4357517) and S-1/A Amendment No. 3 (17 Nov 2026, https://web.quartr.com/m/documents/4660717): statements of operations and cash flows, contractual obligations, infrastructure service arrangements, concentrations, RSU accounting; 424B4 pricing at $83 (18 Nov 2026); market data at the 4 Dec 2026 close ($126.00); sell-side initiations and consensus (Nov–Dec 2026); vault research Aug–Nov 2026; web sweep 2026-12-05"
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # ANT - Anthropic
@@ -361,3 +362,7 @@ HIGH’s financial branch waits for Q4 and Q1, ≥$28B Q1 revenue and the specif
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]]: Nvidia guarantee talks (first reported in October) would protect Nscale's lenders, not its revenue; Anthropic keeps the walk-away on missed delivery/uptime — supports Insight #1 (the option sits with the buyer); LOW trigger #2 not touched — conviction unchanged.
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]: PANW's $4.5B Applied Compute buy bets on an enterprise mix of open and closed models; read-across to the open-weight parity risk, no Anthropic data — context only — conviction unchanged.
 - Stress test [[Research/2026-12-15 - ANT - Stress Test]]: confirmed sev 4 (first test) — draft thesis at Full weight; 303M unlock 15 Dec then 303M/353M/353M/1.7B/480M with no supply trigger. Portfolio: [[Research/2026-12-15 - Portfolio - Monthly Stress Test]]. Conviction/status untouched.
+
+### 2026-12-17
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Gross Margin, FCF Yield. Snapshot: [[_Archive/Snapshots/ANT - Anthropic (pre-numbers 20261217-013644).md]]
+

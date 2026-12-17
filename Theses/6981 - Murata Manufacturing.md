@@ -8,7 +8,7 @@ sector: MLCC & Power Semiconductors
 ticker: 6981
 fmp_symbol: 6981.T
 source: Murata IR FY2026 results + multi-source web research 2026-05-15
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 15060
 ---
 
@@ -244,7 +244,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥9.82T | TSE: 6981; ~1.82B shares × ~¥5,665 |
+| Market Cap | ¥9.61T | TSE: 6981; ~1.82B shares × ~¥5,665 |
 | EV/Revenue | 4.8x | EV ~¥8.8T; FY2026 revenue ¥1.83T |
 | Revenue Growth | +5.0% YoY | MLCC segment +12.6%; modules +5%; functional devices -2% |
 | Gross Margin | 44.2% | TTM; up from ~28% three years prior on mix shift (FY2026 42.3%) |
@@ -375,6 +375,9 @@ The compounded HIGH requires ≥5,000 MLCCs per accelerator, ≥95% utilisation 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ¥9.82T→¥9.61T (-2.1%). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ¥10.31T→¥9.82T (-4.8%); FCF Yield 2.2%→2.4% (+0.16pp). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261210-013809).md]]
 

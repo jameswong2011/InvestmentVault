@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: AAON
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-17
 ---
 
 # AAON - AAON Inc
@@ -105,7 +105,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Revenue growth | +20.1% | Q2 $627.0m; H1 $1.12bn; Q2 is not the run-rate (guide implies flattish H2) |
 | Gross margin | 25.5% | 2023 peak 34.1%; Coil Products Q2 16.0%; BASX segment 30.0%; Oklahoma 24.3% / 31.2% ex-Memphis |
 | Operating / EBITDA margin | TTM 11.1% / 15.5% | Q2 adj. EBITDA $94.2m, 15.0%; 2023 EBITDA margin 24.1% |
-| FCF yield | -0.6% | TTM FCF −$119m; H1 OCF $55.0m, H1 capex $97.3m |
+| FCF yield | -0.5% | TTM FCF −$119m; H1 OCF $55.0m, H1 capex $97.3m |
 | Backlog | $1.97bn (−7.4% q/q, +98% y/y) | BASX-branded $1.43bn (−12% q/q, +185% y/y); AAON-branded $540m |
 | Brand mix (Q2 / TTM) | Q2 BASX $345m / AAON $282m; TTM $878m / $1.05bn | YTD ~49/51; Coil Products liquid cooling $126.6m in Q2 |
 | ROIC | 9.1% (company); 11.8% non-GAAP | Invested capital $1.52bn at 30 Jun |
@@ -205,6 +205,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 1 metric updated (FMP), 0 material. FCF yield -0.6%→-0.5% (+0.10pp). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261217-013644).md]]
+
 ### 2026-11-26
 - Numbers refresh: 1 metrics updated, 0 material. Largest Δ: FCF yield -0.5%→-0.6% (Δ-0.06). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261126-013354)]]
 

@@ -7,7 +7,7 @@ conviction: low
 sector: Consumer Telehealth
 ticker: HIMS
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, web research)
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 3941
 ---
 
@@ -133,8 +133,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $14.31 | Apr 14, 2026; down ~37% from Jan 2026 |
-| Market Cap | ~$3.2B | Estimated |
+| Stock Price | $12.04 | Apr 14, 2026; down ~37% from Jan 2026 |
+| Market Cap | ~$2.7B | Estimated |
 | FY2025 Revenue | $2.35B | +59% YoY |
 | Q4 2025 Revenue | $617.8M | +28.4% YoY; in-line with estimates |
 | FY2025 Net Income | $128M | 5.5% margin; GAAP |
@@ -252,6 +252,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [FDA 30 Warning Letters (Mar 2026)](https://natlawreview.com/article/fda-tightens-belt-glp-1-compounding-escalating-threat-enforcement)
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $14.31→$12.04 (-15.9%); Market Cap ~$3.2B→~$2.7B (-15.0%). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 1 metrics updated (FMP), 0 material. Stock Price $14.05→$14.31 (+1.9%). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20261210-013809).md]]
 

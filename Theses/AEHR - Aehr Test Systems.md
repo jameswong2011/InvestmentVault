@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: AEHR
 source: Q3 FY2026 earnings (April 2026) + market data + sell-side coverage
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 10088
 ---
 > [!question] 2026-05-26 → Addressed 2026-05-26
@@ -158,7 +158,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$1.41B | At ~$54.02 (2 Dec 2026 refresh) × 32.66M shares [est.]; was ~$59 after hours on 2 Nov 2026 (close $51.47); 52w high $147.40 |
+| Market Cap | ~$1.42B | At ~$54.02 (2 Dec 2026 refresh) × 32.66M shares [est.]; was ~$59 after hours on 2 Nov 2026 (close $51.47); 52w high $147.40 |
 | EV | ~$1.67B | As of 2 Dec 2026: market cap ~$1.77B less $105.1M cash, equivalents and restricted cash (25 Sep 2026); debt-free per the Q1 FY27 call [est.]. Supersedes ~$1.82B, struck at the ~$59 after-hours price of 2 Nov and above the current market cap despite net cash |
 | 52-week range | $16.38–$147.40 | Massive re-rating on AI WLBI design-ins |
 | EV/Revenue (FY27 guide) | ~11x | As of 2 Dec 2026 on the $150M FY27 point guide [est.]; ~33x on FY26 $50.0M printed. This thesis was written at ~28–33x FY27 |
@@ -356,6 +356,9 @@ The September CLOSE conjunction (<$15m bookings and <$40m backlog) is definitive
 - [[Research/2026-11-30 - AEHR MRVL 000660 SNDK DRAM MU AAOI - Irrational Analysis TomorrowX Irrational Recap SMTC Earnings Updated Market Thoughts - deep-dive]] — Irrational Analysis 30 Nov: DRAM ~1x fwd P/B prices a full -20% GM bust, partial LTA survival enough for upside; discloses longs AEHR/AAOI, shorts MRVL and SNDK (long MU/short SNDK pair); unsourced Hynix N12 base-die failure claim; training-oversupply bear case
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ~$1.41B→~$1.42B (+0.8%). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$1.77B→~$1.41B (-20.4%); FCF Yield -0.4%→-0.5% (-0.08pp). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261210-013809).md]]
 

@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Cybersecurity
 ticker: PANW
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 5040
 ---
 > [!question] 2026-05-31 → Addressed 2026-05-31
@@ -334,11 +334,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$374B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
+| Market Cap | ~$361B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
 | EV/Revenue | ~28.4x | On $11.48B FY2026 revenue; EV $326.5B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone) |
 | Revenue Growth | +24.5% | ~15% organic ex-acquisitions (FQ3 raised headline FY26 to +24% / $11.42B); watch for reacceleration to 20%+ |
 | Gross Margin | ~68.9% | Down from ~77%; "platformization tax" + acquisition integration costs |
-| FCF Yield | ~1.1% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
+| FCF Yield | ~1.2% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
 | NGS ARR | $9.73bn (+66% YoY) | FQ1 FY27, includes acquisitions. The earlier organic growth rate is not an organic bridge for this quarter. |
 | RPO | $16.0B (+23% YoY) | Forward contracted revenue backlog; key leading indicator |
 | Operating Margin | 3.9% | Value is FMP GAAP TTM (3.9%), not non-GAAP: cell left as labeled; FQ3 FY26 non-GAAP op-margin guide is 28.9-29.2%. Do not read 3.9% as a ~25pp collapse |
@@ -461,6 +461,9 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]] — ad-hoc-news/StorageNewsletter 14 Dec: PANW to acquire Applied Compute, an open-weight model post-training and inference platform, for $4.5B all-stock; CEO Yash Patil becomes co-chief AI officer; close expected in PANW fiscal Q3 2027; no revenue, customer, margin or dilution data disclosed.
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$374B→~$361B (-3.5%); FCF Yield ~1.1%→~1.2% (+0.08pp). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$326B→~$374B (+14.7%); FCF Yield ~1.3%→~1.1% (-0.16pp). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261210-013809).md]]
 

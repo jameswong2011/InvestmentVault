@@ -7,7 +7,7 @@ conviction: high
 sector: E-commerce Infrastructure
 ticker: SHOP
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-12-10
+key_metrics_last_refreshed: 2026-12-17
 quartr_id: 4014
 ---
 
@@ -247,8 +247,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $151.05 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
-| Market Cap | ~$194.3B |  |
+| Stock Price | $168.52 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
+| Market Cap | ~$216.8B |  |
 | FY2025 Revenue | $11.6B | +30% YoY |
 | Q4 2025 Revenue | $3.672B | +31% YoY |
 | FY2025 GMV | $378.4B | +29% YoY; Q4 first $100B+ quarter ($123.8B) |
@@ -269,7 +269,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | EV/Revenue (FY2025) | ~17.2x | $11.6B FY25; EV ~$199B (~$1.5B net cash); TTM ~15.0x on $13.3B |
 | EV/EBITDA (FY2025) | ~133x | OI $1.47B + $31M D&A ≈ $1.50B (prior ~$200M D&A was overstated); EV/EBIT-like |
 | P/FCF (trailing) | ~85x | $200B / $2.35B TTM FCF |
-| FCF Yield | ~1.4% | Inverse of P/FCF; still a buyback story, not a yield story |
+| FCF Yield | ~1.2% | Inverse of P/FCF; still a buyback story, not a yield story |
 | P/E (FY2026E consensus) | ~81x | At $1.90 FY26E EPS; stockanalysis headline fwd 74x |
 | PEG (FY2026E) | ~2.5x | Vs ~32% FY26E revenue growth ($15.2B) |
 
@@ -348,6 +348,9 @@ Track AI-completed GMV with its denominator, payments penetration, lending losse
 - [[Research/2026-08-15 - SHOP - Stress Test]]: Q2'26 print unlogged; Insight #3 Instant Checkout false; deepen not downgrade
 
 ## Log
+### 2026-12-17
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $151.05→$168.52 (+11.6%); Market Cap ~$194.3B→~$216.8B (+11.6%). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261217-013644).md]]
+
 ### 2026-12-10
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $140.88→$151.05 (+7.2%); Market Cap ~$181.2B→~$194.3B (+7.2%). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261210-013809).md]]
 
