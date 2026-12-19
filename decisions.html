@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decision board · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  <script defer src="static/decisions.js"></script>
+  
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="on">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div class="dr" id="decision-board">
+ <div class="dr-heading"><div><h1>Decision board</h1>
+ <p class="dr-dim">One row per issuer and original date. Rechecks update that row.</p></div>
+ <a href="history-all.html">All recorded calls →</a></div>
+ 
+ 
+ 
+
+<section class="dr-flow" aria-label="Decision coverage">
+ <div class="dr-heading"><div>
+ <span class="dr-kicker">Recommendation coverage</span>
+ <h2>3 cases · 3 withheld · 0 priced</h2></div>
+ <span class="dr-dim">2026-12-14 to 2026-12-19 · 5 completed passes</span></div>
+ 
+ <ol class="dr-stages" aria-label="Cases through each checkpoint">
+ <li class="dr-stage"><span>Evidence</span>
+ <strong>0<small> / 3</small></strong>
+ <div class="dr-meter"><i style="width:0.0%"></i></div>
+ </li><li class="dr-stage"><span>Clock</span>
+ <strong><small>Not reached</small></strong><div class="dr-meter dr-idle"></div></li><li class="dr-stage"><span>Close</span>
+ <strong><small>Not reached</small></strong><div class="dr-meter dr-idle"></div></li><li class="dr-stage"><span>Case read</span>
+ <strong><small>Not reached</small></strong><div class="dr-meter dr-idle"></div></li><li class="dr-stage"><span>Price read</span>
+ <strong><small>Not reached</small></strong><div class="dr-meter dr-idle"></div></li>
+ </ol>
+ 
+ 
+ <p class="dr-dim">First blocker: <b>Primary evidence (3)</b>. No price judgement was recorded. Withheld does not mean no trade.</p>
+ 
+</section>
+
+
+ <div class="dr-depth">
+ <span><b>3 of 3</b> recorded comparison groups fell below the 10 observations needed for a trade.</span>
+ <a href="#samples">Compare by case →</a></div>
+ <details class="dr-health"><summary>How to read the checks</summary><p>Passed / reached at each stage, using the latest recorded version per case through 2026-12-19 Sydney. Evidence and release time must cover every event. Close requires an eligible stock and benchmark pair. Case and price reads count returned assessments, not model requests. A dot means the desk stopped before the check. The board excludes older original decisions.</p></details>
+ <nav class="dr-jump" aria-label="Decision views"><a href="#casebook">Cases</a><a href="#tape">After the decision</a><a href="#matrix">Evidence map</a><a href="#selection">Selection</a></nav>
+
+ 
+
+ <section id="casebook">
+ <div class="dr-heading"><h2>Where each case stopped</h2><span id="dr-count" role="status"></span></div>
+ <div class="filters"><label>Find <input id="dr-search" type="search" placeholder="Ticker or headline" maxlength="90"></label>
+ <label>Outcome <select id="dr-tier"><option value="">All outcomes</option><option value="abstained">Withheld</option><option value="watch">Watch</option><option value="none">No trade</option><option value="trade">Shadow trade</option></select></label>
+ <button type="button" id="dr-reset">Clear</button></div>
+ <p class="dr-dim">Evidence → release time → paired close → case read → price read. <b>✓</b> passed · <b>!</b> blocked · <b>·</b> not reached. Open a row for the underlying events.</p>
+ 
+ <details id="decision-14" class="dr-case" data-dr-tier="abstained" data-dr-name="ORCL" data-dr-search="ORCL Oracle completes $20bn raise with about $10bn of equity and $10bn of notes ">
+ <summary><span class="dr-symbol">ORCL <small>2026-12-16</small></span>
+ <span class="dr-headline">Oracle completes $20bn raise with about $10bn of equity and $10bn of notes</span>
+ 
+<span class="dr-glyphs"><span class="dr-stop" title="Evidence: stop" aria-label="Evidence: stop">!</span><span class="dr-skip" title="Clock: skip" aria-label="Clock: skip">·</span><span class="dr-skip" title="Close: skip" aria-label="Close: skip">·</span><span class="dr-skip" title="Case read: skip" aria-label="Case read: skip">·</span><span class="dr-skip" title="Price read: skip" aria-label="Price read: skip">·</span></span>
+
+ <span class="dr-status dr-tier-abstained">Withheld<small>Primary evidence</small></span></summary>
+ <div class="dr-body">
+ <div class="dr-actions"><a href="name-ORCL.html">Company</a><a href="name-ORCL.html#company-thesis">Thesis</a><a href="name-ORCL.html#company-timeline">Timeline</a><a href="day-2026-12-16.html#rec-ORCL-2026-12-16">Original report</a><a href="research-decisions.html?tk=ORCL">Decision details</a></div>
+ <div class="dr-columns"><div>
+ <h3>Evidence at the decision</h3>
+ <p>0 of 1 events supported · news · evidence-clock-v2 · cut 2026-12-16 05:00 UTC</p>
+ 
+ 
+ 
+ <div class="dr-event"><b>Oracle completes $20bn raise with about $10bn of equity and $10bn of notes</b>
+ 
+ <a href="evidence-9397e778f2aa67cfce69.html">Source links →</a></div>
+ </div><div>
+ <h3>Reader and policy checks</h3>
+ <p>Evidence: blocked · Clock: not reached · Close: not reached · Case read: not reached · Price read: not reached.</p>
+ 
+ 
+ <p>Independent repeat: not required.</p>
+ <p class="dr-dim">Reference group: 4 prior observations across 3 other issuers · 0 daily, 4 historical for SKYY · below the 10-observation trade minimum. Not a calibrated success rate.</p>
+ 
+ 
+
+
+ 
+ 
+ </div></div>
+ <p class="dr-dim">Version history · Sydney time</p><ol class="dr-versions"><li>2026-12-16 17:04 · Withheld</li></ol>
+ </div></details>
+ 
+ <details id="decision-13" class="dr-case" data-dr-tier="abstained" data-dr-name="SPCX" data-dr-search="SPCX SpaceX’s Rubin financing leaves about $16 billion in principal after year three ">
+ <summary><span class="dr-symbol">SPCX <small>2026-12-16</small></span>
+ <span class="dr-headline">SpaceX’s Rubin financing leaves about $16 billion in principal after year three</span>
+ 
+<span class="dr-glyphs"><span class="dr-stop" title="Evidence: stop" aria-label="Evidence: stop">!</span><span class="dr-skip" title="Clock: skip" aria-label="Clock: skip">·</span><span class="dr-skip" title="Close: skip" aria-label="Close: skip">·</span><span class="dr-skip" title="Case read: skip" aria-label="Case read: skip">·</span><span class="dr-skip" title="Price read: skip" aria-label="Price read: skip">·</span></span>
+
+ <span class="dr-status dr-tier-abstained">Withheld<small>Primary evidence</small></span></summary>
+ <div class="dr-body">
+ <div class="dr-actions"><a href="name-SPCX.html">Company</a><a href="name-SPCX.html#company-thesis">Thesis</a><a href="name-SPCX.html#company-timeline">Timeline</a><a href="day-2026-12-16.html#rec-SPCX-2026-12-16">Original report</a><a href="research-decisions.html?tk=SPCX">Decision details</a></div>
+ <div class="dr-columns"><div>
+ <h3>Evidence at the decision</h3>
+ <p>0 of 1 events supported · news · evidence-clock-v2 · cut 2026-12-16 05:00 UTC</p>
+ 
+ 
+ 
+ <div class="dr-event"><b>SpaceX’s Rubin financing leaves about $16 billion in principal after year three</b>
+ 
+ <a href="evidence-d179d13253951acd6ccf.html">Source links →</a></div>
+ </div><div>
+ <h3>Reader and policy checks</h3>
+ <p>Evidence: blocked · Clock: not reached · Close: not reached · Case read: not reached · Price read: not reached.</p>
+ 
+ 
+ <p>Independent repeat: not required.</p>
+ <p class="dr-dim">Reference group: 3 prior observations across 2 other issuers · 0 daily, 3 historical for SKYY · below the 10-observation trade minimum. Not a calibrated success rate.</p>
+ 
+ 
+
+
+ 
+ 
+ </div></div>
+ <p class="dr-dim">Version history · Sydney time</p><ol class="dr-versions"><li>2026-12-16 17:04 · Withheld</li></ol>
+ </div></details>
+ 
+ <details id="decision-12" class="dr-case" data-dr-tier="abstained" data-dr-name="NET" data-dr-search="NET Cloudflare signs $8.6bn-plus AI deal with $7.9bn for dedicated CPU capacity ">
+ <summary><span class="dr-symbol">NET <small>2026-12-16</small></span>
+ <span class="dr-headline">Cloudflare signs $8.6bn-plus AI deal with $7.9bn for dedicated CPU capacity</span>
+ 
+<span class="dr-glyphs"><span class="dr-stop" title="Evidence: stop" aria-label="Evidence: stop">!</span><span class="dr-skip" title="Clock: skip" aria-label="Clock: skip">·</span><span class="dr-skip" title="Close: skip" aria-label="Close: skip">·</span><span class="dr-skip" title="Case read: skip" aria-label="Case read: skip">·</span><span class="dr-skip" title="Price read: skip" aria-label="Price read: skip">·</span></span>
+
+ <span class="dr-status dr-tier-abstained">Withheld<small>Primary evidence</small></span></summary>
+ <div class="dr-body">
+ <div class="dr-actions"><a href="name-NET.html">Company</a><a href="name-NET.html#company-thesis">Thesis</a><a href="name-NET.html#company-timeline">Timeline</a><a href="day-2026-12-16.html#rec-NET-2026-12-16">Original report</a><a href="research-decisions.html?tk=NET">Decision details</a></div>
+ <div class="dr-columns"><div>
+ <h3>Evidence at the decision</h3>
+ <p>0 of 1 events supported · news · evidence-clock-v2 · cut 2026-12-16 05:00 UTC</p>
+ 
+ 
+ 
+ <div class="dr-event"><b>Cloudflare signs $8.6bn-plus AI deal with $7.9bn for dedicated CPU capacity</b>
+ 
+ <a href="evidence-949587c0392822caeacf.html">Source links →</a></div>
+ </div><div>
+ <h3>Reader and policy checks</h3>
+ <p>Evidence: blocked · Clock: not reached · Close: not reached · Case read: not reached · Price read: not reached.</p>
+ 
+ 
+ <p>Independent repeat: not required.</p>
+ <p class="dr-dim">Reference group: 0 prior observations across 0 other issuers · 0 daily, 0 historical for CIBR · below the 10-observation trade minimum. Not a calibrated success rate.</p>
+ 
+ 
+
+
+ 
+ 
+ </div></div>
+ <p class="dr-dim">Version history · Sydney time</p><ol class="dr-versions"><li>2026-12-16 17:04 · Withheld</li></ol>
+ </div></details>
+ 
+ <p id="dr-empty" class="card" hidden>No cases match this selection.</p>
+ </section>
+ 
+ <section class="dr-card" id="samples">
+ <h2>How much history supports each case?</h2>
+ <p class="dr-dim">Comparisons on file at each assessment, not trades won. Each square is one observation up to the 10 required. A full strip clears this check only. Missing history stays blank.</p>
+ <div class="dr-samples">
+ 
+ <a href="#decision-14"><span>ORCL <small>12-16</small></span>
+   <span class="dr-units" aria-hidden="true"><i class="dr-unit"></i><i class="dr-unit"></i><i class="dr-unit"></i><i class="dr-unit"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span>
+   <span class="dr-val">4</span></a>
+ 
+ <a href="#decision-13"><span>SPCX <small>12-16</small></span>
+   <span class="dr-units" aria-hidden="true"><i class="dr-unit"></i><i class="dr-unit"></i><i class="dr-unit"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span>
+   <span class="dr-val">3</span></a>
+ 
+ <a href="#decision-12"><span>NET <small>12-16</small></span>
+   <span class="dr-units" aria-hidden="true"><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span>
+   <span class="dr-val">0</span></a>
+ </div>
+ <p class="dr-dim">Under v2 the smallest group of comparable events governs. It uses the same kind and benchmark, excludes the issuer and repeated sources, and counts non-overlapping five-session moves per issuer from completed screens and historical reconstructions. Older decisions retain the counts from their original rules.</p>
+ </section>
+ 
+ <section id="tape" class="dr-card">
+ <h2>After the decision <span class="dr-dim">· 3 of 3 comparable</span></h2>
+ <p>What moved after the screen, including cases the desk withheld? Bars show stock return less the benchmark return, in percentage points. No forecast, assumed fill or profit is implied.</p>
+ <p class="dr-dim">First paired daily close strictly after the original decision through the latest paired close by 2026-12-19. Current adjusted USD history, unit hedge. Windows differ. Missing, stale and non-synchronous comparisons stay blank.</p>
+ 
+ <a class="dr-return" href="#decision-14"><span>ORCL <small>12-16</small></span>
+ <span class="dr-track" aria-hidden="true"><i class="dr-pos" style="width:20.09%"></i></span>
+ <span class="dr-val">+0.76 pp</span>
+ <small>12-16 to 12-18 · 2 sessions · +7.23% vs SKYY +6.47%</small></a>
+ 
+ <a class="dr-return" href="#decision-13"><span>SPCX <small>12-16</small></span>
+ <span class="dr-track" aria-hidden="true"><i class="dr-neg" style="width:49.0%"></i></span>
+ <span class="dr-val">-1.86 pp</span>
+ <small>12-16 to 12-18 · 2 sessions · +4.61% vs SKYY +6.47%</small></a>
+ 
+ <a class="dr-return" href="#decision-12"><span>NET <small>12-16</small></span>
+ <span class="dr-track" aria-hidden="true"><i class="dr-pos" style="width:7.78%"></i></span>
+ <span class="dr-val">+0.29 pp</span>
+ <small>12-16 to 12-18 · 2 sessions · +7.53% vs CIBR +7.23%</small></a>
+ 
+ </section>
+ <section id="matrix" class="dr-card">
+ <div class="dr-heading"><h2>Evidence map</h2><label>Find issuer <input type="search" id="dr-matrix-search" placeholder="Ticker" size="10"></label></div>
+ <p>Each cell splits the findings on company and sector questions by direction. A mixed day contains both supportive and adverse evidence. An outline marks an original decision.</p>
+ <p class="dr-legend"><span class="dr-support">+ Supportive</span><span class="dr-against">− Adverse</span><span class="dr-mixed">± Mixed</span><span class="dr-neutral">N Neutral</span> · None filed</p>
+ <p class="dr-dim">These are readings, not independent sources or votes. Sorted by trigger mentions, then mixed days, then volume. Select a ticker to inspect the evidence ledger.</p>
+ <div class="dr-scroll" tabindex="0" role="region" aria-label="Dated company evidence map">
+ <table class="dr-map"><thead><tr><th>Issuer</th><th><a href="day-2026-12-14.html">12-14</a></th><th><a href="day-2026-12-16.html">12-16</a></th><th><a href="day-2026-12-17.html">12-17</a></th><th><a href="day-2026-12-18.html">12-18</a></th><th><a href="day-2026-12-19.html">12-19</a></th><th>Findings</th></tr></thead>
+ <tbody><tr data-matrix-name="MU"><td><a href="name-MU.html#ledger">MU</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MU · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MU · 2026-12-16: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MU · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="MU · 2026-12-18: 3 supportive, 1 adverse, 2 neutral, 0 trigger readings" title="3 supportive · 1 adverse · 2 neutral">+3 · −1 · 2N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MU · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>6</td></tr><tr data-matrix-name="ORCL"><td><a href="name-ORCL.html#ledger">ORCL</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ORCL · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed dr-mark" aria-pressed="false" aria-label="ORCL · 2026-12-16: 4 supportive, 2 adverse, 0 neutral, 0 trigger readings; decision recorded" title="4 supportive · 2 adverse · 0 neutral">+4 · −2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ORCL · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ORCL · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ORCL · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>6</td></tr><tr data-matrix-name="NET"><td><a href="name-NET.html#ledger">NET</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NET · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed dr-mark" aria-pressed="false" aria-label="NET · 2026-12-16: 3 supportive, 2 adverse, 0 neutral, 0 trigger readings; decision recorded" title="3 supportive · 2 adverse · 0 neutral">+3 · −2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NET · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NET · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NET · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>5</td></tr><tr data-matrix-name="AVGO"><td><a href="name-AVGO.html#ledger">AVGO</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AVGO · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="AVGO · 2026-12-16: 1 supportive, 2 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 2 adverse · 0 neutral">+1 · −2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AVGO · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AVGO · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AVGO · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>3</td></tr><tr data-matrix-name="CRWV"><td><a href="name-CRWV.html#ledger">CRWV</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="CRWV · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="CRWV · 2026-12-16: 2 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="2 supportive · 1 adverse · 0 neutral">+2 · −1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="CRWV · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="CRWV · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="CRWV · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>3</td></tr><tr data-matrix-name="TSM"><td><a href="name-TSM.html#ledger">TSM</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSM · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="TSM · 2026-12-16: 2 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="2 supportive · 1 adverse · 0 neutral">+2 · −1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSM · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSM · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSM · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>3</td></tr><tr data-matrix-name="UBER"><td><a href="name-UBER.html#ledger">UBER</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="UBER · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="UBER · 2026-12-16: 1 supportive, 1 adverse, 1 neutral, 0 trigger readings" title="1 supportive · 1 adverse · 1 neutral">+1 · −1 · 1N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="UBER · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="UBER · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="UBER · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>3</td></tr><tr data-matrix-name="000660.KS"><td><a href="name-000660.KS.html#ledger">000660.KS</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="000660.KS · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="000660.KS · 2026-12-16: 1 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 1 adverse · 0 neutral">+1 · −1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="000660.KS · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="000660.KS · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="000660.KS · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="285A.T"><td><a href="name-285A.T.html#ledger">285A.T</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="285A.T · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="285A.T · 2026-12-16: 1 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 1 adverse · 0 neutral">+1 · −1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="285A.T · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="285A.T · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="285A.T · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="ALAB"><td><a href="name-ALAB.html#ledger">ALAB</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ALAB · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-mixed" aria-pressed="false" aria-label="ALAB · 2026-12-16: 1 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 1 adverse · 0 neutral">+1 · −1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ALAB · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ALAB · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ALAB · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="NVDA"><td><a href="name-NVDA.html#ledger">NVDA</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NVDA · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-against" aria-pressed="false" aria-label="NVDA · 2026-12-16: 0 supportive, 5 adverse, 1 neutral, 0 trigger readings" title="0 supportive · 5 adverse · 1 neutral">−5 · 1N</button></td><td><button type="button" class="dr-tile dr-against" aria-pressed="false" aria-label="NVDA · 2026-12-17: 0 supportive, 2 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 2 adverse · 0 neutral">−2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NVDA · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NVDA · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>8</td></tr><tr data-matrix-name="ONTO"><td><a href="name-ONTO.html#ledger">ONTO</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ONTO · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ONTO · 2026-12-16: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ONTO · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="ONTO · 2026-12-18: 5 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="5 supportive · 0 adverse · 0 neutral">+5</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ONTO · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>5</td></tr><tr data-matrix-name="SNDK"><td><a href="name-SNDK.html#ledger">SNDK</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SNDK · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="SNDK · 2026-12-16: 2 supportive, 0 adverse, 2 neutral, 0 trigger readings" title="2 supportive · 0 adverse · 2 neutral">+2 · 2N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SNDK · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SNDK · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SNDK · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>4</td></tr><tr data-matrix-name="2454.TW"><td><a href="name-2454.TW.html#ledger">2454.TW</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="2454.TW · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-against" aria-pressed="false" aria-label="2454.TW · 2026-12-16: 0 supportive, 2 adverse, 1 neutral, 0 trigger readings" title="0 supportive · 2 adverse · 1 neutral">−2 · 1N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="2454.TW · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="2454.TW · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="2454.TW · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>3</td></tr><tr data-matrix-name="SPCX"><td><a href="name-SPCX.html#ledger">SPCX</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SPCX · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-against dr-mark" aria-pressed="false" aria-label="SPCX · 2026-12-16: 0 supportive, 3 adverse, 0 neutral, 0 trigger readings; decision recorded" title="0 supportive · 3 adverse · 0 neutral">−3</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SPCX · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SPCX · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SPCX · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>3</td></tr><tr data-matrix-name="300750.SZ"><td><a href="name-300750.SZ.html#ledger">300750.SZ</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="300750.SZ · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="300750.SZ · 2026-12-16: 1 supportive, 0 adverse, 1 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 1 neutral">+1 · 1N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="300750.SZ · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="300750.SZ · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="300750.SZ · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="HOOD"><td><a href="name-HOOD.html#ledger">HOOD</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="HOOD · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="HOOD · 2026-12-16: 2 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="2 supportive · 0 adverse · 0 neutral">+2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="HOOD · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="HOOD · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="HOOD · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="IQE.L"><td><a href="name-IQE.L.html#ledger">IQE.L</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="IQE.L · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="IQE.L · 2026-12-16: 2 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="2 supportive · 0 adverse · 0 neutral">+2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="IQE.L · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="IQE.L · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="IQE.L · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="META"><td><a href="name-META.html#ledger">META</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="META · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="META · 2026-12-16: 1 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 0 neutral">+1</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="META · 2026-12-17: 1 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 0 neutral">+1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="META · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="META · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="NFLX"><td><a href="name-NFLX.html#ledger">NFLX</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NFLX · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-against" aria-pressed="false" aria-label="NFLX · 2026-12-16: 0 supportive, 2 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 2 adverse · 0 neutral">−2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NFLX · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NFLX · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NFLX · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="OPEN"><td><a href="name-OPEN.html#ledger">OPEN</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="OPEN · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="OPEN · 2026-12-16: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="OPEN · 2026-12-17: 2 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="2 supportive · 0 adverse · 0 neutral">+2</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="OPEN · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="OPEN · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="VSH"><td><a href="name-VSH.html#ledger">VSH</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VSH · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="VSH · 2026-12-16: 1 supportive, 0 adverse, 1 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 1 neutral">+1 · 1N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VSH · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VSH · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VSH · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>2</td></tr><tr data-matrix-name="6976.T"><td><a href="name-6976.T.html#ledger">6976.T</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6976.T · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-against" aria-pressed="false" aria-label="6976.T · 2026-12-16: 0 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 1 adverse · 0 neutral">−1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6976.T · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6976.T · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6976.T · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="6981.T"><td><a href="name-6981.T.html#ledger">6981.T</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6981.T · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-neutral" aria-pressed="false" aria-label="6981.T · 2026-12-16: 0 supportive, 0 adverse, 1 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 1 neutral">1N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6981.T · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6981.T · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="6981.T · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="AAOI"><td><a href="name-AAOI.html#ledger">AAOI</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AAOI · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-against" aria-pressed="false" aria-label="AAOI · 2026-12-16: 0 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 1 adverse · 0 neutral">−1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AAOI · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AAOI · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="AAOI · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="ISRG"><td><a href="name-ISRG.html#ledger">ISRG</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ISRG · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="ISRG · 2026-12-16: 1 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 0 neutral">+1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ISRG · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ISRG · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="ISRG · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="MRVL"><td><a href="name-MRVL.html#ledger">MRVL</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MRVL · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-neutral" aria-pressed="false" aria-label="MRVL · 2026-12-16: 0 supportive, 0 adverse, 1 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 1 neutral">1N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MRVL · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MRVL · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="MRVL · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="NBIS"><td><a href="name-NBIS.html#ledger">NBIS</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NBIS · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="NBIS · 2026-12-16: 1 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 0 neutral">+1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NBIS · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NBIS · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NBIS · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="NOW"><td><a href="name-NOW.html#ledger">NOW</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NOW · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-neutral" aria-pressed="false" aria-label="NOW · 2026-12-16: 0 supportive, 0 adverse, 1 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 1 neutral">1N</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NOW · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NOW · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="NOW · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="PLTR"><td><a href="name-PLTR.html#ledger">PLTR</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="PLTR · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="PLTR · 2026-12-16: 1 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 0 neutral">+1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="PLTR · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="PLTR · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="PLTR · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="SKM"><td><a href="name-SKM.html#ledger">SKM</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SKM · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="SKM · 2026-12-16: 1 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 0 neutral">+1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SKM · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SKM · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="SKM · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="TSEM"><td><a href="name-TSEM.html#ledger">TSEM</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSEM · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-support" aria-pressed="false" aria-label="TSEM · 2026-12-16: 1 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="1 supportive · 0 adverse · 0 neutral">+1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSEM · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSEM · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="TSEM · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr><tr data-matrix-name="VRT"><td><a href="name-VRT.html#ledger">VRT</a></td>
+ <td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VRT · 2026-12-14: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-against" aria-pressed="false" aria-label="VRT · 2026-12-16: 0 supportive, 1 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 1 adverse · 0 neutral">−1</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VRT · 2026-12-17: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VRT · 2026-12-18: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td><button type="button" class="dr-tile dr-empty" aria-pressed="false" aria-label="VRT · 2026-12-19: 0 supportive, 0 adverse, 0 neutral, 0 trigger readings" title="0 supportive · 0 adverse · 0 neutral">·</button></td><td>1</td></tr></tbody></table></div>
+ <output id="dr-cell" aria-live="polite">Select a square for the breakdown.</output>
+ <span id="dr-ledger"></span>
+ </section>
+ <section id="selection" class="dr-card"><h2>How the screen narrowed the list</h2>
+ <p>81 issuer screens · 39 candidates reported by the screens · 39 distinct event rulings · 3 retained events. Multiple events can form one case; a watch recheck need not have a new event.</p>
+ <p class="dr-legend"><span class="dr-support">Kept</span><span class="dr-mixed">Rejected by editor</span><span class="dr-neutral">Below bar</span></p>
+ <div class="dr-selection"><a href="day-2026-12-19.html">2026-12-19</a>
+ <span class="dr-stack" aria-hidden="true"><i class="dr-support" style="flex:0"></i><i class="dr-mixed" style="flex:0"></i><i class="dr-neutral" style="flex:0"></i><i class="dr-empty" style="flex:0"></i></span>
+ <span>0 kept · 0 rejected · 0 below</span>
+ <span>3 screens</span></div><div class="dr-selection"><a href="day-2026-12-18.html">2026-12-18</a>
+ <span class="dr-stack" aria-hidden="true"><i class="dr-support" style="flex:0"></i><i class="dr-mixed" style="flex:0"></i><i class="dr-neutral" style="flex:2"></i><i class="dr-empty" style="flex:0"></i></span>
+ <span>0 kept · 0 rejected · 2 below</span>
+ <span>12 screens</span></div><div class="dr-selection"><a href="day-2026-12-17.html">2026-12-17</a>
+ <span class="dr-stack" aria-hidden="true"><i class="dr-support" style="flex:0"></i><i class="dr-mixed" style="flex:0"></i><i class="dr-neutral" style="flex:2"></i><i class="dr-empty" style="flex:0"></i></span>
+ <span>0 kept · 0 rejected · 2 below</span>
+ <span>10 screens</span></div><div class="dr-selection"><a href="day-2026-12-16.html">2026-12-16</a>
+ <span class="dr-stack" aria-hidden="true"><i class="dr-support" style="flex:3"></i><i class="dr-mixed" style="flex:0"></i><i class="dr-neutral" style="flex:32"></i><i class="dr-empty" style="flex:0"></i></span>
+ <span>3 kept · 0 rejected · 32 below</span>
+ <span>55 screens</span></div><div class="dr-selection"><a href="day-2026-12-14.html">2026-12-14</a>
+ <span class="dr-stack" aria-hidden="true"><i class="dr-support" style="flex:0"></i><i class="dr-mixed" style="flex:0"></i><i class="dr-neutral" style="flex:0"></i><i class="dr-empty" style="flex:0"></i></span>
+ <span>0 kept · 0 rejected · 0 below</span>
+ <span>1 screens</span></div>
+ </section>
+ 
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 19 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>
