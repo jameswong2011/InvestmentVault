@@ -503,6 +503,7 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]] — 24/7 Wall St. 11 Dec: Broadcom's Kawwas (Barclays, 10 Dec): top 5 customers ~80% of demand, their neocloud slice 'starting to shrink', no neocloud deal unless 1 of the 5 owns the demand; IREN −8%, NBIS −6%, CRWV −5%
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
+- [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]
 
 ## Log
 ### 2026-04-22
@@ -785,3 +786,6 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]]: Marvell's $1B CY2027 scale-up optics run rate is <5% of the >$22B FY28 outlook: proves direction, not the dilution math. Cross-thesis: CRDO copper (AEC) durability challenged.
 - [[Research/2026-12-11 - NBIS AVGO - Broadcom Kawwas Neocloud Deals Not Interested Unless 1 of the 5 - news]]: Broadcom's Kawwas: top-5 customers ~80% of demand; no neocloud deal unless one of them owns it — confirms AVGO demand-owner discipline.
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]]: Trainium4 (2H27) stays at TSMC; no design partner named, so no read for MRVL/AVGO sockets.
+
+### 2026-12-21
+- [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]: Marvell and Lumentum anticipate an FTC second request before the 21 Dec waiting-period expiry, with China approval outstanding; $3.2B regulatory termination fee payable by Marvell — consolidation timeline risk for the optics-plus-custom-silicon combination; native UALink switch halt confirms the Ethernet shift.

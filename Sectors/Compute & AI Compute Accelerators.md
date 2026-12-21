@@ -611,6 +611,8 @@ Our holdings span three sides of that contest: Anthropic can gain from lower inf
 - [[Research/2026-12-09 - NBIS CRWV - Crusoe Cloud GPU Price Increase - news]] — explainx.ai 8 Dec: Crusoe on-demand list +10–26% from 1 Dec (H100 $4.50, H200 $5.40, B300 $9.90; B200 newly listed $8.50) [tracker-reported, confirmed on vendor page]; list ≠ contract
 - [[Research/2026-12-09 - 000660 - CXMT Begins HBM3E Mass Production at 40pct Initial Yield Morgan Stanley - news]] — M Today 8 Dec: Morgan Stanley (5 Dec) — CXMT HBM3E mass production from November at ~40% initial yield vs 20–30% expected [1×]; China 2027 HBM3E enough for only ~800k accelerators, shortage through 2027
 - [[Research/2026-12-10 - NBIS NVDA - Nvidia Scandal Reshaping Chipmakers Business Model - news]] — WIRED 10 Dec: Huang tells House Intelligence Nvidia will keep title to Vera Rubin systems sold to 'regional cloud providers' (end-user disclosure, Fleet Intelligence, provider-held Commerce licence); WIRED says Nebius 'seemingly' in scope; NBIS −10–14% [1×]
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]
 
 ## Log
 
@@ -1088,3 +1090,7 @@ Our holdings span three sides of that contest: Anthropic can gain from lower inf
 
 ### 2026-12-12
 - [[Research/2026-12-10 - NBIS NVDA - Nvidia Scandal Reshaping Chipmakers Business Model - news]]: Nvidia keeps title on Vera Rubin for 'regional' clouds: leasing economics for that slice (balance-sheet assets, residual value) in exchange for diversion control. Cross-thesis: challenges NVDA's asset-light sell-and-done assumption (Risks bullet added).
+
+### 2026-12-21
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]: Nvidia suspended China shipments of several export-compliant AI chips amid smuggling scrutiny, opening share for Huawei (>2M AI chips targeted in 2027, HBM-constrained) — China revenue risk, partly offset as Huawei cannot yet match top-range Nvidia chips.
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: Nvidia asked all three HBM makers to use TSMC 3nm for custom NVHBM base dies — context only.

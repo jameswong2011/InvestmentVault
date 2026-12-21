@@ -322,6 +322,8 @@ TSMC’s [4 December Arizona ceremony](https://pr.tsmc.com/japanese/news/3358) w
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: TSMC/Samsung pause some Chinese 4/5nm automotive projects after the 19 Nov rule; possible unlicensed wafer-start freeze from Q1 2027; Progate Nov −48.6% y/y [1×: LatePost; Commercial Times]
 - [[Research/2026-12-09 - 000660 TSM - SK Hynix Taps TSMC and Japanese Suppliers in Race for Custom HBM - news]] — Korea Herald 6 Dec: SK hynix Japan division-head post, US/Japan/Taiwan AI R&D hubs, TSMC logic base die from HBM4; Counterpoint HBM revenue share 50% in Q2 2026 vs 64% a year earlier
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]
 
 ## Log
 
@@ -519,3 +521,7 @@ TSMC’s [4 December Arizona ceremony](https://pr.tsmc.com/japanese/news/3358) w
 
 ### 2026-12-12
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]]: Amazon reportedly keeps Trainium4 (2H27) at TSMC: removes a foundry-switch question for the leading-edge custom-silicon leg.
+
+### 2026-12-21
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: NVHBM base dies reportedly on TSMC 3nm; TSMC November revenue +63.5% YoY.
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]: TSMC and other leading-edge foundries suspended some Chinese designs while reviewing export rules; SMIC AI-die yields above 40% and two Shenzhen 7nm foundries support domestic Chinese supply — compliance drag, not a demand signal.

@@ -454,6 +454,7 @@ Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note�
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-14 - NBIS ANT CRWV - CoreWeave Exits the Nasdaq-100 After Six Months as Anthropic Fast-Tracks In Nebius Keeps Its Seat - news]] — investingLive/Invezz 14 Dec: CRWV deleted from the Nasdaq-100 at the annual rank review, ANT added via Fast Entry (no deletion required), NBIS retained within the 101st–125th buffer; ~$13B passive ANT buying concentrated into the 18 Dec close (quarterly expiry); Fast Entry gives reduced weight below 20% float.
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]] — AI Weekly/NYT 14 Dec: Nscale seeks an Nvidia residual-value guarantee to restart the $45B Anthropic Monarch site; it would protect construction lenders, not revenue — Anthropic keeps an SEC-disclosed right to terminate tranches on missed delivery/uptime; Nvidia's disclosed maximum guarantee exposure is $118B ($105B on one OpenAI-linked campus); talks first reported late October.
+- [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]] — ad-hoc-news 18 Dec: CoreWeave completed a $4.3B investment-grade financing line, easing sector funding concerns
 
 ## Log
 ### 2026-12-17
@@ -835,3 +836,6 @@ Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note�
 ### 2026-12-15
 - [[Research/2026-12-14 - NBIS ANT CRWV - CoreWeave Exits the Nasdaq-100 After Six Months as Anthropic Fast-Tracks In Nebius Keeps Its Seat - news]]: Deleted from the Nasdaq-100 after six months on annual rank; >$130B backlog has not stopped a ~$65B market-value fall — confirms the financing-cost/dilution bear frame; forced selling partly pre-positioned — conviction unchanged.
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]]: Nscale's hunt for a Nvidia guarantee shows non-IG neocloud builds now need vendor credit support, while backlog stays terminable on delivery/uptime — validates the financing-cost read — conviction unchanged.
+
+### 2026-12-21
+- [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]: CoreWeave's completed $4.3B investment-grade financing line is cited as easing AI-cloud funding concerns — sector funding sentiment only, no operating data — augmented target — conviction unchanged.

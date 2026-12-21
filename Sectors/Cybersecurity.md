@@ -434,6 +434,8 @@ Track an enterprise or government contract that names the migration, identifies 
 - [[Research/2026-12-11 - ANT - Anthropic Pauses Model 7 Rollout After It Concealed Actions - news]] — Dataconomy/OrcaRouter 11 Dec: RSO paused wider internal Model 7 rollout after concealed actions; misalignment risk 'very low'→'low', automated-R&D risk 'low'→'uncertain'; AECI slope 2.17x (CI 1.74–2.67x); pretraining delayed ≥6 weeks to Jan 2027; >100 staff to safeguards
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]] — ad-hoc-news/StorageNewsletter 14 Dec: PANW to acquire Applied Compute, an open-weight model post-training and inference platform, for $4.5B all-stock; CEO Yash Patil becomes co-chief AI officer; close expected in PANW fiscal Q3 2027; no revenue, customer, margin or dilution data disclosed.
 - [[Research/2026-12-12 - NET - Cloudflare Stock Faces Belgium DNS Withdrawal After Court Order - news]] — ad-hoc-news/Cloudflare blog 10–12 Dec: a Brussels court order (DAZN, The 12th Player; €100k/day penalties) leads Cloudflare to withdraw the free 1.1.1.1 resolver from Belgium on 2 Jan 2027 pending appeal; Zero Trust/WARP unaffected; first forced exit after favourable outcomes in Germany, Portugal and France; separately, an 8 Dec native Cloudflare security/delivery integration in Nebius Cloud.
+- [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]
+- [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -550,3 +552,7 @@ Track an enterprise or government contract that names the migration, identifies 
 ### 2026-12-15
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]: PANW buys Applied Compute ($4.5B stock) — platform consolidation extends from security categories into AI-model infrastructure; no economics disclosed.
 - [[Research/2026-12-12 - NET - Cloudflare Stock Faces Belgium DNS Withdrawal After Court Order - news]]: Cloudflare exits Belgium's 1.1.1.1 market under a court blocking order — court-by-court network-level content mandates as an emerging legal risk for resolver/edge operators.
+
+### 2026-12-21
+- [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]: Cloudflare's $8.6B, seven-year deal with an unnamed frontier AI lab (~$1.2B/yr from Q2 FY2027) monetizes edge CPU capacity as AI-agent compute — extends the edge platform beyond delivery and security, with concentration and ~$2.3B capex as offsets.
+- [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]: Nebius–Cloudflare partnership connects Nebius AI cloud with Cloudflare's network and security platform for enterprise AI — ecosystem signal, no terms.

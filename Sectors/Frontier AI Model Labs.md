@@ -353,6 +353,11 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-14 - NBIS ANT CRWV - CoreWeave Exits the Nasdaq-100 After Six Months as Anthropic Fast-Tracks In Nebius Keeps Its Seat - news]] — investingLive/Invezz 14 Dec: CRWV deleted from the Nasdaq-100 at the annual rank review, ANT added via Fast Entry (no deletion required), NBIS retained within the 101st–125th buffer; ~$13B passive ANT buying concentrated into the 18 Dec close (quarterly expiry); Fast Entry gives reduced weight below 20% float.
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]] — AI Weekly/NYT 14 Dec: Nscale seeks an Nvidia residual-value guarantee to restart the $45B Anthropic Monarch site; it would protect construction lenders, not revenue — Anthropic keeps an SEC-disclosed right to terminate tranches on missed delivery/uptime; Nvidia's disclosed maximum guarantee exposure is $118B ($105B on one OpenAI-linked campus); talks first reported late October.
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]] — ad-hoc-news/StorageNewsletter 14 Dec: PANW to acquire Applied Compute, an open-weight model post-training and inference platform, for $4.5B all-stock; CEO Yash Patil becomes co-chief AI officer; close expected in PANW fiscal Q3 2027; no revenue, customer, margin or dilution data disclosed.
+- [[Research/2026-12-21 - ANT - Anthropic as a GPU Offtaker - Deep-Dive]]
+- [[Research/2026-12-21 - ANT - JPMorgan 19 Billion Index Buying Nasdaq-100 Monday - News]]
+- [[Research/2026-12-21 - ANT - Anthropic Lockup Calendar Every Unlock Date to Nov 2027 - Deep-Dive]]
+- [[Research/2026-12-21 - ANT - Anthropic Restricting AI Research Safety or Kneecap Competitors - News]]
+- [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]
 
 ## Log
 ### 2026-12-05
@@ -373,3 +378,10 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-14 - NBIS ANT CRWV - CoreWeave Exits the Nasdaq-100 After Six Months as Anthropic Fast-Tracks In Nebius Keeps Its Seat - news]]: Nasdaq Fast Entry brings a mega-cap lab IPO into passive portfolios within five weeks — dated, price-insensitive flows that tend to be front-run and partly reverse.
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]]: Vendor guarantees can finance lab-dedicated capacity but leave the delivery risk with the builder — the lab's walk-away option persists.
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]: PANW's $4.5B open-weight post-training/inference buy is a security vendor's bet on a hybrid open/closed enterprise model mix — open-weight competition read for frontier labs.
+
+### 2026-12-21
+- [[Research/2026-12-21 - ANT - Anthropic as a GPU Offtaker - Deep-Dive]]: Anthropic's ~$900.9B compute commitments include ~$186.2B terminable or conditional, and partner backstops (Google, Broadcom) carry credit support for a BB+ buyer — headline commitments overstate firm obligations; the lab keeps the walk-away on contingent capacity.
+- [[Research/2026-12-21 - ANT - JPMorgan 19 Billion Index Buying Nasdaq-100 Monday - News]]: JPMorgan's estimated ~$19B Nasdaq-100 buying likely printed at the 18 Dec close — index inclusion as a front-run flow event, with supply from Jan–Feb 2027 unlocks able to outlast it.
+- [[Research/2026-12-21 - ANT - Anthropic Lockup Calendar Every Unlock Date to Nov 2027 - Deep-Dive]]: ANT lock-up is staged to 18 Nov 2027; next dated release 5 Jan 2027, largest release tied to undated FY2026 results — post-IPO supply overhang is a multi-date calendar, not one expiry.
+- [[Research/2026-12-21 - ANT - Anthropic Restricting AI Research Safety or Kneecap Competitors - News]]: Anthropic's pretraining-research blocks drew a lopsided backlash framed by critics as anti-competitive — safety positioning as a contested, not unambiguous, brand asset.
+- [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]: An unnamed "leading" frontier AI company committed $8.6B over seven years to Cloudflare CPU edge capacity for AI agents — labs keep buying compute, now including CPU edge capacity.

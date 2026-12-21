@@ -943,6 +943,8 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-14 - 000660 MU NVDA - SK Hynix HBM Crown Looks Less Secure as Samsung Closes the Gap - news]] — BusinessKorea/Counterpoint 13–14 Dec: Q3 2026 HBM revenue share SK hynix 44%, Samsung 35%, Micron 21%; SK hynix's lead fell from 33 to 9 points YoY and 8 points QoQ (58→52→44); Counterpoint expects Samsung's share to keep rising as HBM4 scales; no HBM4-only split.
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]] — AI Weekly/NYT 14 Dec: Nscale seeks an Nvidia residual-value guarantee to restart the $45B Anthropic Monarch site; it would protect construction lenders, not revenue — Anthropic keeps an SEC-disclosed right to terminate tranches on missed delivery/uptime; Nvidia's disclosed maximum guarantee exposure is $118B ($105B on one OpenAI-linked campus); talks first reported late October.
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]] — TIKR 19 Dec: Nvidia asked all three HBM makers to use TSMC 3nm for NVHBM base dies (reported October)
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]] — Reuters/BusinessWorld 18 Dec: Nvidia suspended China shipments of several export-compliant AI chips; Huawei targets >2M AI chips in 2027 to take China share
 
 ## Log
 ### 2026-12-17
@@ -1746,3 +1748,7 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 ### 2026-12-15
 - [[Research/2026-12-14 - 000660 MU NVDA - SK Hynix HBM Crown Looks Less Secure as Samsung Closes the Gap - news]]: More balanced HBM supply (Samsung 35%, Micron 21% in Q3) improves Nvidia's pricing leverage on Rubin memory — context only — conviction unchanged.
 - [[Research/2026-12-14 - NBIS ANT NVDA - Nscale Seeks Nvidia Guarantee to Rescue 45B Anthropic Site - news]]: Nscale seeks an Nvidia residual-value guarantee on the $45B Anthropic site, adding to a disclosed $118B maximum guarantee exposure ($105B on one OpenAI-linked campus) — vendor-financing exposure keeps rising — conviction unchanged.
+
+### 2026-12-21
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]: Suspended China shipments of several export-compliant AI chips and Huawei's >2M-unit 2027 target are a negative for China revenue, partly offset because Huawei cannot yet replace Nvidia's top-range chips — augmented target — conviction unchanged.
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: NVHBM custom base dies on TSMC 3nm tie Nvidia's HBM supply to all three makers; context only — augmented target — conviction unchanged.

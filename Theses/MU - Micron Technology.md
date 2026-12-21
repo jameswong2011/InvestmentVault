@@ -409,6 +409,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-14 - 000660 MU NVDA - SK Hynix HBM Crown Looks Less Secure as Samsung Closes the Gap - news]] — BusinessKorea/Counterpoint 13–14 Dec: Q3 2026 HBM revenue share SK hynix 44%, Samsung 35%, Micron 21%; SK hynix's lead fell from 33 to 9 points YoY and 8 points QoQ (58→52→44); Counterpoint expects Samsung's share to keep rising as HBM4 scales; no HBM4-only split.
 - [[Research/2026-12-14 - 000660 - Alibaba Tencent ByteDance Pursuing SK Hynix Memory Deals Into 2035 per KeyBanc - news]] — TIKR/KeyBanc 14 Dec: Alibaba, Tencent and ByteDance reportedly negotiating server-DRAM supply agreements with SK hynix and Samsung running as far as 2035 (vs 3–5-year norm); China entities ~24.6% of SK hynix revenue; Chinese order cuts read as an export-policy supply limit, not a demand fade; price terms unknown.
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]] — TIKR 19 Dec: Micron sold out of HBM for calendar 2027 with pricing and volumes finalized; HBM TAM seen tripling YoY toward ~$200B; ID1 first output mid-2027
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]] — Reuters/BusinessWorld 18 Dec: China HBM shortage constrains Huawei's >2M AI-chip 2027 target (Micron not named)
 
 ## Log
 
@@ -644,3 +646,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-17
 - Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/MU - Micron Technology (pre-numbers 20261217-013644).md]]
 
+### 2026-12-21
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: Sold out of HBM for 2027 with pricing and volumes finalized, so a tripling HBM TAM accrues less to Micron than to suppliers with uncommitted capacity; shares −6.22% on 18 Dec after a guide that edged past consensus — augmented target — conviction unchanged.
+- [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]: China HBM scarcity is an indirect read for HBM suppliers generally; no Micron-specific evidence — augmented target — conviction unchanged.

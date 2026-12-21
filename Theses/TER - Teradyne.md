@@ -264,6 +264,7 @@ HIGH requires public Nvidia attribution plus >55% Compute SoC mix for two quarte
 - [[Research/2026-11-02 - AEHR - Q1 FY2027 Record Revenue 33M Bookings 46p7M FY27 Guide 150M New FOX-XP Customer - earnings]] — AEHR Q1 FY27: $33.0M, GM 47.5%, bookings $46.7M, backlog $100.9M, FY27 $150M; new FOX-XP HVM evaluation at a Taiwan OSAT; Sonoma >12 systems/month, second hyperscaler processor qualified; SiPh silent [IR via StockTitan]
 - [[Research/2026-11-24 - FORM 6857 AEHR TER - SEMIVISION ficonTEC HTSI Silicon Photonics Testing Lab to Fab - deep-dive]] — SEMIVISION ficonTEC/HTSI: ATE-agnostic photonic probing; overlap with Quantifi at die-level optical-engine test
 - [[Research/2026-11-28 - ISRG - PhotonCap Where Can a Humanoid Work Medical Robot Engineer Dialogue - deep-dive]]: PhotonCap: "grippers first", tool-swap end-effectors; cobot-plus-end-effector automation keeps fixed-object work longer
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]] — TIKR 19 Dec: record memory test revenue in Q3 2026, total revenue +70% YoY to $1.31B, attributed to "all things AI"
 
 ## Log
 ### 2026-12-17
@@ -375,3 +376,6 @@ HIGH requires public Nvidia attribution plus >55% Compute SoC mix for two quarte
 
 ### 2026-12-09
 - Underwriting review: Q3 test strength verified; merchant GPU identity and repeated Compute SoC mix remain unconfirmed — conviction unchanged.
+
+### 2026-12-21
+- [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: Record Q3 2026 memory test revenue and +70% YoY total revenue track industry HBM volume more than supplier share — supports memory-test demand — augmented target — conviction unchanged.

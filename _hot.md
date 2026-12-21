@@ -1,14 +1,18 @@
 ---
 publish: false
-date: 2026-12-15
+date: 2026-12-21
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-15
+# Hot Cache — 2026-12-21
 
 ## Active Research Thread
 
+2026-12-21: unscoped surface scan (incremental vs 18 Dec) — ANT ~$19B index bid likely spent at $155.07 ahead of 5 Jan lockup; MRVL–LITE FTC Second Request & $3.2B break fee; 000660 −13.0% vs SMH as buyback ends & 31 Dec Kinex nears; NBIS +12.9% vs SKYY despite Baird cut; next: `$deepen ANT`, `$stress-test MRVL`, `$retro 1w 000660`. [[Research/2026-12-21 - Insight Surface Scan]]
+
 2026-12-20: refreshed catalyst calendar: the 21 Dec Nasdaq-100 reconstitution puts [[ANT - Anthropic]] in and [[CRWV - CoreWeave]] out, and [[NET - Cloudflare]] exits the Belgium resolver on 2 Jan; the book-moving week is 27–28 Jan (FOMC, then [[000660 - SK Hynix]]). IQE, LPKF and CBRS have no confirmed company event inside 90 days.
+
+2026-12-21: Daily Intel sync of 10 notes — ANT index-buying/lock-up calendar and research-block backlash, 000660 HBM overflow vs split 2027 estimates, NET $8.6B AI deal, MRVL–LITE FTC second request, NBIS CLT1 permits; no conviction or status change.
 
 *Previous 2026-12-18:* four-day surface: MU contract DRAM +10% QoQ, 000660 lagged SMH, ANT debt into the auction.
 *Previous 2026-12-15:* 9-note Daily Intel sync — ANT unlock vs 18 Dec auction, NBIS index seat kept, 000660 buyback end, PANW Applied Compute, NET Belgium exit.
@@ -17,15 +21,17 @@ tags: [meta, hot-cache]
 
 ## Latest Sync
 
-- **ANT**: 15 Dec unlock vs ~$12.7B passive bid at the 18 Dec auction (Catalysts); quiet-period catalyst resolved (Tier A); lock-up schedule unreconciled 1.31B/1.6B/1.77B (Risks) — unchanged
-- **NBIS**: Nasdaq-100 seat kept, next-review deletion risk (Catalysts); vendor guarantees ≠ backlog quality (Risks) — unchanged
-- **000660**: buyback bid ends + China 2035 LTAs at policy mercy (Risks rows); JPM 1H27 peak (Catalysts row); HBM 44/35/21 Log only, LOW Rubin trigger not met — unchanged (low)
-- **PANW / NET**: Applied Compute $4.5B (Catalysts + Risks); Belgium 1.1.1.1 exit 2 Jan (Catalysts + Risks) — unchanged
-- **Log/RR only**: MU (📈 positive-drift flag 3/5), NVDA, CRWV, SNDK + 285A (cross-thesis NAND −23% 2028 signal), CRWD, IREN, SPCX
-- **Sectors** (5): DRAM & HBM (Tier A share paragraph), NAND, Frontier AI Labs, Neoclouds, Cybersecurity. **Macro**: none
+- **ANT**: JPMorgan index buying ~$19B, likely at 18 Dec close (Catalysts, $148.57/$155.07 flow tests); lock-up calendar next 5 Jan, largest step at undated FY2026 results (Catalysts); pretraining-research block backlash (Risks); GPU offtaker read restates barbell — unchanged
+- **000660**: Micron sold-out 2027 HBM overflow + late-Jan checks (Catalysts row); buyback closed, 2027 estimates split, spot-to-contract pass-through (Risks row); Huawei China HBM shortage Log only — unchanged (low)
+- **NBIS**: CLT1 permits cleared, first hall Q4 2027 (Catalysts); Baird downgrade + Anthropic offtake-terms read-across (Risks) — unchanged
+- **NET**: $8.6B frontier-AI deal ramp from Q2 FY2027 (Catalysts); concentration + ~$2.3B capex (Risks); Nebius partnership Log — unchanged
+- **MRVL**: FTC second request / China approval pending (Catalysts); $3.2B regulatory break fee (Risks) — unchanged
+- **Log/RR only** (augmented): MU, NVDA, TSM, TER, SPCX, LITE, CRWV
+- **Sectors** (9, Tier B): Frontier AI Labs, Neoclouds, DRAM & HBM, Cybersecurity, Custom Silicon, Optical Networking, Test Equipment, Foundries, Compute Accelerators. **Macro**: none
 
 ## Sync Archive
 
+- 2026-12-15 16:58 (sync-2026-12-15-165809): 9 Daily Intel notes; ANT unlock vs 18 Dec auction + lock-up schedule unreconciled, NBIS Nasdaq-100 seat kept, 000660 buyback end + JPM 1H27 peak, PANW Applied Compute, NET Belgium exit — all unchanged; 5 sectors, 0 macro.
 - 2026-12-12 17:00 (sync-2026-12-12-165958): 9 Daily Intel notes; NBIS Rubin title/Broadcom top-5/Nscale Feb deadline, ANT Model 7 pause + ~1.77B Feb unlock, 000660 Trainium4 HBM, NET page insights, PANW CRWD–ZS — all unchanged; 8 sectors, 3 macro.
 <!-- 2026-12-15 (sync-2026-12-15-165809): ART new topic (outgoing line → *Previous*, 5 of max 5); outgoing Latest Sync archived as one line (2 of max 3). Soft cap still exceeded, under hard cap. -->
 <!-- 2026-12-14 ($event-sweep): hot-md-contract step 5 roster-compressed RCC entries older than 30 days (2026-11-13, 2026-11-09, 2026-11-05). Step 4 pointer-compressed Open Questions older than 14 days (2026-11-29 MRVL/KLA, 2026-11-23 INTU and CBRS event sweeps, 2026-11-21 LRCX). Steps 1–2 already applied 2026-12-13; soft cap still exceeded, under hard cap. -->
@@ -182,6 +188,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
 ## Open Questions
+
+- 2026-12-21 (surface): (1) Does MRVL–LITE receive a formal FTC Second Request today (21 Dec) and how is the $3.2B break fee funded/priced? (2) Does ANT hold $155.07 post-index-reconstitution into the 5 Jan 6% lockup release, and is the $17B Nvidia debt recourse (LOW #2)? (3) What drove 000660 unexplained −4.6pp lag vs MU as its ₩20.01T buyback ended and 31 Dec 16-Hi Kinex approaches? (4) Is NET unnamed $8.6B counterparty ANT (3-holding concentration)? [[Research/2026-12-21 - Insight Surface Scan]]
 
 
 - [[CBRS - Cerebras Systems]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-20)

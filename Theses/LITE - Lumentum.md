@@ -338,6 +338,7 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Marvell $1B optics claim names no customer; confirms 4.500 ratio, >$1B synergies, close by end CY2027; LITE −4.19% AH 7 Dec
 - [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]] — TIKR 10 Dec (UBS conference, 2 Dec): Murphy's pro forma CY27 'like $33B' vs ~$26B three months earlier ≈ consensus MRVL FY Jan-28 $22.0B + LITE FY Jun-28 $10.5B; ≥$4B of the jump is Marvell's own raises; Lumentum lasers running 'more output than expected'; BI sees 2028 capex growth at high single digits
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
+- [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]] — ad-hoc-news 20 Dec: anticipated FTC second request and outstanding China approval on the Marvell deal; $3.2B regulatory break fee is Marvell's obligation
 
 ## Log
 ### 2026-12-17
@@ -576,3 +577,6 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 
 ### 2026-12-12
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]]: Murphy's $1B CY2027 scale-up optics run rate supports deal value for Lumentum holders (~1/3 of the combined company) — conviction unchanged.
+
+### 2026-12-21
+- [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]: Anticipated FTC second request and outstanding China approval extend the deal timeline; the $3.2B regulatory break fee is payable by Marvell, while Lumentum holders receive Marvell stock if it closes — deal-timing risk up, asymmetry favours LITE holders on a block — augmented target — conviction unchanged.
