@@ -436,6 +436,7 @@ Track an enterprise or government contract that names the migration, identifies 
 - [[Research/2026-12-12 - NET - Cloudflare Stock Faces Belgium DNS Withdrawal After Court Order - news]] — ad-hoc-news/Cloudflare blog 10–12 Dec: a Brussels court order (DAZN, The 12th Player; €100k/day penalties) leads Cloudflare to withdraw the free 1.1.1.1 resolver from Belgium on 2 Jan 2027 pending appeal; Zero Trust/WARP unaffected; first forced exit after favourable outcomes in Germany, Portugal and France; separately, an 8 Dec native Cloudflare security/delivery integration in Nebius Cloud.
 - [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]
+- [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -556,3 +557,5 @@ Track an enterprise or government contract that names the migration, identifies 
 ### 2026-12-21
 - [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]: Cloudflare's $8.6B, seven-year deal with an unnamed frontier AI lab (~$1.2B/yr from Q2 FY2027) monetizes edge CPU capacity as AI-agent compute — extends the edge platform beyond delivery and security, with concentration and ~$2.3B capex as offsets.
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]: Nebius–Cloudflare partnership connects Nebius AI cloud with Cloudflare's network and security platform for enterprise AI — ecosystem signal, no terms.
+### 2026-12-22
+- [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]: diginomica on Cloudflare's $8.6B frontier-lab deal — $7.9B dedicated single-customer infrastructure on Cloudflare-owned hardware and Cloudflare Everywhere off-network; earlier AI-lab hardware lease-backs were declined as low margin — capital-intensity and margin question for the edge platform.

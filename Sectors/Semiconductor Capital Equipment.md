@@ -748,6 +748,7 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 - [[Research/2026-12-04 - LRCX AMAT KLAC 000660 DRAM - Semi Doped Why The MATCH Act Could Help Build Chinas ASML - video-transcript]] — Semi Doped 4 Dec (Lithos guest): MATCH Act targets ASML immersion + servicing; immersion-only China raises multi-patterning process intensity (dep/etch/overlay) [inference]; CXMT capped ~18nm on 1980i; servicing ban could seed a Chinese ASML via SMEE
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]] — Semi Doped 4 Dec: three chip bills ride the NDAA; MiniMax M4 2.74T on 1/8 GB300 FP4 compute; OpenAI revenue plateau; Nscale raise at ~half sought valuation; SEMI China $16.95B of $48.84B qtr; Kioxia buyback up to ~25% + US listing; Intel 9x-reticle packaging lead
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; allied toolmakers' China sales and installed-base servicing in scope [2 sources: Reuters, NL Times]
+- [[Research/2026-12-22 - 000660 MU BESI LRCX AMAT - US Targets China DRAM TSV and Hybrid Bonding Tools - news]]
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -1085,3 +1086,5 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 ### 2026-12-09
 - Sector review: Benchmarked equipment billings without annualising a record quarter or treating backend as WFE.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote dated mid-December; servicing scope bears on the China legs of LRCX/AMAT/KLA and on Jusung's gray-market channel — no trigger touched before a vote.
+### 2026-12-22
+- [[Research/2026-12-22 - 000660 MU BESI LRCX AMAT - US Targets China DRAM TSV and Hybrid Bonding Tools - news]]: Senate unanimously passed S.6088 including the MATCH Act (20 Dec; not yet enacted) — TC bonders, hybrid bonders, TSV dep/etch and servicing of installed tools targeted for China; 90-day Commerce list and 150-day allied-alignment window after enactment — China revenue and servicing exposure for bonding, etch and deposition suppliers.

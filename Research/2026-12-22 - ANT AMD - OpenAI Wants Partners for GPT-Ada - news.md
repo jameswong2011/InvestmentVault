@@ -1,0 +1,107 @@
+---
+date: 2026-12-22
+tags: [research, frontier-ai-model-labs, semiconductors, ANT, AMD]
+sector: Frontier AI Model Labs
+ticker: ANT
+source: 'https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model'
+source_type: news
+title: 'OpenAI wants partners for GPT-Ada, a powerful unreleased AI model'
+propagated_to: [ANT]
+---
+
+# OpenAI Wants Partners for GPT-Ada, a Powerful Unreleased AI Model
+
+## Thesis Delta
+
+Consensus, and our own 5 December entry rationale, treats OpenAI as financially stretched but not clearly behind on capability. The thesis Outstanding Question "Is OpenAI weak, or only financially stretched?" records GPT-6 Astra first on GDPx at 19.3% against Claude Fable 5.2's 16.4%, at lower cost per task. This source, TechCrunch's 21 December report on OpenAI's new Voyager program, pushes that question toward "not behind." OpenAI is giving a small group of partners, with AMD named first, access to GPT-Ada, an unreleased frontier model. The post TechCrunch cites has GPT-Ada scoring 37.1 on SemiAnalysis's chip-design GDPx against 15.6 for Claude Fable 5.2, and it says GPT-Ada-written GPU kernels could cut a $100 million hardware bill to as little as $28 million for the same traffic. TechCrunch also contrasts the two labs' research access. OpenAI is opening its strongest model to trusted outside teams, while Anthropic has limited how its public models can be used for AI research, a move that drew complaints from researchers in those fields.
+
+For [[Theses/ANT - Anthropic]], this is a capability-and-access signal against Insight #3, the claim that willingness to pay is convex in capability and that the frontier keeps the dollars even when open-weight models win the tokens. It does not touch revenue, pricing or compute data, and it is mostly OpenAI's own evaluation material. It bears on the frontier-premium window in Insight #2, and on the pacing question in Outstanding Questions, where Anthropic delayed its next frontier pretraining run. No conviction or status change is implied.
+
+Conviction-trigger touch (flag only, for \`/sync\`): no ANT trigger is touched. The third → LOW trigger needs an open-weight model within 3 points of Anthropic's best public model on a long-horizon agentic benchmark for two consecutive releases, plus a top-tier list-price cut of 30% or more. GPT-Ada is a closed, partner-only OpenAI model, and the article gives no price data. The second → CLOSE trigger, enterprise API spend data showing Anthropic behind OpenAI in two consecutive readings, is the eventual scoreboard to watch, not something this article reports.
+
+## Summary
+
+TechCrunch (Tim Fernholz, Senior Reporter, 10:05 AM PST on 21 December 2026, which is 1:05 AM on 22 December Bangkok time) reports that on Monday 21 December OpenAI announced Voyager. The program lets clients access unreleased models. Its first model is GPT-Ada, named after the mathematician Ada Lovelace, which TechCrunch says "appears to be among the most powerful LLMs yet developed." Through Voyager, companies and research organizations can partner with OpenAI on their hardest problems. TechCrunch frames the program as a way for frontier labs to find new challenges for their models as existing benchmarks become saturated or trivial for the newest generation of LLMs.
+
+OpenAI is looking for teams with complicated projects that had seemed too time-consuming or expensive, ideally with unique data. Enterprise users will pay for tokens, but OpenAI did not share pricing. Other users can negotiate costs case by case. TechCrunch notes that companies partnering with labs can worry about future competition, and that it is not clear what intellectual property agreements govern these collaborations. It names AMD, Shopify and Epic Games as early partners. OpenAI's own announcement, fetched to enrich this note, also lists Higgsfield and Diode Computers.
+
+On capabilities, TechCrunch says OpenAI's announcement described GPT-Ada taking on semiconductor design and kernel programming with impressive results. One test using benchmarks from SemiAnalysis suggested that improved chip software could "cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed." The model also shows advanced ability to simulate realistic situations and to operate robots on complex tasks. OpenAI researcher Noam Brown wrote on social media that he asked GPT-Ada to build a poker bot, a computationally challenging task he worked on as a graduate student. He said the model found an elegant betting approach that he had previously thought was a dead end, which he called a major sign of capability. Brown wrote: "I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems," and "I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math."
+
+The competitive and safety framing is the part that bears on Anthropic. TechCrunch says the program comes as frontier labs struggle to balance access to their technology against safe use and their competitive position. As OpenAI offers trusted organizations a more powerful model, Anthropic "has been taking steps to limit the use of its public models for AI research, a move that led to complaints from users in those fields." It is not clear whether Voyager will include teams working on deep-learning challenges. Anthropic has also launched a collaboration for biology researchers to work on research conjectures proposed by Claude, but some academics say the ideas are less than novel or are skeptical of collaborating with the lab. GPT-Ada achieved the highest score recorded on the Vals RSI index, which TechCrunch describes as one attempt to measure whether a deep-learning model can do AI research itself. The article ties this to fears in the AI safety community that models could begin improving themselves without human control or understanding. The model scores well on internal tests of alignment with users, but TechCrunch says it does not appear that OpenAI let independent evaluators test the alignment or evasiveness of this model.
+
+OpenAI's announcement post, "Introducing OpenAI Voyager," adds the underlying numbers. It says Voyager builds on iterative deployment, and that OpenAI will use what it learns from partners to advance the models it makes available to everyone. On chip design, GPT-Ada was given a written specification for a complex 64-bit out-of-order RISC-V CPU core. It had to beat an out-of-order reference core within a fixed chip-area limit, execute RV64GC correctly and follow memory-sharing rules, and it wrote the RTL itself. At maximum reasoning effort, 90% of its designs met all three criteria and beat the reference core on every held-out workload. Its passing designs averaged an estimated 5.0× the reference core's throughput, against 2.1× for GPT-6.3 Astra and 1.6× for GPT-6.2 Astra. On the chip-design part of GDPx from SemiAnalysis, GPT-Ada scored 37.1 in persistent mode, "more than twice Claude Fable 5.2's score of 15.6." The modes differed: GPT-Ada and GPT-6.3 Astra used persistent mode, while Claude Fable 5.2 and GPT-6.2 Astra used max reasoning. The post also says OpenAI's earlier models helped improve Jalapeño, its first custom inference chip, and AMD's flagship GPU and CPU designs.
+
+On kernels, a team of GPT-Ada agents raised GPT-6.3 Astra's throughput in Codex by more than 30% at comparable latency. OpenAI then applied the workflow to Moonshot AI's Kimi K3.1-Pro on NVIDIA GB300 NVL72 and AMD Instinct MI355X, using the AgentX 1.0 benchmark against the most efficient public implementations. The post says MI355X code written by the model beats, per dollar, the best external public GB300 NVL72 implementation of the model, and that GB300 NVL72 code written by the model beats the best external public Vera Rubin NVL72 implementation at inference speeds above 300 tokens per second per user. OpenAI is now training next-generation models to write kernels for AMD's MI455X and Nvidia's Vera Rubin. Other results include a candidate Voyager model cutting simulated Mazda CX-5 drag by 9.3%, GPT-Ada scoring highest to date on the hardest problems in Diode's PCB Gym, and a candidate model cutting forecast error by 14.5% against the consensus of prediction markets and forecasting communities on 824 ForecastBench questions. One Codex engineer used GPT-Ada to build a JavaScript engine in two days. A fleet of about 70 agents at a time logged over 3,000 cumulative agent-hours and wrote over 375,000 non-empty lines of code and tests.
+
+Partner quotes are endorsements, not independent benchmarks. AMD Corporate Fellow for Applied AI Alex Starr said GPT-Ada "has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models," and that "this inflection point in AI-driven design has arrived faster than anticipated." Shopify staff engineer Tom Pritchard said it is "the biggest jump I've seen between generations of models" and "got further in two hours than previous versions did in days." Epic Games COO Daniel Vogel called it one of those "gradually, then all at once" moments.
+
+On safety, OpenAI says GPT-Ada went through its full suite of safety, security and alignment testing, "including with third parties." It says it worked with independent evaluators to assess the model's capabilities and test its safeguards. That sits awkwardly with TechCrunch's statement that OpenAI does not appear to have allowed independent evaluators to test alignment or evasiveness. The two claims can both be true if the third-party work covered capability and safeguards rather than alignment or evasiveness, but neither source resolves it. OpenAI says that, like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and for AI self-improvement under its Preparedness Framework. It names chip design and kernel optimization as areas where new capability could "significantly accelerate the development of future AI systems." Access is granted to partners on specific use cases. Partners will sometimes use models directly, and sometimes OpenAI researchers will run experiments for them on models still in development. Customers will be able to use GPT-Ada in Codex, through the OpenAI API and through partner platforms. OpenAI plans to bring many of these capabilities to its broadly available models, and it gave no general release date.
+
+## Evidence
+
+| Item | Figure / fact | Tag |
+|---|---|---|
+| Publication | TechCrunch, Tim Fernholz, 21 December 2026, 10:05 AM PST (1:05 AM, 22 December Bangkok, UTC+7) | [web: techcrunch.com] |
+| Announcement | Voyager program announced Monday 21 December 2026; first model GPT-Ada, unreleased | [web: techcrunch.com] |
+| Early partners named by TechCrunch | AMD, Shopify, Epic Games | [web: techcrunch.com] |
+| Partners listed by OpenAI | AMD, Shopify, Higgsfield, Epic Games, Diode Computers | [web: openai.com] |
+| Pricing | Enterprise users pay for tokens, pricing not shared; others negotiate case by case | [web: techcrunch.com] |
+| IP terms | Not clear what IP agreements govern collaborations | [web: techcrunch.com] |
+| Chip-software hardware bill (SemiAnalysis-referenced) | $100 million could fall to as little as $28 million for the same traffic, depending on target generation speed | [1×: OpenAI, validated by SemiAnalysis] |
+| AI-research benchmark | GPT-Ada highest score recorded on the Vals RSI index (score not given) | [web: techcrunch.com] |
+| GDPx chip-design score | GPT-Ada 37.1 (persistent mode) vs Claude Fable 5.2 15.6 (max reasoning) | [1×: openai.com] |
+| RISC-V core pass rate | 90% of GPT-Ada designs met all three criteria and beat the reference core on every held-out workload, at max reasoning effort | [1×: openai.com] |
+| RISC-V estimated throughput vs reference | GPT-Ada 5.0×; GPT-6.3 Astra 2.1×; GPT-6.2 Astra 1.6× | [1×: openai.com] |
+| Codex throughput | GPT-Ada agents raised GPT-6.3 Astra throughput in Codex by more than 30% at comparable latency | [1×: openai.com] |
+| Kernel test setup | Kimi K3.1-Pro on NVIDIA GB300 NVL72 (72 GPUs per rack) and AMD Instinct MI355X (8 GPUs per server), AgentX 1.0 benchmark | [1×: openai.com] |
+| Cross-generation kernel claim | Model-written GB300 NVL72 code beats best external public Vera Rubin NVL72 implementation above 300 tok/s/user, per dollar | [1×: openai.com] |
+| Preparedness Framework | Critical for cybersecurity; High for biological and chemical capabilities and AI self-improvement | [1×: openai.com] |
+| ForecastBench backtest | 14.5% lower forecast error vs consensus of prediction markets and forecasting communities, 824 questions, nine rounds after cutoffs | [1×: openai.com] |
+| Mazda CX-5 | Candidate Voyager model found a design cutting simulated drag by 9.3% | [1×: openai.com] |
+| JavaScript engine build | Two days; ~70 GPT-Ada agents at a time; over 3,000 cumulative agent-hours; over 375,000 non-empty lines of code and tests; 2,130 words across 88 messages from the engineer to reach >98% conformance | [1×: openai.com] |
+| Robotics feedback example | Piano task went from missing 12 of 59 notes to all 59 correct in less than 20 minutes | [1×: openai.com] |
+| General release date | None announced | [web: econotimes.com, search excerpt] |
+
+Derived checks (arithmetic on the figures above, not source claims):
+
+| Check | Result | Tag |
+|---|---|---|
+| Hardware-bill reduction implied by $100M to $28M | Up to 72% lower hardware spend for the same traffic | [derived] |
+| GDPx ratio, GPT-Ada to Claude Fable 5.2 | 37.1 / 15.6 ≈ 2.4×, measured under different reasoning modes | [derived] |
+| GDPx context against the thesis record | Thesis records GPT-6 Astra first on GDPx at 19.3% vs Fable 5.2 at 16.4%; the Voyager post's 15.6 for Fable 5.2 is close to 16.4, but the scale and mode differ from that earlier comparison, so the two should not be merged | [derived] |
+| RISC-V throughput, GPT-Ada vs GPT-6.3 Astra | 5.0 / 2.1 ≈ 2.4× | [derived] |
+
+## Portfolio Transmission
+
+- **ANT (Full, 25%+).** Anthropic is not a Voyager partner. It is the named contrast. The transmission runs through the frontier premium. If GPT-Ada's lead on chip design, kernel optimization and AI-research benchmarks carries into publicly available models, the window in which Claude commands premium pricing for long agent tasks narrows. TechCrunch's contrast on research access adds a second channel. Researchers who want the strongest model for AI research may move toward OpenAI's partner route, while Anthropic's limits on AI-research use drew complaints. That is a distribution and goodwill point among a small but influential user group, not a revenue figure. The biology-collaboration skepticism is a minor reputational note. Offsetting points: the results are OpenAI-reported, the GDPx comparison used different reasoning modes, GPT-Ada is not generally available, and Anthropic's flexible GPU tier and multi-cloud distribution are unaffected. The staged lock-up releases (up to ~1.6B shares by 2 February 2027 per the thesis catalysts) mean capability headlines can move the stock more than fundamentals alone would.
+- **AMD (not held; relevant ticker).** AMD is the first-named Voyager partner, and its Applied AI fellow publicly endorses GPT-Ada on silicon design. OpenAI says its earlier models already helped AMD's flagship GPU and CPU designs. The kernel result is the more direct economic point. Model-written MI355X code beating the best public GB300 NVL72 implementation per dollar supports the AMD case that software, not just silicon, decides inference cost per dollar. OpenAI is also training models to write kernels for MI455X, the Helios generation. The AMD thesis lists software composability and ROCm parity as the gate on Helios displacement, so better kernel-writing models are a partial offset to that risk. It is also a shared benefit, since OpenAI is doing the same for Vera Rubin. Separately, the ANT thesis records AMD Helios above $20B of Anthropic base-load commitments from 2027 and $2.5B of AMD money in the Class N placement, so AMD is tied to both labs.
+- **NBIS (Full, 25%+), NVDA, CRWV (not held).** Not named in the TechCrunch article. The kernel claim, if it generalizes, raises useful tokens per GPU. That can lower cost per token for renters and raise the effective capacity of installed fleets, which cuts both ways for GPU rental pricing. This is inference, not a source claim.
+- **000660, BTC-CRYPTO (held); NET, PANW, MRVL (held, Medium).** No mention and no stated transmission mechanism.
+
+## Contradiction Check
+
+This source challenges, rather than confirms, one leg of the ANT case. [[Theses/ANT - Anthropic]] §Key Non-consensus Insights, Insight #3, argues that per-step reliability makes willingness to pay convex in capability, so the frontier keeps the dollars. That argument assumes Anthropic holds, or closely shares, the frontier. A partner-only OpenAI model that OpenAI reports at more than twice Claude Fable 5.2 on chip-design GDPx, and that posts the highest recorded Vals RSI score, is evidence that the frontier lead may sit with OpenAI at the unreleased tier. The convexity logic would then work for OpenAI. Insight #2's exclusivity-window framing, where each generation must recoup its training bill within months, is also exposed if OpenAI's pace of capability gains is faster than Anthropic's after the pretraining delay (Outstanding Questions, "What does the pretraining delay cost?").
+
+It does not contradict Insight #1, the compute barbell, or Insight #5 on cloud channels. It gives no pricing, revenue or share data. The counterweights are real. Every benchmark is OpenAI's own or OpenAI-commissioned with SemiAnalysis validation. The GDPx comparison used persistent mode for GPT-Ada and max reasoning for Claude Fable 5.2. The thesis already records GPT-6 Astra ahead of Fable 5.2 on GDPx, so an OpenAI lead on that benchmark is not new. What is new is the size of the reported gap and the selective-access model built around it. TechCrunch's remark that Anthropic's biology conjectures are seen by some academics as less than novel is anecdotal.
+
+On the safety point, TechCrunch says OpenAI does not appear to have let independent evaluators test GPT-Ada's alignment or evasiveness, while OpenAI says it worked with independent evaluators on capabilities and safeguards. Treat the outside-evaluation question as unresolved.
+
+Mental-model trigger (for \`/sync\`): *selective access as a competitive weapon*. A lab can compete for the highest-value technical users by giving its strongest unreleased model to chosen partners, rather than by shipping it broadly. The flip side is that restricting research use of public models can push those users toward a rival.
+
+## Source Excerpts
+
+- "On Monday, OpenAI announced a new program called Voyager, designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada ... which appears to be among the most powerful LLMs yet developed."
+- "Enterprise users will pay for tokens (OpenAI didn’t share pricing data) and other users will be able to negotiate costs on a case-by-case basis."
+- "It’s not clear what kind of intellectual property agreements govern these collaborations, but early partners in Voyager include the chipmaker AMD, e-commerce platform Shopify, and Epic Games."
+- "One test using benchmarks from SemiAnalysis suggested that improved chip software could “cut a $100 million hardware bill to as little as $28 million for the same traffic, depending on the target generation speed.”"
+- "“I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems,” Brown wrote."
+- "As OpenAI offers trusted organizations a more powerful model, Anthropic has been taking steps to limit the use of its public models for AI research, a move that led to complaints from users in those fields; it’s not clear whether Voyager will include teams working on deep-learning-related challenges."
+- "GPT-Ada achieved the highest score recorded on the Vals RSI index ... However, the model scores well on internal tests of alignment with users, although it does not appear that OpenAI allowed independent evaluators to test the alignment or evasiveness of this model."
+
+From the cited OpenAI post, "Introducing OpenAI Voyager" (https://openai.com/index/voyager/, fetched 22 December 2026 for enrichment; the canonical source for this note remains the TechCrunch article):
+
+- "GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6."
+- "Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×."
+- "Like GPT-6.3 Astra, GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and AI self-improvement under our Preparedness Framework."
+- "Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems."
+- Alex Starr, AMD: "GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models."

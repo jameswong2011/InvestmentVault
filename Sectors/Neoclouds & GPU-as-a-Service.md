@@ -711,6 +711,11 @@ The strongest case this expansion is wrong is that Nscale–Anthropic is the fir
 - [[Research/2026-12-21 - ANT - Anthropic as a GPU Offtaker - Deep-Dive]]
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]
 - [[Research/2026-12-21 - ANT - JPMorgan 19 Billion Index Buying Nasdaq-100 Monday - News]]
+- [[Research/2026-12-22 - NBIS NVDA CRWV - Nvidia GPU Rental Rates Fall in December and Blackwell Payback Cushion - news]]
+- [[Research/2026-12-22 - NBIS NVDA CRWV - Nvidia Wants First 5 Dollars an Hour From Each Vera Rubin Chip Rental - news]]
+- [[Research/2026-12-22 - NBIS NVDA CRWV - Nvidia Pushes Export Compliance Review Down to Compute Rental Providers - news]]
+- [[Research/2026-12-22 - ANT NBIS - Nscale Monarch Steel Frame Collapse Before Work Halt - news]]
+- [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -1219,3 +1224,9 @@ The strongest case this expansion is wrong is that Nscale–Anthropic is the fir
 - [[Research/2026-12-21 - ANT - Anthropic as a GPU Offtaker - Deep-Dive]]: Anthropic (47% of GPU contract value in the Offtake Tracker) buys neocloud-style capacity on conditional terms — SpaceXAI cancellable on 90 days after early-2027 windows, Nscale paid on delivery and financing-dependent, Lambda's ~$34.9B terminable — neocloud backlog quality depends on contract terms and backstops, not headline value.
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]: CLT1 permits cleared for Nebius's 50 MW but first 25 MW hall targets Q4 2027; Baird cut NBIS to Neutral (PT $110) on build delays and 2027 financing — permitting progress does not settle delivery timing. CoreWeave's $4.3B IG financing line eased sector funding sentiment.
 - [[Research/2026-12-21 - ANT - JPMorgan 19 Billion Index Buying Nasdaq-100 Monday - News]]: SpaceX's −6.8% fast-track debut cited as precedent for index-inclusion fades — flow context for SPCX, no operating data.
+### 2026-12-22
+- [[Research/2026-12-22 - NBIS NVDA CRWV - Nvidia GPU Rental Rates Fall in December and Blackwell Payback Cushion - news]]: December GPU spot −7.4%, first monthly decline since February; B300 cushion over 12-month recovery 26%→2%, B200 −10%, while 24-month recovery holds to $5.68/$5.10 — sector returns compressing before fleets become uneconomic.
+- [[Research/2026-12-22 - NBIS NVDA CRWV - Nvidia Wants First 5 Dollars an Hour From Each Vera Rubin Chip Rental - news]]: proposed Nvidia-owned Vera Rubin split (Nvidia first ~$5/GPU-hour, provider next $3 to ~$8) would move ownership and the senior rent slice upstream for covered 'regional' providers; scope undefined.
+- [[Research/2026-12-22 - NBIS NVDA CRWV - Nvidia Pushes Export Compliance Review Down to Compute Rental Providers - news]]: Nvidia pushes look-through export screening, audit records and violation reporting onto AI compute lessors; possible shipment delays — compliance becomes an operating cost for the sector.
+- [[Research/2026-12-22 - ANT NBIS - Nscale Monarch Steel Frame Collapse Before Work Halt - news]]: undisclosed Monarch steel-frame collapse before Nscale's pause — contracted neocloud backlog carries physical-execution risk alongside financing risk.
+- [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]: OpenAI lenders seek 3-year tenors and repayment by lease expiry, and may ask suppliers for credit backing on neocloud loans — chip-backed neocloud funding gets more expensive.

@@ -358,6 +358,11 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-21 - ANT - Anthropic Lockup Calendar Every Unlock Date to Nov 2027 - Deep-Dive]]
 - [[Research/2026-12-21 - ANT - Anthropic Restricting AI Research Safety or Kneecap Competitors - News]]
 - [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]
+- [[Research/2026-12-22 - ANT NBIS - Nscale Monarch Steel Frame Collapse Before Work Halt - news]]
+- [[Research/2026-12-22 - ANT AMD - OpenAI Wants Partners for GPT-Ada - news]]
+- [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]
+- [[Research/2026-12-22 - ANT NVDA - DeepSeek V4.1 Flash 1214 Tops OpenRouter Weekly Chart - news]]
+- [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]
 
 ## Log
 ### 2026-12-05
@@ -385,3 +390,9 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-21 - ANT - Anthropic Lockup Calendar Every Unlock Date to Nov 2027 - Deep-Dive]]: ANT lock-up is staged to 18 Nov 2027; next dated release 5 Jan 2027, largest release tied to undated FY2026 results — post-IPO supply overhang is a multi-date calendar, not one expiry.
 - [[Research/2026-12-21 - ANT - Anthropic Restricting AI Research Safety or Kneecap Competitors - News]]: Anthropic's pretraining-research blocks drew a lopsided backlash framed by critics as anti-competitive — safety positioning as a contested, not unambiguous, brand asset.
 - [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]: An unnamed "leading" frontier AI company committed $8.6B over seven years to Cloudflare CPU edge capacity for AI agents — labs keep buying compute, now including CPU edge capacity.
+### 2026-12-22
+- [[Research/2026-12-22 - ANT NBIS - Nscale Monarch Steel Frame Collapse Before Work Halt - news]]: undisclosed Monarch steel-frame collapse before the pause adds execution risk to Anthropic's Nscale capacity; Anthropic keeps its walk-away on missed deadlines.
+- [[Research/2026-12-22 - ANT AMD - OpenAI Wants Partners for GPT-Ada - news]]: OpenAI's Voyager gives selected partners access to unreleased GPT-Ada, reported well ahead of Claude Fable 5.2 on chip-design GDPx — selective access as a competitive channel; OpenAI-reported.
+- [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]: OpenAI lenders seek shorter tenors and stricter repayment; OpenAI settling ~$20B after seeking $30B — lab funding divergence, with supplier balance sheets absorbing credit risk.
+- [[Research/2026-12-22 - ANT NVDA - DeepSeek V4.1 Flash 1214 Tops OpenRouter Weekly Chart - news]]: DeepSeek V4.1 Flash 1214 logged 110.1T OpenRouter tokens in its first week; DeepSeek snapshots took the weekly top three — open-weight token share widening on routed developer traffic.
+- [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]: Cloudflare's $8.6B deal with an unnamed frontier lab is ~92% dedicated compute infrastructure — labs buying dedicated agent-runtime capacity outside hyperscalers and neoclouds.

@@ -954,6 +954,8 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]
 - [[Research/2026-12-21 - 000660 SK Hynix - Second Buyback Closes as Analysts Split on 2027 Earnings - News]]
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]
+- [[Research/2026-12-22 - 000660 MU - Samsung to Overtake SK Hynix with 40 Percent HBM Shipment Share - news]]
+- [[Research/2026-12-22 - 000660 MU BESI LRCX AMAT - US Targets China DRAM TSV and Hybrid Bonding Tools - news]]
 
 ## Related Sectors and Macro
 
@@ -1502,3 +1504,6 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: Micron sold out of HBM for 2027 while its CEO sees the HBM TAM tripling toward ~$200B; overflow priced above Micron's contracts favours SK hynix (44% Q3 share, Yongin Feb 2027). Cross-thesis: supports 000660 tightness read; MU upside capped by finalized 2027 volumes; Samsung +12 pts share in a year is the offset.
 - [[Research/2026-12-21 - 000660 SK Hynix - Second Buyback Closes as Analysts Split on 2027 Earnings - News]]: SK hynix's second buyback closed (₩20.01T, half for cancellation) as 2027 estimates split (Citi −5.6%, JPM target cuts vs Mirae/bull upgrades); spot DRAM/NAND down, contracts barely moved — the pass-through is the swing variable.
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]: China HBM shortage binds Huawei's >2M AI-chip 2027 target (CXMT HBM3E ~40% yield; domestic supply ~800k accelerators) — scarcity support, offset by substitution to older HBM or LPDDR5 and export-control channel risk.
+### 2026-12-22
+- [[Research/2026-12-22 - 000660 MU - Samsung to Overtake SK Hynix with 40 Percent HBM Shipment Share - news]]: Counterpoint forecasts Samsung leading 2027 HBM shipment share at 40% vs SK hynix 37% (2026E 46%/31%); revenue-share gap narrowed to 9 pts in Q3 2026; HBM/DRAM tightness expected to persist into 2027 — leadership rotation within a short market.
+- [[Research/2026-12-22 - 000660 MU BESI LRCX AMAT - US Targets China DRAM TSV and Hybrid Bonding Tools - news]]: Senate-passed S.6088/MATCH Act targets China TSV, TC-bonding and hybrid-bonding tools plus servicing; existing foreign-owned China fabs may be exempt — Chinese HBM substitution stays equipment-constrained.
