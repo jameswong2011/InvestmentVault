@@ -1,14 +1,16 @@
 ---
 publish: false
-date: 2026-12-22
+date: 2026-12-23
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-22
+# Hot Cache — 2026-12-23
 
 ## Active Research Thread
 
-2026-12-22: active-book surface scan (vs 21 Dec) — 000660 customers reportedly seek smaller multiyear commitments; NBIS keeps $3–5 of a $10 Rubin hour under Nvidia's proposed split; ANT −4.24% on index debut with up to 1.009B shares unlocking by 2 Feb; next: `$ingest` the memory report → `$stress-test 000660`, then `$stress-test NBIS`. [[Research/2026-12-22 - Insight Surface Scan]]
+2026-12-23: /sync of the P Equity expert call on AI optical interconnects (held 26 Nov, published 11 Dec; anonymous, single-source channel colour) — NVDA NPO still Beta and the 5M order a multi-year master order, AAOI–AWS agreement described as non-binding (HIGH leg #2 touched, not met), Lumentum OCS supply lead, COHR 2027 NPO ~500K–700K, Tower 12-inch not yet in volume; no conviction or status change. [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]
+
+*Previous 2026-12-22:* active-book surface scan (vs 21 Dec) — 000660 customers reportedly seek smaller multiyear commitments; NBIS keeps $3–5 of a $10 Rubin hour under Nvidia's proposed split; ANT −4.24% on index debut with up to 1.009B shares unlocking by 2 Feb; next: `$ingest` the memory report → `$stress-test 000660`, then `$stress-test NBIS`. [[Research/2026-12-22 - Insight Surface Scan]]
 
 2026-12-20: refreshed catalyst calendar: the 21 Dec Nasdaq-100 reconstitution puts [[ANT - Anthropic]] in and [[CRWV - CoreWeave]] out, and [[NET - Cloudflare]] exits the Belgium resolver on 2 Jan; the book-moving week is 27–28 Jan (FOMC, then [[000660 - SK Hynix]]). IQE, LPKF and CBRS have no confirmed company event inside 90 days.
 
@@ -17,22 +19,22 @@ tags: [meta, hot-cache]
 *Previous 2026-12-21:* surface scan — ANT index bid spent, MRVL break fee, 000660 lagged SMH.
 *Previous 2026-12-18:* four-day surface: MU contract DRAM +10% QoQ, 000660 lagged SMH, ANT debt into the auction.
 *Previous 2026-12-15:* 9-note Daily Intel sync — ANT unlock vs 18 Dec auction, NBIS index seat kept, 000660 buyback end, PANW Applied Compute, NET Belgium exit.
-*Previous 2026-12-14:* surface scan — 000660 ₩5T cushion vs MU FQ1, ANT lock-up week.
-*Previous 2026-12-14:* event sweep — 6 highlights, top flag AVGO.
 
 ## Latest Sync
 
-- **NBIS**: Dec GPU spot −7.4% and shrinking Blackwell payback cushion (Risks); proposed Rubin rev-share, Nvidia first ~$5/GPU-hr (Risks; CLOSE collateral / LOW margin legs flagged, not fired); Monarch collapse read-across; OpenAI lender tightening; Nvidia export screening pushed to compute lessors (Risks) — unchanged
-- **000660**: Counterpoint sees Samsung leading 2027 HBM shipment share 40% vs 37% (Risks row); Senate-passed MATCH Act on China TSV/hybrid-bonding tools + servicing, end-Dec China-fab approvals (Risks row) — unchanged (low)
-- **ANT**: Monarch steel-frame collapse adds execution gate (Risks); OpenAI GPT-Ada partner-only capability lead (Risks); OpenAI lender tightening, two-sided (Risks); DeepSeek 110T OpenRouter week and Cloudflare $8.6B lab deal Log only — unchanged
-- **NET**: diginomica detail — ~92% of $8.6B deal is dedicated single-customer hardware, Cloudflare Everywhere off-network; ⚠️ Insight #2 'declines neocloud-style deals' wording flagged (Risks, OQ) — unchanged
-- **MRVL**: OpenAI lender terms / Broadcom Jalapeño backstop, OQ #10 context — Log/RR only — unchanged
-- **Sectors** (6, Tier B): Neoclouds, DRAM & HBM, Frontier AI Labs, Cybersecurity, Custom Silicon, Semi Cap Equipment. **Macro**: none
+- **AAOI**: expert names AWS and calls the second-hyperscaler agreement non-binding (OQ Amazon question, Catalysts); Q4 ~20% of original capacity target — ⚡ HIGH leg #2 touched, not met — unchanged (low)
+- **NVDA**: expert: CPO ramp difficult, NPO still Beta, 5M NPO order a 3–5 year master order, NVIDIA 2027 NPO ~1.5M (Catalysts, optical-domain lag) — unchanged (high)
+- **LITE**: expert OCS stack, Lumentum 15,000–20,000 units / 40% Google target vs Coherent ≥~5,000 (Bull Case OCS) — unchanged (high)
+- **COHR**: expert puts Coherent 2027 NPO at ~500K–700K; adverse timing read on PhotonLink $250M/q exit-2027 LOW leg, not touched (OQ) — unchanged (medium)
+- **TSEM**: expert: 12-inch not yet in volume, Innolight + Eoptolink ~65% of Tower SiPh PIC capacity (Insight #4) — unchanged (low)
+- **Sectors** (1, Tier A): Optical Networking & Photonics. **Macro**: none. Source is unverified channel colour throughout.
 
 ## Sync Archive
 
+<!-- 2026-12-23 (sync-2026-12-23-134203): ART new topic (outgoing 22 Dec surface line -> *Previous*; oldest *Previous* 2026-12-14 dropped, 5 of max 5 kept); outgoing Latest Sync archived as one line; hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-15 16:58). -->
+
+- 2026-12-22 17:00 (sync-2026-12-22-170042): 10 Daily Intel notes; NBIS GPU spot −7.4% + Rubin rev-share, 000660 Samsung 2027 HBM share lead + MATCH Act, ANT Monarch collapse, NET $8.6B deal vs Insight #2, MRVL lender terms — all unchanged; 6 sectors, 0 macro.
 - 2026-12-21 17:05 (sync-2026-12-21-170520): 10 Daily Intel notes; ANT index buying/lock-up calendar + research-block backlash, 000660 HBM overflow + split 2027 estimates, NET $8.6B AI deal, MRVL–LITE FTC second request, NBIS CLT1 permits — all unchanged; 9 sectors, 0 macro.
-- 2026-12-15 16:58 (sync-2026-12-15-165809): 9 Daily Intel notes; ANT unlock vs 18 Dec auction + lock-up schedule unreconciled, NBIS Nasdaq-100 seat kept, 000660 buyback end + JPM 1H27 peak, PANW Applied Compute, NET Belgium exit — all unchanged; 5 sectors, 0 macro.
 
 <!-- 2026-12-15 (sync-2026-12-15-165809): ART new topic (outgoing line → *Previous*, 5 of max 5); outgoing Latest Sync archived as one line (2 of max 3). Soft cap still exceeded, under hard cap. -->
 <!-- 2026-12-14 ($event-sweep): hot-md-contract step 5 roster-compressed RCC entries older than 30 days (2026-11-13, 2026-11-09, 2026-11-05). Step 4 pointer-compressed Open Questions older than 14 days (2026-11-29 MRVL/KLA, 2026-11-23 INTU and CBRS event sweeps, 2026-11-21 LRCX). Steps 1–2 already applied 2026-12-13; soft cap still exceeded, under hard cap. -->
@@ -43,6 +45,7 @@ tags: [meta, hot-cache]
 
 ## Recent Conviction Changes
 
+- 2026-12-23 — AAOI: ⚡ trigger touch (flag only), HIGH leg #2 touched, not met; no conviction change. Source: P Equity expert call (channel colour).
 - **2026-12-12 flags (not crossed, sync-2026-12-12-165958):** Trigger touches — NBIS → CLOSE GPU-collateral and LOW <35% margin legs (Nvidia rent-not-sell, NBIS scope unconfirmed); 000660 → LOW HBM-pricing leg (Trainium4 dual-source, mechanism only). None fired; no `/status`.
 
 - 2026-12-09: SAIL initiated at medium; renewal pricing unproven.
@@ -190,6 +193,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- 2026-12-23 (sync): [[AAOI - Applied Optoelectronics]] HIGH leg #2 (second hyperscaler LPO programme ≥$200M run-rate) touched, not met, by an anonymous expert call naming AWS on a non-binding 800G framework — reassess only if AOI or AWS discloses an LPO programme or binding terms.
 - 2026-12-22 (surface): (1) Does SK hynix concede volume or price to Alibaba or Tencent, and is it compensated? (2) Is Nebius a "regional cloud provider" under Nvidia's Rubin title model? (3) Did the MRVL–LITE HSR period end with a Second Request?
 
 - 2026-12-21 (surface): (1) Does MRVL–LITE receive a formal FTC Second Request today (21 Dec) and how is the $3.2B break fee funded/priced? (2) Does ANT hold $155.07 post-index-reconstitution into the 5 Jan 6% lockup release, and is the $17B Nvidia debt recourse (LOW #2)? (3) What drove 000660 unexplained −4.6pp lag vs MU as its ₩20.01T buyback ended and 31 Dec 16-Hi Kinex approaches? (4) Is NET unnamed $8.6B counterparty ANT (3-holding concentration)? [[Research/2026-12-21 - Insight Surface Scan]]

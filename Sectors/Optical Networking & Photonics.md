@@ -148,6 +148,8 @@ ASP compression cycle ~30-40% per generation as Chinese module scale catches up;
 
 **Korea optics procurement blank (PhotonCap, Sep 2026):** Public Korean AI announcements name GPU + HBM and leave optical interconnect unspecified; domestic optics chain cannot yet certify/capacity at AI-factory scale — directing spend to US lasers/modules/packet-switch/CPO names already on NVIDIA capacity locks, with FCC transceiver-draft risk still able to reshape China-exposed module capacity. *(propagated 2026-09-17)*
 
+**NPO supply versus orders, and the OCS supply stack (P Equity expert call, 26 Nov 2026, published 11 Dec; anonymous, single-source channel colour):** an anonymous expert says NPO is still in Beta-stage sample testing with no production version, that industry 2027 NPO demand guidance of ~20M units meets supply-capped shipments of ~5M, and that NVIDIA's 5M-unit NPO order is a 3–5 year master order within the prior 5–7M expectation rather than incremental demand [1×: P Equity expert]. On suppliers, Innolight is put at ~3M NPO units in 2027 (>50% of industry shipments), Eoptolink at hardly above 1M, and Coherent at ~500K–700K against a ~1M target, while Tower's 12-inch line has not yet formally entered volume production [1×: P Equity expert]. OCS supply is likewise tight: Lumentum 15,000–20,000 units targeting 40% of a Google 2027 demand above 50,000, Coherent at least ~5,000, Google in-house ~14,000, and NVIDIA only ~2,000 prototypes in 2027 before a 200,000-unit 2028 master order [1×: P Equity expert]. The sector read is that 2027 scale-up optical volume is set by packaging and silicon-photonics supply rather than by announced orders, and that Lumentum leads the OCS bottleneck; because the source is one anonymous expert, treat the split as channel colour until company disclosures confirm it ([[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]).
+
 The optical networking & photonics value chain splits into six strata with distinct competitive structures, each with its own pricing power trajectory:
 
 | Stratum | Lead Players | Moat Structure | Pricing Power 2026 |
@@ -665,6 +667,7 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Marvell $1B optics claim (NPO modules + own designs + Celestial CPO) names no customer; Lumentum deal terms confirmed; Ayar Labs–MediaTek COUPE tape-out
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]
+- [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): 2027 NPO shipments ~5M vs ~20M demand guidance; Lumentum OCS 15,000–20,000 units; AOI–AWS framework non-binding [1×: P Equity expert]
 
 ## Log
 ### 2026-04-22
@@ -854,3 +857,6 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 
 ### 2026-12-21
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]: Anticipated FTC second request and outstanding China approval extend the Marvell–Lumentum deal timeline; the $3.2B break fee sits with Marvell, while Lumentum holders receive MRVL stock on close.
+
+### 2026-12-23
+- [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]: anonymous expert call (channel colour) — 2027 NPO shipments supply-capped at ~5M vs ~20M demand guidance, NVIDIA 5M order a multi-year master order; Lumentum leads OCS supply vs Coherent; AOI–AWS agreement described as non-binding; Tower 12-inch not yet in volume. Competitive dynamics paragraph added. Cross-thesis sweep: no peer assumption contradicted (IQE, SIVE unaffected; MRVL/AVGO not named).
