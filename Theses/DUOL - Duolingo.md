@@ -7,7 +7,7 @@ conviction: medium
 sector: Consumer Edtech
 ticker: DUOL
 source: Consolidated from Claude, ChatGPT, Gemini conversation exports; Quartr article; web research April 2026
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 6477
 ---
 
@@ -97,8 +97,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $161.30 | Down 71% from ATH of $540 (May 2025); up 70% from the ~$93 prior level |
-| Market Cap | ~$7.6B |  |
+| Stock Price | $172.66 | Down 71% from ATH of $540 (May 2025); up 70% from the ~$93 prior level |
+| Market Cap | ~$8.1B |  |
 | P/E (TTM) | 16.1x | Based on $414M net income in FY2025 |
 | P/E (Fwd NTM) | 32.1x | Reflects expected margin compression in 2026 |
 | EPS (TTM) | $8.48 | |
@@ -188,6 +188,9 @@ Compare same-plan renewals, trial conversion and bookings from cohorts new to th
 - [[Sectors/Consumer Edtech]]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $161.30→$172.66 (+7.0%); Market Cap ~$7.6B→~$8.1B (+7.2%). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $166.02→$161.30 (-2.8%); Market Cap ~$7.8B→~$7.6B (-2.4%). Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261217-013644).md]]
 

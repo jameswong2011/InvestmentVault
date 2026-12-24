@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: MOD
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # MOD - Modine Manufacturing
@@ -105,8 +105,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share price | $253.20 | 28 Aug 2026 close (stockanalysis); printed near $280 in the weeks after the 26 May LTA, so the handle is a post-re-rate drawdown rather than a pre-discovery print |
-| Market Cap | $13.47B | ~52.8m shares outstanding at 22 May 2026; 54.0m diluted weighted-average in Q1 FY27 |
+| Share price | $253.34 | 28 Aug 2026 close (stockanalysis); printed near $280 in the weeks after the 26 May LTA, so the handle is a post-re-rate drawdown rather than a pre-discovery print |
+| Market Cap | $13.48B | ~52.8m shares outstanding at 22 May 2026; 54.0m diluted weighted-average in Q1 FY27 |
 | Enterprise Value | $10.01bn | Net debt $433m at 30 Jun 2026 (cash $95m, total debt $528m); leverage 0.9× |
 | EV/Revenue | 3.06x | TTM ~$3.4bn implied; FY27 sales guide $3.82–4.29bn still includes PT |
 | EV/EBITDA | ~34.1x | TTM 22.26× (stockanalysis 28 Aug); vault macro table 23×. FY27 $650–680m adj. EBITDA includes PT. Vertiv TTM EV/EBITDA ~38× on the same date |
@@ -221,6 +221,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems: diamond chip-level thermal interface claims headroom that could avoid liquid plumbing in small inference rooms; complementary at hyperscale, vendor-reported
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Share price $253.20→$253.34 (+0.1%); Market Cap $13.47B→$13.48B (+0.1%). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 2 material. Share price $129.73→$253.20 (+95.2%); Market Cap $6.90B→$13.47B (+95.2%). Snapshot: [[_Archive/Snapshots/MOD - Modine (pre-numbers 20261217-013644).md]]
 

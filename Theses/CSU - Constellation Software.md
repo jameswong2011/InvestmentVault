@@ -8,7 +8,7 @@ sector: Vertical Market Software
 ticker: CSU
 fmp_symbol: CSU.TO
 source: Q1 2026 earnings release (csisoftware.com), Q3 2025 MD&A, FY2025 shareholder report, multiple sell-side and independent research substacks (Speedwell, Expanse Stocks, MBI Deep Dives, Pinegrove, Eagle Point), Mark Leonard letters archive
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # CSU — Constellation Software
@@ -148,7 +148,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~C$61.5bn | 8 Dec C$3,052.76 × historical 21.19m shares; currency CAD, whereas consolidated results are reported in USD. |
+| Market Cap | ~C$58.3bn | 8 Dec C$3,052.76 × historical 21.19m shares; currency CAD, whereas consolidated results are reported in USD. |
 | Stock Price (CSU.TO) | ~C$2,802 | -51% peak-to-trough from May 2024 peak; -33% from peak as of May 2026 |
 | EV/Revenue | ~3.7x | On TTM revenue $11.62B |
 | EV/EBITDA (forward) | ~15x | vs 10-year median 22.5x (26% below historical); -34% multiple compression vs decade-median |
@@ -157,7 +157,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Gross Margin | ~37.3% | High-recurring-mix; minimal cost of license/cloud delivery |
 | EBITDA Margin | ~24–26% | Stable; reflects operating-group EBITDA expansion playbook |
 | FCFA2S (TTM) | ~$2.0B | Q1 2026: $733M headline (+44%), $657M adjusted (+9%) |
-| FCF Yield | ~6.3% | Cheap by software standards; reflects multiple compression |
+| FCF Yield | ~6.7% | Cheap by software standards; reflects multiple compression |
 | Capital Deployed in M&A (FY2025) | $1.579B | Roughly 80% of FCFA2S; matches historical reinvestment rate |
 | Q1 2026 Capital Deployed (135-day) | $1.59B | Matching full FY2025 in single quarter, fastest pace since 2021 |
 | ROIC | 11.4% (TTM 10.0%) | Down from historical 30%+; reflects larger-deal mix shift |
@@ -316,6 +316,9 @@ The ≥5% FX-neutral maintenance condition did not fire in either Q2 or Q3 (2%, 
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries. Do NOT hand-edit. -->
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~C$61.5bn→~C$58.3bn (-5.1%); FCF Yield ~6.3%→~6.7% (+0.36pp). Snapshot: [[_Archive/Snapshots/CSU - Constellation Software (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~C$65.1bn→~C$61.5bn (-5.6%); FCF Yield ~5.9%→~6.3% (+0.44pp). Snapshot: [[_Archive/Snapshots/CSU - Constellation Software (pre-numbers 20261217-013644).md]]
 

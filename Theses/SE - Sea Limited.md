@@ -7,7 +7,7 @@ conviction: medium
 sector: E-commerce Infrastructure
 ticker: SE
 source: https://www.sea.com/investor/home
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # Sea Limited (SE)
@@ -190,13 +190,13 @@ Metrics use the 10 July 2026 close and trailing results through Q1 2026. Price-b
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$44.9B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
+| Market Cap | ~$45.8B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
 | EV/Revenue | ~2.1x | ~$61.1B enterprise value / $25.19B trailing revenue |
 | Revenue Growth | +36.4% YoY | Q1 2026 revenue $7.10B; FY2025 growth was 36.4% |
 | Gross Margin | 45.0% | Q1 gross profit $3.15B; consistent with trailing margin |
-| FCF Yield | ~6.7% | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
+| FCF Yield | ~6.6% | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
 | Net Cash | ~$7.0B | About $10.54B cash and short-term investments less ~$3.58B debt-like obligations in market-data convention |
-| Forward P/E | ~19.4x | Consensus-based; sensitive to credit provisions and Garena bookings |
+| Forward P/E | ~19.9x | Consensus-based; sensitive to credit provisions and Garena bookings |
 | Share Count | 612.5M | Up about 2.9% YoY despite Q1 repurchase; dilution remains live |
 | Analyst Consensus | $140.26 average target | 29 analysts; $101–195 range; consensus was Strong Buy |
 
@@ -318,6 +318,9 @@ The NPL observation clears HIGH’s ≤1.5% limb but full-year GMV, EBITDA/GMV >
 - [[Research/2026-08-14 - MELI - Capex Mercado Libre Dominance - deep-dive]]: MELI 2026 capex ~3× 2024, FCF-funded closed loop; raises Brazil spend-to-defend bar, not a Shopee share-loss print
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$44.9B→~$45.8B (+2.0%); FCF Yield ~6.7%→~6.6% (-0.10pp); Forward P/E ~19.4x→~19.9x (+2.7%). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$43.5B→~$44.9B (+3.1%); Forward P/E ~19.6x→~19.4x (-1.3%). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20261217-013644).md]]
 

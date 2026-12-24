@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: 6146
 source: vault synthesis — [[Sectors/Semiconductor Capital Equipment]] + [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]] + [[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]] + DISCO Q1 (Apr–Jun 2026) results (reported 2026-07-23) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 15573
 ---
 
@@ -119,7 +119,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥4.85T | Price ¥65,470 (Aug 14, 2026); 52-wk range ¥37,260–¥91,680 (~60% peak-to-trough) |
+| Market Cap | ~¥4.89T | Price ¥65,470 (Aug 14, 2026); 52-wk range ¥37,260–¥91,680 (~60% peak-to-trough) |
 | EV/Revenue | ~12.9x | Net cash (large cash/securities, negligible debt) → EV ≈ market cap − net cash |
 | Revenue Growth | +11.1% YoY | Accelerating on HBM/AI; Q2 shipment guide ¥141B (+4% q/q) |
 | Gross Margin | ~71.2% | Among the highest in semicap; consumables mix lifts the blend (op margin ~38–40%) |
@@ -224,6 +224,9 @@ HIGH’s operating branch needs an actual equipment-order contraction with resil
 - [[Research/2026-10-06 - 000660 SNDK 285A DRAM LRCX AMAT KLAC - Damnang Expert Call Next Memory Race 3D DRAM CuA - deep-dive]] — Damnang expert call: W2W bonding for DRAM cell/peripheral separation, possibly as early as next year in the expert's framing — thinning/grinding exposure [VB read]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~¥4.85T→~¥4.89T (+0.9%). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ~¥4.87T→~¥4.85T (-0.3%). Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261217-013644).md]]
 

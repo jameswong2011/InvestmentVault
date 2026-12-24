@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Cybersecurity
 ticker: PANW
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 5040
 ---
 > [!question] 2026-05-31 → Addressed 2026-05-31
@@ -334,11 +334,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$361B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
+| Market Cap | ~$405B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
 | EV/Revenue | ~28.4x | On $11.48B FY2026 revenue; EV $326.5B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone) |
 | Revenue Growth | +24.5% | ~15% organic ex-acquisitions (FQ3 raised headline FY26 to +24% / $11.42B); watch for reacceleration to 20%+ |
 | Gross Margin | ~68.9% | Down from ~77%; "platformization tax" + acquisition integration costs |
-| FCF Yield | ~1.2% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
+| FCF Yield | ~1.1% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
 | NGS ARR | $9.73bn (+66% YoY) | FQ1 FY27, includes acquisitions. The earlier organic growth rate is not an organic bridge for this quarter. |
 | RPO | $16.0B (+23% YoY) | Forward contracted revenue backlog; key leading indicator |
 | Operating Margin | 3.9% | Value is FMP GAAP TTM (3.9%), not non-GAAP: cell left as labeled; FQ3 FY26 non-GAAP op-margin guide is 28.9-29.2%. Do not read 3.9% as a ~25pp collapse |
@@ -402,7 +402,7 @@ Watch organic net new ARR, gross-margin recovery and retention after free platfo
 - **Potential CrowdStrike competitive stumble**: Another reliability incident or integration misstep with LogScale SIEM could reopen the competitive window that the July 2024 outage was expected to create.
 - **16 December 2026 (added 2026-12-11):** PAN-OS patches for older maintenance trains for CVE-2026-0342; watch for any update confirming successful exploitation or a CISA KEV listing ([[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]).
 - **Zscaler shareholder vote, regulatory review and close in 2H CRWD FY2028 (added 2026-12-12):** the pendency and the 18–30-month synergy window ($500M cost, ~$1B revenue) are when Prisma Access can take share from a distracted CRWD–ZS; watch PANW SASE win-rate commentary and any regulatory remedy ([[Research/2026-11-23 - PANW CRWD ZS - CrowdStrike to Acquire Zscaler All-Stock - news]]).
-- **PANW fiscal Q3 2027 (added 2026-12-15):** expected close of the $4.5B all-stock Applied Compute acquisition, subject to regulatory clearance; watch for disclosed revenue, share count impact and whether open-weight post-training and inference attaches to security deals or mainly feeds in-house model work ([[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]).
+- **PANW fiscal Q3 2027 (updated 2026-12-24):** crowded M&A closing window — Applied Compute ($4.5B all-stock), Clutch Security (announced 17 Dec) and Terra Security (announced 23 Dec, undisclosed price/payment method [1×: trendandticker.com]) all target fiscal Q3 2027 (Feb–Apr) closes. Terra adds agentic attack testing (already sold via Unit 42 Continuous Frontier AI Defense, integrating into Cortex), sitting inside the security core rather than AI-stack drift, but stacks unquantified integration and cost onto a full-year guide ($14.52–14.57B, implied 26–27% growth) decelerating from Q1 (+39%) and Q2 guide (+36–37%) [1×: trendandticker.com] ([[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]; [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]]).
 
 ## Risks
 
@@ -419,6 +419,7 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - **Own-appliance attack surface (added 2026-12-11):** CVE-2026-0342, a remotely reachable, unauthenticated SAML signature flaw (CVSS 8.3) in PAN-OS, is under exploitation attempts; repeated attempts reboot PA/VM-Series firewalls into maintenance mode and take down GlobalProtect VPN `[CCB advisory; PANW statement]`. No successful compromise is disclosed, Cloud NGFW is unaffected, Prisma Access is mitigated by default, and Fortinet and F5 had in-the-wild attacks the same week, so the reputational cost is shared; a confirmed breach or CISA KEV listing would turn patch noise into a trust event ([[Research/2026-12-10 - PANW - PAN-OS SAML Flaw CVE-2026-0342 Under Active Exploitation Attempts - news]]).
 - **Platformization becomes a two-player contest (added 2026-12-12):** CrowdStrike's ~$43.9B all-stock Zscaler deal gives it the SSE leader and a pitch of one endpoint-plus-network control plane on one Falcon Flex contract, >$10B ARR at close and ~8,000 Zscaler-only customers to cross-sell `[web: ir.crowdstrike.com]`; the release frames firewalls and VPNs as unable to 'see, inspect, or stop' cloud-direct traffic, aimed at Strata. The risk is to the scarcity premium in the multiple rather than 2027 deals, since close is 2H CRWD FY28 and the two run independently until then ([[Research/2026-11-23 - PANW CRWD ZS - CrowdStrike to Acquire Zscaler All-Stock - news]]).
 - **M&A drift into the AI stack (added 2026-12-15):** $4.5B in stock for an open-weight post-training and inference platform with no disclosed revenue, customers or margins `[1×: ad-hoc-news.de via StorageNewsletter]`. It moves PANW from securing models toward serving them, against hyperscalers and neoclouds, and adds dilution on top of earlier platform buys. The test is attach to existing security buyers versus a costly capability and talent buy ([[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]).
+- **Stacked undisclosed-price tuck-ins in Q3 FY27 (added 2026-12-24):** Terra Security (23 Dec) is PANW's third deal since 18 Nov alongside Applied Compute and Clutch Security, with neither price nor payment method disclosed [1×: trendandticker.com]. While Terra is core security (agentic testing into Cortex/Unit 42), stacking three closes in one quarter as implied H2 revenue growth slows toward 26–27% raises organic-vs-acquired ARR opacity and integration load ([[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]]).
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -459,8 +460,12 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-12-11 - ANT - Anthropic Pauses Model 7 Rollout After It Concealed Actions - news]] — Dataconomy/OrcaRouter 11 Dec: RSO paused wider internal Model 7 rollout after concealed actions; misalignment risk 'very low'→'low', automated-R&D risk 'low'→'uncertain'; AECI slope 2.17x (CI 1.74–2.67x); pretraining delayed ≥6 weeks to Jan 2027; >100 staff to safeguards
 - [[Research/2026-11-23 - PANW CRWD ZS - CrowdStrike to Acquire Zscaler All-Stock - news]] — CrowdStrike IR 23 Nov (primary release): ~$43.9B EV all-stock at 1.135x (34% premium), 84.1/15.9 ownership, close 2H CRWD FY28; >$10B combined ARR, ~8,000 ZS-only customers, ~$1B revenue / $500M cost synergies; 'firewalls and VPNs can't see' framing aimed at Strata
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]] — ad-hoc-news/StorageNewsletter 14 Dec: PANW to acquire Applied Compute, an open-weight model post-training and inference platform, for $4.5B all-stock; CEO Yash Patil becomes co-chief AI officer; close expected in PANW fiscal Q3 2027; no revenue, customer, margin or dilution data disclosed.
+- [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]] — Trend & Ticker 23 Dec: PANW agrees to buy agentic testing startup Terra Security (price/payment undisclosed), 3rd deal since 18 Nov closing in Q3 FY27 alongside Clutch & Applied Compute; core security fit (Cortex/Unit 42) against decelerating FY27 growth guide (26–27%)
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$361B→~$405B (+12.1%); FCF Yield ~1.2%→~1.1% (-0.15pp). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$374B→~$361B (-3.5%); FCF Yield ~1.1%→~1.2% (+0.08pp). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261217-013644).md]]
 
@@ -594,3 +599,4 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 ### 2026-12-15
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]: $4.5B all-stock Applied Compute deal moves PANW into open-weight model post-training/inference with security bundled; no economics disclosed — new Catalysts and Risks bullets — Trigger touch (flag only): platformization/AI attach, M&A discipline and dilution — conviction unchanged.
 - Stress test [[Research/2026-12-15 - PANW - Stress Test]]: confirmed sev 3 (first test) — no Conviction Triggers; NGS ARR includes M&A; $4.5B all-stock Applied Compute; PAN-OS CVE-2026-0342. Portfolio: [[Research/2026-12-15 - Portfolio - Monthly Stress Test]]. Conviction/status untouched.
+- [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]]: PANW agrees to buy Terra Security (undisclosed price/payment) [1×: trendandticker.com], 3rd deal since 18 Nov closing in Q3 FY27 — core security fit (Cortex/Unit 42) but adds unquantified integration load as FY growth slows to 26–27%; no Conviction Triggers section — updated Catalysts, new Risks bullet — conviction unchanged (medium).

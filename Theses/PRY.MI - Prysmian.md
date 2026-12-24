@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: PRY.MI
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # PRY.MI - Prysmian
@@ -109,7 +109,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market cap | ~€30.2bn [estimate] | €104.60 on 7 December × historical 292.25m shares; not an EV calculation. |
+| Market cap | ~€31.3bn [estimate] | €104.60 on 7 December × historical 292.25m shares; not an EV calculation. |
 | Enterprise value | €40.0B | Net financial debt €4,079m at 30 Jun 2026 (€3,097m at YE2025; €4,694m at 30 Jun 2025) |
 | EV/Revenue | 1.91x | TTM sales €21.73B; street 2026E ~€22.2–22.4B |
 | EV/EBITDA | 14.7x | 2026 adj. EBITDA guide €2.80–2.90B (was €2.625–2.775B); Nexans ~9×, NKT ~15× 2026E |
@@ -117,9 +117,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Revenue growth | +15.4% | Q2 reported +23% on Encore, Channell, metal; FY25 sales €19,650m |
 | Gross margin (GAAP TTM) | 37.7% | €8.20B / €21.73B, metal-inclusive; managed metric is adj. EBITDA at standard metal |
 | Adj. EBITDA margin | 15.4% std-metal Q2 (12.1% current-metal) | Transmission 21.2%; Digital Solutions 23.8%; I&C 13.6%; Power Grid 13.8% |
-| FCF yield | 5.1% | LTM FCF €978m at 30 Jun 2026 (flat YoY); FY25 FCF €1,171m; FY26 guide €1.65–1.75B (4.6–4.9% if delivered) |
+| FCF yield | 4.9% | LTM FCF €978m at 30 Jun 2026 (flat YoY); FY25 FCF €1,171m; FY26 guide €1.65–1.75B (4.6–4.9% if delivered) |
 | Transmission backlog | €17B + ~€2B awarded not booked | 30 Jun 2026; HVDC subset ~€3.8B (German corridors, Amprion, 50Hertz) |
-| Dividend yield | 0.89% | €0.90 FY25 (up 13%) |
+| Dividend yield | 0.86% | €0.90 FY25 (up 13%) |
 | Analyst consensus | Buy, 17 brokers, PT ~€156 | Range €90–€181; Goldman €174, Jefferies €178–180, Barclays €164, Citi €145; Bernstein Hold 13 Aug 2026 |
 | Next print | 29 Oct 2026 (Q3) | CMD 1H 2027; Atkore close targeted YE2026; EGM 29 Sep 2026 (bylaws) |
 
@@ -211,6 +211,9 @@ Booked Transmission is below €20bn HIGH and above the €14bn CLOSE boundary; 
 - [[Theses/HPS.A - Hammond Power Solutions]]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market cap ~€30.2bn [estimate]→~€31.3bn [estimate] (+3.7%); FCF yield 5.1%→4.9% (-0.21pp); Dividend yield 0.89%→0.86% (-0.03pp). Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market cap ~€30.6bn [estimate]→~€30.2bn [estimate] (-1.3%); FCF yield 5.3%→5.1% (-0.23pp). Snapshot: [[_Archive/Snapshots/PRY.MI - Prysmian (pre-numbers 20261217-013644).md]]
 

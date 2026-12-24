@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: NET
 source: Multi-source synthesis (Claude, ChatGPT, Gemini Canvas, Grok, web research)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 4297
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -258,8 +258,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $343.69 | Above the $330.83 Aug 13 peak and the prior 52wk high of $332.22; $284.65 at the Aug 26 close [FMP]; prior 52wk range $158.83-$332.22; ~$197 at 2025 year-end |
-| Market Cap | ~$111.7B | Up from ~$112B at the Aug 15 refresh and ~$101B at the Aug 26 close; now above the Aug 13 peak level, so the software-complex de-rating and convert dilution read-through have fully reversed |
+| Stock Price | $388.59 | Above the $330.83 Aug 13 peak and the prior 52wk high of $332.22; $284.65 at the Aug 26 close [FMP]; prior 52wk range $158.83-$332.22; ~$197 at 2025 year-end |
+| Market Cap | ~$126.3B | Up from ~$112B at the Aug 15 refresh and ~$101B at the Aug 26 close; now above the Aug 13 peak level, so the software-complex de-rating and convert dilution read-through have fully reversed |
 | EV/Revenue (Forward) | ~40x | As of 2 Dec 2026 [est.]: EV ~$118.6B (market cap ~$119.2B + $4.5B converts − $5.13B cash at 30 Sep) on the FY2026 guide midpoint of $2.9635B |
 | Trailing P/S | ~44x | As of 2 Dec 2026 [est.]: ~$119.2B market cap on $2.733B TTM revenue through Q3 2026; the prior 40.2x was struck at the Aug 26 price |
 | FY2025 Revenue | $2.17B | +30% YoY |
@@ -449,6 +449,9 @@ The stress test’s 118% retention warning was not met by the 122% Q3 figure. Re
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]] — diginomica 21 Dec (Stuart Lauchlan): Cloudflare's largest-ever deal, seven years / $8.6B with an unnamed frontier AI lab; $7.9B dedicated compute infrastructure on Cloudflare-owned hardware for one customer; $750M+ software pool incl. Cloudflare Everywhere; earlier AI-lab hardware lease-backs declined as low margin
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $343.69→$388.59 (+13.1%); Market Cap ~$111.7B→~$126.3B (+13.1%). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $357.70→$343.69 (-3.9%); Market Cap ~$116.3B→~$111.7B (-3.9%). Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261217-013644).md]]
 

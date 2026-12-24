@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: LRCX
 source: Synthesis of Q3 FY26 print (2026-04-22), 2025 Investor Day, multi-source vault research, primary web research
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 3483
 ---
 
@@ -113,14 +113,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$214B | Spot ~$207/share, ~1.25B shares post-split |
+| Market Cap | ~$225B | Spot ~$207/share, ~1.25B shares post-split |
 | EV/Revenue | ~9.8x | As of 2026-12-02: EV ~$255B (cash $7.45B vs debt $3.7B) on TTM revenue $26.1B to Sep 2026 (FY26 $23.2B); FY27 cons. ~$35B |
 | Revenue Growth | +26.0% YoY | Above 5-yr average; raised CY26 WFE forecast to $140B |
 | Gross Margin | ~51.0% | Q3 FY26 above guide; 2028 IDay target 50% |
-| FCF Yield | ~3.1% | FCF ~$4.9B trailing; capex light |
-| Forward P/E | ~17.7x | +13% above 5Y average ~19x (NTM FY27 $9.38; LTM ~36x) |
+| FCF Yield | ~2.9% | FCF ~$4.9B trailing; capex light |
+| Forward P/E | ~18.6x | +13% above 5Y average ~19x (NTM FY27 $9.38; LTM ~36x) |
 | Beta | 1.78 | Reflects historical memory-cycle exposure; thesis argues for compression to 1.4-1.5 with 50/50 mix |
-| Dividend Yield | ~0.69% | $1.15B FY25; 12% CAGR over 5 years |
+| Dividend Yield | ~0.66% | $1.15B FY25; 12% CAGR over 5 years |
 | Buyback | $3.85B FY26 | FY25 $3.31B; $1.0B in the Sep 2026 quarter; new $25B authorisation (5 Nov 2026) on top of ~$3B remaining, as of 2026-12-03; long-term target 85% of FCF returned |
 
 ## Management and culture
@@ -177,7 +177,7 @@ Compare the December range with actual shipments, customer support revenue, syst
 | New long-term financial model | 27 Jan call or a 2027 investor event | +/- | 2028 IDay targets ($25-27B / 50% GM) overrun two years early; management withheld reaffirmation in July pending a new framework; gross-margin goal now mid-50s |
 | CSBG CY27 growth vs >15% guide | Quarterly through CY27 | +/- | First read on service durability as utilisation eases from ~100% |
 | Global lab-network expansion start | 2026–2031 | + (infra) | >$3B / 5yr / +>50% experiment capacity: qualification velocity, not a 2026 systems-order print |
-- **MATCH Act vote, expected mid-December 2026 (added 2026-12-09):** the Dutch trade minister is in Washington on 9–10 Dec (US) to stop the bill, which would extend US export controls to allied toolmakers' China sales and to servicing of the installed base; passage would bear on the China-revenue LOW leg, failure removes the statutory overhang. No trigger is touched before a vote. [2 sources: Reuters, NL Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
+- **MATCH Act / S.6088 passed Congress; signing and Beijing response pending (updated 2026-12-24):** S.6088 (folding in the MATCH Act, covering allied toolmakers and installed-base servicing) passed the Senate by unanimous consent on 20 Dec and the House 331–0 on 21 Dec; presidential signing remained unconfirmed as of 23 Dec KST [web: vlsi.kr]. China's MOFCOM warned on 22 Dec of countermeasures (no instrument, target or timing named), and an unconfirmed single-source FT report (via Yonhap/Newsis) says the NDRC summoned CXMT and YMTC to report DUV equipment and spare-parts inventories [1×: FT via Yonhap/Newsis, unconfirmed]. Raises two-way China servicing/retaliation overhang; China-revenue LOW leg not fired before enactment and enforcement scope ([[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]]; [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]).
 
 ## Risks
 
@@ -407,8 +407,12 @@ The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previousl
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]] — Semi Doped 4 Dec: three chip bills ride the NDAA; MiniMax M4 2.74T on 1/8 GB300 FP4 compute; OpenAI revenue plateau; Nscale raise at ~half sought valuation; SEMI China $16.95B of $48.84B qtr; Kioxia buyback up to ~25% + US listing; Intel 9x-reticle packaging lead
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]] — SemiAnalysis 4 Dec: $12.58B AI-cloud business delayed/cancelled under remote-access rule; MATCH bans all DUV + TSV dep/etch for listed fabs; SK hynix Wuxi (~30% DRAM wafers) capped at 1a, Solidigm IPO delayed, V10 NAND needs MOFCOM licence; installed compute appreciates
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
+- [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: S.6088 passed Senate (20 Dec) & House 331-0 (21 Dec, signing unconfirmed as of 23 Dec KST); MOFCOM warned 22 Dec of countermeasures (unnamed); unconfirmed FT report of NDRC DUV/spare-parts check at CXMT/YMTC
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 4 metrics updated (FMP), 0 material. Market Cap ~$214B→~$225B (+5.1%); FCF Yield ~3.1%→~2.9% (-0.19pp); Forward P/E ~17.7x→~18.6x (+5.3%); Dividend Yield ~0.69%→~0.66% (-0.03pp). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 4 metrics updated (FMP), 0 material. Forward P/E ~19.6x→~17.7x (-9.5%); Market Cap ~$236B→~$214B (-9.3%). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20261217-013644).md]]
 
@@ -754,3 +758,4 @@ The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previousl
 - Underwriting review: quarterly run rate exceeds the old plan, but the 59% foundry/logic HIGH condition did not hold — conviction unchanged.
 - December price/earnings audit: <22× numerical CLOSE limb met on cited FY27 estimates; sector-derating and NTM-basis check outstanding — high conviction retained pending review.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote expected mid-December with installed-base servicing in scope — dated event risk for the China exposure; no trigger touched before a vote — conviction unchanged.
+- [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]]: S.6088 passed House 331–0 (signing unconfirmed as of 23 Dec KST); MOFCOM warned of countermeasures (unnamed) and unconfirmed FT report cites NDRC DUV audit — updated MATCH Act Catalysts bullet; China-revenue LOW leg not yet fired — conviction unchanged (high).

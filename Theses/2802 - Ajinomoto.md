@@ -8,7 +8,7 @@ sector: ABF Substrates & Advanced Packaging Supply Chain
 ticker: 2802
 fmp_symbol: 2802.T
 source: https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2026_05_07_03E.pdf (Ajinomoto Consolidated Financial Results FY2025) + [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]] vault sector primer
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 15806
 ---
 > [!question] 2026-05-16 → Addressed 2026-05-16
@@ -237,16 +237,16 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~¥3.94T | 2 Dec 2026; stock ~¥4,385; ~957M shares outstanding |
+| Market Cap | ~¥4.05T | 2 Dec 2026; stock ~¥4,385; ~957M shares outstanding |
 | EV/Revenue | ~3.2x | ¥5.04T MC + ~¥150B net debt against ¥1,584B FY2025 sales |
 | Revenue Growth (FY2025) | +3% consolidated / +31% Electronic Materials | Electronic Materials segment is the growth engine; food + amino acid grew low single digits |
 | Gross Margin | ~38.1% | Electronic Materials segment >65% gross margin (implied from >50% operating margin); food + amino acid ~30-32% |
 | Operating Margin | ~11.6% | Segment-level Electronic Materials margin is the structural driver |
 | Business Profit (FY2025) | ¥181.1B (+13% YoY) | Of which Electronic Materials ¥54.6B (+35% YoY) ≈ 30% of total |
 | FCF Yield | ~3.0% | Capex elevated 2024-2030 (Gunma + Kawasaki ¥25B + Gifu plant from 2028); FCF compressed during capex cycle |
-| Forward P/E | ~27.7x | EPS guided ~¥140; stock ~¥4,385 |
+| Forward P/E | ~28.4x | EPS guided ~¥140; stock ~¥4,385 |
 | Forward EV/Adj. EBITDA | ~16-18× | Conglomerate multiple; Electronic Materials alone at standalone semi-materials multiples would imply 25-30× |
-| Dividend yield | ~1.2% | ¥80/share annual; payout ratio ~55-60% |
+| Dividend yield | ~1.1% | ¥80/share annual; payout ratio ~55-60% |
 | Net cash position | ~¥150B net debt | Modest leverage; ample capacity for ABF capex commitments |
 | Sell-side consensus 12M PT | ¥4,288-4,939 avg (Buy bias; 10 buys / 3 holds / 0 sells across 13 analysts) | Stock at ~¥4,385 sits inside the consensus PT range; Morningstar fair value ¥8,178 |
 | ABF segment standalone implied value (SOTP) | ¥1.5-2.5T at 25-30× run-rate EBIT | Consolidated MC ¥4.17T less ~¥2.6T implied for food + amino + healthcare at peer multiples (SOTP table below) = ~¥1.6T residual for Electronic Materials franchise |
@@ -477,6 +477,9 @@ HIGH: confirm >¥150B electronic-materials sales, >50% margin and the H2 2027 Ha
 - [[Research/2026-10-26 - NVDA 000660 6981 - AI Shortage Shifts to MLCCs and Substrates 48-56 Week Lead Times SEMCO Nvidia 2tn Won Korea Suppliers Diverge - news]] — TrendForce (19 Oct): high-performance package-substrate lead times 48–56 wks, MLCC 35 wks vs ~12 balanced; Nvidia ~₩2tn into SEMCO, Sejong MP Sep 2028; Morgan Stanley $14.3B HP-substrate capex tally with SEMCO ~35% and most capacity after 2H28; SEMCO vs LG Innotek profit divergence [CHOSUNBIZ]
 - [[Research/2026-11-04 - 2802 3110 NVDA AVGO INTC - Damnang Why Substrates Are Bottleneck - deep-dive]]
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~¥3.94T→~¥4.05T (+2.9%); Forward P/E ~27.7x→~28.4x (+2.7%); Dividend yield ~1.2%→~1.1% (-0.05pp). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 4 metrics updated (FMP), 0 material. Forward P/E ~29.2x→~27.7x (-5.2%); Market Cap ~¥4.12T→~¥3.94T (-4.3%). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261217-013644).md]]
 

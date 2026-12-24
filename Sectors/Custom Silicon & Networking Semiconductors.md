@@ -505,6 +505,7 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings for MRVL & LITE (record date 15 Dec), asymmetric LITE majority-of-outstanding vote; commercial terms unchanged (fixed 4.500x, stale ~$1,132 off 28 Oct close)
 
 ## Log
 ### 2026-04-22
@@ -792,3 +793,6 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]: Marvell and Lumentum anticipate an FTC second request before the 21 Dec waiting-period expiry, with China approval outstanding; $3.2B regulatory termination fee payable by Marvell — consolidation timeline risk for the optics-plus-custom-silicon combination; native UALink switch halt confirms the Ethernet shift.
 ### 2026-12-22
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]: Broadcom reportedly agreed to back most of OpenAI's tens-of-billions Jalapeño deployment as lenders tighten terms — vendor balance-sheet support as a competitive factor in lab custom-silicon programs.
+
+### 2026-12-24
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]: Related Research + Log (Tier B). Form 424(b)(3) (scoped extract) dates MRVL/LITE shareholder votes to 9 Feb 2027 with turnout-sensitive LITE majority-of-outstanding standard; deal economics unchanged (stale ~$1,132 off 28 Oct close). Sector analysis unchanged.

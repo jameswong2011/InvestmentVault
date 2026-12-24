@@ -7,7 +7,7 @@ conviction: high
 ticker: LITE
 sector: Optical Networking & Photonics
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 6193
 ---
 
@@ -142,9 +142,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$53.1B | At ~$580 per share |
-| Stock Price | $585.28 | +423% from 52w low ($111); ~47% below $1,086 ATH |
-| Forward P/E | ~23.7x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
+| Market Cap | ~$57.4B | At ~$580 per share |
+| Stock Price | $632.87 | +423% from 52w low ($111); ~47% below $1,086 ATH |
+| Forward P/E | ~25.6x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
 | PEG Ratio | ~0.40 | ~23.5x / +200% Street FY27 EPS (~$24.66) vs FY26 $8.23: Value cell is a custom row and stale, needs manual re-derivation |
 | FY2025 Revenue | $1.65B | FY2026 $3.01B (+83%); Street FY2027E $5.67B |
 | Q2 FY2026 Revenue | $665.5M | +65.5% YoY, +24.7% QoQ (then-record; FQ4 $1,006M) |
@@ -210,7 +210,7 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 - **400G EML qualification**: If the 400G differential EML demonstrated at OFC 2026 enters customer qualification, it extends Lumentum's technology lead to 3.2T and resets the competitive clock.
 - **Analyst price target upgrades**: JP Morgan at $950 (Street high), Needham at $850. Consensus remains well below if the $2B/quarter revenue target is achievable.
 - **Hyperscaler capex announcements**: Every major hyperscaler capex increase (Microsoft, Google, Meta, Amazon) directly increases optical interconnect demand. The optical interconnect market at $18B today is projected at $90B by 2030.
-- ~~**Marvell–Lumentum deal announcement (reported for ~3–5 Nov 2026; unconfirmed)** (added 2026-11-01): exchange ratio/premium, regulatory path (strategic InP supply chain), treatment of NVIDIA's $2B convertible preferred, customer reaction (NVIDIA, Innolight) to a laser supplier owned by a DSP/custom-silicon vendor~~ → Resolved 2026-11-02: signed, 4.500x fixed ratio, ~23.9% premium, target close revised to end-CY2027 in the December S-4; Series A preferred holders may elect Marvell Series B Preferred; customer reaction still open ([[Research/2026-11-02 - MRVL LITE NVDA COHR - Marvell Buys Lumentum for 115B Definitive All-Stock Deal - news]]). Next: S-4, both shareholder votes, HSR plus unspecified foreign approvals, any rival bid (Nvidia named by Cignal) ([[Research/2026-10-30 - MRVL NVDA - Marvell Rumored to Buy Lumentum in Major Challenge to Broadcom Counterpoint - news]]).
+- ~~**Marvell–Lumentum deal announcement (reported for ~3–5 Nov 2026; unconfirmed)** (added 2026-11-01): exchange ratio/premium, regulatory path (strategic InP supply chain), treatment of NVIDIA's $2B convertible preferred, customer reaction (NVIDIA, Innolight) to a laser supplier owned by a DSP/custom-silicon vendor~~ → Resolved 2026-11-02: signed, 4.500x fixed ratio, ~23.9% premium, target close revised to end-CY2027 in the December S-4; Series A preferred holders may elect Marvell Series B Preferred; customer reaction still open ([[Research/2026-11-02 - MRVL LITE NVDA COHR - Marvell Buys Lumentum for 115B Definitive All-Stock Deal - news]]). Next: Form 424(b)(3) prospectus (accepted 22 Dec EST / mailed 22 Dec; scoped extract covering cover letter and meeting notices only, excluding Q&A/risks/financials/annexes) sets both virtual special meetings for **9 February 2027 at 10:00 AM PT** (10 Feb 05:00 Sydney; record date 15 Dec 2026) [filing]. LITE's vote threshold is turnout-sensitive — a majority of *outstanding* voting power (unvoted shares count against), whereas MRVL needs only a majority *present or represented*; terms unchanged (fixed 4.500x ratio, ~67/33 pro forma; stale ~$1,132 / ~23.9% implied value calculated off 28 Oct 2026 closes) [filing]; HSR/FTC second request and SAMR approvals remain outside this extract ([[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]; [[Research/2026-10-30 - MRVL NVDA - Marvell Rumored to Buy Lumentum in Major Challenge to Broadcom Counterpoint - news]]).
 
 ## Risks
 
@@ -341,8 +341,12 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]] — ad-hoc-news 20 Dec: anticipated FTC second request and outstanding China approval on the Marvell deal; $3.2B regulatory break fee is Marvell's obligation
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): Lumentum OCS 15,000–20,000 units, 40% Google target; Google 2027 OCS demand >50,000 [1×: P Equity expert]
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings (record date 15 Dec), turnout-sensitive LITE majority-of-outstanding vote vs MRVL majority-present; fixed 4.500x ratio, stale ~$1,132 off 28 Oct close
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$53.1B→~$57.4B (+8.1%); Stock Price $585.28→$632.87 (+8.1%); Forward P/E ~23.7x→~25.6x (+7.8%). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$51.3B→~$53.1B (+3.5%); Stock Price $566.00→$585.28 (+3.4%). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261217-013644).md]]
 
@@ -585,3 +589,4 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 
 ### 2026-12-23
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]: anonymous P Equity expert call, held 26 Nov 2026, published 11 Dec 2026, unverified channel colour: Lumentum one of two vendors able to ship OCS above ten thousand units, 15,000–20,000 units and 40% Google target vs Coherent ≥~5,000; NVIDIA 2027 OCS only ~2,000 prototypes — supports §Bull Case OCS leg (Bull Case); no Conviction Triggers section; conviction unchanged (high).
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]: Form 424(b)(3) (scoped extract) dates LITE/MRVL shareholder votes to 9 Feb 2027 (record date 15 Dec) with turnout-sensitive LITE majority-of-outstanding standard (non-vote = against); terms unchanged (stale ~$1,132 off 28 Oct close) — updated Catalysts bullet; no Conviction Triggers section — conviction unchanged (high).

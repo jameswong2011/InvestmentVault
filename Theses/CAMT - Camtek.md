@@ -7,7 +7,7 @@ conviction: medium
 sector: Advanced Semi Metrology
 ticker: CAMT
 source: Camtek Q1 2026 results (May 12 2026 earnings + PR) + FY2025 record results (Feb 2026) + Q1 2026 order announcements (OSAT >$90M, >$260M HBM VPA, late-June >$105M) + vault synthesis ([[Sectors/Advanced Semi Metrology]], [[Theses/ONTO - Onto Innovation]], [[Theses/KLA - KLA Corporation]]); web research 2026-07-11
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # Camtek
@@ -96,10 +96,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |:---|:---|:---|
-| Market Cap | ~$3.9B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
+| Market Cap | ~$3.8B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
 | Enterprise Value | ~$6.26B | Net cash ~$362M (~$670M cash − ~$488M convertibles) |
 | EV/Revenue | ~14.6x | On ~$499M TTM revenue |
-| Forward P/E | ~23.0x | Historical NTM estimate; November management outlook above $800m supersedes those revenue forecasts |
+| Forward P/E | ~22.3x | Historical NTM estimate; November management outlook above $800m supersedes those revenue forecasts |
 | Trailing P/E | ~192x | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
 | EV/EBITDA | ~249x | ~$130-140M EBITDA TTM |
 | Revenue Growth | +15.6% | $429M (FY24) → $496.1M (FY25) → ~$560-570M (FY26E implied by H2 >25% vs H1) |
@@ -234,6 +234,9 @@ The Q3 gross-margin threshold of 51% was passed on the specified adjusted basis.
 - [[Research/2026-11-29 - LRCX AMAT KLAC - Senate MATCH Act Would Coordinate Tool Curbs With Allies Morgan Stanley NDAA Path - news]] — Silicon Report/EE Times + Morgan Stanley via Longbridge: Senate MATCH Act (S.4281) — allied tool-curb coordination, 150-day review, FDPR fallback, servicing restrictions; could ride the FY27 NDAA in December; MS sees no US semicap winner, Lam China ~+19% to ~$6B in 2026 [1×: MS]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$3.9B→~$3.8B (-3.7%); Forward P/E ~23.0x→~22.3x (-2.9%). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Forward P/E ~26.3x→~23.0x (-12.5%); Market Cap ~$4.4B→~$3.9B (-12.0%). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20261217-013644).md]]
 

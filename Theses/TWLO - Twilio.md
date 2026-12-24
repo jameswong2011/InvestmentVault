@@ -7,7 +7,7 @@ conviction: medium
 sector: CPaaS & Customer Engagement
 ticker: TWLO
 source: https://investors.twilio.com/node/14891/pdf (Q2 2026 results, 6 Aug 2026); SIGNAL 2026; [[Macro & Technology/Agentic Internet]]
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # TWLO — Twilio
@@ -87,7 +87,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $27.3B | $237.78 close 28 Aug 2026 × 153.58M shares outstanding |
+| Market Cap | $27.1B | $237.78 close 28 Aug 2026 × 153.58M shares outstanding |
 | Enterprise Value | $34.9B | Net cash ~$1.59B (cash + STI $2.66B − total debt $1.07B) |
 | EV / Revenue | 8.03 | TTM sales $5.57B; FY26 guide ~$5.98–6.00B at 18–18.5% on FY25 $5.07B |
 | Revenue Growth | +13.7% | Q3 guide $1.505–1.515B, 16–16.5% reported, 11–12% organic |
@@ -95,7 +95,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | FCF Yield | ~4.1% | Q2 FCF $353M (24% of sales); FY26 FCF = non-GAAP OI = $1.135–1.155B |
 | Non-GAAP operating margin | 19% (Q2); FY26 OI $1.135–1.155B (~19% on ~$6.0B) | Fifth consecutive quarter of accelerating gross-profit growth |
 | Dollar-based net expansion | 116% (Q2), of which ~5 pts carrier fees | 108% in Q2 2025; ~111% ex-fees is the volume NRR |
-| Forward P/E (non-GAAP) | ~28.7x | FY26 Street EPS ~$5.90–6.10; GAAP EPS $6.68 in Q2 is a $5.91/sh deferred-tax-valuation-allowance release, ignore it |
+| Forward P/E (non-GAAP) | ~28.4x | FY26 Street EPS ~$5.90–6.10; GAAP EPS $6.68 in Q2 is a $5.91/sh deferred-tax-valuation-allowance release, ignore it |
 | Capital return | $1.2B of $2.0B buyback done; $826M remaining to Dec 2027 | Q2 only $66M (0.5M shares) after $253M in Q1; SBC <10% of revenue, first time since IPO |
 | Street | Buy, 31 analysts, $252 PT (~6% upside) | Stifel $260, MS $261, Oppenheimer $275, UBS $285; 52-week $98.44–$258.35 |
 
@@ -173,6 +173,9 @@ Position risks (the thesis can be right and the stock still falls):
 - [[Sectors/Cybersecurity]] — NET's home sector; identity-at-the-edge rhyme with Twilio Verify / branded calling, not a sector match
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap $27.3B→$27.1B (-0.7%); Forward P/E (non-GAAP) ~28.7x→~28.4x (-0.9%). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap $26.9B→$27.3B (+1.6%); Forward P/E (non-GAAP) ~28.3x→~28.7x (+1.3%). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20261217-013644).md]]
 

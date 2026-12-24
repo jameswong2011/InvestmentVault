@@ -8,7 +8,7 @@ sector: Blockchain & Stablecoins
 ticker: BTC-CRYPTO
 asset_class: commodity/currency
 fmp_symbol: BTCUSD
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # Bitcoin & Digital Assets — Structural Supply Deficit Meets Institutional Adoption Inflection
@@ -195,8 +195,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Bitcoin (BTC) | Ethereum (ETH) | Solana (SOL) | Notes |
 |---|---|---|---|---|
-| **Price** | ~$43263.65 | ~$1,800 (est.) |
-| **Market Cap** | ~$0.87T | ~$240B |
+| **Price** | ~$46836.05 | ~$1,800 (est.) |
+| **Market Cap** | ~$0.94T | ~$240B |
 | **Supply Cap** | 21M (fixed) | Uncapped (net deflationary target) | Uncapped (~570M circulating) | BTC's fixed cap is unique |
 | **Annual Inflation** | 0.85% | ~0.22% (net) | ~5-6% | Post-Merge ETH lowest inflation |
 | **Staking Yield** | N/A (PoW) | 3.6-4.8% | ~6-7% | ETH yield competitive with declining rates |
@@ -363,6 +363,9 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 - [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]] — ZeroHedge/Cointelegraph via NYT 10 Dec: Anthropic told government and internet firms an AI-devised classical attack on ECC could cost hundreds of millions to billions — no quantum computer needed; curves undisclosed; Claude barred from new cryptanalysis; 10 Bitcoin developers propose a SHRINCS/P-521 output
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. **Price** ~$43263.65→~$46836.05 (+8.3%); **Market Cap** ~$0.87T→~$0.94T (+8.3%). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Price ~$49706.38→~$43263.65 (-13.0%); Market Cap ~$1.00T→~$0.87T (-12.9%). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261217-013644).md]]
 

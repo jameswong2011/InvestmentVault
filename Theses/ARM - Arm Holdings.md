@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: ARM
 source: FY2026 full-year + Q4 FYE26 results (May 2026) + AGI CPU "Phoenix" launch (Mar 24, 2026) + FTC antitrust investigation opened (May 15, 2026) + Qualcomm/Nuvia litigation final judgment (2025) + sell-side coverage + vault sector/research context
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # ARM — Arm Holdings plc
@@ -239,6 +239,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Forward P/E. Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Forward P/E. Snapshot: [[_Archive/Snapshots/ARM - Arm Holdings (pre-numbers 20261217-013644).md]]
 

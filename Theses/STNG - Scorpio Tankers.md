@@ -6,7 +6,7 @@ status: monitoring
 conviction: medium
 sector: Product Tankers & Maritime Shipping
 ticker: STNG
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 10447
 ---
 
@@ -164,8 +164,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$3.66B | As of April 13, 2026 |
-| Stock Price | $71.66 | 52-week range: $30.63 - $81.85 |
+| Market Cap | ~$4.10B | As of April 13, 2026 |
+| Stock Price | $80.22 | 52-week range: $30.63 - $81.85 |
 | Fleet Size | 90 vessels | 34 LR2, 42 MR, 14 Handymax |
 | Avg Fleet Age | 10.1 years | Industry avg ~12-13yr; 17% of global fleet >20yr |
 | Net Cash | ~$334M | From $3.1B net debt in 2021 |
@@ -268,6 +268,9 @@ No formal conviction-trigger section. Compare charter coverage for the next quar
 - [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]] — Doomberg 24 Nov: Iran war ~9 months, Hormuz disrupted, conflict widening into Saudi via Houthis (no shipping data)
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$3.66B→~$4.10B (+12.0%); Stock Price $71.66→$80.22 (+11.9%). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$4.26B→~$3.66B (-14.1%); Stock Price $83.39→$71.66 (-14.1%). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261217-013644).md]]
 

@@ -7,7 +7,7 @@ conviction: medium
 sector: LNG & Natural Gas Infrastructure
 ticker: LNG
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # LNG — Cheniere Energy
@@ -146,8 +146,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $304.16 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
-| Market Cap | ~$62.1B | ~210M diluted shares |
+| Stock Price | $311.44 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
+| Market Cap | ~$63.6B | ~210M diluted shares |
 | Enterprise Value | ~$83B | Including ~$26.5B debt |
 | Trailing EV/EBITDA | 10.0x | In line with 5-year avg ~9.8x |
 | FY2025 Revenue | $19.6B | +26% YoY |
@@ -242,6 +242,9 @@ Track production from the completed trains and realised merchant versus contract
 - [[Research/2026-11-24 - GLD LNG - Doomberg Everything is Awesome - deep-dive]] — Doomberg 24 Nov: FEDS Note — EU storage nearly empty by spring under an LNG import decline; Hormuz still disrupted
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $304.16→$311.44 (+2.4%); Market Cap ~$62.1B→~$63.6B (+2.4%). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $326.09→$304.16 (-6.7%); Market Cap ~$66.6B→~$62.1B (-6.7%). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261217-013644).md]]
 

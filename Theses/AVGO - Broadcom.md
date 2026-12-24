@@ -6,7 +6,7 @@ status: active
 conviction: high
 sector: Custom Silicon & Networking Semiconductors
 ticker: AVGO
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 5734
 ---
 
@@ -178,9 +178,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.67T | As of 2 December 2026 (FMP refresh) |
-| Stock Price | $349.95 | As of 2 December 2026 (FMP refresh) |
-| Forward P/E | 17.8x | FY2026E consensus earnings |
+| Market Cap | ~$1.86T | As of 2 December 2026 (FMP refresh) |
+| Stock Price | $388.94 | As of 2 December 2026 (FMP refresh) |
+| Forward P/E | 19.7x | FY2026E consensus earnings |
 | Trailing P/E | ~42.4x | Inflated by VMware acquisition accounting |
 | Q1 FY2026 Revenue | $19.3B | +29% YoY (record quarter) |
 | Q1 AI Revenue | $8.4B | +106% YoY; ~44% of total revenue |
@@ -434,6 +434,9 @@ The 9 December US earnings release is pending; compare actual AI sales against $
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$1.67T→~$1.86T (+11.4%); Stock Price $349.95→$388.94 (+11.1%); Forward P/E 17.8x→19.7x (+10.5%). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $315.94→$349.95 (+10.8%); Market Cap ~$1.51T→~$1.67T (+10.6%). Snapshot: [[_Archive/Snapshots/AVGO - Broadcom (pre-numbers 20261217-013644).md]]
 

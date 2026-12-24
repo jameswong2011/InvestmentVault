@@ -1,47 +1,37 @@
 ---
 publish: false
-date: 2026-12-23
+date: 2026-12-24
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-23
+# Hot Cache — 2026-12-24
+
 
 ## Active Research Thread
 
-2026-12-23: /sync of the P Equity expert call on AI optical interconnects (held 26 Nov, published 11 Dec; anonymous, single-source channel colour) — NVDA NPO still Beta and the 5M order a multi-year master order, AAOI–AWS agreement described as non-binding (HIGH leg #2 touched, not met), Lumentum OCS supply lead, COHR 2027 NPO ~500K–700K, Tower 12-inch not yet in volume; no conviction or status change. [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]
-
-*Previous 2026-12-22:* active-book surface scan (vs 21 Dec) — 000660 customers reportedly seek smaller multiyear commitments; NBIS keeps $3–5 of a $10 Rubin hour under Nvidia's proposed split; ANT −4.24% on index debut with up to 1.009B shares unlocking by 2 Feb; next: `$ingest` the memory report → `$stress-test 000660`, then `$stress-test NBIS`. [[Research/2026-12-22 - Insight Surface Scan]]
-
-2026-12-20: refreshed catalyst calendar: the 21 Dec Nasdaq-100 reconstitution puts [[ANT - Anthropic]] in and [[CRWV - CoreWeave]] out, and [[NET - Cloudflare]] exits the Belgium resolver on 2 Jan; the book-moving week is 27–28 Jan (FOMC, then [[000660 - SK Hynix]]). IQE, LPKF and CBRS have no confirmed company event inside 90 days.
-
-2026-12-21: Daily Intel sync of 10 notes — ANT index-buying/lock-up calendar and research-block backlash, 000660 HBM overflow vs split 2027 estimates, NET $8.6B AI deal, MRVL–LITE FTC second request, NBIS CLT1 permits; no conviction or status change.
-
-*Previous 2026-12-21:* surface scan — ANT index bid spent, MRVL break fee, 000660 lagged SMH.
-*Previous 2026-12-18:* four-day surface: MU contract DRAM +10% QoQ, 000660 lagged SMH, ANT debt into the auction.
-*Previous 2026-12-15:* 9-note Daily Intel sync — ANT unlock vs 18 Dec auction, NBIS index seat kept, 000660 buyback end, PANW Applied Compute, NET Belgium exit.
+2026-12-24: active-book surface scan (vs 22 Dec) — NBIS Vineland generators must be gone by 16 Apr, 75 days before the last Microsoft tranches; BTC short premise tested with no cover rule; 000660 longer LTAs vs falling spot modules; ANT results-linked unlocks; MRVL Second Request confirmed. Next: `$deepen NBIS` triggers. [[Research/2026-12-24 - Insight Surface Scan]]
+*Previous 2026-12-24:* Daily Intel sync of 10 notes across 13 theses — 7-yr memory LTAs vs TrendForce 2027, S.6088/MOFCOM risk, Nvidia–CoreWeave backstop halt, Nebius Israel deal, MRVL–LITE votes; unchanged.
+*Previous 2026-12-24:* /sync of P Equity 'Industry Chatter | AI & Tech' (17 Dec; unverified) — Log-only on 000660, NBIS, NVDA, ANT; 3 sectors, 3 macros; unchanged.
+*Previous 2026-12-23:* /sync of P Equity optical-interconnect expert call — NVDA NPO still Beta, AAOI–AWS non-binding (HIGH leg #2 touched, not met), LITE OCS lead, COHR/TSEM reads; no conviction change.
+*Previous 2026-12-22:* active-book surface scan (vs 21 Dec) — 000660 customers reportedly seek smaller multiyear commitments; NBIS keeps $3–5 of a $10 Rubin hour under Nvidia's proposed split; ANT −4.24% on index debut with up to 1.009B shares unlocking by 2 Feb. [[Research/2026-12-22 - Insight Surface Scan]]
+*Previous 2026-12-21:* Daily Intel sync of 10 notes — ANT index-buying/lock-up calendar and research-block backlash, 000660 HBM overflow vs split 2027 estimates, NET $8.6B AI deal, MRVL–LITE FTC second request, NBIS CLT1 permits; unchanged.
 
 ## Latest Sync
 
-- **AAOI**: expert names AWS and calls the second-hyperscaler agreement non-binding (OQ Amazon question, Catalysts); Q4 ~20% of original capacity target — ⚡ HIGH leg #2 touched, not met — unchanged (low)
-- **NVDA**: expert: CPO ramp difficult, NPO still Beta, 5M NPO order a 3–5 year master order, NVIDIA 2027 NPO ~1.5M (Catalysts, optical-domain lag) — unchanged (high)
-- **LITE**: expert OCS stack, Lumentum 15,000–20,000 units / 40% Google target vs Coherent ≥~5,000 (Bull Case OCS) — unchanged (high)
-- **COHR**: expert puts Coherent 2027 NPO at ~500K–700K; adverse timing read on PhotonLink $250M/q exit-2027 LOW leg, not touched (OQ) — unchanged (medium)
-- **TSEM**: expert: 12-inch not yet in volume, Innolight + Eoptolink ~65% of Tower SiPh PIC capacity (Insight #4) — unchanged (low)
-- **Sectors** (1, Tier A): Optical Networking & Photonics. **Macro**: none. Source is unverified channel colour throughout.
+- **000660**: 7-yr LTAs vs TrendForce 2027 mild NAND oversupply / improving DRAM supply (−38% RDIMM spot); S.6088 331–0 (unsigned), 31 Dec Wuxi/Dalian licences, MOFCOM warning & unconfirmed NDRC DUV check — Industry Context, Catalysts, Risks — unchanged (low)
+- **NBIS**: Israel 6-yr ~$780M deal (Nov 2027, terms undisclosed); CRWV backstop halt (relative positive, tests 2027 credit); Huang narrowed rent-not-sell; TrendForce BIS CSP squeeze — Catalysts, Risks — unchanged (medium)
+- **MRVL / LITE**: 424B3 (scoped extract) sets 9 Feb 2027 virtual votes (asymmetric LITE majority-of-outstanding vs MRVL majority-present; stale ~$1,132 off 28 Oct close) — Catalysts — unchanged (medium / high)
+- **PANW**: Terra Security (undisclosed price, 3rd deal since 18 Nov closing Q3 FY27) — Catalysts, Risks; no Conviction Triggers — unchanged (medium)
+- **ANT**: Opus 5.6 & Sonnet 5.6 at flat prices ($4/$20, $2/$10) with Anthropic-reported coding/agentic leads (no usage/churn data) and <0.1% pretraining block — Bear Case, Risks — unchanged (medium)
+- **Non-held (NVDA, CRWV, MU, LRCX, AMAT, SNDK, 285A)**: NVDA rent-not-sell narrowing & CRWV backstop halt; CRWV standalone ~$11B 2027 maturities; MU 7-yr $172B RPO + cross-thesis TrendForce signal; LRCX/AMAT S.6088 & MOFCOM; SNDK/285A 2027 mild NAND oversupply — all unchanged
+- **Sectors** (9: 6 Tier A, 3 Tier B) & **Macro** (2 Tier A: DRAM Memory Cycle, AI Datacenter Financing Mechanism Design) updated; batch `sync-2026-12-24-170154`.
 
 ## Sync Archive
 
-<!-- 2026-12-23 (sync-2026-12-23-134203): ART new topic (outgoing 22 Dec surface line -> *Previous*; oldest *Previous* 2026-12-14 dropped, 5 of max 5 kept); outgoing Latest Sync archived as one line; hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-15 16:58). -->
+<!-- 2026-12-24 (sync-2026-12-24-170154): ART new topic (outgoing P Equity line -> *Previous*, oldest *Previous* 2026-12-18 dropped, 4 of max 5 kept); outgoing Latest Sync archived as one line; hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-22 17:00). Soft cap exceeded, well under 10k hard cap. -->
 
-- 2026-12-22 17:00 (sync-2026-12-22-170042): 10 Daily Intel notes; NBIS GPU spot −7.4% + Rubin rev-share, 000660 Samsung 2027 HBM share lead + MATCH Act, ANT Monarch collapse, NET $8.6B deal vs Insight #2, MRVL lender terms — all unchanged; 6 sectors, 0 macro.
-- 2026-12-21 17:05 (sync-2026-12-21-170520): 10 Daily Intel notes; ANT index buying/lock-up calendar + research-block backlash, 000660 HBM overflow + split 2027 estimates, NET $8.6B AI deal, MRVL–LITE FTC second request, NBIS CLT1 permits — all unchanged; 9 sectors, 0 macro.
-
-<!-- 2026-12-15 (sync-2026-12-15-165809): ART new topic (outgoing line → *Previous*, 5 of max 5); outgoing Latest Sync archived as one line (2 of max 3). Soft cap still exceeded, under hard cap. -->
-<!-- 2026-12-14 ($event-sweep): hot-md-contract step 5 roster-compressed RCC entries older than 30 days (2026-11-13, 2026-11-09, 2026-11-05). Step 4 pointer-compressed Open Questions older than 14 days (2026-11-29 MRVL/KLA, 2026-11-23 INTU and CBRS event sweeps, 2026-11-21 LRCX). Steps 1–2 already applied 2026-12-13; soft cap still exceeded, under hard cap. -->
-<!-- 2026-12-12 (sync-2026-12-12-165958): hot-md-contract steps 1 and 4 — dropped oldest Sync Archive entry (2026-12-09 13:44); compressed the 2026-11-24..27 Open Questions cohorts to pointers. -->
-<!-- 2026-12-13 ($catalyst): hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-09 17:07). Step 2 dropped the oldest ART *Previous* (2026-12-09 portfolio scan). Soft cap still exceeded; cohorts older than 14 days were already pointers and RCC entries older than 30 days were already roster lines. -->
-<!-- 2026-12-11 (sync-2026-12-11-170039): ART new topic (outgoing line → *Previous*, 2 of max 5); step 1 (outgoing Latest Sync → one-line archive entry; prior provenance comment dropped). -->
-
+- 2026-12-24 (P Equity chatter sync): unverified second-hand chatter Log-only on 000660, NBIS, NVDA, ANT; 3 sectors (Tier B), 3 macros (Tier B) — all unchanged.
+- 2026-12-23 13:42 (sync-2026-12-23-134203): P Equity optical expert call; AAOI HIGH leg #2 touched not met, NVDA NPO Beta, LITE OCS, COHR 2027 NPO, TSEM — all unchanged; 1 sector (Tier A), 0 macro.
 
 ## Recent Conviction Changes
 
@@ -191,8 +181,10 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - **2026-10-20 — PLTR ⚠️ conviction drift 4/5 (flag-only)** → roster-compressed; see thesis §Log + body.
 - **2026-10-20 flags (not crossed)** → roster-compressed; see thesis §Log + body.
 
+
 ## Open Questions
 
+- 2026-12-24 (surface): (1) How much Vineland load runs on Bloom today, and can it replace all generators by 16 Apr? (2) What evidence closes or shrinks the BTC short? (3) Are 000660 customers still buying modules above contract minimums? [[Research/2026-12-24 - Insight Surface Scan]]
 - 2026-12-23 (sync): [[AAOI - Applied Optoelectronics]] HIGH leg #2 (second hyperscaler LPO programme ≥$200M run-rate) touched, not met, by an anonymous expert call naming AWS on a non-binding 800G framework — reassess only if AOI or AWS discloses an LPO programme or binding terms.
 - 2026-12-22 (surface): (1) Does SK hynix concede volume or price to Alibaba or Tencent, and is it compensated? (2) Is Nebius a "regional cloud provider" under Nvidia's Rubin title model? (3) Did the MRVL–LITE HSR period end with a Second Request?
 
@@ -377,6 +369,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - SPCX questions (2026-09-24 cohort, 28 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
 - PSTG questions (2026-10-04 cohort, 32 days old) — see [[Theses/PSTG - Pure Storage]] §Outstanding Questions / prior surface notes.
 - portfolio questions (2026-09-09 cohort, 43 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
+
 
 ## Portfolio Snapshot
 <!-- Regenerated 2026-11-19 (sync-2026-11-19-134737) — top-level counts only per the 400-word section budget. -->

@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: SPCX
 source: "SpaceX Q2 2026 8-K/10-Q + earnings call; vault research (Shanaka capital-recovery clock, PhotonCap first-earnings reframe, SemiAnalysis 10GW, Terafab filings, Reddit workplace synthesis); web sweep 2026-08-13. Rebuild of superseded panel file (batch thesis-SPCX-2026-08-13-124943)."
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 22710
 ---
 
@@ -107,7 +107,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.97T | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
+| Market Cap | ~$1.98T | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
 | EV/Revenue | ~117x | Q2 annualized $31.3B. Cash + marketable $100.0B; debt + leases $39.4B; net cash ~$60.6B. |
 | Revenue Growth | +33.2% YoY | $7.814B vs $4.071B. Connectivity +66%, AI +247%, Space +29%. H1 $12.508B. |
 | Gross Margin | 56.7% | COGS $3,495M. Group adj. EBITDA margin 45.3%; Connectivity segment 60.5%. |
@@ -423,6 +423,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-21 - ANT - JPMorgan 19 Billion Index Buying Nasdaq-100 Monday - News]] — 24/7 Wall St 20 Dec: SpaceX's July 7 fast-track Nasdaq-100 debut closed −6.8%, cited as the precedent for ANT inclusion-day fade
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~$1.97T→~$1.98T (+0.5%). Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$1.74T→~$1.97T (+13.0%); FCF Yield -2.2%→-2.0% (+0.20pp). Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20261217-013644).md]]
 

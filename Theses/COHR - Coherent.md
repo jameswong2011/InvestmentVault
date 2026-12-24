@@ -7,7 +7,7 @@ conviction: medium
 sector: Optical Networking & Photonics
 ticker: COHR
 source: FQ4'26 earnings (2026-08-12) + [[Research/2026-08-08 - LITE COHR Laser Market Repriced by Scale-Up CPO - deep-dive]] + PhotonCap/Irrational Analysis Q4 FY26 recaps + web research
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 3554
 ---
 
@@ -192,12 +192,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$49.5B | At $260.64 (2 Dec 2026 close) [FMP]; 39% below the $426.89 closing high (2 Jun 2026); 54% above the $169.76 low (5 Nov 2026) |
+| Market Cap | ~$49.0B | At $260.64 (2 Dec 2026 close) [FMP]; 39% below the $426.89 closing high (2 Jun 2026); 54% above the $169.76 low (5 Nov 2026) |
 | EV/Revenue | ~6.8x | EV ~$54.1B on TTM revenue $7.91B [FMP]; ~4.8x FY27E ($11.21B), ~3.5x FY28E ($15.59B) |
 | Revenue Growth | +22.5% YoY | FY26 annual; FQ1'27 +49.9% (+56% pro forma), DC&C +79%; FQ2'27 guide $2.55–2.75B; FY27 pro forma growth guided >60% |
 | Gross Margin | 38.2% | TTM GAAP [FMP]; FQ1'27 non-GAAP 40.6% vs LITE 53.2%; FQ2 guide 40–42%; target >45% in a quarter before end-2028 |
 | FCF Yield | -3.7% | TTM FCF ~−$1.83B (OCF −$59M, capex $1.77B) [est. from Quartr filings]; FQ1'27 OCF −$92.7M, capex $776M; inventory $3.34B |
-| Forward P/E | ~24.2x | FY27E EPS $10.41; 16.2x FY28E $16.09; 11.5x FY29E $22.68 (6 analysts); 9.4x FY30E $27.87 (2 analysts) [FMP] |
+| Forward P/E | ~23.9x | FY27E EPS $10.41; 16.2x FY28E $16.09; 11.5x FY29E $22.68 (6 analysts); 9.4x FY30E $27.87 (2 analysts) [FMP] |
 | Net Debt / Leverage | ~$1.7B / 1.1x | Cash $2.34B incl. restricted, debt ~$4.0B; leverage up from 0.7x after $773M borrowed in FQ1'27 |
 | NVIDIA stake | $2B / ~4% | 7.79M common @ $256.80 (Mar 2026); non-convertible; multi-year purchase agreement covering the 400 mW CW laser |
 | Order book | CY27 "basically booked out" | Customers booking calendar 2028; LTAs to end of decade, each with an upfront payment (prepay or NRE) |
@@ -368,6 +368,9 @@ HIGH has not fired: positive cash generation for two quarters, a ~44% adjusted m
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): Coherent in NVIDIA and Google NPO chains, 2027 NPO actuals ~500K–700K units; OCS several hundred last quarter [1×: P Equity expert]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$49.5B→~$49.0B (-1.1%); Forward P/E ~24.2x→~23.9x (-1.1%). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$46.2B→~$49.5B (+7.1%); Forward P/E ~22.6x→~24.2x (+7.0%). Snapshot: [[_Archive/Snapshots/COHR - Coherent (pre-numbers 20261217-013644).md]]
 

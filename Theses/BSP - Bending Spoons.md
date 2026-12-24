@@ -8,7 +8,7 @@ sector: Application Software
 ticker: BSP
 quartr_id: 22911
 source: "Q3 2026 earnings release, prepared remarks and call Q&A (19-20 Nov 2026); 20 Oct 2026 credit presentation; Q2 2026 results; F-1 / 424B4 (Jun 2026); 6-Ks on the Berkshire placement, TLB add-ons, senior secured notes, Airtable / Miro / Mailchimp; sell-side initiations (Jul 2026); web sweep 2026-12-02"
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # BSP - Bending Spoons
@@ -282,6 +282,9 @@ The 2.1× reported measure precedes Mailchimp and is below the specified leverag
 - [[Research/2026-07-12 - Enterprise AI Adoption - Gating Factors Critique, 2030 Trajectory, Winners-Losers - synthesis]]: seat-compression and SaaS-arbitrage evidence (Gartner ~20% of SaaS arbitraged by 2030) bearing on the Airtable, Miro and Mailchimp buckets.
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Share price. Snapshot: [[_Archive/Snapshots/BSP - Bending Spoons (pre-numbers 20261224-012515).md]]
+
 
 ### 2026-12-02
 - Initial thesis created. Conviction: medium — an engine priced near zero at ~$44 and Tier 1-2 operator evidence survive the bear case only while like-for-like NRR holds at 95%+; ~5x leverage on reported EBITDA at 8.6-9.6% marginal debt and NO FIT on layer ownership cap it below high.

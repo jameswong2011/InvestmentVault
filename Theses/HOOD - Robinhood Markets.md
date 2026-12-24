@@ -7,7 +7,7 @@ conviction: medium
 sector: Retail Brokerage & Fintech Platforms
 ticker: HOOD
 source: Robinhood Q2 2026 earnings (reported 2026-07-29, investors.robinhood.com) + Q1 2026 / FY2025 releases, sell-side coverage, and web research 2026-08-04
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # Robinhood Markets (HOOD): A Cyclical Trading App Repricing as a Platform-Asset Compounder
@@ -213,6 +213,9 @@ October volume does not test the required quarter with transaction revenue down 
 - [[Agentic Internet]]: macro context for Robinhood's Agentic Trading (AI-agent execution) and on-chain 24/7 equities ambition.
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Gross Margin. Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Gross Margin. Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261217-013644).md]]
 

@@ -7,7 +7,7 @@ ticker: NVDA
 conviction: high
 sector: Compute & AI Compute Accelerators
 source: Consolidated — Gemini Canvas (Omniverse/PhysX, AI Ecosystem, TurboQuant), ChatGPT (CES 2026, HBM4, AI Bubble, Silicon Photonics), Claude (PhysX competitive dynamics), Grok (Omniverse deep-dive, interconnects), web research (FY2026 earnings, GTC 2026, sovereign AI, ASIC competition, export controls)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 3624
 ---
 
@@ -207,9 +207,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | <$4T | 13 Nov 2026 close [web: CNBC]; ~$1.7T lost since start of Oct [1×: Moneywise] |
-| Stock Price | ~$119.22 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
+| Stock Price | ~$134.93 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
 | EV/Revenue (TTM) | 10.5x |  |
-| Forward P/E | ~12.4x | Down from 45x+ in 2024 |
+| Forward P/E | ~14.0x | Down from 45x+ in 2024 |
 | Trailing P/E | ~16.8x |  |
 | EV/EBITDA | ~13.7x |  |
 | FY2026 Revenue | $215.9B | +65% YoY |
@@ -225,7 +225,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Operating Margin | 66.1% |  |
 | Net Income | $120.1B | |
 | Free Cash Flow | $96.7B | +59% YoY |
-| FCF Yield | ~5.2% | $96.7B / $5.1T market cap |
+| FCF Yield | ~4.6% | $96.7B / $5.1T market cap |
 | AI Accelerator Market Share | ~75% | Declining from 87% peak; absolute revenue still growing |
 | CUDA Developers | 6M | 20-year ecosystem |
 | Sovereign AI Revenue | ~$30B | 3x YoY; UK, Germany, France, UAE, others |
@@ -384,7 +384,8 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - **Nomura's 2027 rack lift is concentrated, and 2028 goes flat (added 2026-11-28):** Nomura lifted its 2027 NVL72-equivalent forecast from 66,000 to 75,000 racks, but about 2,000 of the lift is 2026 deliveries slipping (2026 cut 62,000 → 60,000), so the two-year total rises only ~5.5% (128k → 135k) `[1×: Nomura via 456x Research]`. Its base case puts ~+7 GW of SpaceX AI power in 2027, roughly 21,000 racks or ~28% of the 2027 forecast `[est.]`, and pencils 77,000 racks for 2028 (+2.7%) as Feynman density cuts racks per unit of compute. The 2027 demand leg firms, but unit growth stalls in 2028 and one customer's capex plan now carries over a quarter of the volume, so 2028 revenue growth has to come from content per rack.
 - **Diversion exposure spans the indirect channel (added 2026-11-30):** four federal ECRA cases trace ~$974M of Nvidia chips and servers to China via Malaysia and Thailand, including one ring through an OEM (Super Micro) and one through a reseller `[1×: TechBytes aggregation of DOJ filings]`. None charges Nvidia, but the breadth argues the KYC question is channel-wide rather than Megaspeed-specific, ahead of Huang's 3 Dec Senate testimony; under-funded enforcement invites a statutory vendor KYC duty. These are older cases re-aggregated, not a new action.
 - **OpenAI as a merchant chip supplier (added 2026-12-09):** OpenAI's CFO reportedly said the chip programme is its top 2027 investment priority, targeting tokens per watt, and that OpenAI will sell its chips to others — moving the 2028 budget-reallocation risk from one customer's own spend to competition for other customers' spend. [2 sources, chatter: Stocktwits, Wall St Engine, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
-- **Rent-not-sell for regional clouds (added 2026-12-12):** Huang told the House Intelligence Committee that Vera Rubin goes to 'regional cloud providers' only with Nvidia retaining ownership for the system's useful life, plus end-user disclosure and provider-held Commerce licences `[4 sources: WIRED, DCD, Tom's Hardware, SiliconANGLE]`. It reduces the Megaspeed-type diversion tail, but that slice moves from upfront product revenue toward leasing economics (assets on balance sheet, residual-value risk, slower cash conversion) on top of the existing $3.5B cloud-lease guarantees; scope and rates are undisclosed ([[Research/2026-12-10 - NBIS NVDA - Nvidia Scandal Reshaping Chipmakers Business Model - news]]).
+- **Rent-not-sell for regional clouds (added 2026-12-12):** Huang told the House Intelligence Committee that Vera Rubin goes to 'regional cloud providers' only with Nvidia retaining ownership for the system's useful life, plus end-user disclosure and provider-held Commerce licences `[4 sources: WIRED, DCD, Tom's Hardware, SiliconANGLE]`. It reduces the Megaspeed-type diversion tail, but that slice moves from upfront product revenue toward leasing economics (assets on balance sheet, residual-value risk, slower cash conversion) on top of the existing $3.5B cloud-lease guarantees; scope and rates are undisclosed ([[Research/2026-12-10 - NBIS NVDA - Nvidia Scandal Reshaping Chipmakers Business Model - news]]). On the No Priors podcast (reported 23 Dec), Huang narrowed the scope phrasing: Nvidia still sells chips to 'the very trusted' US and global partners and retains ownership 'wherever there are questions' about end use [1×: Invezz]. Bernstein puts Nvidia's effective acquisition cost at ~25¢ per $1 of customer system price with minimal financing cost, whereas StoneX estimates ~4.2% (~$31B) of FY28 revenue shifts to rent, cutting FY28 revenue 3.3% (−$24.6B) and EPS 3.9% (to $16.22) and turning revenue-positive only by FY32 [1×: Invezz] ([[Research/2026-12-24 - NVDA NBIS CRWV - Nvidia Plan to Own and Rent AI Systems Where End Use Is in Doubt - news]]).
+- **Neocloud credit selectivity after CoreWeave backstop halt (added 2026-12-24):** The New York Times (via The Inference) reports Nvidia halted its pledge to buy CoreWeave's unsold capacity (disclosed by CRWV's CFO on 1 Dec), refused Intrator's request for additional long-term financing, and told investors Nvidia must 'be selective' on neoclouds [1×: NYT via theinference.org]. Reduces Nvidia's contingent off-balance-sheet backstop exposure while signaling tighter vendor credit support for leveraged GPU buyers ([[Research/2026-12-24 - CRWV NBIS NVDA - Nvidia Halts Its Pledge to Buy CoreWeave Unsold Capacity - news]]).
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -947,8 +948,16 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]] — TIKR 19 Dec: Nvidia asked all three HBM makers to use TSMC 3nm for NVHBM base dies (reported October)
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]] — Reuters/BusinessWorld 18 Dec: Nvidia suspended China shipments of several export-compliant AI chips; Huawei targets >2M AI chips in 2027 to take China share
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): NVIDIA NPO still Beta, 5M order a multi-year master order, 2027 NVIDIA NPO deployment ~1.5M [1×: P Equity expert]
+- [[Research/2026-12-17 - 000660 NVDA NBIS ANT MRVL AVGO - P Equity Industry Chatter AI and Tech - news]] — P Equity 'Industry Chatter' roundup (17 Dec; second-hand, unverified): BofA sees NVDA accelerator share ~76% (CY26E) to ~58% (CY30E) at ~8x CY27E P/E, with a 10-Q delay and SEC/governance scrutiny; Goldman tour expects ASIC servers to significantly outgrow GPU servers in 2027 and Rubin Ultra on track for a 2H27 ramp
+- [[Research/2026-12-24 - NVDA NBIS CRWV - Nvidia Plan to Own and Rent AI Systems Where End Use Is in Doubt - news]] — Invezz 23 Dec: Huang on No Priors narrowed rent-not-sell to 'wherever there are questions' on end use; Bernstein (~25¢ acquisition cost) vs StoneX (−3.3% FY28 rev / −$24.6B, −3.9% EPS to $16.22, rev-positive FY32) [1×: Invezz]
+- [[Research/2026-12-24 - CRWV NBIS NVDA - Nvidia Halts Its Pledge to Buy CoreWeave Unsold Capacity - news]] — The Inference 22–23 Dec (citing NYT): Nvidia halted CoreWeave unsold-capacity pledge, refused extra long-term financing, CFO said Nvidia must 'be selective' on neoclouds
+- [[Research/2026-12-24 - NBIS NVDA - Israel Signs 780 Million Six-Year AI Compute Deal with Nebius - news]] — The Inference 22 Dec: Israel 6-yr NIS 2.59B (~$780M Reuters) Nebius sovereign compute lease deploys advanced Nvidia GPUs starting Nov 2027 (chip count/models undisclosed)
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price ~$119.22→~$134.93 (+13.2%); Forward P/E ~12.4x→~14.0x (+12.9%); FCF Yield ~5.2%→~4.6% (-0.61pp). Left unchanged: Market Cap. Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-numbers 20261224-012515).md]]
+- [[Research/2026-12-17 - 000660 NVDA NBIS ANT MRVL AVGO - P Equity Industry Chatter AI and Tech - news]]: unverified P Equity chatter — BofA's ~76%→~58% accelerator-share path by CY30E and Goldman's view that ASIC servers outgrow GPU servers in 2027 fit the Bear Case share-erosion leg, offset by Rubin Ultra's 2H27 ramp and a record B200 spot rental (~$7.68/hr, BofA) — conviction unchanged (high).
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Forward P/E ~13.7x→~12.4x (-9.6%); Stock Price ~$131.77→~$119.22 (-9.5%). Left unchanged: Market Cap. Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-numbers 20261217-013644).md]]
 
@@ -1757,3 +1766,6 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 
 ### 2026-12-23
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]: anonymous P Equity expert call, held 26 Nov 2026, published 11 Dec 2026, unverified channel colour: NVIDIA CPO ramp 'difficult', supply focus shifted to NPO for ~2 years, NPO still Beta, 5M order a 3–5 year master order within the prior 5–7M, NVIDIA 2027 NPO deployment ~1.5M — supports the optical-domain lag reading (Catalysts), no demand signal added; no Conviction Triggers section; conviction unchanged (high).
+- [[Research/2026-12-24 - NVDA NBIS CRWV - Nvidia Plan to Own and Rent AI Systems Where End Use Is in Doubt - news]]: Huang narrowed rent-not-sell to 'wherever there are questions' on end use; Bernstein unit economics (~25¢ cost) vs StoneX FY28 transition drag (−3.3% rev, −3.9% EPS, rev-positive FY32) [1×: Invezz] — updated Risks bullet; no Conviction Triggers section — conviction unchanged (high).
+- [[Research/2026-12-24 - CRWV NBIS NVDA - Nvidia Halts Its Pledge to Buy CoreWeave Unsold Capacity - news]]: Nvidia halted CoreWeave's unsold-capacity backstop and CFO signaled selectivity on neoclouds [1×: NYT via theinference.org] — lowers contingent guarantee exposure while testing leveraged neocloud demand; new Risks bullet — conviction unchanged (high).
+- [[Research/2026-12-24 - NBIS NVDA - Israel Signs 780 Million Six-Year AI Compute Deal with Nebius - news]]: Israel 6-yr NIS 2.59B (~$780M Reuters) Nebius sovereign compute deal deploys advanced Nvidia GPUs from Nov 2027 — minor sovereign demand confirmation, chip counts undisclosed — Log/RR only — conviction unchanged (high).

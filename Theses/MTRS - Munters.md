@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: MTRS
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # MTRS - Munters
@@ -105,8 +105,8 @@ Listing currency SEK (Nasdaq Stockholm: MTRS). USD figures use MarketScreener's 
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share price | $130.05 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
-| Market cap | ~SEK23.7bn | SEK133.50 on 7 December × 182.54m shares; Swedish kronor, not US dollars. |
+| Share price | $138.65 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
+| Market cap | ~SEK25.3bn | SEK133.50 on 7 December × 182.54m shares; Swedish kronor, not US dollars. |
 | Enterprise value | SEK 37.35B | Net debt MSEK 6,684 at Q2; leverage 3.2x adj. EBITDA vs 1.5–2.5 ambition |
 | EV/Revenue | 2.08x | TTM sales MSEK 14,777; 2026E consensus ~MSEK 17.2B |
 | P/E | 47.5x | Street prices a 2027 earnings doubling (EPS ~5.5 → ~10); TTM EPS SEK 2.77–2.78 |
@@ -206,6 +206,9 @@ Q3 missed both the 30% growth pace and 18% DCT margin for HIGH; Q3 is one weak p
 - [[Theses/PRY.MI - Prysmian]]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Share price $130.05→$138.65 (+6.6%); Market cap ~SEK23.7bn→~SEK25.3bn (+6.8%). Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market cap ~SEK24.4bn→~SEK23.7bn (-2.7%); Share price $127.25→$130.05 (+2.2%). Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261217-013644).md]]
 

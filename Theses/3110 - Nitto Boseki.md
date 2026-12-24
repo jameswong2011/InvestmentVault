@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 3110
 fmp_symbol: 3110.T
 source: Web research 2026-06-10 (Digitimes, TrendForce, Tom's Hardware, Nikkei Asia, CompositesWorld, Goldman Sachs initiation via Investing.com, stockanalysis, MarketScreener, GlobalTechResearch); see Related Research
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # 3110 - Nitto Boseki
@@ -200,6 +200,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries. Do NOT hand-edit. To exempt a callout from sweeping, add [[pinned]] to its header in-place. -->
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261217-013644).md]]
 

@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: AIXA
 fmp_symbol: AIXA.DE
 source: https://www.aixtron.com/en/investors
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 12503
 ---
 > [!question] 2026-04-30 [[pinned]] → Addressed 2026-04-30
@@ -164,7 +164,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€3.3B | XETRA: AIXA, ~€28.54/share, retraced from the ~€41 level carried through 2026 |
+| Market Cap | ~€3.4B | XETRA: AIXA, ~€28.54/share, retraced from the ~€41 level carried through 2026 |
 | EV/Revenue (FY2026E) | ~7.5x | EV ~€2.7B (€3.2B mcap − €0.47B net financial assets); FY2026 €560M ±€30M guide (Apr 14 raise) |
 | EV/Revenue (FY2027E consensus) | ~5.3x | FMP FY2027E ~€788M (was ~€690M Bloomberg), reflects mix-shift acceleration |
 | Revenue Growth FY2026E | +0.5% | €557M actual → €560M ±€30M raised-guide midpoint; optically flat after -12% FY2025 (opto doubling offset by SiC/LED decline) |
@@ -174,7 +174,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | EBIT Margin Q1 2026 | -38% | Light-revenue quarter, €59.4M revenue / €135M fixed-cost run-rate = operating deleverage |
 | FCF Yield FY2025 | ~3.5% | FY2025 trough on then-smaller cap; TTM already ~5.9% after H1 €162M FCF; the 5-7% FY2027 expansion is already here on the €3.2B cap |
 | Net Cash | ~€467M | H1 net financial assets after €450M convertible; cash+STI €816M; 4-6 quarters runway |
-| Forward P/E | ~42.1x | Trough-year NTM on €0.707 FY26E EPS; FY2027E ~21x on €1.34 consensus, below the SiC-equipment (~25-30x) band and well under photonics (~40-55x) |
+| Forward P/E | ~42.8x | Trough-year NTM on €0.707 FY26E EPS; FY2027E ~21x on €1.34 consensus, below the SiC-equipment (~25-30x) band and well under photonics (~40-55x) |
 
 Reference comparables (multiples on FY2026E consensus; Kerrisdale Nov-2025 comparable set updated to current consensus where available):
 
@@ -427,6 +427,9 @@ Sector and macro context:
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~€3.3B→~€3.4B (+2.5%); Forward P/E ~42.1x→~42.8x (+1.7%). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Forward P/E ~40.5x→~42.1x (+3.9%); Market Cap ~€3.2B→~€3.3B (+3.8%). Snapshot: [[_Archive/Snapshots/AIXA - Aixtron (pre-numbers 20261217-013644).md]]
 

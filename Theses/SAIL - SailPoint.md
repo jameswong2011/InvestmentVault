@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: SAIL
 source: https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # SAIL - SailPoint
@@ -118,7 +118,7 @@ These buyers answer three different questions. Absa demonstrates the operational
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market cap | $13.83bn | 8 Dec 2026 US close, $26.19/share; up 11.1% on results. |
+| Market cap | $15.90bn | 8 Dec 2026 US close, $26.19/share; up 11.1% on results. |
 | EV/revenue | 11.5× | $14.62bn EV / $1.270bn FY27 revenue guidance midpoint; forward fiscal-year basis. |
 | Revenue growth | 16.5% YoY | Q3 FY27 ended 31 Oct: $328.6m vs $281.9m; nine-month growth 18.1%. |
 | Gross margin | 67.6% | Q3 GAAP, vs 66.3% prior year; adjusted margin unchanged at 77.9%. |
@@ -216,6 +216,9 @@ For the first FY28 read-through, record separately (1) contracts newly priced at
 - [[Theses/CRWD - CrowdStrike Holdings]]: identity telemetry and detection, potentially complementary unless the platform takes over the approval workflow.
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market cap $13.83bn→$15.90bn (+15.0%). Left unchanged: Revenue growth, Gross margin, FCF yield. Snapshot: [[_Archive/Snapshots/SAIL - SailPoint (pre-numbers 20261224-012515).md]]
+
 
 ### 2026-12-09
 - Initial thesis created. Conviction: medium — ex-conversion SaaS growth supports standalone demand, but first-time suite repricing has yet to demonstrate renewal durability at 11.5× FY27 sales.

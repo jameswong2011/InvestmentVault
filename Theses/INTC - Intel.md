@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: INTC
 source: Intel Q1 2026 earnings (April 23, 2026), Lip-Bu Tan turnaround strategy + Tesla 14A customer (April 2026), US government 10% equity stake (Aug 2025), Nvidia $5B investment (Sept 2025 / closed Dec 2025), SoftBank $2B investment (Aug 2025), web research April 2026
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 4689
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
@@ -203,12 +203,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$273B | Post NVDA/SoftBank/USG issuance; May 2026 |
+| Market Cap | ~$302B | Post NVDA/SoftBank/USG issuance; May 2026 |
 | Share Price (May 9, 2026 close) | ~$109 | 52-wk range $18.97–$133.48; +30–60% above thesis-date $82.73 |
 | Shares Outstanding | ~5.03B | Diluted; ~5.16B fully-diluted incl. warrants |
 | EV/Revenue (TTM) | ~11.1x | TTM revenue ~$55B; EV ~$555–600B |
 | EV/EBITDA NTM | ~25.8x | vs TSMC 13.1x |
-| Forward P/E | ~34.3x | vs TSMC 22x, AMD 45x |
+| Forward P/E | ~38.0x | vs TSMC 22x, AMD 45x |
 | Sell-side consensus target | ~$66 (range $25–$118) | ~50% below current; HSBC $95 (most bullish) still ~15% below May 9 close |
 | SOTP fair value (illustrative) | $43–73 / share | Products 4–6x 2027E ($180–270B) + Foundry 2–5x + asset value ($40–100B) + Altera 49% (~$4B) + Mobileye residual (~$1B) − net debt; 60%+ below current at lower bound |
 | Q1 2026 Revenue | $13.58B (+7% YoY) | Sixth consecutive beat |
@@ -434,6 +434,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$273B→~$302B (+10.7%); Forward P/E ~34.3x→~38.0x (+10.8%). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$297B→~$273B (-8.2%); Forward P/E ~37.3x→~34.3x (-8.1%). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261217-013644).md]]
 

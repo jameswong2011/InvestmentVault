@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: 285A.T
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 19501
 ---
 
@@ -132,10 +132,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ¥8,752 | Up ~1,888% from the split-adjusted Dec 2024 IPO price of ¥485 (¥1,455 pre-split) |
-| Market Cap | ~¥14.0tn [estimate] | ¥9,942 on 8 December times the share base implied by the 2 December ¥15.41tn mark; excludes any future share repurchases. |
+| Stock Price | ¥9,190 | Up ~1,888% from the split-adjusted Dec 2024 IPO price of ¥485 (¥1,455 pre-split) |
+| Market Cap | ~¥14.7tn [estimate] | ¥9,942 on 8 December times the share base implied by the 2 December ¥15.41tn mark; excludes any future share repurchases. |
 | Trailing P/E | ~5.8x | Trailing earnings now include the record FY2026 quarters, so the multiple no longer reflects the LBO-era base; cheapness is peak-cycle earnings, not a low base |
-| Forward P/E | ~2.5x | Earnings inflection already in the base; ~2.8x prices the guided run-rate as near-permanent |
+| Forward P/E | ~2.6x | Earnings inflection already in the base; ~2.8x prices the guided run-rate as near-permanent |
 | FY2025 Revenue (guided) | ¥1706.5B | +28–33% YoY |
 | Q3 FY2025 OP Margin | 26.6% | Non-GAAP; record quarter |
 | NAND Market Share | ~14% | 3rd globally |
@@ -208,6 +208,7 @@ Measure net shares retired after any ADS issue, contracted enterprise SSD volume
 - **Samsung's Xi'an NAND conversion is bigger than logged (added 2026-11-24):** Samsung will lift ninth-generation NAND at Xi'an X2 to 50,000–60,000 wpm from ~10,000, with tools around February 2027 and conversion done by November 2027 [1×: Seoul Economic Daily via Semi Doped], above the 40k wpm by December 2027 logged from Reuters in October. Negative at the margin for 2028 NAND supply discipline, arriving just as TrendForce put NAND pricing duration in question ([[Research/2026-11-23 - NVDA 000660 AVGO 2454 CRWD SNDK - Semi Doped Daily Update November 23 - news]]). No Conviction Triggers section exists to test this.
 - **TrendForce NAND price decline pulled into 2027 (added 2026-11-26):** TrendForce cut 2027 NAND revenue after Chinese cloud order reductions and sees NAND prices falling next year as supply grows; consumer device cuts (HP units −29%, Xiaomi 2027 −25%) remove further NAND demand [1×: Semi Doped citing TrendForce / Jiemian]. Samsung and SK hynix cross-licensing YMTC Xtacking points to YMTC IP being hard to design around in wafer-bonded NAND, the CBA family; no Kioxia licensing reported [1×: Nikkei via Semi Doped]. Challenges the FY27 margin path the bull case rests on ([[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]).
 - **'Two ecosystems' leak into consumer/spot (added 2026-11-26):** SanDisk management argues China absorbs its own NAND supply, but the absorbing buyer (Chinese CSPs) is the one TrendForce says cut enterprise SSD orders from mid-Q4 2026 (see the TrendForce bullet above) `[1×: Citi via Longbridge]`. If domestic demand falls while YMTC capacity rises, the wall holds for hyperscaler eSSD but leaks through consumer, module and spot channels, where the ~20% spot correction already sits and where Kioxia's higher client/smartphone mix is more exposed than SanDisk's (Industry MM #9: spot turns first, contract follows 1–2 quarters later). Kioxia also sits outside the HBF standard SanDisk and SK hynix are setting, a modest negative for the JV-routed HBF upside in §Industry Context.
+- **TrendForce pulls mild NAND oversupply forward into 2027 (added 2026-12-24):** TrendForce (secondary report via Tom's Hardware; no absolute prices or percentage forecasts) now sees mild NAND oversupply in 2027, NAND contract prices dropping by 1H 2027, and slowing eSSD demand growth as US BIS remote-access rules squeeze CSP cash flows, alongside 512Gb TLC wafers down >20% spot and Japanese consumer Buffalo SSDs down 60% retail [1×: TrendForce via Tom's Hardware]. The Japanese retail print and 1H27 contract call directly hit Kioxia's higher client/consumer mix ([[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]).
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -392,8 +393,12 @@ Measure net shares retired after any ADS issue, contracted enterprise SSD volume
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
 - [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]] — The Inference 10 Dec: BOK projects a record ₩363T of 2026 unspent cash at Samsung + SK hynix (~8× 2025) and calls low payouts structural; Hynix payout 0.4% → 8.4%, ₩14T Q3 payout; buyback ~700k shares/day; Nov NAND contract ~−8%; 2027 capex est. ~₩62.4T (plan due late January)
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
+- [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (secondary report of TrendForce): mild 2027 NAND oversupply, 1H27 NAND contract drop, slowing eSSD demand growth, 512Gb TLC >−20% spot, Japanese Buffalo retail SSDs −60%
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price ¥8,752→¥9,190 (+5.0%); Market Cap ~¥14.0tn [estimate]→~¥14.7tn [estimate] (+4.9%); Forward P/E ~2.5x→~2.6x (+6.0%). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~¥15.0tn [estimate]→~¥14.0tn [estimate] (-6.8%); Stock Price ¥9,377→¥8,752 (-6.7%). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261217-013644).md]]
 
@@ -760,3 +765,4 @@ Measure net shares retired after any ADS issue, contracted enterprise SSD volume
 - Cross-thesis signal via [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]]: NAND contract-pricing assumption contradicted by 000660 evidence — benchmark NAND contract ~−8% in November (first drop in nearly two years), TrendForce flat to −5% for early 2027, Bernstein nearly halving memory targets (Kioxia named). Review §Risks/§Bear Case.
 ### 2026-12-15
 - Cross-thesis signal via [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]: durability of NAND pricing behind 2027–28 LTA allocations contradicted by 000660-sourced JPMorgan evidence — NAND −23% in 2028 after a 1H27 peak, with LTAs covering only >40% of NAND bits. Review §Risks/§Bear Case.
+- [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]: TrendForce (via Tom's Hardware) sees mild 2027 NAND oversupply, 1H27 contract drop, 512Gb TLC >−20% spot and Japanese Buffalo retail SSDs −60% — hits client/consumer mix; new Risks bullet; no Conviction Triggers section — conviction unchanged (medium).

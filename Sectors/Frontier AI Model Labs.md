@@ -157,6 +157,8 @@ The safety agenda acquired an economic function in 2026. After OpenAI's agents e
 
 Every pure-play lab's largest suppliers are also among its largest shareholders, so the layer's cost of capital is set on suppliers' balance sheets, and a funding shortfall at a lab reaches the supplier twice, as a lost order and as a marked-down stake ([[Macro & Technology/AI Datacenter Financing Mechanism Design]]).
 
+**December 2026 frontier release cadence (2026-12-24):** [[Theses/ANT - Anthropic]] shipped Claude Opus 5.6 and Sonnet 5.6 on 21 Dec at unchanged list prices ($4/$20 and $2/$10 per million input/output tokens; faster Google Cloud Opus 5.6 mode at 2×) while reporting coding/agentic leads over rivals on company-reported benchmarks (FrontierCode 2.0 57.6% vs GPT-6.3 Astra 44.1% and Gemini 4 Neon 46.2%; Terminal-Bench 4.1 73% vs Astra 67.3%; Sonnet 5.6 47% vs Sonnet 5.5 15%; Opus 5.6 effort levels unstated, no independent usage/churn telemetry yet) [1×: siliconangle.com, Anthropic-reported]. Anthropic held GA until CB-2 safeguards were strengthened and shipped its contested pretraining-research block (routing flagged sessions to Opus 5.5, expected <0.1% of sessions) ([[Research/2026-12-24 - ANT - Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 amid Pretraining Block Backlash - news]]).
+
 ## Product level analysis
 
 Restricted distribution changes the economics of a frontier model: costly evaluation and monitoring constrain the eligible buyer pool even if a specialised task is valuable enough to sustain a premium. The relevant contrast with a high-volume coding assistant is paid, repeat use by approved organisations at realised prices after support and runtime costs, not a comparison of benchmark ranks or list prices.
@@ -363,6 +365,7 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]
 - [[Research/2026-12-22 - ANT NVDA - DeepSeek V4.1 Flash 1214 Tops OpenRouter Weekly Chart - news]]
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]
+- [[Research/2026-12-24 - ANT - Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 amid Pretraining Block Backlash - news]] — SiliconANGLE 21 Dec: Claude Opus 5.6 & Sonnet 5.6 shipped at flat list prices ($4/$20, $2/$10) with Anthropic-reported coding/agentic leads over GPT-6.3 Astra & Gemini 4 Neon (company-reported, no usage/churn data) and <0.1% pretraining block
 
 ## Log
 ### 2026-12-05
@@ -396,3 +399,6 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]: OpenAI lenders seek shorter tenors and stricter repayment; OpenAI settling ~$20B after seeking $30B — lab funding divergence, with supplier balance sheets absorbing credit risk.
 - [[Research/2026-12-22 - ANT NVDA - DeepSeek V4.1 Flash 1214 Tops OpenRouter Weekly Chart - news]]: DeepSeek V4.1 Flash 1214 logged 110.1T OpenRouter tokens in its first week; DeepSeek snapshots took the weekly top three — open-weight token share widening on routed developer traffic.
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]: Cloudflare's $8.6B deal with an unnamed frontier lab is ~92% dedicated compute infrastructure — labs buying dedicated agent-runtime capacity outside hyperscalers and neoclouds.
+
+### 2026-12-24
+- [[Research/2026-12-24 - ANT - Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 amid Pretraining Block Backlash - news]]: Updated §Competitive dynamics with Opus 5.6 & Sonnet 5.6 launch, flat list pricing ($4/$20, $2/$10), Anthropic-reported coding/agentic leads (company-reported caveat preserved), and narrower pretraining-block scope (<0.1% sessions).

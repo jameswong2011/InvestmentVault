@@ -668,6 +668,7 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): 2027 NPO shipments ~5M vs ~20M demand guidance; Lumentum OCS 15,000–20,000 units; AOI–AWS framework non-binding [1×: P Equity expert]
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings for LITE & MRVL (record date 15 Dec), turnout-sensitive LITE majority-of-outstanding vote; fixed 4.500x ratio, stale ~$1,132 off 28 Oct close
 
 ## Log
 ### 2026-04-22
@@ -860,3 +861,6 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 
 ### 2026-12-23
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]: anonymous expert call (channel colour) — 2027 NPO shipments supply-capped at ~5M vs ~20M demand guidance, NVIDIA 5M order a multi-year master order; Lumentum leads OCS supply vs Coherent; AOI–AWS agreement described as non-binding; Tower 12-inch not yet in volume. Competitive dynamics paragraph added. Cross-thesis sweep: no peer assumption contradicted (IQE, SIVE unaffected; MRVL/AVGO not named).
+
+### 2026-12-24
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]: Related Research + Log (Tier B). Form 424(b)(3) (scoped extract) dates LITE/MRVL votes to 9 Feb 2027 with LITE majority-of-outstanding threshold (unvoted = against); deal economics unchanged. Sector analysis unchanged.

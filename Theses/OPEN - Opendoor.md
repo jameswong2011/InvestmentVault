@@ -7,7 +7,7 @@ conviction: medium
 sector: PropTech & Real Estate Marketplaces
 ticker: OPEN
 source: Multi-source synthesis (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 3932
 ---
 
@@ -116,8 +116,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $0.92 | 52-week range: $0.51 - $10.87 |
-| Market Cap | ~$0.9B | 958M shares outstanding |
+| Stock Price | $1.12 | 52-week range: $0.51 - $10.87 |
+| Market Cap | ~$1.0B | 958M shares outstanding |
 | EV/Revenue (TTM) | ~0.5x | FY2025 revenue $4,371M |
 | Revenue Growth | -15.2% YoY | FY2025 $4,371M vs FY2024 $5,153M |
 | Gross Margin | ~7.2% | Q4 2025: 7.7% (up 50bps QoQ) |
@@ -210,6 +210,9 @@ Track cash recovered and deferred seller settlements from the Q3 purchases over 
 - [[Research/2026-11-16 - Macro - Shanaka World and Your Wallet 01 Heating Oil Fell 22 Cents Contracts and ARM Resets - deep-dive]] — Shanaka: 186,000 first ARM resets in 2027 (median +$645/month), ICE calls it low-impact
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $0.92→$1.12 (+21.7%); Market Cap ~$0.9B→~$1.0B (+15.8%). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $1.09→$0.92 (-15.2%); Market Cap ~$1.0B→~$0.9B (-14.0%). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261217-013644).md]]
 

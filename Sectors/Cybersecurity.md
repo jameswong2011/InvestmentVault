@@ -272,7 +272,7 @@ Five-year aggregate <$2B to April 2026 (acquisition cash outflow was $881M in th
 - **1Password, Dashlane**: password / passkey management; enterprise expansion from consumer roots.
 - **Material Security**: zero trust for email/data via Workspace/M365.
 
-Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (PANW Q1 FY26 commentary acknowledged Wiz pressure); Cisco/Splunk pricing power compressed by XSIAM/Sentinel; Okta share pressure from Entra (Microsoft) and CyberArk (PANW) post-acquisition. New entrants generally do not compress platform pricing power; they compress single-product point-solution incumbents and establish niches platforms eventually acquire or replicate.
+Impact on incumbent pricing power: Wiz directly compresses Prisma Cloud growth (PANW Q1 FY26 commentary acknowledged Wiz pressure); Cisco/Splunk pricing power compressed by XSIAM/Sentinel; Okta share pressure from Entra (Microsoft) and CyberArk (PANW) post-acquisition. New entrants generally do not compress platform pricing power; they compress single-product point-solution incumbents and establish niches platforms eventually acquire or replicate. Illustrating that tuck-in cadence, [[Theses/PANW - Palo Alto Networks]] agreed on 23 Dec to buy agentic attack-testing startup Terra Security (undisclosed price/payment method, already sold inside Unit 42 and integrating into Cortex, closing Q3 FY27) — its third deal since 18 Nov alongside Applied Compute ($4.5B all-stock) and Clutch Security, reinforcing core-security M&A breadth while stacking unquantified integration load as implied FY27 growth slows to 26–27% [1×: trendandticker.com] ([[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]]).
 
 ## Macro shifts
 
@@ -437,6 +437,7 @@ Track an enterprise or government contract that names the migration, identifies 
 - [[Research/2026-12-21 - NET Cloudflare - 8.6 Billion AI Deal and Raised 2026 Outlook - News]]
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]
+- [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]] — Trend & Ticker 23 Dec: PANW agrees to buy Terra Security (agentic attack testing, price/payment undisclosed), 3rd deal since 18 Nov closing Q3 FY27 alongside Clutch & Applied Compute
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -559,3 +560,6 @@ Track an enterprise or government contract that names the migration, identifies 
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]: Nebius–Cloudflare partnership connects Nebius AI cloud with Cloudflare's network and security platform for enterprise AI — ecosystem signal, no terms.
 ### 2026-12-22
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]: diginomica on Cloudflare's $8.6B frontier-lab deal — $7.9B dedicated single-customer infrastructure on Cloudflare-owned hardware and Cloudflare Everywhere off-network; earlier AI-lab hardware lease-backs were declined as low margin — capital-intensity and margin question for the edge platform.
+
+### 2026-12-24
+- [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]]: Updated §Acquisitions and new entrants with PANW's Terra Security agreement (undisclosed price, Q3 FY27 close alongside Applied Compute & Clutch) [1×: trendandticker.com]. Cross-thesis sweep: CRWD and NET not named; no peer assumption contradicted.

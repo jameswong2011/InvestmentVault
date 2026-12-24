@@ -859,6 +859,7 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-11-02 - SPCX NVDA NBIS AVGO - Anthropic Amended S-1 Q3 17B Revenue 895B Commitments - news]] — Anthropic commitments $895.4B, ~24% terminable or conditional; Q3 growth slowing, price cuts ~$0.6B.
 - [[Research/2026-11-10 - NBIS NVDA CRWV - CoreWeave Q3 Beat Raise 1p1B Quarterly Interest Bill Debt 47B - earnings]] — CoreWeave Q3: prepay plus IG-secured DDTL funding stack, debt $47B, Q4 interest ~1.4x adjusted operating income.
 - [[Research/2026-11-26 - NBIS NVDA CRWV SPCX - Nvidia GPU Rental Prices Lose Upward Momentum Neocloud Stocks Plunge on Oversupply Fears - news]] — first top-of-curve Blackwell spot cut; scarcity premium fading, contracted rates intact.
+- [[Research/2026-12-17 - 000660 NVDA NBIS ANT MRVL AVGO - P Equity Industry Chatter AI and Tech - news]] — P Equity 'Industry Chatter' roundup (17 Dec; second-hand, unverified): BofA Cloud/AI capex +56% to $1.62T (2027E) and +9% to $1.78T (2028E), below its stated consensus; Piper Sandler 2028 capex ~+40% y/y; UBS hyperscaler capex $1,743.0B (2027E)
 
 ## Primary-source register
 
@@ -1083,6 +1084,10 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 
 ### 2026-12-09
 - Bloomberg Intelligence revision and Nebius filing: lowered confidence in unfunded expansion, separated financing costs from cancelled demand — aggregate scenario retained pending operator guidance and site acceptance.
+
+### 2026-12-24
+- [[Research/2026-12-17 - 000660 NVDA NBIS ANT MRVL AVGO - P Equity Industry Chatter AI and Tech - news]]: Related Research + Log. Macro framework unchanged. Unverified second-hand capex forecasts that differ by source and definition (BofA below its consensus for 2027–28E; Piper ~+40% in 2028E).
+
 
 ## Related Research
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]

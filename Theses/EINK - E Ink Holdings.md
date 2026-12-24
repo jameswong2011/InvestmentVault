@@ -8,7 +8,7 @@ sector: Display Technology & E-Paper
 ticker: EINK
 exchange: 8069.TW
 fmp_symbol: 8069.TWO
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 15779
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -411,10 +411,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $130.00 | Down ~50% from ATH TWD 303; 52-week range 136-286 |
-| Market Cap | ~NT$150bn | 8 Dec NT$127 × ~1.15bn historical shares; illustrative, not a new issuer share count. |
+| Stock Price | $143.00 | Down ~50% from ATH TWD 303; 52-week range 136-286 |
+| Market Cap | ~NT$165bn | 8 Dec NT$127 × ~1.15bn historical shares; illustrative, not a new issuer share count. |
 | Trailing P/E | 14.0x | Based on FY2025 EPS of NT$9.08 |
-| Forward P/E | ~12.4x | PEG ~0.5-0.7 depending on growth assumptions |
+| Forward P/E | ~13.6x | PEG ~0.5-0.7 depending on growth assumptions |
 | FY2025 Revenue | NT$36.12B | +12.3% YoY; record |
 | TTM Revenue | NT$36.69B (+6.1%; corrected 2026-07-10 from NT$38.78B) | Q1 2026 actual NT$8.63B, +7.1% YoY |
 | FY2025 Net Income | NT$10.51B (~US$329M) | +18.6% YoY; record; EPS NT$9.08 |
@@ -508,6 +508,9 @@ Watch for a priced production order, a named rollout beyond demonstration sites 
 - [[Sectors/Display Technology & E-Paper]]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $130.00→$143.00 (+10.0%); Market Cap ~NT$150bn→~NT$165bn (+10.1%); Forward P/E ~12.4x→~13.6x (+9.9%). Snapshot: [[_Archive/Snapshots/EINK - E Ink Holdings (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Forward P/E ~12.9x→~12.4x (-4.0%); Stock Price $135.00→$130.00 (-3.7%). Snapshot: [[_Archive/Snapshots/EINK - E Ink Holdings (pre-numbers 20261217-013644).md]]
 

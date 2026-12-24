@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: SNDK
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 20214
 ---
 
@@ -190,8 +190,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $82.25 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
-| Market Cap | ~$93.6B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
+| Stock Price | $86.34 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
+| Market Cap | ~$98.3B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
 | Q2 FY2026 Revenue | $3.025B | +61% YoY, +31% QoQ; beat by $350M |
 | Q3 FY2026 Revenue (guide) | $4.4–4.8B | Acceleration continuing |
 | Q2 FY2026 Gross Margin | 51.1% | Guided 65–67% for Q3 |
@@ -268,6 +268,7 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - **Goldman's 2028 commodity DRAM/NAND roll-over vs HPE's shortage-through-2H28 (added 2026-11-25):** Goldman cut Korean memory targets by up to 43% on a 2028 conventional DRAM/NAND price roll-over despite raising HBM to $237B; HPE's CEO sees memory and NAND constraints through at least 2H28 and says customer behaviour has not changed [1×: Goldman via Semi Doped; 1×: HPE via Semi Doped]; the read-across is sharpest for NAND, which has no HBM offset. Debate is now 2028 shortage vs roll-over, not demand ([[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]]).
 - **TrendForce now has NAND prices falling in 2027, a year ahead of the thesis's 2028 competitor-capacity fork (added 2026-11-26):** TrendForce cut its 2027 NAND revenue forecast after Chinese cloud providers reduced orders and sees NAND prices falling next year as supply grows [1×: Semi Doped citing TrendForce]. Consumer NAND demand is shrinking on top (HP PC units −29%; Xiaomi 2027 phone target −25% with Samsung, Apple, Oppo and Vivo also trimming [1×]). Samsung and SK hynix licensing YMTC's Xtacking wafer bonding suggests YMTC's 12,000+ patents are hard to design around in the CMOS-bonded architecture family that includes Kioxia/SanDisk CBA; no SanDisk licensing was reported [1×: Nikkei via Semi Doped]. This directly challenges the ~80% FY27 margin base case in Key Non-consensus Insights ([[Research/2026-11-25 - DELL AAOI 000660 SNDK NVDA - Semi Doped Daily Update November 25 - news]]).
 - **YMTC Fab 3 dates the reversal test (added 2026-12-09):** Counterpoint calls YMTC's Fab 3 and 300-plus-layer ramp NAND pricing's 'first major test', and Omdia has YMTC wafer input at 666k a quarter by Q4 2027 [1×: Omdia via Korea Herald]. That lands inside FY27–28, when NBM renewal pricing on the ~50% of bits outside floors is set. YMTC's enterprise-SSD controller lag (13% of revenue vs 16% of bits) is the near-term buffer ([[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]]).
+- **TrendForce pulls mild NAND oversupply forward into 2027 (added 2026-12-24):** TrendForce (secondary report via Tom's Hardware; no absolute prices or percentage forecasts) now sees mild NAND oversupply in 2027, NAND contract prices dropping by 1H 2027, and slowing eSSD demand growth as US BIS remote-access rules squeeze CSP cash flows, alongside spot prints showing 512Gb TLC wafers down >20% and Japanese retail Buffalo SSDs down 60% [1×: TrendForce via Tom's Hardware]. Directly tests NBM floor durability on the ~50% of bits outside floors ([[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]).
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -475,8 +476,12 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - [[Research/2026-12-08 - 000660 SNDK 285A - YMTC Projected to Overtake SK Hynix in NAND Wafer Input by Late 2027 - news]] — Korea Herald 8 Dec: Omdia — YMTC wafer input 345k → 666k/quarter by Q4 2027 vs SK hynix+Solidigm flat ~450k; Solidigm drops two Marcy NY fabs (~$45B); M17 output H1 2029; Counterpoint 'first major test' for NAND prices
 - [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]] — The Inference 10 Dec: BOK projects a record ₩363T of 2026 unspent cash at Samsung + SK hynix (~8× 2025) and calls low payouts structural; Hynix payout 0.4% → 8.4%, ₩14T Q3 payout; buyback ~700k shares/day; Nov NAND contract ~−8%; 2027 capex est. ~₩62.4T (plan due late January)
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
+- [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (secondary report of TrendForce): mild 2027 NAND oversupply, 1H27 NAND contract drop, slowing eSSD demand growth, 512Gb TLC wafers >−20% spot, Buffalo retail SSDs −60%
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $82.25→$86.34 (+5.0%); Market Cap ~$93.6B basic→~$98.3B basic (+5.0%). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $90.69→$82.25 (-9.3%); Market Cap ~$103.2B basic→~$93.6B basic (-9.3%). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261217-013644).md]]
 
@@ -879,3 +884,4 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - Cross-thesis signal via [[Research/2026-12-10 - 000660 - Bank of Korea Says Samsung and SK Hynix on Track for Record 363 Trillion Won Unspent Cash - news]]: NAND contract-pricing assumption contradicted by 000660 evidence — benchmark NAND contract ~−8% in November (first drop in nearly two years), TrendForce flat to −5% for early 2027, Bernstein nearly halving memory targets. Review §Risks/§Bear Case.
 ### 2026-12-15
 - Cross-thesis signal via [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]: 'NAND has no downside risk' (Sandisk investor update) contradicted by 000660-sourced JPMorgan evidence — NAND −23% in 2028 after a 1H27 peak, with only >40% of NAND bits under LTA versus >50% for DRAM. Review §Risks/§Bear Case.
+- [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]: TrendForce (via Tom's Hardware) pulls mild NAND oversupply into 2027 with 1H27 contract drops and slowing eSSD demand growth (512Gb TLC >−20% spot) — new Risks bullet; no Conviction Triggers section — conviction unchanged (medium).

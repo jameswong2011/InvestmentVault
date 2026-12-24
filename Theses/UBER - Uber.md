@@ -7,7 +7,7 @@ conviction: high
 sector: Mobility & Ridesharing
 ticker: UBER
 source: Multi-source synthesis (Claude, ChatGPT, Grok, web research)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 5981
 ---
 
@@ -178,9 +178,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $57.61 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
-| Market Cap | ~$118B | 2.04B shares outstanding |
-| Forward P/E | ~17.2x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x was measured at the $76 mid-August print and is not refreshed |
+| Stock Price | $60.92 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
+| Market Cap | ~$124B | 2.04B shares outstanding |
+| Forward P/E | ~18.2x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x was measured at the $76 mid-August print and is not refreshed |
 | EV/Revenue | ~2.6x | TTM on $55.2B; ~2.5x on FY2026E $57.9B |
 | Adj. EBITDA Growth | +35% | FY2025 adj. EBITDA $8.7B |
 | Annual FCF | ~$10.1B | TTM; 6.5% yield; Q2 2026 $2.8B |
@@ -285,6 +285,9 @@ Compare partner and directly distributed AV trips, capital commitments per deplo
 - [[Research/2026-10-25 - NVDA 000660 MU ISRG DE - Damnang Physical AI Explained Eight Layers - deep-dive]] — Damnang census: Waymo ≥500k paid rides/week in 15 US cities; Tesla paid robotaxi in parts of TX/FL [1×: Damnang]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $57.61→$60.92 (+5.7%); Market Cap ~$118B→~$124B (+5.4%); Forward P/E ~17.2x→~18.2x (+5.6%). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $61.53→$57.61 (-6.4%); Market Cap ~$126B→~$118B (-6.6%). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261217-013644).md]]
 

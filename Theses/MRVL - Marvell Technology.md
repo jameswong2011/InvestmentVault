@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: MRVL
 source: vault synthesis — [[Research/2026-04-23 - Insight Surface Scan.md]] Opportunity 5
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 5150
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -250,12 +250,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$130.6bn basic | $146.79 on 8 Dec × 878.2m actually outstanding on 24 Nov per the [10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm); excludes unvested warrants and pending merger shares. |
+| Market Cap | ~$141.5bn basic | $146.79 on 8 Dec × 878.2m actually outstanding on 24 Nov per the [10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm); excludes unvested warrants and pending merger shares. |
 | Equity value / management FY28 sales outlook | ~5.9× | $128.9bn basic equity / ~$22bn expected sales; excludes net debt, unissued consideration and any merger synergies. Not an EV/TTM multiple. |
 | Revenue Growth | +52% YoY | Q3 FY27 net revenue $3.155bn, with data-centre sales +75% and communications/other −9%. |
 | Gross Margin | 52.8% GAAP / 58.4% adjusted | Q3 FY27 ended 31 October. |
-| FCF Yield | ~1.4% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
-| Forward P/E | 34.32x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
+| FCF Yield | ~1.3% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
+| Forward P/E | 37.13x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
 | Data Center Revenue | Q2 FY27 $2.172B (+46% YoY / +18% QoQ, 79% of sales); Q1 $1.83B (76%) | Communications and Other $567.8M (+10% YoY / −3% QoQ) |
 | Management FY28 revenue outlook | ~$22bn | December investor presentation; $2bn above the previous outlook, not a consensus estimate. |
 
@@ -313,7 +313,7 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - **External Trainium sales, late 2027** (added 2026-11-01): Amazon's merchant date for Trainium; neither source names a design partner, so it widens the custom-ASIC TAM without testing HIGH leg 2 / CLOSE leg 3 ([[Research/2026-10-31 - NVDA MRVL 000660 - Amazon Custom Chip Business 25B Run Rate Alphabet Expects 2027 TPU Revenue Ramp - news]]).
 - **Penguin Solutions CXL + Photonic Fabric samples, late 2027** (added 2026-11-18): Marvell and Penguin will pair CXL memory expansion with Celestial Photonic Fabric optical memory pooling, photonic samples late 2027 [web: semidoped.com citing Marvell]. A named partner, not a tier-1 PO, so a modest touch on the Photonic Fabric HIGH-trigger leg, not a fire. See [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]] and [[Macro & Technology/CXL Memory Disaggregation Framework]].
 - **Q3 FY27 earnings, 1 Dec 2026 (added 2026-11-21):** first test of the scale-up optics customer mix. Murphy says scale-up ramps next year with in-domain optical content 'much larger' than today's out-of-domain network [1×: joint call via PhotonCap]; PhotonCap infers the 2027 ramp is Google and custom-chip-first, not Nvidia (author inference) ([[Research/2026-11-20 - MRVL NVDA LITE COHR AVGO - PhotonCap Wiring of the Inference War 72 on Copper 1000 on Light - deep-dive]]).
-- **Lumentum deal proxy/S-4, shareholder vote and SAMR (added 2026-11-21):** Hurlston argues much of the ~40% drop is holder-mismatch selling despite ~80% shareholder overlap and should partly reverse once filings disclose the economics; the MAC is 'very limited', so the off-ramps are the vote and US/China (SAMR) approval. If the filings show no new hyperscaler commitments, the 'system-sell' rationale stays a story and the derating is fair. Exchange ratio, close date and synergies not yet disclosed ([[Research/2026-11-21 - MRVL LITE - Lumentum CEO on 115 Billion Marvell Deal - news]]).
+- **Lumentum deal proxy/S-4, shareholder vote — 9 February 2027 — and SAMR (updated 2026-12-24):** Marvell's Form 424(b)(3) prospectus (accepted 22 Dec EST / 23 Dec Sydney, mailed 22 Dec; scoped extract covering cover letter and meeting notices only, excluding Q&A, risks, financials and annexes) sets virtual special meetings for both MRVL and LITE on **9 February 2027 at 10:00 AM PT** (10 Feb 05:00 Sydney; record date 15 Dec 2026) [filing]. Mechanics are asymmetric: LITE needs a majority of *outstanding* voting power (unvoted shares count against), whereas MRVL's share-issuance proposal needs a majority *present or represented* (charter amendment doubles authorized common 1.25B→2.50B; unanimous board FOR recommendations). Commercial terms are unchanged (fixed 4.500x ratio, ~67/33 pro forma; implied ~$1,132 / ~23.9% figure is stale, calculated off 28 Oct 2026 closes) [filing]; regulatory path (FTC second request, SAMR) sits outside this extract ([[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]; [[Research/2026-11-21 - MRVL LITE - Lumentum CEO on 115 Billion Marvell Deal - news]]).
 - **Q1 2027 / 2027 (added 2026-12-09):** Marvell-branded AEC general availability in Q1 2027 — the first window for a disclosed hyperscaler qualification against Credo; first ESUN/Ethernet scale-up switch revenue and Tier 1 conversions in 2027; Lumentum close timing (coverage says end-2027 vs the vault's 1H28) to reconcile against the S-4 text ([[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]; [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]).
 - **Q4 FY27 report, ~early March 2027 (added 2026-12-11):** revenue near the $3.9B guide and an FY Jan-28 outlook still above $22B would show the raises behind the pro forma 'like $33B' holding; any custom-silicon split bears on CLOSE #1 ([[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]]).
 - **21 December 2026 — HSR waiting-period expiry (added 2026-12-21):** updated takeover filings say both companies anticipate an FTC second request before expiry; a second request extends review rather than ruling on the deal, and China approval is still outstanding. Close targeted by end-2027 ([[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]).
@@ -565,12 +565,16 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]] — ad-hoc-news 20 Dec: both companies anticipate an FTC second request before the 21 Dec waiting-period expiry; China approval outstanding; $3.2B regulatory termination fee payable by Marvell
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]] — SiliconANGLE 20 Dec (FT): OpenAI lenders demand 3-year vs 5-year terms and repayment by lease expiry; Broadcom reportedly agreed to back most of a tens-of-billions Jalapeño deployment; lenders underwriting chip depreciation
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract: cover letter & meeting notices only, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings (record date 15 Dec), asymmetric LITE majority-of-outstanding vs MRVL majority-present vote, charter doubling authorized common to 2.5B; terms unchanged (fixed 4.500x, stale ~$1,132 off 28 Oct close)
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 - [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI call — HBM/memory fab ops context only; no Marvell custom-silicon content
 ## Log
+### 2026-12-24
+- Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$130.6bn basic→~$141.5bn basic (+8.3%); FCF Yield ~1.4%→~1.3% (-0.12pp); Forward P/E 34.32x→37.13x (+8.2%). Left unchanged: Revenue Growth. Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$130.8bn basic→~$130.6bn basic (-0.1%); Forward P/E 34.36x→34.32x (-0.1%). Left unchanged: Revenue Growth. Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261217-013644).md]]
 
@@ -956,3 +960,4 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]: Anticipated FTC second request before 21 Dec plus outstanding China approval add a two-continent regulatory timeline; $3.2B regulatory break fee payable by Marvell — challenges a smooth-close assumption; BofA upgrade and FY28 outlook raise support operations — new Catalysts and Risks bullets — conviction unchanged.
 ### 2026-12-22
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]: Broadcom reportedly backing most of OpenAI's tens-of-billions Jalapeño deployment extends supplier balance-sheet support as a competitive tool — bears on Outstanding Question #10 (vendor credit support as a condition of frontier-lab ASIC seats); Marvell not named, context only — no trigger touched — Log/RR only — conviction unchanged.
+- [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]: Form 424(b)(3) (scoped extract) dates both shareholder votes to 9 Feb 2027 (record date 15 Dec) with turnout-sensitive LITE majority-of-outstanding threshold; terms unchanged (stale ~$1,132 off 28 Oct close) — updated Catalysts bullet — conviction unchanged (medium).

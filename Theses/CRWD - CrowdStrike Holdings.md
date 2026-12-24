@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: CRWD
 source: vault synthesis ([[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]) + public filings (Q4 FY26 release, Apr 2026)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 5482
 ---
 
@@ -181,7 +181,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$239B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
+| Market Cap | ~$261B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
 | EV/Revenue | ~49.2x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
 | Revenue Growth | ~+21.7% | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
 | Gross Margin | ~75.5% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
@@ -301,6 +301,9 @@ Q3 net-new growth is well above the <10% LOW threshold for this quarter only. HI
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]] — ad-hoc-news/StorageNewsletter 14 Dec: PANW to acquire Applied Compute, an open-weight model post-training and inference platform, for $4.5B all-stock; CEO Yash Patil becomes co-chief AI officer; close expected in PANW fiscal Q3 2027; no revenue, customer, margin or dilution data disclosed.
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~$239B→~$261B (+9.3%). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ~$256B→~$239B (-6.7%). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261217-013644).md]]
 

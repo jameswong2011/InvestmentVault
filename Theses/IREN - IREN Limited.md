@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: IREN
 source: "IREN Q3 FY26 business update (quarter ended 2026-03-31); $9.7B Microsoft AI cloud agreement (Nov 2025, https://iren.com/resources/blog/iren-signs97-billion-agreement-with-microsoft-to-deploy-ai-cloud-infrastructure); NVIDIA strategic partnership + $2.1B share-purchase right (2026-05-07, https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure); July 2026 $2.8B new-contract / >$4B ARR update; vault Mental Models + [[Sectors/Neoclouds & GPU-as-a-Service]]"
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # IREN - IREN Limited
@@ -104,11 +104,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5.0B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
+| Market Cap | ~$5.2B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
 | EV/Revenue | ~23.4x | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
 | Revenue Growth | +41.1% YoY | Total revenue lumpy (BTC wind-down offsets AI ramp): Q2 FY26 $184.7 M → Q3 FY26 $144.8 M |
 | Gross Margin | ~73.4% | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
-| FCF Yield | -122.3% | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
+| FCF Yield | -117.4% | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
 | Balance sheet | $2.6 B cash / $3.7 B converts | Incl. $3.0 B 1.00% converts due 2033 (closed May 2026, ~$73 conversion, capped calls @ $110) |
 
 *(Metrics are Aug-2026 web-sourced estimates on a volatile name; refresh precisely via `/numbers IREN`.)*
@@ -227,6 +227,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-14 - NBIS ANT CRWV - CoreWeave Exits the Nasdaq-100 After Six Months as Anthropic Fast-Tracks In Nebius Keeps Its Seat - news]] — investingLive/Invezz 14 Dec: CRWV deleted from the Nasdaq-100 at the annual rank review, ANT added via Fast Entry (no deletion required), NBIS retained within the 101st–125th buffer; ~$13B passive ANT buying concentrated into the 18 Dec close (quarterly expiry); Fast Entry gives reduced weight below 20% float.
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 1 material. Market Cap ~$5.0B→~$5.2B (+4.7%); FCF Yield -122.3%→-117.4% (+4.91pp). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 1 material. FCF Yield -105.3%→-122.3% (-17.04pp). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261217-013644).md]]
 

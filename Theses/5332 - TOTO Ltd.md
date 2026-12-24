@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: TOTO
 fmp_symbol: 5332.T
 source: TOTO Ltd. FY3/2025 Integrated Report + IR briefings (https://jp.toto.com/en/ir/); Nikkei Asia coverage on Ceramics segment; Trendforce ESC supplier coverage 2024–2025
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 ## Summary
@@ -111,7 +111,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ¥851.54B | At ¥6,820 spot, 160 JPY/USD |
+| Market Cap | ¥851.38B | At ¥6,820 spot, 160 JPY/USD |
 | EV/Revenue | ~1.2x | Trailing FY3/2025 revenue ¥740B; modest net cash |
 | Revenue Growth | +1.8% YoY | Group; Ceramics segment +18% YoY |
 | Gross Margin | ~36.0% | Ceramics carries the group |
@@ -226,6 +226,9 @@ Buzen capex does not meet either named-customer HIGH condition or establish riva
 - [[_hot.md]]: running context
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ¥851.54B→¥851.38B (-0.0%). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ¥878.19B→¥851.54B (-3.0%); Dividend Yield ~2.2%→~2.3% (+0.12pp). Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261217-013644).md]]
 

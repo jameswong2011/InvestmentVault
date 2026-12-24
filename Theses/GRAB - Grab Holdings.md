@@ -7,7 +7,7 @@ conviction: medium
 sector: Mobility & Ridesharing
 ticker: GRAB
 source: https://investors.grab.com (Q2 2026 earnings, 4 Aug 2026 6-K)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # GRAB — Grab Holdings
@@ -113,8 +113,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock price | $2.74 | FMP 9 Sep 2026; 52-week $3.07–$6.62; −37% 1Y, −35% YTD |
-| Market cap | $10.8B | ~4.08B shares; Class A 3,974M + Class B 105M at 30 Jun |
+| Stock price | $2.71 | FMP 9 Sep 2026; 52-week $3.07–$6.62; −37% 1Y, −35% YTD |
+| Market cap | $10.7B | ~4.08B shares; Class A 3,974M + Class B 105M at 30 Jun |
 | Net cash liquidity | $5.4B | Company-defined (gross cash liquidity $7.4B less loans and borrowings), 30 Jun 2026 |
 | Operating EV | ~$7.0B | Market cap − company net cash liquidity. FMP EV $11.6B does not fully net FS liquidity/deposits |
 | EV / TTM revenue | ~1.9× / 3.1× | $7.0B / $3.73B TTM vs FMP 3.11×. FY26E $4.12B midpoint → ~1.7× on operating EV |
@@ -206,6 +206,9 @@ Two HIGH legs are met, but the group 90-day NPL or equivalent ECL condition must
 - [[Sectors/Blockchain & Stablecoins]]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock price $2.74→$2.71 (-1.1%); Market cap $10.8B→$10.7B (-1.1%). Snapshot: [[_Archive/Snapshots/GRAB - Grab Holdings (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. Stock price $2.72→$2.74 (+0.7%). Snapshot: [[_Archive/Snapshots/GRAB - Grab Holdings (pre-numbers 20261217-013644).md]]
 

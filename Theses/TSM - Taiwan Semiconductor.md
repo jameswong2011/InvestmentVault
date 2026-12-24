@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Foundries
 ticker: TSM
 source: https://pr.tsmc.com/english/news/3264
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 3677
 ---
 
@@ -540,6 +540,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]] — Reuters/BusinessWorld 18 Dec: TSMC and other leading-edge foundries suspended some Chinese designs while reviewing export rules
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. Dividend Yield ~1.1%→~1.3% (+0.19pp). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261217-013644).md]]
 

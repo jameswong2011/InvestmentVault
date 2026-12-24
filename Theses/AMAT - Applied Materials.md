@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: AMAT
 source: Vault research synthesis (2026-02-26 Lam vs AMAT canvas, 2026-03-20 LRCX/AMAT evaluation, 2026-03-20 WFE Equipment Canvas, 2026-04-10 Hybrid Bonding/BESI, 2026-04-24 Dylan Patel transcript) + web research (Q1 FY26 8-K, sell-side coverage, EPIC Center coverage, WFE share data)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 5824
 ---
 
@@ -128,7 +128,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | $230B | Stock ~$345.56 (2026-12-02); ~794M shares; ~−53% from $740 52w high |
+| Market Cap | $236B | Stock ~$345.56 (2026-12-02); ~794M shares; ~−53% from $740 52w high |
 | EV/Revenue (FY25) | 14.2x | EV ~$273B / FY25 $28.37B (~9.6x; Value cell pending /numbers); TTM EV/S ~8.9x on ~$30.8B TTM sales |
 | Revenue Growth (FY25) | +4.4% | $28.37B vs. $27.18B FY24; muted by ICAPS soft + China hit |
 | Revenue (FY26 actual) | $34.45B (+21%) | Q4 FY26 record $10.41B (+53% y/y, ~+14% q/q) vs $10.30B FMP cons / $10.25B guide; Q1 FY27 guide $11.1B ± $0.5B (+6.6% q/q at midpoint [est.]); Semi Systems >40% growth over AMAT's calendar 2026 [web: globenewswire; FMP] |
@@ -139,7 +139,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | PEG | 1.12 | FMP fwd PEG after FY27E reset — cheaper on growth than the 1.73 April print, still not a value screen |
 | Gross Margin (Q4 FY26 Non-GAAP) | 50.6% | +250bp y/y; FY26 50.1%; Semi Systems 55.2% GM / 39.0% OM; Q4 non-GAAP OM 35.3%, incremental OM ~48% y/y [est.] [web: globenewswire] |
 | Operating Margin (FY25 Non-GAAP) | ~30% | TTM 30.5%; lower than ASML (33%) but higher than LRCX (28%) |
-| FCF Yield | ~2.7% | TTM FCF ~$6.2B / ~$274B mcap; supports buyback + dividend |
+| FCF Yield | ~2.6% | TTM FCF ~$6.2B / ~$274B mcap; supports buyback + dividend |
 | Capital Return Yield | ~3.7% | Buyback + dividend combined; consistent program |
 | Net Cash | ~$0.5B | EV ~$273B ≈ mcap $274B; the ~$5B net-cash buffer is gone — BESI/EPIC funded from FCF |
 | WFE Market Share | ~19% | Down from ~20% (peak); ASML #1 at ~22% as of 2024 |
@@ -231,7 +231,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - AMEC tool-of-record announcement at SMIC at 14nm or below in non-etch categories.
 - EPIC Center partnership delays or scope reductions.
 - NDAA chip-export package (added 2026-11-13): Mast's three bills, including allied matching of US tool rules; a statute rather than executive discretion is a step-change risk to the China glide ([[Research/2026-11-12 - NVDA AMAT LRCX KLAC 000660 - House Foreign Affairs Chair Mast Chips Restrictions Defense Bill Likely - news]]).
-- **MATCH Act vote, expected mid-December 2026 (added 2026-12-09):** the Dutch trade minister is in Washington on 9–10 Dec (US) to stop the bill, which would extend US export controls to allied toolmakers' China sales and to servicing of the installed base; passage would bear on the China-revenue LOW leg, failure removes the statutory overhang. No trigger is touched before a vote. [2 sources: Reuters, NL Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
+- **MATCH Act / S.6088 passed Congress; signing and Beijing response pending (updated 2026-12-24):** S.6088 (folding in the MATCH Act, covering allied toolmakers and installed-base servicing) passed the Senate by unanimous consent on 20 Dec and the House 331–0 on 21 Dec; presidential signing remained unconfirmed as of 23 Dec KST [web: vlsi.kr]. China's MOFCOM warned on 22 Dec of countermeasures (no instrument, target or timing named), and an unconfirmed single-source FT report (via Yonhap/Newsis) says the NDRC summoned CXMT and YMTC to report DUV equipment and spare-parts inventories [1×: FT via Yonhap/Newsis, unconfirmed]. Raises two-way China servicing/retaliation overhang; China-revenue LOW leg (<20% FY26 mix with AMEC displacement) not fired before enactment and enforcement scope ([[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]]; [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]).
 
 ## Risks
 
@@ -466,8 +466,12 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]] — Semi Doped 4 Dec: three chip bills ride the NDAA; MiniMax M4 2.74T on 1/8 GB300 FP4 compute; OpenAI revenue plateau; Nscale raise at ~half sought valuation; SEMI China $16.95B of $48.84B qtr; Kioxia buyback up to ~25% + US listing; Intel 9x-reticle packaging lead
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]] — SemiAnalysis 4 Dec: $12.58B AI-cloud business delayed/cancelled under remote-access rule; MATCH bans all DUV + TSV dep/etch for listed fabs; SK hynix Wuxi (~30% DRAM wafers) capped at 1a, Solidigm IPO delayed, V10 NAND needs MOFCOM licence; installed compute appreciates
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
+- [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: S.6088 passed Senate (20 Dec) & House 331-0 (21 Dec, signing unconfirmed as of 23 Dec KST); MOFCOM warned 22 Dec of countermeasures (unnamed); unconfirmed FT report of NDRC DUV/spare-parts check at CXMT/YMTC
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap $230B→$236B (+2.7%); FCF Yield ~2.7%→~2.6% (-0.08pp). Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap $253B→$230B (-9.0%); FCF Yield ~2.4%→~2.7% (+0.29pp). Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20261217-013644).md]]
 
@@ -824,3 +828,4 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-09
 - Applied Materials FY26 results: reassessed strong earnings against whether AMAT is actually gaining process steps — conviction unchanged; see the revised case and catalyst assessment.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote expected mid-December with installed-base servicing in scope — dated event risk for the China exposure; no trigger touched before a vote — conviction unchanged.
+- [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]]: S.6088 passed House 331–0 (signing unconfirmed as of 23 Dec KST); MOFCOM warned of countermeasures (unnamed) and unconfirmed FT report cites NDRC DUV audit — updated MATCH Act Catalysts bullet; China LOW leg not yet fired — conviction unchanged (high).

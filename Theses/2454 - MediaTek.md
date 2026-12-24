@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: 2454
 source: MediaTek Q2 2026 earnings (2026-07-31) + web research (TrendForce, SemiAnalysis, Digitimes, companiesmarketcap); internal synthesis with [[Macro & Technology/Sustainability of AI Capex]]
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # 2454 - MediaTek
@@ -226,6 +226,9 @@ HIGH not established: a second project is not a second hyperscaler, and no ≥45
 - [[Research/2026-12-08 - MRVL LITE - Marvell 1 Billion Optics Claim Still Names No Customer - news]] — The Inference 8 Dec: Ayar Labs–MediaTek optical-engine tape-out on TSMC COUPE (2 Dec)
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ~NT$5.8tn→~NT$5.6tn (-3.3%). Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261217-013644).md]]
 

@@ -7,7 +7,7 @@ conviction: high
 sector: E-commerce Infrastructure
 ticker: SHOP
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 4014
 ---
 
@@ -247,8 +247,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $168.52 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
-| Market Cap | ~$216.8B |  |
+| Stock Price | $176.01 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
+| Market Cap | ~$226.4B |  |
 | FY2025 Revenue | $11.6B | +30% YoY |
 | Q4 2025 Revenue | $3.672B | +31% YoY |
 | FY2025 GMV | $378.4B | +29% YoY; Q4 first $100B+ quarter ($123.8B) |
@@ -348,6 +348,9 @@ Track AI-completed GMV with its denominator, payments penetration, lending losse
 - [[Research/2026-08-15 - SHOP - Stress Test]]: Q2'26 print unlogged; Insight #3 Instant Checkout false; deepen not downgrade
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $168.52→$176.01 (+4.4%); Market Cap ~$216.8B→~$226.4B (+4.4%). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Stock Price $151.05→$168.52 (+11.6%); Market Cap ~$194.3B→~$216.8B (+11.6%). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261217-013644).md]]
 

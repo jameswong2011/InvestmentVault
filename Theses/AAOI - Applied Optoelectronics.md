@@ -7,7 +7,7 @@ conviction: low
 sector: Optical Networking & Photonics
 ticker: AAOI
 source: Vault synthesis 2026-05-24 (Semiconductor Portfolio Rebalancing) + AAOI Q1 2026 earnings (2026-05-07) + Culper Research short thesis + sector note positioning
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # AAOI — Applied Optoelectronics
@@ -92,12 +92,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$2.9B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
-| Stock Price | $31.72 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
+| Stock Price | $31.65 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
 | EV/Revenue | ~12.8x | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
 | Revenue Growth (CFY) | +128.3% | FY25 $455.7M → FY26E $1.1B; +128% YoY |
 | Gross Margin (Q1 2026) | 29.2% non-GAAP | Flat YoY despite 51% revenue growth; margin not scaling |
 | Q2 2026 GM Guide | 29-30% non-GAAP | Persistent flat margin signal |
-| FCF Yield | -30.4% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
+| FCF Yield | -30.5% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
 | ROIC NTM | -22.1% | Highly negative; among worst in vault portfolio |
 | FY26 Revenue Guide | >$1.1B | Raised from prior; assumes Microsoft + Amazon + Oracle ramping |
 | FY26 Non-GAAP OI Guide | >$140M | Implies ~12.5% blended OM; below bull case 18-22% |
@@ -249,6 +249,9 @@ HIGH quarterly sales leg met, margin leg missed. Q2 GAAP gross margin of 27.7% b
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): AWS named as the second-hyperscaler buyer; agreement a non-binding framework; AOI Q4 ~20% of original monthly-capacity target [1×: P Equity expert]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Stock Price $31.72→$31.65 (-0.2%); FCF Yield -30.4%→-30.5% (-0.06pp). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 3 metrics updated (FMP), 1 material. FCF Yield -26.8%→-30.4% (-3.59pp). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261217-013644).md]]
 

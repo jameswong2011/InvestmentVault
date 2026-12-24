@@ -7,7 +7,7 @@ conviction: medium
 sector: Athletic Footwear & Apparel
 ticker: ONON
 source: '[[Research/2026-07-14 - ONON - On Holding Business Breakdown - deep-dive.md]] + On Q4/FY2025 (2026-03-03) and Q1 2026 (2026-05-12) results'
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # ONON - On Holding
@@ -93,7 +93,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$9.5B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
+| Market Cap | ~$9.3B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
 | EV/Revenue | ~2.3x | Net cash ~CHF 1.0B (~$1.2B), debt-free → EV ~$11.3B; FY26E rev ≥CHF 3.44B |
 | Revenue Growth | +30.0% | Reported held back by strong CHF / weak USD |
 | Gross Margin | 66.7% | After absorbing a 20% Vietnam→US tariff ($70M in Q1) |
@@ -166,6 +166,9 @@ The >25% two-quarter HIGH growth test was not met; Q3 is one sub-20% quarter for
 - _No sector note exists yet for Athletic Footwear & Apparel; no cross-thesis peers in the vault (On is the first consumer-brand name of its kind here)._
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~$9.5B→~$9.3B (-1.9%). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$10.3B→~$9.5B (-8.2%); FCF Yield ~4.6%→~5.0% (+0.36pp). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20261217-013644).md]]
 

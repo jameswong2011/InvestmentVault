@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: TER
 source: Teradyne Q1 2026 earnings + Northland sell-side initiation (Apr 2026) + Quantifi Photonics partnership announcement (Jan 2026) + sector primary research at [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 4630
 ---
 
@@ -141,7 +141,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$34.0B | TER ~$155 × ~166M shares |
+| Market Cap | ~$35.0B | TER ~$155 × ~166M shares |
 | EV/Revenue (TTM) | ~13.8x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
 | EV/Revenue (NTM) | ~7.5x | On $3.4-3.6B 2026E revenue (consensus + upside on Compute SoC trajectory) |
 | Revenue Growth (TTM) | +13.1% | $2.62B 2024 → $2.94B TTM; accelerating on Compute SoC trajectory |
@@ -149,7 +149,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | UltraFLEXplus Lead Time | 12-16 weeks | Stable through March 2026; >18 weeks signals continued shortage |
 | Gross Margin | ~59.3% | Industry-standard ATE GM; robotics segment ~50% pulls blended down ~150bp |
 | Operating Margin | ~32.1% | Lower than Advantest's ~25%+ due to robotics segment dilution |
-| FCF Yield | ~3.0% | ~$900M FCF on $26B market cap; modest given premium multiple |
+| FCF Yield | ~2.9% | ~$900M FCF on $26B market cap; modest given premium multiple |
 | Trailing P/E | ~53.8x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
 | HBM Wafer Test Share | >50% | Magnum EPIC platform; sell-side conflates with HBM final test (Advantest 95%) |
 | Robotics Revenue | ~$375M | ~13% of total; Flex partnership scaling, not divesting |
@@ -267,6 +267,9 @@ HIGH requires public Nvidia attribution plus >55% Compute SoC mix for two quarte
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]] — TIKR 19 Dec: record memory test revenue in Q3 2026, total revenue +70% YoY to $1.31B, attributed to "all things AI"
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$34.0B→~$35.0B (+2.8%); FCF Yield ~3.0%→~2.9% (-0.07pp). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$35.1B→~$34.0B (-3.1%); FCF Yield ~2.9%→~3.0% (+0.11pp). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261217-013644).md]]
 

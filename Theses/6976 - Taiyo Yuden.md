@@ -8,7 +8,7 @@ sector: MLCC & Power Semiconductors
 ticker: 6976
 fmp_symbol: 6976.T
 source: Taiyo Yuden IR (FY2026 results 8 May 2026 + Q1 FY2027 5 Aug 2026 guidance raise) + multi-source web research 2026-08-14; vault MLCC coverage
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 quartr_id: 18711
 ---
 > [!question] 2026-08-14 → Addressed 2026-08-14
@@ -127,7 +127,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~¥955.03B | TSE 6976; ~130M sh × ~¥10,900 (Aug 2026). 52-wk range ¥2,799–¥24,065, an ~8.6x band, extreme momentum volatility (beta 1.57) |
+| Market Cap | ~¥976.78B | TSE 6976; ~130M sh × ~¥10,900 (Aug 2026). 52-wk range ¥2,799–¥24,065, an ~8.6x band, extreme momentum volatility (beta 1.57) |
 | EV/Revenue | ~3.3x | EV ~¥1.49T (incl ~¥71B net debt); TTM revenue ¥364B |
 | Revenue Growth | +4.1% | MLCC ¥282B (+12%); inductors +1%; comms declining |
 | Gross Margin | ~24.6% | Structurally below Murata ~42%: merchant materials, commodity-heavier mix |
@@ -218,6 +218,9 @@ HIGH not established: neither the named socket nor ≥13% operating margin in a 
 - [[Research/2026-11-02 - MRVL 000660 285A NVDA NBIS - Semi Doped Daily Update November 2 - news]] — SEMCO CEO dates MLCC shortage peak to H1 2027
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~¥955.03B→~¥976.78B (+2.3%). Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. Market Cap ~¥975.35B→~¥955.03B (-2.1%). Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261217-013644).md]]
 

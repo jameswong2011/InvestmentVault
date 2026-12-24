@@ -7,7 +7,7 @@ conviction: low
 sector: Semiconductor Foundries
 ticker: TSEM
 source: https://towersemi.com/2026/05/13/05132026/
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # TSEM — Tower Semiconductor
@@ -306,6 +306,9 @@ The >$25bn equity-value limb for LOW is not met at the December close on this sh
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): Tower 12-inch not yet in formal volume production; Innolight ~40% + Eoptolink ~20–25% of Tower SiPh PIC capacity [1×: P Equity expert]
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. FCF Yield 1.8%→1.7% (-0.08pp). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261217-013644).md]]
 

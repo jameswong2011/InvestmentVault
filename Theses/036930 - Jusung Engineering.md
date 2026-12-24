@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: 036930
 fmp_symbol: 036930.KQ
 source: Jusung Engineering Q1 2026 earnings; ALG product launch announcement May-18-2026 (Korea Times, The Elec, Businesskorea); cross-referenced against [[Sectors/Semiconductor Capital Equipment]] and Korean tech market context (KOSPI +75% YTD, KOSDAQ retail bubble dynamics)
-key_metrics_last_refreshed: 2026-12-17
+key_metrics_last_refreshed: 2026-12-24
 ---
 
 # 036930 - Jusung Engineering
@@ -130,9 +130,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~₩6.83tn [estimate] | ₩154,900 on 8 December × 45.69m previously disclosed shares; share count held constant. |
+| Market Cap | ~₩6.41tn [estimate] | ₩154,900 on 8 December × 45.69m previously disclosed shares; share count held constant. |
 | EV/Revenue | ~46.7x | Industry semicap median ~5-7x; ASMI ~10.5x; KLAC ~12x — Jusung at 2-4× peer median |
-| Forward P/E | ~163.5x | Sector median 30-45x; -2-3σ above |
+| Forward P/E | ~153.5x | Sector median 30-45x; -2-3σ above |
 | Trailing P/E | ~1657x | Per ad-hoc-news / getdir; 7× industry 34x average |
 | Revenue Growth | -24.1% YoY | Q1 was 54.9B vs Q1 2025 121.0B; remaining 9 months need ~395B KRW = 2.4× Q1 run rate |
 | Operating margin | -0.2% | FY24 ~30%+ at cycle peak; FY25 ~10%; Q1 2026 negative |
@@ -290,6 +290,9 @@ Price-band condition met; named five-tool order, second customer and <50× forwa
 <!-- Auto-managed by /archive-callouts. Do NOT hand-edit. -->
 
 ## Log
+### 2026-12-24
+- Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~₩6.83tn [estimate]→~₩6.41tn [estimate] (-6.1%); Forward P/E ~163.5x→~153.5x (-6.1%). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261224-012515).md]]
+
 ### 2026-12-17
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~₩6.89tn [estimate]→~₩6.83tn [estimate] (-0.9%); Forward P/E ~164.9x→~163.5x (-0.9%). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261217-013644).md]]
 
