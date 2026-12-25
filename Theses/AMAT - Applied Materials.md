@@ -467,8 +467,14 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-04 - NVDA 000660 SNDK LRCX AMAT KLAC NBIS - SemiAnalysis No Red Flags Jensen Is Back But Things Have Changed - deep-dive]] — SemiAnalysis 4 Dec: $12.58B AI-cloud business delayed/cancelled under remote-access rule; MATCH bans all DUV + TSV dep/etch for listed fabs; SK hynix Wuxi (~30% DRAM wafers) capped at 1a, Solidigm IPO delayed, V10 NAND needs MOFCOM licence; installed compute appreciates
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: S.6088 passed Senate (20 Dec) & House 331-0 (21 Dec, signing unconfirmed as of 23 Dec KST); MOFCOM warned 22 Dec of countermeasures (unnamed); unconfirmed FT report of NDRC DUV/spare-parts check at CXMT/YMTC
+- [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]] — NBC News 24 Dec: Trump says he will sign the export-controls bill and will not veto it, 'soon, as it gets sent to me' (stated intention, no signature reported); China's Foreign Ministry threatens 'resolute countermeasures'
+- [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]] — Longbridge/Wallstreetcn 24 Dec relaying SemiAnalysis (second-hand): 25–50% of ~362K Nvidia GPUs at 13 Southeast Asian sites may reach the open market in Q1 2027, related quotes 15–30% below new builds; allied equipment vendors more exposed than US peers
 
 ## Log
+### 2026-12-25
+- [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]]: named among 24 Dec decliners; signing now stated intent — conviction unchanged (high).
+- [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]]: SemiAnalysis (relayed) sees a smaller incremental hit for US tool makers than for ASML and Tokyo Electron — conviction unchanged (high).
+
 ### 2026-12-24
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap $230B→$236B (+2.7%); FCF Yield ~2.7%→~2.6% (-0.08pp). Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20261224-012515).md]]
 

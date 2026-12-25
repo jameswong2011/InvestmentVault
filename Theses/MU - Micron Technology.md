@@ -416,8 +416,12 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-24 - 000660 MU - Samsung and SK Hynix Extend Memory Supply Deals to Seven Years - news]] — Seoul Economic Daily 23 Dec: Micron 18 Dec FQ1 FY27 filing extends contracted-rev recognition to 7 yrs, RPO $172B (+28% q/q), deposit returns 2028–2033; Samsung/SK hynix also extending Big Tech LTAs to 7 yrs
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: House passed S.6088 331-0 (unsigned as of 23 Dec KST); MOFCOM warned of countermeasures; unconfirmed FT report of NDRC DUV/spare-parts check at CXMT/YMTC
 - [[Research/2026-12-24 - 000660 - SK Hynix Sinks 6 Percent on 331-0 China Chip Bill - news]] — TIKR 22 Dec: House 331-0 China chip bill passage (unsigned) and Dec 31 Wuxi/Dalian licence expiry context
+- [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
 
 ## Log
+### 2026-12-25
+- [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]]: DDR5 2Gx8 spot −16% in December; spot only, contract pass-through not shown — conviction unchanged (low).
+
 ### 2026-12-24
 - Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/MU - Micron Technology (pre-numbers 20261224-012515).md]]
 

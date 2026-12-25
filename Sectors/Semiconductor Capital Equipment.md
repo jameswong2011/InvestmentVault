@@ -750,6 +750,8 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; allied toolmakers' China sales and installed-base servicing in scope [2 sources: Reuters, NL Times]
 - [[Research/2026-12-22 - 000660 MU BESI LRCX AMAT - US Targets China DRAM TSV and Hybrid Bonding Tools - news]]
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: House passed S.6088 (MATCH Act) 331–0 on 21 Dec (presidential signing unconfirmed as of 23 Dec KST); MOFCOM warned 22 Dec of countermeasures (no instruments named); unconfirmed FT report of NDRC DUV/spare-parts audit at CXMT/YMTC
+- [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]] — NBC News 24 Dec: Trump says he will sign the export-controls bill and will not veto it, 'soon, as it gets sent to me' (stated intention, no signature reported); China's Foreign Ministry threatens 'resolute countermeasures'
+- [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]] — Longbridge/Wallstreetcn 24 Dec relaying SemiAnalysis (second-hand): 25–50% of ~362K Nvidia GPUs at 13 Southeast Asian sites may reach the open market in Q1 2027, related quotes 15–30% below new builds; allied equipment vendors more exposed than US peers
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -1092,3 +1094,7 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 
 ### 2026-12-24
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]]: Related Research + Log (Tier B). House passed S.6088 331–0 (signing unconfirmed as of 23 Dec KST); MOFCOM warned of countermeasures (unnamed) and unconfirmed FT report cites NDRC DUV/spare-parts check at CXMT/YMTC — adds two-way China retaliation overhang on top of prior Senate MATCH Act note; no concrete instrument yet.
+
+### 2026-12-25
+- [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]]: signing of the export bill is now stated intent; ASML closed −1.5% on 24 Dec.
+- [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]]: allied vendors seen more exposed than US peers (SemiAnalysis, relayed).

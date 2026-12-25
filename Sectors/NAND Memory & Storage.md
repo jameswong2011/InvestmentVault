@@ -709,6 +709,8 @@ For SK hynix the read-through runs through Solidigm’s enterprise mix, not the 
 
 **2027 mild oversupply pulled forward (2026-12-24):** TrendForce (secondary report via Tom's Hardware; no absolute prices or percentage forecasts) now sees mild NAND oversupply in 2027, NAND contract prices dropping by 1H 2027, and slowing eSSD demand growth as US BIS remote-access rules squeeze CSP cash flows, alongside spot prints showing 512Gb TLC wafers down >20% and Japanese consumer Buffalo SSDs down 60% [1×: TrendForce via Tom's Hardware] ([[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]). This pulls the oversupply call forward from 2028 and tests both [[Theses/SNDK - SanDisk]]'s NBM floor durability on unfloored bits and [[Theses/285A - Kioxia]]'s client/consumer exposure.
 
+**Wafer spot decline slows (2026-12-25):** 512Gb TLC averaged $9.236 in TrendForce's 23 Dec survey, down 1.48% on the week. Sellers are holding firmer, but bids remain below what they accept and volume is weak, so this is an early sign of a floor, not a recovery [web: trendforce.com, finance.biggo.com] ([[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]]).
+
 ---
 
 ## Memory Tier Architecture (2026–2030)
@@ -946,6 +948,7 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 - [[Research/2026-12-17 - 000660 NVDA NBIS ANT MRVL AVGO - P Equity Industry Chatter AI and Tech - news]] — P Equity 'Industry Chatter' roundup (17 Dec; second-hand, unverified): Goldman tour sees NAND contract prices up YoY throughout 2027 despite spot dips; UBS models blended NAND contract pricing +1%/flat/−3%/−7% Q/Q C1Q–C4Q27E; Edgewater: YMTC CY27 NAND bit growth 35–40%
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (TrendForce secondary report): mild 2027 NAND oversupply, 1H27 NAND contract drop, slowing eSSD demand growth, 512Gb TLC >−20% spot, Buffalo retail −60%
+- [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
 
 ## Log
 
@@ -1261,3 +1264,6 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 ### 2026-12-24
 - [[Research/2026-12-17 - 000660 NVDA NBIS ANT MRVL AVGO - P Equity Industry Chatter AI and Tech - news]]: Related Research + Log. Unverified second-hand chatter: Goldman (NAND contract up YoY throughout 2027) and UBS (NAND contract negative Q/Q from C3Q27E) disagree on the 2027 NAND path — check against contract data. Sector analysis unchanged.
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]: Updated §Investor Heuristics — TrendForce (via Tom's Hardware) pulls mild NAND oversupply into 2027 with 1H27 contract drops, slowing eSSD growth, and >−20% TLC spot / −60% Japanese retail SSD prints.
+
+### 2026-12-25
+- [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]]: §Investor Heuristics updated — wafer spot decline slowing, no volume recovery.

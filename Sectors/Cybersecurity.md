@@ -438,6 +438,8 @@ Track an enterprise or government contract that names the migration, identifies 
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]
 - [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]] — Trend & Ticker 23 Dec: PANW agrees to buy Terra Security (agentic attack testing, price/payment undisclosed), 3rd deal since 18 Nov closing Q3 FY27 alongside Clutch & Applied Compute
+- [[Research/2026-12-25 - NET - Cloudflare TEPD Disaggregation Cuts p95 First-Token Time - deep-dive]] — Cloudflare engineering blog 23 Dec: TEPD serving split cut p95 first-token time 51.9% (10.31s→4.96s) and raised prompt tokens/s 24.2% on DeepSeek-V4.1-Flash-1214; not a controlled comparison, no cost or margin data
+- [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]] — Anthropic 22 Dec (self-published): 85,077 free scanner reports, 25% patched (36% of high/critical); ~$8.7M of API usage covered by Anthropic; no paid tier or revenue disclosed
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -563,3 +565,7 @@ Track an enterprise or government contract that names the migration, identifies 
 
 ### 2026-12-24
 - [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]]: Updated §Acquisitions and new entrants with PANW's Terra Security agreement (undisclosed price, Q3 FY27 close alongside Applied Compute & Clutch) [1×: trendandticker.com]. Cross-thesis sweep: CRWD and NET not named; no peer assumption contradicted.
+
+### 2026-12-25
+- [[Research/2026-12-25 - NET - Cloudflare TEPD Disaggregation Cuts p95 First-Token Time - deep-dive]]: NET inference-serving efficiency, not a security product.
+- [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]]: AI-found flaws at scale with a 25% patch rate; vendor read-across is inference.

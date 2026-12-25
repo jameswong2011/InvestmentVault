@@ -461,8 +461,12 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-11-23 - PANW CRWD ZS - CrowdStrike to Acquire Zscaler All-Stock - news]] — CrowdStrike IR 23 Nov (primary release): ~$43.9B EV all-stock at 1.135x (34% premium), 84.1/15.9 ownership, close 2H CRWD FY28; >$10B combined ARR, ~8,000 ZS-only customers, ~$1B revenue / $500M cost synergies; 'firewalls and VPNs can't see' framing aimed at Strata
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]] — ad-hoc-news/StorageNewsletter 14 Dec: PANW to acquire Applied Compute, an open-weight model post-training and inference platform, for $4.5B all-stock; CEO Yash Patil becomes co-chief AI officer; close expected in PANW fiscal Q3 2027; no revenue, customer, margin or dilution data disclosed.
 - [[Research/2026-12-24 - PANW - Palo Alto Networks Agrees to Buy Terra Security - news]] — Trend & Ticker 23 Dec: PANW agrees to buy agentic testing startup Terra Security (price/payment undisclosed), 3rd deal since 18 Nov closing in Q3 FY27 alongside Clutch & Applied Compute; core security fit (Cortex/Unit 42) against decelerating FY27 growth guide (26–27%)
+- [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]] — Anthropic 22 Dec (self-published): 85,077 free scanner reports, 25% patched (36% of high/critical); ~$8.7M of API usage covered by Anthropic; no paid tier or revenue disclosed
 
 ## Log
+### 2026-12-25
+- [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]]: free AI-led open-source scanning is a secondary read-across only; Palo Alto is not mentioned — conviction unchanged (medium).
+
 ### 2026-12-24
 - Numbers refresh: 2 metrics updated (FMP), 0 material. Market Cap ~$361B→~$405B (+12.1%); FCF Yield ~1.2%→~1.1% (-0.15pp). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261224-012515).md]]
 

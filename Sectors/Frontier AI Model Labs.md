@@ -366,6 +366,8 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-22 - ANT NVDA - DeepSeek V4.1 Flash 1214 Tops OpenRouter Weekly Chart - news]]
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]]
 - [[Research/2026-12-24 - ANT - Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 amid Pretraining Block Backlash - news]] — SiliconANGLE 21 Dec: Claude Opus 5.6 & Sonnet 5.6 shipped at flat list prices ($4/$20, $2/$10) with Anthropic-reported coding/agentic leads over GPT-6.3 Astra & Gemini 4 Neon (company-reported, no usage/churn data) and <0.1% pretraining block
+- [[Research/2026-12-25 - ANT - Anthropic Founders Kept Voting Majority with One Class F Share - news]] — Observer 23 Dec: founders' firm paid $7 for the only Class F share (50.1% of the general vote); $26B placement shares carry no ordinary votes; Long-Term Benefit Trust elects the board majority
+- [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]] — Anthropic 22 Dec (self-published): 85,077 free scanner reports, 25% patched (36% of high/critical); ~$8.7M of API usage covered by Anthropic; no paid tier or revenue disclosed
 
 ## Log
 ### 2026-12-05
@@ -402,3 +404,7 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 
 ### 2026-12-24
 - [[Research/2026-12-24 - ANT - Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 amid Pretraining Block Backlash - news]]: Updated §Competitive dynamics with Opus 5.6 & Sonnet 5.6 launch, flat list pricing ($4/$20, $2/$10), Anthropic-reported coding/agentic leads (company-reported caveat preserved), and narrower pretraining-block scope (<0.1% sessions).
+
+### 2026-12-25
+- [[Research/2026-12-25 - ANT - Anthropic Founders Kept Voting Majority with One Class F Share - news]]: founder voting control mechanics at ANT.
+- [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]]: free security scanning subsidised by Anthropic; no monetisation disclosed.

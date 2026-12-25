@@ -126,6 +126,7 @@ The marginal dollar is moving from internally funded strategic investment toward
 - Oracle’s FY2026 free cash flow was approximately **negative $24B**, FQ1 FY27 free cash flow was about negative $5B, debt sits near $125B, a $20B at-the-market equity sale completed in the quarter, and a further ~$20B stock-and-bond sale was filed on 2 November;
 - Meta paused buybacks in Q1 2026 (no repurchases; authorization retained) while free cash flow fell to $12.4B, then turned to **negative $2.1B** in Q3 with cash roughly equal to long-term debt ($82.5B vs $80.9B), a new non-voting Class C share (effective 19 January 2027) created explicitly to finance growth, a reported $25B equity raise plus $60B ATM, and an S&P outlook change to negative on AA- that counts leases against a 1.0x leverage threshold;
 - Amazon’s trailing free cash flow reached **negative $42.4B** at Q3, while Microsoft remained free-cash-flow positive ($18.6B, down 27%) and said it will tap debt 'when it's attractive';
+- Man Group's 2027 outlook (added 2026-12-25) says expectations for hyperscaler capex 'appear to have peaked' and look biased to the downside, with guidance pointing to slightly negative collective free cash flow in 2026 and 2028 and a significant cash outlay in 2027. This is a view on expectations, and Man concedes an earlier peak call was wrong [1×: man.com] ([[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]]);
 - the capex/operating-cash-flow crossover projected for Q3 2026 has therefore arrived for Alphabet, Meta and Amazon, and HB Capital's tally puts the debt share of hyperscaler capex at 32% (from 9%), with a Big Four 2026–28 shortfall of roughly $600B that already uses the bottom of the $200–300B of annual no-stress external capacity allowed in §VII;
 - obligations are migrating off balance sheet: Alphabet discloses **$91.9B** of data-centre backstops and power-equipment guarantees and Meta **$41.5B** of residual value guarantees ($133.4B combined at 30 September 2026), and Goldman credit puts off-balance-sheet leases and purchase commitments at the top five hyperscalers near $2.8T.
 
@@ -1088,8 +1089,11 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 ### 2026-12-24
 - [[Research/2026-12-17 - 000660 NVDA NBIS ANT MRVL AVGO - P Equity Industry Chatter AI and Tech - news]]: Related Research + Log. Macro framework unchanged. Unverified second-hand capex forecasts that differ by source and definition (BofA below its consensus for 2027–28E; Piper ~+40% in 2028E).
 
+### 2026-12-25
+- [[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]]: §Funding crossover updated — Man Group sees capex expectations peaking.
 
 ## Related Research
+- [[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]] — Man Group 2027 outlook (early Dec, undated): hyperscaler capex expectations 'appear to have peaked' and look biased to the downside in 2027; an expectations call, not a forecast that spending falls
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]
 - [[Research/2026-08-12 - Macro - AWS Calvert County DC Withdrawal - news]]
 - [[Research/2026-08-12 - Macro - Theseus Infrastructure Anthropic GIC Macquarie - news]]

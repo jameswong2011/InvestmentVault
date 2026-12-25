@@ -288,6 +288,7 @@ Resolved since April: the April and July prints closed FY26 at $13.58B, supply-g
 
 ## Related Research
 
+- [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]] — Longbridge/Wallstreetcn 24 Dec relaying SemiAnalysis (second-hand): 25–50% of ~362K Nvidia GPUs at 13 Southeast Asian sites may reach the open market in Q1 2027, related quotes 15–30% below new builds; allied equipment vendors more exposed than US peers
 - [[Research/2026-10-17 - 000660 AMAT LRCX KLAC - SK Hynix US Factory Dalian Equipment Export Approval - news]]: SK Hynix US fab ↔ Dalian Mod B tool-export (KLA named)
 - [[Research/2026-10-15 - AMAT LRCX KLAC - Deutsche Bank WFE 154B 217B 270B Through 2028 - news]]
 - [[Research/2026-10-15 - KLAC - Camtek YTD Orders Over 800M 2027 Outlook Over 800M Advanced Packaging - earnings]]
@@ -438,6 +439,9 @@ Resolved since April: the April and July prints closed FY26 at $13.58B, supply-g
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 
 ## Log
+### 2026-12-25
+- [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]]: SemiAnalysis (relayed) sees a smaller incremental hit for US tool makers than for ASML and Tokyo Electron — conviction unchanged (high).
+
 ### 2026-12-24
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$172.9B→~$180.3B (+4.3%); FCF Yield ~2.3%→~2.2% (-0.06pp); Dividend Yield ~0.66%→~0.64% (-0.02pp). Snapshot: [[_Archive/Snapshots/KLA - KLA Corporation (pre-numbers 20261224-012515).md]]
 

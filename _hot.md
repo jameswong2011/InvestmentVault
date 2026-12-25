@@ -1,37 +1,30 @@
 ---
 publish: false
-date: 2026-12-24
+date: 2026-12-25
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-24
+# Hot Cache — 2026-12-25
 
 
 ## Active Research Thread
 
-2026-12-24: active-book surface scan (vs 22 Dec) — NBIS Vineland generators must be gone by 16 Apr, 75 days before the last Microsoft tranches; BTC short premise tested with no cover rule; 000660 longer LTAs vs falling spot modules; ANT results-linked unlocks; MRVL Second Request confirmed. Next: `$deepen NBIS` triggers. [[Research/2026-12-24 - Insight Surface Scan]]
-*Previous 2026-12-24:* Daily Intel sync of 10 notes across 13 theses — 7-yr memory LTAs vs TrendForce 2027, S.6088/MOFCOM risk, Nvidia–CoreWeave backstop halt, Nebius Israel deal, MRVL–LITE votes; unchanged.
-*Previous 2026-12-24:* /sync of P Equity 'Industry Chatter | AI & Tech' (17 Dec; unverified) — Log-only on 000660, NBIS, NVDA, ANT; 3 sectors, 3 macros; unchanged.
-*Previous 2026-12-23:* /sync of P Equity optical-interconnect expert call — NVDA NPO still Beta, AAOI–AWS non-binding (HIGH leg #2 touched, not met), LITE OCS lead, COHR/TSEM reads; no conviction change.
-*Previous 2026-12-22:* active-book surface scan (vs 21 Dec) — 000660 customers reportedly seek smaller multiyear commitments; NBIS keeps $3–5 of a $10 Rubin hour under Nvidia's proposed split; ANT −4.24% on index debut with up to 1.009B shares unlocking by 2 Feb. [[Research/2026-12-22 - Insight Surface Scan]]
-*Previous 2026-12-21:* Daily Intel sync of 10 notes — ANT index-buying/lock-up calendar and research-block backlash, 000660 HBM overflow vs split 2027 estimates, NET $8.6B AI deal, MRVL–LITE FTC second request, NBIS CLT1 permits; unchanged.
+2026-12-25: active-book surface scan (vs 24 Dec) — 000660 moved up: DDR5 2Gx8 spot −16% in December and a $10B outside fund; NBIS gains a second-hand Southeast Asian GPU resale channel on top of the unchanged Vineland deadline; BTC short, ANT lock-up and MRVL carried unchanged. Next: `$stress-test 000660`. [[Research/2026-12-25 - Insight Surface Scan]]
 
 ## Latest Sync
 
-- **000660**: 7-yr LTAs vs TrendForce 2027 mild NAND oversupply / improving DRAM supply (−38% RDIMM spot); S.6088 331–0 (unsigned), 31 Dec Wuxi/Dalian licences, MOFCOM warning & unconfirmed NDRC DUV check — Industry Context, Catalysts, Risks — unchanged (low)
-- **NBIS**: Israel 6-yr ~$780M deal (Nov 2027, terms undisclosed); CRWV backstop halt (relative positive, tests 2027 credit); Huang narrowed rent-not-sell; TrendForce BIS CSP squeeze — Catalysts, Risks — unchanged (medium)
-- **MRVL / LITE**: 424B3 (scoped extract) sets 9 Feb 2027 virtual votes (asymmetric LITE majority-of-outstanding vs MRVL majority-present; stale ~$1,132 off 28 Oct close) — Catalysts — unchanged (medium / high)
-- **PANW**: Terra Security (undisclosed price, 3rd deal since 18 Nov closing Q3 FY27) — Catalysts, Risks; no Conviction Triggers — unchanged (medium)
-- **ANT**: Opus 5.6 & Sonnet 5.6 at flat prices ($4/$20, $2/$10) with Anthropic-reported coding/agentic leads (no usage/churn data) and <0.1% pretraining block — Bear Case, Risks — unchanged (medium)
-- **Non-held (NVDA, CRWV, MU, LRCX, AMAT, SNDK, 285A)**: NVDA rent-not-sell narrowing & CRWV backstop halt; CRWV standalone ~$11B 2027 maturities; MU 7-yr $172B RPO + cross-thesis TrendForce signal; LRCX/AMAT S.6088 & MOFCOM; SNDK/285A 2027 mild NAND oversupply — all unchanged
-- **Sectors** (9: 6 Tier A, 3 Tier B) & **Macro** (2 Tier A: DRAM Memory Cycle, AI Datacenter Financing Mechanism Design) updated; batch `sync-2026-12-24-170154`.
+- **000660**: signing now stated intent, truce extended, DDR5 spot −16%, $10B outside fund — Risks — unchanged (low)
+- **NBIS**: forced Southeast Asian GPU resale could weaken 1H27 rental quotes (second-hand) — Risks — unchanged (medium)
+- **NET**: TEPD cut p95 first-token time 51.9%; no margin data — Business Model — unchanged (medium)
+- **ANT**: Class F control mechanics; OSS Scanner is free, not revenue — Key Metrics, Bull Case — unchanged (medium)
+- **PANW / MRVL**: Log-only read-across — unchanged (medium)
+- **Non-held (NVDA, AMAT, LRCX, KLA, MU, SNDK)**: Log-only — unchanged
+- **Sectors** (6: 3 Tier A, 3 Tier B) & **Macro** (2: 1 Tier A, 1 Tier B) updated; batch `sync-2026-12-25-170523`.
 
 ## Sync Archive
 
-<!-- 2026-12-24 (sync-2026-12-24-170154): ART new topic (outgoing P Equity line -> *Previous*, oldest *Previous* 2026-12-18 dropped, 4 of max 5 kept); outgoing Latest Sync archived as one line; hot-md-contract step 1 dropped oldest Sync Archive entry (2026-12-22 17:00). Soft cap exceeded, well under 10k hard cap. -->
+<!-- 2026-12-25 (sync-2026-12-25-170523): hot-md-contract steps 1-2 applied (dropped oldest Sync Archive entry and oldest *Previous*); soft cap still exceeded, under 10k hard cap. -->
 
-- 2026-12-24 (P Equity chatter sync): unverified second-hand chatter Log-only on 000660, NBIS, NVDA, ANT; 3 sectors (Tier B), 3 macros (Tier B) — all unchanged.
-- 2026-12-23 13:42 (sync-2026-12-23-134203): P Equity optical expert call; AAOI HIGH leg #2 touched not met, NVDA NPO Beta, LITE OCS, COHR 2027 NPO, TSEM — all unchanged; 1 sector (Tier A), 0 macro.
 
 ## Recent Conviction Changes
 
@@ -184,6 +177,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- 2026-12-25 (surface): (1) Does the DDR5 2Gx8 spot fall of 16% in December reach Q1 2027 server DRAM contracts, and does the $10B fund compete with the ~₩35.4T still needed for the ~₩100T return framework? (2) Do forced Southeast Asian GPU resales reach Nebius renewal rates, and how much Vineland load runs on Bloom before 16 Apr? (3) Is S.6088 signed, and how does the president use the implementation discretion he flagged? [[Research/2026-12-25 - Insight Surface Scan]]
 - 2026-12-24 (surface): (1) How much Vineland load runs on Bloom today, and can it replace all generators by 16 Apr? (2) What evidence closes or shrinks the BTC short? (3) Are 000660 customers still buying modules above contract minimums? [[Research/2026-12-24 - Insight Surface Scan]]
 - 2026-12-23 (sync): [[AAOI - Applied Optoelectronics]] HIGH leg #2 (second hyperscaler LPO programme ≥$200M run-rate) touched, not met, by an anonymous expert call naming AWS on a non-binding 800G framework — reassess only if AOI or AWS discloses an LPO programme or binding terms.
 - 2026-12-22 (surface): (1) Does SK hynix concede volume or price to Alibaba or Tencent, and is it compensated? (2) Is Nebius a "regional cloud provider" under Nvidia's Rubin title model? (3) Did the MRVL–LITE HSR period end with a Second Request?

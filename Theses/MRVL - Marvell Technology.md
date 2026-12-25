@@ -566,12 +566,16 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]] — ad-hoc-news 20 Dec: both companies anticipate an FTC second request before the 21 Dec waiting-period expiry; China approval outstanding; $3.2B regulatory termination fee payable by Marvell
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]] — SiliconANGLE 20 Dec (FT): OpenAI lenders demand 3-year vs 5-year terms and repayment by lease expiry; Broadcom reportedly agreed to back most of a tens-of-billions Jalapeño deployment; lenders underwriting chip depreciation
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract: cover letter & meeting notices only, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings (record date 15 Dec), asymmetric LITE majority-of-outstanding vs MRVL majority-present vote, charter doubling authorized common to 2.5B; terms unchanged (fixed 4.500x, stale ~$1,132 off 28 Oct close)
+- [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]] — NBC News 24 Dec: Trump says he will sign the export-controls bill and will not veto it, 'soon, as it gets sent to me' (stated intention, no signature reported); China's Foreign Ministry threatens 'resolute countermeasures'
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
 
 - [[Research/2026-10-08 - MU 000660 DRAM SNDK 285A - Damnang Micron Taiwan Fabs Expert Call - deep-dive]] — Damnang Micron Taiwan PI call — HBM/memory fab ops context only; no Marvell custom-silicon content
 ## Log
+### 2026-12-25
+- [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]]: named among 24 Dec decliners in a shortened session, no percentage or exposure given — conviction unchanged (medium).
+
 ### 2026-12-24
 - Numbers refresh: 3 metrics updated (FMP), 0 material. Market Cap ~$130.6bn basic→~$141.5bn basic (+8.3%); FCF Yield ~1.4%→~1.3% (-0.12pp); Forward P/E 34.32x→37.13x (+8.2%). Left unchanged: Revenue Growth. Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261224-012515).md]]
 
