@@ -7,6 +7,14 @@ status: active
 
 # n8n Automations — Build & Operations
 
+**26 December 2026 · current X transport.** UC5 (04:30 Sydney) and UC8 (07:45) use [Sorsa v3](https://api.sorsa.io/migrate-from-twitterapi-io). The original TwitterAPI.io builds in §§6–7 are historical. Use [[tools/divergence-desk/n8n/README.md|the current workflow instructions]] when restoring the two jobs. The exported definitions omit private delivery addresses. UC4 remains unpublished.
+
+| Operation | Current request | Guard |
+|---|---|---|
+| Discovery | POST `/v3/search-tweets`, JSON `query` and `order` (`latest` for discovery, `popular` for the tracker's high-reach search) | One page per search. No usable discovery data stops the Harvester before state changes, sentiment or distribution. Tracker retains the separate news ingest and reports an X outage. |
+| Remeasurement | POST `/v3/tweet-info-bulk`, `tweet_links` containing up to 100 string IDs | Ignore inaccessible IDs. Exclude unobserved posts from today's sentiment; a gap over 36 hours resets the trend baseline. |
+| Verification | n8n Header Auth credential restricted to `api.sorsa.io`; use `ApiKey` only in the header | Check the provider's request balance and validity date. At the migration's 120 searches, 481 tracked posts and ten tracker rows, a normal day uses 145 requests. Guard against duplicate runs. |
+
 **8 December 2026, deployed:** Morning News (UC3) verifies batch completeness at triage, rescore and summarisation; a missing item is not a zero. Desk Alerts (UC7) links a successful Telegram message ID to its specific outbox handoff. Handoffs without such a receipt remain unconfirmed. The News draft was preserved separately from the published version. For a maintenance window, exclude rows with non-null `deletedAt` when counting running n8n executions: completed quiet polls can remain soft-deleted with their last persisted status still `running`. See [[Build documents/Divergence Desk]] for the private desk cycle.
 
 **The basic architecture** — Workflow 3 (the news pipeline) runs this sequence on each scheduled morning run:
@@ -102,7 +110,7 @@ This is a reference checklist, **not a sequential step**: create each credential
 |---|---|---|---|
 | Telegram bot | Telegram API | §2.2 (BotFather) | Every workflow's notifications + the §2.5 watchdog |
 | FMP | HTTP Query Auth (`apikey` param) | Copy the key from `.data/config.json` (same one Watchlist / Live Portfolio / skills use) | Workflows 1 (Price Tripwires) + 3 unified (ticker news) |
-| twitterapi.io | Header Auth (`X-API-Key`) | twitterapi.io dashboard — §6.1 | Workflows 4–5 |
+| Sorsa v3 | Header Auth (`ApiKey`), domain `api.sorsa.io` | Sorsa dashboard; credential `Sorsa - X data` | UC5, UC8 and dormant UC4 |
 | OpenRouter | Header Auth (`Authorization: Bearer sk-or-…`) | openrouter.ai — single key, model chosen per request body; set a per-key spend cap | ALL LLM calls since 2026-08-27: W3 triage + re-score (`z-ai/glm-5.2`, ZDR-pinned via `provider: {data_collection: 'deny'}`), W3 story summaries + W5 sentiment (`x-ai/grok-4.6`); slugs per the §2.4 registry cells |
 | Anthropic | Header Auth (`x-api-key`) | console.anthropic.com — **rollback-only since the 2026-08-27 OpenRouter switch** (credential kept in n8n, unused) | Restore by flipping the four registry model cells back to claude-* slugs + the four HTTP nodes' URL/credential |
 | Brave Search | Header Auth (`X-Subscription-Token`) | brave.com/search/api — **paid metered tier** (free 2,000/mo vs ~3,000/mo needed for full ticker+theme daily coverage — verify per-1,000 pricing at upgrade) | Workflow 3 (unified) thematic + per-ticker search channel |
@@ -1463,6 +1471,8 @@ return [{ json: { fname: `${d} ${hm} - News digest - n8n.md`, content: md,
 
 ## 6. Workflow 4 — X Canary (+ shared X setup)
 
+**Historical build.** Do not register the retired provider, top up credits or enable this canary. Use the current X transport above.
+
 Daily provider-health probe for the X stack — 4 nodes, built first because it end-to-end tests credential → search → Telegram before the big workflow investment, then stays on as the canary (silent thin results → loud alert). §6.0–§6.3 are one-time setup shared with Workflow 5. Both **live**.
 
 ### 6.0 Order of work & pre-flight
@@ -1661,6 +1671,8 @@ return ($input.first().json.tweets || []).length === 0 ? [{ json: { text: '⚠�
 ---
 
 ## 7. Workflow 5 — X Harvester
+
+**Historical build.** The original GET URLs, response field names and timing below are superseded. Restore the Sorsa definitions using the current instructions above.
 
 The engine: daily 08:30 pull of every thesis cashtag + curated X terms, engagement-delta trending detection, Grok-4.6-graded sentiment/divergence (OpenRouter since 2026-08-27), dated dashboard in `Daily Intel/`. **Live**, ~$7–15/mo all-in. Registry: `_watchers.md § X Watchers`. Official X API ruled out (cost + no server-side engagement operators) — provider is twitterapi.io.
 
@@ -2280,7 +2292,7 @@ return [{ json: out }];
 | `Referenced node doesn't exist` | A node name ≠ its `$('…')` reference → rename to the exact §7.2 card name |
 | Code node error involving `$json` on line 1 | Wrong mode → set `Run Once for All Items` |
 | Every `Search` item has `tweets: []` | Provider degraded (did the Canary fire?) or query mangled → open one `url` from `Plan`'s output in a browser to eyeball it |
-| 401/403 on twitterapi.io nodes | Header name ≠ provider spec, or key typo → fix the `TwitterAPI-io` credential |
+| 401/403 on Sorsa | Check the `Sorsa - X data` Header Auth credential, `ApiKey` header, allowed domain and account validity. Never paste a key into a workflow expression. |
 | OpenRouter 405 Method Not Allowed | `Sentiment`'s Method left at default `GET` → set **POST** (card 14, first field) |
 | OpenRouter 401 | Credential header must be exactly `Authorization` with value `Bearer sk-or-…` (the word Bearer + space + key) → re-check, re-paste |
 | OpenRouter 4xx | Model string must be an exact OpenRouter slug (`x-ai/grok-4.6` — check the `llm_model` registry cell); body must come via `JSON.stringify($json.llm_body)` |
@@ -2335,7 +2347,7 @@ Procedure (~30–45 min):
 8. **Verify:** n8n opens → workflows present and still published (the DB carries publish state) → run Workflow 1 — Price Tripwires manually — cheapest end-to-end test of credential + HTTP + Telegram.
 9. **Old Mac — decommission the same day:** `pm2 delete n8n` + `launchctl unload -w ~/Library/LaunchAgents/pm2.alexcohen.plist`. **Exactly one machine runs this stack** — two live copies means duplicate Telegram alerts, double API spend, git conflicts on `_Inbox`/dashboard writes, and a forked harvester state.
 
-**Lighter alternative** (no `~/.n8n` copy — sensible if you're changing usernames anyway): export each workflow as JSON (workflow `⋯` → Download) into `_Archive/n8n-workflows/` so they version with the vault, import them on the new machine, and re-paste the credentials by hand (Telegram, FMP, twitterapi.io, OpenRouter, Brave, Voyage, SMTP; the legacy Anthropic one only if rollback matters). Slower, but forces a hardcoded-path audit as you go.
+**Lighter alternative** (no `~/.n8n` copy — sensible if you're changing usernames anyway): export each workflow as JSON (workflow `⋯` → Download) into `_Archive/n8n-workflows/` so they version with the vault, import them on the new machine, and re-paste the credentials by hand (Telegram, FMP, Sorsa, OpenRouter, Brave, Voyage, SMTP; the legacy Anthropic one only if rollback matters). Slower, but forces a hardcoded-path audit as you go.
 
 ### 8.2 Failure modes & resilience
 
@@ -2362,8 +2374,9 @@ Procedure (~30–45 min):
 | 1 | Price Tripwires | daily 07:35 | 0 | **Live** |
 | 2 | Catalyst Reminders | daily 07:30 | 0 | **Live** |
 | 3 | News Sweep (unified: 5 channels × tickers+themes + body pipeline + embeddings dedup + `brief_min` gate + Grok-4.6 brief) | daily 07:20 | ~14–28 | **Live** — §5; v1 superseded 2026-07-20; presentation gate + OpenRouter switch 2026-08-27 |
-| 4 | X Canary | daily 08:00 | ~0 | **Live** — §6.4 |
-| 5 | X Harvester | daily 08:30 | ~7–15 | **Live** — §7.2; dated history in `Daily Intel/`; OpenRouter/Grok-4.6 sentiment since 2026-08-27 |
+| 4 | X Canary | disabled | 0 | Sorsa-compatible, unpublished |
+| 5 | X Harvester | daily 04:30 Sydney | variable | Sorsa v3; Sol/high via the local model server. Dated history in `Daily Intel/`. |
+| 8 | Theme Tracker | daily 07:45 Sydney | variable | Sorsa v3 plus independent news searches |
 | — | Error Watchdog | fires by reference | 0 | **Live** — set as Error Workflow in every workflow |
 
 **Totals:** software $0 (n8n Community, fair-code, internal use) · hard running cost ~$21–43/mo since the 2026-08-27 OpenRouter switch (W3 ~14–28 + W5 ~7–15; was ~$57–115 on Anthropic — the `brief_min` gate cut the digest stage ~75–80% the same day, then GLM-5.2/Grok-4.6 rates cut the remaining LLM lines ~70–85%; Brave is now the single largest line) · ongoing maintenance ~30 min/mo (§8 monthly review).

@@ -39,7 +39,7 @@ Open these accounts before starting. Required = the core vault won't work withou
 | **Obsidian** (obsidian.md) | The app is free; an account is only needed for Obsidian Sync | Free; Sync optional add-on | App ✅ / account ⚪ |
 | **Financial Modeling Prep** (financialmodelingprep.com) | `/numbers`, `/transcript`, Live Portfolio refresh, n8n Workflow 1 | Paid plan with API access | ⚪ strongly recommended |
 | **Anthropic — Console API** (console.anthropic.com) | n8n Workflow 5 LLM layer (+ optional Workflow 3 triage). **Prepaid credits, billed separately from the Claude subscription** | ~$15–35/mo at daily cadence | ⚪ only for Layer 4 |
-| **twitterapi.io** | X/Twitter data for Workflows 4–5 (official X API ruled out — see [[n8n Automations]] §9.1) | ~$2–5/mo, $5 top-ups | ⚪ only for Layer 4 |
+| **Sorsa v3** | X data for UC5 and UC8; see [[n8n Automations]] for the current setup | Request allowance and validity per plan | ⚪ only for Layer 4 |
 | **Telegram** | Alert channel for every n8n workflow | Free | ⚪ only for Layer 4 |
 
 Keep every key you generate in a password manager. §4 says exactly where each one lives on disk; none are committed to git.
@@ -129,7 +129,7 @@ The single most important section. The repo carries everything shareable; three 
 | `.obsidian/workspace.json` (+ mobile/cache) | Open tabs, pane layout | Auto-created when Obsidian opens the vault | Obsidian |
 | `.env`, `*.key`, `credentials.json`, etc. | Secret patterns, defensively ignored | Nothing currently uses them at the vault root | — |
 
-**Secrets that live entirely outside the repo folder** (recreated per machine, never in git): Claude Code login (`~/.claude`), n8n's credential store + SQLite DB (`~/.n8n` — the ONE unrecoverable-if-lost artifact; back it up per [[n8n Automations]] §5, transport by AirDrop/USB only per §5.1), Telegram bot token, twitterapi.io + Anthropic API keys (live only inside n8n credentials).
+**Secrets that live entirely outside the repo folder** (recreated per machine, never in git): Claude Code login (`~/.claude`), n8n's credential store + SQLite DB (`~/.n8n` — the ONE unrecoverable-if-lost artifact; back it up per [[n8n Automations]] §5, transport by AirDrop/USB only per §5.1), Telegram bot token, Sorsa and legacy Anthropic API keys (live only inside n8n credentials).
 
 ### 4.3 Runtime state — let the system create it (NEVER create by hand)
 
@@ -229,7 +229,7 @@ Work through [[n8n Automations]] *in this order* (it is click-level; this guide 
 | 1 | [[n8n Automations]] §1 | Node 22 LTS via nvm, n8n Community Edition (npm, not Docker), pm2 keep-alive + autostart, Mac-sleep `pmset` handling, timezone env | ~45 min |
 | 2 | [[n8n Automations]] §2 | Telegram bot (BotFather), credential store, **Error Watchdog first**, `_Inbox/` deposit contract, ticker-universe extraction | ~1 h |
 | 3 | [[n8n Automations]] §3 | Workflows 1–3: Price Tripwires, Catalyst Reminders, News Sweep | ~1–2 h |
-| 4 | [[n8n Automations]] §9.1–9.2 | twitterapi.io + Anthropic Console accounts, n8n credentials, verification calls (don't skip — §9.2 is the gate that catches provider field-drift) | ~45 min |
+| 4 | [[n8n Automations]] · current X transport | Sorsa account, n8n Header Auth and an isolated discovery/bulk lookup check. Keep UC4 unpublished. | ~45 min |
 | 5 | [[n8n Automations]] §9.3–9.7 | Seed `.data/x_engagement_state.json`, Workflow 4 (X Canary), Workflow 5 (X Harvester, 23 nodes) | ~1.5–2 h |
 | 6 | [[n8n Automations]] §9.8 | Two-week calibration of the trending-engine thresholds | passive |
 
