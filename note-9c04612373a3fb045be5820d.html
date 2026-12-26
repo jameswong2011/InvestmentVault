@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-25 - NET - Cloudflare TEPD Disaggregation Cuts p95 First-Token Time - deep-dive · Notes · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+<link rel="stylesheet" href="note-assets/notes.css">
+
+
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="on">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+<div id="note-library" data-stamp="2026-12-26T22:30:07.875125+11:00" data-warning="">
+
+
+
+
+<p class="library-crumb"><a href="notes.html">Note library</a> / <a href="research-timeline.html">Research timeline</a></p>
+
+<h1>2026-12-25 - NET - Cloudflare TEPD Disaggregation Cuts p95 First-Token Time - deep-dive</h1>
+<p><span class="chip">Ticker: NET</span> <span class="chip">Source type: deep-dive</span> </p>
+<p class="small">Research date: <time datetime="2026-12-25" title="Date recorded in the note">2026-12-25</time></p>
+<p class="small">File modified 25 Dec 2026</p>
+<a class="note-jump" href="#note-connections">Jump to note connections ↓</a>
+<div class="note-layout">
+<aside class="note-map card" id="note-connections" aria-label="Navigation for this note">
+<h2>Research-to-research links</h2>
+
+<section id="links-out" class="library-references">
+<h3>Links from this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-da59ed2b8a86d3505fcf7e65.html">2026-10-28 - NET - Cloudflare Workers AI GLM-5.3 KV Cache Cross-Customer Exposure and SGLang Remediation - news</a></li>
+</ul></details>
+
+
+</section>
+
+
+<section id="backlinks" class="library-references">
+<h3>Backlinks to this note <span class="small">(1)</span></h3>
+
+<details open><summary>Research (1)</summary><ul>
+<li><a href="note-c4c42dc450a80c9e4f5c8325.html">2026-12-25 - Insight Surface Scan</a></li>
+</ul></details>
+
+
+</section>
+
+<p class="small">Links are between notes in this published collection.</p>
+</aside>
+<div class="note-reading">
+
+<section id="research-subjects" class="card research-context"><h2>Linked macro, sector and thesis notes (2)</h2>
+
+
+
+<details open><summary>Sectors (1)</summary>
+<ul><li><a href="note-4a468b7a31ddcddf89f163da.html">Cybersecurity</a> <span class="small">· Linked note cites the research</span></li></ul></details>
+
+<details open><summary>Theses (1)</summary>
+<ul><li><a href="name-NET.html#company-thesis">NET - Cloudflare</a> <span class="small">· Linked both ways</span></li></ul></details>
+</section>
+
+<details class="card note-contents"><summary>Contents (4)</summary>
+<ul><li class="toc-h2"><a href="#s-thesis-delta">Thesis Delta</a></li><li class="toc-h2"><a href="#s-summary">Summary</a></li><li class="toc-h2"><a href="#s-framework-mental-model">Framework / Mental Model</a></li><li class="toc-h2"><a href="#s-contradiction-check">Contradiction Check</a></li></ul></details>
+<article class="note-body" aria-label="Note text"><h2 id="s-thesis-delta">Thesis Delta</h2>
+<p>Consensus, and the vault's own framing in <a href="name-NET.html#company-thesis">NET - Cloudflare</a>, tends to read Workers AI through two lenses: a gross-margin drag from GPU infrastructure (Risk #2, the Outstanding Question on GPU-intensive inference margins) and an edge-inference optionality story served on the in-house Infire engine, with the frontier long-context tier already known to run on open-source engines in disaggregated prefill/decode pools. This Cloudflare engineering post implies a third, cost-side variable that neither lens captures: serving efficiency per GPU on frontier open-weight multimodal models, which Cloudflare says it raised on its DeepSeek-V4.1-Flash-1214 deployment by splitting tokenization and vision encoding out of prefill. In production, p95 time to first token fell 51.9%, from 10.31 seconds to 4.96 seconds, while the deployment processed 24.2% more prompt tokens per second, and four single-GPU encoder replicas support the entire production deployment. Consensus assumes GPU inference cost scales roughly with traffic and model size → this source implies that how the serving pipeline is split, routed and cached can move throughput per GPU and tail latency materially, which bears on whether Workers AI inference is a structurally worsening margin drag. The post gives no cost, price, revenue or margin figure, so the margin read is an inference, and the production comparison carries Cloudflare's own caveat that traffic mix and fleet size varied between the two windows.</p>
+<h2 id="s-summary">Summary</h2>
+<p>Cloudflare's blog post &quot;Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation[quotation omitted]can contribute significantly&quot; to time to first token (TTFT), particularly when large requests compete for tokenization resources. And as frontier models increasingly take multimodal inputs natively (the post names Inkling 2 Small, Gemma 4, DeepSeek-V4.1-Flash-1214 and GLM 5.4), multimodal preprocessing and vision encoders compete with the language model for GPU resources, reducing memory available for the KV cache and potentially causing out-of-memory errors on large inputs. Cloudflare's answer, tokenize-encode-prefill-decode (TEPD) disaggregation, separates tokenization and vision encoding into independently scalable services. It says it will apply the architecture to all models on the service, and initially implemented and benchmarked it on DeepSeek-V4.1-Flash-1214.</p>
+<p>The mechanism has four parts. A tokenizer service, running entirely on CPUs and built on vLLM's <code>launch render</code> entrypoint, produces the full token sequence before a prefill GPU is chosen. A custom Rust load balancer then uses that exact sequence to compute KV cache page hashes and asks a new Rust service, KV Lookup, for the longest cached prefix on each prefill GPU (L1/L2) and in Mooncake, the distributed KV cache (L3). Because the load balancer can reproduce DeepSeek's image sizing from the image header alone, it can decide the KV cache hit before calling the encoder, and skip re-encoding images fully covered by a reusable prefix. The encoder service runs vLLM in <code>--mm-encoder-only</code> mode on dedicated GPUs and transfers vision embeddings directly into the selected prefill pod's GPU memory over Mooncake RDMA, while a metadata-only request goes to prefill and decode so those pods neither re-tokenize nor re-preprocess images. The post frames the gains as parallelism across pods, independent scaling of each pool, precise KV cache-aware routing without session affinity hints, and skipped redundant image work on cached requests.</p>
+<p>The results come in three benchmark settings and one production comparison, all on DeepSeek-V4.1-Flash-1214. Tokenizer throughput on CPUs scaled nearly linearly, from 5.25 million input tokens per second on one replica to 29.13 million on six, but disaggregated tokenization was not free on very long prompts: for million-token prompts at 4.5 requests per second, p50 TTFT rose from 1.01 seconds with local tokenization to 1.43 seconds with two renderers. In the encoder benchmark, with a warm KV cache, TEPD delivered 2.3x the request throughput of PD at four concurrent requests and 4.2x at 32 (3.1x per active GPU), and p90 TTFT fell 84%, from 3.16 seconds to 0.49 seconds. KV cache-aware routing on the QuALITY benchmark raised the GPU cache hit rate from 58.2% to 87.3% and cut engine queue time by 84%, while p50 TTFT was unchanged. In production, after DeepSeek-V4.1-Flash-1214 traffic moved to TEPD, p50 TTFT dropped below one second, p95 TTFT fell 51.9%, prompt tokens per second rose 24.2%, and p99 prefill-queue wait fell from 4.43 to 2.20 seconds; Cloudflare skipped 92.36% of encodings for multimodal requests whose prefixes were already cached. The production windows are December 9-10, TEPD handled 0.8% of requests before cutover and about 89% after, and &quot;Traffic mix and fleet size varied between the two windows.&quot;</p>
+<p>Cloudflare says it will disaggregate tokenization and encoding, where applicable, for the rest of its catalog &quot;over the coming weeks&quot;. It is working on upstream vLLM patches for scheduling and Mooncake L3 cache loading, working with the SGLang team to upstream the changes needed for TEPD in that engine, and plans to write about further load-balancing changes inspired by DeepInfer. The post is a first-party engineering account; none of its benchmarks is independently verified in the source, and it reports no financial metric.</p>
+<h2 id="s-framework-mental-model">Framework / Mental Model</h2>
+<p><strong>Name.</strong> Tokenize-encode-prefill-decode (TEPD) disaggregation: an extension of prefill-decode (PD) disaggregation that pulls tokenization and vision encoding out of the prefill pod into separately scalable services.</p>
+<p><strong>Components.</strong></p>
+<ul>
+<li><strong>Tokenizer service (CPU only).</strong> Runs vLLM's <code>launch render</code> entrypoint, which does chat templating and tokenization without loading model weights or starting an inference engine, so tokenization stays consistent with vLLM as it evolves. Returns the complete token-ID sequence plus the positions and lengths of image placeholders. For DeepSeek-V4.1-Flash-1214, image grid dimensions come from the image header via the model's sizing algorithm reproduced in the load balancer, without decoding pixels.</li>
+<li><strong>Encoder service (dedicated GPUs).</strong> Runs vLLM in <code>--mm-encoder-only</code> mode. DeepSeek's vision transformer is self-contained, so it can run without loading the language model. Embeddings go directly to the chosen prefill pod's GPU memory through vLLM's Encoder Cache (EC) Connector and Mooncake RDMA, keyed by a unique transfer ID per image.</li>
+<li><strong>Prefill and decode pools.</strong> Unchanged in role from PD, but they receive a metadata-only request (token IDs, image positions, image transfer information), so they do not repeat tokenization or image preprocessing, and prefill can start loading cached KV pages and processing the prompt before every image has finished encoding.</li>
+<li><strong>Load balancer (Rust).</strong> Orchestrates all four stages, computes image grid sizes, reproduces vLLM's page-hashing algorithm, and chooses the prefill GPU.</li>
+<li><strong>KV Lookup (Rust).</strong> An eventually consistent index of cached pages, built by subscribing to ZeroMQ events that vLLM and Mooncake publish as pages are added and removed. Returns the cached-prefix length on each GPU and in Mooncake.</li>
+<li><strong>Cache tiers.</strong> L1 and L2 are GPU memory and host DRAM on individual prefill pods, reusable only by routing to the pod that holds the pages. L3 is Mooncake, retrievable by any prefill pod but copied over the network into GPU memory. Separately, an image metadata cache avoids re-resizing and re-normalizing an image, and an image embeddings cache avoids re-running the vision encoder.</li>
+</ul>
+<p><strong>Methodology: how a request is routed.</strong> Estimate prefill time on each pod from the exact prompt length and the predicted cache hits for each GPU. Inspired by DeepInfer, the estimate accounts for cached tokens to load from Mooncake, uncached tokens, the quadratic cost of attention over the context length, scheduler step overhead based on batch size, and requests already in the prefill queue. Comparing these costs is meant to minimize per-request TTFT, distribute work evenly and avoid queues building inside individual prefill pods. Images fully covered by a reusable KV prefix are not re-encoded; the rest are dispatched to the encoder in parallel. If KV Lookup's eventually consistent view wrongly predicted a hit (for example a prefix evicted after the decision to skip encoding), the prefill pod detects the missing embedding and fails fast, and the load balancer retries with a more up-to-date view.</p>
+<p><strong>Problems the design targets in monolithic inference.</strong> Request queueing behind a single tokenizer worker, the default in most open-source engines such as vLLM; GPU memory reserved for an encoder that is mostly idle on average because large multimodal requests arrive sporadically; failure isolation, since a fatal image-processing failure can take a whole prefill pod out of service and restarting prefill pods &quot;can take several minutes&quot;; and scaling, since scaling one stage in a coupled pod means scaling all of them, including expensive prefill GPUs.</p>
+<h2 id="s-contradiction-check">Contradiction Check</h2>
+<ul>
+<li><strong><a href="name-NET.html#company-thesis">NET - Cloudflare</a> Outstanding Question, &quot;How does gross margin trajectory evolve as GPU-intensive inference workloads grow as a proportion of revenue?&quot; and Risk #2 (gross margin trajectory).</strong> The question treats GPU infrastructure as a structural headwind to the 70% gross-margin floor. A 24.2% rise in prompt tokens per second in production, and 3.1x request throughput per active GPU at 32 concurrent requests in the encoder benchmark, point to more inference work per GPU on this model, which would ease cost per token if the gain holds [inference]. Against that, the post discloses no GPU count for the production fleet, no cost, no price and no utilisation, the benchmark's TEPD setup adds four encoder GPUs, and the production windows differed in traffic mix and fleet size. Directionally supportive of unit economics, not evidence on margin.</li>
+<li><strong><a href="name-NET.html#company-thesis">NET - Cloudflare</a> §Business Model &amp; Product Description, Workers AI (&quot;the moat is distribution and bundling, not engine IP&quot;).</strong> Consistent, and arguably reinforced: the gains are built on vLLM entrypoints and connectors, Mooncake, and patches submitted upstream, with SGLang support planned upstream. The engineering is real, but much of it is shared with open-source engines, so it is not obviously proprietary. The custom Rust load balancer and KV Lookup are Cloudflare's own by the post's description.</li>
+<li><strong><a href="name-NET.html#company-thesis">NET - Cloudflare</a> §Industry Context, AI Inference (&quot;Cloudflare targets the latter&quot;, lightweight latency-sensitive inference) and the Outstanding Question on whether edge GPU investment becomes stranded if inference re-centralizes.</strong> The deployment described is frontier open-weight multimodal serving with H200 prefill and decode pods, Mooncake RDMA and million-token prompt tests, which reads as data-centre-style serving rather than small edge models [inference]. As the Oct 28 note observed, this cuts both ways: it shows Workers AI competing for heavier open-model workloads, and it does not settle whether those workloads need edge placement.</li>
+<li><strong><a href="name-NET.html#company-thesis">NET - Cloudflare</a> Risk #10 (reliability) and Risk #12 (AI-serving tenant isolation).</strong> The post describes failure isolation as a design goal: a fatal image-processing failure in a monolithic pod &quot;can take an entire prefill pod out of service&quot;, observed &quot;when deploying new encoder implementations when novel model architectures are first released&quot;, and prefill restarts take several minutes. Separating the encoder is presented as containing that. It also describes a leak in vLLM's Mooncake EC Connector, where embeddings from a request that timed out could remain in the 4 GiB buffer indefinitely until the GPU could not accept new image requests, fixed by an upstream submission. Neither is reported as a customer-facing incident, and the post says nothing about tenant isolation or KV cache confidentiality, so Risk #12 is untouched.</li>
+<li><strong><a href="name-NET.html#company-thesis">NET - Cloudflare</a> §Bear Case, &quot;Large customers can route traffic to Cloudflare for reliability while keeping expensive inference on another provider&quot;.</strong> Lower tail latency and higher throughput could make Workers AI more competitive for inference that customers might otherwise keep elsewhere [inference], but the post gives no customer, usage or pricing evidence, so the bear point is neither confirmed nor challenged.</li>
+<li><strong>Conviction triggers.</strong> The thesis states that NET has no <code>## Conviction Triggers</code>. No conviction or status change is proposed.</li>
+<li><strong>Other book names.</strong> No material read-through to NBIS, PANW, MRVL, 000660 or ANT. The H200 GPUs named in the benchmarks are hardware used in tests, not a vendor disclosure.</li>
+<li><strong>Mental models.</strong> Not assessed against the vault's mental-model files in this draft.</li>
+</ul>
+</article></div>
+</div>
+
+<p class="library-stamp">Indexed 26 Dec 2026 at 22:30 AEDT · Website snapshot refreshes daily.</p>
+
+</div>
+
+  <footer class="note">A read-only copy of a private research desk, updated 26 Dec 2026 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>
