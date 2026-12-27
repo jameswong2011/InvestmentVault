@@ -417,6 +417,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: House passed S.6088 331-0 (unsigned as of 23 Dec KST); MOFCOM warned of countermeasures; unconfirmed FT report of NDRC DUV/spare-parts check at CXMT/YMTC
 - [[Research/2026-12-24 - 000660 - SK Hynix Sinks 6 Percent on 331-0 China Chip Bill - news]] — TIKR 22 Dec: House 331-0 China chip bill passage (unsigned) and Dec 31 Wuxi/Dalian licence expiry context
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
+- [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]] — Cloud News 26 Dec relaying Hankyung: Samsung reportedly plans >₩20T and up to 160,000 wafers/month for HBM4E, 30–40K of it converted from P3 conventional DRAM (unconfirmed); TrendForce separately sees 2027 HBM revenue share Samsung 40% vs SK hynix 32%
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
 
 ## Log
 ### 2026-12-25
@@ -665,3 +667,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]]: House passed S.6088 331–0 (unsigned as of 23 Dec KST) while MOFCOM warned of countermeasures and unconfirmed FT report cites NDRC DUV audit — CXMT containment tailwind vs China retaliation risk; new Risks bullet — conviction unchanged (low).
 - [[Research/2026-12-24 - 000660 - SK Hynix Sinks 6 Percent on 331-0 China Chip Bill - news]]: House 331–0 China chip bill (unsigned) reinforces US containment posture; peer-driven read-through only — Log/RR only — conviction unchanged (low).
 - Cross-thesis signal via [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]: 2027 DRAM tightness behind Micron's sold-out pricing read challenged by 000660-sourced TrendForce outlook (via Tom's Hardware) projecting improving 2027 DRAM supply and 32GB DDR5 RDIMM −38% spot as BIS remote-access rules squeeze CSP demand. Review §Risks/§Bear Case.
+
+### 2026-12-27
+- [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]]: TrendForce has Micron's HBM revenue share at 23% in 2027 (21% in 2026); P3 conversion would tighten conventional DRAM — conviction unchanged.
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: context only: the licence question concerns Korean-owned China fabs — conviction unchanged.

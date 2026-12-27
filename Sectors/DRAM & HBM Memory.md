@@ -546,6 +546,8 @@ For the full SK hynix position we give more weight to committed bits actually ta
 
 **DDR5 chip spot joins the correction (2026-12-25):** TrendForce's 23 Dec survey puts DDR5 2Gx8 spot down 16% since early December, against the 4% early-December slip logged a day earlier, as sellers clear year-end inventory and buyers wait. Longer contracts and falling spot can coexist until renewals, so contract prints remain the test [web: trendforce.com, finance.biggo.com] ([[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]]).
 
+**The 2027 HBM crossover reaches revenue forecasts (2026-12-27):** TrendForce sees Samsung's HBM revenue share rising from 34% in 2026 to 40% in 2027 while SK hynix falls from 45% to 32% and Micron edges from 21% to 23% [web: trendforce.com]. Hankyung separately reports a Samsung HBM4E plan of up to 160,000 wafers a month, including 30,000–40,000 converted from conventional DRAM at P3; Samsung has not confirmed it, and the first P5 phase is targeted for 1H 2028 [1×: Hankyung via cloudnews.tech]. If the conversion happens, it tightens conventional DRAM before new fab supply arrives ([[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]]). Probe cards are a further gate on shipments, with lead times above one year at SK hynix [1×: vlsi.kr] ([[Research/2026-12-27 - 000660 FORM - SK Hynix Qualifies Korean HBM Probe Card Makers as FormFactor Lead Times Pass a Year - deep-dive]]).
+
 ## Memory Tier Architecture (2026-2030)
 
 ```
@@ -970,6 +972,9 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
 - [[Research/2026-12-25 - 000660 - US and China Extend Trade Truce to July 2027 - news]] — SiliconANGLE 23 Dec: US–China tariff and rare-earth truce extended six months to 10 July; does not settle S.6088; predates Trump's 24 Dec statement that he will sign
 - [[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]] — Man Group 2027 outlook (early Dec, undated): hyperscaler capex expectations 'appear to have peaked' and look biased to the downside in 2027; an expectations call, not a forecast that spending falls
+- [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]] — Cloud News 26 Dec relaying Hankyung: Samsung reportedly plans >₩20T and up to 160,000 wafers/month for HBM4E, 30–40K of it converted from P3 conventional DRAM (unconfirmed); TrendForce separately sees 2027 HBM revenue share Samsung 40% vs SK hynix 32%
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
+- [[Research/2026-12-27 - 000660 FORM - SK Hynix Qualifies Korean HBM Probe Card Makers as FormFactor Lead Times Pass a Year - deep-dive]] — VLSI Korea 26 Dec: SK hynix is qualifying TSE, Micro2Nano and PMT for HBM probe cards after overseas lead times passed one year; FormFactor still >80% of supply (industry est.), meaningful Korean volume 2028 at the earliest
 
 ## Related Sectors and Macro
 
@@ -1532,3 +1537,8 @@ The DRAM/HBM sector owns the top two tiers (HBM + DDR5). Pricing power, gross ma
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]]: §Investor Heuristics updated — DDR5 chip spot −16% in December while NAND wafers steady.
 - [[Research/2026-12-25 - 000660 - US and China Extend Trade Truce to July 2027 - news]]: truce extended without settling S.6088.
 - [[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]]: hyperscaler capex expectations seen peaking.
+
+### 2026-12-27
+- [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]]: §Investor Heuristics updated: HBM revenue-share crossover and P3 conversion.
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: non-renewal is a graded outcome: batch approvals remain possible.
+- [[Research/2026-12-27 - 000660 FORM - SK Hynix Qualifies Korean HBM Probe Card Makers as FormFactor Lead Times Pass a Year - deep-dive]]: probe cards are a test-side gate on HBM shipments.

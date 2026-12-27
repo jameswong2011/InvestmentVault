@@ -409,6 +409,7 @@ The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previousl
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: Dutch trade minister in Washington 9–10 Dec to stop the MATCH Act; vote expected mid-December; scope covers allied toolmakers' China sales and installed-base servicing (ASML DUV most exposed) [2 sources: Reuters, NL Times]
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: S.6088 passed Senate (20 Dec) & House 331-0 (21 Dec, signing unconfirmed as of 23 Dec KST); MOFCOM warned 22 Dec of countermeasures (unnamed); unconfirmed FT report of NDRC DUV/spare-parts check at CXMT/YMTC
 - [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]] — Longbridge/Wallstreetcn 24 Dec relaying SemiAnalysis (second-hand): 25–50% of ~362K Nvidia GPUs at 13 Southeast Asian sites may reach the open market in Q1 2027, related quotes 15–30% below new builds; allied equipment vendors more exposed than US peers
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
 
 ## Log
 ### 2026-12-25
@@ -763,3 +764,6 @@ The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previousl
 - December price/earnings audit: <22× numerical CLOSE limb met on cited FY27 estimates; sector-derating and NTM-basis check outstanding — high conviction retained pending review.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: MATCH Act vote expected mid-December with installed-base servicing in scope — dated event risk for the China exposure; no trigger touched before a vote — conviction unchanged.
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]]: S.6088 passed House 331–0 (signing unconfirmed as of 23 Dec KST); MOFCOM warned of countermeasures (unnamed) and unconfirmed FT report cites NDRC DUV audit — updated MATCH Act Catalysts bullet; China-revenue LOW leg not yet fired — conviction unchanged (high).
+
+### 2026-12-27
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: context only: a lapse would slow tool deliveries to Wuxi, Dalian and Xi'an; no revenue figure given — conviction unchanged.

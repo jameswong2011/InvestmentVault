@@ -1,30 +1,29 @@
 ---
 publish: false
-date: 2026-12-25
+date: 2026-12-27
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-25
+# Hot Cache — 2026-12-27
 
 
 ## Active Research Thread
 
-2026-12-25: active-book surface scan (vs 24 Dec) — 000660 moved up: DDR5 2Gx8 spot −16% in December and a $10B outside fund; NBIS gains a second-hand Southeast Asian GPU resale channel on top of the unchanged Vineland deadline; BTC short, ANT lock-up and MRVL carried unchanged. Next: `$stress-test 000660`. [[Research/2026-12-25 - Insight Surface Scan]]
+2026-12-27: refreshed catalyst calendar — next 14 days = 7 windows, no earnings; 2 no-catalyst theses (IQE, CBRS). Book week still 27–28 Jan; Kioxia to 29 Jan; LPKF 24 Mar inside the window.
 
 ## Latest Sync
 
-- **000660**: signing now stated intent, truce extended, DDR5 spot −16%, $10B outside fund — Risks — unchanged (low)
-- **NBIS**: forced Southeast Asian GPU resale could weaken 1H27 rental quotes (second-hand) — Risks — unchanged (medium)
-- **NET**: TEPD cut p95 first-token time 51.9%; no margin data — Business Model — unchanged (medium)
-- **ANT**: Class F control mechanics; OSS Scanner is free, not revenue — Key Metrics, Bull Case — unchanged (medium)
-- **PANW / MRVL**: Log-only read-across — unchanged (medium)
-- **Non-held (NVDA, AMAT, LRCX, KLA, MU, SNDK)**: Log-only — unchanged
-- **Sectors** (6: 3 Tier A, 3 Tier B) & **Macro** (2: 1 Tier A, 1 Tier B) updated; batch `sync-2026-12-25-170523`.
+- **000660**: 2027 HBM revenue-share crossover (TrendForce 32% vs 40%), 31 Dec licence row corrected, probe-card gate — Risks, Catalysts — unchanged (low)
+- **NBIS**: SB Energy IPO pause, softer B200 price, S.6088 rules pending, GPU collateral untested — Risks — unchanged (medium)
+- **NET**: agents only 1% of verified bot requests — Insights — unchanged (medium)
+- **MRVL / ANT**: Log-only — unchanged (medium)
+- **FORM** (not held): SK hynix second-sourcing contradicts Insight #2 — unchanged
+- **Other non-held (14)**: Log-only — unchanged
+- **Sectors** (10) & **Macro** (6) updated; batch `sync-2026-12-27-170324`.
 
 ## Sync Archive
 
-<!-- 2026-12-25 (sync-2026-12-25-170523): hot-md-contract steps 1-2 applied (dropped oldest Sync Archive entry and oldest *Previous*); soft cap still exceeded, under 10k hard cap. -->
-
+- 2026-12-25 (sync-2026-12-25-170523): 9 notes to 12 theses, 6 sectors, 2 macro; conviction unchanged.
 
 ## Recent Conviction Changes
 
@@ -186,6 +185,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 
 - [[CBRS - Cerebras Systems]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-20)
+- [[IQE - IQE]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-27)
 
 - 2026-12-18 (surface): (1) Does MU's blended DRAM +~10% hide a server-DRAM contract decline, and what drove 000660 −25.7% vs SMH in a week? (2) Is ANT's ~$17B Nvidia debt recourse to Anthropic PBC (LOW #2)? (3) Do NET/PANW officer sales signal broader insider supply? [[Research/2026-12-18 - Insight Surface Scan]]
 
@@ -197,18 +197,15 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 - **[surface 2026-12-14] Full-position tests with no written rule**: (1) Does MU FQ1 (18 Dec) show server DRAM contract prices still rising, or does it start to close 000660's ~₩5T cushion (₩60T size-recheck rule)? (2) ANT February unlock: ~1.6B (thesis) vs ~1.77B (TIKR) — reconcile against the 424B4 and draft a supply trigger. (3) Does Russell entry add to the ~$12.7B Nasdaq-100 bid? (4) Is NBIS in Nvidia's 'regional cloud provider' title-retention scope? [[Research/2026-12-14 - Insight Surface Scan]]
 
-- [[LPKF - LPKF Laser & Electronics]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-13). Next company date is the 24 Mar 2027 annual report, eleven days outside the window, and the Jun-Oct 2026 order tests are already past.
+- [[LPKF - LPKF Laser & Electronics]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-13). The 24 Mar 2027 FY2026 report (Quartr 760396) is now inside the window; the Jun–Oct 2026 LIDE order tests are already past, so the print does not match a written threshold.
 
-- **[sync 2026-12-12] Touches, none fired**: (1) Is NBIS inside Nvidia's "regional cloud provider" scope, and at what Rubin rental rate/term? (2) Does Nscale fund Monarch by February 2027 or does Anthropic re-source? (3) ANT February unlock: ~1.6B by 2 Feb (thesis) vs ~1.77B around earnings (TIKR)? (4) Trainium4 HBM split and price between SK hynix and Samsung; does Micron show 2027–28 HBM commitments on 17 Dec?
-
-- **[surface 2026-12-11] Vendor backstops and founder control**: (1) Do Broadcom's ~$50B lease-end guarantees cover the lessors on ANT's ~$161.2B TPU finance leases, and with what caps? (2) Does NET founders' voting power fall below 50% after Zatlyn's 26% sale and the 9 Dec Two-Thirds ruling? (3) Can MRVL's 'custom triples in 2028' coexist with Broadcom's trimmed 2028 outlook? [theses: ANT, NBIS, NET, MRVL]
+- **[sync 2026-12-12] Touches, none fired** (15 days old) — see [[Theses/NBIS - Nebius Group]], [[Theses/ANT - Anthropic]], [[Theses/000660 - SK Hynix]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions.
+- **[surface 2026-12-11] Vendor backstops and founder control** (16 days old) — see [[Theses/ANT - Anthropic]], [[Theses/NET - Cloudflare]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions. [theses: ANT, NBIS, NET, MRVL]
 - SAIL: Do AI-suite renewals retain the price uplift? Do auditors accept bundled alternatives?
-
-- **[sync 2026-12-09] Touches, none fired**: ANT Q4 compute ≤50% with SpaceX ~$9.3B/qtr? CXMT ≥50% HBM3E yield + repeat customers by Q2 2027 (000660 CLOSE 1)? Marvell AEC hyperscaler qual after Q1 2027 GA (CRDO LOW)?
-- **[surface 2026-12-09] Book rules gap**: (1) What HIGH/LOW/CLOSE governs the Full BTC short (custody/insurance terms, coin-denominated net creations, squeeze level)? (2) Do NBIS contract renewals follow Crusoe list (+10–26%) or SemiAnalysis contract (−10%), and is ANT the price-setter? (3) Does NET's R2 +23% signal pricing power or a withdrawn subsidy? [theses: BTC-CRYPTO, NBIS, ANT, NET]
-- **[sync 2026-12-08] Filing, financing, China caps**: (1) Does Nvidia file the 10-Q by 9 Dec without restatement, and what does it say about the Taiwan controlled-product re-check? (2) How much of NBIS's $40–45B 2027 plan is prepayment/ABS-funded after BI's −40% financing-led cut? (3) Does MATCH pass in the blanket DUV + TSV form, and does SK hynix disclose a Wuxi node plan or Solidigm IPO date? (4) Does Marvell say anything on Cloudlight's future?- **NBIS event sweep (2026-12-07):** Gili says the Q3 slips are not structural and the path is months or weeks, with no active-MW figure against the LOW >20% and CLOSE >30% power legs. Nick restates Meta's up-to-$15B purchase commitment at pre-agreed prices (CLOSE is an amendment down or a failure to draw) and describes 2027 funding as prepayments plus asset-backed financing of the Microsoft and Meta contracts, not as GPU-collateral debt. UBS the next day: no NVIDIA guarantees, backstops or revenue share. Test = `$transcript NBIS --event 821452` and `$transcript NBIS --event 821453`. [theses: NBIS, CRWV, NVDA]
-- **MRVL event sweep (2026-12-07):** Murphy is moving dedicated UALink switch silicon onto Ethernet and says UALink may persist as a protocol over Ethernet (CLOSE leg 4 is UALink winning ≥50% of CY28 rack commitments and the XConn/ESUN hedge failing). The Google warrant is unvested at quarter-end; Trainium units and a Celestial tape-out date are absent; Celestial CPO is described with orders and a path to a $1B run-rate next year. Lumentum exchange is 4.5 shares, close targeted by end-2027. Test = `$transcript MRVL --event 740045`. [theses: MRVL, LITE]
-- **CRWV event sweep (2026-12-07):** Agrawal says the 2025 interruptible $6B NVIDIA capacity contract was fully interrupted and reallocated, and that there are no current data-center capacity backstops. Hopper and Ampere re-contracting is described at 30–50% higher ASP than the first contracts (HIGH re-rent leg is a named Hopper cluster at >70% of the original rate). Test = `$transcript CRWV --event 808358`. [theses: CRWV, NBIS, NVDA]
+- **[sync 2026-12-09] Touches, none fired** (18 days old) — see [[Theses/ANT - Anthropic]], [[Theses/000660 - SK Hynix]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions.
+- **[surface 2026-12-09] Book rules gap** (18 days old) — see [[Theses/BTC-CRYPTO - Bitcoin & Digital Assets]], [[Theses/NBIS - Nebius Group]], [[Theses/NET - Cloudflare]] §Outstanding Questions. [theses: BTC-CRYPTO, NBIS, ANT, NET]
+- **[sync 2026-12-08] Filing, financing, China caps** (19 days old) — see [[Theses/NVDA - Nvidia]], [[Theses/NBIS - Nebius Group]], [[Theses/000660 - SK Hynix]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions.
+- NBIS / MRVL / CRWV event-sweep questions (2026-12-07 cohort, 20 days old) — see [[Theses/NBIS - Nebius Group]], [[Theses/MRVL - Marvell Technology]], [[Theses/CRWV - CoreWeave]] §Outstanding Questions. [theses: NBIS, MRVL, CRWV, LITE, NVDA]
 - ANT questions (2026-12-05 cohort, 15 days old) — see [[Theses/ANT - Anthropic]], [[Theses/SPCX - SpaceX]], [[Theses/NVDA - Nvidia]], [[Theses/NBIS - Nebius Group]], [[Theses/000660 - SK Hynix]], [[Theses/NET - Cloudflare]], [[Theses/PANW - Palo Alto Networks]], [[Theses/BTC-CRYPTO - Bitcoin & Digital Assets]] §Outstanding Questions.
 
 - STX / BSP questions (2026-12-02 cohort, 18 days old) — see [[Theses/STX - Seagate Technology]], [[Theses/SNDK - SanDisk]], [[Theses/285A - Kioxia]], [[Theses/PSTG - Pure Storage]], [[Theses/BSP - Bending Spoons]] §Outstanding Questions.
@@ -348,21 +345,21 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 143-151. **$catalyst reignition questions** (2026-08-30 cohort, 94 days old; compressed 2026-12-02) — see [[Theses/SHOP - Shopify]], [[Theses/WTC - WiseTech Global]], [[Theses/APP - AppLovin]], [[Theses/SPOT - Spotify]], [[Theses/DE - John Deere]], [[Theses/CCJ - Cameco]], [[Theses/ISRG - Intuitive Surgical]], [[Theses/STNG - Scorpio Tankers]] §Outstanding Questions.
 
 <!-- surface 2026-11-05 soft-cap: older Open Questions cohorts pointer-compressed -->
-- 000660 questions (2026-10-20 cohort, 16 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- NBIS questions (2026-10-20 cohort, 16 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- PLTR questions (2026-10-20 cohort, 16 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- 2454 questions (2026-10-19 cohort, 16 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- 000660 questions (2026-10-13 cohort, 21 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- 000660 questions (2026-10-14 cohort, 21 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- portfolio questions (2026-10-11 cohort, 25 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- portfolio questions (2026-10-09 cohort, 21 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- portfolio questions (2026-10-09 cohort, 27 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
+- 000660 questions (2026-10-20 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- NBIS questions (2026-10-20 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- PLTR questions (2026-10-20 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- 2454 questions (2026-10-19 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- 000660 questions (2026-10-13 cohort, 21 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- 000660 questions (2026-10-14 cohort, 21 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- portfolio questions (2026-10-11 cohort, 25 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- portfolio questions (2026-10-09 cohort, 21 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- portfolio questions (2026-10-09 cohort, 27 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
 - SPCX questions (2026-10-08 cohort, 28 days old) — see [[Theses/SPCX - SpaceX]] §Outstanding Questions / prior surface notes.
-- portfolio questions (2026-09-28 cohort, 16 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- NBIS questions (2026-09-24 cohort, 41 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
-- SPCX questions (2026-09-24 cohort, 28 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
+- portfolio questions (2026-09-28 cohort, 16 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- NBIS questions (2026-09-24 cohort, 41 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
+- SPCX questions (2026-09-24 cohort, 28 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
 - PSTG questions (2026-10-04 cohort, 32 days old) — see [[Theses/PSTG - Pure Storage]] §Outstanding Questions / prior surface notes.
-- portfolio questions (2026-09-09 cohort, 43 days old) — see relevant thesis §Outstanding Questions §Outstanding Questions / prior surface notes.
+- portfolio questions (2026-09-09 cohort, 43 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
 
 
 ## Portfolio Snapshot

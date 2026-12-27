@@ -458,6 +458,9 @@ Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note�
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]] — ad-hoc-news 18 Dec: CoreWeave completed a $4.3B investment-grade financing line, easing sector funding concerns
 - [[Research/2026-12-24 - CRWV NBIS NVDA - Nvidia Halts Its Pledge to Buy CoreWeave Unsold Capacity - news]] — The Inference 22–23 Dec (citing NYT): Nvidia halted CoreWeave unsold-capacity pledge (CFO 1 Dec) and refused extra long-term financing; ~$11B 2027 maturities, Q3 interest $846M vs $207M op inc, Q4 interest guide $1.05–1.15B, $47B text debt vs $66.22B Q3'26 SEC series (unreconciled)
 - [[Research/2026-12-24 - NVDA NBIS CRWV - Nvidia Plan to Own and Rent AI Systems Where End Use Is in Doubt - news]] — Invezz 23 Dec: Huang narrowed rent-not-sell to 'wherever there are questions' on end use; covered neoclouds undisclosed
+- [[Research/2026-12-27 - NBIS NVDA CRWV - SoftBank Pauses SB Energy IPO and Tests the 500 Billion Ohio Campus - news]] — Bloomberg via The Edge Malaysia 25 Dec: SoftBank puts SB Energy's IPO on hold; Nvidia's up-to-$105B backstop hinges on financing and completing the ~$500B Ohio campus; planned 90% debt / 10% equity
+- [[Research/2026-12-27 - NBIS CRWV NVDA - CoreWeave Says 2027 Demand Is 10x Spare Supply as B200 Offtake Falls to 4.17 - news]] — 456X Evening Brief 25 Dec: CoreWeave cites 10x demand for spare 2027 capacity (remark dates from its Q3 call) while a one-year B200 offtake price fell from a $5.5 peak to $4.17 [1×, unnamed supply-chain source, unit not given]
+- [[Research/2026-12-27 - NBIS NVDA CRWV - Export Curbs Leave Used Nvidia Servers Unsold and Test GPU Collateral - news]] — Tom's Hardware and TechSpot 24 Dec (from the Guardian): export curbs leave US resellers holding ready-to-ship Nvidia servers; ~$1B-a-year resale market is a thin test of $25–50B GPU fleets; no price decline reported
 
 ## Log
 ### 2026-12-24
@@ -847,3 +850,8 @@ Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note�
 - [[Research/2026-12-21 - NBIS - CLT1 Permits Cleared and Cloudflare Tie-Up - News]]: CoreWeave's completed $4.3B investment-grade financing line is cited as easing AI-cloud funding concerns — sector funding sentiment only, no operating data — augmented target — conviction unchanged.
 - [[Research/2026-12-24 - CRWV NBIS NVDA - Nvidia Halts Its Pledge to Buy CoreWeave Unsold Capacity - news]]: Nvidia halted CoreWeave's unsold-capacity backstop and refused extra long-term financing [1×: NYT via theinference.org] ahead of ~$11B 2027 maturities (Q3 interest $846M vs $207M op inc) — updated Risks bullet; no LOW/CLOSE leg fired (no rating/covenant event) — conviction unchanged (medium).
 - [[Research/2026-12-24 - NVDA NBIS CRWV - Nvidia Plan to Own and Rent AI Systems Where End Use Is in Doubt - news]]: Huang narrowed rent-not-sell to 'wherever there are questions' on end use [1×: Invezz]; CRWV scope undisclosed — new Risks bullet — conviction unchanged (medium).
+
+### 2026-12-27
+- [[Research/2026-12-27 - NBIS NVDA CRWV - SoftBank Pauses SB Energy IPO and Tests the 500 Billion Ohio Campus - news]]: sector financing stress at a peer project; no CoreWeave datapoint — conviction unchanged.
+- [[Research/2026-12-27 - NBIS CRWV NVDA - CoreWeave Says 2027 Demand Is 10x Spare Supply as B200 Offtake Falls to 4.17 - news]]: demand claim repeats the Q3 call; short-tenor B200 price is weaker, so financing and delivery remain the tests — conviction unchanged.
+- [[Research/2026-12-27 - NBIS NVDA CRWV - Export Curbs Leave Used Nvidia Servers Unsold and Test GPU Collateral - news]]: GPU-collateral value is untested at fleet scale; no price fall reported — conviction unchanged.

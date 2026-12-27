@@ -202,6 +202,7 @@ Coverage gap: no Micron thesis exists despite MU being load-bearing across every
 - [[Research/2026-12-24 - 000660 MU - Samsung and SK Hynix Extend Memory Supply Deals to Seven Years - news]] — Seoul Economic Daily 23 Dec: Samsung/SK hynix extending Big Tech LTAs to 7 yrs (to 2033); Micron 18 Dec filing RPO $172B (+28% q/q), 7-yr recognition, deposits 2028–2033
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (TrendForce secondary report): mild 2027 NAND oversupply, 1H27 NAND contract drop, improving 2027 DRAM supply on BIS remote-access CSP squeeze, 32GB DDR5 RDIMM −38% spot
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
+- [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]] — Cloud News 26 Dec relaying Hankyung: Samsung reportedly plans >₩20T and up to 160,000 wafers/month for HBM4E, 30–40K of it converted from P3 conventional DRAM (unconfirmed); TrendForce separately sees 2027 HBM revenue share Samsung 40% vs SK hynix 32%
 
 ## Log
 - 2026-07-09: Note created. Call: commodity price peak Q2–Q3 2027, equity peak Q4 2026–Q1 2027 at ~$1.3–1.5T caps (55%), with 20% weight that mid-June 2026 was the top. Reconciles sector-note bull framing with unactioned 2026-05-24 rebalancing rec: both right — equities lead prices by ~2 quarters.
@@ -378,3 +379,6 @@ Coverage gap: no Micron thesis exists despite MU being load-bearing across every
 
 ### 2026-12-25
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]]: DDR5 spot weakness widens; contract prices remain the test of the cycle call.
+
+### 2026-12-27
+- [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]]: reported conversion of 30–40K P3 wafers/month would tighten conventional DRAM before new P5 supply in 2028; unconfirmed.

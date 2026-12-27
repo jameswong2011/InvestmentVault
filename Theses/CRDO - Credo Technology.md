@@ -214,6 +214,7 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]] — Tyrian Trade / Marvell PR / Converge Digest 8 Dec: Marvell-branded turnkey 800G/1.6T AECs (Amphenol, Infraeo, Molex), sampling now, GA Q1 2027, no customer named; CRDO −~3%
 - [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]] — TIKR 10 Dec (UBS conference, 2 Dec): Murphy's pro forma CY27 'like $33B' vs ~$26B three months earlier ≈ consensus MRVL FY Jan-28 $22.0B + LITE FY Jun-28 $10.5B; ≥$4B of the jump is Marvell's own raises; Lumentum lasers running 'more output than expected'; BI sees 2028 capex growth at high single digits
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
 
 ## Log
 ### 2026-12-24
@@ -321,3 +322,6 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 
 ### 2026-12-12
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]]: Cross-thesis: Marvell's $1B CY2027 scale-up optics run rate pressures the copper (AEC) durability assumption as optics move inside the rack; posed as a question, not evidence of share loss — conviction unchanged.
+
+### 2026-12-27
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: named a main networking beneficiary, target $200; no trigger leg addressed — conviction unchanged.

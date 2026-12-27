@@ -669,6 +669,7 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): 2027 NPO shipments ~5M vs ~20M demand guidance; Lumentum OCS 15,000–20,000 units; AOI–AWS framework non-binding [1×: P Equity expert]
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings for LITE & MRVL (record date 15 Dec), turnout-sensitive LITE majority-of-outstanding vote; fixed 4.500x ratio, stale ~$1,132 off 28 Oct close
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
 
 ## Log
 ### 2026-04-22
@@ -864,3 +865,6 @@ ISL optical terminal market est. $400M (2026) → $2-3B (2030) on SDA Tranche 3 
 
 ### 2026-12-24
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]: Related Research + Log (Tier B). Form 424(b)(3) (scoped extract) dates LITE/MRVL votes to 9 Feb 2027 with LITE majority-of-outstanding threshold (unvoted = against); deal economics unchanged. Sector analysis unchanged.
+
+### 2026-12-27
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: denser ASIC racks raise networking value per accelerator.

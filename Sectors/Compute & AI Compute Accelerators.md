@@ -617,6 +617,7 @@ Our holdings span three sides of that contest: Anthropic can gain from lower inf
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]
 - [[Research/2026-12-24 - NVDA NBIS CRWV - Nvidia Plan to Own and Rent AI Systems Where End Use Is in Doubt - news]] — Invezz 23 Dec: Huang narrowed rent-not-sell to 'wherever there are questions' on end use; Bernstein (~25¢ cost) vs StoneX (−3.3% FY28 rev, −3.9% EPS, rev-positive FY32)
 - [[Research/2026-12-24 - CRWV NBIS NVDA - Nvidia Halts Its Pledge to Buy CoreWeave Unsold Capacity - news]] — The Inference 22–23 Dec (NYT): Nvidia halted CoreWeave unsold-capacity pledge, CFO said Nvidia must 'be selective' on neoclouds
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
 
 ## Log
 
@@ -1101,3 +1102,6 @@ Our holdings span three sides of that contest: Anthropic can gain from lower inf
 
 ### 2026-12-24
 - [[Research/2026-12-24 - NVDA NBIS CRWV - Nvidia Plan to Own and Rent AI Systems Where End Use Is in Doubt - news]] + [[Research/2026-12-24 - CRWV NBIS NVDA - Nvidia Halts Its Pledge to Buy CoreWeave Unsold Capacity - news]]: Updated §Investor heuristics with Huang's narrower rent-not-sell scope ('wherever there are questions'), StoneX FY28 transition drag vs Bernstein unit economics [1×: Invezz], and Nvidia halting CoreWeave's unsold-capacity backstop [1×: NYT via theinference.org].
+
+### 2026-12-27
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: GPU unit share seen below half in 2027; revenue share not addressed.

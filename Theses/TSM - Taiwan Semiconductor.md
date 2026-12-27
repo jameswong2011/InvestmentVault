@@ -538,6 +538,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-11 - 000660 AMZN - Amazon Trainium4 HBM Talks with SK Hynix and Samsung, Micron Absent - news]] — TIKR 11 Dec (KED interview): Amazon in HBM4/4E talks with SK hynix and Samsung for Trainium4 (2H27, 2x Trainium3 memory capacity, TSMC retained); Micron not named; no contract signed; dual-sourcing gives Amazon price leverage
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]] — TIKR 19 Dec: NVHBM base dies on TSMC 3nm; November revenue +63.5% YoY
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]] — Reuters/BusinessWorld 18 Dec: TSMC and other leading-edge foundries suspended some Chinese designs while reviewing export rules
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
 
 ## Log
 ### 2026-12-24
@@ -899,3 +900,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-21
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: NVHBM base-die demand on 3nm adds to the HBM base-die stream; November revenue +63.5% YoY — augmented target — conviction unchanged.
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]: Suspension of some Chinese designs pending export-rule review is a compliance and lost-design consideration, not a demand signal — augmented target — conviction unchanged.
+
+### 2026-12-27
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: CoWoS seen supply-constrained through 2028 even at 260,000 units a month — conviction unchanged.

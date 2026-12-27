@@ -342,6 +342,7 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]] — ad-hoc-news 20 Dec: anticipated FTC second request and outstanding China approval on the Marvell deal; $3.2B regulatory break fee is Marvell's obligation
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]] — P Equity expert call (26 Nov 2026, published 11 Dec; anonymous, single-source channel colour): Lumentum OCS 15,000–20,000 units, 40% Google target; Google 2027 OCS demand >50,000 [1×: P Equity expert]
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings (record date 15 Dec), turnout-sensitive LITE majority-of-outstanding vote vs MRVL majority-present; fixed 4.500x ratio, stale ~$1,132 off 28 Oct close
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
 
 ## Log
 ### 2026-12-24
@@ -590,3 +591,6 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 ### 2026-12-23
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]: anonymous P Equity expert call, held 26 Nov 2026, published 11 Dec 2026, unverified channel colour: Lumentum one of two vendors able to ship OCS above ten thousand units, 15,000–20,000 units and 40% Google target vs Coherent ≥~5,000; NVIDIA 2027 OCS only ~2,000 prototypes — supports §Bull Case OCS leg (Bull Case); no Conviction Triggers section; conviction unchanged (high).
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]: Form 424(b)(3) (scoped extract) dates LITE/MRVL shareholder votes to 9 Feb 2027 (record date 15 Dec) with turnout-sensitive LITE majority-of-outstanding standard (non-vote = against); terms unchanged (stale ~$1,132 off 28 Oct close) — updated Catalysts bullet; no Conviction Triggers section — conviction unchanged (high).
+
+### 2026-12-27
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: named among optical/networking beneficiaries; no order figure — conviction unchanged.

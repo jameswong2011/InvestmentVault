@@ -506,6 +506,7 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-21 - MRVL Marvell - Lumentum Deal FTC Second Request and 3.2 Billion Break Fee - News]]
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings for MRVL & LITE (record date 15 Dec), asymmetric LITE majority-of-outstanding vote; commercial terms unchanged (fixed 4.500x, stale ~$1,132 off 28 Oct close)
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
 
 ## Log
 ### 2026-04-22
@@ -796,3 +797,6 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 
 ### 2026-12-24
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]]: Related Research + Log (Tier B). Form 424(b)(3) (scoped extract) dates MRVL/LITE shareholder votes to 9 Feb 2027 with turnout-sensitive LITE majority-of-outstanding standard; deal economics unchanged (stale ~$1,132 off 28 Oct close). Sector analysis unchanged.
+
+### 2026-12-27
+- [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: ASICs pass GPUs in 2027 units; the ramping programmes named are Broadcom's.

@@ -309,6 +309,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]] — Semi Doped 20 Nov: remote-access rule reaches foundries (TSMC halts affected Chinese designs at 16nm and below without licences, 28/40nm without HBM or advanced packaging; TSMC and Samsung delay some China shipments); SK hynix converts ¥129B Kioxia CBs for a votable ~14.1% stake (close 4 Dec, 15% voting cap to 2028); SpaceX $32B bonds in a $40B+ Apollo-trust lease package for ~$47.3B of Vera Rubin NVL72 at 8.26%; Hunterbrook alleges IEIT kept loading AMD firmware (AMD −7.7%); Mast licence data and California AG subpoena of Nvidia; Samsung puts HBM developer Hwang Sang-joon in charge of memory; unconfirmed chatter on Google EMIB-T yields, SK hynix Besi bonders, Zen 6 on N2X.
 - [[Research/2026-11-21 - 000660 BESI AMAT - SK hynix Plans to Order Hybrid Bonders for Next HBM From Besi - news]] — SEDaily 20 Nov: SK hynix plans initial + follow-on hybrid bonders for 16-Hi+ HBM from Besi; Besi vs Hanwha Semitech tools in Cheongju trials; Hanmi tool not yet delivered; ~100 nm vs ~500 nm alignment; Applied agreed 26 Oct to lift its Besi stake to ~20% (Hardware Signal)
 - [[Research/2026-11-26 - 000660 - Huawei May Unveil Custom HBM Architecture with 2x HBM4 Interface Width and Hybrid Bonding - news]] — TrendForce: Huawei ISSCC 2027 paper on 4096-bit, 64-channel HBM with integrated controller, 5-layer W2W hybrid bonding; Ascend 960DT (Q1 2027) still uses Samsung/SK hynix HBM via grey market [1×]
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
 
 ## Log
 ### 2026-12-24
@@ -517,3 +518,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Besi Q3 2026 results: updated orders, installed-base interpretation and earnings expectations without assuming HBM adoption — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-27
+- [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: context only: tool-licence timing for Korean-owned China fabs; no order effect given — conviction unchanged.
