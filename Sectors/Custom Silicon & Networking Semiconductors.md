@@ -507,6 +507,8 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 - [[Research/2026-12-22 - ANT AVGO MRVL NBIS - OpenAI Lenders Demand Shorter Repayment Periods and Stricter Terms - news]]
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings for MRVL & LITE (record date 15 Dec), asymmetric LITE majority-of-outstanding vote; commercial terms unchanged (fixed 4.500x, stale ~$1,132 off 28 Oct close)
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]] — BigGo / Omdia 27 Dec: Nvidia's share of total HBM demand projected to fall 71% -> 57% -> 43% in 2027 as AMD/ASICs grow; Goldman/TrendForce/Counterpoint see Samsung overtaking SK hynix in 2027, offset by 2026-27 LTAs and 50-90% higher 2027 HBM prices
+- [[Research/2026-12-28 - ANT AVGO - Barclays Flags Anthropic Growth Slump and Broadcom Backstop - news]] — BigGo / Barclays 27 Dec: Barclays estimates Anthropic Q4 2026 revenue growth slowed to ~14% q/q (~$19.3B vs ~$21.5B consensus), highlighting Broadcom's contingent backstops ($1.5B max liability at 1 Nov -> ~$50B FY27) as a 2027-28 GW growth risk rather than near-term default
 
 ## Log
 ### 2026-04-22
@@ -800,3 +802,7 @@ For our Marvell position we separate a designer’s engineering fee, per-unit pr
 
 ### 2026-12-27
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: ASICs pass GPUs in 2027 units; the ramping programmes named are Broadcom's.
+
+### 2026-12-28
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]]: Omdia projects non-Nvidia HBM demand reaching 57% in 2027 on AMD and custom ASIC expansion (Broadcom/AMD cited as key non-Nvidia HBM buyers).
+- [[Research/2026-12-28 - ANT AVGO - Barclays Flags Anthropic Growth Slump and Broadcom Backstop - news]]: Barclays flags Broadcom's contingent Anthropic backstops ($1.5B current max liability → ~$50B by FY27 end) as a 2027–28 GW demand risk rather than near-term credit default.

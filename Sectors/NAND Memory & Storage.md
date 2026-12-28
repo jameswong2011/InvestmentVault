@@ -950,6 +950,7 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (TrendForce secondary report): mild 2027 NAND oversupply, 1H27 NAND contract drop, slowing eSSD demand growth, 512Gb TLC >−20% spot, Buffalo retail −60%
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
+- [[Research/2026-12-28 - 000660 - Trump Reportedly Rules Out a Veto on the China Chip Bill SK Hynix China Fabs Just Lost Their Way Out - news]] — TIKR 27 Dec: Trump reportedly ruled out vetoing the China chip bill; even if Wuxi DRAM and Dalian NAND qualify for the existing-fab exemption, maintenance-only US licensing leaves best case as two fabs frozen at current technology (small profit share; 2.4x fwd P/E)
 
 ## Log
 
@@ -1271,3 +1272,6 @@ PhotonCap (16 Aug 2026) splits the same diagram on two axes. **Process:** layer-
 
 ### 2026-12-27
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: Dalian and Xi'an tool licences expire 31 Dec; renewal undecided.
+
+### 2026-12-28
+- [[Research/2026-12-28 - 000660 - Trump Reportedly Rules Out a Veto on the China Chip Bill SK Hynix China Fabs Just Lost Their Way Out - news]]: No-veto signal on S.6088 leaves SK hynix Dalian NAND facing a maintenance-only licensing ceiling (frozen at current technology even if exempted).

@@ -568,6 +568,7 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2026-12-24 - MRVL LITE - Marvell Lumentum 424B3 Prospectus Sets February 9 Votes - deep-dive]] — Form 424(b)(3) (scoped extract: cover letter & meeting notices only, filed 22 Dec EST): sets 9 Feb 2027 virtual special meetings (record date 15 Dec), asymmetric LITE majority-of-outstanding vs MRVL majority-present vote, charter doubling authorized common to 2.5B; terms unchanged (fixed 4.500x, stale ~$1,132 off 28 Oct close)
 - [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]] — NBC News 24 Dec: Trump says he will sign the export-controls bill and will not veto it, 'soon, as it gets sent to me' (stated intention, no signature reported); China's Foreign Ministry threatens 'resolute countermeasures'
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]] — BigGo / Omdia 27 Dec: Nvidia's share of total HBM demand projected to fall 71% -> 57% -> 43% in 2027 as AMD/ASICs grow; Goldman/TrendForce/Counterpoint see Samsung overtaking SK hynix in 2027, offset by 2026-27 LTAs and 50-90% higher 2027 HBM prices
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -969,3 +970,6 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 
 ### 2026-12-27
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: ASIC unit crossover supports the category, but Mizuho's winners omit Marvell (our inference, by omission); no trigger touched — conviction unchanged.
+
+### 2026-12-28
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]]: Indirect read-through: Omdia projects non-Nvidia HBM demand rising to 57% in 2027 via AMD and custom ASICs; Marvell not named — conviction unchanged (medium).

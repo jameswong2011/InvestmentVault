@@ -203,6 +203,9 @@ Coverage gap: no Micron thesis exists despite MU being load-bearing across every
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (TrendForce secondary report): mild 2027 NAND oversupply, 1H27 NAND contract drop, improving 2027 DRAM supply on BIS remote-access CSP squeeze, 32GB DDR5 RDIMM −38% spot
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
 - [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]] — Cloud News 26 Dec relaying Hankyung: Samsung reportedly plans >₩20T and up to 160,000 wafers/month for HBM4E, 30–40K of it converted from P3 conventional DRAM (unconfirmed); TrendForce separately sees 2027 HBM revenue share Samsung 40% vs SK hynix 32%
+- [[Research/2026-12-28 - 000660 - SK hynix HBM4E 8-Hi mass production starts early - news]] — Wccftech / Chosun 27 Dec: SK hynix starts early mass production of 8-Hi (32 GB, >16 Gbps, 20% lower power, 1.5x stack yield per die vs 12-Hi) HBM4E for customer qualification; mix shifted from 12-Hi on customer demand
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]] — BigGo / Omdia 27 Dec: Nvidia's share of total HBM demand projected to fall 71% -> 57% -> 43% in 2027 as AMD/ASICs grow; Goldman/TrendForce/Counterpoint see Samsung overtaking SK hynix in 2027, offset by 2026-27 LTAs and 50-90% higher 2027 HBM prices
+- [[Research/2026-12-28 - 000660 - Trump Reportedly Rules Out a Veto on the China Chip Bill SK Hynix China Fabs Just Lost Their Way Out - news]] — TIKR 27 Dec: Trump reportedly ruled out vetoing the China chip bill; even if Wuxi DRAM and Dalian NAND qualify for the existing-fab exemption, maintenance-only US licensing leaves best case as two fabs frozen at current technology (small profit share; 2.4x fwd P/E)
 
 ## Log
 - 2026-07-09: Note created. Call: commodity price peak Q2–Q3 2027, equity peak Q4 2026–Q1 2027 at ~$1.3–1.5T caps (55%), with 20% weight that mid-June 2026 was the top. Reconciles sector-note bull framing with unactioned 2026-05-24 rebalancing rec: both right — equities lead prices by ~2 quarters.
@@ -382,3 +385,8 @@ Coverage gap: no Micron thesis exists despite MU being load-bearing across every
 
 ### 2026-12-27
 - [[Research/2026-12-27 - 000660 MU NVDA - Samsung Plans 20 Trillion Won HBM4E Build of up to 160,000 Wafers - news]]: reported conversion of 30–40K P3 wafers/month would tighten conventional DRAM before new P5 supply in 2028; unconfirmed.
+
+### 2026-12-28
+- [[Research/2026-12-28 - 000660 - SK hynix HBM4E 8-Hi mass production starts early - news]]: Early 8-Hi HBM4E mass production (1.5x stack yield per die vs 12-Hi) underscores HBM supply-mix optimization alongside commodity DRAM peak commentary.
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]]: 2026–27 HBM LTAs with prepayment/penalty clauses and 50–90% 2027 price hikes lock near-term memory earnings while HBM allocation constrains commodity DRAM supply.
+- [[Research/2026-12-28 - 000660 - Trump Reportedly Rules Out a Veto on the China Chip Bill SK Hynix China Fabs Just Lost Their Way Out - news]]: Maintenance-only US licensing ceiling on SK hynix Wuxi DRAM removes China-fab upgrade supply optionality into 2027–28.

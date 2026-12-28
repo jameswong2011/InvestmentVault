@@ -340,6 +340,9 @@ Applied per the READING PROTOCOL in [[Generalist - Overview]]: hypotheses to tes
 - [[Research/2026-12-27 - NBIS NVDA CRWV - SoftBank Pauses SB Energy IPO and Tests the 500 Billion Ohio Campus - news]] — Bloomberg via The Edge Malaysia 25 Dec: SoftBank puts SB Energy's IPO on hold; Nvidia's up-to-$105B backstop hinges on financing and completing the ~$500B Ohio campus; planned 90% debt / 10% equity
 - [[Research/2026-12-27 - NBIS CRWV NVDA - CoreWeave Says 2027 Demand Is 10x Spare Supply as B200 Offtake Falls to 4.17 - news]] — 456X Evening Brief 25 Dec: CoreWeave cites 10x demand for spare 2027 capacity (remark dates from its Q3 call) while a one-year B200 offtake price fell from a $5.5 peak to $4.17 [1×, unnamed supply-chain source, unit not given]
 - [[Research/2026-12-27 - NBIS NVDA CRWV - Export Curbs Leave Used Nvidia Servers Unsold and Test GPU Collateral - news]] — Tom's Hardware and TechSpot 24 Dec (from the Guardian): export curbs leave US resellers holding ready-to-ship Nvidia servers; ~$1B-a-year resale market is a thin test of $25–50B GPU fleets; no price decline reported
+- [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]] — CryptoBriefing / Motley Fool 24-27 Dec: Anthropic-SpaceX compute deal grew from ~$45B to up to $120.5B through 2029 (~$3.1B/mo, 34.5% of SpaceX Q3 revenue) on 90-day cancellable paper after Jan/Mar 2027 windows; Q3 compute rose to 58% of revenue
+- [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]] — TIKR / Citi 27 Dec: Citi puts Anthropic's ~1 GW SpaceX Colossus rate at ~$40B/GW/yr (up to 3.6x $11-14B cloud / $9B own infra), models Q3 2027 exit and compute margin 28% -> 13% -> 26% (2026-28); cites Nebius Q3 1-5 yr deals >$25B/GW
+- [[Research/2026-12-28 - ANT AVGO - Barclays Flags Anthropic Growth Slump and Broadcom Backstop - news]] — BigGo / Barclays 27 Dec: Barclays estimates Anthropic Q4 2026 revenue growth slowed to ~14% q/q (~$19.3B vs ~$21.5B consensus), highlighting Broadcom's contingent backstops ($1.5B max liability at 1 Nov -> ~$50B FY27) as a 2027-28 GW growth risk rather than near-term default
 
 ## Log
 
@@ -506,3 +509,8 @@ Applied per the READING PROTOCOL in [[Generalist - Overview]]: hypotheses to tes
 - [[Research/2026-12-27 - NBIS NVDA CRWV - SoftBank Pauses SB Energy IPO and Tests the 500 Billion Ohio Campus - news]]: §Catalysts & observables updated: SB Energy IPO on hold tests completion-contingent vendor credit.
 - [[Research/2026-12-27 - NBIS CRWV NVDA - CoreWeave Says 2027 Demand Is 10x Spare Supply as B200 Offtake Falls to 4.17 - news]]: repeats the $118B Nvidia guarantee cap and lender-driven equity needs at SB Energy.
 - [[Research/2026-12-27 - NBIS NVDA CRWV - Export Curbs Leave Used Nvidia Servers Unsold and Test GPU Collateral - news]]: thin resale trading is weak evidence for GPU recovery values.
+
+### 2026-12-28
+- [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]]: Barbell compute financing in focus: up-to-$120.5B SpaceX ceiling remains 90-day cancellable after Jan/Mar 2027 vs rigid long-dated cloud minimums.
+- [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]]: Short-term scarcity pricing (~$40B/GW/yr, up to 3.6x cloud) vs contracted neocloud (>$25B/GW) and cloud ($11–14B/GW) illustrates term-premium decay on cancellable capacity.
+- [[Research/2026-12-28 - ANT AVGO - Barclays Flags Anthropic Growth Slump and Broadcom Backstop - news]]: Contingent vendor backstops scale with deployment: Broadcom's Anthropic backstop max liability sits at $1.5B (1 Nov) and is scheduled to grow to ~$50B by end of FY27.

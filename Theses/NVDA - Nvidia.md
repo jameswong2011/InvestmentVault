@@ -961,6 +961,7 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-27 - NBIS NVDA 000660 - Steptoe Maps S.6088 Licensing Remote Access and BIS Rulemaking Gaps - deep-dive]] — Steptoe via Legal 500, 26 Dec: S.6088's remote-access licence needs BIS final rules within 60 days at a compute threshold not yet set; existing non-Chinese-owned fabs excluded from countrywide tool controls
 - [[Research/2026-12-27 - NBIS NVDA CRWV - Export Curbs Leave Used Nvidia Servers Unsold and Test GPU Collateral - news]] — Tom's Hardware and TechSpot 24 Dec (from the Guardian): export curbs leave US resellers holding ready-to-ship Nvidia servers; ~$1B-a-year resale market is a thin test of $25–50B GPU fleets; no price decline reported
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]] — BigGo / Omdia 27 Dec: Nvidia's share of total HBM demand projected to fall 71% -> 57% -> 43% in 2027 as AMD/ASICs grow; Goldman/TrendForce/Counterpoint see Samsung overtaking SK hynix in 2027, offset by 2026-27 LTAs and 50-90% higher 2027 HBM prices
 
 ## Log
 ### 2026-12-25
@@ -1791,3 +1792,6 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-27 - NBIS NVDA 000660 - Steptoe Maps S.6088 Licensing Remote Access and BIS Rulemaking Gaps - deep-dive]]: chip-security rules need not require kill switches, geofencing or hardware changes, which qualifies the 'mandatory location verification' wording in Risk #5 — conviction unchanged.
 - [[Research/2026-12-27 - NBIS NVDA CRWV - Export Curbs Leave Used Nvidia Servers Unsold and Test GPU Collateral - news]]: US resellers hold export-stranded servers; used prices reportedly still near new — conviction unchanged.
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: GPU unit share seen below half in 2027; units are not revenue — conviction unchanged.
+
+### 2026-12-28
+- [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]]: Omdia projects Nvidia's share of total HBM demand falling 71% (2025) → 57% (2026) → 43% (2027) as AMD and custom ASICs diversify HBM consumption — conviction unchanged (high).

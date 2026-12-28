@@ -1,29 +1,29 @@
 ---
 publish: false
-date: 2026-12-27
+date: 2026-12-28
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-27
+# Hot Cache — 2026-12-28
 
 
 ## Active Research Thread
 
-2026-12-27: refreshed catalyst calendar — next 14 days = 7 windows, no earnings; 2 no-catalyst theses (IQE, CBRS). Book week still 27–28 Jan; Kioxia to 29 Jan; LPKF 24 Mar inside the window.
+2026-12-28: surface scan completed (unscoped, incremental vs 25 Dec) — top insight: 000660 early 8-Hi HBM4E qualification start vs three-house 2027 Samsung crossover and TrendForce 2027 AI server growth cut to 28–29%; NBIS one-year B200 offtake −24% from peak; ANT Barclays ~14% Q4 q/q estimate just under the 15% LOW leg. Next: `$stress-test 000660` before the 31 Dec licence and Kinex windows.
+*Previous 2026-12-28:* event sweep — 2 highlights, top flag CRCL
 
 ## Latest Sync
 
-- **000660**: 2027 HBM revenue-share crossover (TrendForce 32% vs 40%), 31 Dec licence row corrected, probe-card gate — Risks, Catalysts — unchanged (low)
-- **NBIS**: SB Energy IPO pause, softer B200 price, S.6088 rules pending, GPU collateral untested — Risks — unchanged (medium)
-- **NET**: agents only 1% of verified bot requests — Insights — unchanged (medium)
-- **MRVL / ANT**: Log-only — unchanged (medium)
-- **FORM** (not held): SK hynix second-sourcing contradicts Insight #2 — unchanged
-- **Other non-held (14)**: Log-only — unchanged
-- **Sectors** (10) & **Macro** (6) updated; batch `sync-2026-12-27-170324`.
+- **000660**: early 8-Hi HBM4E qualification MP vs 3-house 2027 Samsung share-crossover & Omdia Nvidia HBM share 43%; 44% ADR cap blocks re-rating; Wuxi/Dalian freeze ceiling — Risks, Catalysts — unchanged (low)
+- **ANT**: SpaceX up to $120.5B on 90-day paper (Citi 3.6x cloud rate, Q3 2027 exit, 28%→13%→26% margin); Barclays ~14% Q4 q/q flag (estimate only, no trigger touched) — Risks — unchanged (medium)
+- **NBIS**: Citi cites Q3 1–5 yr >$25B/GW benchmark vs SpaceX 3.6x rate; re-let watch item — Risks — unchanged (medium)
+- **MRVL**: Log-only (Omdia custom-ASIC HBM diversification read-through) — unchanged (medium)
+- **AVGO** (not held): Barclays Anthropic backstop ($1.5B→~$50B FY27) framed as 2027–28 GW demand risk — Risks — unchanged (high)
+- **Other non-held (3)**: Log-only (SPCX, NVDA, MU) — unchanged
+- **Sectors** (5) & **Macro** (3) updated; batch `sync-2026-12-28-165915`.
 
 ## Sync Archive
 
-- 2026-12-25 (sync-2026-12-25-170523): 9 notes to 12 theses, 6 sectors, 2 macro; conviction unchanged.
 
 ## Recent Conviction Changes
 
@@ -175,6 +175,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 
 ## Open Questions
+
+- 2026-12-28 (surface): (1) Does the early 8-Hi HBM4E start change 000660's 2027 HBM share path against the three-house Samsung crossover, and do the TrendForce server-growth cuts reach HBM volume or only commodity DRAM? (2) Does the one-year B200 offtake fall to $4.17 reach Nebius short-term pricing, and does the headline H100 rental rise of 22% contradict it? (3) Does ANT's Q4 print confirm Barclays' ~14% q/q estimate, and what is the Q4 compute ratio? [[Research/2026-12-28 - Insight Surface Scan]]
 
 - 2026-12-25 (surface): (1) Does the DDR5 2Gx8 spot fall of 16% in December reach Q1 2027 server DRAM contracts, and does the $10B fund compete with the ~₩35.4T still needed for the ~₩100T return framework? (2) Do forced Southeast Asian GPU resales reach Nebius renewal rates, and how much Vineland load runs on Bloom before 16 Apr? (3) Is S.6088 signed, and how does the president use the implementation discretion he flagged? [[Research/2026-12-25 - Insight Surface Scan]]
 - 2026-12-24 (surface): (1) How much Vineland load runs on Bloom today, and can it replace all generators by 16 Apr? (2) What evidence closes or shrinks the BTC short? (3) Are 000660 customers still buying modules above contract minimums? [[Research/2026-12-24 - Insight Surface Scan]]

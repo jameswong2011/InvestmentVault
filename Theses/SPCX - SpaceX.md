@@ -422,6 +422,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-14 - NBIS ANT CRWV - CoreWeave Exits the Nasdaq-100 After Six Months as Anthropic Fast-Tracks In Nebius Keeps Its Seat - news]] — investingLive/Invezz 14 Dec: CRWV deleted from the Nasdaq-100 at the annual rank review, ANT added via Fast Entry (no deletion required), NBIS retained within the 101st–125th buffer; ~$13B passive ANT buying concentrated into the 18 Dec close (quarterly expiry); Fast Entry gives reduced weight below 20% float.
 - [[Research/2026-12-21 - ANT - JPMorgan 19 Billion Index Buying Nasdaq-100 Monday - News]] — 24/7 Wall St 20 Dec: SpaceX's July 7 fast-track Nasdaq-100 debut closed −6.8%, cited as the precedent for ANT inclusion-day fade
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]] — InfoQ 26 Dec and Cloudflare Radar 2026: bots ~60% of HTML requests, but real-time AI agents only 1% of verified bot requests in November; Claude averaged 50% of that agent slice in Q4
+- [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]] — CryptoBriefing / Motley Fool 24-27 Dec: Anthropic-SpaceX compute deal grew from ~$45B to up to $120.5B through 2029 (~$3.1B/mo, 34.5% of SpaceX Q3 revenue) on 90-day cancellable paper after Jan/Mar 2027 windows; Q3 compute rose to 58% of revenue
+- [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]] — TIKR / Citi 27 Dec: Citi puts Anthropic's ~1 GW SpaceX Colossus rate at ~$40B/GW/yr (up to 3.6x $11-14B cloud / $9B own infra), models Q3 2027 exit and compute margin 28% -> 13% -> 26% (2026-28); cites Nebius Q3 1-5 yr deals >$25B/GW
 
 ## Log
 ### 2026-12-24
@@ -706,3 +708,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-27
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]]: Starlink ranks top five by traffic in 114 countries and territories; reach, not ARPU — conviction unchanged.
+
+### 2026-12-28
+- [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]]: Anthropic reached 34.5% of Q3 revenue on agreements cancellable on 90 days' notice after Jan/Mar 2027 windows; customer-concentration risk reinforced — conviction unchanged (medium).
+- [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]]: Citi estimates Anthropic pays ~$40B/GW/yr (up to 3.6x cloud), models Q3 2027 exit, and puts 14–16% of SpaceX 2027 revenue at risk of repricing 1 GW — conviction unchanged (medium).

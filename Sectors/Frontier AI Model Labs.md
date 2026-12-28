@@ -368,6 +368,9 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-24 - ANT - Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 amid Pretraining Block Backlash - news]] — SiliconANGLE 21 Dec: Claude Opus 5.6 & Sonnet 5.6 shipped at flat list prices ($4/$20, $2/$10) with Anthropic-reported coding/agentic leads over GPT-6.3 Astra & Gemini 4 Neon (company-reported, no usage/churn data) and <0.1% pretraining block
 - [[Research/2026-12-25 - ANT - Anthropic Founders Kept Voting Majority with One Class F Share - news]] — Observer 23 Dec: founders' firm paid $7 for the only Class F share (50.1% of the general vote); $26B placement shares carry no ordinary votes; Long-Term Benefit Trust elects the board majority
 - [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]] — Anthropic 22 Dec (self-published): 85,077 free scanner reports, 25% patched (36% of high/critical); ~$8.7M of API usage covered by Anthropic; no paid tier or revenue disclosed
+- [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]] — CryptoBriefing / Motley Fool 24-27 Dec: Anthropic-SpaceX compute deal grew from ~$45B to up to $120.5B through 2029 (~$3.1B/mo, 34.5% of SpaceX Q3 revenue) on 90-day cancellable paper after Jan/Mar 2027 windows; Q3 compute rose to 58% of revenue
+- [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]] — TIKR / Citi 27 Dec: Citi puts Anthropic's ~1 GW SpaceX Colossus rate at ~$40B/GW/yr (up to 3.6x $11-14B cloud / $9B own infra), models Q3 2027 exit and compute margin 28% -> 13% -> 26% (2026-28); cites Nebius Q3 1-5 yr deals >$25B/GW
+- [[Research/2026-12-28 - ANT AVGO - Barclays Flags Anthropic Growth Slump and Broadcom Backstop - news]] — BigGo / Barclays 27 Dec: Barclays estimates Anthropic Q4 2026 revenue growth slowed to ~14% q/q (~$19.3B vs ~$21.5B consensus), highlighting Broadcom's contingent backstops ($1.5B max liability at 1 Nov -> ~$50B FY27) as a 2027-28 GW growth risk rather than near-term default
 
 ## Log
 ### 2026-12-05
@@ -408,3 +411,8 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 ### 2026-12-25
 - [[Research/2026-12-25 - ANT - Anthropic Founders Kept Voting Majority with One Class F Share - news]]: founder voting control mechanics at ANT.
 - [[Research/2026-12-25 - ANT PANW - Anthropic OSS Scanner Early Results and Patch Rates - deep-dive]]: free security scanning subsidised by Anthropic; no monetisation disclosed.
+
+### 2026-12-28
+- [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]]: Anthropic SpaceX deal ceiling reached up to $120.5B through 2029 on 90-day cancellable paper; Q3 compute reached 58% of revenue.
+- [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]]: Citi quantifies Anthropic's SpaceX premium at up to 3.6x cloud (~$40B/GW/yr) and models compute margin rebounding 13% (2027) → 26% (2028) post-exit.
+- [[Research/2026-12-28 - ANT AVGO - Barclays Flags Anthropic Growth Slump and Broadcom Backstop - news]]: Barclays estimates Anthropic Q4 2026 revenue growth decelerated to ~14% q/q (~$19.3B vs ~$21.5B consensus), testing 2027–28 capacity-absorption pace.
