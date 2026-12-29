@@ -569,6 +569,8 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]] — NBC News 24 Dec: Trump says he will sign the export-controls bill and will not veto it, 'soon, as it gets sent to me' (stated intention, no signature reported); China's Foreign Ministry threatens 'resolute countermeasures'
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
 - [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]] — BigGo / Omdia 27 Dec: Nvidia's share of total HBM demand projected to fall 71% -> 57% -> 43% in 2027 as AMD/ASICs grow; Goldman/TrendForce/Counterpoint see Samsung overtaking SK hynix in 2027, offset by 2026-27 LTAs and 50-90% higher 2027 HBM prices
+- [[Research/2026-12-29 - ANT - Anthropics January Unlocks Put a Billion Shares on the Calendar - news]] — Anthropic unlock calendar through the first annual report.
+- [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]] — Epoch AI estimates of Nvidia logic and HBM EUV consumption.
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -973,3 +975,7 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 
 ### 2026-12-28
 - [[Research/2026-12-28 - 000660 MRVL - Omdia Nvidia Share of HBM Demand to Fall to 43 in 2027 Samsung vs SK hynix HBM4E - news]]: Indirect read-through: Omdia projects non-Nvidia HBM demand rising to 57% in 2027 via AMD and custom ASICs; Marvell not named — conviction unchanged (medium).
+
+### 2026-12-29
+- [[Research/2026-12-29 - ANT - Anthropics January Unlocks Put a Billion Shares on the Calendar - news]]: Log-only; shared AI-compute sentiment exposure; Anthropic faces up to 1,009 million shares of unlocks from 5 January to 2 February 2027 [est.], with larger releases after annual results — conviction unchanged (medium); no operating read-through.
+- [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]]: Log-only; custom-silicon designers share the same scanner supply; Epoch AI estimates Nvidia HBM will use more EUV capacity than Nvidia logic by Q2 2027 [1×: tomshardware.com] [est.] — conviction unchanged (medium); no company-specific data.

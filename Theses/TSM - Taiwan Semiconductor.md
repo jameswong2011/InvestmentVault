@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Foundries
 ticker: TSM
 source: https://pr.tsmc.com/english/news/3264
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-29
 quartr_id: 3677
 ---
 
@@ -15,312 +15,221 @@ quartr_id: 3677
 
 ## Summary
 
-
-TSMC made 66.4% gross margin and US$4.60 per ADR in Q3, sustaining extraordinary economics as 2nm enters volume production. This supports the view that customers will pay for qualified output, but it cannot distinguish permanent pricing power from exceptionally full utilisation; what matters to held Marvell and SK Hynix is that scarce leading-edge logic and base-die capacity can constrain their unit shipments even while TSMC earns a premium. [TSMC Q3 results](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1).
-
-### Earlier underwriting and evidence
-
-TSMC is a functional monopoly on leading-edge compute, and the market has now largely paid for it, which moves the question from recognition to durability. 92% share of advanced nodes (≤7nm), a record 67.7% gross margin in Q2 2026 (+910bps YoY), and a sold-out N2 at a 10–20% premium confirm monopoly rents are being harvested rather than still arriving. The non-consensus angle remains CoWoS and COUPE as separable revenue lines (advanced-packaging + photonics TAM expansion) plus A16 backside-power-rail exclusivity to NVDA Feynman (2027) that deepens customer lock-in beyond the wafer contract. High conviction (since 2026-05-22) with a fully-priced caveat: the 2028 bull-case earnings (~$16–17 EPS) are landing in 2026 (~$17.5/ADR FY26E derived), and the July 2026 beat-and-raise (FY26 growth >40%, capex $60–64B, US commitment $265B) raised the fundamental ceiling yet the price has gone nowhere since: $378.32 close 2026-12-02 (~22x FY26E on the ~$17.5 derived EPS, ~$1.96T mcap, −21% off the $479 high), back at the $374.67 trough of hyperscaler-print week, with big-4 2026 capex guides (~$655-685B aggregate) and July revenue +44.7% YoY raising estimates against the flat price, so the remaining edge is durability-beyond-2028 (packaging annuity, photonics, A14 cadence) plus the market's new margin-peak fear being dilution arithmetic rather than pricing erosion. Taiwan tail risk is real, NVDA (~22%) + AAPL (~18%) ≈ 40% concentration is now AI-capex-cyclical, and the $265B US buildout dilutes margins 2–3pts early-stage widening to 3–4pts by guidance. The investment case is durability-of-monopoly over 5 years, not the next print.
+At $348.03 per ADR we require roughly $121bn of net income in 2028 to earn 10% a year before dividends on an 18× exit multiple, which at a 45% net margin would take almost $270bn of sales against the $176bn implied by the midpoint of [Q4 guidance](https://pr.tsmc.com/english/news/3346). We still have the greatest confidence in TSMC earning its return on manufacturing the logic die, since changing the interconnect between finished dies is considerably easier than transferring a working design and its yield history to a rival fab. Our concern is that [[Theses/MRVL - Marvell Technology]] and the other designers can secure a second packaging supplier whilst continuing to use TSMC’s wafers, at precisely the time TSMC is [ordering equipment for a $22.6bn Texas fab](https://pr.tsmc.com/english/news/3364); the additional capital is committed earlier than the customer has to decide who earns the next packaging dollar.
 
 ## Key Non-consensus Insights
 
-### 1. CoWoS is a $10B+ separable revenue annuity, not a rounding error in wafer revenue
+### 1. The customer can move the package first
 
-Consensus models CoWoS capacity inside TSMC's foundry revenue bucket. It should be modeled as a separate $10B+ annuity with 20% price hikes accepted by NVDA for 2026 allocation. CoWoS capacity scaled 35K → 75K wafers/month (2024→2026) and is targeted at 130K wpm by 2027, a 3.7x expansion in 3 years. NVDA pre-booked >50% of 2026 CoWoS capacity at the +20% pricing. AVGO, AMD, and custom ASIC customers fight for the remainder. Advanced packaging revenue was ~8% of TSMC total in 2024, on track to exceed 15% by 2027. The duopoly is CoWoS-S (silicon interposer, HBM-adjacent logic) and CoWoS-L (large interposer, 8-stack HBM), both unmatched at scale. Intel Foveros and Samsung I-Cube are >2 generations behind in capacity and yield. The 19 August Five Tigers note restates the same annuity as a *system-platform* product: a next-gen AI accelerator is “a miniature computing system assembled within a package,” so the competitive unit is migrating chip → package → rack → AI factory and the bottleneck is already distributing off CoWoS onto interposers, substrates, thermals, test, optics, and package yield. ASE is asked to be complementary, not a named CoWoS-alternative. LOW “named production-scale CoWoS-alternative win” is evidence-touched on the packaging-constraint observable, **not fired**. Per [[Research/2026-08-19 - TSM AVGO - TSPA Taiwan AI Five Tigers - news]].
+[Microsoft and Intel](https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/) have committed to embedded silicon bridges (EMIB) for Azure’s own silicon, whilst [Nvidia](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/) confirmed Rubin volume shipments using TSMC wafers and CoWoS packaging in the same announcement in which it expanded packaging capacity with Amkor and SPIL. The designer can thus obtain a competing bid on the assembly of a new generation without funding a second set of leading-edge masks. We would expect to see the effect first in what the designer pays to reserve a package slot, long before it appeared in TSMC’s foundry share. [[Research/2026-08-19 - TSM AVGO - TSPA Taiwan AI Five Tigers - news]]
 
-### 2. Silicon shield is quantified, not theoretical — $265B US co-investment is the new tail-risk discount
+### 2. Earlier equipment orders transfer some of the risk to TSMC
 
-The "silicon shield" argument (Taiwan's strategic value deters Chinese action) was theoretical through 2024. It is now backed by concrete US co-investment: TSMC's US commitment reached **$265B** with the July 2026 +$100B expansion (several more 2nm-and-below fabs + advanced-packaging plants, on top of the original 6 fabs + 2 advanced-packaging + 1 R&D center; the ladder ran $65B pre-2025 → $165B March 2025 → $265B July 2026), not just political theater: it makes Taiwan loss a direct US Treasury balance-sheet hit, not just a diplomatic issue. The US has effectively bought co-insurance on Taiwan's survival by bonding TSMC to American soil. This is why TSM trades at only ~22x FY26E earnings despite ~$2.0T market cap and Asian-fab-concentration risk that would deserve a 15x multiple in a vacuum. The Taiwan fiscal side of the same shield showed up on 17 August 2026: President Lai said stronger-than-expected growth funds NT$10,000 cash to every eligible citizen next year under a balanced budget (Q1 GDP revised 14.55%→15.43%, H1 14.15%, FY 11.05%, strongest in 39 years), with FY2027 central revenue NT$3.9266 trillion funding defence >NT$1.12T (remaining above 3% of GDP) plus NT$40.6B inside a NT$229.2B technology budget for “AI Ten Major Infrastructure.” Silicon shield is being funded from the Taiwan ledger, not only the US Treasury, a cheque that is symbolically first and economically second; the live test is whether the windfall finances the next growth cycle before AI capex slows (per [[Research/2026-08-17 - TSM - TSPA Taiwan AI Fiscal Dividend - news]]). CLOSE (blockade/invasion) is not fired: counter-evidence, dir=watch. HIGH-reaffirm and LOW handles are not in that piece. The 18 August TSPA/SemiVision note then flips the *commercial* centre of gravity: H1 2026 US-HQ customers were 75.64% of consolidated revenue (Taiwan 6.85% / China 6.76% / Japan 3.62% / EMEA 4.05%) and TSMC Arizona printed ~NT$36.1bn ($1.2bn) H1 profit (~NT$31.2bn recognised investment income after intercompany adjustments). The live question is *how much* US capacity, not *whether* — customer-pull next to American HQs, not a Washington-only margin tax. HQ share is not wafer share: an NVDA die fabbed in Taiwan still books American. Two-tier structure: Taiwan remains the technological core; America is the most important overseas base. Trigger touch (flag only): Arizona N2 ramp delayed past Q3 2028 — **not fired** (H1 P&L is existing Arizona, not Fab 22 N2 timing); CLOSE GM <52% two quarters with Arizona mix <20% — not fired (no mix %, no GM). Per [[Research/2026-08-18 - TSM NVDA AVGO - TSPA TSMC 75pct US Revenue - news]].
+The October discussion of an alternative US site has become a [2nm plan in Brazos County](https://pr.tsmc.com/english/news/3364), with land purchases initiated and orders already placed for customised tools and long-lead components. This is a TSMC-operated facility; we have no basis for treating it as a customer-financed Terafab, adding $22.6bn to a single year of capex, or cutting the Taiwan risk discount automatically. A second domestic source of wafers protects a customer only once the same design, packaging and qualified components can be delivered there. [[Research/2026-08-17 - TSM - TSPA Taiwan AI Fiscal Dividend - news]] · [[Research/2026-08-18 - TSM NVDA AVGO - TSPA TSMC 75pct US Revenue - news]]
 
-### 3. A16 exclusivity to NVDA Feynman creates infrastructural co-dependence, not a supplier-customer relationship
+### 3. More base dies per gigabyte need not increase leading-edge content
 
-A16 (2nd-gen 2nm class with Super Power Rail backside power delivery) goes into exclusive volume production for NVDA's Feynman architecture in late 2026 / 2027. Backside power delivery is a structural node advance that reduces IR drop and improves density 6-8% with 15-20% performance-per-watt gain. Apple took 1st-gen N2 (M5 shipped Q4 2025). NVDA takes A16 exclusively at launch. The foundry-customer relationship is atypical here: NVDA's entire 2027+ roadmap is architecturally dependent on TSMC A16 timing. Pricing asymmetry: TSMC captures ~40% of NVDA's BOM cost via wafer + CoWoS + advanced test, versus 15-18% for a typical high-end foundry relationship. This asymmetry is what justifies modeling TSMC FCF growth closer to NVDA unit growth than to WFE capex cycles.
+[SK hynix](https://news.skhynix.com/en/mass-production-hbm4e/) chose a 12nm base die for its first production 8-high HBM4E, and did not identify the foundry. A design using 50% more of these 32GB stacks to equal the capacity of 48GB stacks needs 50% more base dies, but does not require a single additional 3nm base die. We should model the value of logic per base die, the foundry award and stacks per system independently, including whether a custom design requires a different process. The same discipline applies to a purported exclusive A16 launch: early design work is not a volume commitment through 2028.
 
-### 4. COUPE silicon photonics is category expansion — TSMC is becoming the photonics foundry, not just logic
+### 4. More integration can raise revenue and dilute the return
 
-TSMC's COUPE (Compact Universal Photonic Engine) entered risk production with AMD in Feb 2026, 9 months ahead of roadmap. The $280M Taiwan silicon-photonics R&D center (announced Oct 2025) signals TSMC views optical interconnect as a second logic business, not an accessory. Current market: optical interconnect is ~$14B split between InPhi (acquired by MRVL), LITE EMLs, and Chinese optical module makers. TSMC's move to integrate SiPh on-wafer removes the packaging/alignment step and captures 40-60% of interconnect BOM value that today flows to optical-module vendors. If COUPE ramps with AMD MI400 (2027) and NVDA Spectrum-X upgrades (2027-2028), TSMC adds a $5-8B revenue line by 2029 that isn't in consensus models. The competitive moat for photonics foundry is the same moat as logic foundry: process know-how, customer partnerships, and yield learning curve, and nobody else has 10 years of photonics R&D at volume scale.
+[TSMC’s roadmap](https://pr.tsmc.com/english/news/3302) moves from 5.5-reticle CoWoS in production towards 14 reticles in 2028 and integrates the COUPE optical engine on the substrate. If the area required per package rises faster than the price, packaging revenue per system can rise as the return per fully utilised line falls. We would track qualified packages shipped per unit of interposer area and the cost of a failed assembly including the dies already attached. The old estimate of 130,000 wafer equivalents a month at $100,000 each would yield $156bn a year at full use, ten times the stated $15bn ambition; neither unit nor price is sufficiently defined to capitalise that estimate as an annuity. [[Research/2026-05-31 - CPO Scale-Up Inflection and Supply Chain - deep-dive]]
 
-The strongest competitive tell arrived in early 2026: Broadcom, the most CPO-experienced vendor, with 50k+ Bailly switches shipped, is abandoning its own SPIL fan-out (FOWLP) packaging (capped at ~100G/lane by through-mold-via parasitics) and moving its future CPO roadmap to COUPE, forced to "start fresh" on grating coupling + micro-ring modulators versus its incumbent edge-coupling + Mach-Zehnder design. COUPE's bumpless SoIC hybrid bond delivers >23× the bandwidth density of a bumped optical engine at iso-power, and TSMC is the only foundry running die-to-wafer hybrid bonding at volume. The deeper lock-in: TSMC will not package third-party SiPho wafers, so a COUPE win locks the customer into TSMC-fabbed PICs. The investment implication inverts consensus: CPO value concentrates at TSMC rather than dispersing across the SiPho foundries (GlobalFoundries/AMF, Tower) that historically led silicon photonics. Per [[Research/2026-05-31 - CPO Scale-Up Inflection and Supply Chain - deep-dive]], the larger prize is later-decade scale-up CPO (already a larger TAM than scale-out), where COUPE is the integration option of choice.
+### 5. The incremental margin sets a harder test than market share
 
-### 5. Pricing power is rising, not topped — N2 @ +20% premium says monopoly rents are expanding
-
-This insight over-delivered: consensus feared a 58-59% ceiling; Q2 2026 printed **67.7%** (+910bps YoY) and the thesis's own 2028 "stretch" case (62-64%) was exceeded two years early. The N2 price premium (10-20% above N3, sold out at launch) and a fourth consecutive annual hike cycle say pricing power is still expanding as customers have nowhere else to go. N2 mix: 3% of wafer revenue in Q2 2026, scaling through 2027-28. Consensus fear has rotated from ceiling to peak: the Q3'26 guide (65-67%) is the first sequential GM decline of the cycle, with N2-ramp dilution (~3-4pts, 2H26) and overseas-fab dilution (2-3% early stages widening to 3-4% later) stacking into 2027. The re-based non-consensus claim: the decline is capacity-buildout arithmetic, not pricing erosion; monopoly pricing at node transitions still isn't in the sell-side model. Test: GM holding ≥63-64% through peak dilution in 2027.
-
-**2026-10-16 broker caveat (sync 2026-10-18):** post-call houses raised revenue while cutting gross-margin assumptions, and one cautious broker reads Q3 variable cost as running ahead of models. That is the first sell-side evidence that price is lagging node and location cost, not just being diluted by N2 depreciation. 2028 EPS estimates now span NT$165–217 (~31% range vs ~9% for 2027) [1×: Vocus 共識之外; brokers unnamed]. The N2-premium half of this insight holds; the blended-margin half is now contested. Test it on the Q4 print (65–67% guide) against the LOW leg (GM <63% for two quarters). Per [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]].
+Between Q2 and Q3 [net sales](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf) increased NT$223.86bn, but operating profit increased about NT$110bn, roughly 49 cents on the incremental dollar against a 60.3% starting margin. HPC supplied NT$183.58bn, 82.0% of the sales increase on the reported amounts below. Management attributed much of the dilution to N2; if the margin on the next tranche stays low as N2 matures, passing through start-up costs will have proved more difficult than the growth in sales suggests. [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]]
 
 ## Outstanding Questions
 
-### 1. What fraction of 2027 CoWoS is reservable vs. de facto locked?
+1. How much of the 2027 packaging reservation is customer-funded and non-refundable? Compare advances, reserved area, actual delivery and pricing on a second order after a customer obtains a working alternative. CoWoS-L capacity and accepted large packages are different denominators.
 
-If >60% of 2027 CoWoS is already allocated (NVDA + AAPL + AVGO + AMD), the marginal ASIC customer has a choice between paying TSMC's asking price or not getting silicon. That's monopoly pricing. If only 40% is pre-locked, there's still competitive pressure from Samsung I-Cube. The July 2026 guide landed without the split (advanced packaging 10-20% of the $60-64B capex; packaging "limiting customers' growth"); answer now comes from the Q4 2026 capex breakout and any NVDA quarterly disclosure of packaging allocation.
+2. Which new site earns its cost of capital before subsidies, and what does a customer pay to secure delivery from that specific site? Compare Arizona, Texas and the second Japanese plant separately, including ramp depreciation, time to qualification, duplicated engineers and any prepayment.
 
-### 2. Is the Arizona yield gap closing or widening through 2026?
+3. Will a major external design move its logic to Intel or just its assembly? Require production volume, repeat orders and a reduction in comparable TSMC allocation. The original 18A rule is ambiguous on design announcements made before the thesis was written.
 
-TSMC Arizona Fab 21 started N4 production in Q1 2025 with reported yield parity to Taiwan by Q3 2025, faster than Intel Ohio or Samsung Texas. If Arizona N2 (Fab 22 target: 2028) achieves yield parity within 2 quarters of ramp, the margin dilution thesis is wrong. If it takes >4 quarters, the 2-3pt margin drag is real. Answer: Q2 2027 earnings when Arizona N4 mix crosses 15%.
+4. How much of the rise in reported wafer revenue per shipment is a migration from N5 to N3 or N2, and how much is higher pricing on an unchanged design? A gross margin recovery at mature utilisation would carry more weight than a reported node premium.
 
-### 3. How much of the $60-64B 2026 capex is CoWoS/advanced-packaging vs. logic?
+5. How much customer concentration is measurable? The 68% HPC revenue share combines merchant accelerators, CPUs and competing custom programmes. A change of market share between two designs fabricated by TSMC can help wafer utilisation while hurting a specific supplier of memory or interconnect.
 
-Historically capex split has been 70% logic / 10% packaging / 20% mature + SPE. The Q2'26 call put advanced packaging at 10-20% of the raised $60-64B guide. At the top of that range TSMC is treating CoWoS as a strategic category rather than a side business, which validates Insight #1 but also raises the downside risk of packaging oversupply if AI accelerator demand softens in 2027. Answer: Q4 2026 earnings capex breakout.
+6. Can an allocated GPU wafer fail to become a delivered rack? [[Research/2026-08-14 - TSM NVDA - TSPA AI Servers Bottleneck Money - deep-dive]] identifies working capital at Foxconn, Quanta, Wistron and Wiwynn. Compare the timing of transfer of ownership, consignment, receivables and bank commitments with deployment at the end customer before treating competing design reservations as additive.
 
-### 4. Does Intel 18A ramp with any credible leading-edge customer in 2026-2027?
-
-Intel Foundry's Crescent Island (18A Panther Lake launch pad) needs an external customer to prove the "foundry" pivot. Microsoft has publicly tested 18A. If any major (MSFT ASIC, MediaTek, AMD mobile) commits to 18A production, TSMC loses some optionality at the low-volume edge of leading-edge. If Intel 18A misses Q4 2026 HVM (high-volume manufacturing) or yields below 60%, the Intel threat collapses. Answer: Intel Q3 2026 / Q4 2026 results and any customer disclosure.
-
-### 5. What is the real Apple revenue contribution trajectory after M5 ramp?
-
-Apple has historically been 25-26% of TSMC revenue, but iPhone unit growth is decelerating and M-series Mac/iPad units are small. If Apple share drops below 22% in 2026-2027, TSMC needs the AI accelerator customers (NVDA/AMD/AVGO) to fully absorb the slack. If they do, and they will at the current trajectory, the customer mix shifts from "consumer cyclical" to "enterprise AI capex cyclical." That's not obviously less risky; see AI Bubble Risk linkage. Answer: Apple 2026 holiday and Q1 2027 unit volumes.
-
-### 6. Does Huawei Ascend + SMIC progress reduce TSMC China TAM faster than expected?
-
-Huawei's Ascend 950PR (Q1 2026 ship, in-house HBM, ByteDance $5.6B order) is being fabricated at SMIC, not TSMC; TSMC is blocked from Chinese AI customers anyway. But if Huawei+SMIC capture Chinese domestic AI capex at scale, total TSMC-addressable AI capex shrinks by the ~$40-50B Chinese bucket. That's already in the base case but could accelerate. Answer: 2027 China AI capex breakdown in hyperscaler earnings.
-
-### 7. Is COUPE photonics timing credible or optimistic?
-
-TSMC claimed COUPE in risk production Feb 2026 with AMD. Risk production ≠ HVM. If AMD's MI400 slips to late 2027 or 2028 (plausible given TSMC's own A16 timing for AMD-adjacent products), COUPE revenue contribution shifts right by a year. A $5B revenue delay at 50%+ gross margin = $2.5B EBITDA shift. Material for a $1T+ company. Answer: AMD AI product roadmap updates through 2026.
-
-### 8. At what valuation multiple does customer concentration risk start mattering?
-
-TSM trades at ~24x FY26E earnings (≈21x NTM consensus). AAPL+NVDA = ~40% of revenue, possibly 45% by 2027. If NVDA sees earnings compression (competitor erosion, AI capex slowdown, any of the NVDA bear case scenarios), TSMC feels it directly. This has never been tested at these concentration levels for a $1T+ foundry. Comparable: Broadcom at AVGO+AAPL concentration, but AVGO is diversified. Answer: pressure-test in the next NVDA conviction-change event.
-
-### 9. Can an already-allocated CoWoS / GPU wafer fail to become a shipped rack because the ODM cannot finance the box?
-
-TSPA ([[Research/2026-08-14 - TSM NVDA - TSPA AI Servers Bottleneck Money - deep-dive]]) argues the fifth bottleneck is Foxconn–Quanta–Wistron–Wiwynn working capital + Taiwan bank group concentration, not CoWoS or HBM. Consignment vs ODM-owned GPU is the swing: if ODMs buy the GPU, bank caps can gate shipment velocity of an already-allocated wafer. This is a delivery question, not a foundry-capacity question: TSMC can be sold out and still see customer-recognized revenue slip a quarter. Answer: ODM 10-Q WC / AR days + any Taiwan-bank AI-server exposure ceiling; NVDA/TSMC commentary that distinguishes "allocated" from "shipped."
-- Does Qualcomm's evaluation of Samsung 2nm for future Snapdragon (alongside Samsung moving its M2800 modem to 2nm) convert to a named flagship-mobile volume order? It would be the first wafer-layer break of the "no second" framing at high-volume mobile logic; today it is an evaluation, not a win (raised 2026-10-23, [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]).
+7. Does an evaluation of Samsung 2nm by a high-volume mobile customer convert into repeat production? The relevant evidence is a production allocation on the next flagship at a matched performance and power specification, beyond a second source of engineering samples. [[Research/2026-10-21 - VICR 000660 SPCX NVDA NBIS - Semi Doped Daily Update October 21 - news]]
 
 ## Business Model & Product Description
 
-**Pure-play contract foundry: makes chips designed by others.** Opposite of Intel's historical IDM model. TSMC revenue = wafer volume × ASP × yield, where ASP is a function of node vintage (N2 > N3 > N5 > N7 > N16/28/mature). Margins compound via learning-rate: each successive wafer at a given node costs less to produce than the previous one, but ASP stays sticky because customers can't re-qualify designs on competing nodes without 18-24 months of engineering.
-
-**Analogy**: TSMC is to advanced logic what TSMC alone is: there is no second. The closest analogue in manufacturing is ASML for EUV lithography or Airbus/Boeing for widebody aircraft. Unlike ASML, TSMC owns the entire process integration (hundreds of steps) and is not swappable. A customer cannot take a TSMC-optimized design to Samsung or Intel in <18 months.
+A customer designing an accelerator chooses a set of transistors, memory interfaces, libraries and design rules before it orders production wafers. Moving the same design to a rival process requires new physical design, masks and validation, whereas changing the interposer can preserve much of the investment in the die. For a wafer contract we calculate revenue from wafers billed at the contracted price and add separately billed assembly and services. Yield determines good dies per wafer and thus the customer’s effective cost; multiplying the wafer invoice by yield again would assume a different contract.
 
 ### Revenue segmentation
 
-Q2 2026 revenue mix (reported 2026-07-16), approximate. Three orthogonal cuts (node × platform × end-customer geography) unified in a single schema. Geography rows carry the prior disclosure pending next quarterly review.
+[Quarter to September 2026](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf#page=2). The three cuts overlap. Packaging is not a process node and geography describes the customer’s headquarters, not manufacturing location.
 
-| Dimension | Segment | Revenue share | Notes |
-|---|---|---|---|
-| Node | 5nm (N5/N4/N4P) | 33% | workhorse; Blackwell/Rubin-class AI logic |
-| Node | 3nm (N3/N3E/N3P) | 30% | the binding AI constraint (~86% AI share of N3 output 2027E) |
-| Node | 7nm (N7/N7P/N6) | 11% | — |
-| Node | 2nm (N2) | 3% | first material quarter; sold out; ~3-4pts GM dilution 2H26 |
-| Node | 16/20nm + mature (28nm+) | ~23% | balance; advanced ≤7nm = 77% of wafer revenue |
-| Node | Advanced packaging | low-teens % of total | CoWoS + SoIC + InFO; capacity "limiting customers' growth"; 10-20% of capex |
-| Platform | HPC (AI, datacenter) | 66% | +20% QoQ; NVDA, AMD, AVGO, MRVL, custom CPUs (agentic-AI resurgence) |
-| Platform | Smartphone | 22% | −4% QoQ; AAPL, MediaTek, Qualcomm |
-| Platform | IoT | 5% | +4% QoQ |
-| Platform | Automotive | 4% | +15% QoQ |
-| Platform | DCE / Other | ~3% | — |
-| Geography (end-customer HQ) | North America | 77% | AAPL + NVDA alone ~40pts |
-| Geography (end-customer HQ) | Asia Pacific ex-China/Japan | 10% | MediaTek, Qualcomm-designed |
-| Geography (end-customer HQ) | China | 6% | capped by export controls |
-| Geography (end-customer HQ) | EMEA | 4% | NXP, Infineon |
-| Geography (end-customer HQ) | Japan | 3% | Sony, Renesas |
+| Basis | Q3 mix | What changed |
+|---|---|---|
+| Wafer revenue | N2 8%, N3 33%, N5 28%, N7 10%, older 21% | N2 rose from 3% to 8% and ≤7nm from 77% to 79%; other advanced processes lost three points of mix in aggregate, not necessarily sales |
+| Consolidated platforms | HPC 68%, smartphone 21%, IoT 4%, automotive 4%, digital consumer 1%, other 2% | HPC up 22% sequentially, smartphones up 10%; neither is a customer share |
+| Customer headquarters | North America 79%, other Asia Pacific 10%, China 5%, Japan 3%, EMEA 3% | North America up one point; this does not measure the share of wafers that could ship from US facilities |
+
+[Q2](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q2%20Consolidated%20Financial%20Statements_E_0.pdf#page=32) and [Q3](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E_0_0.pdf#page=32) allow a second calculation that is obscured by the node percentages. Wafer sales rose NT$146.06bn, of which N2 contributed NT$71.20bn (48.7%). Dividing wafer sales alone by [12-inch-equivalent shipments](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf) gives NT$247,626 and NT$272,513 per equivalent wafer. The 10.1% increase still includes currency and node mix; using group sales would additionally credit the wafer with the growth in other activities.
+
+| NT$bn unless indicated | Q2 2026 | Q3 2026 | Share of sequential group growth |
+|---|---:|---:|---:|
+| Wafer revenue | 1,073.71 | 1,219.77 | 65.2% |
+| Other product revenue, not a CoWoS disclosure | 196.67 | 274.47 | 34.8% |
+| Equivalent wafer shipments, millions | 4.336 | 4.476 | Volume up 3.2% |
+| HPC, separate platform view | 830.37 | 1,013.95 | 82.0%, overlaps both product rows |
 
 ### Key products
 
-**Logic nodes** (the core business):
-- **N5/N4 family**: 2020-2024 workhorse, still 33% of revenue; Apple A17/A18, NVDA Hopper/Ada, AMD Zen 4/5
-- **N3 family** (N3E, N3P, N3X): 2023+ ramp, 30%; Apple M5/A18 Pro, NVDA Blackwell, AMD Zen 5/Turin
-- **N2**: late 2025 HVM; Apple M-series 2026, AMD EPYC 2026, exclusive early slots for AI accelerators
-- **N2P**: 2026 refresh of N2, adds backside power delivery preview
-- **A16**: late 2026, full Super Power Rail (backside power); exclusive NVDA Feynman launch node
-- **A14, A14P**: 2028/2029, next-gen with new transistor architecture (CFET rumored)
-
-**Advanced packaging**:
-- **CoWoS-S**: silicon interposer, used for HBM-adjacent GPU logic (NVDA H100, H200, B200)
-- **CoWoS-L**: large-interposer for 8-stack HBM and multi-chiplet (NVDA B300, AMD MI325X, future Rubin)
-- **SoIC-X**: hybrid bonding, 3D die stacking; Apple M5, AMD 3D V-Cache, NVDA Rubin Ultra
-- **InFO**: integrated fan-out, lower-cost packaging for phones/edge AI
-
-**Photonics/optical**:
-- **COUPE**: Compact Universal Photonic Engine, co-packaged silicon photonics for optical interconnect; AMD risk production Feb 2026
+| Step | Product and competing alternative | Underwriting implication |
+|---|---|---|
+| Logic | [N2 uses nanosheets; N2P improves performance and power; A16 adds backside power delivery through Super Power Rail](https://investor.tsmc.com/static/annualReports/2025/english/index.html) | A design with dense routing may pay for backside power. A lower-cost N2-family process remains an alternative within TSMC itself |
+| Next processes | [A14 volume planned for 2028, A13 shrink and A12 with backside power for 2029](https://pr.tsmc.com/english/news/3302) | The ordering of the names does not imply all existing customers need to migrate together |
+| Integration | CoWoS-S uses a silicon interposer, CoWoS-L local silicon interconnects and redistribution wiring. SoIC bonds dies vertically; InFO provides fan-out packaging | Smaller bridge approaches can challenge the assembly work while the most expensive logic stays on a TSMC node |
+| Optical | COUPE places electronic and photonic functions close to the switch or accelerator | Track optical engine yield and customer acceptance before attributing the entire optical module bill to the foundry |
 
 ## Industry Context
 
 ### Competitive landscape
 
-| Foundry | Advanced node capability | 2025 leading-edge share | Strategic position |
-|---|---|---|---|
-| TSMC | N3 HVM, N2 ramp, A16 2026 | ~92% | Monopoly on leading-edge HPC |
-| Samsung | 3nm GAA struggling, 2nm 2026 | ~5% | Losing share, yield issues |
-| Intel Foundry | 18A in 2026, 14A 2027 target | ~2% | Re-entering, no major external customer |
-| SMIC | 7nm via DUV multi-patterning | ~1% (Chinese only) | Blocked from EUV; serves Huawei |
-| GlobalFoundries | Mature only (>14nm) | 0% (no advanced) | Mature-node, specialty focus |
+[TrendForce’s Q3 estimate](https://www.trendforce.com/presscenter/news/20261210-13349.html) puts TSMC at 74% of foundry revenue, Samsung at 5.4%, SMIC at 5.1% and UMC at 3.7%. This is an all-node sales measure; TSMC’s own 79% of wafer revenue at 7nm and below is a mix figure, and neither establishes a 92% share within those nodes. Samsung’s own HBM4 business helped its foundry through 4nm base dies even without displacing a merchant accelerator from TSMC, illustrating why the relevant competitor differs by component.
 
 ### Pricing power trajectory
 
-Historical: TSMC ASP rose 6-8% per annum 2015-2020 (node mix + modest price hikes). 2021-2023 post-pandemic 20% one-time price hike across nodes. 2024-2025: further 3-6% hikes on advanced nodes. 2026: N2 launches at +20% premium to N3. Forward: sell-side models 3-5% annual pricing through 2028; the insight is this is too conservative given monopoly and customer lock-in at leading edge.
+At [the October call](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf) management attributed about two points of 2026 gross margin dilution to overseas production and expects three to four points later in the expansion. Relative to a base which already includes two points the incremental cost is one to two points, before offsetting yield gains, currency and repricing. The initial N2 ramp is a separate source of dilution; adding all four points to the reported decline would overstate the cost of geographical expansion.
 
 ### Value chain position
 
-TSMC sits at the narrowest chokepoint in the entire AI stack. ASML supplies EUV to everyone, but only TSMC converts EUV into leading-edge logic wafers at volume. The chain:
 ```
-Chip designer (NVDA/AVGO/AAPL) → TSMC logic wafer → TSMC CoWoS packaging → 
-SK Hynix/Samsung HBM (on TSMC interposer) → BESI hybrid bonding tools → 
-Hyperscaler installation (GOOG/META/MSFT/AMZN) → Enterprise AI deployment
+Logic design → qualified process → tested compute dies ─┐
+DRAM dies + base die → accepted HBM stacks ────────────┼→ package assembly → final test → rack
+Substrate, interposer or local bridges ─────────────────┘
 ```
-At every step TSMC either produces (wafer, packaging) or enables (hybrid bonding, photonics). The only step TSMC doesn't dominate is HBM manufacturing; SK Hynix leads at ~55% HBM share.
 
-**HBM base-die foundry expansion**: TSMC has won HBM4 base-die manufacturing at **2 of 3 HBM IDMs**: SK Hynix (3nm custom base die for Rubin HBM4 12-Hi/16-Hi) and Micron (HBM4 12-Hi redesign on TSMC advanced node), adding a logic-line revenue stream tied to HBM volume independent of CoWoS integration. Samsung remains in-house base-die (vertical integration). Per [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]], this represents 4-6% incremental TSMC wafer revenue at HBM4 peak volume (2027-2028), entirely additive to the GPU-logic + CoWoS-S/L stack already captured.
+The [24 December report of a first Broadcom reliability pass](https://www.thelec.net/news/articleView.html?idxno=16764) describes Samsung Electro-Mechanics supplying the glass substrate and TSMC assembling and testing the finished package. A change in core material can thus hurt [[Theses/3110 - Nitto Boseki]] whilst preserving TSMC’s role and leaving the build-up film supplied by [[Theses/2802 - Ajinomoto]] contestable. The report names neither a production programme nor the film supplier. The same separation of process steps matters for [[Theses/000660 - SK Hynix]]: a bonding tool sits inside manufacturing rather than downstream of an already assembled GPU. [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]]
 
 ### Market share & pricing power shifts
 
-2015: TSMC 50% leading-edge, Intel 45%, Samsung 5%: three-way race.
-2020: TSMC 78%, Samsung 18%, Intel 4%: Intel fails 10nm, Samsung 3nm GAA delayed.
-2025: TSMC 92%, Samsung 5%, Intel 2%, SMIC 1%: TSMC is a de facto monopoly.
-2028 projected: TSMC 88-92% maintained (Intel 18A recovers slightly if Microsoft commits), Samsung 4-6%, Intel 4-6%, SMIC 2-4% (Chinese domestic only).
+The most informative alternative is a customer combining competing technologies. [Reporting on MediaTek’s patent](https://www.trendforce.com/news/2026/12/07/news-mediatek-patent-combines-tsmc-cowos-l-intel-emib-google-reportedly-eyes-emib-like-tech-for-2028-29/) is evidence of design exploration. Displacement would require a credible second quote, an accepted volume package and lower realised economics on the business TSMC retains. A buyer gaining bargaining power on a small allocation can affect the terms of the much larger remaining order.
 
 ## Key Metrics
 
-**9 December review.** [TSM price history](https://finance.yahoo.com/quote/TSM/history/): USD 337.64 at the 2026-12-08 local close. [Standardised accounts](https://finance.yahoo.com/quote/TSM/financials/), twelve months to 2026-09-30: operating revenue TWD 4.94tn, operating income TWD 2.87tn (58.0% margin). [Operating cash flow less cash capex](https://finance.yahoo.com/quote/TSM/cash-flow/) was TWD 1.46tn on the same trailing basis, before acquisitions and financing.
-
-Earlier estimates and scenario inputs below retain their stated periods; they were not all rebased to this quote.
-
+### 28 December closes and the Q4 revenue test
 
 | Metric | Value | Notes |
-|--------|-------|-------|
-| Market Cap (ADR TSM) | ~$1.96T | $378.32 close 2026-12-02; −20% from $474.71 high |
-| P/E FY2026E | ~24x | FY26E EPS ~$17.5/ADR derived (H1 actual $7.76 + Q3 guide build); `/numbers TSM` for FMP-exact |
-| Q2 2026 Revenue | NT$1,270.38B ($40.2B) | +36.0% YoY, +12.0% QoQ: record |
-| Q2 2026 Gross Margin | 67.7% | above 65.5-67.5% guide; +910bps YoY |
-| Q2 2026 Operating Margin | 60.3% | net margin 55.6%: both records |
-| Q2 2026 Net Income | NT$706.56B | +77.4% YoY; diluted EPS NT$27.25 / $4.31 ADR |
-| Q3 2026 Guide | $44.6-45.8B rev; GM 65-67% | +12% QoQ mid; first sequential GM decline (N2 ramp ~3-4pts dilution) |
-| Q3 2026 Revenue | $46.72B (NT$1,494.24B) | +41.2% YoY USD, +16.2% QoQ; above the guide top; net income NT$763.06B (+68.7% YoY), EPS $4.60/ADR |
-| Q3 2026 Gross / Operating Margin | 66.4% / 58.7% | GM −130bp QoQ (N2 ramp); overseas-fab dilution "closer to 2%", widening to 3–4pp later in the five-year period |
-| Q4 2026 Guide | $52.3–54.3B rev; GM 65–67%; OM 56.5–58.5% | +14% QoQ / +58% YoY at mid; FX 31.8 |
-| FY2026E Revenue | ~$176B implied [est.] | growth guide raised to ~44% USD (15 Oct), from "slightly above 40%" (Jul 16); implied capital intensity ~35% [est.] |
-| 2026E Capex | $60-64B | raised from $52-56B; "next 3 years even more significantly higher" |
-| Advanced node mix (≤7nm) | 79% of wafer revenue (Q3'26) | N3 33 / N5 28 / N7 10 / N2 8 (Q2: N5 33 / N3 30 / N7 11 / N2 3); N2 capacity to more than double in 2027 |
-| Platform mix | HPC 68% / smartphone 21% (Q3'26) | HPC +22% QoQ; IoT 4%, auto 4%, DCE 1% |
-| Revenue Concentration Top 2 | ~40% | NVDA ~22% (#1), AAPL ~18% (per 07-09 pass) |
-| US investment commitment | $265B | +$100B Jul 2026; open to bond issuance: new capital-structure signal |
-| Net Cash | ~$70B+ | pre-Q2 estimate; refresh via `/numbers TSM` |
-| Dividend Yield | ~1.3% | per 07-12 /numbers |
+|---|---:|---|
+| Stock Price | US$348.03 / NT$2,120 | FMP [TSM ADR](https://finance.yahoo.com/quote/TSM/history/) and [2330.TW](https://finance.yahoo.com/quote/2330.TW/history/). Five local shares at NT$33.06/US$ imply US$320.63, an 8.5% ADR premium at separate closes, not an executable spread |
+| Market Cap | US$1.805tn ADR equivalent / NT$54.97tn local | [25.931bn Q3 weighted average common shares](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E_0_0.pdf) as a proxy, 5.186bn ADR equivalents. Do not sum the listings |
+| EV/Revenue | 11.46× ADR / 10.51× local | Each equity value less [NT$2.985tn September net cash](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf#page=5) in the same currency, over NT$4.945tn trailing September sales |
+| Revenue Growth | +41.2% YoY in USD / +50.9% in TWD | [Q3](https://pr.tsmc.com/english/news/3346) US$46.72bn, NT$1,494.24bn. [November](https://investor.tsmc.com/english/monthly-revenue/2026) +63.5% YoY in TWD, −4.3% sequentially |
+| Gross Margin | 66.4% | Operating margin 58.7%, net margin 51.1%, EPS NT$29.43 / US$4.60 per ADR. Q4 guide 65–67% gross, 56.5–58.5% operating |
+| FCF Yield | 2.48% ADR / 2.69% local | [Company quarterly operating cash less capex](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf#page=6): NT$368.60bn + 348.21bn + 287.36bn + 476.56bn = NT$1.481tn. Q3 investing receipts including US tax credits are outside this definition |
+| Guide to spend | US$19.36–23.36bn implied Q4 | [US$60–64bn budget](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf) less US$40.64bn through Q3; annual spending can shift between quarters |
+| Price / annualised September EPS | 18.9× | Last quarter repeated, no allowance for the joint effect of company tax rate, exchange rate, price resets or depreciation |
+
+[FY25 sales of US$122.42bn](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-01/00fe50f72b38d74e6b9b066398f020f337cd4e9d/4Q25%20Management%20Report.pdf), [Q1 US$35.90bn](https://pr.tsmc.com/english/news/3297) and [Q2/Q3 US$40.20bn/46.72bn](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf) imply Q4 must exceed approximately US$48.57bn for full-year growth above 40%. Guidance of US$52.3–54.3bn would yield 43.0–44.7%. The [October and November figures](https://investor.tsmc.com/english/monthly-revenue/2026) total NT$1,148.797bn. Translating the quarter at a single rate illustrates why the 8 January print cannot by itself settle the USD test.
+
+| Assumed NT$ per US$ | December sales to clear 40% FY USD growth | December sales matching Q4 low / midpoint / high |
+|---|---:|---:|
+| 31.8, company planning rate | >NT$396bn approx. | NT$514bn / 546bn / 578bn |
+| 32.7, indicative quarter to date | >NT$439bn approx. | NT$561bn / 594bn / 627bn |
+| 33.0, sensitivity | >NT$454bn approx. | NT$577bn / 610bn / 643bn |
+
+The middle row rounds the mean of 63 FMP weekday USD/TWD closes from 1 October through 28 December. The company’s actual translation may differ. At that rate December could be flat with November and just reach the bottom of guidance, or miss the range materially and still clear the annual trigger.
+
+### What has to happen by December 2028
+
+At a 10% required annual price return excluding dividends, an 18× terminal earnings multiple means US$348.03 × 1.10² ÷ 18 = US$23.40 per ADR, US$121.3bn group earnings at constant shares. We need US$243bn of sales at 50% net margins or US$270bn at 45%. The latter requires roughly 24% annual growth from US$176.1bn at the FY26 guide midpoint. The same exercise on the local line at constant FX needs about US$21.55 of ADR-equivalent earnings.
+
+| Our 2028 illustrations, not forecasts | Sales | Net margin | EPS per ADR | Exit P/E | End value |
+|---|---:|---:|---:|---:|---:|
+| Lost packaging premium and weaker loading | US$205bn | 41.5% | $16.40 | 15× | $246 |
+| High utilisation after dilution | US$250bn | 48.5% | $23.38 | 18× | $421 |
+| Price recovery and incremental integration | US$275bn | 50.0% | $26.51 | 20× | $530 |
+
+At US$250bn of sales, each point of net margin is US$2.5bn or US$0.48 per ADR; at 18× that is US$8.68 of equity value. A two-turn contraction to 16× removes US$46.76 even if earnings arrive in full. The original $16–17 bull EPS now sits inside the downside range.
 
 ## Management and culture
 
-Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (N2/A16 + CoWoS/SoIC/COUPE + multi-continent fabs are a high-frequency optionality feed); Gate 2 fails: ~24x FY26E / ~$2.2T already prices the conversion premium. [MC-7] 90,557 employees YE2025 (76,478 YE2023) are a Japanese-industrial functional machine (Fab Ops, R&D Platform, Advanced Packaging Ops (Jun He VP since 2020) and Packaging R&D (K.C. Hsu)), superb at a known process, slow outside foundry. [MC-2] C.C. Wei (Chairman+CEO June 2024, professional, 0.03%) 2025 pay NT$2,422.7M / US$77.2M vs NT$946.4M in 2024 (+156% vs NI +46%); mix is annual profit-share plus a 2025 LTI (TSR-vs-peers + financials + ESG), no ROIC metric; directors+execs 0.23% ex-NDF (NDF 6.38%). Employee pool: statutory ≥1% of profits, 2025 performance + profit-share NT$103.1B each (board 10 Feb 2026). [MC-3] Arizona: July 2023 Mark Liu slipped N4 HVM 2024→2025 on skilled-labor shortage; US-facing chairman Rick Cassidy left July 2025 with no successor; 1 Oct 2025 Hsinchu-rotated VP Ray Chuang became Arizona CEO under SVP Fab Ops I; site P&L sits in the Taiwan ops stack. [MC-4] 27 May 2026 Wei townhall after a quarterly-bonus trim toward ESG; pledged >30% FY26 profit-share growth, did not reverse the trim. [MC-6]/[G-10] 90k entropy is the base rate; fighting mechanism is process + profit-share, not founder control. [MC-8] not applied. Swing: Arizona N2 (2028) and Japan/Germany as autonomous P&L vs Hsinchu-remote appendages. Grade on [[Lens - Value Layer Monopoly]] and Semis #1.
+Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (N2/A16 + CoWoS/SoIC/COUPE + multi-continent fabs are a high-frequency optionality feed); At the current price a second production region must earn a comparable return, with no reason to pay a further premium for announced capacity. [MC-7] 90,557 employees YE2025 (76,478 YE2023) are a Japanese-industrial functional machine (Fab Ops, R&D Platform, Advanced Packaging Ops (Jun He VP since 2020) and Packaging R&D (K.C. Hsu)), superb at a known process, slow outside foundry. [MC-2] C.C. Wei (Chairman+CEO June 2024, professional, 0.03%) 2025 pay NT$2,422.7M / US$77.2M vs NT$946.4M in 2024 (+156% vs NI +46%); mix is annual profit-share plus a 2025 LTI (TSR-vs-peers + financials + ESG), no ROIC metric; directors+execs 0.23% ex-NDF (NDF 6.38%). Employee pool: statutory ≥1% of profits, 2025 performance + profit-share NT$103.1B each (board 10 Feb 2026). [MC-3] Arizona: July 2023 Mark Liu slipped N4 HVM 2024→2025 on skilled-labor shortage; US-facing chairman Rick Cassidy left July 2025 with no successor; 1 Oct 2025 Hsinchu-rotated VP Ray Chuang became Arizona CEO under SVP Fab Ops I; site P&L sits in the Taiwan ops stack. [MC-4] 27 May 2026 Wei townhall after a quarterly-bonus trim toward ESG; pledged >30% FY26 profit-share growth, did not reverse the trim. [MC-6]/[G-10] 90k entropy is the base rate; fighting mechanism is process + profit-share, not founder control. [MC-8] not applied. The unresolved question under [[Lens - Value Layer Monopoly]] is whether the overseas organisation can clear yield excursions locally, without waiting for a decision from Hsinchu. We would compare repeat customer qualifications and time to recover from a defective lot before assigning a benefit to the additional scale.
 
 ## Bull Case
 
+[The larger-package roadmap](https://pr.tsmc.com/english/news/3302) creates the opportunity to sell photonics, stacking and test on the same compute design for which TSMC already makes the logic. If the extra work improves gross profit per occupied line faster than a larger package consumes area, and new fabs qualify in time to serve an additional customer rather than a transfer from Taiwan, US$275bn of 2028 sales at a 50% net margin gives US$26.51 per ADR, US$530 at 20× or 52% above the 28 December price before dividends. The worked assumption is that price and productivity absorb the additional overseas cost, not that it disappears.
 
-At [USD 337.64 on 08 December](https://finance.yahoo.com/quote/TSM/history/), Q3 ADR earnings multiplied by four imply 18.4×, explicitly a spot run-rate rather than a forecast, and the older FY26 $17.50 ADR estimate implies 19.3×. If 2nm combines higher realised wafer prices with strong utilisation, capacity investment can grow absolute profits even as overseas fabs initially dilute the gross margin.
-
-**Target: $380-420 TSM (≈25x 2028 EPS), OVERTAKEN at spot ~$426 (2026-08-14): the +40-55% upside from the ~$270 April basis has been realized; incremental upside now rests on the durability legs below, not the original re-rate**
-
-The bull case is the monopoly-rents thesis fully realized over 2026-2028:
-
-1. **Pricing power compounds**: N2 at +20% premium sets precedent; A16 and A14 launch at +15-20% premium stack-up. Blended gross margin reaches 63-65% by 2028 as N2/A16 mix exceeds 35%.
-
-2. **CoWoS becomes a $15B+ line by 2027**: 130K wpm at $100K+ ASP per wafer-equivalent. 55-60% gross margin. Separately reportable line item drives multiple re-rating.
-
-3. **COUPE photonics adds $5-8B by 2028**: TSMC becomes the optical-interconnect foundry; $40B+ TAM across datacenter, automotive LiDAR, quantum.
-
-4. **NVDA Feynman + Rubin + AMD MI400 volume explodes**: TSMC captures 40%+ of $250B+ AI accelerator BOM across wafer + packaging + test.
-
-5. **Apple sustains share**: M-series Mac/iPad volumes accelerate on-device AI workloads; Apple share holds ~18% (#2 behind NVDA; the historical 25-26% is not coming back).
-
-6. **Arizona achieves yield parity by Q4 2027**: margin dilution from US fabs caps at 150bps rather than 300bps. US revenue share (>25% by 2028) de-risks Taiwan tail.
-
-7. **Taiwan risk discount narrows**: US $265B co-investment + Trump administration explicit tariff exemption + Pentagon AI silicon sourcing from TSMC Arizona creates a de facto security guarantee. Discount narrows from ~15% to 5-8%.
-
-**2028 EPS estimate in bull case: $16-17 per ADR share (vs $12 consensus).** At 25x, that's $400+.
-- **CoWoS yield/capacity near-balance (Aug 2026)**: 5.5×-reticle CoWoS in HVM with stably >98–99% yields; capacity "not fully satisfying but very close" to demand, first explicit near-balance signal from the packaging supplier ([[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]]). Board also appropriated ~US$29.4B for advanced/packaging/fab build ([[Research/2026-08-12 - TSM AMAT LRCX KLAC - TSMC Board US29.4B Capex Sony JV - news]]).
-- **2027 wafer price notices (added 2026-11-18; unconfirmed):** foundries including TSMC reportedly sent Taiwanese designers 2027 wafer price-increase notices of +10% to >20% [1×: Commercial Times via TrendForce, unconfirmed]. Supports the pricing-power pillar if confirmed. See [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]].
+The older evidence to test against these requirements includes the reported high yield on 5.5-reticle packages and November reports of price notices. A working 5.5-reticle process establishes neither 14-reticle yield nor the amount of an increase a customer ultimately pays. [[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]] · [[Research/2026-08-12 - TSM AMAT LRCX KLAC - TSMC Board US29.4B Capex Sony JV - news]] · [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]]
 
 ## Bear Case
 
+The customer can reserve a second package route, qualify less expensive memory and defer a rack without cancelling the original logic tape-out. If the [Texas equipment orders](https://pr.tsmc.com/english/news/3364) arrive as customers slow deployment, depreciation and engineering expenses start before there are enough accepted wafers over which to spread them. A 41.5% net margin on US$205bn of sales still earns US$85bn, but at 15× the ADR is worth US$246, 29% below the close. This case assumes a common demand shock across several programmes, not just share moving between two designs made by TSMC. [[AI Bubble Risk and Semiconductor Valuations]]
 
-The same quote is approximately 24.5× annualised Q3 earnings after a 25% earnings haircut. Fixed-cost absorption at less utilised new sites, currency and a packaging customer qualifying a genuine alternative can reduce owner returns well before TSMC loses leading-edge share overall.
-
-**Target: $170-200 TSM (≈14x depressed EPS, -53-60% downside from ~$426; the 2026 re-rate widened the bear gap from the original -25-35%)**
-
-Bear case is a combination of customer concentration shock + Arizona margin drag + geopolitical re-rating:
-
-1. **AI capex compresses in 2027**: NVDA earnings disappoint (hyperscaler ROI shortfall; see [[AI Bubble Risk and Semiconductor Valuations]]). TSMC HPC revenue grows only 5-10% in 2027 vs +50% 2026. AI-leveraged platforms (AVGO, AMD, MRVL) follow.
-
-2. **Apple share erodes toward low-teens**: iPhone saturation + on-device AI workload staying on M-series only. AAPL revenue contribution, already down 25-26% → ~18%, slides below 15% by 2028.
-
-3. **Intel 18A lands a credible second customer** (MSFT ASIC, MediaTek, or AMD mobile): TSMC leading-edge share slips to 86-87%, pricing discipline cracks at the margin.
-
-4. **Arizona yield parity takes 6+ quarters longer than Taiwan**: blended gross margin drags 300-400bps by 2028. Capex efficiency falls. US fab ROIC becomes unattractive. **2026-10-16:** management's relayed 3–4pp later-period overseas dilution (2026 ~2pp, better than the 2–3pp guided) is the same size as this scenario, so treat it as the 2028 base case rather than a tail [1×: Vocus via [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]]].
-
-5. **Taiwan geopolitical escalation**: not invasion (tail), but Chinese blockade rehearsal, semiconductor embargo threat, or Trump administration renewed 100% tariff rhetoric. Stock re-rates to 15x from ~24x FY26E on discount-rate expansion alone = -37% multiple compression.
-
-6. **CoWoS overbuild**: if TSMC targets 130K wpm by 2027 and AI accelerator demand cools, packaging utilization drops from 100%+ to 75%. Underutilization on packaging has the same margin math as foundry underutilization: every point of utilization loss is ~40bps of gross margin.
-
-**2028 EPS in bear case: $8-9 per ADR share.** At 14x, that's $110-126, but high-quality monopoly franchises tend to find floor at 16-18x. Realistic floor: $170-200.
+Management already expects three to four percentage points of overseas gross margin dilution later in the build. We need additional under-utilisation, weaker package pricing or a change in the share of each design made by TSMC to justify the full downside case. The October broker estimates provide a useful spread of opinions, not authority for an earnings floor. [[Research/2026-10-16 - TSM AMAT LRCX KLAC NVDA 000660 - Vocus TSMC Q3 Broker Views Capex Band and 2028 EPS Dispersion - deep-dive]]
 
 ## Catalysts
 
+| Window | What resolves | What remains unproved |
+|---|---|---|
+| [8 January 2027](https://investor.tsmc.com/english/financial-calendar) | December TWD revenue against the exchange-rate table above | Full-year USD growth and product mix |
+| [14 January 2027](https://investor.tsmc.com/english/financial-calendar) | Reported FY26 USD growth, Q4 margin, 2027 capex and the proportion for packaging | Spending alone cannot establish incremental returns; compare depreciation and customer funding with shipment guidance |
+| H1 2027 and Q3 2027 | [Tainan N3 and Arizona’s second fab](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf), respectively, on management’s schedule | A first wafer or installed tool does not establish volume yield or an Arizona N2 date |
+| 2027–28 | First repeat production orders using alternative bridges, larger packages or glass cores; second Tainan N3 facility and second Japanese fab planned for 2028 | Whether TSMC retained both logic and integration, the area consumed per finished package and realised margins |
 
-The re-armed HIGH test has one verified leg, Q3 gross margin ≥66%. Actual full-year USD growth >40% and first 2027 capex guidance ≥$70bn remain pending; an announced multi-year US investment envelope cannot substitute for a one-year guide. Track gross margin for two quarters and production-scale customer migration, not evaluation of a competing package.
+The [April 2024 Arizona plan](https://pr.tsmc.com/system/files/newspdf/attachment/a958e2086bacfd8039de42d95da6055f175d18a6/240408%20AZ%20%28E%29_final_wmna.pdf#page=2) placed 2nm alongside 3nm in Fab 2. The [current site plan](https://www.tsmc.com/static/abouttsmcaz/index.htm) specifies N3 in Fab 2 and N2/A16 in Fab 3 with volume by the end of the decade. A faster Fab 2 schedule is therefore weak evidence for the timing of N2. The reassignment warrants review against Q3 2028, though ‘by the end of the decade’ does not establish a start after that quarter.
 
-Earlier catalyst calendar (dates and expectations as originally recorded):
+### Prior decisions and subsequent evidence
 
-### Near-term (next 6 months)
-
-- ~~**Q2 2026 earnings (mid-July 2026)**~~ **RESOLVED 2026-07-16**: the positive test fired at 1.4x its threshold (capex $60-64B vs the $44B+ bar), FY26 guide >40%, GM 67.7% record, and the stock fell ~5%. See [[Research/2026-07-24 - TSM Q2 2026 Results - earnings]].
-- ~~**Hyperscaler Q2 prints (Jul 28-31, Meta first)**~~ **RESOLVED Jul 29-Aug 13**: the second derivative held: Meta FY26 capex $125-145B, Microsoft ~$175B CY26 (Q4 FY26 capex+leases $41B, +69%; Azure +43% reaccelerating), Alphabet $195-205B, Amazon ~$220B: big-4 ~$655-685B. TSM troughed $374.67 into the prints (Jul 29) then round-tripped to ~$426: demand confirmed, no re-rate; the "fully priced" reading holds near-term; Meta's ~9% guide-day sell-off is the first spender-fatigue signal to watch into 2027 guides.
-- ~~**Q3 2026 earnings (~mid-Oct)**~~ **RESOLVED 2026-10-15**: GM 66.4% cleared the ≥66% bar even with N2 at 8% of wafer revenue (from 3%), −130bp QoQ on N2 ramp arithmetic, not price erosion; revenue $46.7B (+41% YoY) above the guide top; Q4 guided $52.3–54.3B / GM 65–67%; FY26 raised to ~44% USD; 2026–28 capex "even more significantly higher" but no 2027 number; stock −1.8% on the day. See [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]].
-- **Apple September 2026 iPhone launch**: confirms N2/N2P volume commitment; AAPL revenue contribution trajectory (~18%, now #2 behind NVDA).
-- **NVDA Feynman architecture reveal**: GTC 2026 (expected October 2026) confirms A16 exclusivity and 2027 volume commit; A16 went unmentioned on the Q2 call.
-- **Huawei Ascend 950DT Q4 2026 ship**: negative read-across; confirms Chinese domestic alternatives are real but TSMC not directly affected (SMIC-made).
-- **Q4 2026 print (mid-Jan 2027)**: first 2027 capex number (HIGH-reaffirm leg 3, ≥$70B) and FY26 close vs the >40% leg; Q4 GM vs the 66% midpoint as N2 and overseas dilution stack.
-
-### Medium-term (6-18 months)
-
-- **A16 HVM ramp milestone (Q4 2026 / Q1 2027)**: backside-power-rail first volume shipment; yield disclosure.
-- **Arizona Fab 22 first wafer out (2027)**: N2 parity with Taiwan timing; margin-dilution thesis test.
-- **Arizona Fab 2 (N3) volume 3Q27, slightly ahead of plan; Tainan N3 #1 1H27 and a newly added Tainan N3 #2 1H28; Japan Fab 2 (N3) 2028**: capacity adds disclosed 15 Oct ([[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]]).
-- **Texas / Terafab capacity talks (no date)**: Wei 15 Oct: "the fab has to be run by TSMC" no matter the framework; any deal is TSMC-run lines on Terafab land and power, at TSMC capex and overseas-margin cost ([[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]]).
-- **AMD MI400 ship with COUPE photonics (2H 2027)**: COUPE commercial validation.
-- **Intel 18A external customer announcements (2026-2027)**: threat to low-volume edge of leading-edge business.
-
-### Long-term (18-36 months)
-
-- **A14 risk production (2028)**: CFET or next-gen transistor architecture; keeps Intel/Samsung >1 generation behind.
-- **2027 China geopolitical elections / US policy shifts**: Taiwan status negotiations under Trump administration.
-- **TSMC Japan/Germany fabs ramp (2027-2028)**: further geographic diversification; Europe capacity.
-- **Texas 2nm campus — College Station school board vote, as early as mid-December 2026 (added 2026-11-25):** TSMC's $22.6B JETI filing (3,200+ acres, Brazos County, 2nm-or-better, ≥2,099 jobs, construction 2027–2031 in the economic model) calls the tax limit 'determinative', names Arizona as the alternative, and has land under contract, non-binding agreements and no FID [1×: TSMC JETI filing via Semi Doped]. A negotiating step on U.S. capex location, not new capex ([[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]]).
+- The [17 December announcement](https://pr.tsmc.com/english/news/3364) supersedes the earlier inference that Texas was only a negotiating alternative to Arizona. Compare the announced capital programme with the original incentive application; no customer volume or separate Terafab agreement is inferred. [[Research/2026-11-24 - NVDA TSM 000660 AVGO 2454 AMD - Semi Doped Daily Update November 24 - news]] · [[Research/2026-10-16 - SPCX TSM - TSMC Confirms Terafab Talks Insists It Must Run Texas Fab - news]]
+- Q2 and Q3 earnings set the thresholds, whilst the competing customer budgets and the factory schedules test whether the revenue arrives in the order assumed. [[Research/2026-07-24 - TSM Q2 2026 Results - earnings]] · [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]] · [[Research/2026-10-16 - AMAT LRCX KLAC NVDA TSM SPCX - TSMC Q3 2026 Earnings Call Transcript - earnings]]
 
 ## Risks
 
 ### Thesis risks (the investment case is wrong)
 
-1. **AI capex cycle peak is Q4 2026**, not 2028 or later. Most important single risk. If hyperscaler capex growth stalls at +$400B annualized and decelerates, TSMC HPC revenue misses by 20-30% in 2027-2028. Linked to [[AI Bubble Risk and Semiconductor Valuations]].
+1. The customer whose accelerator loses share can cancel a reservation before the winner is able to reuse the same package capacity. Several designers pursuing the same end customer can therefore inflate demand even if aggregate inference volumes are growing. [[AI Bubble Risk and Semiconductor Valuations]]
 
-2. **Customer concentration shock**: AAPL+NVDA at 40% of revenue is unprecedented for a $1T+ manufacturer. A single NVDA negative surprise translates to immediate TSMC downgrade cycle. This is a thesis risk because it invalidates the "diversified monopoly" framing.
+2. A large buyer has reason to finance a packaging substitute even if it never moves most of its award, because the alternative can change terms on subsequent orders. Customer headquarter shares cannot be substituted for a named-customer concentration test.
 
-3. **Intel Foundry 18A ramp succeeds with external customers**: breaks the "no second" logic-leader narrative. Low-probability (Intel has failed for 10 years) but non-zero and catastrophic for multiple if it happens.
+3. A customer taking a second-generation flagship design to another leading-edge process would affect both price and the number of wafers over which TSMC can amortise the next node. External design announcements precede that evidence by years and can fail before volume.
 
-4. **Arizona structural margin drag is 300bps+ permanent**: if US fab cost disadvantage is a permanent 10-15% premium to Taiwan (energy, labor, supply chain), Arizona becomes a strategic cost center rather than a revenue-enhancing diversification.
+4. The cost of duplicating an overseas production line persists after qualification if it runs at lower utilisation, lacks the downstream package or has fewer customers sharing the local engineering and supplier base.
 
 ### Position risks (thesis is right but stock drops)
 
-5. **Taiwan geopolitical event**: Chinese air/sea blockade rehearsal, cable cuts, "quarantine" operations short of invasion. Stock drops 20-30% on any such headline even without invasion.
+5. Taiwan disruption can impair packaging, materials and the supply of trained engineers even where the logic design has a US production alternative. There is no contractual guarantee of uninterrupted supply in the capital expenditure plan.
 
-6. **Valuation multiple compression**: if 10-year Treasury rises to 5%+, TSM ~24x FY26E multiple compresses to 17-18x on discount-rate expansion alone. -25-29% even with earnings on track.
+6. At constant earnings a compression from 18× to 16× costs 11.1% of terminal value. Loss of the ADR premium alone implies about 7.9% downside to the US line at the observed common price and exchange rate, before any operating change.
 
-7. **TWD appreciation**: TSMC reports in NTD but is dollar-revenue-heavy. If TWD strengthens vs USD (historically happens in Taiwan election years or US rate cuts), margin headwind of 50-100bps with no change in underlying business.
+7. A stronger Taiwan dollar can reduce local margins on US dollar invoices whilst improving the translation of residual local cash. Separate the operating exposure from the exchange rate embedded in the ADR comparison.
 
-8. **Export control expansion**: Trump administration 2025 additional restrictions on TSMC shipments to any Chinese AI customer (not just blacklisted ones). Small direct impact but signals political risk.
+8. The [enrolled US export control bill](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm), existing licensing practices and any subsequent implementing rules affect different orders. Require a customer-specific delay and evidence on how rapidly the slot was reallocated before counting all affected wafer starts as lost revenue.
 
-9. **HBM supply constraint bottleneck**: SK Hynix/Samsung HBM shortage caps CoWoS utilization below TSMC's own packaging capacity. Linked to [[Research/2026-04-10 - Hybrid Bonding and BESI Revenue Impact.md]].
+9. **HBM supply constraint bottleneck**: SK Hynix/Samsung HBM shortage caps CoWoS utilization below TSMC's own packaging capacity. Linked to [[Research/2026-04-10 - Hybrid Bonding and BESI Revenue Impact.md]]. Epoch AI estimates Nvidia's HBM will consume about 5% of global EUV output by Q2 2027 versus about 3.6% for Nvidia's logic wafers [1×: tomshardware.com] [est.]. TSMC, SK hynix and Samsung all depend on ASML, which expects to miss customer demand in 2027 and 2028, so HBM and leading-edge logic draw on the same constrained supply of scanners ([[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]]).
 
 10. **ODM working-capital / Taiwan bank-group concentration**: even with CoWoS reserved and HBM allocated, Foxconn–Quanta–Wistron–Wiwynn may be unable to finance the box if they own the GPU inventory. TSPA: a fifth financing tranche sits below the factory SPV; group-level bank caps (not a single-name limit) are the choke [1×: TSPA]. Challenges treating an order booked / CoWoS reserved as a delivered rack. Linked to [[Research/2026-08-14 - TSM NVDA - TSPA AI Servers Bottleneck Money - deep-dive]].
 - **Equity exposure to its customers' customers (added 2026-11-11):** The 10 Nov board approved up to US$500M each for Anthropic common shares at the IPO price, OpenAI preferred stock, and a new strategic-investment company (up to US$1.5B total) [1×: convergedigest.com]. Small against one quarter's NT$763.06B net income, so this is a governance signal, not a P&L risk. The test is whether it stays capped or recurs as demand support, which would import the circular-financing discount already applied to Nvidia ([[Research/2026-11-11 - TSM AMAT LRCX KLAC NVDA 000660 - TSMC Board 40.9B Capex Appropriations Anthropic OpenAI Investments - news]]).
 - **Packaging alternatives keep accumulating while TSMC adds captive capacity (added 2026-11-17):** Kuo says TPU v9 onward uses Intel EMIB-T [1×: Kuo, unconfirmed], re-touching the LOW leg 'named production-scale CoWoS-alternative win' without confirming production scale. Offsets: TSMC signed a seven-year deal (to 2033) for its 41%-owned Xintec to run the CoWoS on-substrate step inside the Central Taiwan Science Park fab (volume 2029, NT$15B of Xintec convertibles funding tools); ASE raised 2026 capex a third time to $11.5B; TSMC is working with AUO on glass substrates for CoPoS; the stock fell 5.74% on 16 Nov on Nvidia contagion ([[Research/2026-11-16 - NVDA 000660 TSM NBIS CRWV INTC - Semi Doped Daily Update November 16 - news]]). Damnang hears Google plans to coordinate directly with TSMC after 2030 ([[Research/2026-11-16 - NVDA AVGO MRVL AMD 2454 000660 - Damnang The ASIC Era Is Coming NVIDIA and Its Rivals After Jensen - deep-dive]]).
 - **Remote-access rule and the double-booked foundry (added 2026-11-18):** the BIS IFR narrows the paths foundries and packagers can use for designers in restricted countries (TSMC slipped in Asia on 17 Nov) and Altman says several new chip companies are booking capacity at the same foundry, each assuming it wins most of OpenAI/Anthropic's orders. That is a direct caution for 2027–2028 capacity planning: some booked N3/N2/CoWoS demand may be the same end demand counted several times. See [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]].
 - **Nvidia is funding a CoWoS-class second source at SPIL (added 2026-11-19):** a new multiyear SPIL agreement 'supported by multibillion-dollar funding from NVIDIA' adds turnkey bumping, interposer wafer fabrication, assembly and test lines by mid-2029. That process list is a CoWoS-class flow outside TSMC [est.: inference, the release does not say 'CoWoS'] ([[Research/2026-11-19 - NVDA 000660 6857 - Nvidia Expands Commitments With Supply Chain Partners Kinsus Substrate 3.5x SPIL Packaging - news]]). It touches the LOW leg 'named production-scale CoWoS-alternative win' without firing it (no volume, no product named). Offsetting signal of pricing power: TSMC reportedly sets per-customer credit limits and requires prepay above them, mainly for ASIC customers [1×: Commercial Times, no TSMC confirmation], pushing working-capital risk onto designers ([[Research/2026-11-19 - TSM NVDA NBIS 2454 - TSMC Reportedly Setting Credit Limits for AI Customers - news]]).
-- **A public second packaging route for a hyperscaler (added 2026-11-20):** Microsoft is the first company to announce Intel EMIB packaging for its first-party Azure silicon, and Intel says it has signed a first (unnamed) 18A-P wafer customer [1×: Semi Doped] ([[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]). Two LOW legs are touched but not fired: the CoWoS-alternative leg needs a named production-scale win (no volume disclosed), and the Intel leg needs 2+ major external 18A customers (one unnamed so far). The authors frame EMIB as relief while CoWoS stays stretched. That is a pricing-power question at the packaging layer, not a threat to the wafer franchise.
+- **A public second packaging route for a hyperscaler (added 2026-11-20):** Microsoft is the first company to announce Intel EMIB packaging for its first-party Azure silicon, and Intel says it has signed a first (unnamed) 18A-P wafer customer [1×: Semi Doped] ([[Research/2026-11-19 - MU 000660 DRAM NVDA INTC SPCX AMAT - Semi Doped Daily Update November 19 - news]]). Two LOW legs are touched but not fired: the CoWoS-alternative leg needs a named production-scale win (no volume disclosed), and the Intel leg needs 2+ major external 18A customers (one unnamed 18A-P signing reported; the 2024 18A plans are a different test). The authors frame EMIB as relief while CoWoS stays stretched. That is a pricing-power question at the packaging layer, not a threat to the wafer franchise.
 - **China ≤16nm now presumed controlled (added 2026-11-20):** after the BIS rule effective 19 Nov, TSMC is halting affected Chinese orders at 16nm and below unless licensed and limiting them to 28/40nm without HBM or advanced packaging. Self-verification and third-party packaging/test certification no longer clear designs, the smartphone exemption is gone, and KYC now covers parents, major shareholders, intermediaries and shipping routes [2 sources: Reuters, FT via TradingView] ([[Research/2026-11-20 - TSM NVDA 000660 2454 AMAT LRCX KLAC - TSMC Tightens China AI Chip Curbs as New US Rules Close Manufacturing Loophole - news]]). Affected revenue is not sized. The FT's source expects smartphone licences, so handset orders (Xiaomi, Oppo, Vivo) are a timing risk, while Chinese AI-design business is lost for good. Not an AI-demand item; no trigger touched.
 - **Eligibility-based allocation and reallocation lag (added 2026-11-21):** the FT reports TSMC and Samsung have told Chinese clients some shipments will wait for licences, and even Xiaomi/Oppo/Vivo phone chips are caught (licences expected) [1×: FT via Semi Doped] ([[Research/2026-11-20 - 285A 000660 SPCX NVDA AMD TSM - Semi Doped Daily Update November 20 - news]]). SEMIVISION frames the curb as control moving from chip specs to eligibility to use the manufacturing ecosystem: freed ≥16nm capacity is likely absorbed by NVIDIA, AMD, smartphone and HPC demand, and balance-sheet-rich, compliance-ready buyers become preferred, which fits the credit-limit report; but capacity is not fungible across qualifications and libraries, so absorption takes time ([[Research/2026-11-20 - TSM NVDA 000660 6857 AMAT LRCX KLAC - SEMIVISION The New 16nm Divide US Export Controls Redrawing the Manufacturing Map - deep-dive]]). Framing layer on the 20 Nov Reuters note, not independent confirmation; Chinese revenue at stake is not quantified. Unconfirmed chatter that Google found Intel EMIB-T yields short of target for next TPUs and asked TSMC for help again [1×: MoneyDJ / Newsquawk; unconfirmed] touches the LOW leg 'named production-scale CoWoS-alternative win (Google TPU on EMIB-T)' in the opposite direction; flag only.
-- **Export control moves from the chip to the customer relationship (added 2026-11-22):** the 19 Nov BIS rule text requires a licence for any data centre giving >12M aggregate TPP to D:5/Macau-headquartered firms, adds licence requirements for Indonesia, Malaysia, Singapore, Thailand and Brazil unless the buyer is US-HQ and the exporter files monthly reports, and stops D:1/D:4/D:5 designers clearing the foundry presumption through fabricator or OSAT attestation; 21 Dec savings clause, 90-day window [1×: Federal Register via casrai]. Supports Risk #8's 'small direct impact' (China HQ ~6.8% of H1 revenue) but turns it into an ongoing KYC cost (parents, shareholders, packagers, routes) and licence-timing risk on Xiaomi/Oppo/Vivo phone volume; BIS's ~100 additional licences a year looks low for the SKUs now covered. Accelerates OQ #6 (Chinese designers pushed onto SMIC). No LOW leg touched; watch the mid-Jan Q4 print for licence commentary ([[Research/2026-11-22 - TSM NVDA NBIS - TSMC and Samsung Suspend Some Chip Shipments to China as New US Export Rule Takes Effect - news]]).
+- **Export control moves from the chip to the customer relationship (added 2026-11-22):** the 19 Nov BIS rule text requires a licence for any data centre giving >12M aggregate TPP to D:5/Macau-headquartered firms, adds licence requirements for Indonesia, Malaysia, Singapore, Thailand and Brazil unless the buyer is US-HQ and the exporter files monthly reports, and stops D:1/D:4/D:5 designers clearing the foundry presumption through fabricator or OSAT attestation; 21 Dec savings clause, 90-day window [1×: Federal Register via casrai]. The historical assessment assumed limited direct impact (China HQ ~6.8% of H1 revenue) but turns it into an ongoing KYC cost (parents, shareholders, packagers, routes) and licence-timing risk on Xiaomi/Oppo/Vivo phone volume; BIS's ~100 additional licences a year looks low for the SKUs now covered. Watch whether Chinese designers move to SMIC or defer the design. No LOW leg touched; watch the mid-Jan Q4 print for licence commentary ([[Research/2026-11-22 - TSM NVDA NBIS - TSMC and Samsung Suspend Some Chip Shipments to China as New US Export Rule Takes Effect - news]]).
 - **Unlicensed Chinese wafer-start freeze (added 2026-12-09):** after the 19 Nov rule removed the licence-free route for Chinese 4/5nm car chips, TSMC paused some Chinese automotive projects and could freeze wafer starts for unlicensed orders from Q1 2027; a small revenue line, with the cost concentrated in design-service partners (Progate −48.6% y/y in November). [1×: LatePost via CnEVPost; Commercial Times, via [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]]
 
 ## Conviction Triggers
+
+### Review at 29 December 2026
+
+| Rule retained below | Evidence and decision |
+|---|---|
+| April HIGH | The historical ‘exhausted’ label overstates what was proved. A quarterly margin is not a full-year result; [the published A16 roadmap](https://investor.tsmc.com/static/annualReports/2025/english/index.html) does not establish an exclusive Feynman commitment through 2028. Retain the historical record without relying on all three ticks |
+| July HIGH reaffirmation | One of three observed, 66.4% Q3 gross margin. The full-year growth hurdle is below the Q4 guidance range but unreported, and the first 2027 capex guide remains outstanding. Texas project cost is not annual guidance |
+| LOW, Intel | [Microsoft](https://download.intel.com/newsroom/archive/2025/en-us-2024-02-21-intel-launches-worlds-first-systems-foundry-designed-for-the-ai-era.pdf) and [AWS](https://press.aboutamazon.com/aws/2024/9/intel-and-aws-expand-strategic-collaboration-helping-advance-u-s-based-chip-manufacturing) each announced 18A design plans in 2024, before the rule was written. If ‘lands’ means announcements the condition was already true at inception. Intel’s [November report of one signed but unnamed 18A-P customer](https://www.datacenterdynamics.com/en/news/intel-secures-first-external-customer-for-18a-p-process-node/) concerns a derivative and may overlap an earlier programme. Neither two distinct production awards nor two commercial ramps have been substantiated. Seek a definition before treating an announcement as a new breach |
+| LOW, package and margins | [Microsoft’s EMIB commitment](https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/) names a customer but provides no specific chip at demonstrated production scale. Nvidia’s SPIL expansion does not show a lost CoWoS allocation. The cited [Nova Lake 18A-P confirmation](https://www.tomshardware.com/pc-components/cpus/intel-confirms-nova-lake-will-use-advanced-18a-p-node-more-details-at-ces-company-says-its-taking-panther-lake-capacity-offline-to-build-more-granite-rapids-data-center-cpus) does not quantify cancelled TSMC orders. Neither of the two reported gross margins is below 63%; the Arizona N2 and 2027 HPC conditions remain open |
+| CLOSE | No evidence of two qualifying sub-52% quarters or the specified geopolitical event. The disclosed platform and geographic data leave the combined Apple and Nvidia share unscored |
+
+Using the [first-half](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q2%20Consolidated%20Financial%20Statements_E_0.pdf#page=32) and [September](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E_0_0.pdf#page=32) platform amounts, quarterly HPC sales below NT$764.22bn, NT$913.41bn and NT$1,115.35bn in Q1, Q2 and Q3 2027 respectively would imply growth below 10% in reported currency, subject to rounding and any reclassification. The original rule does not specify currency. Recalculate at the reported exchange rates as a cross-check if growth falls close to 10%.
+
+The reason recorded on 22 May for raising conviction to high was portfolio alignment. That premise ceased to apply when we sold TSMC in [[Portfolio Snapshot/25-08-2026]]. On fresh underwriting we would take the ADR back to medium for review: repeat leading-edge awards support the business, but sustaining the assumed return after overseas investment and retaining the packaging premium are separate questions. The decision remains open; the earlier scoring below is preserved as history.
 
 ### Original framework (2026-04-19) — HIGH block EXHAUSTED by the Q2'26 print; retained for audit
 
@@ -352,14 +261,18 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - Gross margin falls below 52% for 2 consecutive quarters with Arizona mix still <20% (structural cost increase, not transition)
 
 ## Mental Models
+
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
 - **Models applied** (2026-07-09 batch-3 pass, evidence-tested against July-2026 web research; updated 2026-07-24 Q2'26-print pass; 2026-08-20 MC-lens backfill): [[Generalist - Overview]] (expectations, [G-13]) · [[Industry - Semiconductors]] (#1, #2, #6, #15, #16, #18) · [[Lens - Value Layer Monopoly]] · [[Lens - Management and Culture]]
 - **Triggers + evidence status**: hypotheses tested, not verdicts:
-	- *HIGH trigger FIRED on all three legs, and is now a dead letter*: FY26 GM >60% (Q1 actual **66.2%**, Q2 guide 65.5–67.5%); capex $45B+ (guided **$52–56B**, landing at high end); NVDA Feynman confirmed sole A16 customer (2028 volume commit undisclosed; A16 itself slipped to 2027). Conviction was raised to high on 2026-05-22 portfolio alignment, not on the trigger: **re-arm the framework with new thresholds**, the old ones are all exhausted.
+	- Industry #2 and #8 · separate qualifications, 29 December 2026: a rated glass core could leave the foundry’s package work intact, whereas a second assembly route could change economics without a lost logic wafer. Compare the next customer’s qualified package allocation with the wafer award for that same design.
+	- Generalist [G-13] · retained earnings power, 29 December 2026: the difference between a 45% and 50% sustainable net margin changes the 2028 sales hurdle by US$27bn at 18×. Test the margin on newly loaded lines after adjusting for FX and subsidies.
+	- Earlier assessments below, including historical pricing and market-share assumptions, record the evidence available when written.
+	- ~~HIGH trigger FIRED on all three legs, and is now a dead letter~~ → Retired 2026-12-29: original exclusive volume commitment not verified; see §Conviction Triggers. Earlier reading: FY26 GM >60% (Q1 actual **66.2%**, Q2 guide 65.5–67.5%); capex $45B+ (guided **$52–56B**, landing at high end); NVDA Feynman confirmed sole A16 customer (2028 volume commit undisclosed; A16 itself slipped to 2027). Conviction was raised to high on 2026-05-22 portfolio alignment, not on the trigger: **re-arm the framework with new thresholds**, the old ones are all exhausted.
 	- *VLM/#2 monopoly rents*: CONFIRMED expanding: price hikes 3–10% across nodes covering ~74% of wafer revenue, four consecutive annual increases signaled; N2 $30K/wafer (+10–20%), sold out; N3 the binding AI constraint (~86% AI share of output 2027E). The market has paid for it: spot ($452) **exceeds the thesis bull target ($380–420)**; NTM ~26–27x vs the thesis's 22x anchor, so the predicted monopoly re-rate substantially happened, compressing forward asymmetry. (Watchlist NTM "0.9" = data artifact: NTD/USD mismatch; `/numbers TSM`.)
 	- *Bear legs REFUTED*: Arizona margin drag: Arizona's Q1 profit exceeded its full FY25 profit, Kumamoto first profit; HPC deceleration: +40.6% Q1, May sales +30%; Intel 18A threat: 1 tentative customer (MSFT Maia 2), and Intel deepening its own TSMC dependence (Nova Lake >90% N2). *2026-07-24: Intel leg downgraded refuted→CONTESTED. TrendForce reports up to 90% of Nova Lake compute tiles may move to 18A (direct reversal of the >90%-N2 read); reported 18A yield ~85% + NVDA/OpenAI orders (weak sourcing, unconfirmed); EMIB-T absorbing CoWoS overflow. Reversal-watch, not verdict.*
-	- *#15/#16 silicon shield*: UPGRADED: Jan 15 US-Taiwan framework ($250B Taiwan-into-US, 2.5x tariff-free import ratio, Section 232 relief) converts Insight #2 into treaty-adjacent policy. Geopolitics: grinding escalation (blockade-rehearsal drills, July supply-chain exercises), elevated, not acute; CLOSE trigger unfired.
-	- *New watch items the thesis lacks*: **CoWoS supply-demand gap 20%→10% by end-2026**, the first dated milestone toward the overbuild/utilization-cliff bear (2027 is the test year); CoPoS glass panel (volume 2H28, -30% cost) positioned to replace CoWoS at the largest packages, a pricing-curve lever under the CoWoS-annuity insight; NVDA is now customer #1 (~22%, Apple ~18%): concentration rotated from consumer-cyclical to AI-capex-cyclical, exactly as Outstanding Q5 anticipated.
+	- *#15/#16 silicon shield*: UPGRADED: Jan 15 US-Taiwan framework ($250B Taiwan-into-US, 2.5x tariff-free import ratio, Section 232 relief) was the basis for the earlier geopolitical argument. Geopolitics: grinding escalation (blockade-rehearsal drills, July supply-chain exercises), elevated, not acute; CLOSE trigger unfired.
+	- *New watch items the thesis lacks*: **CoWoS supply-demand gap 20%→10% by end-2026**, the first dated milestone toward the overbuild/utilization-cliff bear (2027 is the test year); CoPoS glass panel (volume 2H28, -30% cost) positioned to replace CoWoS at the largest packages, a pricing-curve lever under the CoWoS-annuity insight; NVDA is now customer #1 (~22%, Apple ~18%): concentration rotated from consumer-cyclical to AI-capex-cyclical, as the earlier concentration question anticipated.
 	- *Semis #1 · bottleneck relocated to packaging, CONFIRMED binding, openly managed*: Wei Q2'26: packaging capacity "so tight that now it's limiting my customers' growth"; AP 10-20% of a $60-64B capex; overflow deliberately routed to EMIB-T/OSATs (Google TPU v9 reportedly evaluating EMIB). Hypothesis: restraint-not-erosion. A named at-scale CoWoS-alternative production win would falsify it. (per [[Research/2026-07-24 - TSM Q2 2026 Results - earnings]])
 	- ~~*Data-integrity flag: a full regime stale*: Key Metrics carry Q1 = $26.5B/58.8% GM vs actual $35.9B/66.2%; FY26E $116B vs run-rate ~$165–170B; mcap $1.10T vs ~$2.3T. Every quantitative anchor needs `/numbers TSM` before any decision references it.~~ → Retired 2026-07-24: Summary/segmentation/Key Metrics rebased to Q2'26 actuals ([[Research/2026-07-24 - TSM Q2 2026 Results - earnings]]); market-data rows approximate pending `/numbers TSM`.
 	- Management & Culture [MC-1] · gates: Gate 1 passes (node + packaging + geo feed); Gate 2 fails (~24x FY26E already prices the conversion premium); lens inert as a conviction raiser.
@@ -370,6 +283,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - **Disconfirming check** (evidence-updated 2026-08-15): the **Jul 16 print RESOLVED the live test positive on all three legs** (FY26 >40%; capex $60-64B + "next 3 years even more significantly higher"; dilution quantified at unchanged framing), **and the market still declines to pay**: ~$426 close 08-14 ≈ flat vs pre-print, −11% off the $479 52-week high, ~24x FY26E, after a $374.67 trough (07-29) in hyperscaler-print week. [G-13] the discriminating data landed and split the readings: big-4 2026 capex guides held or rose and July revenue ran +44.7% YoY (+37.0% YTD NT$): estimates rising against a flat price keeps the fully-priced reading intact near-term while the entry-restoration leg quietly improves; Meta's ~9% guide-day sell-off is the first spender-fatigue counter-signal. Single falsifiers, one added: CoWoS gap closing through zero in 2027; hyperscaler-capex second-derivative shock (2026 guides cleared Jul-Aug: Meta $125-145B / MSFT ~$175B / GOOGL $195-205B / AMZN ~$220B; next test: 2027 guides); N2 utilization softening; NEW: a named production-scale CoWoS-alternative win (EMIB-T). Durability-beyond-2028 remains the non-consensus content; the market just re-opened the nearer-dated debate it had closed. [MC-6]/[G-10] adversary on the Weak-fit org read: 90k-headcount entropy plus new-venture capital destruction is the base rate; process discipline + profit-share is not evidence the firm is a justified outlier at optionalities outside the foundry playbook, and Gate 2 already prices the foundry conversion that does work.
 
 ## Related Research
+
+- [[Research/2026-12-29 - Korea Japan and Taiwan Thesis Review - synthesis]]
 
 ### Sector & macro context
 - [[Sectors/Semiconductor Foundries.md]]: sector MOC; TSMC is #1 foundry dependency
@@ -539,6 +454,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]] — TIKR 19 Dec: NVHBM base dies on TSMC 3nm; November revenue +63.5% YoY
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]] — Reuters/BusinessWorld 18 Dec: TSMC and other leading-edge foundries suspended some Chinese designs while reviewing export rules
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
+- [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]] — Epoch AI estimates of Nvidia logic and HBM EUV consumption.
 
 ## Log
 ### 2026-12-24
@@ -903,3 +819,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-27
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: CoWoS seen supply-constrained through 2028 even at 260,000 units a month — conviction unchanged.
+
+### 2026-12-29
+- Regional re-underwrite: Texas commitments and second packaging routes raise the US$121bn profit hurdle’s execution risk — conviction weakened, high rating referred for review.
+- [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]]: §Risks HBM constraint adds shared EUV constraint; Epoch AI estimates Nvidia HBM will use more EUV capacity than Nvidia logic by Q2 2027 [1×: tomshardware.com] [est.] — conviction unchanged (high); modelled estimate only.

@@ -1,32 +1,37 @@
 ---
 publish: false
-date: 2026-12-28
+date: 2026-12-29
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-28
+# Hot Cache — 2026-12-29
 
 
 ## Active Research Thread
 
-2026-12-28: surface scan completed (unscoped, incremental vs 25 Dec) — top insight: 000660 early 8-Hi HBM4E qualification start vs three-house 2027 Samsung crossover and TrendForce 2027 AI server growth cut to 28–29%; NBIS one-year B200 offtake −24% from peak; ANT Barclays ~14% Q4 q/q estimate just under the 15% LOW leg. Next: `$stress-test 000660` before the 31 Dec licence and Kinex windows.
+2026-12-29: surface scan completed (unscoped, incremental vs 28 Dec) — top insight: CXMT's Pentagon delisting and inference cache moving to NAND add pressure to 000660 conventional DRAM and NAND, while record AI credit costs threaten NBIS funding. Next: `$stress-test 000660` before the 31 Dec licence and Kinex windows.
+*Previous 2026-12-29:* Daily Intel sync — CXMT delisting, HBM EUV use, NAND substitution
+*Previous 2026-12-28:* surface scan — 000660 HBM4E and Samsung crossover; NBIS and ANT flags
 *Previous 2026-12-28:* event sweep — 2 highlights, top flag CRCL
 
 ## Latest Sync
 
-- **000660**: early 8-Hi HBM4E qualification MP vs 3-house 2027 Samsung share-crossover & Omdia Nvidia HBM share 43%; 44% ADR cap blocks re-rating; Wuxi/Dalian freeze ceiling — Risks, Catalysts — unchanged (low)
-- **ANT**: SpaceX up to $120.5B on 90-day paper (Citi 3.6x cloud rate, Q3 2027 exit, 28%→13%→26% margin); Barclays ~14% Q4 q/q flag (estimate only, no trigger touched) — Risks — unchanged (medium)
-- **NBIS**: Citi cites Q3 1–5 yr >$25B/GW benchmark vs SpaceX 3.6x rate; re-let watch item — Risks — unchanged (medium)
-- **MRVL**: Log-only (Omdia custom-ASIC HBM diversification read-through) — unchanged (medium)
-- **AVGO** (not held): Barclays Anthropic backstop ($1.5B→~$50B FY27) framed as 2027–28 GW demand risk — Risks — unchanged (high)
-- **Other non-held (3)**: Log-only (SPCX, NVDA, MU) — unchanged
-- **Sectors** (5) & **Macro** (3) updated; batch `sync-2026-12-28-165915`.
+- **000660**: CXMT delisting, EUV constraint from HBM, Samsung 2027 target and SSD substitution — Insights, Industry Context, Bull/Bear Case, Catalysts, Risks — unchanged (low)
+- **ANT**: QuickBooks inside Claude; unlock sizes and 18–21 Dec price outcome — Industry Context, Bull/Bear Case, Catalysts, Risks — unchanged (medium)
+- **NBIS**: memory cost share, 2027 HBM price forecasts and EUV delivery risk — Risks — unchanged (medium)
+- **MRVL**: Log-only (ANT unlock read-through, EUV) — unchanged (medium)
+- **NET**, **PANW**, **BTC-CRYPTO**: Log-only (post-quantum follow-up repeats existing coverage) — unchanged
+- **MU** (not held): CXMT, DUV-based HBM advantage, NAND tiering and 2027 pricing — unchanged (low)
+- **Other non-held**: INTU, NVDA, TSM, SNDK, 285A substantive; NOW, SPCX Log-only — unchanged
+- **Sectors** (6) & **Macro** (4) updated; batch sync-2026-12-29-170004.
 
 ## Sync Archive
 
+- 2026-12-28 (sync-2026-12-28-165915): 000660 HBM4E, ADR premium and Wuxi/Dalian licensing; ANT SpaceX and Barclays estimates; NBIS, MRVL, AVGO and others; 5 sectors and 3 macros — all conviction unchanged.
 
 ## Recent Conviction Changes
 
+- **2026-12-29 flags (not crossed, sync-2026-12-29-170004):** Watch only — 000660 LOW leg, Samsung sold out 2027 HBM (no Rubin allocation; HBM price forecasts up); 000660 CLOSE leg, CXMT early HBM with no hyperscaler qualification. No registered trigger fired; no conviction or status change.
 - 2026-12-23 — AAOI: ⚡ trigger touch (flag only), HIGH leg #2 touched, not met; no conviction change. Source: P Equity expert call (channel colour).
 - **2026-12-12 flags (not crossed, sync-2026-12-12-165958):** Trigger touches — NBIS → CLOSE GPU-collateral and LOW <35% margin legs (Nvidia rent-not-sell, NBIS scope unconfirmed); 000660 → LOW HBM-pricing leg (Trainium4 dual-source, mechanism only). None fired; no `/status`.
 
@@ -38,14 +43,14 @@ tags: [meta, hot-cache]
 - **2026-12-02 ($thesis BSP): new thesis, initial conviction medium, status draft:** Bending Spoons (Nasdaq: BSP, $43.63, ~$39B EV pro forma for Mailchimp). Medium rather than high because ~$7.1B pro forma net debt sits on $922M of like-for-like EBITDA before savings (2.3x only on the company's $2.26B adjusted figure), marginal debt costs 8.6-9.6%, and Value Layer Monopoly returns NO FIT, so the case rests on a process edge with no moat beneath it; rather than low because the price embeds roughly zero for an engine with Tier 1-2 delivery evidence (59% opex cut, +32% revenue six quarters after close). No sector note (user chose none). [theses: BSP]
 - **2026-11-25 17:05 flags (not crossed, sync-2026-11-25-170558):** NVDA ⚠️ conviction drift persists — 3/5 recent Log entries headwinds (Megaspeed listing, Schumer allegation, CRWV-credit read; base threshold 3/5, would be 4/5 if the 15 Nov stress-test entry counts). Contradictions surfaced, not merged: NVDA TCO table "Unservable >300 tok/s/user except Rubin" and the 1.5–3× Rubin step challenged by best-engine GB300 data; 000660 Summary "Micron ~25% HBM share" vs Counterpoint 18% 2Q26; NVDA 1 Dec/2 Dec (AP) vs 1 Dec/3 Dec (Reuters) testimony formats. Touches, not fired: 000660 HIGH leg 1 (60–70% on market talk, not Nvidia disclosure), away from LOW; MU HIGH legs 1 and 3, LOW leg; NBIS CLOSE leg 3 context, LOW dilution pressure; SPCX LOW (Connectivity margin); CRWV LOW/CLOSE unfired. To acknowledge: `$status NVDA reaffirm`. [theses: NVDA, 000660, MU, NBIS, SPCX, CRWV]
 - **2026-11-25 13:38 flags (not crossed, sync-2026-11-25-133802):** NVDA ⚠️ conviction drift — 3/5 recent Log entries headwinds pre-run (threshold 3/5; no anchor, no stress test in 30 days); this run's entries are mixed (founder discount retraced, compliance tracks open). AVGO ⚠️ drift persists — 3/5 headwinds. Contradictions surfaced, not merged: NVDA §Risks 21 Nov 'reinstatement would be a governance about-face' overtaken by events; 000660 CEO-less HBM-leverage read weakened by Huang's return. No trigger hit. To acknowledge: `$status NVDA reaffirm` / `$status AVGO reaffirm`.
-- **2026-11-24 ($thesis LMND) — new thesis, initial conviction medium, status draft:** First insurtech name in the book, no sector note (user declined option (a)). Medium rather than high because the bear case stands unrefuted on three counts: the $2.89B cap already embeds management's 2030 plan (~$5B premium / ~$500M EBITDA) arriving a year late; pet is 39% of IFP at a 75% gross loss ratio needing rate that may break 86% annual dollar retention (Trupanion absorbed ~46.7% then ~33.7% in consecutive years); and 9M conventional FCF of −$10.2M against $63.2M 'adjusted' is $73.4M of net new Synthetic Agents borrowing at ~9–10%. Value Layer read (owns no layer, rents telematics from Tesla's Fleet API and demand from agent platforms) caps conviction structurally despite a Strong automation fit. No trigger fired. [theses: LMND]
+- **2026-11-24 ($thesis LMND) — new thesis, initial conviction medium, status draft:** → roster-compressed; see thesis §Log + body.
 - **2026-11-24 13:52 flags (not crossed, sync-2026-11-24-134537):** AVGO ⚠️ conviction drift — 3/5 recent Log entries headwinds (HBM-markup cross-signal, 456X TPU 8i cut, Kuo-sourced TPU 8i cut), conviction high, no stress test in 30 days. Reassess. To acknowledge: `$status AVGO reaffirm`. NVDA 3/5 (two mixed) under the 4/5 post-stress-test threshold; prior 5/5 flag still unacknowledged. ⚡ leg-level only: CRWV HIGH leg 2 (Hopper re-rent >70%) met via Q3 re-pricing +30–50% above original (HIGH needs all three). Touches, not fired: NBIS HIGH 600 MW (BofA 560 MW), COHR CLOSE (a), MRVL LOW leg 3, CRWD HIGH ARR leg, LRCX HIGH NAND leg, 2454 LOW/CLOSE (mapping-dependent).
-- **2026-11-23 13:44 flags (not crossed, sync-2026-11-23-134006):** NVDA ⚠️ conviction drift persists — 5/5 recent Log entries headwinds (now incl. Vik/Druckenmiller value-capture opinion). Reassess. To acknowledge: `$status NVDA reaffirm`. TSM HIGH-reaffirm capex leg (Jan 2027 ≥$70B) in qualitative tension with Vik's capex-conservatism read — not fired. No trigger fired; no conviction/status change applied. [theses: NVDA, TSM]
+- **2026-11-23 13:44 flags (not crossed, sync-2026-11-23-134006):** → roster-compressed; see thesis §Log + body.
 <!-- 2026-11-22 (sync-2026-11-22-171159): hot-md-contract steps 2 (dropped oldest ART *Previous*), 4 (pointer-compressed the 2026-11-06 OQ cohort, 16d) and 5 (roster-compressed RCC entries older than 30 days: 2026-10-20 PLTR + flags, CATL, INTU, ASMI, Apr semicap batch). Soft cap still exceeded but under hard cap; step 6 not needed. -->
-- **2026-11-22 17:12 flags (not crossed, sync-2026-11-22-171159):** NVDA ⚠️ conviction drift — 5/5 recent Log entries headwinds (SEC accounting scope + California AG, licence records, commitment-quality caution, SEA licensing, NBIS read-across). Reassess. To acknowledge: `$status NVDA reaffirm`. AVGO borderline (2/5 weakened + 1 'mildly negative'; TPU 8i cut). NBIS LOW leg (>15%-dilutive raise in 6 months) risk raised at $81 but not touched; CLOSE (GPU-collateralised debt) approached, not crossed. No trigger fired; no conviction/status change applied. [theses: NVDA, AVGO, NBIS]
+- **2026-11-22 17:12 flags (not crossed, sync-2026-11-22-171159):** → roster-compressed; see thesis §Log + body.
 <!-- 2026-11-22 (sync-2026-11-22-133234): hot-md-contract steps 1 (outgoing Latest Sync compressed then dropped as the only Sync Archive entry, mirroring prior runs), 2 (dropped oldest ART *Previous*); projected ~8,160 words, above the 8,000 soft cap and under the 10,000 hard cap; Open Questions/RCC compression (steps 3–5) not applied this run. -->
 <!-- 2026-11-21 (sync-2026-11-21-165618): hot-md-contract steps 1 (outgoing Latest Sync compressed then dropped as the only Sync Archive entry, mirroring prior runs), 2 (dropped the two oldest ART *Previous* lines); steps 3–6 not applied, matching prior runs. -->
-- **2026-11-21 (sync-2026-11-21-165618) — ⚠️ LRCX conviction drift flag, no change applied:** 3/5 recent Log entries weakening (MS WFE 2027 NAND; Sandisk NAND-for-DRAM cross-signal; China-enforcement cross-signal), conviction high, no stress test in 30 days. To acknowledge: `/status LRCX reaffirm [rationale]` or reassess.
+- **2026-11-21 (sync-2026-11-21-165618) — ⚠️ LRCX conviction drift flag, no change applied:** → roster-compressed; see thesis §Log + body.
 <!-- 2026-11-21 (sync-2026-11-21-134055): hot-md-contract steps 1 (outgoing Latest Sync compressed then dropped as the only Sync Archive entry, mirroring sync-2026-11-20-170240), 2 (dropped the two oldest ART *Previous* lines); projected ~8,150 words (soft cap 8,000, hard cap 10,000; steps 3–6 not applied, matching prior runs). -->
 <!-- 2026-11-20 (surface): hot-md-contract steps 2 (dropped oldest ART *Previous*) and 4 (pointer-compressed the 2026-11-05 surface OQ cohort). -->
 <!-- 2026-11-20 (sync-2026-11-20-170240): hot-md-contract steps 1 (dropped the only Sync Archive entry), 2 (dropped oldest ART *Previous*); projected 8071 words (soft cap 8,000, hard cap 10,000). -->
@@ -176,6 +181,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- 2026-12-29 (surface): (1) Do CXMT's wider customer access and SSD substitution lower Q1 2027 uncontracted server DRAM and NAND contract prices for 000660? (2) Can NBIS fund the residual of its 2027 capex while AI credit costs are at records? (3) Which 2027 cash-flow definition should measure 000660's valuation after capex and the ₩13.4tn contribution? [[Research/2026-12-29 - Insight Surface Scan]]
+
 - 2026-12-28 (surface): (1) Does the early 8-Hi HBM4E start change 000660's 2027 HBM share path against the three-house Samsung crossover, and do the TrendForce server-growth cuts reach HBM volume or only commodity DRAM? (2) Does the one-year B200 offtake fall to $4.17 reach Nebius short-term pricing, and does the headline H100 rental rise of 22% contradict it? (3) Does ANT's Q4 print confirm Barclays' ~14% q/q estimate, and what is the Q4 compute ratio? [[Research/2026-12-28 - Insight Surface Scan]]
 
 - 2026-12-25 (surface): (1) Does the DDR5 2Gx8 spot fall of 16% in December reach Q1 2027 server DRAM contracts, and does the $10B fund compete with the ~₩35.4T still needed for the ~₩100T return framework? (2) Do forced Southeast Asian GPU resales reach Nebius renewal rates, and how much Vineland load runs on Bloom before 16 Apr? (3) Is S.6088 signed, and how does the president use the implementation discretion he flagged? [[Research/2026-12-25 - Insight Surface Scan]]
@@ -186,7 +193,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - 2026-12-21 (surface): (1) Does MRVL–LITE receive a formal FTC Second Request today (21 Dec) and how is the $3.2B break fee funded/priced? (2) Does ANT hold $155.07 post-index-reconstitution into the 5 Jan 6% lockup release, and is the $17B Nvidia debt recourse (LOW #2)? (3) What drove 000660 unexplained −4.6pp lag vs MU as its ₩20.01T buyback ended and 31 Dec 16-Hi Kinex approaches? (4) Is NET unnamed $8.6B counterparty ANT (3-holding concentration)? [[Research/2026-12-21 - Insight Surface Scan]]
 
 
-- [[CBRS - Cerebras Systems]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-20)
+- ~~[[CBRS - Cerebras Systems]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-20)~~ → Resolved 2026-12-29: forward catalyst now exists (H1 2027 hardware revenue / GM inflection as CS-4 reaches volume).
 - [[IQE - IQE]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-27)
 
 - 2026-12-18 (surface): (1) Does MU's blended DRAM +~10% hide a server-DRAM contract decline, and what drove 000660 −25.7% vs SMH in a week? (2) Is ANT's ~$17B Nvidia debt recourse to Anthropic PBC (LOW #2)? (3) Do NET/PANW officer sales signal broader insider supply? [[Research/2026-12-18 - Insight Surface Scan]]
@@ -197,9 +204,9 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 - **[surface 2026-12-15] Financing form, not demand**: (1) Who is NET's $8.6B frontier-lab counterparty, is it take-or-pay with prepayment, and how is the ~$2.3B capex funded against $5.1B cash? (2) Does ORCL's $45B customer-provided hardware signal that NBIS's next fleets are customer- or vendor-titled (CLOSE GPU-collateral leg)? (3) Does the FT's $98B Broadcom-arranged chip debt for Anthropic reconcile to the thesis's ~$43B peak on a $63B SPV? (4) Is Samsung's HBM4E pull-forward to March 2027 real, and does it move Rubin Ultra allocation toward 000660's LOW trigger?
 
-- **[surface 2026-12-14] Full-position tests with no written rule**: (1) Does MU FQ1 (18 Dec) show server DRAM contract prices still rising, or does it start to close 000660's ~₩5T cushion (₩60T size-recheck rule)? (2) ANT February unlock: ~1.6B (thesis) vs ~1.77B (TIKR) — reconcile against the 424B4 and draft a supply trigger. (3) Does Russell entry add to the ~$12.7B Nasdaq-100 bid? (4) Is NBIS in Nvidia's 'regional cloud provider' title-retention scope? [[Research/2026-12-14 - Insight Surface Scan]]
+- MU / 000660 / ANT / NBIS questions (2026-12-14 cohort, 15 days old) — see [[Theses/MU - Micron Technology]], [[Theses/000660 - SK Hynix]], [[Theses/ANT - Anthropic]], [[Theses/NBIS - Nebius Group]] §Outstanding Questions.
 
-- [[LPKF - LPKF Laser & Electronics]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-13). The 24 Mar 2027 FY2026 report (Quartr 760396) is now inside the window; the Jun–Oct 2026 LIDE order tests are already past, so the print does not match a written threshold.
+- ~~[[LPKF - LPKF Laser & Electronics]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-13). The 24 Mar 2027 FY2026 report (Quartr 760396) is now inside the window; the Jun–Oct 2026 LIDE order tests are already past, so the print does not match a written threshold.~~ → Resolved 2026-12-29: forward catalyst now exists (24 Mar 2027 FY2026 report; March 2027 annual report).
 
 - **[sync 2026-12-12] Touches, none fired** (15 days old) — see [[Theses/NBIS - Nebius Group]], [[Theses/ANT - Anthropic]], [[Theses/000660 - SK Hynix]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions.
 - **[surface 2026-12-11] Vendor backstops and founder control** (16 days old) — see [[Theses/ANT - Anthropic]], [[Theses/NET - Cloudflare]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions. [theses: ANT, NBIS, NET, MRVL]
@@ -365,7 +372,9 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 
 ## Portfolio Snapshot
-<!-- Regenerated 2026-11-19 (sync-2026-11-19-134737) — top-level counts only per the 400-word section budget. -->
-- **Coverage**: 110 theses across 53 sector notes, 14 macro notes (run `$graph last` after this sync).
-- **Conviction**: no level or status change this run. Live book still from Holdings table (not JS array).
-- **This sync** (2026-11-19 13:47 AEDT): 3 research notes (file-specified; 1 with no thesis target) → 19 theses (0 Tier A, 19 Tier B) / 8 sectors / 3 macros. Flags: NVDA drift eased to 2/5 (earnings-quality risk untriggered), SNDK/285A Bull vs NAND turn contradiction, MU HIGH leg 3 harder.
+
+<!-- Regenerated 2026-12-29 (sync-2026-12-29-170004) -->
+- **Coverage**: 115 theses across 55 sector notes, 14 macro notes.
+- **Holdings** ([[Live Portfolio]] Holdings table): Full — 000660.KS, NBIS, ANT; Full short — BTCUSD; Medium — NET, PANW, MRVL.
+- **Conviction**: no level or status change this run.
+- **This sync** (2026-12-29): 8 specified research notes → 15 theses (9 Tier A, 6 Tier B) / 6 sectors / 4 macros.

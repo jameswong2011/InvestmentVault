@@ -235,6 +235,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-06-04 - AI Dark Output GDP Measurement Gap - deep-dive]]: Macro lens: SemiAnalysis "Captured AI Output" (AI work still charged the same price) is the only Dark-Output bucket that surfaces as visible GDP/margin, and it requires pricing power. NOW's per-seat→Foundation/Advanced/Prime consumption pivot is the capture test for the seat-compression question: whether AI productivity accrues as NOW margin or leaks to customers as untracked surplus
 - [[Research/2026-07-12 - Enterprise AI Adoption - Gating Factors Critique, 2030 Trajectory, Winners-Losers - synthesis]]: Macro synthesis (adversarial-verified Gemini critique): the binding gate on enterprise AI adoption is workforce/process redesign (organizational, decade-scale), not model capability; NOW's governance/orchestration layer is the beneficiary. Gartner $234B agentic-arbitrage (2026-07-01) reframed as "metamorphosis not apocalypse" (spend redirects to orchestration); ranks NOW a Tier-3 consumption-converted winner (~50% of new ACV non-seat, CFO Apr 2026)
 - [[Research/2026-08-12 - NVDA AVGO MRVL NOW - Damodaran Situational Awareness Blow-up - news]]: Conviction/leverage blow-up framework; positioning hygiene
+- [[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]] — QuickBooks launched inside Claude; Intuit retains the ledger.
 ## Log
 ### 2026-12-24
 - Numbers refresh: 1 metrics updated (FMP), 0 material. Market Cap ~$80.2B→~$81.9B (+2.1%). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261224-012515).md]]
@@ -342,3 +343,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - ServiceNow Q3 subscription and obligations report: replaced the July catalyst with Q3 renewal evidence while leaving AI-specific gross profit unproven — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-29
+- [[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]]: Log-only; analogous case for systems of record partnering with agents, ServiceNow not mentioned; Intuit launched QuickBooks inside Claude, extending Claude into recurring bookkeeping while Intuit retains the ledger — conviction unchanged (high); no direct evidence.

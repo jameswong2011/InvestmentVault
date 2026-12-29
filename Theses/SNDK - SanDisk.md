@@ -109,7 +109,7 @@ SanDisk is a **true cyclical (contestable capacity + commodity output) priced at
 | L3 | Enterprise SSD (NVMe) | ~14 GB/s | 4–256TB | $0.10–0.20 | Cold storage, training data, checkpoints |
 | L4 | HDD | ~0.5 GB/s | 20–30TB | $0.02 | Archive, backup, data lake |
 
-Jensen Huang called this gap a "completely unserved market" at CES 2026. The unresolved question is who fills it and how: on-package HBF (SanDisk/SK Hynix), or networked flash reached via NVIDIA's own DPU path (see HBF subsection). Both validate NAND-as-AI-memory-tier; only one carries a premium for SanDisk.
+Jensen Huang called this gap a "completely unserved market" at CES 2026. The unresolved question is who fills it and how: on-package HBF (SanDisk/SK Hynix), or networked flash reached via NVIDIA's own DPU path (see HBF subsection). Both validate NAND-as-AI-memory-tier; only one carries a premium for SanDisk. Another route to flash does not require HBF: MiniMax's open-source MFlashKV keeps full KV-cache history on NVMe, Google stores persistent Gemini API cache on SSDs, and Iluvatar CoreX moves data directly between GPU memory and NVMe [1×: finance.biggo.com]. These broaden enterprise SSD demand, but BigGo expects 2027 NAND growth from shipments rather than further price increases, consistent with the contrast between volume and pricing below; SanDisk co-launched the first HBF specification with SK hynix in June 2026, and no HBF shipment figures were reported ([[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]]).
 
 ### NAND supply & demand to 2030 — the cycle math
 
@@ -478,6 +478,7 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]] — BigGo Finance/JPMorgan 12 Dec report: memory prices peak in 1H27; 2028 conventional DRAM −10%, NAND −23%, HBM ASP +15%; LTAs covering >50% of DRAM bits and >40% of NAND bits act as a floor — far shallower than the ≥50% 2028 bust implied by <3x 2027E P/Es.
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (secondary report of TrendForce): mild 2027 NAND oversupply, 1H27 NAND contract drop, slowing eSSD demand growth, 512Gb TLC wafers >−20% spot, Buffalo retail SSDs −60%
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
+- [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]] — High memory costs push inference cache toward NAND.
 
 ## Log
 ### 2026-12-25
@@ -889,3 +890,6 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 ### 2026-12-15
 - Cross-thesis signal via [[Research/2026-12-14 - 000660 SNDK 285A MU - JPMorgan Memory Prices to Peak in First Half of 2027 NAND to Plunge 23pct in 2028 - news]]: 'NAND has no downside risk' (Sandisk investor update) contradicted by 000660-sourced JPMorgan evidence — NAND −23% in 2028 after a 1H27 peak, with only >40% of NAND bits under LTA versus >50% for DRAM. Review §Risks/§Bear Case.
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]]: TrendForce (via Tom's Hardware) pulls mild NAND oversupply into 2027 with 1H27 contract drops and slowing eSSD demand growth (512Gb TLC >−20% spot) — new Risks bullet; no Conviction Triggers section — conviction unchanged (medium).
+
+### 2026-12-29
+- [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]]: §Industry Context adds SSD-cache deployments; memory estimated at one-third of AI data center costs [1×: finance.biggo.com]; inference builders are moving cold KV cache to NAND — conviction unchanged (medium); volume growth may not support pricing.

@@ -449,6 +449,7 @@ The stress test’s 118% retention warning was not met by the 122% Q3 figure. Re
 - [[Research/2026-12-22 - NET ANT - Cloudflare Overcomes Historic Resistance to Bad Hardware Deals with AI Labs - deep-dive]] — diginomica 21 Dec (Stuart Lauchlan): Cloudflare's largest-ever deal, seven years / $8.6B with an unnamed frontier AI lab; $7.9B dedicated compute infrastructure on Cloudflare-owned hardware for one customer; $750M+ software pool incl. Cloudflare Everywhere; earlier AI-lab hardware lease-backs declined as low margin
 - [[Research/2026-12-25 - NET - Cloudflare TEPD Disaggregation Cuts p95 First-Token Time - deep-dive]] — Cloudflare engineering blog 23 Dec: TEPD serving split cut p95 first-token time 51.9% (10.31s→4.96s) and raised prompt tokens/s 24.2% on DeepSeek-V4.1-Flash-1214; not a controlled comparison, no cost or margin data
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]] — InfoQ 26 Dec and Cloudflare Radar 2026: bots ~60% of HTML requests, but real-time AI agents only 1% of verified bot requests in November; Claude averaged 50% of that agent slice in Q4
+- [[Research/2026-12-29 - NET - Cloudflare Accelerates Post-Quantum Transition Targets Full Adoption in 2027 - news]] — Follow-up restating Cloudflare's 2027 post-quantum roadmap.
 
 ## Log
 ### 2026-12-25
@@ -680,3 +681,6 @@ The stress test’s 118% retention warning was not met by the 122% Q3 figure. Re
 
 ### 2026-12-27
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]]: §Insight on agentic traffic qualified: agents were only 1% of verified bot requests in November; no revenue figure — conviction unchanged.
+
+### 2026-12-29
+- [[Research/2026-12-29 - NET - Cloudflare Accelerates Post-Quantum Transition Targets Full Adoption in 2027 - news]]: Log-only; follow-up restates Cloudflare's free post-quantum migration by end-2027; no new information beyond the 8 December note and not independent confirmation — conviction unchanged (medium); roadmap already recorded.

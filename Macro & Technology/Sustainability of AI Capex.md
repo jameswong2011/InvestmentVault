@@ -596,7 +596,7 @@ This does not guarantee returns for every infrastructure owner. A scarce interfa
 
 ### 2026 anchor
 
-The conservative ecosystem anchor is **$850–900B** after netting customer prepays, overlapping lab commitments, lease treatment, and equipment already owned by a hyperscaler. [NVIDIA’s Q1 FY2027 results](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027/default.aspx) remain a hardware cross-check: quarterly Data Center revenue reached **$75.2B**, a $300B annualized rate before AMD, custom ASICs, CPUs, memory, networking, storage, racks, and system margins. By Q3 FY2027 (reported 17 November) Nvidia's revenue was **$115.8B** (Data Center ~$107.6B, a ~$430B annualized rate) with a Q4 guide of $130B, FY2028 growth raised to ~75%, and cloud-industry backlog cited at $2.5T; the same week SemiAnalysis cut its 2030 accelerator capex forecast to $923B (§X).
+The conservative ecosystem anchor is **$850–900B** after netting customer prepays, overlapping lab commitments, lease treatment, and equipment already owned by a hyperscaler. [NVIDIA’s Q1 FY2027 results](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027/default.aspx) remain a hardware cross-check: quarterly Data Center revenue reached **$75.2B**, a $300B annualized rate before AMD, custom ASICs, CPUs, memory, networking, storage, racks, and system margins. By Q3 FY2027 (reported 17 November) Nvidia's revenue was **$115.8B** (Data Center ~$107.6B, a ~$430B annualized rate) with a Q4 guide of $130B, FY2028 growth raised to ~75%, and cloud-industry backlog cited at $2.5T; the same week SemiAnalysis cut its 2030 accelerator capex forecast to $923B (§X). Gartner, as cited by ETNews, forecasts global AI infrastructure investment of $2,397.0 billion in 2027, up about 53% from $1,563.0 billion in 2026 [1×: Gartner via etnews.com companion]; its broader scope is not directly comparable with the ecosystem anchor here. Samsung's reported, unconfirmed target of about ₩580 trillion in 2027 operating profit [1×: etnews.com] likewise assumes that spending and memory prices hold, which would transfer a larger share of infrastructure budgets to memory suppliers ([[Research/2026-12-29 - 000660 - Samsung Reportedly Targets 580 Trillion Won Operating Profit in 2027 - news]]).
 
 ### Three constraints triangulate the path
 
@@ -1095,6 +1095,9 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 ### 2026-12-27
 - [[Research/2026-12-27 - NBIS CRWV NVDA - CoreWeave Says 2027 Demand Is 10x Spare Supply as B200 Offtake Falls to 4.17 - news]]: context on supplier-funded AI capacity; no new capex figure.
 
+### 2026-12-29
+- [[Research/2026-12-29 - 000660 - Samsung Reportedly Targets 580 Trillion Won Operating Profit in 2027 - news]]: Samsung reportedly targets about ₩580 trillion of 2027 operating profit [1×: etnews.com] (unconfirmed), while some conventional DRAM spot prices weaken.
+
 ## Related Research
 - [[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]] — Man Group 2027 outlook (early Dec, undated): hyperscaler capex expectations 'appear to have peaked' and look biased to the downside in 2027; an expectations call, not a forecast that spending falls
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]
@@ -1231,3 +1234,4 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-12-08 - NBIS CRWV NVDA - Bloomberg Intelligence Revises Neocloud Spending Forecasts Down by 40pct - news]] — DCD 8 Dec: BI cuts 2027–30 neocloud spend from $1.27tn to $754.8bn (~−40%) on financing, permitting, construction; Gartner 80% neocloud consolidation
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: 2027 AI server growth cut to ~30% (from 36%) on export controls; top-9 CSP capex still +55%; ASIC +85%
 - [[Research/2026-12-27 - NBIS CRWV NVDA - CoreWeave Says 2027 Demand Is 10x Spare Supply as B200 Offtake Falls to 4.17 - news]] — 456X Evening Brief 25 Dec: CoreWeave cites 10x demand for spare 2027 capacity (remark dates from its Q3 call) while a one-year B200 offtake price fell from a $5.5 peak to $4.17 [1×, unnamed supply-chain source, unit not given]
+- [[Research/2026-12-29 - 000660 - Samsung Reportedly Targets 580 Trillion Won Operating Profit in 2027 - news]] — Reported Samsung 2027 profit target and diverging DRAM spot prices.

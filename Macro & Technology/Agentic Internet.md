@@ -100,7 +100,7 @@ Six structural barriers between today's commercial volume and mainstream Phase 3
 
 ### 1. Reliability ceiling
 
-Frontier agents fail at multi-step tasks at 30-65% rate (Carnegie Mellon benchmarks; SWE-bench Pro <20% on private codebases). For consumer trust, the failure rate has to drop into single digits for transactions involving real money. Token deflation (~86% annual inference cost reduction) helps the cost side but not the reliability side directly; that requires architectural improvement (better grounding, better tool-use, better memory). The bear case: reliability plateaus and Phase 3 stalls. The bull case: capability gains compound model-by-model and reliability hits the threshold by 2027-2028.
+Frontier agents fail at multi-step tasks at 30-65% rate (Carnegie Mellon benchmarks; SWE-bench Pro <20% on private codebases). For consumer trust, the failure rate has to drop into single digits for transactions involving real money. Token deflation (~86% annual inference cost reduction) helps the cost side but not the reliability side directly; that requires architectural improvement (better grounding, better tool-use, better memory). The bear case: reliability plateaus and Phase 3 stalls. The bull case: capability gains compound model-by-model and reliability hits the threshold by 2027-2028. One way around this ceiling is to split the work: in Intuit's QuickBooks plugin, launched 8 December 2026, Claude prepares bookkeeping changes, Intuit validates and executes them, and the user approves every change. Intuit reports more than 85,000 businesses using it and 80% repeat use [web: investors.intuit.com], with no period given for repeat use ([[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]]).
 
 ### 2. Identity and attestation infrastructure
 
@@ -381,6 +381,7 @@ The short case against cards or incumbent aggregators requires merchants to surr
 - [[Research/2026-12-01 - NVDA SPCX CBRS CRWD - BEP All Roads Lead to Nvidia GTC DC - deep-dive]] — BEP 1 Dec: GTC DC scorecard — Cerebras decode inside Nvidia's Dynamo stack, 14-day DSX pod, Kyber Galaxy for SpaceX, LPX security partners (CRWD/PANW/NET); every number is an Nvidia claim; six dated tests incl. 2027-03-31 Sentry gate
 - [[Research/2026-12-10 - NET - Cloudflare Will Extend Page Data Sharing For AI To Every Site - news]] — Search Engine Journal 10 Dec: 'Share site and page insights' default-on for all existing sites from 15 Jan 2027 (new sites since 8 Dec); OpenAI pilot on ~1% of the network surfaced hundreds of millions of unseen pages; no pricing, no named recipient beyond OpenAI; Cloudflare-Verifier ignores wildcard robots.txt disallows
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]] — InfoQ 26 Dec and Cloudflare Radar 2026: bots ~60% of HTML requests, but real-time AI agents only 1% of verified bot requests in November; Claude averaged 50% of that agent slice in Q4
+- [[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]] — QuickBooks launched inside Claude; Intuit retains the ledger.
 
 ## Log
 ### 2026-08-28 (/sync NET)
@@ -448,3 +449,6 @@ The short case against cards or incumbent aggregators requires merchants to surr
 
 ### 2026-12-27
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]]: §Why now bot-traffic row qualified: training crawlers ~18% and agents 1% of verified bot requests in November.
+
+### 2026-12-29
+- [[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]]: Intuit launched QuickBooks inside Claude, extending Claude into recurring bookkeeping while Intuit retains the ledger.

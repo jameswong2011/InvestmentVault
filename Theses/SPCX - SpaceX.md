@@ -424,6 +424,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]] — InfoQ 26 Dec and Cloudflare Radar 2026: bots ~60% of HTML requests, but real-time AI agents only 1% of verified bot requests in November; Claude averaged 50% of that agent slice in Q4
 - [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]] — CryptoBriefing / Motley Fool 24-27 Dec: Anthropic-SpaceX compute deal grew from ~$45B to up to $120.5B through 2029 (~$3.1B/mo, 34.5% of SpaceX Q3 revenue) on 90-day cancellable paper after Jan/Mar 2027 windows; Q3 compute rose to 58% of revenue
 - [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]] — TIKR / Citi 27 Dec: Citi puts Anthropic's ~1 GW SpaceX Colossus rate at ~$40B/GW/yr (up to 3.6x $11-14B cloud / $9B own infra), models Q3 2027 exit and compute margin 28% -> 13% -> 26% (2026-28); cites Nebius Q3 1-5 yr deals >$25B/GW
+- [[Research/2026-12-29 - ANT - Anthropics January Unlocks Put a Billion Shares on the Calendar - news]] — Anthropic unlock calendar through the first annual report.
 
 ## Log
 ### 2026-12-24
@@ -712,3 +713,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-28
 - [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]]: Anthropic reached 34.5% of Q3 revenue on agreements cancellable on 90 days' notice after Jan/Mar 2027 windows; customer-concentration risk reinforced — conviction unchanged (medium).
 - [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]]: Citi estimates Anthropic pays ~$40B/GW/yr (up to 3.6x cloud), models Q3 2027 exit, and puts 14–16% of SpaceX 2027 revenue at risk of repricing 1 GW — conviction unchanged (medium).
+
+### 2026-12-29
+- [[Research/2026-12-29 - ANT - Anthropics January Unlocks Put a Billion Shares on the Calendar - news]]: Log-only; comparable staggered post-IPO releases; Anthropic faces up to 1,009 million shares of unlocks from 5 January to 2 February 2027 [est.], with larger releases after annual results — conviction unchanged (medium); no SpaceX-specific evidence.
