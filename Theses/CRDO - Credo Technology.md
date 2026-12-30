@@ -215,6 +215,7 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 - [[Research/2026-12-10 - MRVL LITE - Marvell CEO Says Combined Company Like 33 Billion for 2027 Up From 26 Billion - news]] — TIKR 10 Dec (UBS conference, 2 Dec): Murphy's pro forma CY27 'like $33B' vs ~$26B three months earlier ≈ consensus MRVL FY Jan-28 $22.0B + LITE FY Jun-28 $10.5B; ≥$4B of the jump is Marvell's own raises; Lumentum lasers running 'more output than expected'; BI sees 2028 capex growth at high single digits
 - [[Research/2026-12-10 - MRVL LITE - Marvell Scale-Up Optics Zero to 1 Billion Run Rate - news]] — TIKR 10 Dec: Murphy (UBS, 2 Dec): scale-up optics at a $1B annualised run rate in CY2027 from ~0 in 2026 (May guide ~$300M FY28); <5% of the >$22B FY28 outlook against ~1/3 of the combined company going to Lumentum holders; MRVL −6% on 10 Dec
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
+- [[Research/2026-12-30 - MRVL - Lumentum Sets Feb 9 Vote as Marvell Fixed Ratio Offer Shrinks - news]] — FTC second request issued on the Marvell–Lumentum deal; fixed-ratio offer value falls to $727 per Lumentum share without changing dilution.
 
 ## Log
 ### 2026-12-24
@@ -325,3 +326,6 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 
 ### 2026-12-27
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: named a main networking beneficiary, target $200; no trigger leg addressed — conviction unchanged.
+
+### 2026-12-30
+- [[Research/2026-12-30 - MRVL - Lumentum Sets Feb 9 Vote as Marvell Fixed Ratio Offer Shrinks - news]]: Log-only; indirect context only; the Lumentum deal's regulatory delay does not change this company's operating case — conviction unchanged (low).

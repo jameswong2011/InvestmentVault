@@ -474,3 +474,6 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 
 ### 2026-12-27
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: cited as an example of disaggregated inference paired with Nvidia or AMD — conviction unchanged.
+
+### 2026-12-30
+- Cross-thesis signal via [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: OpenAI 750MW commitment supporting Cerebras demand contradicted by NBIS evidence — the Financial Times reported that OpenAI was behind its internal Q4 targets and burned $13.5B of cash in its latest quarter, while credit for AI infrastructure tightened. Review §Risks/§Bear Case.

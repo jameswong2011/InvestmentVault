@@ -425,6 +425,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-28 - ANT SPCX - Anthropic Compute Deal with SpaceX Grows to up to 120.5 Billion Through 2029 - news]] — CryptoBriefing / Motley Fool 24-27 Dec: Anthropic-SpaceX compute deal grew from ~$45B to up to $120.5B through 2029 (~$3.1B/mo, 34.5% of SpaceX Q3 revenue) on 90-day cancellable paper after Jan/Mar 2027 windows; Q3 compute rose to 58% of revenue
 - [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]] — TIKR / Citi 27 Dec: Citi puts Anthropic's ~1 GW SpaceX Colossus rate at ~$40B/GW/yr (up to 3.6x $11-14B cloud / $9B own infra), models Q3 2027 exit and compute margin 28% -> 13% -> 26% (2026-28); cites Nebius Q3 1-5 yr deals >$25B/GW
 - [[Research/2026-12-29 - ANT - Anthropics January Unlocks Put a Billion Shares on the Calendar - news]] — Anthropic unlock calendar through the first annual report.
+- [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
 
 ## Log
 ### 2026-12-24
@@ -716,3 +717,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-29
 - [[Research/2026-12-29 - ANT - Anthropics January Unlocks Put a Billion Shares on the Calendar - news]]: Log-only; comparable staggered post-IPO releases; Anthropic faces up to 1,009 million shares of unlocks from 5 January to 2 February 2027 [est.], with larger releases after annual results — conviction unchanged (medium); no SpaceX-specific evidence.
+
+### 2026-12-30
+- [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: Log-only; indirect context on Fluidstack partners' withdrawals — conviction unchanged (medium).
+- Cross-thesis signal via [[Research/2026-12-30 - NBIS - The Compute Deflation Wave Hits Spot Markets - deep-dive]]: "AI campus converts" contradicted by NBIS evidence — falling spot GPU rents and more flexible suppliers improve Anthropic's bargaining position on short-cancellation compute contracts. Review §Risks/§Bear Case.

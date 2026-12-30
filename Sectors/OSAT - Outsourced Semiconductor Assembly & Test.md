@@ -78,7 +78,7 @@ sector: OSAT
 
 ## Competitive dynamics
 
-9 December 2026. [TSMC targets a 14-reticle wafer-level CoWoS package in 2028](https://pr.tsmc.com/system/files/newspdf/attachment/49337b40ff139d51d533076cf7a945b30e107e07/2026%20Tech%20Symposium%20%28E%29_Final_wmn.pdf), with capacity for approximately twenty HBM stacks. Consequently ASE or Amkor can win overflow assembling wafer-based designs while TSMC develops its panel line; a pilot tool delivered to TSMC establishes neither a Rubin panel design win nor a date on which externally assembled units return in-house.
+9 December 2026. [TSMC targets a 14-reticle wafer-level CoWoS package in 2028](https://pr.tsmc.com/system/files/newspdf/attachment/49337b40ff139d51d533076cf7a945b30e107e07/2026%20Tech%20Symposium%20%28E%29_Final_wmn.pdf), with capacity for approximately twenty HBM stacks. Consequently ASE or Amkor can win overflow assembling wafer-based designs while TSMC develops its panel line; a pilot tool delivered to TSMC establishes neither a Rubin panel design win nor a date on which externally assembled units return in-house. IDC's forecast is consistent with this overflow: it expects OSAT revenue of $70.8B in 2027 (+18%) and OSAT CoWoS-like capacity to double as AMD Venice and Nvidia Vera move to ASE/SPIL and Amkor, with TSMC still holding about 75% of combined capacity [web: eetasia.com] [est.]; IDC also expects Google's next-generation TPU to bring Intel EMIB-T into commercial production, while substrate yields still need to improve [web: eetasia.com].
 
 ### Tier structure — the OSAT pyramid
 
@@ -398,6 +398,7 @@ For an investor expressing the "OSAT advanced + test franchise is structurally m
 - [[Research/2026-12-01 - GFS MRVL TSM TSEM SOI AMD - Damnang GlobalFoundries Pay Attention Again - deep-dive]] — Damnang 1 Dec: GlobalFoundries SiGe/SiPh booked through 2027 with ~10% 2027 price rise; TSMC interposer outsourcing to GF from 1H28; Soitec ~71% of GF SOI purchases; field claims of photonics designs moving TSMC→GF `[1×: field]`
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]] — Semi Doped 3 Dec: GC Teter testimony — no real owner of export compliance, undisclosed Mellanox China commitment; >10M RTX PRO 5500 orders; TPU7x 2.3x per-token cost gap, Meta ~375 MW TPU lease; IDC device cuts; Terafab first EUV slips to early 2027
 - [[Research/2026-12-07 - NBIS 000660 NVDA MOD TSM MU - Semi Doped Daily Update December 7 - news]] — Semi Doped 7 Dec: Nvidia late 10-Q, material weaknesses + 'tone at the top', new deadline 9 Dec; BI cuts 2027-30 neocloud spend $1.27T→$754.8B (−40%) on financing/permitting; B300/GB300 contract ~−10%; Samsung 4Q DRAM ~+20%; CXMT HBM3E ~40% yield `[chatter: MS]`; Samsung–Modexus ~$15B talks
+- [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 
 ## Legacy Callouts
 
@@ -472,3 +473,6 @@ For an investor expressing the "OSAT advanced + test franchise is structurally m
 
 ### 2026-12-09
 - Sector review: Removed the unconfirmed Rubin panel anchor and distinguished wafer overflow from panel ownership.
+
+### 2026-12-30
+- [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: IDC forecasts record 2027 semiconductor revenue driven mainly by memory. Updated §Competitive dynamics.

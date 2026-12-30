@@ -1,33 +1,33 @@
 ---
 publish: false
-date: 2026-12-29
+date: 2026-12-30
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-29
+# Hot Cache — 2026-12-30
 
 
 ## Active Research Thread
 
-2026-12-29: surface scan completed (unscoped, incremental vs 28 Dec) — top insight: CXMT's Pentagon delisting and inference cache moving to NAND add pressure to 000660 conventional DRAM and NAND, while record AI credit costs threaten NBIS funding. Next: `$stress-test 000660` before the 31 Dec licence and Kinex windows.
+2026-12-30: Unscoped surface scan completed. Top insight: GPU spot rents fell below loan assumptions; Q1 DRAM and NAND contracts diverge. Next: $deepen NBIS. [[Research/2026-12-30 - Insight Surface Scan]]
+*Previous 2026-12-30:* Daily Intel sync — GPU rents fell, new GPU clouds launched, funding risks grew
+*Previous 2026-12-29:* surface scan — CXMT, NAND inference cache and NBIS funding
 *Previous 2026-12-29:* Daily Intel sync — CXMT delisting, HBM EUV use, NAND substitution
-*Previous 2026-12-28:* surface scan — 000660 HBM4E and Samsung crossover; NBIS and ANT flags
-*Previous 2026-12-28:* event sweep — 2 highlights, top flag CRCL
 
 ## Latest Sync
 
-- **000660**: CXMT delisting, EUV constraint from HBM, Samsung 2027 target and SSD substitution — Insights, Industry Context, Bull/Bear Case, Catalysts, Risks — unchanged (low)
-- **ANT**: QuickBooks inside Claude; unlock sizes and 18–21 Dec price outcome — Industry Context, Bull/Bear Case, Catalysts, Risks — unchanged (medium)
-- **NBIS**: memory cost share, 2027 HBM price forecasts and EUV delivery risk — Risks — unchanged (medium)
-- **MRVL**: Log-only (ANT unlock read-through, EUV) — unchanged (medium)
-- **NET**, **PANW**, **BTC-CRYPTO**: Log-only (post-quantum follow-up repeats existing coverage) — unchanged
-- **MU** (not held): CXMT, DUV-based HBM advantage, NAND tiering and 2027 pricing — unchanged (low)
-- **Other non-held**: INTU, NVDA, TSM, SNDK, 285A substantive; NOW, SPCX Log-only — unchanged
-- **Sectors** (6) & **Macro** (4) updated; batch sync-2026-12-29-170004.
+- **000660**: Q1 2027 DRAM and NAND contracts diverge; IDC expects record 2027 memory revenue — mixed; low unchanged
+- **NBIS**: lower GPU spot rents, new competitors and Cantor downgrade on delivery and funding — weakened signals; medium unchanged
+- **ANT**: cheaper GPU rents and more flexible suppliers; mixed component costs — medium unchanged
+- **MRVL**: Lumentum FTC second request; optical DSP shortages and ASIC demand — mixed; medium unchanged
+- **NET**: regional and self-service GPU clouds modestly support multi-cloud connectivity — medium unchanged
+- **PANW**: agent-driven GPU provisioning supports need for workload identity — medium unchanged
+- **BTC-CRYPTO**: Log-only; indirect read-through — medium unchanged
+- **LITE**, **CRWV**, **IREN**, **NVDA**, **TSM**, **MU**, **AVGO** (not held): substantive updates — conviction levels unchanged
+- **CRDO**, **SPCX**, **CBRS** (not held): Log-only, including cross-thesis contradictions — unchanged
+- **Sectors** (8) & **Macro** (5) updated; batch sync-2026-12-30-170933.
 
 ## Sync Archive
-
-- 2026-12-28 (sync-2026-12-28-165915): 000660 HBM4E, ADR premium and Wuxi/Dalian licensing; ANT SpaceX and Barclays estimates; NBIS, MRVL, AVGO and others; 5 sectors and 3 macros — all conviction unchanged.
 
 ## Recent Conviction Changes
 
@@ -180,6 +180,10 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 
 ## Open Questions
+
+- 2026-12-30 (surface): Does SK hynix retain redirected DRAM as inventory? Do ANT's direct leases lower costs?
+
+- 2026-12-30 (sync): Do falling GPU spot rents show up in [[NBIS - Nebius Group]] contract renewals, and can Nebius close its 2027 funding gap as deliveries slip? Cross-thesis contradictions to reconcile: CRWV, NVDA, SPCX and CBRS — see each thesis §Log.
 
 - 2026-12-29 (surface): (1) Do CXMT's wider customer access and SSD substitution lower Q1 2027 uncontracted server DRAM and NAND contract prices for 000660? (2) Can NBIS fund the residual of its 2027 capex while AI credit costs are at records? (3) Which 2027 cash-flow definition should measure 000660's valuation after capex and the ₩13.4tn contribution? [[Research/2026-12-29 - Insight Surface Scan]]
 
@@ -370,11 +374,10 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 - PSTG questions (2026-10-04 cohort, 32 days old) — see [[Theses/PSTG - Pure Storage]] §Outstanding Questions / prior surface notes.
 - portfolio questions (2026-09-09 cohort, 43 days old) — see relevant thesis §Outstanding Questions / prior surface notes.
 
-
 ## Portfolio Snapshot
 
-<!-- Regenerated 2026-12-29 (sync-2026-12-29-170004) -->
+<!-- Regenerated 2026-12-30 (sync-2026-12-30-170933) -->
 - **Coverage**: 115 theses across 55 sector notes, 14 macro notes.
 - **Holdings** ([[Live Portfolio]] Holdings table): Full — 000660.KS, NBIS, ANT; Full short — BTCUSD; Medium — NET, PANW, MRVL.
 - **Conviction**: no level or status change this run.
-- **This sync** (2026-12-29): 8 specified research notes → 15 theses (9 Tier A, 6 Tier B) / 6 sectors / 4 macros.
+- **This sync** (2026-12-30): 8 specified research notes → 17 theses (13 Tier A, 4 Tier B) / 8 sectors / 5 macros.

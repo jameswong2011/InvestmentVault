@@ -181,7 +181,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]]; Gate 1 passes (HBM4/4E, 
 ## Bull Case
 
 
-At [USD 665.15 on 08 December](https://finance.yahoo.com/quote/MU/history/) the stock is 8.9× FY26 GAAP EPS, or 17.9× if those earnings halve. Contracts that preserve a material share of price and strong data-centre product mix can justify more than a classic trough multiple; strong free cash generation also gives Micron flexibility in how it stages capacity.
+At [USD 665.15 on 08 December](https://finance.yahoo.com/quote/MU/history/) the stock is 8.9× FY26 GAAP EPS, or 17.9× if those earnings halve. Contracts that preserve a material share of price and strong data-centre product mix can justify more than a classic trough multiple; strong free cash generation also gives Micron flexibility in how it stages capacity. IDC expects 2027 memory revenue to rise 97% to $2.05T and server CPU shipments to grow 50% as agentic workloads expand [web: eetasia.com], supporting industry revenue without indicating any change in Micron's share.
 
 Coverage watch on the Q3 meter. Not a sleeve now.
 
@@ -196,7 +196,7 @@ No bull valuation target. The HIGH AND-gate is the only promotion path. Weight s
 ## Bear Case
 
 
-Annualising a guided quarter of unusually high margins implicitly assumes customers keep paying scarcity prices after new supply arrives. Cloud customers can honour contracts on premium memory while reducing purchases of less differentiated parts, so a single strong aggregate print can obscure an earlier turn in ordinary DRAM or NAND.
+Annualising a guided quarter of unusually high margins implicitly assumes customers keep paying scarcity prices after new supply arrives. Cloud customers can honour contracts on premium memory while reducing purchases of less differentiated parts, so a single strong aggregate print can obscure an earlier turn in ordinary DRAM or NAND. IDC itself allows for an inventory correction in the second half of 2027 if North American cloud providers become cautious and pulled-forward orders reverse, with 2028 as its baseline timing [web: eetasia.com].
 
 **Don't own until an off-cycle print (cap-off IR, HBM %, 8-Hi HBM4 SKU) or the HIGH AND-gate.** Unfalsifiable-until-Q3 is a process problem, not a reason to bid.
 
@@ -425,6 +425,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]] — Epoch AI estimates of Nvidia logic and HBM EUV consumption.
 - [[Research/2026-12-29 - 000660 - Samsung Reportedly Targets 580 Trillion Won Operating Profit in 2027 - news]] — Reported Samsung 2027 profit target and diverging DRAM spot prices.
 - [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]] — High memory costs push inference cache toward NAND.
+- [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 
 ## Log
 ### 2026-12-25
@@ -688,3 +689,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-29 - 000660 - Samsung Reportedly Targets 580 Trillion Won Operating Profit in 2027 - news]]: §Risks pricing discussion adds 2027 forecasts; Samsung reportedly targets about ₩580 trillion of 2027 operating profit [1×: etnews.com] (unconfirmed), while some conventional DRAM spot prices weaken — conviction unchanged (low); capped contracts limit participation.
 - [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]]: §Business Model & Product Description adds NAND inference-cache demand; memory estimated at one-third of AI data center costs [1×: finance.biggo.com]; inference builders are moving cold KV cache to NAND — conviction unchanged (low); volume growth may not support pricing.
 - Cross-thesis signal via [[Research/2026-12-29 - 000660 - CXMT Removed from Pentagon Chinese Military Companies List - news]]: CXMT as a complementary supplier this cycle (§Key Non-consensus Insights) contradicted in conventional DRAM by evidence filed under 000660 — the Pentagon delisting lowers a barrier for Western buyers already reportedly using CXMT memory; Western HBM is unaffected. Review §Risks/§Bear Case.
+
+### 2026-12-30
+- [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: §Bull Case, §Bear Case: IDC forecast supports 2027 memory revenue and retains a possible H2 2027 inventory correction. — conviction unchanged: no Micron-specific share data (low).

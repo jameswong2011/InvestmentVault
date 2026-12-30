@@ -362,6 +362,12 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 - [[Research/2026-12-09 - MACRO BTC NBIS - Federal Reserve Lifts Key Rate a Quarter Point - news]] — AP via Transport Topics 9 Dec: Fed (Warsh) hikes 25bp to ~4.1%, unanimous; median dot 4.6% for end-2027 (≥2 more hikes; 8 of 19 see ≥3); core PCE at a three-year high of 3.3%
 - [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]] — ZeroHedge/Cointelegraph via NYT 10 Dec: Anthropic told government and internet firms an AI-devised classical attack on ECC could cost hundreds of millions to billions — no quantum computer needed; curves undisclosed; Claude barred from new cryptanalysis; 10 Bitcoin developers propose a SHRINCS/P-521 output
 - [[Research/2026-12-29 - NET - Cloudflare Accelerates Post-Quantum Transition Targets Full Adoption in 2027 - news]] — Follow-up restating Cloudflare's 2027 post-quantum roadmap.
+- [[Research/2026-12-30 - NBIS - The Compute Deflation Wave Hits Spot Markets - deep-dive]] — Ornn spot and short-term GPU rental rates fall in late December.
+- [[Research/2026-12-30 - NBIS - LTN Compute and Zettabyte Launch B300 and Self-Service GPU Clouds - news]] — LTN Compute and Zettabyte launch regional and self-service GPU clouds.
+- [[Research/2026-12-30 - 000660 - TrendForce Q1 2027 DRAM Contract Prices Rise as NAND Turns to Oversupply - news]] — TrendForce expects Q1 2027 DRAM contract prices to rise and NAND contract prices to fall.
+- [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
+- [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]] — Cantor downgrade details and tighter credit for neoclouds.
+- [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
 
 ## Log
 ### 2026-12-24
@@ -454,3 +460,11 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 
 ### 2026-12-29
 - [[Research/2026-12-29 - NET - Cloudflare Accelerates Post-Quantum Transition Targets Full Adoption in 2027 - news]]: Log-only; shared background only; follow-up restates Cloudflare's free post-quantum migration by end-2027; no new information beyond the 8 December note and not independent confirmation — conviction unchanged (medium); Bitcoin not discussed.
+
+### 2026-12-30
+- [[Research/2026-12-30 - NBIS - The Compute Deflation Wave Hits Spot Markets - deep-dive]]: Log-only; indirect context only on falling GPU rental rates — conviction unchanged (medium).
+- [[Research/2026-12-30 - NBIS - LTN Compute and Zettabyte Launch B300 and Self-Service GPU Clouds - news]]: Log-only; indirect context only on new regional and self-service GPU clouds — conviction unchanged (medium).
+- [[Research/2026-12-30 - 000660 - TrendForce Q1 2027 DRAM Contract Prices Rise as NAND Turns to Oversupply - news]]: Log-only; indirect memory-pricing context only — conviction unchanged (medium).
+- [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: Log-only; indirect context on IDC's 2027 semiconductor forecast — conviction unchanged (medium).
+- [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: Log-only; indirect; reported losses at Bitcoin miners give limited support to the short through miner pressure — conviction unchanged (medium).
+- [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: Log-only; indirect context on Fluidstack partners' withdrawals — conviction unchanged (medium).
