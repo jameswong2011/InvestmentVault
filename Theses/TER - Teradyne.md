@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: TER
 source: Teradyne Q1 2026 earnings + Northland sell-side initiation (Apr 2026) + Quantifi Photonics partnership announcement (Jan 2026) + sector primary research at [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4630
 ---
 
@@ -141,16 +141,16 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$35.0B | TER ~$155 × ~166M shares |
-| EV/Revenue (TTM) | ~13.8x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
+| Market Cap | ~$34.7B | TER ~$155 × ~166M shares |
+| EV/Revenue (TTM) | ~6.9x | $26B EV / ~$2.94B TTM revenue; vs Advantest ~15x and Cohu ~3x |
 | EV/Revenue (NTM) | ~7.5x | On $3.4-3.6B 2026E revenue (consensus + upside on Compute SoC trajectory) |
 | Revenue Growth (TTM) | +13.1% | $2.62B 2024 → $2.94B TTM; accelerating on Compute SoC trajectory |
 | Compute SoC Mix | ~50% of SoC test | Up from 10% in 2023; +90% YoY; key bull-case operating metric |
 | UltraFLEXplus Lead Time | 12-16 weeks | Stable through March 2026; >18 weeks signals continued shortage |
 | Gross Margin | ~59.3% | Industry-standard ATE GM; robotics segment ~50% pulls blended down ~150bp |
 | Operating Margin | ~32.1% | Lower than Advantest's ~25%+ due to robotics segment dilution |
-| FCF Yield | ~2.9% | ~$900M FCF on $26B market cap; modest given premium multiple |
-| Trailing P/E | ~53.8x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
+| FCF Yield | ~3.0% | ~$900M FCF on $26B market cap; modest given premium multiple |
+| Trailing P/E | ~25.4x | Premium vs 25x ATE-peer median; contingent on AI growth narrative |
 | HBM Wafer Test Share | >50% | Magnum EPIC platform; sell-side conflates with HBM final test (Advantest 95%) |
 | Robotics Revenue | ~$375M | ~13% of total; Flex partnership scaling, not divesting |
 
@@ -382,3 +382,6 @@ HIGH requires public Nvidia attribution plus >55% Compute SoC mix for two quarte
 
 ### 2026-12-21
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]: Record Q3 2026 memory test revenue and +70% YoY total revenue track industry HBM volume more than supplier share — supports memory-test demand — augmented target — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 4 metrics updated (4 FMP), 2 material. Trailing P/E ~53.8x→~25.4x (-52.8%). Snapshot: [[_Archive/Snapshots/TER - Teradyne (pre-numbers 20261231-013433)]]

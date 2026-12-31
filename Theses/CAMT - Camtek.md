@@ -7,7 +7,7 @@ conviction: medium
 sector: Advanced Semi Metrology
 ticker: CAMT
 source: Camtek Q1 2026 results (May 12 2026 earnings + PR) + FY2025 record results (Feb 2026) + Q1 2026 order announcements (OSAT >$90M, >$260M HBM VPA, late-June >$105M) + vault synthesis ([[Sectors/Advanced Semi Metrology]], [[Theses/ONTO - Onto Innovation]], [[Theses/KLA - KLA Corporation]]); web research 2026-07-11
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # Camtek
@@ -96,15 +96,15 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |:---|:---|:---|
-| Market Cap | ~$3.8B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
+| Market Cap | ~$3.7B | ~$143.79/share (mid-Jul 2026); de-rated from ~$190 spring peak; +59.5% over 52 weeks |
 | Enterprise Value | ~$6.26B | Net cash ~$362M (~$670M cash − ~$488M convertibles) |
-| EV/Revenue | ~14.6x | On ~$499M TTM revenue |
-| Forward P/E | ~22.3x | Historical NTM estimate; November management outlook above $800m supersedes those revenue forecasts |
-| Trailing P/E | ~192x | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
-| EV/EBITDA | ~249x | ~$130-140M EBITDA TTM |
+| EV/Revenue | ~7.2x | On ~$499M TTM revenue |
+| Forward P/E | ~15.6x | Historical NTM estimate; November management outlook above $800m supersedes those revenue forecasts |
+| Trailing P/E | ~28x | GAAP distorted by ~$89M one-time convert-repurchase loss; non-GAAP net income $159M FY25 |
+| EV/EBITDA | ~30x | ~$130-140M EBITDA TTM |
 | Revenue Growth | +15.6% | $429M (FY24) → $496.1M (FY25) → ~$560-570M (FY26E implied by H2 >25% vs H1) |
 | Gross Margin | ~50.0% | Q1'26 51%; structurally below KLA (~62%) and ONTO/Nova |
-| Operating Margin | ~23.1% | Non-GAAP; the Q1 dip is the cyclical-beta tell |
+| Operating Margin | ~23.2% | Non-GAAP; the Q1 dip is the cyclical-beta tell |
 | FCF Yield | ~0.0% | FY25 FCF ~$112M on ~$6.6B cap; low yield = premium multiple |
 | China revenue | ~49% (FY25, rising) | Highest of the KLA/Nova/ONTO/Camtek field; the two-sided swing variable |
 | HBM order visibility | >$260M (2026-27) | Two HBM makers; VPA-style; Q1-Q2 2027 deliveries in discussion |
@@ -302,3 +302,6 @@ The Q3 gross-margin threshold of 51% was passed on the specified adjusted basis.
 
 ### 2026-12-09
 - Q3 gross margin passed 51%; initial 2027 outlook >$800m — strengthened operating case, unchanged conviction pending customer and product-level gates.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 4 material. EV/EBITDA ~249x→~30x (-88.0%). Snapshot: [[_Archive/Snapshots/CAMT - Camtek (pre-numbers 20261231-013433)]]

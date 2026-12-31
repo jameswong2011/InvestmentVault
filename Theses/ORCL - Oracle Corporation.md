@@ -7,7 +7,7 @@ conviction: medium
 sector: Cloud Infrastructure
 ticker: ORCL
 source: "Web research — Oracle Q4/FY2026 results (2026-06-10), S&P downgrade to BBB- (2026-07-09), OCI margin/RPO disclosures — synthesized against the vault coverage-gap flag in [[_Archive/Docs/Semiconductor bear market hedges 2]]"
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # ORCL - Oracle Corporation
@@ -96,11 +96,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$371B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
-| EV/Revenue | ~7.2x | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
-| Revenue Growth | +17.4% | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
-| Gross Margin | ~64.0% | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
-| FCF Yield | -11.7% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
+| Market Cap | ~$365B | ~$120/sh (Jul 28, 2026); −25% YTD, −50%+ from ~$345 late-2025 peak |
+| EV/Revenue | ~6.7x | EV ≈ $452B ($333B mkt cap + ~$119B net debt); FY26 rev $67.4B, FY27 guide ~$90B |
+| Revenue Growth | +17.3% | OCI IaaS +93% Q4; 5-yr OCI CAGR guided ~75% (FY28 implied +126% on OpenAI ramp) |
+| Gross Margin | ~73.4% | OCI IaaS AI-cloud ~16% avg (14% low; ~32% "delivered") vs ~70% software; mix shift compresses blended |
+| FCF Yield | -11.8% | FCF −$23.7B FY26 (capex $55.7B, +162%; OCF $32B); S&P sees −$42B FY27E |
 | Valuation cross-check | ~15x FY27 non-GAAP EPS ($8.05) | Optically cheap for 30%+ growth, but the EPS excludes the capex/FCF drain and assumes RPO converts |
 | Balance sheet | ~$130B gross debt; BBB- | S&P cut to BBB- (one notch above junk) 2026-07-09; adj. leverage ~mid-4x FY27E |
 | RPO | $638B | +363% YoY; OpenAI ≈ half; $75B prepaid/customer-supplied hardware offsets some capital need |
@@ -345,3 +345,6 @@ HIGH is a bearish-evidence rule here: no confirmed OpenAI deferral or qualifying
 
 ### 2026-12-09
 - Underwriting review: repriced the old earnings denominator and preserved the bearish direction of the trigger rules — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 5 metrics updated (5 FMP), 1 material. Gross Margin ~64.0%→~73.4% (+9.43pp). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261231-013433)]]

@@ -7,7 +7,7 @@ conviction: medium
 sector: CPaaS & Customer Engagement
 ticker: TWLO
 source: https://investors.twilio.com/node/14891/pdf (Q2 2026 results, 6 Aug 2026); SIGNAL 2026; [[Macro & Technology/Agentic Internet]]
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # TWLO — Twilio
@@ -87,9 +87,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $27.1B | $237.78 close 28 Aug 2026 × 153.58M shares outstanding |
+| Market Cap | $27.4B | $237.78 close 28 Aug 2026 × 153.58M shares outstanding |
 | Enterprise Value | $34.9B | Net cash ~$1.59B (cash + STI $2.66B − total debt $1.07B) |
-| EV / Revenue | 8.03 | TTM sales $5.57B; FY26 guide ~$5.98–6.00B at 18–18.5% on FY25 $5.07B |
+| EV / Revenue | 4.70 | TTM sales $5.57B; FY26 guide ~$5.98–6.00B at 18–18.5% on FY25 $5.07B |
 | Revenue Growth | +13.7% | Q3 guide $1.505–1.515B, 16–16.5% reported, 11–12% organic |
 | Gross Margin | 48.6% | Structurally capped by carrier COGS; 90 bps YoY OM headwind from fees |
 | FCF Yield | ~4.1% | Q2 FCF $353M (24% of sales); FY26 FCF = non-GAAP OI = $1.135–1.155B |
@@ -215,3 +215,6 @@ Position risks (the thesis can be right and the stock still falls):
 
 ### 2026-12-09
 - Underwriting review: Q3 cleared the growth hurdle; premium software attach and FY27 guidance remain open — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 1 material. EV / Revenue 8.03→4.70 (-41.5%). Snapshot: [[_Archive/Snapshots/TWLO - Twilio (pre-numbers 20261231-013433)]]

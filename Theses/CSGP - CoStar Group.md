@@ -6,7 +6,7 @@ status: monitoring
 conviction: high
 sector: Real Estate Data & SaaS
 ticker: CSGP
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3755
 ---
 
@@ -102,8 +102,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $32.15 | Down 62% from 52-week high $97; near 52-week low $34.75 |
-| Market Cap | ~$12.9B |  |
+| Stock Price | $31.70 | Down 62% from 52-week high $97; near 52-week low $34.75 |
+| Market Cap | ~$12.8B |  |
 | Trailing P/S | ~4.7x | vs 5-year avg ~14x |
 | Forward EV/EBITDA | ~20x | On 2026E adj. EBITDA $770M midpoint |
 | PEG Ratio | ~0.69 | |
@@ -292,3 +292,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-09
 - CoStar October Q3 release: updated the CRE versus Homes.com economics and separated bookings from cost reductions — conviction unchanged; see the revised case and catalyst assessment.
 - Q3 cash and equivalents of $500m were below the existing $800m Reduce condition in Position Sizing — conviction unchanged pending review of the breach.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Stock Price $32.15→$31.70 (-1.4%). Snapshot: [[_Archive/Snapshots/CSGP - CoStar Group (pre-numbers 20261231-013433)]]

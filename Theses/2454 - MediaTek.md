@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: 2454
 source: MediaTek Q2 2026 earnings (2026-07-31) + web research (TrendForce, SemiAnalysis, Digitimes, companiesmarketcap); internal synthesis with [[Macro & Technology/Sustainability of AI Capex]]
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # 2454 - MediaTek
@@ -65,13 +65,13 @@ The gross margin below covers mobile, smart edge, power management and data cent
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | NT$3,475 | FMP [local close](https://finance.yahoo.com/quote/2454.TW/history/), 28 December 2026 (2454.TW) |
-| Market Cap | ~NT$5.55tn | NT$3,475 ([28 December close](https://www.marketscreener.com/quote/stock/MEDIATEK-INC-6495333/quotes/)) × ~1.597bn shares after deducting the subsidiary’s 7.794m [treasury shares](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf#page=43) from the 1.605bn issued at September. |
-| EV/Revenue | 8.79× TTM | ~NT$5.44tn EV including [September](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf#page=5) borrowings and carrying value of bonds of NT$153.3bn, NT$8.8bn non-controlling interests, less NT$269.1bn cash; excludes leases and investment holdings. |
-| Revenue Growth | +18.3% YoY | [Q3](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Financial%20Statements.pdf) sales NT$168.06bn, +10.4% QoQ; nine months +5.3%. [November](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20November%2c%202026.pdf) +52.48% YoY, January–November +9.40%. |
+| Stock Price | NT$3,720 | FMP [local close](https://finance.yahoo.com/quote/2454.TW/history/), 28 December 2026 (2454.TW) |
+| Market Cap | ~NT$5.94tn | NT$3,475 ([28 December close](https://www.marketscreener.com/quote/stock/MEDIATEK-INC-6495333/quotes/)) × ~1.597bn shares after deducting the subsidiary’s 7.794m [treasury shares](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf#page=43) from the 1.605bn issued at September. |
+| EV/Revenue | 9.42× TTM | ~NT$5.44tn EV including [September](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf#page=5) borrowings and carrying value of bonds of NT$153.3bn, NT$8.8bn non-controlling interests, less NT$269.1bn cash; excludes leases and investment holdings. |
+| Revenue Growth | +12.3% YoY | [Q3](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Financial%20Statements.pdf) sales NT$168.06bn, +10.4% QoQ; nine months +5.3%. [November](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Monthly%20Reports/2026/Monthly%20Sales%20Revenue%20November%2c%202026.pdf) +52.48% YoY, January–November +9.40%. |
 | Gross Margin | 46.3% Q3 | TTM 46.2%, on NT$286.5bn gross profit / NT$619.6bn sales. Q4 group guidance 45% ±1.5pp. |
 | Operating Margin | 16.1% Q3 | TTM 15.3%, NT$94.7bn operating profit; nine months to September operating profit −10.7% YoY. |
-| FCF Yield | 0.49% TTM | NT$66.86bn CFO less NT$26.49bn equipment and NT$13.12bn intangible purchases. [FY25](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Financial%20Statements.pdf#page=4) plus [9M26 less 9M25](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Financial%20Statements.pdf#page=4). |
+| FCF Yield | 0.66% TTM | NT$66.86bn CFO less NT$26.49bn equipment and NT$13.12bn intangible purchases. [FY25](https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Quarterly%20Earnings%20Release/2025/Quarterly%20Earnings%20Release-2025Q4/Financial%20Statements.pdf#page=4) plus [9M26 less 9M25](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Quarterly%20Earnings%20Release/2026/Quarterly%20Earnings%20Release-2026Q3/Financial%20Statements.pdf#page=4). |
 | P/E | 55.9× TTM / 22.4× 2027E | Equity / NT$99.30bn TTM attributable profit; NT$3,475 / [NT$155.4 forecast EPS](https://www.marketscreener.com/quote/stock/MEDIATEK-INC-6495333/finances/), an analyst estimate. |
 
 [The first nine months](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf#page=8) already absorbed NT$21.85bn of equipment purchases, more than the NT$20.26bn calendar 2026 capex estimate on the [valuation service](https://www.marketscreener.com/quote/stock/MEDIATEK-INC-6495333/finances/). We would reconcile the definition and date before using a forecast cash yield from the same series. At a given operating margin, a buyer funding the wafer deposit can raise the designer’s return on capital even if the designer recognises less pass-through revenue.
@@ -316,3 +316,6 @@ Use separately reported mobile revenue for the handset condition, consolidated g
 
 ### 2026-12-29
 - Regional re-underwrite: a second customer outside China is confirmed — conviction strengthened on breadth, still limited by inventory funding and undisclosed ASIC margins.
+
+### 2026-12-31
+- Numbers refresh: 5 metrics updated (5 FMP), 0 material. Largest Δ: Revenue Growth +18.3% YoY→+12.3% YoY (-5.98pp). Used FMP symbol 2454.TW because 2454 returned no data or a different company; fmp_symbol: may need a manual override. Snapshot: [[_Archive/Snapshots/2454 - MediaTek (pre-numbers 20261231-013433)]]

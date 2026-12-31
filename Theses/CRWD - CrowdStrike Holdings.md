@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: CRWD
 source: vault synthesis ([[Research/2026-04-21 - CRWD vs PANW - Competitive Comparison]]) + public filings (Q4 FY26 release, Apr 2026)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5482
 ---
 
@@ -181,11 +181,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$261B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
-| EV/Revenue | ~49.2x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
+| Market Cap | ~$281B | ~$191B at current price post the Jul-2 four-for-one split; pre-split $400-420 framing is stale |
+| EV/Revenue | ~48.1x | Premium vs PANW ~10x, JFROG ~7x, S ~3.5x: reflects growth + cleaner SaaS |
 | Revenue Growth | ~+21.7% | ARR $5.25B +24%, net new ARR $1.01B in Q4 |
 | Gross Margin | ~75.5% | vs PANW 74-75%; durability enhanced by Falcon Flex pricing model |
-| FCF Yield | ~0.7% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
+| FCF Yield | ~0.6% | $1.24B FY26 FCF; 26% FCF margin scaling to 30%+ per FY27 guide |
 | Falcon Flex ARR | $1.69B (+120% YoY) | 27% of ending ARR; consumption-pricing mechanic |
 | Operating Margin | -0.9% | Scaling with gross-margin durability + opex leverage |
 | Net Retention | 115% (FY26 10-K; corrected 2026-07-10 from ">120%") | Exactly on the → CLOSE threshold (sub-115% for 2 consecutive qtrs); module expansion + Flex upsell; post-outage retention >95% |
@@ -413,3 +413,6 @@ Q3 net-new growth is well above the <10% LOW threshold for this quarter only. HI
 - [[Research/2026-11-23 - PANW CRWD ZS - CrowdStrike to Acquire Zscaler All-Stock - news]]: Primary release behind the already-logged deal: 1.135x, 84.1/15.9 ownership, >$10B ARR, ~8,000 ZS-only customers, $1B revenue / $500M cost synergies, FCF/share accretive pre-synergy; 15.9% dilution and a long pendency are the execution cost — conviction unchanged.
 ### 2026-12-15
 - [[Research/2026-12-14 - PANW - Palo Alto Networks Stock 4.5 Billion Applied Compute Deal Agreed - news]]: PANW extends its platform into AI-model infrastructure ($4.5B Applied Compute) as CRWD integrates Zscaler — the platformization contest widens into the AI stack; context only — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Market Cap ~$261B→~$281B (+7.7%). Snapshot: [[_Archive/Snapshots/CRWD - CrowdStrike Holdings (pre-numbers 20261231-013433)]]

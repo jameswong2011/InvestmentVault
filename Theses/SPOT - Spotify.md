@@ -7,7 +7,7 @@ conviction: medium
 sector: Music Streaming
 ticker: SPOT
 source: Multi-source synthesis (Claude conversation, web research, earnings data)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4267
 ---
 
@@ -315,17 +315,17 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $618.72 | 2 December 2026; down ~16% from 52-week high ($745) |
-| Market Cap | ~$127B |  |
-| EV/Revenue | ~4.6x | On ~€17.2B FY2025 revenue |
+| Stock Price | $623.30 | 2 December 2026; down ~16% from 52-week high ($745) |
+| Market Cap | ~$128B |  |
+| EV/Revenue | ~6.1x | On ~€17.2B FY2025 revenue |
 | FY2025 Revenue | ~€17.2B | +10% YoY |
 | Revenue Growth | +9.7% | Q1 2026 guided at ~15% (accelerating) |
 | FY2025 Operating Income | ~€2.5B | +50%+ YoY; second consecutive profitable year |
 | Gross Margin | 33.1% | +640bps in two years; FY2025 ~32% |
 | Operating Margin | ~14.6% | From chronic unprofitability |
 | FCF | €2.9B | 17% cash margin; record |
-| FCF Yield | ~2.7% |  |
-| Forward P/E | ~52.5x | Compressed from ~50x at peak |
+| FCF Yield | ~2.6% |  |
+| Forward P/E | ~40.7x | Compressed from ~50x at peak |
 | Premium Subscribers | 290M | +10% YoY; Q1 2026 guide 293M |
 | MAUs | 751M | +38M in Q4: record quarterly net additions |
 | Premium ARPU | €4.57/month | +3% YoY; Q1 2026 guide +5-6% |
@@ -519,3 +519,6 @@ Track paid net adds, FX-adjusted ARPU and gross profit per paid account across a
 
 ### 2026-12-09
 - Underwriting review: subscriber growth and margin improved; content costs after renewal remain the test of bargaining power — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 5 metrics updated (5 FMP), 1 material. EV/Revenue ~4.6x→~6.1x (+32.2%). Snapshot: [[_Archive/Snapshots/SPOT - Spotify (pre-numbers 20261231-013433)]]

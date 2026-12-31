@@ -1,31 +1,29 @@
 ---
 publish: false
-date: 2026-12-30
+date: 2026-12-31
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-30
+# Hot Cache — 2026-12-31
 
 
 ## Active Research Thread
 
-2026-12-30: Unscoped surface scan completed. Top insight: GPU spot rents fell below loan assumptions; Q1 DRAM and NAND contracts diverge. Next: $deepen NBIS. [[Research/2026-12-30 - Insight Surface Scan]]
+- 2026-12-31: **000660**, **ANT**, **NBIS** — Daily Intel sync of six notes: SK hynix equipment and HBM roadmap, Anthropic compute disclosure and SpaceX distillation dispute, and higher AWS reserved B200 rates. Conviction and status unchanged.
+- 2026-12-31: Surface scan (unscoped): ANT–SpaceX cancellation windows affect ANT, NBIS; next $stress-test ANT; $ingest China permits. [[Research/2026-12-31 - Insight Surface Scan]]
+*Previous 2026-12-30:* surface scan — GPU spot rents below loan assumptions; DRAM and NAND diverge
 *Previous 2026-12-30:* Daily Intel sync — GPU rents fell, new GPU clouds launched, funding risks grew
 *Previous 2026-12-29:* surface scan — CXMT, NAND inference cache and NBIS funding
 *Previous 2026-12-29:* Daily Intel sync — CXMT delisting, HBM EUV use, NAND substitution
 
 ## Latest Sync
 
-- **000660**: Q1 2027 DRAM and NAND contracts diverge; IDC expects record 2027 memory revenue — mixed; low unchanged
-- **NBIS**: lower GPU spot rents, new competitors and Cantor downgrade on delivery and funding — weakened signals; medium unchanged
-- **ANT**: cheaper GPU rents and more flexible suppliers; mixed component costs — medium unchanged
-- **MRVL**: Lumentum FTC second request; optical DSP shortages and ASIC demand — mixed; medium unchanged
-- **NET**: regional and self-service GPU clouds modestly support multi-cloud connectivity — medium unchanged
-- **PANW**: agent-driven GPU provisioning supports need for workload identity — medium unchanged
-- **BTC-CRYPTO**: Log-only; indirect read-through — medium unchanged
-- **LITE**, **CRWV**, **IREN**, **NVDA**, **TSM**, **MU**, **AVGO** (not held): substantive updates — conviction levels unchanged
-- **CRDO**, **SPCX**, **CBRS** (not held): Log-only, including cross-thesis contradictions — unchanged
-- **Sectors** (8) & **Macro** (5) updated; batch sync-2026-12-30-170933.
+- **000660**: ASML DUV plan, HBM3E mix and memory-on-GPU prototype — low unchanged
+- **ANT**: compute disclosure and SpaceX distillation dispute — medium unchanged
+- **NBIS**, **MRVL**: higher AWS reserved B200 rates; MRVL also custom-ASIC growth — medium unchanged
+- **MU**, **SPCX**, **AVGO**, **NVDA**, **AMD**, **CRWV**, **TSM**, **BESI**: substantive updates — unchanged
+- **NET**, **PANW**, **BTC-CRYPTO**, **AMAT**, **LRCX**, **INTC**: Log-only — unchanged
+- **Sectors** (7) & **Macro** (5) updated; batch sync-2026-12-31-165745.
 
 ## Sync Archive
 
@@ -181,6 +179,7 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- 2026-12-31 (surface): Will ANT or SpaceX cancel Q1 2027 compute? Are 000660 China permits case-by-case? Is ASML order budgeted? [theses: ANT, NBIS, 000660]
 - 2026-12-30 (surface): Does SK hynix retain redirected DRAM as inventory? Do ANT's direct leases lower costs?
 
 - 2026-12-30 (sync): Do falling GPU spot rents show up in [[NBIS - Nebius Group]] contract renewals, and can Nebius close its 2027 funding gap as deliveries slip? Cross-thesis contradictions to reconcile: CRWV, NVDA, SPCX and CBRS — see each thesis §Log.
@@ -376,8 +375,9 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Portfolio Snapshot
 
-<!-- Regenerated 2026-12-30 (sync-2026-12-30-170933) -->
+<!-- Regenerated 2026-12-31 (sync-2026-12-31-165745) -->
 - **Coverage**: 115 theses across 55 sector notes, 14 macro notes.
 - **Holdings** ([[Live Portfolio]] Holdings table): Full — 000660.KS, NBIS, ANT; Full short — BTCUSD; Medium — NET, PANW, MRVL.
 - **Conviction**: no level or status change this run.
-- **This sync** (2026-12-30): 8 specified research notes → 17 theses (13 Tier A, 4 Tier B) / 8 sectors / 5 macros.
+- **This sync** (2026-12-31): 6 specified research notes → 18 theses (12 Tier A, 6 Tier B) / 7 sectors / 5 macros.
+

@@ -7,7 +7,7 @@ conviction: medium
 sector: LNG & Natural Gas Infrastructure
 ticker: LNG
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # LNG — Cheniere Energy
@@ -146,8 +146,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $311.44 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
-| Market Cap | ~$63.6B | ~210M diluted shares |
+| Stock Price | $318.49 | Off April ~$284 / YH $301; Jefferies/Citi PT $330 |
+| Market Cap | ~$65.0B | ~210M diluted shares |
 | Enterprise Value | ~$83B | Including ~$26.5B debt |
 | Trailing EV/EBITDA | 10.0x | In line with 5-year avg ~9.8x |
 | FY2025 Revenue | $19.6B | +26% YoY |
@@ -355,3 +355,6 @@ Track production from the completed trains and realised merchant versus contract
 
 ### 2026-12-09
 - Stage 3 completed; Q3 DCF ~$1.2bn — unchanged; throughput and merchant spread replace construction timing as the near-term test.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Stock Price $311.44→$318.49 (+2.3%). Snapshot: [[_Archive/Snapshots/LNG - Cheniere Energy (pre-numbers 20261231-013433)]]

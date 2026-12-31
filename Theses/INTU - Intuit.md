@@ -7,7 +7,7 @@ conviction: medium
 sector: Accounting & ERP Software
 ticker: INTU
 source: Q2 FY2026 earnings (Feb 2026), Anthropic partnership announcement (Feb 2026), IRS Direct File shutdown announcement (Apr 2026), IES launch tracking
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4652
 ---
 
@@ -87,12 +87,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$73.2B | ~$346/share (16 Aug 2026) |
+| Market Cap | ~$73.9B | ~$346/share (16 Aug 2026) |
 | EV/Revenue | ~3.5x | TTM EV/S; TTM rev ~$20.9B (FY26 cons. $21.4B) |
 | Revenue Growth | +13.9% | Q2 FY2026 +17%, Credit Karma +27% |
 | Gross Margin | ~80.3% | Stable; AI compute costs not yet materially impacting |
-| FCF Yield | ~12.4% | Yield back up as market cap retraced from the $95B rebound to ~$72.1B, not on FCF; TTM FCF margin ~36%; AI spend in opex |
-| Forward P/E | ~12.1x | Compressed from ~30x peak (2024); sell-side mean target ~$451 (Buy consensus) |
+| FCF Yield | ~12.3% | Yield back up as market cap retraced from the $95B rebound to ~$72.1B, not on FCF; TTM FCF margin ~36%; AI spend in opex |
+| Forward P/E | ~12.2x | Compressed from ~30x peak (2024); sell-side mean target ~$451 (Buy consensus) |
 | Net Retention (QBO Online) | ~115%+ | Best-in-class SaaS net retention |
 | QuickBooks U.S. SMB Share | ~62% | Dominant; long tail of competitors |
 | Credit Karma MAU | ~130M+ | ~50% of U.S. adult population |
@@ -338,3 +338,6 @@ Mailchimp divestiture is real, but the existing LOW leg specifies no clear redep
 
 ### 2026-12-29
 - [[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]]: §Key Non-consensus Insights, §Catalysts and §Bear Case add ledger integration; Intuit launched QuickBooks inside Claude, extending Claude into recurring bookkeeping while Intuit retains the ledger — conviction unchanged (medium); supports system-of-record moat with some interface risk.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: FCF Yield ~12.4%→~12.3% (-0.15pp). Snapshot: [[_Archive/Snapshots/INTU - Intuit (pre-numbers 20261231-013433)]]

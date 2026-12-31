@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: HPS.A
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # HPS.A — Hammond Power Solutions
@@ -90,10 +90,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Estimated equity value | ~C$2.14bn | 8 Dec C$179.96 × approximately 11.905m Class A and B shares from the prior disclosure; assumes the quoted Class A price for both. |
-| EV / Revenue | ~3.22 | Spot EV ~C$2.89B (GuruFocus) on TTM sales ~C$1.06B. MarketScreener 2026E EV C$3.24B (AEG debt in) on C$1.41B sales; 2027E EV/S 1.85× on C$1.72B. |
+| EV / Revenue | ~1.92 | Spot EV ~C$2.89B (GuruFocus) on TTM sales ~C$1.06B. MarketScreener 2026E EV C$3.24B (AEG debt in) on C$1.41B sales; 2027E EV/S 1.85× on C$1.72B. |
 | Revenue Growth | +13.9% YoY | Q2 sales C$324.8m; YTD C$589.6m. TTM ~C$1.06B. U.S. & Mexico Q2 +73%; Canada −23.7%. Street 2026E C$1.41B / 2027E C$1.72B includes AEG. |
 | Gross Margin | 31.8% | Q2 +140bp vs Q1 30.1%, +80bp vs Q2 2025 30.7%. Mix, price and Monterrey absorption; tariffs still in the cost line. |
-| FCF Yield | 3.9% | FY2025 cash from operations C$26.9m vs capex C$35.6m (WC absorption C$64.1m). Q2 2026 operations used C$6.4m cash. MarketScreener 2026E FCF yield 1.39%, EV/FCF 72×; 2027E 3.37%. |
+| FCF Yield | 3.8% | FY2025 cash from operations C$26.9m vs capex C$35.6m (WC absorption C$64.1m). Q2 2026 operations used C$6.4m cash. MarketScreener 2026E FCF yield 1.39%, EV/FCF 72×; 2027E 3.37%. |
 | Adj. EBITDA | Q2 C$53.2m (16.4% of sales); FY2025 C$133.3m (14.8%) | Q2 adj. EPS C$2.76 vs GAAP C$0.79 (SBC, FX, C$5.0m acquisition costs). YTD adj. EBITDA C$94.3m. Street 2026E EBITDA C$216m / EV/EBITDA 15×; 2027E 12×. |
 | Backlog / mix | +96.9% YoY at Q2; DC >30% of sales | YE2025 backlog +122% YoY / +74% vs Q3. Q2 sequential −6.9% vs Q1, −3.1% vs Q4 as shipments exceeded bookings. DC mix 'beyond 30%', backlog more DC-weighted. |
 | Leverage / control | Q2 net debt C$36m; AEG ~2.7× PF; family ~57% votes | Q2 net debt pre-AEG ops. Close financed with US$300m term + US$150m revolver. William G. Hammond 100% of Class B. Short interest ~10% of shares, 4.5 days. |
@@ -226,3 +226,6 @@ HIGH’s two-quarter organic backlog acceleration/allocation or >12-month dry-ty
 
 ### 2026-12-09
 - Underwriting review: distinguished acquired margins and actual dry-type lead times from grid-transformer scarcity — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 1 material. EV / Revenue ~3.22→~1.92 (-40.2%). Used FMP symbol HPS-A.TO because HPS.A returned no data or a different company; fmp_symbol: may need a manual override. Snapshot: [[_Archive/Snapshots/HPS.A - Hammond Power Solutions (pre-numbers 20261231-013433)]]

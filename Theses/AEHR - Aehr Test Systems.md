@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: AEHR
 source: Q3 FY2026 earnings (April 2026) + market data + sell-side coverage
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 10088
 ---
 > [!question] 2026-05-26 → Addressed 2026-05-26
@@ -158,7 +158,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$1.71B | At ~$54.02 (2 Dec 2026 refresh) × 32.66M shares [est.]; was ~$59 after hours on 2 Nov 2026 (close $51.47); 52w high $147.40 |
+| Market Cap | ~$1.52B | At ~$54.02 (2 Dec 2026 refresh) × 32.66M shares [est.]; was ~$59 after hours on 2 Nov 2026 (close $51.47); 52w high $147.40 |
 | EV | ~$1.67B | As of 2 Dec 2026: market cap ~$1.77B less $105.1M cash, equivalents and restricted cash (25 Sep 2026); debt-free per the Q1 FY27 call [est.]. Supersedes ~$1.82B, struck at the ~$59 after-hours price of 2 Nov and above the current market cap despite net cash |
 | 52-week range | $16.38–$147.40 | Massive re-rating on AI WLBI design-ins |
 | EV/Revenue (FY27 guide) | ~11x | As of 2 Dec 2026 on the $150M FY27 point guide [est.]; ~33x on FY26 $50.0M printed. This thesis was written at ~28–33x FY27 |
@@ -515,3 +515,6 @@ The September CLOSE conjunction (<$15m bookings and <$40m backlog) is definitive
 
 ### 2026-12-09
 - Underwriting review: Q1 backlog and bookings rule out the dated CLOSE case; customer diversity still determines platform value — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Market Cap ~$1.71B→~$1.52B (-10.9%). Snapshot: [[_Archive/Snapshots/AEHR - Aehr Test Systems (pre-numbers 20261231-013433)]]

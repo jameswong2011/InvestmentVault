@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: CBRS
 source: Cerebras Systems S-1 / IPO prospectus (Apr–May 2026); Q1 2026 results (23 Jun 2026); web research 2026-07-09
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 22515
 ---
 
@@ -178,11 +178,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$29.0B | Down ~70% from 14 May 2026 ATH $386 (~$117 live) and ~72% from ~$95B first-day peak market cap; IPO raised ~$6B (largest semiconductor IPO on record) |
-| EV/Revenue | ~32.9x | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
+| Market Cap | ~$27.2B | Down ~70% from 14 May 2026 ATH $386 (~$117 live) and ~72% from ~$95B first-day peak market cap; IPO raised ~$6B (largest semiconductor IPO on record) |
+| EV/Revenue | ~33.9x | Net cash ~$700M less $1B OpenAI loan ≈ EV ≈ mkt cap; bulls anchor to backlog-conversion forwards (~10–20x on 2027–28e) |
 | Revenue Growth | +75.7% YoY | Q4-25 $171M → ~$686M annualized; real, but off a tiny base |
 | Gross Margin | 29.6% | HW 43% / Cloud 30%; cloud GM volatile (68%→16%→21% across 2025 qtrs) on DC buildout ahead of demand; pass-through costs dilutive |
-| FCF Yield | -4.8% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
+| FCF Yield | -5.1% | R&D $243M = 48% of revenue (+54% YoY); non-GAAP net loss $76M; GAAP "net income" $238M is a non-cash forward-contract gain |
 
 Supplemental: RPO $24.6B (≈48x FY25 revenue; 15% ≤24mo / 43% mo25–48 / 42% post-2029). Cash $701.7M (YE25). Analyst avg 12-mo PT ~$291 (range $209–$340), 10 buy / 0 sell.
 
@@ -477,3 +477,6 @@ Consulted [[Generalist - Overview]], [[Industry - Semiconductors]], [[Lens - Val
 
 ### 2026-12-30
 - Cross-thesis signal via [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: OpenAI 750MW commitment supporting Cerebras demand contradicted by NBIS evidence — the Financial Times reported that OpenAI was behind its internal Q4 targets and burned $13.5B of cash in its latest quarter, while credit for AI infrastructure tightened. Review §Risks/§Bear Case.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: FCF Yield -4.8%→-5.1% (-0.31pp). Snapshot: [[_Archive/Snapshots/CBRS - Cerebras Systems (pre-numbers 20261231-013433)]]

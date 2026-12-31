@@ -8,7 +8,7 @@ sector: Application Software
 ticker: BSP
 quartr_id: 22911
 source: "Q3 2026 earnings release, prepared remarks and call Q&A (19-20 Nov 2026); 20 Oct 2026 credit presentation; Q2 2026 results; F-1 / 424B4 (Jun 2026); 6-Ks on the Berkshire placement, TLB add-ons, senior secured notes, Airtable / Miro / Mailchimp; sell-side initiations (Jul 2026); web sweep 2026-12-02"
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # BSP - Bending Spoons
@@ -162,7 +162,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share price | $43.63 (1 Dec 2026) | IPO $29 (1 Jul 2026); 52-week range $29.00-59.50 (high mid-Oct after the Berkshire add-on); placement priced at $40 (19 Nov) |
+| Share price | $43.08 (31 Dec 2026) | IPO $29 (1 Jul 2026); 52-week range $29.00-59.50 (high mid-Oct after the Berkshire add-on); placement priced at $40 (19 Nov) |
 | Market Cap | ~$28.2B basic / ~$32.0B fully diluted pro forma | 693M fully diluted shares at 14 Oct, plus 32.5M placement shares and ~9M Intuit rollover shares ≈ 734M |
 | Net debt | $4.00B (Q3) → $5.12B post-Miro, TLB add-ons and Berkshire (20 Oct deck) → ~$7.1B pro forma Mailchimp and placement | Gross debt $6.64B post-events (almost all floating-rate term loans) before the $1.8B of 2032 notes; excludes €100M Tractive deferred consideration due 2027 |
 | EV | ~$35.4B pre-Mailchimp / ~$39.1B pro forma | Company's own 20 Oct EV was $37.5B at a $46.72 VWAP |
@@ -295,3 +295,5 @@ The 2.1× reported measure precedes Mailchimp and is below the specified leverag
 ### 2026-12-17
 - Numbers refresh: 0 metrics updated (FMP), 0 material. No mapped cell changes (deliberate leaves/unchanged values). Left unchanged: Share price. Snapshot: [[_Archive/Snapshots/BSP - Bending Spoons (pre-numbers 20261217-013644).md]]
 
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Share price $43.63 (1 Dec 2026)→$43.08 (31 Dec 2026) (-1.3%). Snapshot: [[_Archive/Snapshots/BSP - Bending Spoons (pre-numbers 20261231-013433)]]

@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: NVT
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # NVT - nVent Electric
@@ -109,14 +109,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$19.1B | $148.48 close 28 Aug 2026; 161.86m shares; 52-wk $87.16–$184.64; −19% from 22 Jun ATH $184.10; +61% 1-yr |
+| Market Cap | ~$19.4B | $148.48 close 28 Aug 2026; 161.86m shares; 52-wk $87.16–$184.64; −19% from 22 Jun ATH $184.10; +61% 1-yr |
 | Enterprise Value | ~$25.4bn | Net debt ~$1.24bn at 30 Jun (LT debt $1.479bn + current $14m − cash $256m) before Maverick cash-and-debt funding |
-| EV/Revenue | ~5.6x | FY26 sales guide $5.333–5.411bn; TTM sales $4.83bn |
-| P/E | ~43.2x | Adj EPS $5.00–$5.10; TTM GAAP EPS ~$3.60–3.65; vault macro 23× 2027E (FMP 30 Aug 2026) |
+| EV/Revenue | ~3.9x | FY26 sales guide $5.333–5.411bn; TTM sales $4.83bn |
+| P/E | ~28.6x | Adj EPS $5.00–$5.10; TTM GAAP EPS ~$3.60–3.65; vault macro 23× 2027E (FMP 30 Aug 2026) |
 | Revenue Growth | +29.5% | Q2 $1.471bn, +53% / +47% organic; Q3 guide +32–35% organic |
-| Gross Margin | 36.5% | −70bp YoY Q2; mix and inflation; TTM ~37% |
+| Gross Margin | 36.6% | −70bp YoY Q2; mix and inflation; TTM ~37% |
 | Adj. operating ROS | 21.9% Q2 (+110bp) | Systems Protection 23.2% (+150bp); Electrical Connections 27.3% (−140bp); GAAP op. margin 20.4% |
-| FCF Yield | ~3.4% | TTM FCF ~$577m; Q2 FCF $167m (+125%); FY26 conversion guided 90–95% of adj. net income |
+| FCF Yield | ~3.3% | TTM FCF ~$577m; Q2 FCF $167m (+125%); FY26 conversion guided 90–95% of adj. net income |
 | Backlog | $2.5bn | Mostly ≤12 months; sequential tick-down on Q2 shipments; $2.3bn at YE2025 (tripled YoY); organic orders Q2 'low double digits' |
 | Data-centre sales | >$2bn FY26E | $600m (2024) → >$1bn (2025) → >$2bn (2026E); ~37% of FY26 sales, not the sector table's 45% infrastructure mix |
 | Analyst set | Strong Buy (17) | Median PT ~$204 (~37% upside); the consensus this note is written against |
@@ -255,3 +255,6 @@ The Q4 acquisition-closing leg of HIGH fired; deal-delay LOW and termination CLO
 ### 2026-12-09
 - Underwriting review: Maverick closed; cooling mix and combined-period returns remain distinct unverified triggers — conviction unchanged.
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]]: chip-level interface claims imply substitution pressure only in small rooms where facility liquid loops were never the sale — low signal, no trigger touched — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 5 metrics updated (5 FMP), 2 material. P/E ~43.2x→~28.6x (-33.8%). Snapshot: [[_Archive/Snapshots/NVT - nVent Electric (pre-numbers 20261231-013433)]]

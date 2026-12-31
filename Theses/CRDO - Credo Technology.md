@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: CRDO
 source: Credo Q4/FY2026 results (revenue $1.3B, +206%); company IR; [[Sectors/Custom Silicon & Networking Semiconductors]]; SemiAnalysis, Chipstrat, sell-side (Aug 2026)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # CRDO - Credo Technology
@@ -95,7 +95,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | *~$17.6B* | *$120.43 (30 Nov 2026 close), ~188M shares; −60% from ATH $302.52 (22 Jun 2026), −48% from ~$230 at thesis creation; 52-week range $86.49–$308.67* |
+| Market Cap | *~$17.2B* | *$120.43 (30 Nov 2026 close), ~188M shares; −60% from ATH $302.52 (22 Jun 2026), −48% from ~$230 at thesis creation; 52-week range $86.49–$308.67* |
 | EV/Revenue | *~13.8x trailing / ~8.8x FY27E* | *Net cash ~$0.74B ($764M cash, ~$21M debt) after the $679M DustPhotonics outlay; EV ~$21.9B on TTM revenue $1.59B (Q2 FY26–Q1 FY27) and FY27E consensus $2.50B; FY28E $3.86B (~5.7x)* |
 | Revenue Growth | *+115% YoY (Q1 FY27, $479M)* | *Q2 FY27 guide $525–535M (+10% QoQ, +96–100% YoY); FY27 guided >85% (consensus +87%); FY28E consensus +54%* |
 | Gross Margin | *68.0% non-GAAP (Q1 FY27; GAAP 64.5%)* | *Q2 guide 67–69%; FY27 guided 'broadly consistent' with FY26 (~68%), superseding the 64–66% mix-down read carried from August* |
@@ -329,3 +329,6 @@ Neither 63.9% GAAP nor 67.6% adjusted group margin demonstrates optical gross ma
 
 ### 2026-12-30
 - [[Research/2026-12-30 - MRVL - Lumentum Sets Feb 9 Vote as Marvell Fixed Ratio Offer Shrinks - news]]: Log-only; indirect context only; the Lumentum deal's regulatory delay does not change this company's operating case — conviction unchanged (low).
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Market Cap *~$17.6B*→*~$17.2B* (-2.4%). Snapshot: [[_Archive/Snapshots/CRDO - Credo Technology (pre-numbers 20261231-013433)]]

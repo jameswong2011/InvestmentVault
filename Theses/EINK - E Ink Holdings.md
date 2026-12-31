@@ -8,7 +8,7 @@ sector: Display Technology & E-Paper
 ticker: EINK
 exchange: 8069.TW
 fmp_symbol: 8069.TWO
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 15779
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -296,16 +296,16 @@ Amounts in Taiwan dollars. TPEx 8069 is the local security; the direct quarterly
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | NT$147.50 | FMP [28 December close](https://finance.yahoo.com/quote/8069.TWO/history/), TPEx 8069 (8069.TWO). |
-| Market Cap | ~NT$170.3bn | Price × 1,154.7m shares used in the [November results presentation, p. 13](https://www.eink.com/investor/finance?bookmark=conference); subsequent issuance excluded. |
-| EV/Revenue | 4.95× TTM | Approximate EV NT$177.1bn including NT$1.36bn minority interests and NT$5.39bn net debt, excluding leases and before any credit for investment holdings. |
-| Trailing P/E | 16.6× | [FY25](https://tw.eink.com/investor/7226031208sr634564/2025%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=10) basic EPS NT$9.14 plus [9M26](https://tw.eink.com/investor/78261111157x295510/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=6) NT$7.94 less 9M25 NT$8.17 gives NT$8.91; FY25 NT$9.08 was diluted. |
+| Stock Price | NT$147.00 | FMP [28 December close](https://finance.yahoo.com/quote/8069.TWO/history/), TPEx 8069 (8069.TWO). |
+| Market Cap | ~NT$169.8bn | Price × 1,154.7m shares used in the [November results presentation, p. 13](https://www.eink.com/investor/finance?bookmark=conference); subsequent issuance excluded. |
+| EV/Revenue | 4.93× TTM | Approximate EV NT$177.1bn including NT$1.36bn minority interests and NT$5.39bn net debt, excluding leases and before any credit for investment holdings. |
+| Trailing P/E | 16.5× | [FY25](https://tw.eink.com/investor/7226031208sr634564/2025%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=10) basic EPS NT$9.14 plus [9M26](https://tw.eink.com/investor/78261111157x295510/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=6) NT$7.94 less 9M25 NT$8.17 gives NT$8.91; FY25 NT$9.08 was diluted. |
 | Forward P/E | 14.1× / 11.8× | [2026 / 2027 forecast EPS](https://au.marketscreener.com/quote/stock/E-INK-HOLDINGS-INC-6496900/finances/) NT$10.44 / NT$12.55. Calendar-year estimates, not booked earnings. |
-| Revenue Growth | +8.1% YoY | [January–November](https://www.eink.com/investor/finance?bookmark=monthlysales) NT$36.244bn, already ahead of FY25 NT$36.116bn. October–November +67.9% YoY. |
+| Revenue Growth | +12.3% YoY | [January–November](https://www.eink.com/investor/finance?bookmark=monthlysales) NT$36.244bn, already ahead of FY25 NT$36.116bn. October–November +67.9% YoY. |
 | TTM Revenue | NT$35.80bn | Through September 2026, before the October and November recovery. |
 | Gross Margin | 55.1% TTM | Q3 52.2%; nine months 56.8%, compared with 56.5% a year earlier. |
 | Operating Margin | 27.1% TTM | NT$9.69bn operating profit; Q3 26.6%; nine months 31.3% versus 34.3%. |
-| FCF Yield | 3.0% TTM | NT$8.85bn CFO less NT$3.73bn property, equipment and intangible asset payments. [FY25 pp. 12–13](https://tw.eink.com/investor/7226031208sr634564/2025%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=12) plus [interim less comparator](https://tw.eink.com/investor/78261111157x295510/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=9), before acquisitions and financing. |
+| FCF Yield | 3.9% TTM | NT$8.85bn CFO less NT$3.73bn property, equipment and intangible asset payments. [FY25 pp. 12–13](https://tw.eink.com/investor/7226031208sr634564/2025%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=12) plus [interim less comparator](https://tw.eink.com/investor/78261111157x295510/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=9), before acquisitions and financing. |
 | Debt | NT$26.99bn | [September balance sheet](https://tw.eink.com/investor/78261111157x295510/2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3IFRSs%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1#page=5): borrowings and short-term paper before leases, less NT$21.59bn cash and equivalents gives NT$5.39bn net debt. |
 | Dividend | NT$5.89 / 4.0% | [July distribution](https://www.marketscreener.com/quote/stock/E-INK-HOLDINGS-INC-6496900/calendar/) divided by the December close; historical yield. |
 
@@ -458,3 +458,6 @@ The [November outlook of about 9% growth](https://www.ttv.com.tw/finance/view/11
 
 ### 2026-12-29
 - Regional re-underwrite: autumn sales recovered; filings overturn the ESL share and debt assumptions — conviction weakened, meeting 2027 estimates requires a margin recovery despite potential buyer consolidation.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 0 material. Largest Δ: FCF Yield 3.0% TTM→3.9% TTM (+0.90pp). Snapshot: [[_Archive/Snapshots/EINK - E Ink Holdings (pre-numbers 20261231-013433)]]

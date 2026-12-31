@@ -7,7 +7,7 @@ conviction: medium
 sector: Batteries & Energy Storage
 ticker: CATL
 source: Web research 2026-08-08 — CATL FY2025 annual report, H1 2026 interim results, SNE Research market-share data, company product disclosures, sell-side (UBS) notes; cross-read against vault Mental Models
-key_metrics_last_refreshed: 2026-11-26
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 14804
 ---
 > [!question] 2026-08-08 → Addressed 2026-08-08
@@ -169,10 +169,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | A-share price | RMB201.25 | Shenzhen 300750 close, 8 Dec; no A/H aggregate capitalisation estimated without both listed share counts, prices and dated FX |
-| EV/Revenue | ~2.3x | Net-cash balance sheet, so EV/Rev sits below the 4.25x P/S; forward on ~RMB 555bn run-rate |
+| EV/Revenue | ~1.7x | Net-cash balance sheet, so EV/Rev sits below the 4.25x P/S; forward on ~RMB 555bn run-rate |
 | Revenue Growth | +17.0% | H1 reaccel on ESS surge + lithium-price base effect; Q2 slightly missed on soft China EV |
 | Gross Margin | ~24.0% | Power 23.8% / ESS 26.7% / materials 27.3%; net margin ~17%; op margin 18% (up from 10–15% 2020–24) |
-| FCF Yield | ~6.9% | Heavy growth capex masks strong operating cash generation; net cash + new H1'26 buyback |
+| FCF Yield | ~6.3% | Heavy growth capex masks strong operating cash generation; net cash + new H1'26 buyback |
 | Price / annualised nine-month EPS | ~10.7× | A-share RMB201.25 / (reported Jan–Sep diluted EPS RMB14.13 × 4/3); seasonal run-rate sensitivity, not forward consensus |
 
 ## Management and culture
@@ -299,3 +299,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - CATL Q3 consolidated report: corrected share-class interpretation and separated volume expansion from the segment-margin hurdles — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 1 material. EV/Revenue ~2.3x→~1.7x (-27.5%). Used FMP symbol 300750.SZ because CATL returned no data or a different company; fmp_symbol: may need a manual override. Snapshot: [[_Archive/Snapshots/CATL - Contemporary Amperex Technology (pre-numbers 20261231-013433)]]

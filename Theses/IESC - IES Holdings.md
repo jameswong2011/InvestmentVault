@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: IESC
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # IESC - IES Holdings
@@ -108,7 +108,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Enterprise value | $12.03B | Net cash: $77M cash + $311M marketable securities − $0 debt − $77M operating leases as reported; stockanalysis EV $12.03B |
 | EV / TTM revenue | 3.02× | TTM revenue $3.99B (stockanalysis, period to 30 Jun 2026) |
 | EV / TTM EBITDA | 21.8× | TTM EBITDA $551M |
-| Trailing P/E | 27.9x | TTM EPS $11.26 split-adjusted; forward P/E 24.7×. Nine-month GAAP earnings include $80.4M securities gains |
+| Trailing P/E | 12.8x | TTM EPS $11.26 split-adjusted; forward P/E 24.7×. Nine-month GAAP earnings include $80.4M securities gains |
 | Revenue growth | +32.8% | Q3 $1,243M vs $890M; 9M $3,088M vs $2,474M; FY25 $3.371B +16.9%. Consensus FY26 sales $4.24B / FY27 $6.28B (Koyfin 28 Aug; FY27 likely includes DBM) |
 | Gross margin | 26.2% | Q3 mix: Comm 26.2%, Res 22.2%, Infra 34.0%, C&I 30.5%. FY25 25.5%, FY23 18.7% |
 | Operating margin | 13.5% | Segment Q3: Comm 18.5%, Res 5.0%, Infra 23.8%, C&I 22.5%; corporate cost $29M. FY25 operating income $385M |
@@ -232,3 +232,6 @@ Year-end unenforceable-share LOW limb missed (~30% vs ≥35%). Four consecutive 
 
 ### 2026-12-09
 - FY26 backlog quality improved; DBM closed after year-end — unchanged; first Structural margin and working-capital print remain open.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 1 material. Trailing P/E 27.9x→12.8x (-54.2%). Snapshot: [[_Archive/Snapshots/IESC - IES Holdings (pre-numbers 20261231-013433)]]

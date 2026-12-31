@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: IREN
 source: "IREN Q3 FY26 business update (quarter ended 2026-03-31); $9.7B Microsoft AI cloud agreement (Nov 2025, https://iren.com/resources/blog/iren-signs97-billion-agreement-with-microsoft-to-deploy-ai-cloud-infrastructure); NVIDIA strategic partnership + $2.1B share-purchase right (2026-05-07, https://nvidianews.nvidia.com/news/nvidia-and-iren-announce-strategic-partnership-to-accelerate-deployment-of-up-to-5-gigawatts-of-ai-infrastructure); July 2026 $2.8B new-contract / >$4B ARR update; vault Mental Models + [[Sectors/Neoclouds & GPU-as-a-Service]]"
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # IREN - IREN Limited
@@ -104,11 +104,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5.2B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
-| EV/Revenue | ~23.4x | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
+| Market Cap | ~$6.1B | ~357 M shares × ~$38–40 (Aug 2026); highly volatile, down ~60% from 52-wk peak, ~22–26% of float short |
+| EV/Revenue | ~18.5x | TTM revenue ~$500–550 M; the entire valuation debate is trailing-vs-forward: >$4 B AI-cloud ARR target (85% contracted) by YE2026 |
 | Revenue Growth | +41.1% YoY | Total revenue lumpy (BTC wind-down offsets AI ramp): Q2 FY26 $184.7 M → Q3 FY26 $144.8 M |
 | Gross Margin | ~73.4% | Vertical integration avoids colo fee (~20% of GM) + DDTL interest; ~85% est. project EBITDA on Microsoft |
-| FCF Yield | -117.4% | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
+| FCF Yield | -100.0% | Capex-heavy buildout; Q3 net loss $247.8 M; ~$21 B estimated funding gap to complete pipeline |
 | Balance sheet | $2.6 B cash / $3.7 B converts | Incl. $3.0 B 1.00% converts due 2033 (closed May 2026, ~$73 conversion, capped calls @ $110) |
 
 *(Metrics are Aug-2026 web-sourced estimates on a volatile name; refresh precisely via `/numbers IREN`.)*
@@ -365,3 +365,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-30
 - [[Research/2026-12-30 - NBIS - LTN Compute and Zettabyte Launch B300 and Self-Service GPU Clouds - news]]: §Bear Case: recommended milestone-payment terms could increase funding needs for operators building their own capacity. — conviction unchanged: vendor recommendation only; no adoption reported (medium).
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: §Bull Case: landlords contracting directly with Anthropic support the value of owned powered sites, with construction risk still material. — conviction unchanged: mixed evidence on ownership versus construction risk (medium).
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. FCF Yield -117.4%→-100.0% (+17.36pp). Snapshot: [[_Archive/Snapshots/IREN - IREN Limited (pre-numbers 20261231-013433)]]

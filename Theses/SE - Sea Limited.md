@@ -7,7 +7,7 @@ conviction: medium
 sector: E-commerce Infrastructure
 ticker: SE
 source: https://www.sea.com/investor/home
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # Sea Limited (SE)
@@ -190,13 +190,13 @@ Metrics use the 10 July 2026 close and trailing results through Q1 2026. Price-b
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market Cap | ~$45.8B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
-| EV/Revenue | ~2.1x | ~$61.1B enterprise value / $25.19B trailing revenue |
+| Market Cap | ~$44.5B | $111.14 close; Sea IR showed ~$66.8B and other feeds ranged ~$64–68B |
+| EV/Revenue | ~1.4x | ~$61.1B enterprise value / $25.19B trailing revenue |
 | Revenue Growth | +36.4% YoY | Q1 2026 revenue $7.10B; FY2025 growth was 36.4% |
 | Gross Margin | 45.0% | Q1 gross profit $3.15B; consistent with trailing margin |
-| FCF Yield | ~6.6% | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
+| FCF Yield | ~6.8% | Trailing FCF about $4.67B; lending flows and Garena deferred revenue distort comparability |
 | Net Cash | ~$7.0B | About $10.54B cash and short-term investments less ~$3.58B debt-like obligations in market-data convention |
-| Forward P/E | ~19.9x | Consensus-based; sensitive to credit provisions and Garena bookings |
+| Forward P/E | ~16.5x | Consensus-based; sensitive to credit provisions and Garena bookings |
 | Share Count | 612.5M | Up about 2.9% YoY despite Q1 repurchase; dilution remains live |
 | Analyst Consensus | $140.26 average target | 29 analysts; $101–195 range; consensus was Strong Buy |
 
@@ -375,3 +375,6 @@ The NPL observation clears HIGH’s ≤1.5% limb but full-year GMV, EBITDA/GMV >
 
 ### 2026-12-09
 - Underwriting review: growth and young-loan mix complicate the NPL read; full-year profitability test remains open — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 4 metrics updated (4 FMP), 1 material. EV/Revenue ~2.1x→~1.4x (-33.1%). Snapshot: [[_Archive/Snapshots/SE - Sea Limited (pre-numbers 20261231-013433)]]

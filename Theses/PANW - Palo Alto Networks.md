@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Cybersecurity
 ticker: PANW
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5040
 ---
 > [!question] 2026-05-31 → Addressed 2026-05-31
@@ -334,11 +334,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$405B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
-| EV/Revenue | ~28.4x | On $11.48B FY2026 revenue; EV $326.5B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone) |
+| Market Cap | ~$429B | Up ~180% from the $116B / ~$163 thesis-creation anchor and +47% from the July-12 $222B refresh; the ~$384/sh mark dates from the 16 Aug refresh and per-share price isn't a tracked row here |
+| EV/Revenue | ~34.5x | On $11.48B FY2026 revenue; EV $326.5B ≈ market cap (net cash: the "CyberArk acquisition debt" EV lift is gone) |
 | Revenue Growth | +24.5% | ~15% organic ex-acquisitions (FQ3 raised headline FY26 to +24% / $11.42B); watch for reacceleration to 20%+ |
 | Gross Margin | ~68.9% | Down from ~77%; "platformization tax" + acquisition integration costs |
-| FCF Yield | ~1.1% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
+| FCF Yield | ~1.0% | ~$4.3B TTM FCF / $326B market cap (~1.3% yield): yield compressed on the $222B→$326B re-rate, not an FCF miss |
 | NGS ARR | $9.73bn (+66% YoY) | FQ1 FY27, includes acquisitions. The earlier organic growth rate is not an organic bridge for this quarter. |
 | RPO | $16.0B (+23% YoY) | Forward contracted revenue backlog; key leading indicator |
 | Operating Margin | 3.9% | Value is FMP GAAP TTM (3.9%), not non-GAAP: cell left as labeled; FQ3 FY26 non-GAAP op-margin guide is 28.9-29.2%. Do not read 3.9% as a ~25pp collapse |
@@ -470,6 +470,8 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]] — Cantor downgrade details and tighter credit for neoclouds.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]] — Reported Claude distillation dispute narrows model access between Anthropic and SpaceX.
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
 
 ## Log
 ### 2026-12-25
@@ -624,3 +626,8 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: Log-only; indirect context on IDC's 2027 semiconductor forecast — conviction unchanged (medium).
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: Log-only; indirect context on the Cantor downgrade of Nebius and tighter neocloud credit — conviction unchanged (medium).
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: Log-only; indirect context on Fluidstack partners' withdrawals — conviction unchanged (medium).
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: EV/Revenue ~28.4x→~34.5x (+21.3%). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]]: Log-only; indirect context only: model-output leakage through delegated agent tasks could support demand for security monitoring. — conviction unchanged (medium).
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: Log-only; indirect context only: small cost exposure limited by unchanged On-Demand and Savings Plans. — conviction unchanged (medium).

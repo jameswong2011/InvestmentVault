@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: AAON
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # AAON - AAON Inc
@@ -100,8 +100,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 |--------|-------|-------|
 | Price / market cap | $75.87 / $6.26bn | 28 Aug 2026 close; 82.45m shares; 52-week $73.19–$150.46; −47% in 3 months |
 | Enterprise value | $6.71bn | Revolver $435m, cash and restricted $12.7m |
-| EV / sales | 3.80 | TTM sales $1.93bn; FY26 guide $2.24–$2.31bn (55–60% on $1.44bn) |
-| P/E | 43.3x | TTM EPS $1.92 GAAP; Street FY26 EPS ~$2.37, KeyBanc $2.23 |
+| EV / sales | 3.31 | TTM sales $1.93bn; FY26 guide $2.24–$2.31bn (55–60% on $1.44bn) |
+| P/E | 35.4x | TTM EPS $1.92 GAAP; Street FY26 EPS ~$2.37, KeyBanc $2.23 |
 | Revenue growth | +20.1% | Q2 $627.0m; H1 $1.12bn; Q2 is not the run-rate (guide implies flattish H2) |
 | Gross margin | 25.5% | 2023 peak 34.1%; Coil Products Q2 16.0%; BASX segment 30.0%; Oklahoma 24.3% / 31.2% ex-Memphis |
 | Operating / EBITDA margin | TTM 11.1% / 15.5% | Q2 adj. EBITDA $94.2m, 15.0%; 2023 EBITDA margin 24.1% |
@@ -247,3 +247,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - AAON restated Q3 2026 results: replaced the stale growth guide and separated BASX-branded bookings from Coil segment economics — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: P/E 43.3x→35.4x (-18.2%). Snapshot: [[_Archive/Snapshots/AAON - AAON (pre-numbers 20261231-013433)]]

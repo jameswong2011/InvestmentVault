@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: SNDK
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 20214
 ---
 
@@ -190,8 +190,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $86.34 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
-| Market Cap | ~$98.3B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
+| Stock Price | $89.05 | 8 Dec 2026, post 8:1 split; $28 at spin-off would be $3.50 on the same basis |
+| Market Cap | ~$101.4B basic | $89.60 × 1.1383B split-adjusted basic shares using the 26 Oct 10-Q cover count; not the weighted diluted EPS denominator |
 | Q2 FY2026 Revenue | $3.025B | +61% YoY, +31% QoQ; beat by $350M |
 | Q3 FY2026 Revenue (guide) | $4.4–4.8B | Acceleration continuing |
 | Q2 FY2026 Gross Margin | 51.1% | Guided 65–67% for Q3 |
@@ -893,3 +893,6 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 
 ### 2026-12-29
 - [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]]: §Industry Context adds SSD-cache deployments; memory estimated at one-third of AI data center costs [1×: finance.biggo.com]; inference builders are moving cold KV cache to NAND — conviction unchanged (medium); volume growth may not support pricing.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Stock Price $86.34→$89.05 (+3.1%). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261231-013433)]]

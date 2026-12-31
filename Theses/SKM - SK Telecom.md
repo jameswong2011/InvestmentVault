@@ -7,7 +7,7 @@ conviction: medium
 sector: Telecommunications Services
 ticker: SKM
 source: https://www.anthropic.com/news/skt-partnership-announcement
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 14887
 ---
 
@@ -67,9 +67,9 @@ The [August sovereign AI selection](https://en.yna.co.kr/view/AEN202608180047003
 | Market Cap | US$11.63bn on the ADR / ₩15.77tn locally | 213.059m [September shares excluding treasury](https://www.sec.gov/Archives/edgar/data/1015650/000119312526493787/d173242d6k.htm) × 9/5 = 383.506m ADR equivalents. Different closes and FX create a basis; these are alternative values of one company |
 | Estimated gross Anthropic value | US$5.95bn / US$15.52 per ADR | 38.6033m assumed shares × [US$154.16](https://finance.yahoo.com/quote/ANT/history/) = 51.2% of ADR equity before any tax, restrictions, disposal discount or reinvestment; not a confirmed December position |
 | Residual equity per ADR | US$14.80 / US$22.56 / US$30.32 | Crediting 100% / 50% / 0% of that estimate. Includes broadband, data centres, other investments and related funding obligations |
-| EV/Revenue | ~1.26× | Local equity plus ₩8.54tn borrowings and debentures less ₩1.57tn cash and ₩0.64tn short financial instruments, over ₩17.58tn trailing sales. Before leases, minority and investment adjustments |
-| Revenue Growth | +3.7% YoY | 9M26 consolidated ₩13.249tn vs ₩12.771tn. Operating profit ₩1.656tn vs ₩954bn; Q4 needs ₩144bn of profit to meet the earlier ₩1.8tn FY hurdle, against a recent forecast loss |
-| Operating margin | 12.5% | 9M26. Costs reported by nature; no comparable group gross margin asserted |
+| EV/Revenue | ~1.37× | Local equity plus ₩8.54tn borrowings and debentures less ₩1.57tn cash and ₩0.64tn short financial instruments, over ₩17.58tn trailing sales. Before leases, minority and investment adjustments |
+| Revenue Growth | -4.7% YoY | 9M26 consolidated ₩13.249tn vs ₩12.771tn. Operating profit ₩1.656tn vs ₩954bn; Q4 needs ₩144bn of profit to meet the earlier ₩1.8tn FY hurdle, against a recent forecast loss |
+| Operating margin | 10.1% | 9M26. Costs reported by nature; no comparable group gross margin asserted |
 | FCF Yield | 17.1% before leases and intangibles | Trailing September operating cash ₩4.81tn less cash PP&E ₩2.12tn, over Seoul outside equity. Also deducting ₩159bn cash intangibles and ₩410bn lease principal leaves ₩2.13tn or 13.5%, before other financing uses and investments |
 | Distribution at Q3 pace | ₩3,320 / 4.49% gross | Four times [₩830](https://www.sec.gov/Archives/edgar/data/1015650/000119312526436876/d181899d6k.htm) on the Korean line; assumes repetition, not a declared annual payment |
 
@@ -264,3 +264,6 @@ Restated ARPU rose year on year in every one of these quarters, from ₩29,085, 
 
 ### 2026-12-29
 - Regional re-underwrite: lower MNO counts and sub-₩29,500 ARPU meet LOW on levels only — conviction weakened, no committed distribution of the estimated $15.52–16.15 per ADR stake.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Revenue Growth +3.7% YoY→-4.7% YoY (-8.39pp). Snapshot: [[_Archive/Snapshots/SKM - SK Telecom (pre-numbers 20261231-013433)]]

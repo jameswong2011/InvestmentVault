@@ -7,7 +7,7 @@ conviction: low
 sector: Compute & AI Compute Accelerators
 ticker: INTC
 source: Intel Q1 2026 earnings (April 23, 2026), Lip-Bu Tan turnaround strategy + Tesla 14A customer (April 2026), US government 10% equity stake (Aug 2025), Nvidia $5B investment (Sept 2025 / closed Dec 2025), SoftBank $2B investment (Aug 2025), web research April 2026
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4689
 ---
 > [!question] 2026-04-27 → Addressed 2026-04-27
@@ -203,12 +203,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$302B | Post NVDA/SoftBank/USG issuance; May 2026 |
+| Market Cap | ~$309B | Post NVDA/SoftBank/USG issuance; May 2026 |
 | Share Price (May 9, 2026 close) | ~$109 | 52-wk range $18.97–$133.48; +30–60% above thesis-date $82.73 |
 | Shares Outstanding | ~5.03B | Diluted; ~5.16B fully-diluted incl. warrants |
-| EV/Revenue (TTM) | ~11.1x | TTM revenue ~$55B; EV ~$555–600B |
+| EV/Revenue (TTM) | ~5.6x | TTM revenue ~$55B; EV ~$555–600B |
 | EV/EBITDA NTM | ~25.8x | vs TSMC 13.1x |
-| Forward P/E | ~38.0x | vs TSMC 22x, AMD 45x |
+| Forward P/E | ~32.8x | vs TSMC 22x, AMD 45x |
 | Sell-side consensus target | ~$66 (range $25–$118) | ~50% below current; HSBC $95 (most bullish) still ~15% below May 9 close |
 | SOTP fair value (illustrative) | $43–73 / share | Products 4–6x 2027E ($180–270B) + Foundry 2–5x + asset value ($40–100B) + Altera 49% (~$4B) + Mobileye residual (~$1B) − net debt; 60%+ below current at lower bound |
 | Q1 2026 Revenue | $13.58B (+7% YoY) | Sixth consecutive beat |
@@ -429,6 +429,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-03 - NVDA 000660 DRAM SNDK SPCX CRWV - Semi Doped Daily Update December 3 - news]] — Semi Doped 3 Dec: GC Teter testimony — no real owner of export compliance, undisclosed Mellanox China commitment; >10M RTX PRO 5500 orders; TPU7x 2.3x per-token cost gap, Meta ~375 MW TPU lease; IDC device cuts; Terafab first EUV slips to early 2027
 - [[Research/2026-12-04 - NVDA 000660 285A INTC LRCX NBIS - Semi Doped Daily Update December 4 - news]] — Semi Doped 4 Dec: three chip bills ride the NDAA; MiniMax M4 2.74T on 1/8 GB300 FP4 compute; OpenAI revenue plateau; Nscale raise at ~half sought valuation; SEMI China $16.95B of $48.84B qtr; Kioxia buyback up to ~25% + US listing; Intel 9x-reticle packaging lead
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]] — WEEX/laohunote relay of Mizuho, 23 Dec: custom ASICs 54% of 2027 AI accelerator units (41% in 2026); Broadcom and Credo named main winners, Marvell not mentioned
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Legacy Callouts
 
@@ -631,3 +632,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-27
 - [[Research/2026-12-27 - MRVL AVGO NVDA CRDO - Mizuho Sees Custom ASIC Units Passing GPUs in 2027 - news]]: EMIB-T named as a packaging alternative with yield challenges — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. EV/Revenue (TTM) ~11.1x→~5.6x (-49.3%). Snapshot: [[_Archive/Snapshots/INTC - Intel (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: Log-only; indirect context only: only evidence of Intel involvement is a job posting naming it as a possible collaborator. — conviction unchanged (low).

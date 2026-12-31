@@ -7,7 +7,7 @@ conviction: low
 sector: Consumer Telehealth
 ticker: HIMS
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, web research)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3941
 ---
 
@@ -133,8 +133,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $13.13 | Apr 14, 2026; down ~37% from Jan 2026 |
-| Market Cap | ~$3.0B | Estimated |
+| Stock Price | $12.72 | Apr 14, 2026; down ~37% from Jan 2026 |
+| Market Cap | ~$2.9B | Estimated |
 | FY2025 Revenue | $2.35B | +59% YoY |
 | Q4 2025 Revenue | $617.8M | +28.4% YoY; in-line with estimates |
 | FY2025 Net Income | $128M | 5.5% margin; GAAP |
@@ -157,7 +157,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | 2030 Revenue Target | $6.5B | Management guidance |
 | 2030 EBITDA Target | $1.3B | Management guidance |
 | P/S (TTM) | ~1.5x | Compressed from ~2.2x (Jan 2026) |
-| P/E | ~-49.8x | Compressed from ~42x (Jan 2026) |
+| P/E | ~-15.5x | Compressed from ~42x (Jan 2026) |
 | Analyst Consensus | Hold (69%) | 23% Strong Buy, 8% Buy; avg. PT ~$29-30 |
 
 ## Management and culture
@@ -342,3 +342,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Hims & Hers Q3 results: replaced stale guidance and tested subscriber monetisation on gross profit rather than billings — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. P/E ~-49.8x→~-15.5x (+68.9%). Snapshot: [[_Archive/Snapshots/HIMS - Hims & Hers Health (pre-numbers 20261231-013433)]]

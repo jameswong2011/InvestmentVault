@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: NET
 source: Multi-source synthesis (Claude, ChatGPT, Gemini Canvas, Grok, web research)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4297
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -258,8 +258,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $388.59 | Above the $330.83 Aug 13 peak and the prior 52wk high of $332.22; $284.65 at the Aug 26 close [FMP]; prior 52wk range $158.83-$332.22; ~$197 at 2025 year-end |
-| Market Cap | ~$126.3B | Up from ~$112B at the Aug 15 refresh and ~$101B at the Aug 26 close; now above the Aug 13 peak level, so the software-complex de-rating and convert dilution read-through have fully reversed |
+| Stock Price | $409.81 | Above the $330.83 Aug 13 peak and the prior 52wk high of $332.22; $284.65 at the Aug 26 close [FMP]; prior 52wk range $158.83-$332.22; ~$197 at 2025 year-end |
+| Market Cap | ~$133.2B | Up from ~$112B at the Aug 15 refresh and ~$101B at the Aug 26 close; now above the Aug 13 peak level, so the software-complex de-rating and convert dilution read-through have fully reversed |
 | EV/Revenue (Forward) | ~40x | As of 2 Dec 2026 [est.]: EV ~$118.6B (market cap ~$119.2B + $4.5B converts − $5.13B cash at 30 Sep) on the FY2026 guide midpoint of $2.9635B |
 | Trailing P/S | ~44x | As of 2 Dec 2026 [est.]: ~$119.2B market cap on $2.733B TTM revenue through Q3 2026; the prior 40.2x was struck at the Aug 26 price |
 | FY2025 Revenue | $2.17B | +30% YoY |
@@ -457,6 +457,8 @@ The stress test’s 118% retention warning was not met by the 122% Q3 figure. Re
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]] — Cantor downgrade details and tighter credit for neoclouds.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]] — Reported Claude distillation dispute narrows model access between Anthropic and SpaceX.
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
 
 ## Log
 ### 2026-12-25
@@ -700,3 +702,8 @@ The stress test’s 118% retention warning was not met by the 122% Q3 figure. Re
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: Log-only; indirect; agentic growth supports traffic while CPU and memory costs rise — conviction unchanged (medium).
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: Log-only; indirect context on the Cantor downgrade of Nebius and tighter neocloud credit — conviction unchanged (medium).
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: Log-only; indirect context on Fluidstack partners' withdrawals — conviction unchanged (medium).
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Stock Price $388.59→$409.81 (+5.5%). Left unchanged (no usable FMP data): FCF Margin. Snapshot: [[_Archive/Snapshots/NET - Cloudflare (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]]: Log-only; indirect context only: model-output leakage through delegated agent tasks could support demand for gateways and monitoring. — conviction unchanged (medium).
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: Log-only; indirect context only: small cost exposure limited by unchanged On-Demand and Savings Plans. — conviction unchanged (medium).

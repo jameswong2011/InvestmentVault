@@ -7,7 +7,7 @@ conviction: high
 ticker: LITE
 sector: Optical Networking & Photonics
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok, web research)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 6193
 ---
 
@@ -142,9 +142,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$57.4B | At ~$580 per share |
-| Stock Price | $632.87 | +423% from 52w low ($111); ~47% below $1,086 ATH |
-| Forward P/E | ~25.6x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
+| Market Cap | ~$57.2B | At ~$580 per share |
+| Stock Price | $631.02 | +423% from 52w low ($111); ~47% below $1,086 ATH |
+| Forward P/E | ~25.5x | Street FY27 EPS ~$24.66; now inside the 20-30x semis range despite the physics-gated monopoly |
 | PEG Ratio | ~0.40 | ~23.5x / +200% Street FY27 EPS (~$24.66) vs FY26 $8.23: Value cell is a custom row and stale, needs manual re-derivation |
 | FY2025 Revenue | $1.65B | FY2026 $3.01B (+83%); Street FY2027E $5.67B |
 | Q2 FY2026 Revenue | $665.5M | +65.5% YoY, +24.7% QoQ (then-record; FQ4 $1,006M) |
@@ -600,3 +600,6 @@ Track shareholder and regulatory approvals separately from cleanroom utilisation
 ### 2026-12-30
 - [[Research/2026-12-30 - MRVL - Lumentum Sets Feb 9 Vote as Marvell Fixed Ratio Offer Shrinks - news]]: §Summary: offer worth $727 per Lumentum share on 22 December [web: theinference.org]; FTC second request extends reliance on MRVL. — conviction weakened: completion timing is less certain (high).
 - [[Research/2026-12-30 - MRVL - Optical Transceiver Prices Climb as DSP Supply Tightens with 1.6T Modules Reportedly Up to 30 Percent Higher - news]]: §Industry Context: DSP-led transceiver price increases reinforce the upstream component bottleneck but may limit module shipments. — conviction unchanged: no laser-specific data (high).
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Forward P/E ~25.6x→~25.5x (-0.4%). Snapshot: [[_Archive/Snapshots/LITE - Lumentum (pre-numbers 20261231-013433)]]

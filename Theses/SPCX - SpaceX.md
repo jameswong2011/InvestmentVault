@@ -7,7 +7,7 @@ conviction: medium
 sector: Neoclouds & GPU-as-a-Service
 ticker: SPCX
 source: "SpaceX Q2 2026 8-K/10-Q + earnings call; vault research (Shanaka capital-recovery clock, PhotonCap first-earnings reframe, SemiAnalysis 10GW, Terafab filings, Reddit workplace synthesis); web sweep 2026-08-13. Rebuild of superseded panel file (batch thesis-SPCX-2026-08-13-124943)."
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 22710
 ---
 
@@ -31,7 +31,7 @@ SPCX at ~$140 is two capital pools consolidated into one Class A residual: a **p
 
 - **Demand is printed; capital recovery is not, and the landlord competes with its own tenants**
   - **Consensus:** $14.1B contracted Cloud Services sales (+$6.7B early Q3), Anthropic buying out all of Colossus 1, Google and Reflection AI leases, and SemiAnalysis ~$100B/GW/yr ARR framing make the AI build a covered-offtake story.
-  - **Variant:** Note 2 counts only the non-cancellable enforceable window under 90-day post-ramp termination rights: $14.1B is 89% of ONE quarter's $15.828B AI capex, against non-cancellable NVDA/HBM/turbine/optics POs upstream. Worse, the tenant base is SPCX's own competition: Anthropic and Google rent Colossus capacity while competing with Grok (and now Cursor) at the application layer, a structural incentive to multi-source and exit the moment alternative capacity exists, which Meta's entry into excess-compute resale is already creating. SPCX carries the shortest-duration paper in the neocloud category (CRWV/NBIS sign multi-year take-or-pay) offset by the strongest balance sheet ($100B cash, IG notes at 5.855% wtd, interest a single-digit % of revenue vs CRWV's 25.8% break-line breach).
+  - **Variant:** Note 2 counts only the non-cancellable enforceable window under 90-day post-ramp termination rights: $14.1B is 89% of ONE quarter's $15.828B AI capex, against non-cancellable NVDA/HBM/turbine/optics POs upstream. Worse, the tenant base is SPCX's own competition: Anthropic and Google rent Colossus capacity while competing with Grok (and now Cursor) at the application layer, a structural incentive to multi-source and exit the moment alternative capacity exists, which Meta's entry into excess-compute resale is already creating. SPCX carries the shortest-duration paper in the neocloud category (CRWV/NBIS sign multi-year take-or-pay) offset by the strongest balance sheet ($100B cash, IG notes at 5.855% wtd, interest a single-digit % of revenue vs CRWV's 25.8% break-line breach). The SEC correspondence confirms that Anthropic's SpaceXAI agreements, worth up to $120.5B through 2029, can each be cancelled by either side on 90 days' notice after initial periods end in January and March 2027; at full delivery that is ~$3.1B a month [web: stockanalysis.com], a ceiling rather than committed revenue ([[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]]). The New York Times reportedly found that SpaceX engineers used Claude to improve Grok for more than a year before a November 2026 dispute; SpaceX then restricted its staff, and Anthropic reportedly gained audit rights, while the compute relationship continued and expanded [1×: NYT via thenextweb.com] ([[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]]). Losing access to rival models makes it harder to improve Grok that way, and the dispute gives Anthropic another reason to diversify when its exit windows open.
   - **First confirming observable [2026-11]:** matched-cohort payback disclosure, or a CSA amendment to long-duration non-cancellable (duration > D&A life), in the Q3 filing.
   - **Breaks if:** first CSA termination cascade (→ LOW); D&A lives < 90-day exits with no Connectivity residual (→ CLOSE).
   - **2026-11-14 update:** a 12 Nov company update puts Starbase (~$24B) plus Cochise County (~$50B for up to 6 GW and 24 GWh of batteries) at more than $74B of planned investment [1×: 24/7 Wall St]. At ~$8.3B/GW [est.] the Arizona figure reads as shell, power and site work that excludes most GPU spend (the vault's all-in benchmark is $30–50B/GW), so the full compute bill for the two sites is several times larger, and the update gives no timeline, financing plan or chip supplier. That widens the capital-recovery gap this insight flags rather than meeting its confirming observable ([[Research/2026-11-13 - SPCX NVDA - SpaceX Plans to Spend 74 Billion on AI Supercomputers - news]]).
@@ -107,11 +107,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$1.98T | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
-| EV/Revenue | ~117x | Q2 annualized $31.3B. Cash + marketable $100.0B; debt + leases $39.4B; net cash ~$60.6B. |
+| Market Cap | ~$2.03T | Class A 7.607B + Class B 5.569B sh (10-Q). Aug 12 close $139.05 (day range $134.01–141.67); 52wk $104.83–$225.64. IPO 12 Jun 2026, ~$135, 638.9M sh, $85.7B net. |
+| EV/Revenue | ~63x | Q2 annualized $31.3B. Cash + marketable $100.0B; debt + leases $39.4B; net cash ~$60.6B. |
 | Revenue Growth | +33.2% YoY | $7.814B vs $4.071B. Connectivity +66%, AI +247%, Space +29%. H1 $12.508B. |
 | Gross Margin | 56.7% | COGS $3,495M. Group adj. EBITDA margin 45.3%; Connectivity segment 60.5%. |
-| FCF Yield | -2.0% | Q2 capex $18.369B vs adj. EBITDA $3.538B; H1 CFO $3.466B vs investing $(34.487)B. FY25 FCF was $(13.8)B pre-AI-surge. |
+| FCF Yield | -1.9% | Q2 capex $18.369B vs adj. EBITDA $3.538B; H1 CFO $3.466B vs investing $(34.487)B. FY25 FCF was $(13.8)B pre-AI-surge. |
 | Nameplate compute | 1.4 GW | 1.0 GW Q1; 0.4 GW Q2'25. YE26 company target ~2 GW (same-definition print is the trigger); 10 GW = 2027 aspiration. |
 | Starlink | 12.0M subs / ARPU $66 | ARPU flat q/q, −22% YoY (mix). June hike +$5–10 consumer, aviation up to 2×. |
 | Contracted CSA sales | $14.1B Q2 + $6.7B early Q3 | Note 2 non-cancellable window; 90-day post-ramp exits. = 89% of one quarter's AI capex. |
@@ -426,6 +426,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-28 - ANT NBIS - Anthropic Pays SpaceX Up to 3.6x Cloud Rates per Citi - news]] — TIKR / Citi 27 Dec: Citi puts Anthropic's ~1 GW SpaceX Colossus rate at ~$40B/GW/yr (up to 3.6x $11-14B cloud / $9B own infra), models Q3 2027 exit and compute margin 28% -> 13% -> 26% (2026-28); cites Nebius Q3 1-5 yr deals >$25B/GW
 - [[Research/2026-12-29 - ANT - Anthropics January Unlocks Put a Billion Shares on the Calendar - news]] — Anthropic unlock calendar through the first annual report.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]] — SEC comment letters clarify disclosure behaviour and the terms behind Anthropic's compute commitments.
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]] — Reported Claude distillation dispute narrows model access between Anthropic and SpaceX.
 
 ## Log
 ### 2026-12-24
@@ -721,3 +723,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2026-12-30
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: Log-only; indirect context on Fluidstack partners' withdrawals — conviction unchanged (medium).
 - Cross-thesis signal via [[Research/2026-12-30 - NBIS - The Compute Deflation Wave Hits Spot Markets - deep-dive]]: "AI campus converts" contradicted by NBIS evidence — falling spot GPU rents and more flexible suppliers improve Anthropic's bargaining position on short-cancellation compute contracts. Review §Risks/§Bear Case.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. EV/Revenue ~117x→~63x (-46.1%). Snapshot: [[_Archive/Snapshots/SPCX - SpaceX (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]]: §Key Non-consensus Insights: Anthropic's up-to-$120.5B SpaceXAI agreements are mutually cancellable from early 2027. — conviction unchanged: confirms existing contract terms (medium).
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]]: §Key Non-consensus Insights: reported distillation dispute reinforces competition between SpaceX and its largest compute tenant. — conviction unchanged: no change to the compute contract (medium).

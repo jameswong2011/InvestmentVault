@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: ASMI
 fmp_symbol: ASM.AS
 source: https://www.asm.com/investors
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 11356
 ---
 
@@ -96,9 +96,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | €30.1B | Spot ~€634 (2 Dec 2026); ~49.0M shares; €/$ ~1.16 |
-| EV/Revenue | ~8.0x | TTM (FMP EV €42.7B); 2026E €4.11B → ~10.4x |
-| Forward P/E | ~25.5x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
+| Market Cap | €30.5B | Spot ~€634 (2 Dec 2026); ~49.0M shares; €/$ ~1.16 |
+| EV/Revenue | ~7.8x | TTM (FMP EV €42.7B); 2026E €4.11B → ~10.4x |
+| Forward P/E | ~17.9x | 2026E EPS €23.1 (14 analysts); LTM 40.7x |
 | Revenue Growth | +8.2% YoY | FY25 LFY; Street 2026E +29.4% on €4.11B after H2 guide >+20% vs H1 (Q2 €1,003M / Q3 €1,100M ±5%) |
 | Gross Margin | 51.9% | TTM (Q2 51.9%; Q1 53.3%); up from ~45% in 2018; mgmt target 50-55% |
 | Operating Margin | 31.1% | TTM; Q2 adj 33.0% / Q1 33.1%; mgmt medium-term target 35% |
@@ -325,3 +325,6 @@ The €5.7bn outlook and first 1.4nm sales do not establish additive slot counts
 
 ### 2026-12-09
 - Underwriting review: first 1.4nm sales support node adoption but not layer-level share or the full HIGH test — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. Forward P/E ~25.5x→~17.9x (-29.6%). Snapshot: [[_Archive/Snapshots/ASMI - ASM International (pre-numbers 20261231-013433)]]

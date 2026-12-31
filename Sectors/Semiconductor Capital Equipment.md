@@ -230,6 +230,10 @@ Patterning step: transferring circuit designs onto silicon wafers using light.
 | **Canon** | 7739.T | ~5% (DUV/NIL) | FPA-5520iV, Nanoimprint | Niche in mature-node DUV and nanoimprint (Kioxia adoption pending for NAND). |
 | **Nikon** | 7731.T | <1% (DUV) | NSR-S636E | Exited advanced litho. Focused on FPD and mature DUV. |
 
+SK hynix reportedly plans to secure ₩9.31 trillion of ASML DUV equipment [1×: MT Newswires via chipdispatch.com]. Delivery timing is unknown, and deposition and etch suppliers would gain only to the extent that the scanners equip new lines rather than replace existing lithography ([[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]).
+
+SK hynix reportedly plans to secure ₩9.31 trillion of ASML DUV equipment [1×: MT Newswires via chipdispatch.com]. Delivery timing is unknown, and deposition and etch suppliers would gain only to the extent that the scanners equip new lines rather than replace existing lithography ([[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]).
+
 ### 2. Etch (~15% of WFE)
 
 Removing material to create circuit patterns. Critical for vertical scaling (3D NAND, HBM TSVs, GAA selective etch, BSPDN).
@@ -292,6 +296,10 @@ Die bonding, hybrid bonding, wire bonding, wafer-level packaging. **Growth-leadi
 | **Disco** | 6146.T | ~70-80% (HBM wafer thinning/grinding) | DGP8761, DAG810 grinders/dicers | Sole-source wafer-grinding for HBM stack thinning to 30µm (SK Hynix HBM4 16-Hi) and HBM4 dicing. Equipment intensity rises with stack height (more grind/dice passes per Hi); 24-Hi (HBM5+) adds further pass count. Japan back-end specialist; not under US export controls but US-controlled stack thinning depth for Samsung China subsidiaries an emerging risk vector. |
 | **EV Group** | Private | ~70% W2W bonding | GEMINI FB/Co-D2W | Wafer-to-wafer specialist for SoIC/CPO. Strong IPO candidate. |
 | **SUSS MicroTec** | SMHN.DE | Niche (wafer bonding) | XBC300 Gen2 | D2W platform launched May 2025; unproven at scale. |
+
+Memory bonded directly onto GPU compute dies could add a hybrid-bonding application: SK hynix is reportedly installing validation equipment for a 2027 prototype, and Samsung and Micron have similar programmes, with commercial adoption expected around 2030 [1×: TrendForce via theinference.org]. The buyer could be a memory maker, a foundry or an assembly house, and no bonder order for this application has been disclosed ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
+
+Memory bonded directly onto GPU compute dies could add a hybrid-bonding application: SK hynix is reportedly installing validation equipment for a 2027 prototype, and Samsung and Micron have similar programmes, with commercial adoption expected around 2030 [1×: TrendForce via theinference.org]. The buyer could be a memory maker, a foundry or an assembly house, and no bonder order for this application has been disclosed ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
 
 ### 7. Test Equipment
 
@@ -754,6 +762,8 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 - [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]] — Longbridge/Wallstreetcn 24 Dec relaying SemiAnalysis (second-hand): 25–50% of ~362K Nvidia GPUs at 13 Southeast Asian sites may reach the open market in Q1 2027, related quotes 15–30% below new builds; allied equipment vendors more exposed than US peers
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
 - [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]] — Epoch AI estimates of Nvidia logic and HBM EUV consumption.
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]] — Reported ASML DUV purchase adds equipment spending without establishing incremental memory output.
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -1106,3 +1116,7 @@ The recommended SEMICAP basket prioritises structural compounders trading below 
 
 ### 2026-12-29
 - [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]]: Epoch AI estimates Nvidia HBM will use more EUV capacity than Nvidia logic by Q2 2027 [1×: tomshardware.com] [est.].
+
+### 2026-12-31
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]: Reported ASML DUV purchase adds equipment spending without establishing incremental memory output. Updated §Product level analysis.
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided. Updated §Product level analysis.

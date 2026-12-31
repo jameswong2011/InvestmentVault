@@ -7,7 +7,7 @@ conviction: high
 sector: Mobility & Ridesharing
 ticker: UBER
 source: Multi-source synthesis (Claude, ChatGPT, Grok, web research)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5981
 ---
 
@@ -178,10 +178,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $60.92 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
-| Market Cap | ~$124B | 2.04B shares outstanding |
-| Forward P/E | ~18.2x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x was measured at the $76 mid-August print and is not refreshed |
-| EV/Revenue | ~2.6x | TTM on $55.2B; ~2.5x on FY2026E $57.9B |
+| Stock Price | $58.84 | ~34% below Oct 2025 ATH ($100 close / $102 high); still under $77.60 200-day; −7% YTD and −16% 52w were measured at the $76 mid-August print |
+| Market Cap | ~$120B | 2.04B shares outstanding |
+| Forward P/E | ~13.5x | On FY2026E Non-GAAP EPS ~$3.36; NTM ~18x was measured at the $76 mid-August print and is not refreshed |
+| EV/Revenue | ~2.3x | TTM on $55.2B; ~2.5x on FY2026E $57.9B |
 | Adj. EBITDA Growth | +35% | FY2025 adj. EBITDA $8.7B |
 | Annual FCF | ~$10.1B | TTM; 6.5% yield; Q2 2026 $2.8B |
 | Q4 2025 Revenue | $14.4B | +20% YoY |
@@ -387,3 +387,6 @@ Compare partner and directly distributed AV trips, capital commitments per deplo
 
 ### 2026-12-09
 - Q3 adjusted EBITDA/bookings rose to 5.0% — unchanged; economics retained per autonomous trip remain unreported.
+
+### 2026-12-31
+- Numbers refresh: 4 metrics updated (4 FMP), 1 material. Forward P/E ~18.2x→~13.5x (-25.7%). Snapshot: [[_Archive/Snapshots/UBER - Uber (pre-numbers 20261231-013433)]]

@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: 6146
 source: vault synthesis — [[Sectors/Semiconductor Capital Equipment]] + [[Research/2026-05-11 - HBM Packaging Equipment Stack - MR-MUF to Hybrid Bonding Transition - deep-dive]] + [[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]] + DISCO Q1 (Apr–Jun 2026) results (reported 2026-07-23) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 15573
 ---
 
@@ -102,13 +102,13 @@ Group figures combine [March 2026 annual results](https://www.disco.co.jp/eg/ir/
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥45,740 | FMP [local close](https://finance.yahoo.com/quote/6146.T/history/), 28 December 2026 (6146.T) |
-| Market Cap | ¥4.963tn | 108.523m shares issued less 16,004 treasury at September |
-| EV/Revenue | 9.25× | ¥4.62tn simplified EV after ¥342.41bn cash and deposits, before minor financing adjustments |
-| Revenue Growth | +22.2% YoY | ¥499.41bn trailing September sales; [comparative interim](https://www.disco.co.jp/eg/ir/library/doc/fr/fr20251029.pdf) |
-| Gross Margin | 71.4% | ¥356.39bn trailing gross profit. The earlier review treated the gross line as operating income |
-| Operating Margin | 44.6% | ¥222.76bn operating profit and ¥159.97bn net profit over the same twelve months |
-| FCF Yield | 3.47% | ¥205.57bn operating cash less ¥33.13bn cash PP&E, excluding changes in deposits |
+| Stock Price | ¥46,500 | FMP [local close](https://finance.yahoo.com/quote/6146.T/history/), 28 December 2026 (6146.T) |
+| Market Cap | ¥5.046tn | 108.523m shares issued less 16,004 treasury at September |
+| EV/Revenue | 9.42× | ¥4.62tn simplified EV after ¥342.41bn cash and deposits, before minor financing adjustments |
+| Revenue Growth | +11.1% YoY | ¥499.41bn trailing September sales; [comparative interim](https://www.disco.co.jp/eg/ir/library/doc/fr/fr20251029.pdf) |
+| Gross Margin | 71.2% | ¥356.39bn trailing gross profit. The earlier review treated the gross line as operating income |
+| Operating Margin | 44.4% | ¥222.76bn operating profit and ¥159.97bn net profit over the same twelve months |
+| FCF Yield | 1.96% | ¥205.57bn operating cash less ¥33.13bn cash PP&E, excluding changes in deposits |
 | P/E | 31.1× trailing / 25.9× March 2027E | [Reported trailing EPS](https://stockanalysis.com/quote/tyo/6146/) ¥1,470.53; [1 December estimate](https://stockanalysis.com/quote/tyo/6146/forecast/) ¥1,769.23, fiscal year rather than rolling twelve months |
 | Precision tools / maintenance | 24% / 10% of Q2 sales | [Quarterly series](https://www.disco.co.jp/eg/ir/library/doc/fr/fr20261022.xlsx). China was 31% of accepted sales across businesses, not a measured share of outsourced packaging |
 | April–December guidance | ¥389.5bn sales | [¥174.7bn operating profit, ¥121.9bn parent profit, ¥1,123.43 EPS](https://www.disco.co.jp/eg/ir/library/doc/fr/fr20261022.pdf#page=2). Shipments ¥434.2bn include equipment not yet accepted |
@@ -272,3 +272,6 @@ The independent HIGH valuation branch is in range on fiscal March 2027 estimates
 
 ### 2026-12-29
 - Regional re-underwrite: 25.9× March 2027E reaches HIGH valuation review — conviction unchanged pending franchise check; ¥43.5bn March-quarter net income needed to hold 30× on guidance.
+
+### 2026-12-31
+- Numbers refresh: 7 metrics updated (7 FMP), 2 material. FCF Yield 3.47%→1.96% (-1.51pp). Used FMP symbol 6146.T because 6146 returned no data or a different company; fmp_symbol: may need a manual override. Snapshot: [[_Archive/Snapshots/6146 - DISCO (pre-numbers 20261231-013433)]]

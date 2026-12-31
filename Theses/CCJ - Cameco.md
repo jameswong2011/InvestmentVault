@@ -7,7 +7,7 @@ conviction: medium
 sector: Uranium & Nuclear Fuel
 ticker: CCJ
 source: Vault research synthesis + web search (Sprott, WNA, Motley Fool, Nasdaq, Cameco IR, DOE, TrendForce, Zacks)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3720
 ---
 
@@ -141,8 +141,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$29.0B | +169% in 1 year |
-| Share Price | $66.69 | April 13, 2026; 52-wk range $38.98–$135.24 |
+| Market Cap | ~$28.8B | +169% in 1 year |
+| Share Price | $66.08 | April 13, 2026; 52-wk range $38.98–$135.24 |
 | Uranium Spot Price | ~$78–84/lb | April 2026; peaked ~$101.50 in late Jan; LT contract $99/lb end-Oct 2026, 30-yr high [1×: TSCSW 2026-11-12] (was $90/lb) |
 | 12-Month Price Outlook | $100–150/lb | Citi: $100–125; Sprott survey: $100–120 base, $135 upside |
 | FY2025 Revenue | ~$3.5B | Uranium + Fuel Services + Westinghouse |
@@ -351,3 +351,6 @@ No dedicated trigger section. Compare realised price less attributable productio
 
 ### 2026-12-09
 - Underwriting review: replaced spot-price translation with contract-margin and inventory coverage tests — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Share Price $66.69→$66.08 (-0.9%). Snapshot: [[_Archive/Snapshots/CCJ - Cameco (pre-numbers 20261231-013433)]]

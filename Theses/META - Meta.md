@@ -7,7 +7,7 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: META
 source: Consolidated from Claude, ChatGPT, Grok, Gemini conversation exports; supplemented with April 2026 web research
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4109
 ---
 
@@ -196,10 +196,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $732.04 | Down ~19% from ATH $796 (Aug 2025); −3% since the July $669 print |
-| Market Cap | ~$1.87T | 9th most valuable company globally |
+| Stock Price | $716.50 | Down ~19% from ATH $796 (Aug 2025); −3% since the July $669 print |
+| Market Cap | ~$1.83T | 9th most valuable company globally |
 | FY26 earnings sensitivity | ~20.6× | $660.62 on 8 December / $32.00 FY26 EPS assumption already in this note; not a revised consensus estimate. |
-| P/E (TTM) | ~27.0x | EPS (TTM) $26.91 |
+| P/E (TTM) | ~24.1x | EPS (TTM) $26.91 |
 | EV/Revenue (FY2025) | ~8.0x | EV ~$1.60T on $201B FY2025; TTM 7.0x on $228B |
 | FY2025 Revenue | $201B | +22.2% YoY; first year above $200B |
 | Q4 2025 Revenue | $59.9B | +24% YoY; EPS $8.88 (beat by 8.4%) |
@@ -521,3 +521,6 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 
 ### 2026-12-12
 - [[Research/2026-12-11 - NBIS ANT - Nscale Weighs Selling Monarch Campus Holding Anthropic Contract - news]]: Cited only rhetorically (Musk: even Meta has trouble raising debt); no new Meta data — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: P/E (TTM) ~27.0x→~24.1x (-10.6%). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261231-013433)]]

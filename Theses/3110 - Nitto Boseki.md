@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 3110
 fmp_symbol: 3110.T
 source: Web research 2026-06-10 (Digitimes, TrendForce, Tom's Hardware, Nikkei Asia, CompositesWorld, Goldman Sachs initiation via Investing.com, stockanalysis, MarketScreener, GlobalTechResearch); see Related Research
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # 3110 - Nitto Boseki
@@ -100,10 +100,10 @@ Group figures combine [March 2026 annual accounts](https://fs2.magicalir.net/tdn
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥2,256 | FMP [local close](https://finance.yahoo.com/quote/3110.T/history/), 28 December 2026 (3110.T) |
-| Market Cap | ¥410.66bn | 188.615m issued less 6.585m treasury at September |
-| EV/Revenue | 3.20× | ¥414.47bn EV over ¥129.34bn trailing sales; ¥50.45bn loans and bonds less ¥46.64bn cash and deposits, before leases |
-| Revenue Growth | +19.4% YoY | September half ¥68.52bn vs ¥57.41bn. [Year to March 2027 guidance](https://ssl4.eir-parts.net/doc/3110/tdnet/2905271/00.pdf#page=2) ¥143bn |
+| Stock Price | ¥2,400 | FMP [local close](https://finance.yahoo.com/quote/3110.T/history/), 28 December 2026 (3110.T) |
+| Market Cap | ¥436.78bn | 188.615m issued less 6.585m treasury at September |
+| EV/Revenue | 3.42× | ¥414.47bn EV over ¥129.34bn trailing sales; ¥50.45bn loans and bonds less ¥46.64bn cash and deposits, before leases |
+| Revenue Growth | +8.4% YoY | September half ¥68.52bn vs ¥57.41bn. [Year to March 2027 guidance](https://ssl4.eir-parts.net/doc/3110/tdnet/2905271/00.pdf#page=2) ¥143bn |
 | Gross Margin | 42.9% | ¥55.46bn trailing gross profit. Group operating profit ¥27.58bn or 21.3% |
 | Electronic Materials | 39.0% operating margin | September half ¥14.66bn profit on ¥37.57bn including internal revenue. External sales ¥29.95bn |
 | FCF Yield | −4.11% | Trailing ¥9.03bn cash from operations less ¥25.90bn fixed-asset purchases. September half alone included ¥12.82bn cash tax and ¥8.77bn absorbed by inventory |
@@ -285,3 +285,6 @@ Management can meet its volume objectives and still dilute returns by selling ad
 
 ### 2026-12-29
 - Regional re-underwrite: low-dielectric pricing flat by policy, T-glass faces a first glass-core reliability pass — conviction unchanged, no volume displacement established.
+
+### 2026-12-31
+- Numbers refresh: 4 metrics updated (4 FMP), 1 material. Revenue Growth +19.4% YoY→+8.4% YoY (-10.97pp). Left unchanged (no usable FMP data): FCF Yield. Snapshot: [[_Archive/Snapshots/3110 - Nitto Boseki (pre-numbers 20261231-013433)]]

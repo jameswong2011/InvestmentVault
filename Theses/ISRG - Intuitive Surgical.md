@@ -13,7 +13,7 @@ conviction: medium
 sector: Surgical Robotics
 ticker: ISRG
 source: Vault synthesis (3 research notes, 4 LLM archive exports) + web research
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 6078
 ---
 
@@ -336,7 +336,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $431.72 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
+| Stock Price | $433.34 | Mid-Apr 2026; down ~24% from ATH $610 (Jan 2025) |
 | Market Cap | ~$150B |  |
 | Forward P/E (2026) | ~45x | Based on consensus EPS ~$10.22; Q1 consensus $2.08 |
 | EV/Revenue (FY2025) | ~15x | |
@@ -549,3 +549,6 @@ Look for procedures per installed system, new versus replacement placements, and
 
 ### 2026-12-09
 - Underwriting review: usage-based placements transfer utilisation risk; the decisive comparison is cases won at dual-platform sites — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Stock Price $431.72→$433.34 (+0.4%). Snapshot: [[_Archive/Snapshots/ISRG - Intuitive Surgical (pre-numbers 20261231-013433)]]

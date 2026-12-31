@@ -7,7 +7,7 @@ conviction: high
 sector: Enterprise Workflow AI & Automation
 ticker: NOW
 source: Consolidated from ChatGPT, Gemini Canvas, Claude deep-dive, web research
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5954
 ---
 
@@ -126,14 +126,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$81.9B | Post 5-for-1 split (Dec 18, 2025); stock at ~$90.58, down ~54% from July 2025 ~$195 peak |
-| EV/Revenue | ~6.5x | TTM; multiple compressed as the fall from $124 to ~$90.58 outran TTM sales growth, returning to the July trough level |
+| Market Cap | ~$83.6B | Post 5-for-1 split (Dec 18, 2025); stock at ~$90.58, down ~54% from July 2025 ~$195 peak |
+| EV/Revenue | ~5.8x | TTM; multiple compressed as the fall from $124 to ~$90.58 outran TTM sales growth, returning to the July trough level |
 | Revenue (FY2025) | $13.28B (+21% YoY) | $3.466B Q4 subscription revenue (+19.5% YoY) |
 | Revenue Guide (FY2026) | $15.53-15.57B sub rev | 19.5-20% CC growth; includes ~1pt from Moveworks |
 | Gross Margin | 73.1% | FY2025 GAAP was −1.6pp YoY; TTM has compressed further on mix; hyperscaler shift still a headwind, expected to improve at scale |
 | Non-GAAP Op Margin | 31% (FY2025) | Guiding 32% FY2026 (+100bps); "Rule of 55" consistently met |
 | FCF | $4.6B / 35% margin | +34% YoY; Q4 peaked at 57%; guiding 36% margin FY2026 |
-| P/E | ~64.7x | Trailing GAAP; compressed from ~77x as the price fell back to ~$90.58; still above the ~50x July trough and below the ~80x historical zone |
+| P/E | ~57.5x | Trailing GAAP; compressed from ~77x as the price fell back to ~$90.58; still above the ~50x July trough and below the ~80x historical zone |
 | RPO | $24.3B | +24% YoY; cRPO $11.35B (+21% YoY) |
 | Renewal Rate | 98% | Dollar-based net retention >120% |
 | Now Assist ACV | $600M+ | Targeting $1B+ by end 2026; fastest product launch in company history |
@@ -346,3 +346,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-29
 - [[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]]: Log-only; analogous case for systems of record partnering with agents, ServiceNow not mentioned; Intuit launched QuickBooks inside Claude, extending Claude into recurring bookkeeping while Intuit retains the ledger — conviction unchanged (high); no direct evidence.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: P/E ~64.7x→~57.5x (-11.1%). Snapshot: [[_Archive/Snapshots/NOW - ServiceNow (pre-numbers 20261231-013433)]]

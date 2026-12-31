@@ -7,7 +7,7 @@ conviction: medium
 sector: Consumer Edtech
 ticker: DUOL
 source: Consolidated from Claude, ChatGPT, Gemini conversation exports; Quartr article; web research April 2026
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 6477
 ---
 
@@ -97,9 +97,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $172.66 | Down 71% from ATH of $540 (May 2025); up 70% from the ~$93 prior level |
+| Stock Price | $171.05 | Down 71% from ATH of $540 (May 2025); up 70% from the ~$93 prior level |
 | Market Cap | ~$8.1B |  |
-| P/E (TTM) | 16.1x | Based on $414M net income in FY2025 |
+| P/E (TTM) | 54.8x | Based on $414M net income in FY2025 |
 | P/E (Fwd NTM) | 32.1x | Reflects expected margin compression in 2026 |
 | EPS (TTM) | $8.48 | |
 | FY2025 Revenue | $1.04B | +39% YoY |
@@ -285,3 +285,6 @@ Compare same-plan renewals, trial conversion and bookings from cohorts new to th
 
 ### 2026-12-09
 - Q3 user and subscription mix: daily habit strengthened; paid penetration broadly unchanged — unchanged; valuation needs normalised earnings.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 1 material. P/E (TTM) 16.1x→54.8x (+240.5%). Left unchanged (no usable FMP data): FCF Margin. Snapshot: [[_Archive/Snapshots/DUOL - Duolingo (pre-numbers 20261231-013433)]]

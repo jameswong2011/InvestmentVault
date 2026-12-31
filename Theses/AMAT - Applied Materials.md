@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: AMAT
 source: Vault research synthesis (2026-02-26 Lam vs AMAT canvas, 2026-03-20 LRCX/AMAT evaluation, 2026-03-20 WFE Equipment Canvas, 2026-04-10 Hybrid Bonding/BESI, 2026-04-24 Dylan Patel transcript) + web research (Q1 FY26 8-K, sell-side coverage, EPIC Center coverage, WFE share data)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5824
 ---
 
@@ -470,6 +470,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-25 - 000660 MRVL NVDA AMAT - Trump Says He Will Sign the Chip Export Controls Bill - news]] — NBC News 24 Dec: Trump says he will sign the export-controls bill and will not veto it, 'soon, as it gets sent to me' (stated intention, no signature reported); China's Foreign Ministry threatens 'resolute countermeasures'
 - [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]] — Longbridge/Wallstreetcn 24 Dec relaying SemiAnalysis (second-hand): 25–50% of ~362K Nvidia GPUs at 13 Southeast Asian sites may reach the open market in Q1 2027, related quotes 15–30% below new builds; allied equipment vendors more exposed than US peers
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]] — Reported ASML DUV purchase adds equipment spending without establishing incremental memory output.
 
 ## Log
 ### 2026-12-25
@@ -839,3 +840,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-27
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: context only: a lapse would slow tool deliveries to Wuxi, Dalian and Xi'an; no revenue figure given — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 0 metrics updated (0 FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/AMAT - Applied Materials (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]: Log-only; indirect context only: complementary deposition and etch demand depends on whether the scanners equip new lines. — conviction unchanged (high).

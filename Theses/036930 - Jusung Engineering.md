@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: 036930
 fmp_symbol: 036930.KQ
 source: Jusung Engineering Q1 2026 earnings; ALG product launch announcement May-18-2026 (Korea Times, The Elec, Businesskorea); cross-referenced against [[Sectors/Semiconductor Capital Equipment]] and Korean tech market context (KOSPI +75% YTD, KOSDAQ retail bubble dynamics)
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # 036930 - Jusung Engineering
@@ -116,13 +116,13 @@ Group figures combine [FY25](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202603
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ₩136,300 | FMP [local close](https://finance.yahoo.com/quote/036930.KQ/history/), 28 December 2026 (036930.KQ) |
-| Market Cap | ₩6.23tn | 45.694m [outside shares](https://dart.fss.or.kr/report/viewer.do?rcpNo=20261113000376&dcmNo=11653326&eleId=55&offset=1486852&length=19747&dtd=dart4.xsd) compared with 46.481m issued at September |
-| EV/Revenue | 25.1× | ₩6.16tn EV over ₩245.12bn sales. ₩121.24bn cash less ₩45bn borrowings and ₩4.53bn leases. Rental deposits excluded from financial debt |
-| Revenue Growth | −33.2% YoY | [Trailing September](https://stockanalysis.com/quote/kosdaq/036930/financials/). Nine-month sales ₩192.84bn, of which ₩189.43bn semiconductors |
-| Gross Margin | 54.6% | ₩133.72bn trailing gross profit, but a ₩522m operating loss after overhead and development costs |
+| Stock Price | ₩142,000 | FMP [local close](https://finance.yahoo.com/quote/036930.KQ/history/), 28 December 2026 (036930.KQ) |
+| Market Cap | ₩6.49tn | 45.694m [outside shares](https://dart.fss.or.kr/report/viewer.do?rcpNo=20261113000376&dcmNo=11653326&eleId=55&offset=1486852&length=19747&dtd=dart4.xsd) compared with 46.481m issued at September |
+| EV/Revenue | 26.2× | ₩6.16tn EV over ₩245.12bn sales. ₩121.24bn cash less ₩45bn borrowings and ₩4.53bn leases. Rental deposits excluded from financial debt |
+| Revenue Growth | −24.1% YoY | [Trailing September](https://stockanalysis.com/quote/kosdaq/036930/financials/). Nine-month sales ₩192.84bn, of which ₩189.43bn semiconductors |
+| Gross Margin | 51.8% | ₩133.72bn trailing gross profit, but a ₩522m operating loss after overhead and development costs |
 | Q3 operating profit | ₩17.67bn | On consolidated sales of ₩78.08bn, 22.6% operating margin; standalone sales and order schedules use another perimeter |
-| FCF Yield | −0.12% | ₩3.37bn operating cash less ₩9.89bn PP&E and ₩1.13bn software and memberships. Before the latter purchases the deficit is ₩6.51bn |
+| FCF Yield | 0.00% | ₩3.37bn operating cash less ₩9.89bn PP&E and ₩1.13bn software and memberships. Before the latter purchases the deficit is ₩6.51bn |
 | P/E | 225× trailing / 55.0× forward | Trailing net income ₩27.66bn, ₩605 per outside share. [WiseReport](https://comp.wisereport.co.kr/company/c1010001.aspx?cmp_cd=036930) forward twelve months ₩2,479 vs ₩1,137 for calendar 2026; one covering institution shown, not a broad consensus |
 | Dividend | ₩53 | FY25, 0.04% of price; ₩287 was FY24 |
 
@@ -291,3 +291,6 @@ Our LOW warning is live on the second-half run rate: Q4 needs ₩171.92bn of con
 
 ### 2026-12-29
 - Regional re-underwrite: Q3 semiconductor net orders covered 0.96× deliveries versus 1.35× overall — conviction unchanged, the H2 sales warning persists and 55× forward fails the entry test.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 0 material. Largest Δ: Gross Margin 54.6%→51.8% (-2.84pp). Snapshot: [[_Archive/Snapshots/036930 - Jusung Engineering (pre-numbers 20261231-013433)]]

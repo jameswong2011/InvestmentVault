@@ -8,7 +8,7 @@ sector: Semiconductor Test Equipment
 ticker: 6515
 fmp_symbol: 6515.TW
 source: Web research June 2026 — WinWay investor materials (winwayglobal.com), Digitimes, Taipei Times, CommonWealth, stockanalysis.com (TPE:6515), Simply Wall St, Goldman Sachs note (via Investing.com). Disambiguated from MA-tek / 3587.
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # 6515 - WinWay Technology
@@ -87,13 +87,13 @@ Group figures combine [FY25](https://www.winwayglobal.com/zh-TW/dl/file/dJ1KYyWq
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | NT$2,650 | FMP [local close](https://finance.yahoo.com/quote/6515.TW/history/), 28 December 2026 (6515.TW) |
-| Market Cap | NT$96.67bn | [36.479m shares registered at 30 November](https://www.tenmz.com/stocks/6515/announcements/1151201-1), no adjustment for future conversions |
-| EV/Revenue | 6.94× | NT$92.30bn EV. September cash NT$3.41bn plus NT$2.52bn unrestricted deposits less NT$1.36bn bonds and NT$204m leases |
-| Revenue Growth | ~85.6% YoY | NT$13.294bn trailing sales; [9M24 comparator](https://www.winwayglobal.com/zh-TW/news-detail/KxIGizQDhnO6cQr7) |
-| Gross Margin | 40.7% | Trailing gross profit NT$5.41bn. September quarter 40.55% |
+| Stock Price | NT$2,645 | FMP [local close](https://finance.yahoo.com/quote/6515.TW/history/), 28 December 2026 (6515.TW) |
+| Market Cap | NT$96.13bn | [36.479m shares registered at 30 November](https://www.tenmz.com/stocks/6515/announcements/1151201-1), no adjustment for future conversions |
+| EV/Revenue | 7.09× | NT$92.30bn EV. September cash NT$3.41bn plus NT$2.52bn unrestricted deposits less NT$1.36bn bonds and NT$204m leases |
+| Revenue Growth | ~35.5% YoY | NT$13.294bn trailing sales; [9M24 comparator](https://www.winwayglobal.com/zh-TW/news-detail/KxIGizQDhnO6cQr7) |
+| Gross Margin | 40.6% | Trailing gross profit NT$5.41bn. September quarter 40.55% |
 | Operating Margin | 24.9% | NT$3.316bn trailing operating profit. Q3 alone NT$1.239bn on NT$4.556bn = 27.2% |
-| FCF Yield | 1.40% | NT$2.615bn operating cash less NT$359m cash PP&E and NT$901m equipment advances; omitting advances would flatter conversion |
+| FCF Yield | 1.41% | NT$2.615bn operating cash less NT$359m cash PP&E and NT$901m equipment advances; omitting advances would flatter conversion |
 | Price / estimated EPS | 29.6× / 15.3× | Calendar 2026 / 2027 [reported FactSet medians](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f60f6713-9106-4a96-a25b-54053e93015f), explicitly not guidance |
 | Largest reported account | 32.2% | FY25 revenue billed to one anonymous customer. Cannot be attributed to a specific accelerator designer |
 
@@ -245,3 +245,6 @@ The sub-50× test clears at NT$2,650 on either reported forward-year estimate; g
 
 ### 2026-12-29
 - Regional re-underwrite: sockets generated 83% of 9M sales growth; FY27E P/E 15.3× — conviction unchanged, NT$29.1bn sales hurdle at constant margin and unresolved LOW comparison basis.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 1 material. Revenue Growth ~85.6% YoY→~35.5% YoY (-50.09pp). Snapshot: [[_Archive/Snapshots/6515 - WinWay Technology (pre-numbers 20261231-013433)]]

@@ -106,6 +106,8 @@ Frontier agents fail at multi-step tasks at 30-65% rate (Carnegie Mellon benchma
 
 There is no "OKTA for agents" yet, no "Visa for agents," no consumer-facing dispute system. An agent that spends $200 on the wrong item has no equivalent of a chargeback. The architectural problem is hard: agents act under delegated authority that must be cryptographically verifiable, revocable, and rate-limited; the principal must have audit rights; merchants must have liability frameworks. Web Bot Auth, V/MA agent commerce protocols, and Cloudflare's NET Dollar are early prototypes; consumer-grade infrastructure is 2-3 years out.
 
+Routing between models creates a related control problem for model providers. Grok Bot reportedly began passing some tasks to Claude in October 2026, and Anthropic worried that each task could reveal how Claude works; a complaint and cutoff followed in November, after which Anthropic reportedly gained audit rights over SpaceX's use of its models [1×: NYT via thenextweb.com]. Multi-model agents therefore need traceable delegation and limits on reuse of model outputs as well as identity for transactions; the same requirement could support gateway and monitoring services from [[Theses/NET - Cloudflare]] and [[Theses/PANW - Palo Alto Networks]], although the report gives no company-specific evidence ([[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]]).
+
 ### 3. Trust gap at the consumer layer
 
 Even if reliability and identity are solved technically, consumers may not delegate spending authority. The 2026 consumer reality: most users will let an agent suggest, but want to approve every purchase. Crossing into autonomous spending requires (a) a track record of low error rates, (b) a known recourse system, (c) cultural normalization. Online banking took ~10 years (1995-2005) to cross from early adopters to majority adoption; agent-mediated spending may track a similar curve.
@@ -383,6 +385,7 @@ The short case against cards or incumbent aggregators requires merchants to surr
 - [[Research/2026-12-27 - NET ANT SPCX - Cloudflare Radar 2026 Shows Bots at 60 Percent of HTML Requests and Claude Leading Agents - news]] — InfoQ 26 Dec and Cloudflare Radar 2026: bots ~60% of HTML requests, but real-time AI agents only 1% of verified bot requests in November; Claude averaged 50% of that agent slice in Q4
 - [[Research/2026-12-29 - ANT INTU - Intuit and Anthropic Announce QuickBooks in Claude Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses - news]] — QuickBooks launched inside Claude; Intuit retains the ledger.
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]] — Reported Claude distillation dispute narrows model access between Anthropic and SpaceX.
 
 ## Log
 ### 2026-08-28 (/sync NET)
@@ -456,3 +459,6 @@ The short case against cards or incumbent aggregators requires merchants to surr
 
 ### 2026-12-30
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: IDC forecasts record 2027 semiconductor revenue driven mainly by memory. Updated §Why now: the empirical case (data to December 2026).
+
+### 2026-12-31
+- [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]]: Reported Claude distillation dispute narrows model access between Anthropic and SpaceX. Updated §Hurdles remaining.

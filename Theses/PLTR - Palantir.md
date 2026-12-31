@@ -7,7 +7,7 @@ ticker: PLTR
 conviction: high
 sector: Enterprise Workflow AI & Automation
 source: Consolidated from Gemini Canvas (2), ChatGPT (2), Claude (4), Grok (1) research conversations + web research April 2026
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3538
 ---
 
@@ -210,8 +210,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$475B | 2026-12-02 refresh; ~13% below the $207.52 ATH after the June 2026 drawdown and Q2 rebound; volatile |
-| Share Price | $205.75 | 2026-12-02 refresh; up from $154.04 at the prior pass and ~70% above the $106 June 2026 low; highly volatile |
+| Market Cap | ~$486B | 2026-12-02 refresh; ~13% below the $207.52 ATH after the June 2026 drawdown and Q2 rebound; volatile |
+| Share Price | $210.73 | 2026-12-02 refresh; up from $154.04 at the prior pass and ~70% above the $106 June 2026 low; highly volatile |
 | EV/Revenue (trailing) | ~56x | As of 2026-12-02: EV ≈ $406B (table market cap less $10.4B cash and Treasuries, no debt) on TTM revenue $7.29B (Q4 2025–Q3 2026) |
 | EV/Revenue (forward) | ~47.5x | As of 2026-12-02: EV ≈ $406B on FY2026 guide midpoint $8.532B; ~49x on market cap, the basis used in the body |
 | Revenue Growth | +56.2% YoY | Q2 2026 actual +93% YoY to $1.935B; FY26 guide raised to $8.150–$8.158B (+82%) |
@@ -657,3 +657,6 @@ The ≥100% US commercial growth leg and the $8B guide/130% Rule-of-40 sizing th
 
 ### 2026-12-09
 - Underwriting review: Q3 clears operating hurdles; no live sleeve, and valuation demands durable per-share cash generation — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Share Price $205.75→$210.73 (+2.4%). Snapshot: [[_Archive/Snapshots/PLTR - Palantir (pre-numbers 20261231-013433)]]

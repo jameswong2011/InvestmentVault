@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Mobile Advertising Technology
 ticker: APP
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 10403
 ---
 > [!tip] 2026-04-28 → Addressed 2026-04-28
@@ -130,9 +130,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $497.60 | Down ~43% from ATH $745 (Sep 2025); 52wk range $222–$746 |
-| Market Cap | ~$149.9B |  |
-| Forward P/E | ~30.5x | On FY2026E EPS ~$14–15 |
+| Stock Price | $496.25 | Down ~43% from ATH $745 (Sep 2025); 52wk range $222–$746 |
+| Market Cap | ~$149.5B |  |
+| Forward P/E | ~23.7x | On FY2026E EPS ~$14–15 |
 | PEG Ratio | ~0.51 | Undervalued relative to growth rate |
 | FY2025 Revenue | $5.48B | +70% YoY |
 | FY2025 Net Income | $3.33B | +111% YoY |
@@ -326,3 +326,6 @@ Review repeat non-gaming advertiser cohorts and tests of incremental gross profi
 
 ### 2026-12-09
 - Q3 profitability confirmed and historical SEC-overhang case retired — unchanged; retail incrementality remains the underwritten question.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Forward P/E ~30.5x→~23.7x (-22.4%). Snapshot: [[_Archive/Snapshots/APP - AppLovin (pre-numbers 20261231-013433)]]

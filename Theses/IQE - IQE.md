@@ -8,7 +8,7 @@ sector: Optical Networking & Photonics
 ticker: IQE
 fmp_symbol: IQE.L
 source: Multi-source synthesis (Claude, ChatGPT, Gemini, Grok conversations; web research April 2026)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 12530
 ---
 
@@ -143,8 +143,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Stock Price | $29.45 | Up ~500% from Nov 2025 low of 4.7p; ~30% below analyst consensus (40p) |
-| Market Cap | ~£388.7M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
-| EV/Revenue | ~5.6x | Below peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p; cell not refreshed at 28.1p (FMP field null) |
+| Market Cap | ~£424.4M | Shares in issue: ~1,330M (post the ~34% dilutive MACOM raise) |
+| EV/Revenue | ~3.7x | Below peer band (Win Semi 6.7x, Coherent 6.9x); was 2.3x at 19p; cell not refreshed at 28.1p (FMP field null) |
 | FY2025 Revenue | ~£97.3M | Upper end of £90-100M guidance; five consecutive years of decline from FY2020 peak |
 | Adj. EBITDA | ~£2.0M | Returned to positive after H1 2025 was -£0.4M; vs Win Semi ~33% margin |
 | Bank debt and cash | No bank debt; £41.5m cash | 17 November trading update; not an assertion that lease liabilities or all other claims are zero. |
@@ -360,3 +360,6 @@ Watch the full-year audited cash bridge and margin on the higher production volu
 
 ### 2026-12-09
 - April review termination and November trading upgrade: replaced stale takeover premise with standalone earnings and cash test — unchanged; accelerated growth still needs cash conversion.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 1 material. EV/Revenue ~5.6x→~3.7x (-33.1%). Snapshot: [[_Archive/Snapshots/IQE - IQE (pre-numbers 20261231-013433)]]

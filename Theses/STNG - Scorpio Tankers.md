@@ -6,7 +6,7 @@ status: monitoring
 conviction: medium
 sector: Product Tankers & Maritime Shipping
 ticker: STNG
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 10447
 ---
 
@@ -164,8 +164,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$4.10B | As of April 13, 2026 |
-| Stock Price | $80.22 | 52-week range: $30.63 - $81.85 |
+| Market Cap | ~$4.28B | As of April 13, 2026 |
+| Stock Price | $83.80 | 52-week range: $30.63 - $81.85 |
 | Fleet Size | 90 vessels | 34 LR2, 42 MR, 14 Handymax |
 | Avg Fleet Age | 10.1 years | Industry avg ~12-13yr; 17% of global fleet >20yr |
 | Net Cash | ~$334M | From $3.1B net debt in 2021 |
@@ -377,3 +377,6 @@ No formal conviction-trigger section. Compare charter coverage for the next quar
 
 ### 2026-12-09
 - Underwriting review: updated dividend yield and separated realised voyage earnings from crisis-rate extrapolation — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Stock Price $80.22→$83.80 (+4.5%). Snapshot: [[_Archive/Snapshots/STNG - Scorpio Tankers (pre-numbers 20261231-013433)]]

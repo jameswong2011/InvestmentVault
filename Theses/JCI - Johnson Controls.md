@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: JCI
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # JCI - Johnson Controls
@@ -121,7 +121,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price / 52-week | $139.59 / $103.82–$157.06 | Close 28 Aug 2026 (IR / Morningstar) |
-| Market cap | ~$84.5B | 605.7M shares |
+| Market cap | ~$85.0B | 605.7M shares |
 | Enterprise value | ~$93.4bn | Net debt $8.83bn at 30 Jun 2026 (10-Q: debt $9.48bn, cash $0.64bn) |
 | EV / FY26E sales | ~3.7x | ~$25.5bn FY26E (8% organic guide; MarketScreener $25.5bn) |
 | EV / FY26E EBITDA | ~19.7x | Trane ~21.1x, Carrier ~12.6x (MarketScreener 30 Jul 2026) |
@@ -263,3 +263,6 @@ The ≤6% guide limb of LOW was not met. HIGH still needs two quarters of Americ
 
 ### 2026-12-09
 - Underwriting review: FY27 guide rules out one LOW limb; backlog does not confirm cooling distribution economics — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Market cap ~$84.5B→~$85.0B (+0.5%). Snapshot: [[_Archive/Snapshots/JCI - Johnson Controls (pre-numbers 20261231-013433)]]

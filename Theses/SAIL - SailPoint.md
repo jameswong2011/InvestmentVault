@@ -7,7 +7,7 @@ conviction: medium
 sector: Cybersecurity
 ticker: SAIL
 source: https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # SAIL - SailPoint
@@ -118,11 +118,11 @@ These buyers answer three different questions. Absa demonstrates the operational
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Market cap | $15.90bn | 8 Dec 2026 US close, $26.19/share; up 11.1% on results. |
-| EV/revenue | 11.5× | $14.62bn EV / $1.270bn FY27 revenue guidance midpoint; forward fiscal-year basis. |
-| Revenue growth | 16.5% YoY | Q3 FY27 ended 31 Oct: $328.6m vs $281.9m; nine-month growth 18.1%. |
-| Gross margin | 67.6% | Q3 GAAP, vs 66.3% prior year; adjusted margin unchanged at 77.9%. |
-| FCF yield | 1.17% | FY27 guided FCF of ~$175m / equity value; includes ~$25m Entro IP-transfer tax payment; before dilution. |
+| Market cap | $16.80bn | 8 Dec 2026 US close, $26.19/share; up 11.1% on results. |
+| EV/revenue | 13.6× | $14.62bn EV / $1.270bn FY27 revenue guidance midpoint; forward fiscal-year basis. |
+| Revenue growth | 24.4% YoY | Q3 FY27 ended 31 Oct: $328.6m vs $281.9m; nine-month growth 18.1%. |
+| Gross margin | 66.6% | Q3 GAAP, vs 66.3% prior year; adjusted margin unchanged at 77.9%. |
+| FCF yield | 1.12% | FY27 guided FCF of ~$175m / equity value; includes ~$25m Entro IP-transfer tax payment; before dilution. |
 | Retention and AI mix | 113% net retention; >$120m AI-driven ARR | Company-wide retention; AI metric overlaps suite contracts and does not measure incremental agent spend. |
 | Operating profit | $(58.2)m GAAP; $62.2m adjusted | $69.8m equity compensation alone exceeded adjusted operating income; acquired-intangible amortisation also contributes to the difference. |
 
@@ -227,3 +227,5 @@ For the first FY28 read-through, record separately (1) contracts newly priced at
 ### 2026-12-17
 - Numbers refresh: 1 metric updated (FMP), 0 material. Market cap $14.95bn→$13.83bn (-7.5%). Left unchanged: Revenue growth, Gross margin, FCF yield. Snapshot: [[_Archive/Snapshots/SAIL - SailPoint (pre-numbers 20261217-013644).md]]
 
+### 2026-12-31
+- Numbers refresh: 5 metrics updated (5 FMP), 0 material. Largest Δ: Revenue growth 16.5% YoY→24.4% YoY (+7.85pp). Snapshot: [[_Archive/Snapshots/SAIL - SailPoint (pre-numbers 20261231-013433)]]

@@ -7,7 +7,7 @@ ticker: NVDA
 conviction: high
 sector: Compute & AI Compute Accelerators
 source: Consolidated — Gemini Canvas (Omniverse/PhysX, AI Ecosystem, TurboQuant), ChatGPT (CES 2026, HBM4, AI Bubble, Silicon Photonics), Claude (PhysX competitive dynamics), Grok (Omniverse deep-dive, interconnects), web research (FY2026 earnings, GTC 2026, sovereign AI, ASIC competition, export controls)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3624
 ---
 
@@ -131,7 +131,7 @@ Nvidia claims to be "the largest networking company in the world" with Ethernet 
 
 The AI accelerator market exceeds $200B in TAM and is projected to reach $500B+ by 2030. Nvidia dominates with ~75% market share (declining from ~87% peak in 2024), but the competitive dynamics are nuanced:
 
-**Custom ASICs: The Most Credible Long-Term Threat:**
+**Custom ASICs: The Most Credible Long-Term Threat:** Installed Nvidia GPUs retain pricing power for assured reservations: AWS will raise P6-B200 Capacity Blocks from $14.21 to $15.63 an hour on 7 January 2027 [web: newsable.asianetnews.com], while late-December B200 spot transactions were $7.74 [1×: ilyadushin.substack.com, citing Ornn] ([[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]).
 Nvidia's largest customers are also its emerging competitors. Google's TPU v7 achieved a ~70% cost-per-token reduction from TPU v6, approaching parity with GB200 NVL72 on absolute cost. The two most capable frontier models in 2026, Anthropic's Claude 4.5 Opus and Google's Gemini 3, train and run majority inference on Google TPUs and Amazon Trainium, not Nvidia GPUs. Amazon Trainium claims 30–40% better price-performance vs Nvidia in AWS benchmarks. Microsoft's Maia chips are ramping. Broadcom is the de facto custom ASIC design partner, with five XPU customers in volume production (Google, Meta, ByteDance, OpenAI, Anthropic); its AI semiconductor revenue is guided to $56B for FY2026 (+180% YoY; Q2 FY2026 printed $10.8B +143% with >$30B bookings and a >$100B FY2027 target), a steepening of the ASIC ramp versus the $20B/+65% run-rate this thesis originally cited. Custom ASICs grow at 44.6% CAGR, targeting inference workloads where known model architectures make cost-per-token the dominant purchasing criterion. The structural limitation: each ASIC optimizes for a specific model architecture and cannot pivot when paradigms shift (e.g., from transformers to state-space models), while Nvidia GPUs provide general-purpose flexibility. Jensen Huang claims ASIC margins run ~65% vs Nvidia's ~70%, implying the cost-savings motivation for ASIC adoption is marginal (~5pp) and the real driver is strategic independence and workload optimization, not economics. Nvidia also contributes to OpenAI's Triton backend, meaning Triton is built on CUDA infrastructure rather than replacing it: OpenAI's custom kernel stack does not eliminate CUDA dependency. Jensen challenges all competitors to submit to InferenceMax and MLPerf benchmarks; none have, though absence of competing submissions is not proof of Nvidia superiority.
 
 **How the ASIC racks catch up despite NVLink: they delete the requirement rather than match it:**
@@ -207,11 +207,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | <$4T | 13 Nov 2026 close [web: CNBC]; ~$1.7T lost since start of Oct [1×: Moneywise] |
-| Stock Price | ~$134.93 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
-| EV/Revenue (TTM) | 10.5x |  |
-| Forward P/E | ~14.0x | Down from 45x+ in 2024 |
-| Trailing P/E | ~16.8x |  |
-| EV/EBITDA | ~13.7x |  |
+| Stock Price | ~$140.41 | 13 Nov 2026 [1×: 24/7 Wall St]; −30% in a month |
+| EV/Revenue (TTM) | 9.3x |  |
+| Forward P/E | ~14.6x | Down from 45x+ in 2024 |
+| Trailing P/E | ~15.0x |  |
+| EV/EBITDA | ~12.3x |  |
 | FY2026 Revenue | $215.9B | +65% YoY |
 | Q1 FY2027 actual | $81.6B | +85% YoY; GAAP GM 74.9% |
 | Q2 FY2027 actual | $96.2B | +106% YoY; DC $89.0B; GM 75.0% GAAP/non-GAAP [IR] |
@@ -225,7 +225,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Operating Margin | 66.1% |  |
 | Net Income | $120.1B | |
 | Free Cash Flow | $96.7B | +59% YoY |
-| FCF Yield | ~4.6% | $96.7B / $5.1T market cap |
+| FCF Yield | ~4.4% | $96.7B / $5.1T market cap |
 | AI Accelerator Market Share | ~75% | Declining from 87% peak; absolute revenue still growing |
 | CUDA Developers | 6M | 20-year ecosystem |
 | Sovereign AI Revenue | ~$30B | 3x YoY; UK, Germany, France, UAE, others |
@@ -254,7 +254,7 @@ If the subsequent filing reconciles the release to cash and the same customers r
 ## Bear Case
 
 A lender, customer or investee can buy real equipment while sector cash returns deteriorate. If inventory or receivables absorb the reported profit, a revenue multiple will understate the capital required to sustain the growth; separate that failure mode from customers moving workloads to proprietary chips.
-- **Hyperscaler custom ASICs (Google TPU v7, Amazon Trainium, Microsoft Maia) mature enough to break GPU dominance for inference workloads.** TPU v7 at ~70% cost reduction, Trainium at 30–40% better price-performance. The two best frontier models already run majority inference on non-Nvidia hardware. ASIC growth at 44.6% CAGR outpaces GPU growth. **2026-10-17 refinement:** the at-risk pool is gross margin, not units. Microsoft is making Maia 300 (288GB HBM4, multi-GW from 2027) the primary engine for its first-party inference while planning more total GW, and Evercore puts Maia at ~10% of Microsoft AI chip spend by Q1 2027. Hyperscalers are ~$49B of $89B DC revenue at ~75% GM [1×: TechRadar], so in-housing transfers margin rather than cutting spend ([[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]]). IDC expects custom ASICs to account for 59% of accelerator shipments in 2027 while GPUs retain more than half of revenue [web: eetasia.com]; falling late-December rental rates for Nvidia GPUs, with B200 down 21% month on month to $7.74/hr [1×: ilyadushin.substack.com, citing Ornn], raise the risk that customers slow hardware orders after a lag of two to three quarters if the decline persists.
+- **Hyperscaler custom ASICs (Google TPU v7, Amazon Trainium, Microsoft Maia) mature enough to break GPU dominance for inference workloads.** TPU v7 at ~70% cost reduction, Trainium at 30–40% better price-performance. The two best frontier models already run majority inference on non-Nvidia hardware. ASIC growth at 44.6% CAGR outpaces GPU growth. **2026-10-17 refinement:** the at-risk pool is gross margin, not units. Microsoft is making Maia 300 (288GB HBM4, multi-GW from 2027) the primary engine for its first-party inference while planning more total GW, and Evercore puts Maia at ~10% of Microsoft AI chip spend by Q1 2027. Hyperscalers are ~$49B of $89B DC revenue at ~75% GM [1×: TechRadar], so in-housing transfers margin rather than cutting spend ([[Research/2026-10-17 - NVDA NBIS 000660 - Microsoft Maia 300 Google Route Margin Shift Not Spend Cut - news]]). IDC expects custom ASICs to account for 59% of accelerator shipments in 2027 while GPUs retain more than half of revenue [web: eetasia.com]; falling late-December rental rates for Nvidia GPUs, with B200 down 21% month on month to $7.74/hr [1×: ilyadushin.substack.com, citing Ornn], raise the risk that customers slow hardware orders after a lag of two to three quarters if the decline persists. Counterpoint forecasts HBM demand from big-tech custom ASICs at 35 times the 2024 level in 2028, implying roughly sevenfold more deployed units [1×: Counterpoint Research] [est.] ([[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]). Reuters also reported that large buyers are becoming more receptive to Nvidia rivals, with Google expecting its 2027 contract-fab volume to roughly match that of Nvidia, although manufacturing volume does not establish comparable performance or revenue [web: newsable.asianetnews.com, citing Reuters] ([[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]). Several unnamed firms have approached Samsung and SK hynix about joint 3D DRAM to challenge Nvidia, an early-stage effort with commercial adoption expected around 2030 ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
 - **TSMC fabrication concentration (Taiwan Strait geopolitical risk) creates existential supply vulnerability.** A military conflict or severe natural disaster in Taiwan would cripple GPU production for 12–24+ months with no viable alternative foundry at scale.
 - **Algorithmic efficiency (Muon, TurboQuant, quantization) reduces GPU demand per workload faster than workload proliferation.** Trillion-parameter models now run on Apple Silicon hardware. If local/edge compute achieves state-of-the-art inference, cloud GPU demand erodes.
 - **Physical AI ROI disappoints near-term**: "ChatGPT moment for robotics" stalls due to regulatory hurdles, "physical hallucination" problems, slow enterprise deployment timelines. The TAM expansion narrative delays by years while valuation embeds it today.
@@ -967,6 +967,9 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-30 - NBIS - The Compute Deflation Wave Hits Spot Markets - deep-dive]] — Ornn spot and short-term GPU rental rates fall in late December.
 - [[Research/2026-12-30 - NBIS - LTN Compute and Zettabyte Launch B300 and Self-Service GPU Clouds - news]] — LTN Compute and Zettabyte launch regional and self-service GPU clouds.
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]] — Counterpoint expects large custom-ASIC HBM growth, still dominated by HBM3E in 2028.
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Log
 ### 2026-12-25
@@ -1810,3 +1813,9 @@ Read the delayed 10-Q against the release, specifically for revised numbers, int
 - [[Research/2026-12-30 - NBIS - LTN Compute and Zettabyte Launch B300 and Self-Service GPU Clouds - news]]: §Bull Case: Nvidia's minority stake in LTN Compute extends its platform into sovereign and regional AI factories. — conviction unchanged: small investment relative to Nvidia (high).
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: §Bear Case: IDC expects ASICs to take most 2027 accelerator shipments while GPUs retain most revenue [web: eetasia.com]. — conviction unchanged: unit share and revenue share diverge (high).
 - Cross-thesis signal via [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: growth in demand for merchant GPUs from hyperscaler capex contradicted in mix by 000660 evidence — IDC expects custom ASICs to reach 59% of accelerator shipments in 2027, although GPUs retain more than half of revenue. Review §Risks/§Bear Case.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 0 material. Largest Δ: EV/Revenue (TTM) 10.5x→9.3x (-11.1%). Snapshot: [[_Archive/Snapshots/NVDA - Nvidia (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]: §Bear Case: Counterpoint forecasts substantial growth in custom-ASIC deployments by 2028. — conviction unchanged: forecast does not measure Nvidia share loss (high).
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: §Industry Context, §Bear Case: reserved B200 pricing rises at AWS while large buyers reportedly consider Nvidia alternatives more readily. — conviction unchanged: installed-GPU pricing and substitution signals offset (high).
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: §Bear Case: unnamed firms reportedly seek joint 3D DRAM work with Korean memory makers to challenge Nvidia. — conviction unchanged: early-stage and undated commercially until around 2030 (high).

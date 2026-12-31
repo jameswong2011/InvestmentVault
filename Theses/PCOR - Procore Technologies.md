@@ -7,7 +7,7 @@ conviction: high
 sector: Building & Construction Software
 ticker: PCOR
 source: Multi-source synthesis — Procore FY24/Q1-26 filings, AIA Consensus Construction Forecast, ENR Top 400 contractor reports, sector competitive intelligence (Autodesk ACC, Trimble Viewpoint, SAP Industry Cloud), Davis CEO transition coverage, Datagrid acquisition rationale
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5041
 ---
 > [!question] 2026-05-24 → Addressed 2026-05-24
@@ -124,8 +124,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$11.3B | At ~$59.80/share, ~151M shares outstanding |
-| EV/Revenue | ~5.1x | FY26E revenue ~$1.51B; net cash ~$435M; TTM EV/S 6.0x; premium to software median (~2.35x) but discount to vertical-SaaS peers (Veeva 8x, Tyler 9x) |
+| Market Cap | ~$11.4B | At ~$59.80/share, ~151M shares outstanding |
+| EV/Revenue | ~8.0x | FY26E revenue ~$1.51B; net cash ~$435M; TTM EV/S 6.0x; premium to software median (~2.35x) but discount to vertical-SaaS peers (Veeva 8x, Tyler 9x) |
 | Revenue Growth | +14.8% | Q2 +16%; deceleration is the FY25 print + guide, not a new cliff; mega-project mix improving ARPU |
 | Gross Margin | ~80.0% | Q2 GAAP 80% / non-GAAP 84%; industry-leading pure-SaaS, no services drag |
 | FCF Yield | ~2.5% | FCF margin ~20% TTM / 19.5% FY26 guide on $1.51B; ~$295M FCF |
@@ -326,3 +326,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Procore Q3 filing and guidance: corrected earnings timing and retention denominator; priced the business against the current revenue guide — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 1 material. EV/Revenue ~5.1x→~8.0x (+56.6%). Snapshot: [[_Archive/Snapshots/PCOR - Procore Technologies (pre-numbers 20261231-013433)]]

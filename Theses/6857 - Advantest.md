@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Test Equipment
 ticker: 6857.T
 source: Q4 FY2025 results (8 May 2026), sell-side reports, vault sector note [[Sectors/Semiconductor Test Equipment]]
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 15570
 ---
 
@@ -145,12 +145,12 @@ Group figures combine [March 2026 accounts](https://www.advantest.com/document/e
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥26,340 | FMP [local close](https://finance.yahoo.com/quote/6857.T/history/), 28 December 2026 (6857.T) |
-| Market Cap | ¥19.02tn | 721.953m shares outside treasury in September. [Subsequent purchases](https://www.advantest.com/ja/news/2026/njlhe80000000313-att/J_Info_20261201.pdf) of 4.7735m through November imply ¥18.89tn pro forma, ignoring other changes |
+| Stock Price | ¥27,210 | FMP [local close](https://finance.yahoo.com/quote/6857.T/history/), 28 December 2026 (6857.T) |
+| Market Cap | ¥19.64tn | 721.953m shares outside treasury in September. [Subsequent purchases](https://www.advantest.com/ja/news/2026/njlhe80000000313-att/J_Info_20261201.pdf) of 4.7735m through November imply ¥18.89tn pro forma, ignoring other changes |
 | EV/Revenue | 12.94× trailing / 10.05× guided | September share basis less [¥294.54bn net cash](https://www.advantest.com/document/en/investors/ir-library/report/IR_SecuritiesReport_85th_1H_en.pdf#page=17), after bonds and leases. Updating just the buyback reduces cash by ¥135.49bn against ¥125.73bn of equity at the current price |
-| Revenue Growth | +48.1% YoY | ¥1,447.08bn trailing sales; [prior interim](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2025_2Q.pdf). Management guides March 2027 sales of ¥1,863bn |
+| Revenue Growth | +44.7% YoY | ¥1,447.08bn trailing sales; [prior interim](https://www.advantest.com/document/en/investors/ir-library/result/E_FR_FY2025_2Q.pdf). Management guides March 2027 sales of ¥1,863bn |
 | Gross Margin | 68.2% | ¥986.21bn trailing gross profit. Operating income ¥723.49bn, 50.0% margin |
-| FCF Yield | 2.44% | ¥502.23bn operating cash less ¥36.16bn PP&E and ¥2.89bn intangibles, over equity using the September share count |
+| FCF Yield | 2.37% | ¥502.23bn operating cash less ¥36.16bn PP&E and ¥2.89bn intangibles, over equity using the September share count |
 | Price / March 2027 EPS | 25.6× guided / 24.7× estimated | Management ¥1,027.08 vs [S&P Global](https://stockanalysis.com/quote/tyo/6857/forecast/) ¥1,067.72. Excluding only the ¥54.17bn H1 investment revaluation gain at 27% tax gives ~¥972 and 27.1× |
 | Price / March 2028 EPS | 18.3× | Approximately ¥1,440 on 23 December estimates, not the same year as the company forecast |
 | Services and Others | 8.0% of planned sales | [¥148.5bn includes more than support](https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_261028_slide.pdf#page=15); support alone ¥86bn or 4.6%. Neither is a measured HBM installed-base annuity |
@@ -551,3 +551,6 @@ The ¥10,000 CLOSE test was already met at inception: [JPX’s 15 May close](htt
 
 ### 2026-12-29
 - Regional re-underwrite: March 2028 sales consensus matches our old bull case — conviction unchanged, margin durability unresolved and ¥10,000 CLOSE already breached at inception.
+
+### 2026-12-31
+- Numbers refresh: 4 metrics updated (4 FMP), 0 material. Largest Δ: Revenue Growth +48.1% YoY→+44.7% YoY (-3.35pp). Snapshot: [[_Archive/Snapshots/6857 - Advantest (pre-numbers 20261231-013433)]]

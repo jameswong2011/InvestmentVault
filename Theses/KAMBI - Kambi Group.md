@@ -8,7 +8,7 @@ sector: Online Gambling
 ticker: KAMBI
 fmp_symbol: KAMBI.ST
 source: Multi-source synthesis (ChatGPT, web research, Kambi IR)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3752
 ---
 
@@ -101,7 +101,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~SEK4.47bn | SEK169.40 on 7 December × approximately 27m shares; not a euro-denominated market capitalisation. |
+| Market Cap | ~SEK4.60bn | SEK169.40 on 7 December × approximately 27m shares; not a euro-denominated market capitalisation. |
 | Revenue (FY2025) | €162.0M | Down 8.2% YoY; down 1.2% ex-transition fees |
 | Revenue (FY2024) | €176.4M | Includes one-off transition fees |
 | Adj. EBITA (FY2025) | €17.6M (ex-FX); €15.5M reported | Down from €25.3M in FY2024 |
@@ -258,3 +258,6 @@ Compare matched-partner revenue before and after migration, new-feed contributio
 
 ### 2026-12-09
 - Q3 operating margin rose to 11.1%; corrected market-cap currency — strengthened execution, unchanged conviction pending modular contribution.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Market Cap ~SEK4.47bn→~SEK4.60bn (+2.8%). Snapshot: [[_Archive/Snapshots/KAMBI - Kambi Group (pre-numbers 20261231-013433)]]

@@ -7,7 +7,7 @@ conviction: low
 sector: Optical Networking & Photonics
 ticker: AAOI
 source: Vault synthesis 2026-05-24 (Semiconductor Portfolio Rebalancing) + AAOI Q1 2026 earnings (2026-05-07) + Culper Research short thesis + sector note positioning
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # AAOI — Applied Optoelectronics
@@ -91,13 +91,13 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$2.9B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
-| Stock Price | $31.65 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
-| EV/Revenue | ~12.8x | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
+| Market Cap | ~$2.8B | Volatile; ATH $233.67 May 13 2026, $173 May 18; 1Y +915% |
+| Stock Price | $31.13 | At ~85x trailing P/S (loss-making); ~175x forward P/E |
+| EV/Revenue | ~3.4x | ~$10B EV / $1.1B FY26 guide; ~5x FY27E ($1.8-2.0B) |
 | Revenue Growth (CFY) | +128.3% | FY25 $455.7M → FY26E $1.1B; +128% YoY |
 | Gross Margin (Q1 2026) | 29.2% non-GAAP | Flat YoY despite 51% revenue growth; margin not scaling |
 | Q2 2026 GM Guide | 29-30% non-GAAP | Persistent flat margin signal |
-| FCF Yield | -30.5% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
+| FCF Yield | -31.0% | -$25-30M annualized FCF; cumulative -$301M FCF over 10 years |
 | ROIC NTM | -22.1% | Highly negative; among worst in vault portfolio |
 | FY26 Revenue Guide | >$1.1B | Raised from prior; assumes Microsoft + Amazon + Oracle ramping |
 | FY26 Non-GAAP OI Guide | >$140M | Implies ~12.5% blended OM; below bull case 18-22% |
@@ -363,3 +363,6 @@ HIGH quarterly sales leg met, margin leg missed. Q2 GAAP gross margin of 27.7% b
 
 ### 2026-12-23
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]: anonymous P Equity expert call, held 26 Nov 2026, published 11 Dec 2026, unverified channel colour: AWS named, agreement described as non-binding (points to ceiling-allocation on the Amazon OQ), Q4 ~20% of original capacity target, 800G ramp 40k→150–160k→>400k/quarter — ⚡ HIGH leg #2 touched, not met; conviction unchanged (low).
+
+### 2026-12-31
+- Numbers refresh: 4 metrics updated (4 FMP), 1 material. EV/Revenue ~12.8x→~3.4x (-73.1%). Snapshot: [[_Archive/Snapshots/AAOI - Applied Optoelectronics (pre-numbers 20261231-013433)]]

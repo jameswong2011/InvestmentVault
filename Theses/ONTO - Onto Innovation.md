@@ -7,7 +7,7 @@ conviction: medium
 sector: Advanced Semi Metrology
 ticker: ONTO
 source: Onto Innovation Q1 2026 results (8-K + earnings call, May 5 2026) + FY2025/FY2024 results + vault synthesis ([[Macro & Technology/CoWoS-to-CoPoS Panel-Level Packaging Transition]], [[Sectors/Advanced Semi Metrology]], [[Theses/KLA - KLA Corporation]]); web research 2026-06-22
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 6207
 ---
 > [!question] 2026-06-22 → Addressed 2026-06-22
@@ -122,9 +122,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 |:---|:---|:---|
 | Market Cap | ~$8.3B | ~$336/share (Jun 18 2026); +174% over 12 months |
 | Enterprise Value | ~$15.75B | Net cash ~$850M, $0 long-term debt |
-| EV/Revenue | ~13.5x | On >$1.3B 2026E / $1.005B FY2025 |
+| EV/Revenue | ~7.1x | On >$1.3B 2026E / $1.005B FY2025 |
 | Forward P/E | ~19.9x | On ~$7.22 2026E non-GAAP EPS |
-| Trailing P/E | ~112.1x | P/E ~326% above 5-yr median; +174% 1-yr move |
+| Trailing P/E | ~55.0x | P/E ~326% above 5-yr median; +174% 1-yr move |
 | Revenue Growth | +1.8% | $987M (FY24) → $1.005B (FY25, digestion) → >$1.3B (FY26E) |
 | Gross Margin | ~51.7% | Guided 56-56.5% Q2; GAAP down from 53.7% YoY |
 | Operating Margin | 16.1% | +50bp/qtr trajectory |
@@ -330,3 +330,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Onto Innovation Q3 results: separated record inspection demand and company backlog from panel-specific qualification — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 2 material. Trailing P/E ~112.1x→~55.0x (-50.9%). Snapshot: [[_Archive/Snapshots/ONTO - Onto Innovation (pre-numbers 20261231-013433)]]

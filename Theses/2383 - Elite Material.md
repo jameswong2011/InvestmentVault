@@ -8,7 +8,7 @@ sector: Copper-Clad Laminate & PCB Materials
 ticker: 2383
 fmp_symbol: 2383.TW
 source: Web research 2026-06-10 (Digitimes, TrendForce, TSPA Semiconductor, Tom's Hardware, sell-side via stockanalysis/Simply Wall St); see Related Research
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 15776
 ---
 > [!question] 2026-06-10 → Addressed 2026-06-10
@@ -160,13 +160,13 @@ Group figures combine [FY25](https://www.emctw.com/upload/media/New_Investors/Fi
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | NT$3,185 | FMP [local close](https://finance.yahoo.com/quote/2383.TW/history/), 28 December 2026 (2383.TW) |
-| Market Cap | NT$1.141tn | 358.321m issued at September, not the diluted earnings denominator |
-| EV/Revenue | 6.96× | NT$1.156tn EV over NT$166.15bn trailing sales. NT$44.28bn September loans less NT$29.68bn cash; before leases |
-| Revenue Growth | +103.7% YoY | Nine months NT$141.23bn vs NT$69.33bn; [January–November](https://www.emctw.com/upload/media/New_Investors/Financial_Information/Monthly_Revenue/EN/2026_Monthly_revenue_EN11.pdf) NT$192.21bn |
-| Gross Margin | 33.6% | NT$55.81bn trailing gross profit, 37.7% in Q3 |
+| Stock Price | NT$3,415 | FMP [local close](https://finance.yahoo.com/quote/2383.TW/history/), 28 December 2026 (2383.TW) |
+| Market Cap | NT$1.224tn | 358.321m issued at September, not the diluted earnings denominator |
+| EV/Revenue | 7.46× | NT$1.156tn EV over NT$166.15bn trailing sales. NT$44.28bn September loans less NT$29.68bn cash; before leases |
+| Revenue Growth | +46.4% YoY | Nine months NT$141.23bn vs NT$69.33bn; [January–November](https://www.emctw.com/upload/media/New_Investors/Financial_Information/Monthly_Revenue/EN/2026_Monthly_revenue_EN11.pdf) NT$192.21bn |
+| Gross Margin | 33.4% | NT$55.81bn trailing gross profit, 37.7% in Q3 |
 | Operating Margin | 26.2% | NT$43.48bn trailing operating profit, 30.7% in Q3 |
-| FCF Yield | −0.09% | NT$18.63bn operating cash less NT$19.59bn equipment and NT$78m intangible purchases. Nine-month cash after equipment alone was negative NT$4.59bn |
+| FCF Yield | −0.11% | NT$18.63bn operating cash less NT$19.59bn equipment and NT$78m intangible purchases. Nine-month cash after equipment alone was negative NT$4.59bn |
 | Receivables | NT$82.82bn gross | [99.5% not yet due](https://www.emctw.com/upload/media/New_Investors/Financial_Information/Quarterly_Results/Consolidated/EN/2026/2026Q3.pdf#page=16); the NT$44.07bn nine-month cash absorption ties up capital; it does not measure interest expense or credit losses |
 | Capacity | 5.85m → 9.00m sheets/month | [2026 to 2027 plan](https://www.emctw.com/upload/media/New_Investors/Financial_Information/Presentation_Materials/EN/115/Investor%20Conference%20Presentation_20261028%20final%20EN.pdf#page=13), 2.70m of 3.15m additions at Kunshan, Zhongshan and Huangshi |
 
@@ -355,3 +355,6 @@ At the December sales release compare the month with NT$9.90bn needed just to ma
 
 ### 2026-12-29
 - Regional re-underwrite: NT$98.6bn expansion budget against 41% nine-month cash conversion — conviction unchanged, receivables largely current but capacity returns untested.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 1 material. Revenue Growth +103.7% YoY→+46.4% YoY (-57.28pp). Snapshot: [[_Archive/Snapshots/2383 - Elite Material (pre-numbers 20261231-013433)]]

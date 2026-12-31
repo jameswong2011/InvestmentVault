@@ -8,7 +8,7 @@ sector: Hobby & Tabletop Gaming
 ticker: GAW
 fmp_symbol: GAW.L
 source: Vault research synthesis + web search (investor.games-workshop.com, License Global, Spikey Bits, Collider, Stockopedia, Bell of Lost Souls)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 12473
 ---
 
@@ -144,7 +144,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Share Price | £14,940.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
+| Share Price | £14,850.00 | ~19% off 52-wk high (£235); 52-wk return +36% |
 | Market Cap | £4.9B | FTSE 100 constituent |
 | FY2024/25 Revenue | £617.5M | +17.5% YoY |
 | H1 FY2025/26 Revenue | £332.1M | +34% YoY (record half-year) |
@@ -155,7 +155,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | ROCE | 73.7% | Among highest of any public company |
 | ROE | 67.9% | |
 | Operating Cash Flow / Net Income | ~126% | Exceptional earnings quality |
-| Trailing P/E | 28.8x | Near top of 5yr range 18.5–32.2x (avg 25.8x) |
+| Trailing P/E | 23.8x | Near top of 5yr range 18.5–32.2x (avg 25.8x) |
 | Stores | 570 | Net +22 in FY2024/25; ~35 net new p.a. |
 | Trade Partners | 8,100 | +900 new accounts |
 | My Warhammer Users | 735K | Up 30% from 565K |
@@ -330,3 +330,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Games Workshop 8 December trading update: anchored the earnings multiple to reported diluted EPS and removed assumed licensing acceleration — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Trailing P/E 28.8x→23.8x (-17.2%). Snapshot: [[_Archive/Snapshots/GAW - Games Workshop (pre-numbers 20261231-013433)]]

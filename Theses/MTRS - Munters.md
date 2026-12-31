@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: MTRS
 source: https://x.com/aleabitoreddit/status/2094027369648681284
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # MTRS - Munters
@@ -106,10 +106,10 @@ Listing currency SEK (Nasdaq Stockholm: MTRS). USD figures use MarketScreener's 
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Share price | $138.65 | Close 28 Aug 2026; 52w SEK 109.80–212.40; YTD −1.4%; 1Y +31% |
-| Market cap | ~SEK25.3bn | SEK133.50 on 7 December × 182.54m shares; Swedish kronor, not US dollars. |
+| Market cap | ~SEK25.9bn | SEK133.50 on 7 December × 182.54m shares; Swedish kronor, not US dollars. |
 | Enterprise value | SEK 37.35B | Net debt MSEK 6,684 at Q2; leverage 3.2x adj. EBITDA vs 1.5–2.5 ambition |
-| EV/Revenue | 2.08x | TTM sales MSEK 14,777; 2026E consensus ~MSEK 17.2B |
-| P/E | 47.5x | Street prices a 2027 earnings doubling (EPS ~5.5 → ~10); TTM EPS SEK 2.77–2.78 |
+| EV/Revenue | 2.14x | TTM sales MSEK 14,777; 2026E consensus ~MSEK 17.2B |
+| P/E | 48.9x | Street prices a 2027 earnings doubling (EPS ~5.5 → ~10); TTM EPS SEK 2.77–2.78 |
 | Revenue growth | -4.8% | DCT Q2 sales −11% (−8% org.) against orders +246%; FX −2% on Q2 sales, −7% on orders |
 | Gross margin | 28.7% | Down from 32.7% Q2-25 and 35.3% FY2024; mix + ramp + tariff |
 | Adj. EBITA margin | 11.0% Q2 / 11.3% LTM | DCT 11.3% Q2 vs 21.0% prior; AirTech improved; FY2025 group 12.7% |
@@ -248,3 +248,6 @@ Q3 missed both the 30% growth pace and 18% DCT margin for HIGH; Q3 is one weak p
 
 ### 2026-12-09
 - Q3 DCT orders surged while margin fell to 9.7% — weakened operating evidence; low conviction retained pending Q4.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: EV/Revenue 2.08x→2.14x (+2.9%). Used FMP symbol MTRS.ST because MTRS returned no data or a different company; fmp_symbol: may need a manual override. Snapshot: [[_Archive/Snapshots/MTRS - Munters (pre-numbers 20261231-013433)]]

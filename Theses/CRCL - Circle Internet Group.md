@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: Blockchain & Stablecoins
 ticker: CRCL
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 20576
 ---
 
@@ -271,8 +271,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| **Stock Price** | $46.59 | April 14, 2026; IPO at $31 (June 5, 2025) |
-| **Market Cap** | ~$12.0B |  |
+| **Stock Price** | $45.93 | April 14, 2026; IPO at $31 (June 5, 2025) |
+| **Market Cap** | ~$11.8B |  |
 | **EV/Revenue (FY25)** | ~7.8x | On $2.7B revenue |
 | **P/S (TTM)** | ~11.2x | vs peer average 10.3x |
 | **FY2025 Revenue** | $2.7B | +64% YoY |
@@ -488,3 +488,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Circle Q3 earnings release: removed token-presale recognition from the recurring monetisation case — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: **Market Cap** ~$12.0B→~$11.8B (-1.8%). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261231-013433)]]

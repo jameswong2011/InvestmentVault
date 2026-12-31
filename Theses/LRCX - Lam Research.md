@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Capital Equipment
 ticker: LRCX
 source: Synthesis of Q3 FY26 print (2026-04-22), 2025 Investor Day, multi-source vault research, primary web research
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3483
 ---
 
@@ -113,14 +113,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | ~$225B | Spot ~$207/share, ~1.25B shares post-split |
-| EV/Revenue | ~9.8x | As of 2026-12-02: EV ~$255B (cash $7.45B vs debt $3.7B) on TTM revenue $26.1B to Sep 2026 (FY26 $23.2B); FY27 cons. ~$35B |
+| Market Cap | ~$227B | Spot ~$207/share, ~1.25B shares post-split |
+| EV/Revenue | ~8.5x | As of 2026-12-02: EV ~$255B (cash $7.45B vs debt $3.7B) on TTM revenue $26.1B to Sep 2026 (FY26 $23.2B); FY27 cons. ~$35B |
 | Revenue Growth | +26.0% YoY | Above 5-yr average; raised CY26 WFE forecast to $140B |
-| Gross Margin | ~51.0% | Q3 FY26 above guide; 2028 IDay target 50% |
+| Gross Margin | ~51.1% | Q3 FY26 above guide; 2028 IDay target 50% |
 | FCF Yield | ~2.9% | FCF ~$4.9B trailing; capex light |
-| Forward P/E | ~18.6x | +13% above 5Y average ~19x (NTM FY27 $9.38; LTM ~36x) |
+| Forward P/E | ~18.8x | +13% above 5Y average ~19x (NTM FY27 $9.38; LTM ~36x) |
 | Beta | 1.78 | Reflects historical memory-cycle exposure; thesis argues for compression to 1.4-1.5 with 50/50 mix |
-| Dividend Yield | ~0.66% | $1.15B FY25; 12% CAGR over 5 years |
+| Dividend Yield | ~0.65% | $1.15B FY25; 12% CAGR over 5 years |
 | Buyback | $3.85B FY26 | FY25 $3.31B; $1.0B in the Sep 2026 quarter; new $25B authorisation (5 Nov 2026) on top of ~$3B remaining, as of 2026-12-03; long-term target 85% of FCF returned |
 
 ## Management and culture
@@ -410,6 +410,7 @@ The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previousl
 - [[Research/2026-12-24 - 000660 MU LRCX AMAT - China Warns of Countermeasures to S.6088 and NDRC Checks CXMT YMTC DUV Inventory - news]] — VLSI Korea 23 Dec: S.6088 passed Senate (20 Dec) & House 331-0 (21 Dec, signing unconfirmed as of 23 Dec KST); MOFCOM warned 22 Dec of countermeasures (unnamed); unconfirmed FT report of NDRC DUV/spare-parts check at CXMT/YMTC
 - [[Research/2026-12-25 - NBIS 000660 NVDA - SemiAnalysis Sees Southeast Asia GPUs Forced to Market under Export Bill - news]] — Longbridge/Wallstreetcn 24 Dec relaying SemiAnalysis (second-hand): 25–50% of ~362K Nvidia GPUs at 13 Southeast Asian sites may reach the open market in Q1 2027, related quotes 15–30% below new builds; allied equipment vendors more exposed than US peers
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]] — Reported ASML DUV purchase adds equipment spending without establishing incremental memory output.
 
 ## Log
 ### 2026-12-25
@@ -767,3 +768,7 @@ The Q1 FY27 mix was about 46% foundry/logic, not a continuation of the previousl
 
 ### 2026-12-27
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: context only: a lapse would slow tool deliveries to Wuxi, Dalian and Xi'an; no revenue figure given — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 5 metrics updated (5 FMP), 0 material. Largest Δ: EV/Revenue ~9.8x→~8.5x (-12.9%). Snapshot: [[_Archive/Snapshots/LRCX - Lam Research (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]: Log-only; indirect context only: complementary deposition and etch demand depends on whether the scanners equip new lines. — conviction unchanged (high).

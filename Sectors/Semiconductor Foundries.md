@@ -124,6 +124,10 @@ Most advanced process 22/28nm. Q3 2026: 22/28nm = 35% of wafer revenue (37% in Q
 
 **Capability delta summary.** TSMC leads on platform breadth (2.5D + 3D + CPO), volume scale (10-15x competitor capacity), and pitch advance (SoIC-X 9µm vs Foveros Direct ~12µm). Intel leads only on backside power + packaging combination, but TSMC closes that with A16 backside power in late 2026. Samsung trails on every metric. The CoWoS bottleneck (line 132 macro shifts) is the single largest structural advantage in semicap today and is widening, not narrowing, through 2027.
 
+DRAM stacked directly on GPU compute dies would extend SoIC-type integration: TSMC already offers SoIC with custom DRAM and SRAM on AI chips and supplies SK hynix's HBM base dies [web: theinference.org]. SK hynix is reportedly preparing a 2027 sHBM prototype, Samsung can combine its own memory and foundry operations, and Intel was named alongside TSMC as a possible collaborator in an SK hynix job posting [1×: TrendForce via theinference.org]. TSMC could collect the integration margin without manufacturing DRAM; whether it does depends on SK hynix's 2027 bonding investments ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
+
+DRAM stacked directly on GPU compute dies would extend SoIC-type integration: TSMC already offers SoIC with custom DRAM and SRAM on AI chips and supplies SK hynix's HBM base dies [web: theinference.org]. SK hynix is reportedly preparing a 2027 sHBM prototype, Samsung can combine its own memory and foundry operations, and Intel was named alongside TSMC as a possible collaborator in an SK hynix job posting [1×: TrendForce via theinference.org]. TSMC could collect the integration margin without manufacturing DRAM; whether it does depends on SK hynix's 2027 bonding investments ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
+
 ### Process architecture divergence — RibbonFET / nanosheet GAA / backside power at the leading edge
 
 | Vendor | 2nm-class node | Transistor architecture | Backside power | High-NA EUV strategy | Cell density (MTr/mm² claimed) |
@@ -325,6 +329,7 @@ TSMC’s [4 December Arizona ceremony](https://pr.tsmc.com/japanese/news/3358) w
 - [[Research/2026-12-21 - 000660 SK Hynix - HBM Triples in 2027 as Sold-Out Micron Leaves Overflow - News]]
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Log
 
@@ -529,3 +534,6 @@ TSMC’s [4 December Arizona ceremony](https://pr.tsmc.com/japanese/news/3358) w
 
 ### 2026-12-30
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: IDC forecasts record 2027 semiconductor revenue driven mainly by memory. Updated §Competitive dynamics.
+
+### 2026-12-31
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided. Updated §Product level analysis.

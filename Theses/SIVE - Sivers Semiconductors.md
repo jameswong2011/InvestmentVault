@@ -8,7 +8,7 @@ sector: Optical Networking & Photonics
 ticker: SIVE
 fmp_symbol: SIVE.ST
 source: Multi-source synthesis (Sivers press releases, semiconductor-today, Morningstar, Stockanalysis, Simply Wall Street, ad-hoc-news, semiconductor-today, GlobalEquityBriefing, semianalysis, web research May 2026)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4747
 ---
 
@@ -133,10 +133,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Equity value sensitivity, excluding treasury | ~SEK4.23bn | SEK12.29 on 7 Dec × (356.74m ordinary shares issued less 12.87m held by the group at 30 Sep); no USD conversion or assumption about subsequent issuance |
-| EV/Revenue (TTM) | ~35.9x | SEK 9.27B mcap / SEK 270.9m TTM sales. FY25 restated in the Q2 report as SEK 302.8m (was 306.6m in the May thesis). Debt-free from August. [web: stockanalysis.com] [IR] |
+| EV/Revenue (TTM) | ~16.9x | SEK 9.27B mcap / SEK 270.9m TTM sales. FY25 restated in the Q2 report as SEK 302.8m (was 306.6m in the May thesis). Debt-free from August. [web: stockanalysis.com] [IR] |
 | Revenue Growth | +24.7% YoY | Q2 SEK 53.8m (61.4); H1 SEK 115.6m (144.3). Product/HW +13% (+18% FX). Photonics Q2 -8% / H1 -23%; Wireless Q2 -14% / H1 -19%. Pipeline $1.2bn July, +268% vs YE25, non-binding 2026-2030. [IR] |
-| Gross Margin | 41.5% | Gross profit SEK -19.7m on SEK 53.8m (COGS 73.4). Social-security remeasurement SEK 42.9m sits in opex, so this is not just an option-charge artefact. Adj. EBITDA SEK -35.5m (-20.9). [IR] |
-| FCF Yield | -6.2% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
+| Gross Margin | 61.9% | Gross profit SEK -19.7m on SEK 53.8m (COGS 73.4). Social-security remeasurement SEK 42.9m sits in opex, so this is not just an option-charge artefact. Adj. EBITDA SEK -35.5m (-20.9). [IR] |
+| FCF Yield | -6.0% | Q2 OCF SEK -70.0m; H1 -119.2m. June 30 cash SEK 62.7m, then July SEK 700m directed issue + $12m convert; residual $5m term loan repaid August, debt-free. Share count ~296m → ~339m (~15%). [IR] [web: stockanalysis.com] |
 
 ## Management and culture
 
@@ -365,3 +365,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Sivers Q3 segment report: flagged two consecutive Photonics revenue declines under CLOSE and a missed Q3 HIGH milestone — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 2 material. Gross Margin 41.5%→61.9% (+20.38pp). Snapshot: [[_Archive/Snapshots/SIVE - Sivers Semiconductors (pre-numbers 20261231-013433)]]

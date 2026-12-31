@@ -8,7 +8,7 @@ sector: MLCC & Power Semiconductors
 ticker: 6976
 fmp_symbol: 6976.T
 source: Taiyo Yuden IR (FY2026 results 8 May 2026 + Q1 FY2027 5 Aug 2026 guidance raise) + multi-source web research 2026-08-14; vault MLCC coverage
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 18711
 ---
 > [!question] 2026-08-14 → Addressed 2026-08-14
@@ -79,13 +79,13 @@ Fiscal years below are named for the March closing date. Cash flow includes rece
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥7,499 | FMP [local close](https://finance.yahoo.com/quote/6976.T/history/), 28 December 2026 (6976.T) |
-| Market Cap | ~¥1.008tn | ¥7,499 (FMP, 28 Dec) × ~134.35m shares, [September ex-treasury 133.13m plus 1.22m delivered on October conversions](https://pdf.irpocket.com/C6976/xoA3/DnNg/pZTB/da6Z.pdf); later movements excluded. |
+| Stock Price | ¥7,694 | FMP [local close](https://finance.yahoo.com/quote/6976.T/history/), 28 December 2026 (6976.T) |
+| Market Cap | ~¥1.002tn | ¥7,499 (FMP, 28 Dec) × ~134.35m shares, [September ex-treasury 133.13m plus 1.22m delivered on October conversions](https://pdf.irpocket.com/C6976/xoA3/DnNg/pZTB/da6Z.pdf); later movements excluded. |
 | EV/Revenue | 2.67× TTM | Approximate EV ¥1.023tn / ¥383.75bn sales. On ¥436bn annual guidance, 2.35×. |
-| Revenue Growth | +16.0% YoY | [Six months to September](https://pdf.irpocket.com/C6976/xoA3/DnNg/pZTB/da6Z.pdf) ¥206.03bn; full-year guidance +22.7%. |
-| Gross Margin | 24.7% | TTM to September, ¥94.62bn gross profit; September half 25.4%. |
+| Revenue Growth | +4.1% YoY | [Six months to September](https://pdf.irpocket.com/C6976/xoA3/DnNg/pZTB/da6Z.pdf) ¥206.03bn; full-year guidance +22.7%. |
+| Gross Margin | 24.6% | TTM to September, ¥94.62bn gross profit; September half 25.4%. |
 | FCF Yield | 3.12% | TTM ¥64.45bn CFO less ¥33.03bn fixed-asset purchases, including the benefit of customer advances; [March accounts](https://pdf.irpocket.com/C6976/Kdx3/m9oJ/vIvF.pdf) plus [interim less comparator](https://pdf.irpocket.com/C6976/xoA3/DnNg/pZTB/da6Z.pdf). |
-| Operating Margin | 7.6% | TTM ¥29.17bn profit; 11.9% in the September quarter and 12.4% on March 2027 guidance. |
+| Operating Margin | 7.5% | TTM ¥29.17bn profit; 11.9% in the September quarter and 12.4% on March 2027 guidance. |
 | Trailing / Forward P/E | 57.9× / 28.8× | Equity / TTM attributable profit ¥17.40bn; price / March 2027 issuer EPS ¥260.51, not rolling consensus. |
 | Net Debt | ~¥15.9bn | September ¥135.22bn debt including convertible bonds less ¥113.99bn cash and deposits; adjusted only for ¥5.33bn nominal converted in October. |
 | ROE / ROIC | 4.5% / 3.0% | [Year to March 2026, issuer definitions](https://pdf.irpocket.com/C6976/xoA3/DnNg/lBxc/RJpo.pdf); no annualisation of the September quarter. |
@@ -249,3 +249,6 @@ The tests below use the capacitor order series, not the company-wide series. We 
 
 ### 2026-12-29
 - Regional re-underwrite: customer receipts explain all first-half operating cash growth; in-house materials development verified — conviction unchanged, post-expansion margin remains untested.
+
+### 2026-12-31
+- Numbers refresh: 5 metrics updated (5 FMP), 1 material. Revenue Growth +16.0% YoY→+4.1% YoY (-11.93pp). Left unchanged (no usable FMP data): FCF Yield. Snapshot: [[_Archive/Snapshots/6976 - Taiyo Yuden (pre-numbers 20261231-013433)]]

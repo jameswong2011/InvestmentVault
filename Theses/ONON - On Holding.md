@@ -7,7 +7,7 @@ conviction: medium
 sector: Athletic Footwear & Apparel
 ticker: ONON
 source: '[[Research/2026-07-14 - ONON - On Holding Business Breakdown - deep-dive.md]] + On Q4/FY2025 (2026-03-03) and Q1 2026 (2026-05-12) results'
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # ONON - On Holding
@@ -93,11 +93,11 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$9.3B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
+| Market Cap | ~$9.6B | ~$37/sh, mid-Jul 2026; 52-wk range $31.41–$54.72; consensus PT ~$57-58 (range $43–85) |
 | EV/Revenue | ~2.3x | Net cash ~CHF 1.0B (~$1.2B), debt-free → EV ~$11.3B; FY26E rev ≥CHF 3.44B |
 | Revenue Growth | +30.0% | Reported held back by strong CHF / weak USD |
 | Gross Margin | 66.7% | After absorbing a 20% Vietnam→US tariff ($70M in Q1) |
-| FCF Yield | ~5.0% | Adj EBITDA margin 21.0% Q1 (18.8% FY2025); fwd P/E ~21-25x; EV/EBITDA ~16x |
+| FCF Yield | ~4.9% | Adj EBITDA margin 21.0% Q1 (18.8% FY2025); fwd P/E ~21-25x; EV/EBITDA ~16x |
 
 ## Management and culture
 
@@ -220,3 +220,6 @@ The >25% two-quarter HIGH growth test was not met; Q3 is one sub-20% quarter for
 
 ### 2026-12-09
 - Q3 cc growth slowed below 20%; only one qualifying quarter — weakened growth evidence, conviction unchanged pending full-price repeat demand.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Market Cap ~$9.3B→~$9.6B (+3.1%). Snapshot: [[_Archive/Snapshots/ONON - On Holding (pre-numbers 20261231-013433)]]

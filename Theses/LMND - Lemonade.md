@@ -7,7 +7,7 @@ conviction: medium
 sector: Insurtech & Digital Insurance
 ticker: LMND
 source: Q3 2026 shareholder letter (SEC 8-K, 5 Nov 2026); Q3 2026 earnings call transcript (6 Nov 2026); Lemonade Investor Day 2026 transcript; Q3 2026 10-Q; stockanalysis.com market data (23 Nov 2026)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # LMND - Lemonade
@@ -99,7 +99,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | $3.45B | $37.15 × 77.92M shares, 23 Nov 2026; 52-week range $35.20 to $99.90, trading within 6% of the low; beta 1.95 |
+| Market Cap | $3.31B | $37.15 × 77.92M shares, 23 Nov 2026; 52-week range $35.20 to $99.90, trading within 6% of the low; beta 1.95 |
 | EV/Revenue | 1.54x FY26E (2.3x on market cap) | EV ≈ $1.90B netting $1.2B cash and investments against ~$206M debt, which overstates free cash because ~$350M is regulatory surplus and most of the balance backs unearned premium and loss reserves; market-cap/revenue of 2.3x FY26E ($1,233M) is the more honest framing |
 | Revenue Growth | +73% y/y (Q3); +34% IFP | The 73% is substantially the quota-share step-down from ~20% to ~18% converting ceded into retained premium; IFP at 34% is the demand rate and gross profit at 48% is the economic rate |
 | Gross Margin | 47.9% | $118.1M gross profit on $336.1M revenue; adjusted gross profit $120.5M, +49% y/y |
@@ -213,3 +213,6 @@ The 86% retention clears the 85% test on the latest observation, not the paired 
 
 ### 2026-12-09
 - Underwriting review: retention currently clears one hurdle; credit-financed acquisition cash and pet loss ratio still gate upside — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Market Cap $3.45B→$3.31B (-4.2%). Snapshot: [[_Archive/Snapshots/LMND - Lemonade (pre-numbers 20261231-013433)]]

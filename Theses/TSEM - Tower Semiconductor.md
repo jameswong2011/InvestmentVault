@@ -7,7 +7,7 @@ conviction: low
 sector: Semiconductor Foundries
 ticker: TSEM
 source: https://towersemi.com/2026/05/13/05132026/
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # TSEM — Tower Semiconductor
@@ -161,7 +161,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |---|---:|---|
 | Diluted equity-value proxy | ~$14.3bn | $124.99 on 8 December × ~114m quarterly diluted shares inferred from adjusted earnings; not a fresh basic-share count. |
-| EV/Revenue | ~15.3x | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
+| EV/Revenue | ~7.9x | EV estimated at ~$24.5B using FY2025 cash + deposits less debt; 2026E revenue of ~$1.85B is a thesis estimate |
 | Revenue Growth | +9.1% YoY | FY2025 revenue was $1.566B, +9% YoY; Q2 midpoint is a record $455M |
 | Gross Margin | 29.7% | 23.2% FY2025; management's 2028 model targets 40% with 59% incremental gross margin |
 | FCF Yield | 1.7% | FY2025 OCF $395.5M less net capex $436.5M; Q1 excludes the increase in customer advances before subtracting $156M capex |
@@ -388,3 +388,6 @@ The >$25bn equity-value limb for LOW is not met at the December close on this sh
 
 ### 2026-12-23
 - [[Research/2026-12-11 - NVDA AAOI LITE COHR TSEM - P Equity Expert Call AI Optical Interconnects NPO OCS - deep-dive]]: anonymous P Equity expert call, held 26 Nov 2026, published 11 Dec 2026, unverified channel colour: Tower 12-inch line not yet in formal volume production, Innolight + Eoptolink ~65% of Tower SiPh PIC capacity, FCC exposure on those customers — supports SiPh demand, sharpens Insight #4 concentration risk; no trigger touched; conviction unchanged (low).
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 1 material. EV/Revenue ~15.3x→~7.9x (-48.2%). Snapshot: [[_Archive/Snapshots/TSEM - Tower Semiconductor (pre-numbers 20261231-013433)]]

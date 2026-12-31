@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: TOTO
 fmp_symbol: 5332.T
 source: TOTO Ltd. FY3/2025 Integrated Report + IR briefings (https://jp.toto.com/en/ir/); Nikkei Asia coverage on Ceramics segment; Trendforce ESC supplier coverage 2024–2025
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 ## Summary
@@ -100,10 +100,10 @@ Group figures combine [March 2026 annual accounts](https://fs2.magicalir.net/tdn
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥5,195 | FMP [local close](https://finance.yahoo.com/quote/5332.T/history/), 28 December 2026 (5332.T) |
-| Market Cap | ~¥846.5bn | 164.455m September shares outside treasury less [1.518m repurchased in November](https://fs2.magicalir.net/tdnet/2026/5332/20261201589673.pdf), no other movements assumed |
+| Stock Price | ¥5,218 | FMP [local close](https://finance.yahoo.com/quote/5332.T/history/), 28 December 2026 (5332.T) |
+| Market Cap | ~¥858.1bn | 164.455m September shares outside treasury less [1.518m repurchased in November](https://fs2.magicalir.net/tdnet/2026/5332/20261201589673.pdf), no other movements assumed |
 | EV/Revenue | 1.02× | ¥764.2bn over ¥752.74bn trailing sales; September cash and deposits ¥115.13bn less borrowings ¥24.56bn and pro forma buyback cost ¥8.35bn, before leases |
-| Revenue Growth | +4.4% YoY | September half ¥364.68bn against ¥349.37bn, group operating profit ¥25.18bn vs ¥20.78bn |
+| Revenue Growth | +1.8% YoY | September half ¥364.68bn against ¥349.37bn, group operating profit ¥25.18bn vs ¥20.78bn |
 | Gross Margin | 36.0% | ¥271.21bn trailing gross profit, operating margin 7.7% on ¥58.16bn operating profit |
 | FCF Yield | 1.65% | Trailing ¥54.87bn operating cash less ¥34.83bn PP&E and ¥6.08bn intangible purchases, before sales of investment securities |
 | Price / guidance | 18.6× | ¥279.71 EPS for March 2027; ¥120 dividend, 2.31% gross yield |
@@ -269,3 +269,6 @@ An earlier equipment maker decision to qualify another supplier could make this 
 
 ### 2026-12-29
 - Regional re-underwrite: ceramics margins 40.6% and ~49.6% clear the 35% test — conviction unchanged, catch-up shipments flatter the second quarter.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Revenue Growth +4.4% YoY→+1.8% YoY (-2.61pp). Left unchanged (no usable FMP data): FCF Yield. Snapshot: [[_Archive/Snapshots/5332 - TOTO Ltd (pre-numbers 20261231-013433)]]

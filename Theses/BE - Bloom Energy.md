@@ -7,7 +7,7 @@ conviction: low
 sector: Data Center Power & Cooling
 ticker: BE
 source: "Synthesis — [[Website/2026-07-29 - Sustainability of AI Capex]] + BE Q2 2026 earnings/10-Q + Brookfield/Oracle/AEP deal disclosures + Hunterbrook short report (2026-07-08) + web research (2026-07-29)"
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4526
 ---
 > [!question] 2026-08-16 → Addressed 2026-08-16
@@ -222,12 +222,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$61.2B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
-| EV/Revenue | ~27.0x | EV ~$50–54B (net debt roughly neutral); FY26E rev ~$4B; TTM ~$3.1B |
+| Market Cap | ~$63.0B | ~$160 pre-Q2 close (Jul-28, ~$45.5B) → +~10% after-hours on Q2 beat (~$50–54B); peaked ~$300 Jun-2026. **Extreme volatility; `/numbers` refresh due** |
+| EV/Revenue | ~16.5x | EV ~$50–54B (net debt roughly neutral); FY26E rev ~$4B; TTM ~$3.1B |
 | Revenue Growth | +37.3% YoY | FY25 $2.02B → FY26E $4.4–4.6B guide (raised again at Q3, Oct-2026 [1×: blockspace.media]; prior $3.9–4.2B) |
 | Gross Margin | ~32.3% | Install segment negative; product margin flattered by PPA deconsolidation |
 | FCF Yield | ~0.7% | Q2'26 FCF $175M; FY25 OCF $272M reported (bears: ~-$82M ex-SBC) |
-| Forward P/E | ~64.7x | FY26 non-GAAP EPS guide $3.10–3.40 (raised at Q3, Oct-2026 [1×: blockspace.media]; prior $2.55–2.85; multiple not recomputed); GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
+| Forward P/E | ~39.7x | FY26 non-GAAP EPS guide $3.10–3.40 (raised at Q3, Oct-2026 [1×: blockspace.media]; prior $2.55–2.85; multiple not recomputed); GAAP still loss-making (24-yr history, $3.99B accum. deficit) |
 | Price/Book | ~50–55x | Book ~$2.75/sh; ~293M shares (+36% over 3yr — dilution) |
 
 ## Management and culture
@@ -448,3 +448,6 @@ No verified audited >$3bn RPO plus repeat Tier-IV order in the cited results; th
 
 ### 2026-12-11
 - [[Research/2026-12-10 - NBIS ANT - Nscale and Anyscale End Acquisition Talks Construction Paused at Anthropic Monarch Campus - news]]: Monarch used Caterpillar gensets; BE traded lower on sentiment only — no direct read — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 2 material. EV/Revenue ~27.0x→~16.5x (-38.8%). Snapshot: [[_Archive/Snapshots/BE - Bloom Energy (pre-numbers 20261231-013433)]]

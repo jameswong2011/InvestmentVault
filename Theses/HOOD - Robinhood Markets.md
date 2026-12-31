@@ -7,7 +7,7 @@ conviction: medium
 sector: Retail Brokerage & Fintech Platforms
 ticker: HOOD
 source: Robinhood Q2 2026 earnings (reported 2026-07-29, investors.robinhood.com) + Q1 2026 / FY2025 releases, sell-side coverage, and web research 2026-08-04
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # Robinhood Markets (HOOD): A Cyclical Trading App Repricing as a Platform-Asset Compounder
@@ -112,7 +112,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Approximate equity value | ~$62.4bn | $69.38 on 8 Dec × ~899m historical shares; not a fresh diluted share count. |
-| EV/Revenue | ~24.4x | EV ~$79.3B (net of $5.4B cash, +$2.17B LT debt); FY25 rev $4.5B, FY26E ~$5.2B |
+| EV/Revenue | ~14.6x | EV ~$79.3B (net of $5.4B cash, +$2.17B LT debt); FY25 rev $4.5B, FY26E ~$5.2B |
 | Revenue Growth | +51.6% YoY | FY2025 +53% ($2.95B→$4.5B); Q2'26 transaction +44%, NII +9%, other +54% |
 | Gross Margin | Not comparable | Brokerage revenues and funding costs do not map to a manufacturer’s gross margin; compare net interest yield, transaction economics and operating earnings instead. |
 | Cash yield | Not established | Net income / market capitalisation is earnings yield; brokerage customer cash and collateral movements complicate reported operating cash flow. |
@@ -265,3 +265,6 @@ October volume does not test the required quarter with transaction revenue down 
 
 ### 2026-12-09
 - Underwriting review: account growth and trading growth diverge; the through-cycle revenue test still needs a down quarter — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 1 material. EV/Revenue ~24.4x→~14.6x (-40.2%). Snapshot: [[_Archive/Snapshots/HOOD - Robinhood Markets (pre-numbers 20261231-013433)]]

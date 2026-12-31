@@ -8,7 +8,7 @@ sector: MLCC & Power Semiconductors
 ticker: 6981
 fmp_symbol: 6981.T
 source: Murata IR FY2026 results + multi-source web research 2026-05-15
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 15060
 ---
 
@@ -229,13 +229,13 @@ March year-ends. The enterprise valuation adjusts for announced repurchases on b
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥5,190 | FMP [local close](https://finance.yahoo.com/quote/6981.T/history/), 28 December 2026 (6981.T) |
-| Market Cap | ~¥9.35tn | ¥5,190 (FMP, 28 Dec) × 1,800.6m shares pro forma: [September](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx?cvid=20261030011056000000&la=en-us#page=2) ex-treasury 1,809.9m less [October](https://www2.jpx.co.jp/disc/69810/140120261109568909.pdf) and [November](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1207/2612-own-shares-j.ashx?cvid=20261207003432000000&la=ja-jp) purchases; excludes subsequent changes. |
-| EV/Revenue | 4.36× TTM | ¥8.80tn EV / ¥2.019tn sales; 3.89× on guided March 2027 sales. |
-| Revenue Growth | +20.8% YoY | [Six months to September](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx?cvid=20261030011056000000&la=en-us#page=3) sales ¥1,090.8bn; March 2027 guide ¥2,260bn (+23.4%). |
+| Stock Price | ¥5,291 | FMP [local close](https://finance.yahoo.com/quote/6981.T/history/), 28 December 2026 (6981.T) |
+| Market Cap | ~¥9.63tn | ¥5,190 (FMP, 28 Dec) × 1,800.6m shares pro forma: [September](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx?cvid=20261030011056000000&la=en-us#page=2) ex-treasury 1,809.9m less [October](https://www2.jpx.co.jp/disc/69810/140120261109568909.pdf) and [November](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1207/2612-own-shares-j.ashx?cvid=20261207003432000000&la=ja-jp) purchases; excludes subsequent changes. |
+| EV/Revenue | 4.50× TTM | ¥8.80tn EV / ¥2.019tn sales; 3.89× on guided March 2027 sales. |
+| Revenue Growth | +5.0% YoY | [Six months to September](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx?cvid=20261030011056000000&la=en-us#page=3) sales ¥1,090.8bn; March 2027 guide ¥2,260bn (+23.4%). |
 | Gross Margin | 44.2% | TTM to September; ¥892.7bn gross profit. September half alone 45.7%. |
-| Operating Margin | 18.0% | TTM ¥362.6bn operating profit; ¥520bn / 23.0% March 2027 guidance. |
-| FCF Yield | 2.25% | TTM ¥472.9bn operating cash less ¥262.5bn equipment and intangible purchases, [March annual](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/0430/25q4-e-fls.ashx?cvid=20260430013812000000&la=en-us#page=24) + [September interim less comparator](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx?cvid=20261030011056000000&la=en-us#page=15). |
+| Operating Margin | 19.8% | TTM ¥362.6bn operating profit; ¥520bn / 23.0% March 2027 guidance. |
+| FCF Yield | 2.40% | TTM ¥472.9bn operating cash less ¥262.5bn equipment and intangible purchases, [March annual](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/0430/25q4-e-fls.ashx?cvid=20260430013812000000&la=en-us#page=24) + [September interim less comparator](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx?cvid=20261030011056000000&la=en-us#page=15). |
 | P/E | 32.5× / 23.7× | Equity / TTM attributable profit ¥287.7bn; price / guided March 2027 EPS ¥218.80, not rolling consensus. |
 | ROIC | 16.6% | [Company post-tax forecast](https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/1030/26q2-e-fls.ashx?cvid=20261030011056000000&la=en-us#page=8) for March 2027, up from 13.9% in July; not the marginal return on the expansion. |
 | Net Cash | ~¥544bn | September ¥600.6bn cash less ¥2.6bn borrowing and ¥54.1bn October–November purchases only, excluding leases and other post-period cash flows. |
@@ -504,3 +504,6 @@ If margin instead returns to 15%, close to the [March 2026 actual of 15.4%](http
 
 ### 2026-12-29
 - Regional re-underwrite: rack-volume contribution corrected; embedded substrates shipping, March 2027 EPS guide implies 23.7× — conviction unchanged, repeat qualification and pricing after expansion are unproven.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 1 material. Revenue Growth +20.8% YoY→+5.0% YoY (-15.78pp). Snapshot: [[_Archive/Snapshots/6981 - Murata Manufacturing (pre-numbers 20261231-013433)]]

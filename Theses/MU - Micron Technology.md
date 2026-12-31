@@ -7,7 +7,7 @@ conviction: low
 sector: DRAM & HBM Memory
 ticker: MU
 source: "FQ3-26 8-K (24 Jun, period ended 28 May) + 16 Mar IR (HBM4 12H HVP) + Huang 1 Jun GTC Taipei qualification + vault research (Shanaka queue/rent, PhotonCap, Damnang 8-Hi, TSPA CXMT) + panel re-run 2026-08-13 (Round 1+2: Bull/Bear/Tech/Competition/Value Chain/Historian/Sentiment) replacing the morning draft"
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # MU - Micron Technology
@@ -103,7 +103,7 @@ US leg of the DRAM/NAND triopoly: design, fabricate, stack, sell memory as compo
 
 **2026-10-15 CXMT competitive colour (synced).** CNBC: CXMT claims progress on denser **4F²** cell architecture with a **server-memory product targeted by end-2026**; HSBC estimates CXMT global DRAM share ~**10%** (from ~4%). Market sold Micron −3.62% with SK/Samsung harder — perception of lead durability, not an HBM claim. Soft bear colour on commodity-server DRAM timing vs prior 2028–29 China-risk framing. Per [[Research/2026-10-15 - 000660 SNDK DRAM - CXMT 4F2 Server DDR5 End-2026 Stock Rout - news]].
 
-Sits in [[Sectors/DRAM & HBM Memory]] as the #3 DRAM name and the only liquid US listing in the HBM set. Competitive tension with [[Theses/000660 - SK Hynix]] is process hygiene, not a hedge: 000660's kill is Samsung >35% of Rubin. Game: two-player Korean first-wave allocation, not three-player catch-up. Samsung already has the dual-source slot. MU wait / don't dump. Growing pie ≠ peace.
+Sits in [[Sectors/DRAM & HBM Memory]] as the #3 DRAM name and the only liquid US listing in the HBM set. Competitive tension with [[Theses/000660 - SK Hynix]] is process hygiene, not a hedge: 000660's kill is Samsung >35% of Rubin. Game: two-player Korean first-wave allocation, not three-player catch-up. Samsung already has the dual-source slot. MU wait / don't dump. Growing pie ≠ peace. Counterpoint forecasts all suppliers other than SK hynix and Samsung holding a combined 23% of global HBM shipments in both 2026 and 2027, while Samsung takes share directly from SK hynix [1×: Counterpoint Research]. Its expectation that HBM3E still accounts for 56.3% of custom-ASIC HBM bits in 2028 gives Micron a large mature-generation market, though one in which buyers can compare cost per bit ([[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]). Micron places its vertical HBM in 2028–29, after SK hynix's reported 2027 sHBM prototype [1×: TrendForce via theinference.org] ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]). Counterpoint forecasts all suppliers other than SK hynix and Samsung holding a combined 23% of global HBM shipments in both 2026 and 2027, while Samsung takes share directly from SK hynix [1×: Counterpoint Research]. Its expectation that HBM3E still accounts for 56.3% of custom-ASIC HBM bits in 2028 gives Micron a large mature-generation market, though one in which buyers can compare cost per bit ([[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]). Micron places its vertical HBM in 2028–29, after SK hynix's reported 2027 sHBM prototype [1×: TrendForce via theinference.org] ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
 
 **Yield is now table-stakes at the Korean pair; it is not MU's allocation story.** Samsung HBM4 headline stack yield printed **~80%** ("golden yield") on 10 Aug, up from **<60% at Feb MP**: YE target hit six months early (Sedaily / TrendForce). SK Hynix HBM4 is also in the **~80% range** (Infostock Daily via TrendForce). Micron has **no public HBM4 stack-yield %**. IR language is qualitative only: "mature yields faster than HBM3E" (FQ2-26 deck) and "high-yield ramp" guided for Q2 calendar 2026 (Dec-25 call). HBM3E 12-Hi yields were said to have surpassed 8-Hi; SemiAnalysis (Aug-25) called MU HBM **margin-accretive** (yield loss covered by price), same bucket as SKH, unlike Samsung's then-lagging HBM3E. That is a cost/margin read, not a Rubin attach print. **Samsung closing the 20-point HBM4 gap does not put MU cubes on first-wave boards.** List ≠ boards still holds; the remaining discriminator is allocation / pin-speed, not a documented MU yield miss.
 
@@ -200,7 +200,7 @@ Annualising a guided quarter of unusually high margins implicitly assumes custom
 
 **Don't own until an off-cycle print (cap-off IR, HBM %, 8-Hi HBM4 SKU) or the HIGH AND-gate.** Unfalsifiable-until-Q3 is a process problem, not a reason to bid.
 
-1. **Destock analog live.** 2017–18 tightness-identified → 2019 destock. Same hyperscaler buyer class. +93–98% → +58–63% → +13–18% protected. Two consecutive DRAM contracts −20%+ and rising OEM days = → CLOSE. FQ4 $50.0B ±$1.0B / ~86% GM is peak-looking into that analog.
+1. **Destock analog live.** 2017–18 tightness-identified → 2019 destock. Same hyperscaler buyer class. +93–98% → +58–63% → +13–18% protected. Two consecutive DRAM contracts −20%+ and rising OEM days = → CLOSE. FQ4 $50.0B ±$1.0B / ~86% GM is peak-looking into that analog. SK hynix also reportedly plans to secure ₩9.31 trillion of ASML DUV tools [1×: MT Newswires via chipdispatch.com]; any portion used for expansion that serves conventional DRAM would compete with Micron, but the report gives neither output nor delivery timing ([[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]). SK hynix also reportedly plans to secure ₩9.31 trillion of ASML DUV tools [1×: MT Newswires via chipdispatch.com]; any portion used for expansion that serves conventional DRAM would compete with Micron, but the report gives neither output nor delivery timing ([[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]).
 2. **Rent rolls on SKH paper while MU's book stays capped.** Queue stays tight; incremental 2026$ → SKH uncapped + NVDA SOCAMM ~60% markup + ASML/TSMC/BESI before MU residual.
 3. **Q3 meter confirms ~70/30/0.** List ≠ boards. Pin-speed lag remains a hypothesis, not a measured reject. Samsung 8-Hi volume if despec holds. 000660's kill (Samsung >35%) can fire with MU still at 0% first-wave.
 4. **CXMT at destock, not in 2026 Western HBM.** Complementary this cycle; substitute when the analog completes (2028 ~17% capacity wall). Apple testing = OEM posture on the 76% DRAM book.
@@ -426,6 +426,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-29 - 000660 - Samsung Reportedly Targets 580 Trillion Won Operating Profit in 2027 - news]] — Reported Samsung 2027 profit target and diverging DRAM spot prices.
 - [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]] — High memory costs push inference cache toward NAND.
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]] — Reported ASML DUV purchase adds equipment spending without establishing incremental memory output.
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]] — Counterpoint expects large custom-ASIC HBM growth, still dominated by HBM3E in 2028.
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Log
 ### 2026-12-25
@@ -692,3 +695,9 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-30
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: §Bull Case, §Bear Case: IDC forecast supports 2027 memory revenue and retains a possible H2 2027 inventory correction. — conviction unchanged: no Micron-specific share data (low).
+
+### 2026-12-31
+- Numbers refresh: 0 metrics updated (0 FMP), 0 material. No mapped cell changes (values already current or unmapped). Snapshot: [[_Archive/Snapshots/MU - Micron Technology (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]: §Bear Case: SK hynix DUV purchase could eventually add conventional DRAM supply competing with Micron. — conviction unchanged: output and timing unknown (low).
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]: §Industry Context: Counterpoint has suppliers outside the Korean pair holding 23% of HBM shipments, with HBM3E still dominant in 2028 custom ASICs. — conviction unchanged: no change to Micron's allocation (low).
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: §Industry Context: Micron places vertical HBM in 2028–29, behind SK hynix's reported 2027 prototype. — conviction unchanged: commercial timing remains around 2030 (low).

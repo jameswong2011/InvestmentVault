@@ -6,7 +6,7 @@ status: active
 conviction: medium
 sector: NAND Memory & Storage
 ticker: 285A.T
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 19501
 ---
 
@@ -101,13 +101,13 @@ Samsung, SK hynix and Micron can allocate investment and engineering staff betwe
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥8,560 | [285A.T](https://finance.yahoo.com/quote/285A.T/history/), FMP Tokyo close |
-| Market Cap | ¥13.69tn | [1,598,768,570 shares excluding treasury at 30 November](https://www2.jpx.co.jp/disc/285A0/140120261204592015.pdf) before subsequent purchases; no pro forma cancellation |
+| Stock Price | ¥9,081 | [285A.T](https://finance.yahoo.com/quote/285A.T/history/), FMP Tokyo close |
+| Market Cap | ¥14.51tn | [1,598,768,570 shares excluding treasury at 30 November](https://www2.jpx.co.jp/disc/285A0/140120261204592015.pdf) before subsequent purchases; no pro forma cancellation |
 | September net cash | ¥793.4bn | [Cash ¥1,397.3bn less bonds and loans ¥603.9bn](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf#page=5), before leases. [Management’s ¥812.7bn](https://docs.publicnow.com/viewDoc?filename=247691%5CEXT%5C5A8FFFF3959285755D8708102822DD1609246019_3FF6259E20F95ACDBC6EE146E0E3910F3E19DC78.PDF#page=8) converts hedged foreign bonds at swap rates |
-| EV/Revenue | 2.23× | ¥12.89tn simplified EV over ¥5.794tn trailing September sales |
-| Revenue Growth | +436.8% YoY | [April–September](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf#page=7) ¥4,247.2bn vs ¥791.1bn; IFRS operating profit ¥3,264.7bn |
-| Gross Margin | 80.8% | Same six months, ¥3,433.2bn gross profit before adjusting for the joint venture |
-| FCF Yield | 18.6% trailing | [FY to March 2026](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Annual-Securities-Report-FY2025-EN.pdf) plus [current less prior first half](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf#page=10), operating cash ¥2,821.0bn less cash PP&E ¥273.2bn = ¥2,547.7bn; no separate credit for August purchases |
+| EV/Revenue | 2.40× | ¥12.89tn simplified EV over ¥5.794tn trailing September sales |
+| Revenue Growth | +37.0% YoY | [April–September](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf#page=7) ¥4,247.2bn vs ¥791.1bn; IFRS operating profit ¥3,264.7bn |
+| Gross Margin | 73.4% | Same six months, ¥3,433.2bn gross profit before adjusting for the joint venture |
+| FCF Yield | 17.6% trailing | [FY to March 2026](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Annual-Securities-Report-FY2025-EN.pdf) plus [current less prior first half](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf#page=10), operating cash ¥2,821.0bn less cash PP&E ¥273.2bn = ¥2,547.7bn; no separate credit for August purchases |
 | Price / December EPS run rate | 2.51× | ¥8,560 ÷ (4 × [¥851.11 guided quarterly EPS](https://links.sgx.com/FileOpen/Earnings-Release-FY2026-2Q-EN.ashx?App=Announcement&FileID=909911)); neither trailing nor a full-year forecast |
 | Repurchase illustrations | 257.0m shares / 16.1% | ¥2.2tn ÷ ¥8,560; both cash and 400m-share limits bind together only at ¥5,500 average. Period 21 December–31 March 2027. Every 1m reissued offsets 1m bought, with cash proceeds to reconcile |
 
@@ -750,3 +750,6 @@ We have no registered conviction section. For the [February reporting window](ht
 ### 2026-12-29
 - Regional re-underwrite: ¥1.29tn steady cash hurdle and 16.1% illustrative gross purchase before ADS reuse — conviction unchanged, allocated bits still lack a disclosed price floor.
 - [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]]: §Bull Case adds SSD-cache deployments; memory estimated at one-third of AI data center costs [1×: finance.biggo.com]; inference builders are moving cold KV cache to NAND — conviction unchanged (medium); pricing remains the open question.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 3 material. Revenue Growth +436.8% YoY→+37.0% YoY (-399.81pp). Snapshot: [[_Archive/Snapshots/285A - Kioxia (pre-numbers 20261231-013433)]]

@@ -7,7 +7,7 @@ conviction: medium
 ticker: DE
 sector: Agriculture & Industrial Equipment
 source: Consolidated from Claude, ChatGPT, Gemini, Grok exports + web research
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5855
 ---
 
@@ -104,10 +104,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $630.77 | Down from ATH $674.19 (Feb 19 intraday) |
-| Market Cap | ~$170B |  |
+| Stock Price | $635.55 | Down from ATH $674.19 (Feb 19 intraday) |
+| Market Cap | ~$171B |  |
 | 52-Week Range | $433 - $674.19 | |
-| Trailing P/E | ~36.3x | At trough earnings |
+| Trailing P/E | ~35.3x | At trough earnings |
 | Forward P/E (FY2026) | ~28-33x | On $4.5-5.0B net income guidance |
 | Q1 FY2026 EPS | $2.42 actual | vs $2.02 consensus (18% beat) |
 | Q1 FY2026 Revenue | $9.611B actual | vs $7.59B consensus (27% beat) |
@@ -253,3 +253,6 @@ No dedicated conviction-trigger section was found. Test independently sold retro
 
 ### 2026-12-09
 - Underwriting review: quantified the EPS recovery implicit in the price and isolated installed-base renewals — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Trailing P/E ~36.3x→~35.3x (-2.7%). Snapshot: [[_Archive/Snapshots/DE - John Deere (pre-numbers 20261231-013433)]]

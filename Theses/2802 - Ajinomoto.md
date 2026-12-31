@@ -8,7 +8,7 @@ sector: ABF Substrates & Advanced Packaging Supply Chain
 ticker: 2802
 fmp_symbol: 2802.T
 source: https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2026_05_07_03E.pdf (Ajinomoto Consolidated Financial Results FY2025) + [[Sectors/ABF Substrates & Advanced Packaging Supply Chain]] vault sector primer
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 15806
 ---
 > [!question] 2026-05-16 → Addressed 2026-05-16
@@ -227,14 +227,14 @@ Group figures combine [March 2026 annual accounts](https://news.ajinomoto.co.jp/
 
 | Metric | Value | Notes |
 |---|---:|---|
-| Stock Price | ¥4,235 | FMP [local close](https://finance.yahoo.com/quote/2802.T/history/), 28 December 2026 (2802.T) |
-| Market Cap | ~¥4.02tn | September 951.316m net shares less 2.388m acquired in [October](https://www.ajinomoto.co.jp/company/en/ir/news/news-20261104/main/0/link/20261104_E.pdf) and [November](https://www.ajinomoto.co.jp/company/en/ir/news/news-20261116/main/0/link/20261116_E.pdf), other movements excluded. The [January cancellation](https://www.ajinomoto.co.jp/company/en/ir/news/news-20261224/main/0/link/20261224_E.pdf) concerns stock already in treasury |
-| EV/Revenue | 2.56× | ¥4.29tn over ¥1.676tn trailing sales. September bonds and borrowings ¥421.50bn less ¥159.40bn cash, plus ¥11.44bn spent on the two purchases; before leases and minority interests |
-| Revenue Growth | +12.5% YoY | Six months to September, ¥831.16bn. [Full-year plan](https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111116/teaserItems1/01/linkList/02/link/FY26Q2_Forecast_E.pdf) ¥1,767bn |
+| Stock Price | ¥4,301 | FMP [local close](https://finance.yahoo.com/quote/2802.T/history/), 28 December 2026 (2802.T) |
+| Market Cap | ~¥4.09tn | September 951.316m net shares less 2.388m acquired in [October](https://www.ajinomoto.co.jp/company/en/ir/news/news-20261104/main/0/link/20261104_E.pdf) and [November](https://www.ajinomoto.co.jp/company/en/ir/news/news-20261116/main/0/link/20261116_E.pdf), other movements excluded. The [January cancellation](https://www.ajinomoto.co.jp/company/en/ir/news/news-20261224/main/0/link/20261224_E.pdf) concerns stock already in treasury |
+| EV/Revenue | 2.65× | ¥4.29tn over ¥1.676tn trailing sales. September bonds and borrowings ¥421.50bn less ¥159.40bn cash, plus ¥11.44bn spent on the two purchases; before leases and minority interests |
+| Revenue Growth | +3.5% YoY | Six months to September, ¥831.16bn. [Full-year plan](https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111116/teaserItems1/01/linkList/02/link/FY26Q2_Forecast_E.pdf) ¥1,767bn |
 | Gross Margin | 38.1% | ¥639.18bn group gross profit over trailing sales, no standalone film margin inferred |
-| Operating Margin | 13.1% | ¥220.05bn IFRS operating profit including gain on the head office property sale; trailing business profit ¥203.01bn, 12.1% |
+| Operating Margin | 11.6% | ¥220.05bn IFRS operating profit including gain on the head office property sale; trailing business profit ¥203.01bn, 12.1% |
 | Business profit | ¥210bn FY3/27 plan | Functional Materials ¥76.5bn on ¥133bn sales, 36.4% of group business profit. Includes products beyond ABF |
-| FCF Yield | 2.77% | ¥220.15bn cash from operations less ¥108.82bn purchases of equipment and intangibles = ¥111.33bn; excludes property sale proceeds |
+| FCF Yield | 2.92% | ¥220.15bn cash from operations less ¥108.82bn purchases of equipment and intangibles = ¥111.33bn; excludes property sale proceeds |
 | Price / guidance | 29.9× | [March 2027 EPS ¥141.78](https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111116/teaserItems1/01/linkList/0/link/FY26Q2_Tanshin_E.pdf#page=2), ¥52 annual dividend or 1.23%; 31.6× excluding the tax item described below |
 
 > [!question] 2026-05-16 → Addressed 2026-05-16
@@ -515,3 +515,6 @@ The nine-month result will tell us how much of the >¥76.7bn needed in the secon
 
 ### 2026-12-29
 - Regional re-underwrite: September sales pace clears the annual hurdle if sustained; ex-tax P/E 31.6× — conviction unchanged, film mix and pricing remain inseparable.
+
+### 2026-12-31
+- Numbers refresh: 6 metrics updated (6 FMP), 0 material. Largest Δ: Revenue Growth +12.5% YoY→+3.5% YoY (-9.03pp). Snapshot: [[_Archive/Snapshots/2802 - Ajinomoto (pre-numbers 20261231-013433)]]

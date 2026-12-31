@@ -7,7 +7,7 @@ conviction: medium
 sector: Compute & AI Compute Accelerators
 ticker: AMD
 source: AMD Q4 2025 earnings (Feb 2026), MLPerf Inference v6.0 (Apr 1 2026), OpenAI 6GW deal (Oct 2025), Meta 6GW deal (Feb/Mar 2026)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4705
 ---
 
@@ -109,12 +109,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$780B | Implied ~$467/share ($761B ÷ ~1.63B diluted shares), below the July $560 print and well above the Apr $278 mark |
-| EV/Revenue | ~16.8x | TTM revenue ~$41B; FY2026 consensus ~$51B implies forward EV/Rev ~13.5x |
+| Market Cap | ~$796B | Implied ~$467/share ($761B ÷ ~1.63B diluted shares), below the July $560 print and well above the Apr $278 mark |
+| EV/Revenue | ~17.5x | TTM revenue ~$41B; FY2026 consensus ~$51B implies forward EV/Rev ~13.5x |
 | Revenue Growth | +34.3% YoY | Data Center +40%+ YoY; guided >60% CAGR 3–5 years |
 | Gross Margin | ~53.7% | 45–55% client/embedded, 55–60% data center, 15–25% gaming drag |
 | FCF Yield | ~0.9% | Elevated capex for TSMC/HBM prepayments; OpenAI warrant dilution adds shadow cost |
-| Forward P/E | 59.0x | Sector median ~31x; 57.4x is ~1.9× median; still embeds execution |
+| Forward P/E | 27.5x | Sector median ~31x; 57.4x is ~1.9× median; still embeds execution |
 | AI Revenue Guidance | "Tens of billions" FY2027; $100B cumulative with hyperscaler bucket | OpenAI management framing, not formal guidance |
 | Data Center share of revenue | >50% | First quarter in AMD history |
 | Server CPU market share | 41% Q2 2025 | Tracking to parity with Intel by 2026 (Mercury Research) |
@@ -127,7 +127,7 @@ Hypothesis: Inert on [[Lens - Management and Culture]] as a conviction modifier:
 
 ## Bull Case
 
-Benchmark the total cost to complete the same production task on an accepted cluster, including porting, networking and customer support. A second independent customer expanding an existing installation at less onerous warrant terms would demonstrate leverage from the initial subsidy.
+Benchmark the total cost to complete the same production task on an accepted cluster, including porting, networking and customer support. A second independent customer expanding an existing installation at less onerous warrant terms would demonstrate leverage from the initial subsidy. Reuters reported growing buyer attention to AMD as AWS prepared to raise reserved Nvidia B200 rates by about 10% to $15.63 an hour from 7 January 2027 [web: newsable.asianetnews.com]; neither observation establishes that customers have accepted AMD clusters on the total-cost test above ([[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]).
 
 **Price target framework**: If AMD captures 15% AI GPU share by end-2027 on a $400B AI accelerator TAM, AI revenue alone is $60B. At 55% gross margin and 35% operating margin, AI operating income is ~$21B. Combined with $30B of CPU/client/embedded operating income at mid-cycle, total operating income is $50B+. At a 30x multiple (derate from current on scale normalization), market cap is $1.5T, up >3x from $453B over 2–3 years.
 
@@ -337,6 +337,7 @@ The dated third-hyperscaler ≥2GW leg by Q3 is not proved by the Vultr announce
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: 2027 GPU accelerator growth ~30% vs NA CSP ASIC +85%; possible next-gen ramp delays and SEA shipment limits
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]] — Semi Doped 8 Dec: AMD acquires Robotec.ai (Warsaw robot simulation on AMD hardware) [2 sources: AMD, SiliconANGLE]
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]] — Akash Systems names AMD GPUs among those it retrofits with diamond thermal interfaces; vendor-reported
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
 
 ## Log
 ### 2026-12-24
@@ -606,3 +607,7 @@ The dated third-hyperscaler ≥2GW leg by Q3 is not proved by the Vultr announce
 - Underwriting review: commercial Helios route established, not the named scale or performance evidence required by HIGH — conviction unchanged.
 - [[Research/2026-12-08 - 000660 NVDA CRWV MU TSM LRCX - Semi Doped Daily Update December 8 - news]]: Robotec.ai is a small robotics-software tuck-in — low signal, no trigger touched — conviction unchanged.
 - [[Research/2026-12-08 - NVDA AMD VRT 000660 NBIS SPCX - Semi Doped Why Akash Systems Uses Diamonds to Cool GPUs - video-transcript]]: AMD cited only as a retrofit platform; MLPerf, take-or-pay and CoWoS allocation triggers untouched — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. Forward P/E 59.0x→27.5x (-53.5%). Snapshot: [[_Archive/Snapshots/AMD - Advanced Micro Devices (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: §Bull Case: dearer Nvidia reservations coincide with greater buyer attention to AMD. — conviction unchanged: no evidence of customer deployments (medium).

@@ -7,7 +7,7 @@ conviction: medium
 sector: Live Entertainment & Ticketing
 ticker: LYV
 source: 'https://quartr.com/insights/edge/master-of-tickets-breaking-down-live-nation-entertainment + web research (DOJ settlement, state jury verdict, FY25/Q1-26 results, July 2026)'
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # LYV — Live Nation Entertainment
@@ -89,10 +89,10 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | Metric | Value | Notes |
 |--------|-------|-------|
 | Market Cap | ~$45.8B | ~$183/sh (Jul 13, 2026); all-time high $186.59 (Jul 2); 52-wk range $125–188 |
-| EV/Revenue | ~1.6x | EV ~$44B on $25.2B FY25 rev: reads "commodity promoter"; misleading (3%-margin Concerts dominates revenue). Cash caveat: much of $7.1B cash is client/deferred-event cash ($6.6B deferred rev); true corporate net leverage ~2–2.5x AOI, higher than the ~$1.1B reported net debt implies |
+| EV/Revenue | ~1.8x | EV ~$44B on $25.2B FY25 rev: reads "commodity promoter"; misleading (3%-margin Concerts dominates revenue). Cash caveat: much of $7.1B cash is client/deferred-event cash ($6.6B deferred rev); true corporate net leverage ~2–2.5x AOI, higher than the ~$1.1B reported net debt implies |
 | Revenue Growth | +8.8% | AOI +10% FY25 to $2.4B; double-digit AOI growth reaffirmed for 2026; deferred revenue $6.6B (+22%) |
 | Gross Margin | 25.4% | No clean GAAP gross margin; segment AOI margins are the real story: Concerts 3.3% / Ticketing ~37% / Sponsorship ~64%. **EV/AOI ~18x** is the more meaningful multiple (~20x EV/EBITDA, 13% above 10Y median 17.7x) |
-| FCF Yield | ~1.9% | Reported FCF $333.6M (−69% YoY, depressed by $450M Q1-26 legal accrual + working capital); adjusted FCF ~$1.30B FY25. Capex >$1B (mostly Venue Nation) |
+| FCF Yield | ~2.0% | Reported FCF $333.6M (−69% YoY, depressed by $450M Q1-26 legal accrual + working capital); adjusted FCF ~$1.30B FY25. Capex >$1B (mostly Venue Nation) |
 
 Analyst consensus: Strong Buy (~20 Buy / 3 Hold / 1 Sell); targets median ~$165–185, recent raises to Wells Fargo $222 / Goldman $202 (early July 2026); bear DCFs value shares $93–124.
 
@@ -244,3 +244,6 @@ A liability verdict is not approval of the federal settlement or a state separat
 
 ### 2026-12-09
 - Underwriting review: separated venue economics and accrued damages from an unconfirmed structural remedy — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: EV/Revenue ~1.6x→~1.8x (+10.8%). Snapshot: [[_Archive/Snapshots/LYV - Live Nation Entertainment (pre-numbers 20261231-013433)]]

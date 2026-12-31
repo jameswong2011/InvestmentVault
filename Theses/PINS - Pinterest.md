@@ -7,7 +7,7 @@ conviction: high
 sector: Social Platforms & Digital Advertising
 ticker: PINS
 source: Web research April 2026 (Q4 2025 earnings, sell-side consensus, competitive analysis, M&A speculation) + vault context [[Sectors/Social Platforms & Digital Advertising]] + [[Macro & Technology/Agentic Internet]]
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 10118
 ---
 > [!question] 2026-04-30 → Addressed 2026-04-30 [[pinned]]
@@ -174,9 +174,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| **Market Cap** | ~$10.4B | FMP quote; ~$24.06 × 565.5M shares (8-K 6/30) gives ~$13.6B, so the quoted price or the share count needs reconciling against the ~$10.7B figure |
+| **Market Cap** | ~$9.9B | FMP quote; ~$24.06 × 565.5M shares (8-K 6/30) gives ~$13.6B, so the quoted price or the share count needs reconciling against the ~$10.7B figure |
 | **Enterprise Value** | ~$13.3B | Cash+STI $1.27B less $981M Elliott convert; net cash ~$0.3B vs ~$2.5B at YE25 |
-| **EV/Revenue (TTM)** | ~2.8x | TTM revenue $4.56B; vs. Meta ~7×, Google ~5.5× |
+| **EV/Revenue (TTM)** | ~2.2x | TTM revenue $4.56B; vs. Meta ~7×, Google ~5.5× |
 | **Forward P/E (2026E)** | ~11.9× | EPS $2.02E; vs. 3-year average ~25×: material valuation gap |
 | **Revenue Growth (2025)** | +15.8% | Decelerated from +21% FY24; tariff-driven Q4 hurt blended rate |
 | **Revenue Growth (2026E)** | +13–15% (Q3 guide) | FY26E cons. ~+16% ($4.91B); Q1/Q2 both +18%, Q3 guide decelerates |
@@ -184,7 +184,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 | **Operating Margin (FY25)** | 7.6% | Compressed by restructuring; 18–22% structural achievable |
 | **Adj EBITDA Margin (Q4 25)** | 41% | Best-in-tier-2 cohort (Snap ~25%, Reddit ~30%); Q2 26% |
 | **FCF** | $1.3B FY25 (+33%) | 99% conversion of adj EBITDA; TTM $1.28B (Q2 company FCF $270M) |
-| **FCF Yield** | ~12.2% | $1.28B TTM against the refreshed ~$10.7B market cap; the earlier FMP 10.4% comparison (H1 labeled as Q2) predates the refresh |
+| **FCF Yield** | ~12.7% | $1.28B TTM against the refreshed ~$10.7B market cap; the earlier FMP 10.4% comparison (H1 labeled as Q2) predates the refresh |
 | **Capex / Revenue** | 0.77% | FY25; TTM ~1.5% after GPU/tvScientific. Vs. Meta ~55% in 2026 |
 | **Buyback Authorization** | $3.5B | ~33% of market cap; $2.0B executed YTD at $18.17 avg |
 | **Short Interest** | 9.8% of float (Jul 31) | Covered from 15.4% pre-Q1; squeeze already happened |
@@ -397,3 +397,6 @@ Neither $1.80 global ARPU nor $1.21 European ARPU settles the Q4 international r
 
 ### 2026-12-09
 - Underwriting review: regional monetisation diverged from user growth; a lower quote alone does not resolve attribution — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: **EV/Revenue (TTM)** ~2.8x→~2.2x (-20.1%). Snapshot: [[_Archive/Snapshots/PINS - Pinterest (pre-numbers 20261231-013433)]]

@@ -7,7 +7,7 @@ conviction: medium
 sector: PropTech & Real Estate Marketplaces
 ticker: OPEN
 source: Multi-source synthesis (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3932
 ---
 
@@ -116,9 +116,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $1.12 | 52-week range: $0.51 - $10.87 |
-| Market Cap | ~$1.0B | 958M shares outstanding |
-| EV/Revenue (TTM) | ~0.5x | FY2025 revenue $4,371M |
+| Stock Price | $1.18 | 52-week range: $0.51 - $10.87 |
+| Market Cap | ~$1.1B | 958M shares outstanding |
+| EV/Revenue (TTM) | ~0.9x | FY2025 revenue $4,371M |
 | Revenue Growth | -15.2% YoY | FY2025 $4,371M vs FY2024 $5,153M |
 | Gross Margin | ~7.2% | Q4 2025: 7.7% (up 50bps QoQ) |
 | Contribution Margin | 1-4.8% | Q4 2025: 1% (legacy inventory clearing); target: 5-7% |
@@ -294,3 +294,6 @@ Track cash recovered and deferred seller settlements from the Q3 purchases over 
 
 ### 2026-12-09
 - Underwriting review: new acquisitions and reported sale margin describe different cohorts; watch the cash recovery — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. EV/Revenue (TTM) ~0.5x→~0.9x (+73.1%). Snapshot: [[_Archive/Snapshots/OPEN - Opendoor (pre-numbers 20261231-013433)]]

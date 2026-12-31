@@ -7,7 +7,7 @@ conviction: high
 sector: E-commerce Infrastructure
 ticker: SHOP
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4014
 ---
 
@@ -247,8 +247,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $176.01 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
-| Market Cap | ~$226.4B |  |
+| Stock Price | $178.62 | −23% off 52w high $182; Q2 beat retraced part of the April −29% YTD drawdown |
+| Market Cap | ~$229.8B |  |
 | FY2025 Revenue | $11.6B | +30% YoY |
 | Q4 2025 Revenue | $3.672B | +31% YoY |
 | FY2025 GMV | $378.4B | +29% YoY; Q4 first $100B+ quarter ($123.8B) |
@@ -444,3 +444,6 @@ Track AI-completed GMV with its denominator, payments penetration, lending losse
 
 ### 2026-12-09
 - Holiday AI-channel orders 6.6×; Shop Pay used on 46% of all orders — unchanged; retained payments economics are the test.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Stock Price $176.01→$178.62 (+1.5%). Snapshot: [[_Archive/Snapshots/SHOP - Shopify (pre-numbers 20261231-013433)]]

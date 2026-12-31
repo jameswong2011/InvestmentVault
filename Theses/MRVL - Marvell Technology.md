@@ -7,7 +7,7 @@ conviction: medium
 sector: Custom Silicon & Networking Semiconductors
 ticker: MRVL
 source: vault synthesis — [[Research/2026-04-23 - Insight Surface Scan.md]] Opportunity 5
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5150
 ---
 > [!question] 2026-04-26 → Addressed 2026-04-26
@@ -141,7 +141,7 @@ Marvell has leverage over: (a) optical DSP customers (80%+ 800G share, duopoly w
 
 **Structural forces reshaping the industry**:
 
-1. **Hyperscaler ASIC TAM expansion**: floor demand for the second-source category is strong and was re-ratified by the May guide raise (custom >$10B FY29).
+1. **Hyperscaler ASIC TAM expansion**: floor demand for the second-source category is strong and was re-ratified by the May guide raise (custom >$10B FY29). Counterpoint forecasts custom-ASIC HBM demand in 2028 at 35 times its 2024 level, with roughly sevenfold growth in deployed units implied by nearly fivefold higher capacity per chip [1×: Counterpoint Research] [est.]; it expects 56.3% of those bits still to be HBM3E, which could lower system costs, and attributes none of the growth to a particular design partner. Longer conversations also increase traffic between accelerators that separate prompt processing from token generation, a possible addition to interconnect demand ([[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]).
 2. **Second-source procurement normalisation**: keeps Marvell in every RFP as the alternate to Broadcom, regardless of technical-merit gap; also caps the seat's margin.
 3. **Scale-up fabric war (NVLink Fusion vs UALink 1.0 vs ESUN)**: three-way since June 2026: Broadcom pushes SUE/Tomahawk Ultra, UALink 1.0 racks approach CY27–28 deployment, ESUN emerged as the Ethernet-native path (T100 supports it). Marvell holds positions in all three (NVLink Fusion $2B partnership, XConn UALink/CXL switch team, T100 ESUN); hedged-everywhere vs sub-scale-in-each is the open question.
 4. **Optical DSP → LPO transition**: Marvell is both threatened (DSP ASP) and first-mover (1.6T LPO chipset). Net margin impact negative over 24 months; Q1 FY27 58.9% non-GAAP GM is the first print in that direction.
@@ -250,12 +250,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$141.5bn basic | $146.79 on 8 Dec × 878.2m actually outstanding on 24 Nov per the [10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm); excludes unvested warrants and pending merger shares. |
+| Market Cap | ~$141.1bn basic | $146.79 on 8 Dec × 878.2m actually outstanding on 24 Nov per the [10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm); excludes unvested warrants and pending merger shares. |
 | Equity value / management FY28 sales outlook | ~5.9× | $128.9bn basic equity / ~$22bn expected sales; excludes net debt, unissued consideration and any merger synergies. Not an EV/TTM multiple. |
-| Revenue Growth | +52% YoY | Q3 FY27 net revenue $3.155bn, with data-centre sales +75% and communications/other −9%. |
+| Revenue Growth | +42% YoY | Q3 FY27 net revenue $3.155bn, with data-centre sales +75% and communications/other −9%. |
 | Gross Margin | 52.8% GAAP / 58.4% adjusted | Q3 FY27 ended 31 October. |
 | FCF Yield | ~1.3% | TTM FCF $1.66B; elevated tape-out + Celestial integration capex |
-| Forward P/E | 37.13x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
+| Forward P/E | 37.03x | Consensus (29 analysts FY28); GAAP TTM P/E 64x distorted by $1.8B Infineon gain |
 | Data Center Revenue | Q2 FY27 $2.172B (+46% YoY / +18% QoQ, 79% of sales); Q1 $1.83B (76%) | Communications and Other $567.8M (+10% YoY / −3% QoQ) |
 | Management FY28 revenue outlook | ~$22bn | December investor presentation; $2bn above the previous outlook, not a consensus estimate. |
 
@@ -265,7 +265,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]. Gate 1 passes (custom
 
 ## Bull Case
 
-A cloud operator can design its own accelerator and still buy Marvell’s links, controllers and offload silicon. The portfolio earns more if the next rack contains more paid Marvell content even when computing migrates away from merchant GPUs. Measure attachments on accepted systems, not the percentage growth of captive ASIC units across the industry.
+A cloud operator can design its own accelerator and still buy Marvell’s links, controllers and offload silicon. The portfolio earns more if the next rack contains more paid Marvell content even when computing migrates away from merchant GPUs. Measure attachments on accepted systems, not the percentage growth of captive ASIC units across the industry. AWS's 10% increase for reserved Nvidia B200 capacity from 7 January 2027 makes custom accelerators relatively more attractive, consistent with reports that large buyers are more receptive to Nvidia alternatives [web: newsable.asianetnews.com] ([[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]). Firms reportedly approaching Samsung and SK hynix about joint 3D DRAM to challenge Nvidia could also need custom design partners, although Marvell was not named [1×: TrendForce via theinference.org] ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
 
 **Core thesis**: MRVL compounds through FY28–FY30 as the custom-silicon category outruns seat churn, the owned optics layer rides 1.6T + DCI, and the scale-up fabric option validates: revenue $8.2B (FY26) → $11.5B (FY27) → $16.5B (FY28) → $20B+ (FY29–30), with custom + attach exceeding $10B FY29 and Celestial adding $1B run-rate by end CY28. IDC expects custom ASICs to reach 59% of accelerator shipments in 2027 and wired infrastructure chips to grow 27% [web: eetasia.com]; nearly 60% of those ASICs are expected to be Google TPUs [web: eetasia.com], and hyperscaler TCO savings on custom silicon [1×: ilyadushin.substack.com] expand Marvell's addressable demand without establishing its share, while tight TSMC capacity and rising foundry prices raise its costs.
 
@@ -578,6 +578,11 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2026-12-30 - 000660 - TrendForce Q1 2027 DRAM Contract Prices Rise as NAND Turns to Oversupply - news]] — TrendForce expects Q1 2027 DRAM contract prices to rise and NAND contract prices to fall.
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]] — Cantor downgrade details and tighter credit for neoclouds.
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]] — Reported ASML DUV purchase adds equipment spending without establishing incremental memory output.
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]] — SEC comment letters clarify disclosure behaviour and the terms behind Anthropic's compute commitments.
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]] — Counterpoint expects large custom-ASIC HBM growth, still dominated by HBM3E in 2028.
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -995,3 +1000,11 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2026-12-30 - 000660 - TrendForce Q1 2027 DRAM Contract Prices Rise as NAND Turns to Oversupply - news]]: §Bear Case: cuts to server procurement by Chinese clouds and overseas neoclouds could reduce networking demand. — conviction unchanged: North American demand offsets part of the cuts (medium).
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: §Bull Case: IDC forecasts 27% growth in wired infrastructure and custom ASICs at 59% of 2027 accelerator shipments [web: eetasia.com]. — conviction unchanged: larger addressable market with no Marvell-specific win (medium).
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: §Bear Case: neocloud funding constraints could defer data-centre networking orders. — conviction unchanged: indirect exposure (medium).
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Revenue Growth +52% YoY→+42% YoY (-9.91pp). Snapshot: [[_Archive/Snapshots/MRVL - Marvell Technology (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - SK Hynix plans KRW9.31tn ASML DUV semiconductor equipment deal - news]]: Log-only; indirect context only: additional memory supply could eventually lower hardware input costs. — conviction unchanged (medium).
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]]: Log-only; indirect context only: deferred Anthropic deliveries could reduce accelerator demand; no direct contract quantified. — conviction unchanged (medium).
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]: §Industry Context: Counterpoint forecasts large custom-ASIC HBM growth and more traffic between inference accelerators. — conviction unchanged: no design win attributed to Marvell (medium).
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: §Bull Case: dearer reserved Nvidia capacity makes custom accelerators relatively more attractive. — conviction unchanged: indirect evidence only (medium).
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: §Bull Case: joint 3D DRAM programmes challenging Nvidia could create custom design work. — conviction unchanged: Marvell was not named (medium).

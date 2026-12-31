@@ -7,7 +7,7 @@ conviction: medium
 sector: Data Center Power & Cooling
 ticker: VICR
 source: https://www.vicorpower.com/about-the-company/fact-sheet
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5326
 ---
 > [!question] 2026-04-28 → Addressed 2026-04-28
@@ -161,7 +161,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |---|---|---|
-| Market Cap | *~$6.1B* | *At $138.35 (30 Nov 2026 close, +5.5% on the day); 46.15M shares outstanding (34.43M common + 11.72M Class B at 19 Oct 2026)* |
+| Market Cap | *~$5.9B* | *At $138.35 (30 Nov 2026 close, +5.5% on the day); 46.15M shares outstanding (34.43M common + 11.72M Class B at 19 Oct 2026)* |
 | Stock Performance | *−64% from the $382.65 July high; −41% in the 30 days to 25 Nov ($125.45)* | *52w $86.75–$382.65; 50-day avg ~$209, 200-day ~$226; post-Q3 high $213.42 (21 Oct); 20 Nov −11% on a tech-sector selloff with no Vicor news* |
 | EV/Revenue (FY26E) | *~9.2x* | *EV ~$5.9B (cash $513M, no debt) on FY26E ~$640M (9M actual $453.4M + Q4 guide ≥$187M; Street $641.9M); ~9.7x TTM ($606M)* |
 | P/E (Trailing TTM) | *~36x* | *$138.35 / TTM EPS $3.82 (Q4 2025 $1.01 + Q1 $0.44 + Q2 $1.04 + Q3 $1.33); the FY25-basis row (~90x at $234.74) is retired* |
@@ -503,3 +503,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-09
 - Vicor Q3 results: separated repeat unit royalties, litigation cost and direct power-module content — conviction unchanged; see the revised case and catalyst assessment.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Market Cap *~$6.1B*→*~$5.9B* (-3.9%). Snapshot: [[_Archive/Snapshots/VICR - Vicor Corporation (pre-numbers 20261231-013433)]]

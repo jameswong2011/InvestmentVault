@@ -8,7 +8,7 @@ sector: Semiconductor Capital Equipment
 ticker: BESI
 fmp_symbol: BESI.AS
 source: Vault research synthesis + web search (TrendForce, Investing.com, Simply Wall St, Reuters, 36Kr, EE Times, BESI IR)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4102
 ---
 
@@ -91,7 +91,7 @@ Conventional die bonding systems for placing individual semiconductor dies onto 
 
 ### Hybrid Bonding Technology Landscape
 
-Hybrid bonding eliminates solder-based interconnects entirely, directly fusing copper pads to copper pads at the atomic level through a two-step process: dielectric surface bonding followed by metal thermocompression. The technology becomes physically unavoidable below ~10µm bump pitch, the threshold at which solder bridging and non-wetting defects make conventional approaches unmanufacturable. HBM stacks beyond 16–20 layers, advanced logic chiplets at sub-5µm pitches, and 3D NAND beyond 300 layers all converge on this constraint.
+Hybrid bonding eliminates solder-based interconnects entirely, directly fusing copper pads to copper pads at the atomic level through a two-step process: dielectric surface bonding followed by metal thermocompression. The technology becomes physically unavoidable below ~10µm bump pitch, the threshold at which solder bridging and non-wetting defects make conventional approaches unmanufacturable. HBM stacks beyond 16–20 layers, advanced logic chiplets at sub-5µm pitches, and 3D NAND beyond 300 layers all converge on this constraint. SK hynix is reportedly installing validation equipment for a 2027 prototype that hybrid-bonds DRAM directly onto a GPU, with Samsung and Micron pursuing similar designs and commercial adoption expected around 2030 [1×: TrendForce via theinference.org]. The memory maker, foundry or assembly house performing this step could each buy bonders; SK hynix's previously reported plan to order BESI bonders concerned 16-high and taller HBM and does not establish an order for this application ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
 
 The critical manufacturing challenges are formidable: copper pad surface roughness must be below 0.5nm, alignment accuracy for production D2W is ~100nm today (Gen-1) with Gen-2 targeting 50nm, and queue time between surface activation and bonding is critical: contamination at the bonding interface from even minutes of atmospheric exposure can destroy yields. Current production yields for hybrid bonding in HBM remain ~10%, well below the 70%+ needed for volume economics.
 
@@ -140,14 +140,14 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~€10.8B | ~56% below €328.4 52-wk high |
-| Share Price | €137.00 | 2026-08-15; 52-wk €105.40–€328.40 |
+| Market Cap | ~€11.2B | ~56% below €328.4 52-wk high |
+| Share Price | €141.65 | 2026-08-15; 52-wk €105.40–€328.40 |
 | FY2025 Revenue | €591.3M | Down 2.7% YoY — printed trough; 2026E consensus +67.8% |
 | FY2025 Orders | €685M | +16.8% YoY — inflection signal |
 | Q4 2025 Orders | €250.4M | +105.4% YoY — hybrid bonding driven |
 | Q1 2026 Guidance | €175–191M rev | +5–15% QoQ; GM 63–65% |
 | FY2025 Gross Margin | 63.3% | |
-| Trailing P/E | ~39.8x |  |
+| Trailing P/E | ~39.0x |  |
 | Forward P/E (2026E) | ~32.6x | Based on ~€4.39 consensus EPS |
 | Price/Sales (ttm) | ~12.9x | |
 | D2W Market Share | ~67% | Dominant position |
@@ -310,6 +310,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-11-21 - 000660 BESI AMAT - SK hynix Plans to Order Hybrid Bonders for Next HBM From Besi - news]] — SEDaily 20 Nov: SK hynix plans initial + follow-on hybrid bonders for 16-Hi+ HBM from Besi; Besi vs Hanwha Semitech tools in Cheongju trials; Hanmi tool not yet delivered; ~100 nm vs ~500 nm alignment; Applied agreed 26 Oct to lift its Besi stake to ~20% (Hardware Signal)
 - [[Research/2026-11-26 - 000660 - Huawei May Unveil Custom HBM Architecture with 2x HBM4 Interface Width and Hybrid Bonding - news]] — TrendForce: Huawei ISSCC 2027 paper on 4096-bit, 64-channel HBM with integrated controller, 5-layer W2W hybrid bonding; Ascend 960DT (Q1 2027) still uses Samsung/SK hynix HBM via grey market [1×]
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]] — Korea JoongAng Daily 22 Dec: annual US tool licences for Samsung and SK hynix China fabs expire 31 Dec; bill text exempts existing non-Chinese-owned fabs, batch approvals remain possible, last year's approval came on 30 Dec
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Log
 ### 2026-12-24
@@ -521,3 +522,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-27
 - [[Research/2026-12-27 - 000660 - SK Hynix China Fab Tool Licences Expire 31 December with Renewal Clouded - news]]: context only: tool-licence timing for Korean-owned China fabs; no order effect given — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Market Cap ~€10.8B→~€11.2B (+3.7%). Snapshot: [[_Archive/Snapshots/BESI - BE Semiconductor Industries (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: §Industry Context: memory-on-GPU designs add a potential hybrid-bonding application. — conviction unchanged: no BESI order established for this application (medium).

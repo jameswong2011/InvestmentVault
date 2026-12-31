@@ -582,7 +582,7 @@ The value-layer test points to a barbell:
 - application wrappers lose price as generation becomes abundant;
 - context, governance, workflow execution, and distribution become the durable application-layer tolls.
 
-This does not guarantee returns for every infrastructure owner. A scarce interface or qualified component is a toll; interchangeable financed capacity is a melting asset once scarcity clears. Too many toll roads built ahead of traffic can destroy builder returns while making every application cheaper.
+This does not guarantee returns for every infrastructure owner. A scarce interface or qualified component is a toll; interchangeable financed capacity is a melting asset once scarcity clears. Too many toll roads built ahead of traffic can destroy builder returns while making every application cheaper. Counterpoint's forecast that custom-ASIC HBM demand grows 35-fold from 2024 to 2028, with HBM3E still 56.3% of those 2028 bits, shows how a memory layer can retain volume while becoming more interchangeable [1×: Counterpoint Research] ([[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]).
 
 ### Price sensitivity differs by who captures the output
 
@@ -719,13 +719,14 @@ The outside-view bear case is the repeated history of credit-funded capacity ove
 | Jul 30–Oct 29, 2026 (resolved) | Amazon, Meta, Alphabet and Microsoft capex updates | The $850–900B anchor held: Amazon ~$220B, Alphabet $195–205B, Meta $135–145B (Q4 implied $49–59B), Microsoft trimmed on delayed third-party capacity; exit rate rising into Q4 |
 | Q3 2026 (resolved Oct 21–29) | Hyperscaler capex/OCF crossover and net debt issuance | Crossed for Alphabet (FCF −$9.1B), Meta (−$2.1B) and Amazon (TTM −$42.4B); Microsoft still FCF positive; Alphabet and Meta backstops/RVGs $133.4B; funding structure has shifted from strategic cash to credit |
 | H2 2026 | Frontier-lab profitability and financing versus commitment stack | Tranche C/D counterparty health: Anthropic IPO priced 19 Nov at $83 (~$81B raised) with $895.4B of commitments, ~24% terminable or conditional; OpenAI ~$50B 2026 revenue, IPO pushed to 2027 |
-| H2 2026–2027 | H100/B200 rental pricing and merchant gross IRR | Utilization, residual value, and depreciation validity; sustained merchant IRR above 25% weakens the toll-layer-only return thesis. Oct–Nov: Hopper/B300 rents rose, then the first Blackwell spot cut ($15 to $10–12 per GPU-hour, 24–26 Nov) |
+| H2 2026–2027 | H100/B200 rental pricing and merchant gross IRR | Utilization, residual value, and depreciation validity; sustained merchant IRR above 25% weakens the toll-layer-only return thesis. Oct–Nov: Hopper/B300 rents rose, then the first Blackwell spot cut ($15 to $10–12 per GPU-hour, 24–26 Nov) AWS reserved B200 rate rises to $15.63/hr on 7 January 2027 [web: newsable.asianetnews.com]. |
 | Jan–Feb 2027 | **Hyperscaler calendar-2027 capex guides** | Highest-information base/bull branch point |
 | 2027 | Neocloud refinancing costs or restructuring | Credit-event trigger before hyperscaler earnings weaken |
 | 2027–2028 | Functions per enterprise adopter and agents scaled per function | Whether organizational depth arrives before capex digestion |
 | Through 2028 | Big Four D&A versus disclosed AI revenue and savings | The $260–300B D&A / $300–360B revenue race |
 | Quarterly | Token growth, provider gross profit, and effective price per task | Whether Jevons volume elasticity produces revenue capture |
 | Quarterly | Weighted-average term and cancellation rights of AI power/colo contracts, not just dollar backlog ([[Research/2026-08-05 - AI Data Center Power Markets and Electricity Pricing - deep-dive]]) | Whether "gigawatts secured" is financeable long-duration cash flow or short-duration willingness-to-pay; a sustained rise in 10–20-year take-or-pay from creditworthy buyers weakens the maturity-mismatch thesis, while 90-day-cancellation deals confirm it |
+| January–March 2027 (added 2026-12-31) | End of Anthropic's initial SpaceXAI periods; FY2026 10-K disclosure of variable compute payments | Either side can cancel SpaceXAI agreements on 90 days' notice; cancellation would pass demand risk to suppliers. Anthropic's final prospectus reports ~$900.9B of obligations, ~$186.2B of them terminable or conditional, plus an estimated $150B–$175B of delivery-dependent payments [web: stockanalysis.com] ([[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]]). |
 
 ### Operating thresholds
 
@@ -1110,6 +1111,10 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: Cantor downgrade details and tighter credit for neoclouds. Updated §Executive judgment.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic. Updated §Executive judgment.
 
+### 2026-12-31
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]]: SEC comment letters clarify disclosure behaviour and the terms behind Anthropic's compute commitments. Updated §X. Leading indicators and falsifiers.
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]]: Counterpoint expects large custom-ASIC HBM growth, still dominated by HBM3E in 2028. Updated §VI. Pricing power by layer.
+
 ## Related Research
 - [[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]] — Man Group 2027 outlook (early Dec, undated): hyperscaler capex expectations 'appear to have peaked' and look biased to the downside in 2027; an expectations call, not a forecast that spending falls
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]
@@ -1255,3 +1260,5 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]] — Cantor downgrade details and tighter credit for neoclouds.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]] — SEC comment letters clarify disclosure behaviour and the terms behind Anthropic's compute commitments.
+- [[Research/2026-12-31 - 000660 - AI Chip Memory Demand to Surge 35-Fold, Shifting HBM Race to Capacity - news]] — Counterpoint expects large custom-ASIC HBM growth, still dominated by HBM3E in 2028.

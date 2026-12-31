@@ -7,7 +7,7 @@ conviction: medium
 sector: Semiconductor Capital Equipment
 ticker: FORM
 source: https://www.formfactor.com
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 10704
 ---
 
@@ -111,12 +111,12 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$5.9B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
-| EV/Revenue | ~12.6x | Premium to historical 2-3x; reflects HBM growth premium |
+| Market Cap | ~$5.7B | At ~$48/share (April 2026); has ranged $35-$58 LTM |
+| EV/Revenue | ~5.7x | Premium to historical 2-3x; reflects HBM growth premium |
 | Revenue Growth | +2.8% | HBM4 ramp + foundry recovery driving |
 | Gross Margin | ~49.2% | HBM mix + scale leverage; 200bps short of historical peak |
-| FCF Yield | ~3.1% | Light by historical standards; capex cycle elevated for HBM4 capacity |
-| Trailing P/E | ~99.0x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
+| FCF Yield | ~3.2% | Light by historical standards; capex cycle elevated for HBM4 capacity |
+| Trailing P/E | ~32.6x | High; consensus FY27 EPS ~$3.50 implies ~14x forward |
 | Net Cash | ~$300M | No debt; capacity for $400-500M tuck-in M&A |
 | Top Customer Concentration | ~22.9% (Samsung) | Top 3 (SK Hynix + Samsung + Micron) >50% |
 
@@ -333,3 +333,6 @@ The original Q1 <40% LOW condition was met on GAAP gross margin (38.4%) but not 
 
 ### 2026-12-27
 - [[Research/2026-12-27 - 000660 FORM - SK Hynix Qualifies Korean HBM Probe Card Makers as FormFactor Lead Times Pass a Year - deep-dive]]: contradicts §Insight #2 and Structural force #1 in direction: a customer is opening a second source for delivery reasons; no lost socket or production order, CLOSE leg not met — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 4 metrics updated (4 FMP), 2 material. Trailing P/E ~99.0x→~32.6x (-67.1%). Snapshot: [[_Archive/Snapshots/FORM - FormFactor (pre-numbers 20261231-013433)]]

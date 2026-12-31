@@ -7,7 +7,7 @@ conviction: high
 sector: Semiconductor Foundries
 ticker: TSM
 source: https://pr.tsmc.com/english/news/3264
-key_metrics_last_refreshed: 2026-12-29
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 3677
 ---
 
@@ -109,7 +109,7 @@ The [24 December report of a first Broadcom reliability pass](https://www.thelec
 
 ### Market share & pricing power shifts
 
-The most informative alternative is a customer combining competing technologies. [Reporting on MediaTek’s patent](https://www.trendforce.com/news/2026/12/07/news-mediatek-patent-combines-tsmc-cowos-l-intel-emib-google-reportedly-eyes-emib-like-tech-for-2028-29/) is evidence of design exploration. Displacement would require a credible second quote, an accepted volume package and lower realised economics on the business TSMC retains. A buyer gaining bargaining power on a small allocation can affect the terms of the much larger remaining order.
+The most informative alternative is a customer combining competing technologies. [Reporting on MediaTek’s patent](https://www.trendforce.com/news/2026/12/07/news-mediatek-patent-combines-tsmc-cowos-l-intel-emib-google-reportedly-eyes-emib-like-tech-for-2028-29/) is evidence of design exploration. Displacement would require a credible second quote, an accepted volume package and lower realised economics on the business TSMC retains. A buyer gaining bargaining power on a small allocation can affect the terms of the much larger remaining order. Stacking DRAM directly on the compute die is a further opportunity for TSMC: it already sells SoIC stacking of custom DRAM and SRAM on AI chips and supplies SK hynix with HBM base dies, while SK hynix is reportedly installing equipment to validate a 2027 sHBM prototype [web: theinference.org] [1×: TrendForce via theinference.org]. SK hynix's 2027 tool orders should show whether it builds an internal bonding line; a split arrangement is also possible, and no customer or volume has been disclosed ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
 
 ## Key Metrics
 
@@ -121,7 +121,7 @@ The most informative alternative is a customer combining competing technologies.
 | Market Cap | US$1.805tn ADR equivalent / NT$54.97tn local | [25.931bn Q3 weighted average common shares](https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E_0_0.pdf) as a proxy, 5.186bn ADR equivalents. Do not sum the listings |
 | EV/Revenue | 11.46× ADR / 10.51× local | Each equity value less [NT$2.985tn September net cash](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf#page=5) in the same currency, over NT$4.945tn trailing September sales |
 | Revenue Growth | +41.2% YoY in USD / +50.9% in TWD | [Q3](https://pr.tsmc.com/english/news/3346) US$46.72bn, NT$1,494.24bn. [November](https://investor.tsmc.com/english/monthly-revenue/2026) +63.5% YoY in TWD, −4.3% sequentially |
-| Gross Margin | 66.4% | Operating margin 58.7%, net margin 51.1%, EPS NT$29.43 / US$4.60 per ADR. Q4 guide 65–67% gross, 56.5–58.5% operating |
+| Gross Margin | 65.8% | Operating margin 58.7%, net margin 51.1%, EPS NT$29.43 / US$4.60 per ADR. Q4 guide 65–67% gross, 56.5–58.5% operating |
 | FCF Yield | 2.48% ADR / 2.69% local | [Company quarterly operating cash less capex](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-10/f53a64fd40fc0b453f94e077e5aba8cad506f27b/3Q26%20ManagementReport.pdf#page=6): NT$368.60bn + 348.21bn + 287.36bn + 476.56bn = NT$1.481tn. Q3 investing receipts including US tax credits are outside this definition |
 | Guide to spend | US$19.36–23.36bn implied Q4 | [US$60–64bn budget](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf) less US$40.64bn through Q3; annual spending can shift between quarters |
 | Price / annualised September EPS | 18.9× | Last quarter repeated, no allowance for the joint effect of company tax rate, exchange rate, price resets or depreciation |
@@ -154,7 +154,7 @@ Hypothesis: Weak fit on [[Lens - Management and Culture]]: Gate 1 passes (N2/A16
 
 ## Bull Case
 
-[The larger-package roadmap](https://pr.tsmc.com/english/news/3302) creates the opportunity to sell photonics, stacking and test on the same compute design for which TSMC already makes the logic. If the extra work improves gross profit per occupied line faster than a larger package consumes area, and new fabs qualify in time to serve an additional customer rather than a transfer from Taiwan, US$275bn of 2028 sales at a 50% net margin gives US$26.51 per ADR, US$530 at 20× or 52% above the 28 December price before dividends. The worked assumption is that price and productivity absorb the additional overseas cost, not that it disappears.
+[The larger-package roadmap](https://pr.tsmc.com/english/news/3302) creates the opportunity to sell photonics, stacking and test on the same compute design for which TSMC already makes the logic. If the extra work improves gross profit per occupied line faster than a larger package consumes area, and new fabs qualify in time to serve an additional customer rather than a transfer from Taiwan, US$275bn of 2028 sales at a 50% net margin gives US$26.51 per ADR, US$530 at 20× or 52% above the 28 December price before dividends. The worked assumption is that price and productivity absorb the additional overseas cost, not that it disappears. TSMC could earn the integration margin on memory-on-logic packages through SoIC without manufacturing DRAM, which reconciles this opportunity with its earlier statement that it remains a logic foundry; the commercial timing is around 2030 [1×: TrendForce via theinference.org] ([[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]).
 
 The older evidence to test against these requirements includes the reported high yield on 5.5-reticle packages and November reports of price notices. A working 5.5-reticle process establishes neither 14-reticle yield nor the amount of an increase a customer ultimately pays. [[Research/2026-08-12 - TSM BESI AMAT - TSMC CoWoS 5.5x Reticle 99pct Yield - news]] · [[Research/2026-08-12 - TSM AMAT LRCX KLAC - TSMC Board US29.4B Capex Sony JV - news]] · [[Research/2026-11-17 - NVDA AMD 000660 TSM CRWV MRVL - Semi Doped Daily Update November 17 - news]] IDC expects TSMC's 3nm capacity to remain overloaded through 2028 on Nvidia Rubin and Google TPU demand, with another high-single-digit increase in foundry prices and pure-play foundry revenue up 27% to $303B in 2027 [web: eetasia.com]; it also expects TSMC to account for about 75% of combined 2027 CoWoS and CoWoS-like capacity [web: eetasia.com] [est.].
 
@@ -457,6 +457,7 @@ The reason recorded on 22 May for raising conviction to high was portfolio align
 - [[Research/2026-12-29 - 000660 - Nvidia HBM to Take More EUV Capacity Than Logic by Q2 2027 - news]] — Epoch AI estimates of Nvidia logic and HBM EUV consumption.
 - [[Research/2026-12-30 - NBIS - The Compute Deflation Wave Hits Spot Markets - deep-dive]] — Ornn spot and short-term GPU rental rates fall in late December.
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 
 ## Log
 ### 2026-12-24
@@ -829,3 +830,7 @@ The reason recorded on 22 May for raising conviction to high was portfolio align
 ### 2026-12-30
 - [[Research/2026-12-30 - NBIS - The Compute Deflation Wave Hits Spot Markets - deep-dive]]: §Bear Case: falling GPU rents are an early downstream warning as expanded CoWoS capacity reaches the market. — conviction unchanged: no order cancellations reported (high).
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]]: §Bull Case, §Bear Case: IDC expects TSMC 3nm to remain overloaded through 2028 while OSAT packaging and Intel EMIB-T expand [web: eetasia.com]. — conviction strengthened: advanced-node scarcity supports pricing; alternative packaging remains secondary (high).
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Gross Margin 66.4%→65.8% (-0.55pp). Snapshot: [[_Archive/Snapshots/TSM - Taiwan Semiconductor (pre-numbers 20261231-013433)]]
+- [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: §Industry Context, §Bull Case: SoIC positions TSMC to capture integration margin on DRAM stacked onto GPUs. — conviction unchanged: SK hynix may instead build its own bonding line (high).

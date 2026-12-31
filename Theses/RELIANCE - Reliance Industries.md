@@ -8,7 +8,7 @@ sector: Indian Digital Conglomerates
 ticker: RELIANCE
 fmp_symbol: RELIANCE.NS
 source: Claude conversation export, web research April 2026
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5631
 ---
 
@@ -187,9 +187,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | ₹1,235.00 | Down ~19% from 52w high ₹1,608; 52w low ₹1,156 |
-| Market Cap | ~₹16.71T | S&P credit rating: A- |
-| EV/EBITDA | ~6.8x | vs T-Mobile ~14x, Broadcom ~25x |
+| Stock Price | ₹1,220.70 | Down ~19% from 52w high ₹1,608; 52w low ₹1,156 |
+| Market Cap | ~₹16.52T | S&P credit rating: A- |
+| EV/EBITDA | ~9.2x | vs T-Mobile ~14x, Broadcom ~25x |
 | Revenue (FY25) | ₹9.65 lakh crore | +7.3% YoY |
 | EBITDA (FY25) | ₹1.83 lakh crore | +2.9% YoY |
 | Net Profit (FY25) | ₹80,787 crore | +2.7% YoY |
@@ -381,3 +381,6 @@ Follow proceeds and distributions up the legal-entity chain, then ARPU after chu
 
 ### 2026-12-09
 - Underwriting review: Jio IPO occurred and cash reduced subsidiary debt; parent discount and capital allocation now decide the case — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 1 material. EV/EBITDA ~6.8x→~9.2x (+35.4%). Snapshot: [[_Archive/Snapshots/RELIANCE - Reliance Industries (pre-numbers 20261231-013433)]]

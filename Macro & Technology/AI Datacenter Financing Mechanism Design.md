@@ -175,6 +175,8 @@ Four criteria, in order (Superposition):
 
 Headline hygiene, from 2026's live errors: an MOU is not a fund ($500B); a dynamic maximum exposure is not a guarantee of deal size ($29B ≠ $35B); "up to 25% of an opportunity" with no denominator is not $125B; a press-release counterparty is not a filing counterparty (Anthropic appears in the XPV announcement, "customer" in the 10-Q); an A+ on SPV notes rates the guarantee-plus-sale-process, not the building; current GPU rental prices are not collateral value at maturity.
 
+Anthropic's pre-IPO SEC correspondence illustrates both sides of reading commitment headlines. Its final prospectus reports ~$900.9B of contractual obligations, including ~$186.2B that is terminable or conditional, and separately estimates $150B–$175B of payments that depend on delivered capacity [web: stockanalysis.com]. The SEC also asked about combining Broadcom equipment leases with surrounding data centre agreements and about guarantees to unconsolidated developers; no outcome was reported [web: stockanalysis.com] ([[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]]). For redeployment, the same B200 now has sharply different reference prices: AWS reserved capacity rises to $15.63 an hour on 7 January 2027, while late-December Ornn spot and short-term transactions were $7.74, below the $9.00–$12.00 range assumed in earlier GPU loan underwriting [web: newsable.asianetnews.com] [1×: ilyadushin.substack.com]. Renewal and recovery cases should use closed transactions rather than the hyperscaler reservation rate ([[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]).
+
 ## Standardization test — does factory paper become an asset class?
 
 Aircraft finance (EETC), CMBS, and powered-shell DC ABS each became asset classes when five inputs standardized: loss-waterfall conventions, completion conditions, collateral rights, performance measurement, and secondary-market pricing. The shell layer now has all five (T7); compute-layer paper has none, and the missing empirical inputs are dated:
@@ -347,6 +349,8 @@ Applied per the READING PROTOCOL in [[Generalist - Overview]]: hypotheses to tes
 - [[Research/2026-12-30 - NBIS - LTN Compute and Zettabyte Launch B300 and Self-Service GPU Clouds - news]] — LTN Compute and Zettabyte launch regional and self-service GPU clouds.
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]] — Cantor downgrade details and tighter credit for neoclouds.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]] — SEC comment letters clarify disclosure behaviour and the terms behind Anthropic's compute commitments.
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
 
 ## Log
 
@@ -524,3 +528,7 @@ Applied per the READING PROTOCOL in [[Generalist - Overview]]: hypotheses to tes
 - [[Research/2026-12-30 - NBIS - LTN Compute and Zettabyte Launch B300 and Self-Service GPU Clouds - news]]: LTN Compute and Zettabyte launch regional and self-service GPU clouds. Updated §The underwriting frame every structure must answer, §Catalysts & observables, §Why structures proliferate now.
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]]: Cantor downgrade details and tighter credit for neoclouds. Updated §The underwriting frame every structure must answer, §Catalysts & observables, §Why structures proliferate now.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]]: Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic. Updated §The underwriting frame every structure must answer, §Catalysts & observables, §Why structures proliferate now.
+
+### 2026-12-31
+- [[Research/2026-12-31 - ANT - SEC questioned Anthropics compute deals in all six comment letters before its IPO - news]]: SEC comment letters clarify disclosure behaviour and the terms behind Anthropic's compute commitments. Updated §Reading a new deal.
+- [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: AWS raises reserved B200 rates while spot and other rental categories diverge. Updated §Reading a new deal.

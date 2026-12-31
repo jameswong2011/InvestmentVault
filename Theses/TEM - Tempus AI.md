@@ -7,7 +7,7 @@ conviction: low
 sector: Precision Oncology & Molecular Diagnostics
 ticker: TEM
 source: "Q2 2026 results and 10-Q (30 Jun 2026), Q1 2026 and FY2025 releases, Personalis merger announcement (20 Jul 2026), CMS ADLT and PAMA schedules, Spruce Point short report (28 May 2025), competitor disclosures (GH, NTRA, CAI); compiled 2026-09-07"
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # TEM - Tempus AI
@@ -108,8 +108,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$13.1B | $64.62 close (4 Sep 2026) against ~179M Class A shares; all-time high $103.25 (8 Oct 2025), so roughly 37% below peak |
-| EV/Revenue | ~10.8x | EV ≈ $12.6B (market cap + $1.21B convertible face − $820.7M cash and marketable securities at 30 Jun 2026); LTM revenue $1.43B, FY26 guide $1.595–1.605B |
+| Market Cap | ~$12.5B | $64.62 close (4 Sep 2026) against ~179M Class A shares; all-time high $103.25 (8 Oct 2025), so roughly 37% below peak |
+| EV/Revenue | ~8.9x | EV ≈ $12.6B (market cap + $1.21B convertible face − $820.7M cash and marketable securities at 30 Jun 2026); LTM revenue $1.43B, FY26 guide $1.595–1.605B |
 | Revenue Growth | +83.4% | Decelerating from +83% in FY2025, which included Ambry from Feb 2025; Q4 2025 organic growth was 33.5%. Diagnostics +20%, Data and Applications +28% in Q2 2026 |
 | Gross Margin | 64.5% | Gross profit $246.5M, +26% year on year, so margin is expanding modestly; laboratory economics, not software economics, and mix is drifting toward the lower-margin Diagnostics half in absolute dollars |
 | FCF Yield | ~-1.1% | LTM operating cash flow −$218.1M and capex −$21.1M give free cash flow of −$239.1M; first GAAP profit of $5.6M was recorded in Q2 2026 and adjusted EBITDA reached $8.0M, with FY26 adjusted EBITDA guided to roughly $65M |
@@ -244,3 +244,6 @@ Request an organic diagnostic and data bridge excluding Personalis and a net rei
 
 ### 2026-12-09
 - Underwriting review: Personalis closed with ~60% stock consideration; first HIGH conjunction failed — conviction unchanged: the low rating already recognises acquisition and reimbursement risk.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: EV/Revenue ~10.8x→~8.9x (-18.0%). Snapshot: [[_Archive/Snapshots/TEM - Tempus AI (pre-numbers 20261231-013433)]]

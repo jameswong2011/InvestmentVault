@@ -7,7 +7,7 @@ conviction: low
 sector: MLCC & Power Semiconductors
 ticker: VSH
 source: Vishay Q2 2026 results (record adj. rev $919M, +20.5%); company IR + Q2 2026 call; [[Sectors/MLCC & Power Semiconductors]]; sell-side + trade press (Aug 2026)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 ---
 
 # VSH - Vishay Intertechnology
@@ -74,7 +74,7 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$3.6B | ~$36/share (Aug 2026); ~+124% off the cyclical low; ~153M shares (incl. Class B) |
+| Market Cap | ~$3.7B | ~$36/share (Aug 2026); ~+124% off the cyclical low; ~153M shares (incl. Class B) |
 | EV/Revenue | ~1.0x | EV ~$5.0B; net cash ~$0.2-0.35B after $830M raise, $950.9M total debt incl. $750M convert |
 | Revenue Growth | +4.5% YoY | 2028 target ~$4B (9-11% CAGR off 2023 base $3.4B) |
 | Gross Margin | 22.5% | Trough ~19%; target 31-33% by 2028 |
@@ -201,3 +201,6 @@ Neither HIGH operating condition is present in Q3 (25.5% versus ≥28% margin; 1
 
 ### 2026-12-09
 - Underwriting review: positive orders support recovery but do not test the downcycle margin or capital-return rule — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 1 metrics updated (1 FMP), 0 material. Largest Δ: Market Cap ~$3.6B→~$3.7B (+2.1%). Snapshot: [[_Archive/Snapshots/VSH - Vishay Intertechnology (pre-numbers 20261231-013433)]]

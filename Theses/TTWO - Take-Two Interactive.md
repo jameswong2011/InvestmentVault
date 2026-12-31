@@ -11,7 +11,7 @@ conviction: medium
 sector: Video Game Publishing
 ticker: TTWO
 source: Multi-source synthesis (Claude conversation export, RockstarINTEL, web research, earnings transcripts)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 4254
 ---
 
@@ -105,9 +105,9 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Stock Price | $212.19 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
-| Market Cap | ~$39.7B | ~187M shares |
-| EV/Revenue (TTM) | ~6.0x | FMP km evToSales 7.14x (EV ~$47.8B / TTM GAAP ~$6.69B); stockanalysis 7.07x. Pre-GTA-VI: event multiple rather than finished-publisher |
+| Stock Price | $210.25 | FMP 2026-08-16; 52w high $265.94 (Jul 7) |
+| Market Cap | ~$39.4B | ~187M shares |
+| EV/Revenue (TTM) | ~6.4x | FMP km evToSales 7.14x (EV ~$47.8B / TTM GAAP ~$6.69B); stockanalysis 7.07x. Pre-GTA-VI: event multiple rather than finished-publisher |
 | FY2026 Net Bookings | $6.72B | FY2026 actual (+19%); beat $6.65-6.7B guide |
 | FY2026 Q3 Net Bookings | $1.76B | +28% YoY; beat guidance |
 | Recurrent Consumer Spending | 78% FY26 / 84% Q1 | FY26 +17% YoY; Q1 −1% YoY on bookings |
@@ -287,3 +287,6 @@ Replace the 19 November launch-date watch with the first post-launch bookings an
 
 ### 2026-12-09
 - Underwriting review: launch risk retired; recurrent economics and publisher cash capture now set the valuation — conviction unchanged: the launch was exceptional but does not establish lifetime returns.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: EV/Revenue (TTM) ~6.0x→~6.4x (+6.9%). Snapshot: [[_Archive/Snapshots/TTWO - Take-Two Interactive (pre-numbers 20261231-013433)]]

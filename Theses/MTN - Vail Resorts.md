@@ -7,7 +7,7 @@ conviction: medium
 sector: Ski Resorts & Destination Leisure
 ticker: MTN
 source: Multi-source consolidation (ChatGPT, Gemini Canvas, Claude, web research)
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 5883
 ---
 
@@ -141,16 +141,16 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$4.5B | At ~$130/share (April 2026) |
+| Market Cap | ~$4.3B | At ~$130/share (April 2026) |
 | Enterprise Value | ~$7.2B | Leverage is 3.9x EBITDA (up from 3.0x); see the dedicated Net Debt/EBITDA row (3.9x, Liquidity $1.5B); the weather-driven EBITDA cut is doing as much work here as any debt increase |
-| EV/Revenue | ~2.8x | On FY2025 $2.96B revenue |
+| EV/Revenue | ~2.6x | On FY2025 $2.96B revenue |
 | EV/EBITDA (trailing) | ~8.5x | On FY2025 $844M Resort EBITDA |
 | EV/EBITDA (forward) | ~9.5x | On revised FY2026 $760M midpoint |
 | Revenue (FY2025) | $2.96B | +2.7% YoY |
 | Resort EBITDA (FY2025) | $844M | +2.3% YoY; 28.5% margin |
 | Net Income (FY2025) | $280M | +21.2% YoY |
 | FY2026 EBITDA Guide | $745-$775M | Cut from $842-$898M (weather) |
-| Dividend Yield | 7.0% | $8.88/year; ~$320M annual payout |
+| Dividend Yield | 7.3% | $8.88/year; ~$320M annual payout |
 | P/E Ratio | ~20.9x | Trailing; forward ~28x on FY2026 guide midpoint |
 | Epic Pass Holders | ~2.3M | Units -2-3% YoY (2nd consecutive decline) |
 | N.A. Skier Visits (FY2025) | Down 3% | Through Jan 4, 2026: down 20% |
@@ -309,3 +309,6 @@ Competitors can deploy private capital into lifts and queues during a weak winte
 
 ### 2026-12-09
 - Underwriting review: rebased the indicative payout yield and kept the pending US print out of actuals — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: Dividend Yield 7.0%→7.3% (+0.30pp). Snapshot: [[_Archive/Snapshots/MTN - Vail Resorts (pre-numbers 20261231-013433)]]

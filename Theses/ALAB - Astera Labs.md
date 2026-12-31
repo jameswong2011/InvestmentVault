@@ -7,7 +7,7 @@ conviction: low
 sector: Custom Silicon & Networking Semiconductors
 ticker: ALAB
 source: vault synthesis — [[Research/2026-08-06 - ALAB Astera Labs Switch Company Scorpio X - deep-dive]] + Astera Labs Q2 FY2026 results (reported 2026-08-04) + Aug-2026 web research
-key_metrics_last_refreshed: 2026-12-24
+key_metrics_last_refreshed: 2026-12-31
 quartr_id: 16457
 ---
 
@@ -162,8 +162,8 @@ Earlier estimates and scenario inputs below retain their stated periods; they we
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Market Cap | ~$36.4B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
-| EV/Revenue | ~50.1x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
+| Market Cap | ~$34.8B | Stock ~$322–335 (Aug 12–13, 2026); 52-wk range $97.89–$499.48; down from ~$71.6B July framing |
+| EV/Revenue | ~22.2x | Net cash ~$1.2B, negligible debt → EV ≈ market cap − cash |
 | Revenue Growth | +115% YoY | Q3 revenue $584.9m, +49% sequential. |
 | Gross Margin | ~73.9% | 76.4% Q1 → ~73% Q2 (~200bps warrant contra-rev) → ~72% Q3 guide |
 | FCF yield sensitivity | ~0.7% | Prior LTM FCF $246m / ~$33.5bn illustrative equity value ($181.20 × ~185m diluted shares); denominator is diluted-share proxy. |
@@ -359,3 +359,6 @@ HIGH: one of two required Scorpio-leading quarters observed; three named product
 - Q3 Scorpio led revenue for the first quarter — strengthened on product, unchanged on conviction; multi-customer and concentration gates remain open.
 - Cross-thesis signal via [[Research/2026-12-09 - MRVL ALAB - Marvell Drops UALink Switch Work as Analysts Rework Their Math - news]]: Astera's UALink-switch hedge contradicted by MRVL evidence — Marvell exits native UALink, leaving Astera the sole independent native vendor; new Risks bullet. Review §Risks/§Bear Case. Conviction unchanged (low).
 - [[Research/2026-12-09 - MRVL CRDO - Credo Slips 3pct as Marvell Enters Active Electrical Cable Market - news]]: Marvell turnkey AECs contest the Taurus AEC socket — weak sector match — conviction unchanged.
+
+### 2026-12-31
+- Numbers refresh: 2 metrics updated (2 FMP), 1 material. EV/Revenue ~50.1x→~22.2x (-55.7%). Snapshot: [[_Archive/Snapshots/ALAB - Astera Labs (pre-numbers 20261231-013433)]]
