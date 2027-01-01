@@ -369,6 +369,7 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 - [[Research/2026-12-30 - NBIS - Cantor Cuts Nebius to Neutral as Delivery Risks Threaten 2027 Funding - news]] — Cantor downgrade details and tighter credit for neoclouds.
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
 - [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
+- [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]] — Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens.
 
 ## Log
 ### 2026-12-24
@@ -473,3 +474,6 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 ### 2026-12-31
 - Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: **Market Cap** ~$0.94T→~$0.99T (+4.9%). Snapshot: [[_Archive/Snapshots/BTC-CRYPTO - Bitcoin & Digital Assets (pre-numbers 20261231-013433)]]
 - [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: Log-only; indirect context only: no meaningful read-through to the Bitcoin short. — conviction unchanged (medium).
+
+### 2027-01-01
+- [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]]: Log-only; no material direct effect reported: Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens — conviction unchanged (medium).

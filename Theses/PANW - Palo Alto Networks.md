@@ -472,6 +472,10 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
 - [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]] — Reported Claude distillation dispute narrows model access between Anthropic and SpaceX.
 - [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
+- [[Research/2027-01-01 - 000660 MU - DDR5 Contract Price Drops as NAND Falls - news]] — PC DDR5 chip contracts and NAND fell as PC inventory rose.
+- [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]] — Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens.
+- [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]] — Advanced optical DSP waits extend as far as the end of 2028.
+- [[Research/2027-01-01 - NBIS CRWV - Malaysian GPU Intermediary Holds Elevated Rental Rates - news]] — Malaysian long-term GPU rental quotes remain elevated but will not rise further.
 
 ## Log
 ### 2026-12-25
@@ -631,3 +635,9 @@ The [[Portfolio Snapshot/05-12-2026|5 December trade rationale]] describes the c
 - Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: EV/Revenue ~28.4x→~34.5x (+21.3%). Snapshot: [[_Archive/Snapshots/PANW - Palo Alto Networks (pre-numbers 20261231-013433)]]
 - [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]]: Log-only; indirect context only: model-output leakage through delegated agent tasks could support demand for security monitoring. — conviction unchanged (medium).
 - [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]]: Log-only; indirect context only: small cost exposure limited by unchanged On-Demand and Savings Plans. — conviction unchanged (medium).
+
+### 2027-01-01
+- [[Research/2027-01-01 - 000660 MU - DDR5 Contract Price Drops as NAND Falls - news]]: Log-only; no material direct effect reported: PC DDR5 chip contracts and NAND fell as PC inventory rose — conviction unchanged (medium).
+- [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]]: Log-only; no material direct effect reported: Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens — conviction unchanged (medium).
+- [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]]: Log-only; no material direct effect reported: advanced optical DSP waits extend as far as the end of 2028 — conviction unchanged (medium).
+- [[Research/2027-01-01 - NBIS CRWV - Malaysian GPU Intermediary Holds Elevated Rental Rates - news]]: Log-only; no material direct effect reported: Malaysian long-term GPU rental quotes remain elevated but will not rise further — conviction unchanged (medium).

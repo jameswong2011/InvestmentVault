@@ -113,7 +113,7 @@ Jensen Huang called this gap a "completely unserved market" at CES 2026. The unr
 
 ### NAND supply & demand to 2030 — the cycle math
 
-**The second derivative has already rolled.** NAND contract pricing decelerated from **+70–75% QoQ (Q2 2026) to +10–15% QoQ (Q3 2026, TrendForce July 2026)**: still rising, but the pace collapsed. This corrects the vault's earlier "flat-to-−5%" read: blended contract is not negative; **only client SSD, NAND wafer, and spot/consumer are flat-to-soft, while enterprise SSD keeps climbing.** Per [[Industry - Semiconductors]] #7, this is the classic "units-up + price-increments-fading" signature of a cycle transitioning from shortage toward peak; the phase clock now runs ahead of the "supercycle-through-2027" narrative clock.
+**The second derivative has already rolled.** NAND contract pricing decelerated from **+70–75% QoQ (Q2 2026) to +10–15% QoQ (Q3 2026, TrendForce July 2026)**: still rising, but the pace collapsed. Sigmaintell reported at the end of December that general-purpose NAND shows signs of oversupply, contrasting with higher mobile DRAM prices caused by capacity moving to AI servers [1×: Sigmaintell via Seoul Economic Daily, invezz.com]; the DRAM increase does not indicate a recovery across all memory ([[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]]). This corrects the vault's earlier "flat-to-−5%" read: blended contract is not negative; **only client SSD, NAND wafer, and spot/consumer are flat-to-soft, while enterprise SSD keeps climbing.** Per [[Industry - Semiconductors]] #7, this is the classic "units-up + price-increments-fading" signature of a cycle transitioning from shortage toward peak; the phase clock now runs ahead of the "supercycle-through-2027" narrative clock.
 
 | Year | Bit demand growth | Bit supply growth | Balance | Contract pricing direction |
 |------|-------------------|-------------------|---------|----------------------------|
@@ -479,6 +479,7 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 - [[Research/2026-12-24 - 000660 SNDK 285A NBIS - TrendForce Sees Mild NAND Oversupply and Improving DRAM Supply in 2027 - news]] — Tom's Hardware 23 Dec (secondary report of TrendForce): mild 2027 NAND oversupply, 1H27 NAND contract drop, slowing eSSD demand growth, 512Gb TLC wafers >−20% spot, Buffalo retail SSDs −60%
 - [[Research/2026-12-25 - 000660 MU SNDK - DDR5 Spot Down 16 Percent in December as NAND Nears a Floor - news]] — BigGo 23 Dec, cross-checked to TrendForce: DDR5 2Gx8 spot −16% from early December to 22 Dec, 16Gb −4.44% w/w to $50.17; 512Gb TLC −1.48% w/w to $9.236; spot only, thin volume
 - [[Research/2026-12-29 - 000660 - Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives - news]] — High memory costs push inference cache toward NAND.
+- [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]] — Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens.
 
 ## Log
 ### 2026-12-25
@@ -896,3 +897,7 @@ There is no formal trigger section. Compare actual Q2 with guidance of $12.2–1
 
 ### 2026-12-31
 - Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: Stock Price $86.34→$89.05 (+3.1%). Snapshot: [[_Archive/Snapshots/SNDK - SanDisk (pre-numbers 20261231-013433)]]
+
+### 2027-01-01
+- [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]]: §Industry Context: Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens — conviction unchanged: the evidence does not change the central investment case (medium).
+- Cross-thesis signal via [[Research/2027-01-01 - 000660 MU - DDR5 Contract Price Drops as NAND Falls - news]]: structural rather than cyclical NAND margins contradicted by memory-market evidence — NAND contract prices fell 20.8% over two months [1×: TrendForce DRAMeXchange via Yonhap and wccftech.com], although enterprise SSD exposure is undisclosed. Review §Risks/§Bear Case.

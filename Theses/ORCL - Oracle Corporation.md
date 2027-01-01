@@ -85,7 +85,7 @@ Oracle is the ambitious #4 in hyperscale but a distant 4th by scale, one of the 
 - **In GPU cloud, Oracle is a toll-payer.** It rents NVIDIA silicon above cost and grid power below, selling into a consolidating AI-lab customer layer, the identical layer-renter structure the vault assigns to neoclouds ([[Sectors/Neoclouds & GPU-as-a-Service]]). SemiAnalysis rates OCI ClusterMAX **Gold** (below CoreWeave Platinum). The 16% GPU-rental margin is the direct evidence of no pricing power in this layer; NVIDIA and the grid are the toll-collectors.
 - **In database, Oracle is the toll-collector.** The system-of-record moat (switching costs, interface/standard control, 70%+ margins) is a genuine value-layer monopoly, and multicloud is a platform-envelopment move that turns AWS/Azure/GCP from pure competitors into distribution channels.
 
-Structural forces reshaping the field: (1) the AI-capex supercycle (Perez frenzy-phase over-build, [[Macro & Technology/Sustainability of AI Capex]]); (2) **circular financing**, NVIDIA→OpenAI (~$100B)→Oracle (Stargate/$300B)→NVIDIA (GPUs), inflating headline growth across the loop; (3) hyperscaler ASIC in-housing (Trainium/TPU/MAIA) as the medium-term demand threat to all merchant GPU capacity; (4) neocloud (CRWV/NBIS) price competition undercutting OCI on bare-metal. Oracle's structural counter is the multicloud database, the one place it holds the leverage rather than paying it.
+Structural forces reshaping the field: (1) the AI-capex supercycle (Perez frenzy-phase over-build, [[Macro & Technology/Sustainability of AI Capex]]); (2) **circular financing**, NVIDIA→OpenAI (~$100B)→Oracle (Stargate/$300B)→NVIDIA (GPUs), inflating headline growth across the loop; (3) hyperscaler ASIC in-housing (Trainium/TPU/MAIA) as the medium-term demand threat to all merchant GPU capacity; (4) neocloud (CRWV/NBIS) price competition undercutting OCI on bare-metal. Visible Alpha's forecast of $1.2tn for 2027 spending by Oracle and four larger peers compares with Oracle's own outlook of $90–95bn for the year to May 2027 [web: thenextweb.com]; Oracle raised $20bn in shares and bonds last quarter and says it is fully funded to 2030 [web: thenextweb.com] ([[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]]). Oracle's structural counter is the multicloud database, the one place it holds the leverage rather than paying it.
 
 ## Key Metrics
 
@@ -217,6 +217,7 @@ HIGH is a bearish-evidence rule here: no confirmed OpenAI deferral or qualifying
 - [[Research/2026-11-27 - NVDA - Nvidia B300 Chip Exporters Have to Find New Buyers as US Curbs AI Computing Rentals to China - news]] — CNBC via WinBuzzer: thousands of B300s meant for China-renting DCs being resold; some suppliers refuse neoclouds with any China renters; Liquid Compute B300 index $7.72→$7.19/GPU-hr (end-Oct→24 Nov) [1×]
 - [[Research/2026-12-02 - SPCX NBIS NVDA ORCL META - TrendForce Data Center Tracker 003 AWS Breaks Ground in Indiana 69 GW Left to Build - news]] — TrendForce DC Tracker 003: 69 GW left to build, ~54 GW under construction; newly permitted capacity falling; SpaceX Starbase ~750 MW air permit (16 Nov); Oracle Jupiter delayed; Meta Hyperion ~3.3 GW of 5 GW by 2030
 - [[Research/2026-12-08 - NBIS 000660 MRVL - TrendForce Cuts 2027 AI Server Growth Forecast to 30pct on Export Controls - news]] — TrendForce 8 Dec: Oracle flagged as the NA CSP most likely to cut 2027 capex given reliance on debt and equity financing
+- [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]] — Forecast 2027 hyperscaler capex of $1.2tn relies increasingly on external financing.
 
 ## Log
 ### 2026-12-24
@@ -348,3 +349,6 @@ HIGH is a bearish-evidence rule here: no confirmed OpenAI deferral or qualifying
 
 ### 2026-12-31
 - Numbers refresh: 5 metrics updated (5 FMP), 1 material. Gross Margin ~64.0%→~73.4% (+9.43pp). Snapshot: [[_Archive/Snapshots/ORCL - Oracle Corporation (pre-numbers 20261231-013433)]]
+
+### 2027-01-01
+- [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]]: §Industry Context: forecast 2027 hyperscaler capex of $1.2tn relies increasingly on external financing — conviction unchanged: the evidence does not change the central investment case (medium).

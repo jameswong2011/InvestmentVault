@@ -55,7 +55,7 @@ status: active
 >
 > **Response:** TSMC leads on platform breadth (CoWoS-S/L + SoIC-X + COUPE), volume scale (10-15× competitor capacity) and pitch advance (SoIC-X 9µm vs Foveros Direct ~12µm); Intel matches only on backside-power + packaging combination (closing in late 2026 with TSMC A16). TSMC roadmap: CoWoS-L 12-stack HBM (2027), CoPoS panel substrate (2028+), COUPE volume with NVDA Spectrum-X (2027), SoIC-X sub-5µm pitch, glass interposer R&D. Full table + roadmap detail in §Product level analysis → Advanced packaging — capability + yield comparison.
 
-**Geographic diversification is aspirational at leading edge through 2028.** TSMC Arizona Fab 21 (N4) reached yield parity with Taiwan in ~2 quarters (2025); Fab 2 (N3) was pulled in to 3Q27 volume with tool move-in under way (Q3'26 call), N2 follows in later Arizona fabs, A16 in Arizona 2029+. Arizona is 5-8% of total capacity at 2030 full-ramp. Samsung Taylor (2nm) is starting operations, Samsung's Q3 release anticipating commencement and SamMobile reporting an early start in September, with Tesla volume guided to 2H27. Intel Ohio Fab 52 delayed from 2025 to 2030. Leading-edge through 2028 is >95% Taiwan-physical regardless of accounting-share redistribution. IDC forecasts China's share of wafer fabrication capacity rising from 35% in 2026 to 41% in 2030, while Korea's capacity declines as Samsung leaves domestic 8-inch foundry and focuses advanced nodes on Texas [web: eetasia.com].
+**Geographic diversification is aspirational at leading edge through 2028.** TSMC Arizona Fab 21 (N4) reached yield parity with Taiwan in ~2 quarters (2025); Fab 2 (N3) was pulled in to 3Q27 volume with tool move-in under way (Q3'26 call), N2 follows in later Arizona fabs, A16 in Arizona 2029+. Arizona is 5-8% of total capacity at 2030 full-ramp. Samsung Taylor (2nm) is starting operations, Samsung's Q3 release anticipating commencement and SamMobile reporting an early start in September, with Tesla volume guided to 2H27. Intel Ohio Fab 52 delayed from 2025 to 2030. Leading-edge through 2028 is >95% Taiwan-physical regardless of accounting-share redistribution. Demand for TSMC capacity extends to optical DSPs, where TrendForce reports waits exceeding a year [1×: TrendForce via benzinga.com]; three additional advanced factories are planned by mid-2028, making the 14 January 2027 capex guidance an expectation test rather than an immediate source of supply ([[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]]). IDC forecasts China's share of wafer fabrication capacity rising from 35% in 2026 to 41% in 2030, while Korea's capacity declines as Samsung leaves domestic 8-inch foundry and focuses advanced nodes on Texas [web: eetasia.com].
 
 ## Product level analysis
 
@@ -330,6 +330,7 @@ TSMC’s [4 December Arizona ceremony](https://pr.tsmc.com/japanese/news/3358) w
 - [[Research/2026-12-21 - 000660 SK Hynix - Huawei Targets Over 2 Million AI Chips in 2027 but Memory Shortage Threatens Goal - News]]
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 - [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
+- [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]] — Advanced optical DSP waits extend as far as the end of 2028.
 
 ## Log
 
@@ -537,3 +538,6 @@ TSMC’s [4 December Arizona ceremony](https://pr.tsmc.com/japanese/news/3358) w
 
 ### 2026-12-31
 - [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]]: SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided. Updated §Product level analysis.
+
+### 2027-01-01
+- [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]]: Advanced optical DSP waits extend as far as the end of 2028. Updated §Competitive dynamics.

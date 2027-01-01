@@ -1,33 +1,39 @@
 ---
 publish: false
-date: 2026-12-31
+date: 2027-01-01
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2026-12-31
+# Hot Cache — 2027-01-01
 
 
 ## Active Research Thread
 
-- 2026-12-31: **000660**, **ANT**, **NBIS** — Daily Intel sync of six notes: SK hynix equipment and HBM roadmap, Anthropic compute disclosure and SpaceX distillation dispute, and higher AWS reserved B200 rates. Conviction and status unchanged.
-- 2026-12-31: Surface scan (unscoped): ANT–SpaceX cancellation windows affect ANT, NBIS; next $stress-test ANT; $ingest China permits. [[Research/2026-12-31 - Insight Surface Scan]]
+- 2027-01-01: surface scan completed, unscoped. PC DDR5 and NAND prices fell; mobile DRAM rose. Next: $stress-test 000660 and ANT. [[Research/2027-01-01 - Insight Surface Scan]]
+*Previous 2027-01-01:* Daily Intel sync — divergent memory prices, hyperscaler capex and DSP shortage; no conviction change
+*Previous 2026-12-31:* Daily Intel and surface scan — SK hynix, Anthropic and NBIS; AWS B200 prices up
 *Previous 2026-12-30:* surface scan — GPU spot rents below loan assumptions; DRAM and NAND diverge
 *Previous 2026-12-30:* Daily Intel sync — GPU rents fell, new GPU clouds launched, funding risks grew
 *Previous 2026-12-29:* surface scan — CXMT, NAND inference cache and NBIS funding
-*Previous 2026-12-29:* Daily Intel sync — CXMT delisting, HBM EUV use, NAND substitution
 
 ## Latest Sync
 
-- **000660**: ASML DUV plan, HBM3E mix and memory-on-GPU prototype — low unchanged
-- **ANT**: compute disclosure and SpaceX distillation dispute — medium unchanged
-- **NBIS**, **MRVL**: higher AWS reserved B200 rates; MRVL also custom-ASIC growth — medium unchanged
-- **MU**, **SPCX**, **AVGO**, **NVDA**, **AMD**, **CRWV**, **TSM**, **BESI**: substantive updates — unchanged
-- **NET**, **PANW**, **BTC-CRYPTO**, **AMAT**, **LRCX**, **INTC**: Log-only — unchanged
-- **Sectors** (7) & **Macro** (5) updated; batch sync-2026-12-31-165745.
+- **000660**: PC DDR5 and NAND contract prices fell; mobile DRAM rose; larger 2027 capex forecast — weakened on PC/NAND, mixed overall; low unchanged
+- **MU**: PC inventory rose as DDR5 and NAND fell; Apple mobile pricing and US LPDDR5X deal — mixed; low unchanged
+- **NBIS**: hyperscaler competition for financing, stable Malaysian long-term GPU quotes, easier CoreWeave credit — medium unchanged
+- **CRWV**: bond spread narrowed and Meta-backed loan closed — medium unchanged
+- **MRVL**: DSP waits up to two years, conflicting manufacturing accounts, higher capex forecast — medium unchanged
+- **ANT**: cloud financing pressure on compute terms, flat long-term GPU quotes, crawler blocks — medium unchanged
+- **NET**: Cloudflare hosts most declared GPTBot blocks; no paid-crawl evidence — medium unchanged
+- **AVGO**, **AAOI**, **TSM**, **285A**, **SNDK**, **NVDA**, **META**, **ORCL**: substantive updates — unchanged
+- **PANW**, **BTC-CRYPTO**: Log-only — unchanged
+- **Sectors** (10) & **Macro** (5) updated; batch sync-2027-01-01-170536.
 
 ## Sync Archive
 
 ## Recent Conviction Changes
+
+- **2027-01-01 flags (not crossed, sync-2027-01-01-170536):** MU CLOSE leg — PC vendors' DRAM inventory rose from 7–10 to 12–15 weeks, while one monthly DDR5 chip decline was 9.8%, short of two consecutive 20% declines. No conviction or status change.
 
 - **2026-12-29 flags (not crossed, sync-2026-12-29-170004):** Watch only — 000660 LOW leg, Samsung sold out 2027 HBM (no Rubin allocation; HBM price forecasts up); 000660 CLOSE leg, CXMT early HBM with no hyperscaler qualification. No registered trigger fired; no conviction or status change.
 - 2026-12-23 — AAOI: ⚡ trigger touch (flag only), HIGH leg #2 touched, not met; no conviction change. Source: P Equity expert call (channel colour).
@@ -179,6 +185,10 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Open Questions
 
+- 2027-01-01 (surface): Will Sharon AI contract cancellations release GPUs into rental markets, and will externally funded hyperscalers require firmer commitments from ANT? [theses: NBIS, ANT]
+
+- 2027-01-01 (sync): Does the PC DDR5 and NAND decline reach server DRAM or enterprise SSD contracts in Q1 2027, and will SK hynix sign mobile increases near Sigmaintell's forecasts? MRVL DSP manufacturing: reconcile TSMC dependence with the earlier Samsung channel check. [theses: 000660, MU, SNDK, 285A, MRVL]
+
 - 2026-12-31 (surface): Will ANT or SpaceX cancel Q1 2027 compute? Are 000660 China permits case-by-case? Is ASML order budgeted? [theses: ANT, NBIS, 000660]
 - 2026-12-30 (surface): Does SK hynix retain redirected DRAM as inventory? Do ANT's direct leases lower costs?
 
@@ -201,15 +211,15 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 - 2026-12-18 (surface): (1) Does MU's blended DRAM +~10% hide a server-DRAM contract decline, and what drove 000660 −25.7% vs SMH in a week? (2) Is ANT's ~$17B Nvidia debt recourse to Anthropic PBC (LOW #2)? (3) Do NET/PANW officer sales signal broader insider supply? [[Research/2026-12-18 - Insight Surface Scan]]
 
-- 2026-12-17 (surface): (1) Is ANT's ~$17B Nvidia debt recourse to Anthropic PBC, and does it push NTM obligations above 1.25× run-rate (LOW #2)? (2) Does MU FQ1 show server DRAM contract up QoQ, or is the 32GB DDR5 spot drop (~$2,190→~$1,330) reaching contract? (3) Can NBIS borrow on contract-backed GPUs below CRWV's 7.4%? (4) Does NET founder voting power fall below 50% after Zatlyn's 26% sale? [[Research/2026-12-17 - Insight Surface Scan]]
+- 2026-12-17 (surface): questions (15 days old) — see [[Research/2026-12-17 - Insight Surface Scan]] [theses: ANT, MU, NBIS, NET]
 
-- 2026-12-16 (surface): Can NBIS count the ClickHouse stake ($25B mark) against 2027 funding, or is Insight #3 (no monetisation pre-2028) binding? Does NET's $8.6B counterparty = ANT (third position on one counterparty)?
+- 2026-12-16 (surface): ClickHouse funding and NET counterparty (16 days old) — see relevant theses §Outstanding Questions [theses: NBIS, NET, ANT]
 
-- **[surface 2026-12-15] Financing form, not demand**: (1) Who is NET's $8.6B frontier-lab counterparty, is it take-or-pay with prepayment, and how is the ~$2.3B capex funded against $5.1B cash? (2) Does ORCL's $45B customer-provided hardware signal that NBIS's next fleets are customer- or vendor-titled (CLOSE GPU-collateral leg)? (3) Does the FT's $98B Broadcom-arranged chip debt for Anthropic reconcile to the thesis's ~$43B peak on a $63B SPV? (4) Is Samsung's HBM4E pull-forward to March 2027 real, and does it move Rubin Ultra allocation toward 000660's LOW trigger?
+- **[surface 2026-12-15] Financing form, not demand** (17 days old) — see relevant theses §Outstanding Questions [theses: NET, ORCL, NBIS, ANT, 000660]
 
 - MU / 000660 / ANT / NBIS questions (2026-12-14 cohort, 15 days old) — see [[Theses/MU - Micron Technology]], [[Theses/000660 - SK Hynix]], [[Theses/ANT - Anthropic]], [[Theses/NBIS - Nebius Group]] §Outstanding Questions.
 
-- ~~[[LPKF - LPKF Laser & Electronics]]: what catalyst in next 90 days could reignite this thesis? (flagged by $catalyst 2026-12-13). The 24 Mar 2027 FY2026 report (Quartr 760396) is now inside the window; the Jun–Oct 2026 LIDE order tests are already past, so the print does not match a written threshold.~~ → Resolved 2026-12-29: forward catalyst now exists (24 Mar 2027 FY2026 report; March 2027 annual report).
+- ~~[[LPKF - LPKF Laser & Electronics]] no-catalyst question~~ → Resolved 2026-12-29: forward catalyst on 24 Mar 2027.
 
 - **[sync 2026-12-12] Touches, none fired** (15 days old) — see [[Theses/NBIS - Nebius Group]], [[Theses/ANT - Anthropic]], [[Theses/000660 - SK Hynix]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions.
 - **[surface 2026-12-11] Vendor backstops and founder control** (16 days old) — see [[Theses/ANT - Anthropic]], [[Theses/NET - Cloudflare]], [[Theses/MRVL - Marvell Technology]] §Outstanding Questions. [theses: ANT, NBIS, NET, MRVL]
@@ -375,9 +385,8 @@ _(Apr 22-24 entries compressed out 2026-04-29 per hot-md-contract; full audit in
 
 ## Portfolio Snapshot
 
-<!-- Regenerated 2026-12-31 (sync-2026-12-31-165745) -->
+<!-- Regenerated 2027-01-01 (sync-2027-01-01-170536) -->
 - **Coverage**: 115 theses across 55 sector notes, 14 macro notes.
 - **Holdings** ([[Live Portfolio]] Holdings table): Full — 000660.KS, NBIS, ANT; Full short — BTCUSD; Medium — NET, PANW, MRVL.
 - **Conviction**: no level or status change this run.
-- **This sync** (2026-12-31): 6 specified research notes → 18 theses (12 Tier A, 6 Tier B) / 7 sectors / 5 macros.
-
+- **This sync** (2027-01-01): 7 specified research notes → 17 theses (15 Tier A, 2 Tier B) / 10 sectors / 5 macros.

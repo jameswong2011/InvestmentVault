@@ -234,7 +234,7 @@ Measured advertiser lift can support higher auction prices even if audience grow
 
 ## Bear Case
 
-Q3 free cash flow crossed below zero while reported revenue grew 26%. High infrastructure outlays can coexist with excellent ad execution, and a supplier financing delay is not a disclosed reduction in Meta’s own capex plan.
+Q3 free cash flow crossed below zero while reported revenue grew 26%. High infrastructure outlays can coexist with excellent ad execution, and a supplier financing delay is not a disclosed reduction in Meta’s own capex plan. Visible Alpha forecasts $1.2tn of combined 2027 capex for Amazon, Alphabet, Meta, Microsoft and Oracle, exceeding their combined internally generated cash in financial years 2026–2028 [web: thenextweb.com, citing Visible Alpha via FT]; Alphabet and Meta made no buybacks in the first nine months of 2026, against more than $66bn a year earlier, and both sold new shares in 2026 [1×: Benzinga via thenextweb.com] ([[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]]). Meta expects to give more budget detail with its fourth-quarter results.
 
 - **The revised $135–145bn FY2026 capex guide is the largest capital commitment in advertising industry history**: depreciation impact on 3-5 year horizon could compress operating margins even if revenue grows, particularly if GPU obsolescence cycles shorten further
 - **Reality Labs burning $17B+/yr with $73B+ cumulative losses** and no disclosed profitability path: Bloomberg reported 30% budget cuts for 2026 but the division remains years from breakeven
@@ -255,6 +255,7 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 - **TikTok US ban or forced sale**: Meta (particularly Instagram Reels) is the most direct beneficiary of any TikTok disruption in the US market
 - **FTC antitrust resolution**: Meta successfully argued it does not hold a monopoly in social networking; a favorable final ruling removes the governance/breakup overhang
 - **Compute-resale / cloud business (added 2026-11-03)**: Meta is reportedly developing a channel to sell model access or raw compute (no terms) [1×: Benzinga citing Bloomberg]; S&P names leasing compute as the monetisation gap versus peers. Watch for terms, and for read-across to NBIS's $15B flexible tranche ([[Research/2026-11-02 - META NVDA NBIS 000660 SPCX - SP Turns Meta AA- Outlook Negative 2027 Capex Above 225B Compute Resale Channel - news]]).
+- **Q4 2026 results, early 2027 (added 2027-01-01):** Meta's 2027 capex guidance, against forecasts that Meta and four other large technology companies will spend a combined $1.2tn; check whether further issuance or borrowing replaces buybacks [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]].
 
 ## Risks
 
@@ -330,6 +331,7 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 - [[Research/2026-12-08 - NBIS META - Nebius Expects 17-20B Customer Prepayments to Fund 2027 Buildout - news]] — Blockspace 8 Dec: Nebius describes Meta's $15B as a purchase commitment (buy unsold capacity at pre-agreed prices) it plans to lever against with >$10B ABF
 - [[Research/2026-12-10 - NBIS META CRWV - Meta Deal Up to 27 Billion Over 5 Years Bigger Than Microsoft - news]] — TIKR 10 Dec (BofA LevFin conference, 1 Dec): Nebius VP corporate development puts Meta at 'up to ~$27B' over five years — $12B dedicated plus up to $15B take-or-pay backstop on unsold merchant capacity at pre-agreed prices; the IG commitment anchors >$10B of 2027 financing; verbal, not contract text
 - [[Research/2026-12-11 - NBIS ANT - Nscale Weighs Selling Monarch Campus Holding Anthropic Contract - news]] — StockAnalysis/FT 11 Dec: Nscale's board weighs bridge financing, Nvidia credit support or (last resort) a sale of the 8GW Monarch campus; Anthropic's $45B lease (40% of Nscale's contracted-unearned revenue) can walk if full financing misses the February 2027 deadline
+- [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]] — Forecast 2027 hyperscaler capex of $1.2tn relies increasingly on external financing.
 
 ## Log
 ### 2026-12-24
@@ -524,3 +526,6 @@ Demand a 2027 capex range and a comparable realised ad-price and impression brid
 
 ### 2026-12-31
 - Numbers refresh: 3 metrics updated (3 FMP), 0 material. Largest Δ: P/E (TTM) ~27.0x→~24.1x (-10.6%). Snapshot: [[_Archive/Snapshots/META - Meta (pre-numbers 20261231-013433)]]
+
+### 2027-01-01
+- [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]]: §Bear Case, §Catalysts: forecast 2027 hyperscaler capex of $1.2tn relies increasingly on external financing — conviction unchanged: the evidence does not change the central investment case (high).

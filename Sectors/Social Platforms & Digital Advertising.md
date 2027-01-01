@@ -487,7 +487,7 @@ The Nov 18, 2025 FTC ruling materially weakened retroactive antitrust theory and
 
 ## Macro shifts
 
-**1. AI retrieval is the new moat: 2026 is the first year capital intensity distinguishes winners from losers.** Meta capex $135–145B 2026 (~2× FY25; Q3 alone $34.9B, implying a Q4 of roughly $49–59B), Alphabet $195–205B (Q3 $51.4B, 2027 guided to rise significantly), Microsoft ~$80B and Amazon ~$100B on the April framing, not refreshed. Ad-retrieval sophistication requires massive ongoing training compute; tier-2 platforms (Snap, Pinterest, Reddit, X) cannot fund competitive systems at the scale required to close the gap. The sector is bifurcating into two tiers of economic trajectory, and the spread is widening, not narrowing. *Portfolio implication*: long the tier-1 capex-funder cohort (Meta, Google) where capex is offensive and ROI-positive; cautious on tier-2 cohort that lacks capex to defend against retrieval-architecture obsolescence. Per [[AI Bubble Risk and Semiconductor Valuations]], the bear case is the AI Solvency Gap ($600B capex-revenue mismatch industry-wide) rather than ad-retrieval ROI, and Q3 2026 moved it from theory to financing terms: Meta's FCF turned negative, S&P put the AA- on negative outlook with 2027 capex above $225B, and both Meta and Alphabet (FCF −$9.1B in Q3) now fund the build with debt or equity.
+**1. AI retrieval is the new moat: 2026 is the first year capital intensity distinguishes winners from losers.** Meta capex $135–145B 2026 (~2× FY25; Q3 alone $34.9B, implying a Q4 of roughly $49–59B), Alphabet $195–205B (Q3 $51.4B, 2027 guided to rise significantly), Microsoft ~$80B and Amazon ~$100B on the April framing, not refreshed. Ad-retrieval sophistication requires massive ongoing training compute; tier-2 platforms (Snap, Pinterest, Reddit, X) cannot fund competitive systems at the scale required to close the gap. The sector is bifurcating into two tiers of economic trajectory, and the spread is widening, not narrowing. *Portfolio implication*: long the tier-1 capex-funder cohort (Meta, Google) where capex is offensive and ROI-positive; cautious on tier-2 cohort that lacks capex to defend against retrieval-architecture obsolescence. Per [[AI Bubble Risk and Semiconductor Valuations]], the bear case is the AI Solvency Gap ($600B capex-revenue mismatch industry-wide) rather than ad-retrieval ROI, and Q3 2026 moved it from theory to financing terms: Meta's FCF turned negative, S&P put the AA- on negative outlook with 2027 capex above $225B, and both Meta and Alphabet (FCF −$9.1B in Q3) now fund the build with debt or equity. Visible Alpha forecasts $1.2tn of combined 2027 capex for five large technology companies including Meta and Alphabet, exceeding their combined internal cash generation through 2028 [web: thenextweb.com, citing Visible Alpha via FT]; both companies stopped buybacks in the first nine months of 2026 and sold new shares during 2026 [1×: Benzinga via thenextweb.com] ([[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]]).
 
 **2. Privacy Sandbox retirement (October 2025) is the regulatory inversion few saw coming.** Google officially retired most Privacy Sandbox APIs; third-party cookies stay in Chrome indefinitely. Only CHIPS / FedCM / Private State Tokens survive. The ATT/IDFA asymmetry (iOS blocked, Android intact) therefore persists or widens, favoring the walled-garden identity graph (Meta, Google) over independent ad-tech that relied on cross-app stitching. Pre-2025, consensus expected Android cookie deprecation to be the "great equalizer"; the opposite has occurred.
 
@@ -564,9 +564,11 @@ The base-case constructive view requires tier-1 capex ROI to demonstrate (the Q2
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this sector. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the sector evidence above, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
-- **Models applied**: <!-- [[Generalist - Overview]] (always) · the matching Industry note (e.g. [[Industry - Semiconductors]]) · any relevant Lens note (e.g. [[Lens - Automation & AI Readiness]], [[Lens - Value Layer Monopoly]]) -->
-- **Triggers that fired**: <!-- For each pertinent trigger/test/lens: name it, the model it came from, and the one-line read it produced for this sector — held as a hypothesis to test -->
-- **Disconfirming check**: <!-- Where multiple models agree, treat it as a trigger to disconfirm: the bear case, the single falsifying datapoint, and the base-rate / outside view sector consensus (or a thesis here) must beat -->
+- **Models applied**: [[Generalist - Overview]]
+- **Triggers that fired**:
+  - Generalist [G-7] · ROIIC — hypothesis: rising AI capital intensity benefits tier-1 platforms only if incremental returns exceed their cost of external capital (per [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]], 2027-01-01).
+  - Generalist [G-8] · capital allocation — hypothesis: ending buybacks and issuing shares to fund AI capex raises the risk that platforms overinvest (per [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]], 2027-01-01).
+- **Disconfirming check**: advertising growth from AI could restore free cash flow and allow tier-1 platforms to resume buybacks without cutting capex.
 
 ## Related Research
 
@@ -618,6 +620,7 @@ The following are explicit gaps in vault coverage given how heavily this sector 
 - [[Research/2026-10-27 - NVDA 000660 NBIS META AMD - Meta 35B Equity Raise Up to 95B Nvidia 3B AMD 1B Cornerstone Checks - news]] — Meta up to ~$97.5B equity raise (incl. unagreed $60B ATM) with Nvidia $3B / AMD $1B cornerstone checks; Helios racks in test, custom Instinct planned; Vera Rubin / Spectrum-X / BlueField-4 deployment
 - [[Research/2026-11-02 - META NVDA NBIS 000660 SPCX - SP Turns Meta AA- Outlook Negative 2027 Capex Above 225B Compute Resale Channel - news]] — S&P Meta AA- outlook negative: capex >$225B 2027 / $252B 2028; lease-driven leverage >1.0x as early as 2027; FOCF negative beyond 2028; compute-resale channel reported
 - [[Research/2026-11-13 - CRWV META NBIS CBRS NVDA AMAT - 456X Evening Brief Meta 25B Debt Cloud Operators Leverage Customer Credit - news]] — 456X Evening 13 Nov: Meta ~$25B debt in one week under S&P AA- Negative; CRWV $4B loan secured on its Meta contract [1×]
+- [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]] — Forecast 2027 hyperscaler capex of $1.2tn relies increasingly on external financing.
 
 ## Log
 ### 2026-04-22
@@ -675,3 +678,6 @@ The following are explicit gaps in vault coverage given how heavily this sector 
 
 ### 2026-12-09
 - Meta Q3: decomposed growth into impression and price; advertiser holdout needed for AI attribution.
+
+### 2027-01-01
+- [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]]: Forecast 2027 hyperscaler capex of $1.2tn relies increasingly on external financing. Updated §Macro shifts, §Mental Models.
