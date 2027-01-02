@@ -301,6 +301,7 @@ Three coherent objections to taking this thesis at face value:
 [[Live Portfolio]] lists Cloudflare and Palo Alto Networks at Medium and Anthropic at Full; Circle and Shopify are covered comparators. For Cloudflare we would look for separately priced access or identity services growing faster than the cost of serving and policing requests; for Palo Alto Networks the test is paid adoption of controls on delegated authority; for Anthropic it is repeat paid tasks after inference and support costs. A Shopify referral tells us where the customer came from, but says nothing about which of these three collected incremental gross profit.
 
 The short case against cards or incumbent aggregators requires merchants to surrender meaningful checkout volume and the economics attached to customer ownership. We would revisit it on disclosure of autonomous completed GMV, repeat merchant use and dispute losses by rail; until then the incumbent that resolves a failed purchase may retain more value than the agent that found the product.
+- **Enterprise workflow embedding via forward-deployed engineering (added 2027-01-02):** [[Theses/ANT - Anthropic]] topped Evercore ISI's CIO survey ahead of Microsoft and OpenAI ([1×: Evercore ISI via businessinsider.com]), with T-Mobile expanding from Claude Code into repeatable automations and customer-service triage via embedded Anthropic engineers — reinforcing the shift from standalone model APIs to execution-path workflow lock-in ([[Research/2027-01-02 - ANT - Anthropic Challenges Microsoft As CIOs Shift Key AI Deals - news]]).
 
 ## Connections
 
@@ -387,6 +388,7 @@ The short case against cards or incumbent aggregators requires merchants to surr
 - [[Research/2026-12-30 - 000660 - IDC Forecasts Global Chip Revenue to Hit Record 2.9T in 2027 - news]] — IDC forecasts record 2027 semiconductor revenue driven mainly by memory.
 - [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]] — Reported Claude distillation dispute narrows model access between Anthropic and SpaceX.
 - [[Research/2027-01-01 - NET ANT - AI Crawler Blocking Statistics - news]] — Declared AI crawler blocking is concentrated on Cloudflare and larger sites, without evidence of paid-crawl revenue.
+- [[Research/2027-01-02 - ANT - Anthropic Challenges Microsoft As CIOs Shift Key AI Deals - news]] — Anthropic CIO #1 ranking and T-Mobile workflow embedding illustrate enterprise agentic adoption moving from coding into customer-service execution paths.
 
 ## Log
 ### 2026-08-28 (/sync NET)
@@ -466,3 +468,6 @@ The short case against cards or incumbent aggregators requires merchants to surr
 
 ### 2027-01-01
 - [[Research/2027-01-01 - NET ANT - AI Crawler Blocking Statistics - news]]: Declared AI crawler blocking is concentrated on Cloudflare and larger sites, without evidence of paid-crawl revenue. Updated §Hurdles remaining.
+
+### 2027-01-02
+- [[Research/2027-01-02 - ANT - Anthropic Challenges Microsoft As CIOs Shift Key AI Deals - news]]: §Trading and portfolio implications: Anthropic CIO #1 ranking and T-Mobile workflow embedding validate execution-path enterprise lock-in beyond raw model APIs.

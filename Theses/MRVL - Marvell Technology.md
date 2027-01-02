@@ -591,6 +591,8 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]] — Advanced optical DSP waits extend as far as the end of 2028.
 - [[Research/2027-01-01 - NBIS CRWV - Malaysian GPU Intermediary Holds Elevated Rental Rates - news]] — Malaysian long-term GPU rental quotes remain elevated but will not rise further.
 - [[Research/2027-01-01 - NBIS CRWV - CoreWeave Bond Spread Falls to 928 Basis Points From 2026 Peak - news]] — CoreWeave's bond spread narrowed and its Meta-backed project loan closed.
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]] — US 10Y Treasury closed 2026 at 5.2% with ~3% real yields, raising discount-rate and AI-capex financing sensitivity.
+- [[Research/2027-01-02 - 000660 SNDK MU - SanDisk Completes Tape-out on First High Bandwidth Flash Chip - news]] — SanDisk HBF tape-out highlights open-interface memory-tier evolution in AI inference.
 
 ## Legacy Callouts
 <!-- Auto-managed by /archive-callouts. Addressed callouts older than the sweep threshold (default 180 days) are moved here from their original sections as plain bulleted entries: `- **<addressed-date>** · <type> · <section> · raised <fresh-date> → <body>` with a `**Response:**` sub-bullet. Sorted descending (newest first). Do NOT hand-edit. To exempt a callout from sweeping, add `[[pinned]]` to its header in-place. -->
@@ -1024,3 +1026,7 @@ Look for repeat shipments on the first scale-up programme, the first disclosed p
 - [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]]: §Industry Context, §Bull Case, §Bear Case, §Catalysts, §Risks, §Key Non-consensus Insights: advanced optical DSP waits extend as far as the end of 2028 — conviction unchanged: the evidence does not change the central investment case (medium).
 - [[Research/2027-01-01 - NBIS CRWV - Malaysian GPU Intermediary Holds Elevated Rental Rates - news]]: Log-only; no material direct effect reported: Malaysian long-term GPU rental quotes remain elevated but will not rise further — conviction unchanged (medium).
 - [[Research/2027-01-01 - NBIS CRWV - CoreWeave Bond Spread Falls to 928 Basis Points From 2026 Peak - news]]: Log-only; indirect context only: continued financing of contracted neocloud deployments mildly supports networking orders — conviction unchanged (medium).
+
+### 2027-01-02
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]]: Log-only; macro context: 5.2% year-end 10Y Treasury and ~3% real yields tighten AI-capex financing and multiple backdrop — conviction unchanged (medium).
+- [[Research/2027-01-02 - 000660 SNDK MU - SanDisk Completes Tape-out on First High Bandwidth Flash Chip - news]]: Log-only; indirect context: SanDisk HBF tape-out signals broader memory-tier diversification for 2028 AI inference — conviction unchanged (medium).

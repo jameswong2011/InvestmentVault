@@ -1,35 +1,36 @@
 ---
 publish: false
-date: 2027-01-01
+date: 2027-01-02
 tags: [meta, hot-cache]
 ---
 
-# Hot Cache — 2027-01-01
+# Hot Cache — 2027-01-02
 
 
 ## Active Research Thread
 
-- 2027-01-01: surface scan completed, unscoped. PC DDR5 and NAND prices fell; mobile DRAM rose. Next: $stress-test 000660 and ANT. [[Research/2027-01-01 - Insight Surface Scan]]
+- 2027-01-02: Daily Intel sync (6 notes) — China fab licence expiry, AI-found ECC/P-256 cutoff, Anthropic CIO #1, 5.2% 10Y Treasury, SanDisk HBF tape-out, Q4 stablecoin -8%. No conviction/status changes.
+*Previous 2027-01-01:* surface scan — PC DDR5 and NAND fell, mobile DRAM rose; next $stress-test 000660 and ANT
 *Previous 2027-01-01:* Daily Intel sync — divergent memory prices, hyperscaler capex and DSP shortage; no conviction change
 *Previous 2026-12-31:* Daily Intel and surface scan — SK hynix, Anthropic and NBIS; AWS B200 prices up
 *Previous 2026-12-30:* surface scan — GPU spot rents below loan assumptions; DRAM and NAND diverge
 *Previous 2026-12-30:* Daily Intel sync — GPU rents fell, new GPU clouds launched, funding risks grew
-*Previous 2026-12-29:* surface scan — CXMT, NAND inference cache and NBIS funding
 
 ## Latest Sync
 
-- **000660**: PC DDR5 and NAND contract prices fell; mobile DRAM rose; larger 2027 capex forecast — weakened on PC/NAND, mixed overall; low unchanged
-- **MU**: PC inventory rose as DDR5 and NAND fell; Apple mobile pricing and US LPDDR5X deal — mixed; low unchanged
-- **NBIS**: hyperscaler competition for financing, stable Malaysian long-term GPU quotes, easier CoreWeave credit — medium unchanged
-- **CRWV**: bond spread narrowed and Meta-backed loan closed — medium unchanged
-- **MRVL**: DSP waits up to two years, conflicting manufacturing accounts, higher capex forecast — medium unchanged
-- **ANT**: cloud financing pressure on compute terms, flat long-term GPU quotes, crawler blocks — medium unchanged
-- **NET**: Cloudflare hosts most declared GPTBot blocks; no paid-crawl evidence — medium unchanged
-- **AVGO**, **AAOI**, **TSM**, **285A**, **SNDK**, **NVDA**, **META**, **ORCL**: substantive updates — unchanged
-- **PANW**, **BTC-CRYPTO**: Log-only — unchanged
-- **Sectors** (10) & **Macro** (5) updated; batch sync-2027-01-01-170536.
+- **000660**: 2026 China fab licences expired 31 Dec (2027 pending, upgrade ban intact); SanDisk HBF tape-out adds 2028 leverage — low unchanged
+- **NET**: 15 Mar 2027 browser P-256 CA cutoff clusters free PQ migration in Q1; 5.2% 10Y adds rate risk — medium unchanged
+- **PANW**: NSA/CISA/NIST IKE DH & P-256 advisory reinforces security demand; 5.2% 10Y rate risk — medium unchanged
+- **BTC-CRYPTO**: 5-agency ECC advisory, 5.2% 10Y / ~3% real yield, Q4 stablecoin -8.0% ($278.6B) & Tether ~$2B est. buffer — medium unchanged
+- **ANT**: Evercore CIO #1 ($2T mcap), T-Mobile workflow embedding (away from CLOSE trigger); FDE cost & 5.2% 10Y risks — medium unchanged
+- **NBIS**: 5.2% 10Y / ~3% real yield & $220B Jan issuance offset AI spread narrowing on Citi bridge & residual funding — medium unchanged
+- **SNDK**: first 512GB/3TB/s HBF chip tape-out (2027 samples, 2028 mass prod), FQ1 $11.03B (+378% YoY) — medium unchanged
+- **MU**, **MRVL**, **CRWV**: Log-only; **CRCL**: cross-thesis contradiction (Q4 USDC -7.5%, OUSD +240%, Project Faro) — unchanged
+- **Sectors** (5) & **Macro** (4) updated; batch sync-2027-01-02-165647.
 
 ## Sync Archive
+
+- **2027-01-01**: Daily Intel sync (000660, MU, NBIS, CRWV, MRVL, ANT, NET + 8 peers, 10 sectors, 5 macro; batch sync-2027-01-01-170536) — no conviction changes.
 
 ## Recent Conviction Changes
 

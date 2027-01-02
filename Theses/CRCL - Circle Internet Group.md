@@ -392,6 +392,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Sectors/Blockchain & Stablecoins]]: Sector Note with stablecoin competitive landscape
 - [[Research/2026-06-09 - NET - Cloudflare 2026 Investor Day - deep-dive]]: Cross-reference (x402 / agentic-payment rails): Cloudflare co-founded the x402 Foundation with Coinbase & Stripe and serves 2B HTTP 402 responses/day at the network edge; validates the agentic-payment-rail adoption underpinning USDC's 99% x402 settlement share (Insight #3)
 - [[Research/2026-08-31 - Macro - Shanaka Unfinished Conversion Settlement Finality - deep-dive]]
+- [[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]] — Q4 2026 USDC supply fell -$5.6B (-7.5%) to $69.0B while OUSD (+240%, yield-sharing with Coinbase/Visa/Stripe/BlackRock) and Project Faro ($270M 21-bank consortium) advance ahead of 18 Jan GENIUS Act.
 
 ## Log
 ### 2026-12-24
@@ -491,3 +492,6 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 
 ### 2026-12-31
 - Numbers refresh: 2 metrics updated (2 FMP), 0 material. Largest Δ: **Market Cap** ~$12.0B→~$11.8B (-1.8%). Snapshot: [[_Archive/Snapshots/CRCL - Circle Internet Group (pre-numbers 20261231-013433)]]
+
+### 2027-01-02
+- Cross-thesis signal via [[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]: Frictionless GENIUS Act USDC share capture and reserve-yield retention contradicted by Q4 USDC contraction (-7.5% to $69.0B), OUSD (+240% to $1.55B, sharing reserve yield with >140 partners including Coinbase/Visa/Stripe/BlackRock), and Project Faro (21-bank consortium, ~$270M targeting H1 2027). Review §Risks/§Bear Case.

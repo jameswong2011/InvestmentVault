@@ -277,6 +277,9 @@ The quantum transition creates three investable dynamics:
 1. **Quantum-resistant chains gain institutional premium**: Algorand, Solana (if first to deploy), and Ethereum (if it meets 2028 target) attract capital from risk-averse institutions.
 2. **Effective supply tightening**: If Satoshi's ~1M BTC and other dormant coins in vulnerable addresses become permanently unspendable, effective BTC supply drops by ~5-15%, a structurally bullish development.
 3. **Post-quantum security industry**: Companies like BTQ Technologies and projects like QRL (Quantum Resistant Ledger) may benefit, though these remain speculative.
+### Classical AI-Discovered ECC Weaknesses (Updated 2027-01-02)
+
+On 30 December 2026, five US federal agencies (including NSA, CISA, and NIST) confirmed AI-discovered weaknesses in public-key cryptography, urging immediate mitigation for DSA, deprecated DH (IKE groups 22-24), and ECC pairing-based cryptography, and a quick transition off prime-field elliptic curves except P-384 and P-521 ([web: nsa.gov]). This narrows the prior question of affected curves and challenges the assumption that Bitcoin has a multi-year window governed solely by CRQC arrival, though secp256k1 is not explicitly named and agencies state the threat is not yet immediate and widespread ([[Research/2027-01-02 - NET PANW BTC ANT - US Agencies Confirm AI Discovered Public-Key Cryptography Weaknesses - news]]).
 
 ## Bull Case
 
@@ -296,6 +299,8 @@ A falling fund NAV is insufficient evidence of selling. [BlackRock’s IBIT hold
 - **Quantum breakthrough arrives sooner than expected**: Google or state-sponsored quantum programme achieves CRQC capability by 2028-2029, before Bitcoin completes post-quantum upgrade. Confidence crisis triggers sell-off despite eventual mitigation.
 - **Ethereum value leakage becomes permanent**: L2s capture all economic value. Blob fee revenue never materialises at scale. ETH becomes a "security utility token" without compelling value accrual, trading at a persistent discount to Solana.
 - **Stablecoin Tether collapse**: Tether's $187B USDT remains unaudited and GENIUS Act non-compliant. A bank run or regulatory enforcement action could trigger a crypto-wide liquidity crisis, as USDT underpins most trading pairs globally.
+- **Q4 2026 stablecoin liquidity contraction & Tether buffer erosion (added 2027-01-02):** Total stablecoin supply fell -$24.2B (-8.0%) in Q4 2026 to $278.6B ([web: defillama.com]; USDT -$14.4B to $169.5B, USDC -$5.6B to $69.0B), showing GENIUS Act milestones did not reverse trading-collateral redemptions, though December contraction slowed sharply to -$1.8B (-0.6%). CoinDesk estimates Tether's reserve buffer narrowed from $7.95B (Q3 attestation) toward ~$2B ([1×: CoinDesk]) after BTC and gold declines ([[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]).
+- **Higher-for-longer real yields (added 2027-01-02):** US 10Y Treasury closed 2026 at 5.2% (highest since 1999) with 10Y TIPS real yield near 3% and traders pricing >=2 more 25bp Fed hikes by mid-2027 ([web: arcamax.com]), raising the opportunity cost of non-yielding BTC and tightening capital-markets funding for BTC treasury vehicles ([[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]]).
 
 ## Catalysts
 
@@ -314,6 +319,8 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 | **Tether regulatory action or audit** | Ongoing risk | High negative: USDT underpins global crypto liquidity |
 | **Sovereign Bitcoin reserve announcements** | Ongoing | Medium per country; cumulative effect is significant |
 | **Fed hiking cycle (added 2026-12-11)** | 9 Dec hike to ~4.1%; median 4.6% end-2027 | High negative for the liquidity leg: replaces the 100bp-cuts assumption; supports the BTC short ([[Research/2026-12-09 - MACRO BTC NBIS - Federal Reserve Lifts Key Rate a Quarter Point - news]]) |
+| **GENIUS Act effective date (added 2027-01-02)** | 18 January 2027 | High: OCC/FDIC/Treasury rules finalized Oct-Dec 2026; transitional safe harbor requires substantially complete OCC application by 18 Jan ([web: stablecoininsider.org]); watch whether stablecoin supply resumes growth (short risk) or Tether compliance friction intensifies ([[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]) |
+| **US 10Y at 5.2% / >=2 more Fed hikes priced (updated 2027-01-02)** | H1 2027 | High negative for liquidity leg: 10Y TIPS real yield ~3% reinforces BTC short; contradicts older 100bp-cuts assumption ([[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]]) |
 
 ## Risks
 
@@ -329,6 +336,7 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 | **Smart contract exploit** | Medium (DeFi) | Variable | Favour battle-tested protocols; avoid novel yield structures at scale |
 | **Mining centralisation** | Low | Medium | PoW decentralisation metrics trending positive (geographic distribution) |
 | **Classical (AI-found) ECC attack, not quantum (added 2026-12-11)** | Low-Medium (unvalidated; curves undisclosed) | High: sets the migration window by nation-state budgets rather than CRQC timing; slow BIP governance | Track Anthropic/NSA curve disclosure and the SHRINCS/P-521 output proposal; secp256k1 not confirmed affected ([[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]]) |
+| **NSA/CISA/NIST AI-found ECC advisory (updated 2027-01-02)** | Medium (official 5-agency confirmation; secp256k1 not named) | High: prime-field ECC (except P-384/P-521) flagged for quick transition ([web: nsa.gov]); agencies say threat not immediate/widespread | Watch explicit secp256k1 clarification, custodian/insurer policy shifts, or BIP migration timeline ([[Research/2027-01-02 - NET PANW BTC ANT - US Agencies Confirm AI Discovered Public-Key Cryptography Weaknesses - news]]) |
 
 ## Mental Models
 <!-- Outputs from applying the /Mental Models context files to this opportunity. Per the READING PROTOCOL in [[Generalist - Overview]], these are lenses and questions, never conclusions — every entry is a hypothesis to test against the evidence in this thesis, not a verdict. Populated incrementally: each research pass appends the models it applied and the specific triggers that fired. -->
@@ -370,6 +378,9 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 - [[Research/2026-12-30 - ANT - Anthropics neocloud Fluidstack loses data-centre partners as deals unravel - news]] — Fluidstack data-centre partners withdraw as landlords contract directly with Anthropic.
 - [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
 - [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]] — Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens.
+- [[Research/2027-01-02 - NET PANW BTC ANT - US Agencies Confirm AI Discovered Public-Key Cryptography Weaknesses - news]] — NSA/CISA/NIST confirm AI-discovered weaknesses in prime-field ECC (except P-384/P-521); official cover for ECC concern without naming secp256k1.
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]] — US 10Y Treasury closed 2026 at 5.2% with ~3% real yields and >=2 more Fed hikes priced, supporting the macro leg of the BTC short.
+- [[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]] — Q4 2026 stablecoin supply fell 8.0% (-$24.2B) to $278.6B (Dec slowed to -0.6%); Tether buffer est. ~$2B; GENIUS Act effective 18 Jan 2027.
 
 ## Log
 ### 2026-12-24
@@ -477,3 +488,8 @@ There is no formal conviction-trigger section in this note. Discriminate the man
 
 ### 2027-01-01
 - [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]]: Log-only; no material direct effect reported: Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens — conviction unchanged (medium).
+
+### 2027-01-02
+- [[Research/2027-01-02 - NET PANW BTC ANT - US Agencies Confirm AI Discovered Public-Key Cryptography Weaknesses - news]]: §Quantum Risk Assessment, §Risks: 30 Dec 5-agency advisory flags prime-field ECC (except P-384/P-521) for quick transition; secp256k1 unnamed — conviction unchanged (medium).
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]]: §Bear Case, §Catalysts: 5.2% year-end 10Y and ~3% real yields with >=2 more hikes priced reinforce macro leg of BTC short — conviction unchanged (medium).
+- [[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]: §Bear Case, §Catalysts: Q4 stablecoin supply -8.0% to $278.6B (Dec slowed to -0.6%) and Tether buffer est. ~$2B support short; watch GENIUS Act 18 Jan 2027 — conviction unchanged (medium).

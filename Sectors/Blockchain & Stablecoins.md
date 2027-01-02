@@ -172,6 +172,7 @@ Figures at April 2026. Chainlink CCIP cleared $18B Q1 2026 cross-chain volume (+
 - **Losers**: Card networks for sub-$5 transactions (interchange + fraud economics break); ad-supported web (already disintermediated by AI summarisation; x402 provides the alternative monetisation path); legacy SaaS billing infrastructure (Recurly, Chargebee) for agent-native subscriptions; bank correspondent rails for agent-to-agent micro B2B.
 
 USDC’s share of early x402 traffic does not measure its share of all agent commerce or the revenue retained by Circle. The TAM hinges on autonomous-agent commerce reaching mainstream adoption: the protocol layer is real, but a year of data (single-digit millions of dollars a quarter against hundreds of millions of transactions) show the volume has not followed, so conviction still rests on Anthropic/OpenAI/Google agent platform UX maturity and consumer comfort delegating purchase authority through 2027-2028, with the 99% USDC share now contested at the protocol layer by Stripe's MPP and at the issuer layer by OUSD.
+- **Q4 2026 stablecoin contraction & yield-sharing / bank-consortium challengers (added 2027-01-02):** Total stablecoin supply contracted -$24.2B (-8.0%) in Q4 2026 to $278.6B ([web: defillama.com]; Dec slowed to -$1.8B / -0.6%), with USDT (-$14.4B to $169.5B) and USDC (-$5.6B to $69.0B) holding ~85.6% combined share. Competitive pressure on incumbent reserve economics is intensifying ahead of the 18 Jan 2027 GENIUS Act effective date: Open USD (OUSD, backed by >140 partners including Coinbase, Visa, Mastercard, Stripe, and BlackRock, sharing reserve yield) surged +240% in Q4 to $1.55B ([1×: Decrypt]), while Project Faro (21 banks led by Goldman, BofA, Citi) pledged ~$270M targeting an H1 2027 dollar stablecoin. CoinDesk estimates Tether's reserve buffer narrowed from $7.95B (Q3) toward ~$2B ([1×: CoinDesk]) ([[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]).
 
 ## Product level analysis
 
@@ -503,6 +504,7 @@ By December 2026 the stablecoins-as-infrastructure half of this synthesis has he
 - PayPal PYUSD global expansion to 70 markets (March 2026): https://www.fintechweekly.com/news/paypal-pyusd-stablecoin-70-markets-global-expansion-march-2026
 - JPMorgan Kinexys JPM Coin (JPMD) native on Canton Network (Jan 2026): https://www.coindesk.com/tech/2026/01/07/jpmorgan-to-issue-its-jpm-stablecoin-directly-on-privacy-focused-canton-network
 - [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]] — ZeroHedge/Cointelegraph via NYT 10 Dec: Anthropic told government and internet firms an AI-devised classical attack on ECC could cost hundreds of millions to billions — no quantum computer needed; curves undisclosed; Claude barred from new cryptanalysis; 10 Bitcoin developers propose a SHRINCS/P-521 output
+- [[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]] — Q4 2026 stablecoin supply fell 8.0% (-$24.2B) to $278.6B; OUSD (+240% yield-sharing) and Project Faro intensify competition ahead of 18 Jan GENIUS Act.
 
 ## Cross-Sector Links
 - [[Sectors/Precious Metals]]: Digital-gold comparison; BTC stock-to-flow ~120 vs gold ~60; sovereign reserve substitution dynamics
@@ -537,3 +539,6 @@ By December 2026 the stablecoins-as-infrastructure half of this synthesis has he
 
 ### 2026-12-11
 - [[Research/2026-12-10 - BTC ANT - No Quantum Computer Needed Anthropic Puts Price-Tag on AI-Found Encryption Attack - news]]: AI-found classical ECC attack priced at hundreds of millions to billions moves the signature clock from quantum to nation-state budgets; Bitcoin SHRINCS/P-521 proposal, Ethereum pq-devnet-2, Solana hash-based validator signatures by end-2027 — migration coordination cost is the priced risk.
+
+### 2027-01-02
+- [[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]: §Competitive dynamics: Q4 supply -8.0% to $278.6B despite GENIUS Act final rules; OUSD yield-sharing and Project Faro challenge incumbent issuer economics.

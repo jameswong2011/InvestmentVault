@@ -167,6 +167,7 @@ The safety agenda acquired an economic function in 2026. After OpenAI's agents e
 Every pure-play lab's largest suppliers are also among its largest shareholders, so the layer's cost of capital is set on suppliers' balance sheets, and a funding shortfall at a lab reaches the supplier twice, as a lost order and as a marked-down stake ([[Macro & Technology/AI Datacenter Financing Mechanism Design]]).
 
 **December 2026 frontier release cadence (2026-12-24):** [[Theses/ANT - Anthropic]] shipped Claude Opus 5.6 and Sonnet 5.6 on 21 Dec at unchanged list prices ($4/$20 and $2/$10 per million input/output tokens; faster Google Cloud Opus 5.6 mode at 2×) while reporting coding/agentic leads over rivals on company-reported benchmarks (FrontierCode 2.0 57.6% vs GPT-6.3 Astra 44.1% and Gemini 4 Neon 46.2%; Terminal-Bench 4.1 73% vs Astra 67.3%; Sonnet 5.6 47% vs Sonnet 5.5 15%; Opus 5.6 effort levels unstated, no independent usage/churn telemetry yet) [1×: siliconangle.com, Anthropic-reported]. Anthropic held GA until CB-2 safeguards were strengthened and shipped its contested pretraining-research block (routing flagged sessions to Opus 5.5, expected <0.1% of sessions) ([[Research/2026-12-24 - ANT - Anthropic Ships Claude Opus 5.6 and Sonnet 5.6 amid Pretraining Block Backlash - news]]).
+- **Enterprise workflow embedding & CIO mindshare shift (added 2027-01-02):** [[Theses/ANT - Anthropic]] topped Evercore ISI's CIO survey ahead of Microsoft and OpenAI ([1×: Evercore ISI via businessinsider.com]) as market cap crossed $2T in Dec 2026. T-Mobile's progression from developer-led Claude Code adoption to forward-deployed Anthropic engineers building production automations (T-Mix, customer-service triage) illustrates how labs are moving up the stack from substitutable API calls into workflow switching costs — while Microsoft counters via bundled Copilot and expanded forward-deployed engineering. Key sector test: whether high-touch enterprise deployment scales without eroding operating margins ([[Research/2027-01-02 - ANT - Anthropic Challenges Microsoft As CIOs Shift Key AI Deals - news]]).
 
 ## Product level analysis
 
@@ -387,6 +388,7 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 - [[Research/2026-12-31 - ANT SPCX - SpaceX Grok Training Claude Anthropic Distillation Dispute - news]] — Reported Claude distillation dispute narrows model access between Anthropic and SpaceX.
 - [[Research/2026-12-31 - NBIS - AWS Raises Nvidia B200 Rental Rates by 10 Percent - news]] — AWS raises reserved B200 rates while spot and other rental categories diverge.
 - [[Research/2027-01-01 - NET ANT - AI Crawler Blocking Statistics - news]] — Declared AI crawler blocking is concentrated on Cloudflare and larger sites, without evidence of paid-crawl revenue.
+- [[Research/2027-01-02 - ANT - Anthropic Challenges Microsoft As CIOs Shift Key AI Deals - news]] — Anthropic tops Evercore ISI CIO survey ahead of Microsoft and OpenAI ($2T mcap); forward-deployed engineering builds workflow switching costs.
 
 ## Log
 ### 2026-12-05
@@ -447,3 +449,6 @@ The book holds the layer directly (ANT at Full weight) and through its counterpa
 
 ### 2027-01-01
 - [[Research/2027-01-01 - NET ANT - AI Crawler Blocking Statistics - news]]: Declared AI crawler blocking is concentrated on Cloudflare and larger sites, without evidence of paid-crawl revenue. Updated §Competitive dynamics.
+
+### 2027-01-02
+- [[Research/2027-01-02 - ANT - Anthropic Challenges Microsoft As CIOs Shift Key AI Deals - news]]: §Competitive dynamics: Anthropic CIO #1 ranking and T-Mobile workflow embedding shift enterprise competition from raw APIs to forward-deployed integration.

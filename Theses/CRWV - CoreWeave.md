@@ -471,6 +471,7 @@ Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note�
 - [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]] — Advanced optical DSP waits extend as far as the end of 2028.
 - [[Research/2027-01-01 - NBIS CRWV - Malaysian GPU Intermediary Holds Elevated Rental Rates - news]] — Malaysian long-term GPU rental quotes remain elevated but will not rise further.
 - [[Research/2027-01-01 - NBIS CRWV - CoreWeave Bond Spread Falls to 928 Basis Points From 2026 Peak - news]] — CoreWeave's bond spread narrowed and its Meta-backed project loan closed.
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]] — US 10Y Treasury closed 2026 at 5.2% with ~3% real yields and $220B Jan issuance; tempers late-Dec 928bp bond spread narrowing.
 
 ## Log
 ### 2026-12-24
@@ -881,3 +882,6 @@ Q3 revenue of $3.661bn less $1.183bn cost of revenue implies 67.7% on the note�
 - [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]]: Log-only; indirect context only: scarce optical modules add a modest cost and delivery risk, especially for late changes — conviction unchanged (medium).
 - [[Research/2027-01-01 - NBIS CRWV - Malaysian GPU Intermediary Holds Elevated Rental Rates - news]]: §Key Non-consensus Insights: Malaysian long-term GPU rental quotes remain elevated but will not rise further — conviction unchanged: the evidence does not change the central investment case (medium).
 - [[Research/2027-01-01 - NBIS CRWV - CoreWeave Bond Spread Falls to 928 Basis Points From 2026 Peak - news]]: §Key Non-consensus Insights, §Catalysts, §Key Metrics: CoreWeave's bond spread narrowed and its Meta-backed project loan closed — conviction strengthened: near-term refinancing pressure eased (medium).
+
+### 2027-01-02
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]]: Log-only; macro/financing context: 5.2% year-end 10Y and ~3% real yields offset late-Dec 928bp spread narrowing on all-in refinancing cost — conviction unchanged (medium).

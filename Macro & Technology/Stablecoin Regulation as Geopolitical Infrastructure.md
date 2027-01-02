@@ -51,6 +51,7 @@ The Bitcoin short in [[Live Portfolio]] is a separate exposure: demand for a red
 - Hong Kong SFC: Crypto exchange licensing regime
 - Japan: Allowing stablecoin issuance by registered banks
 - India: No stablecoin framework; RBI hostile to private digital currencies
+- **GENIUS Act effective 18 January 2027 & final Q4 2026 agency rules (added 2027-01-02):** OCC finalized reserve/redemption/audit/capital rules on 21 Oct (applications opened 14 Dec), FDIC finalized two-business-day redemption rules on 10 Dec (dropping a proposed interest-ban presumption, leaving yield disputed), and Treasury issued its state-regime rule and limited transitional safe harbor on 30 Dec (issuers with a substantially complete OCC application by 18 Jan may request to operate during review) ([web: stablecoininsider.org]).
 
 ## Geopolitical Framing
 
@@ -109,6 +110,7 @@ The GENIUS Act Section 4(a)(11) prohibition on yield for payment stablecoins is 
 3. **Creates DeFi demand for USDC**: Every yield wrapper needs non-yielding stablecoins as base collateral; USDC minting demand scales with DeFi yield market
 4. **Protects banks from direct competition**: Payment stablecoins cannot offer yield, preventing disintermediation of bank deposits
 5. **CLARITY Act failure leaves the rewards question to the OCC and the next Congress**: with the bill stalled, the OCC's case-by-case treatment of rewards governs from January 2027, so Coinbase's USDC rewards programme is not curtailed by statute, and the Circle revenue-mix benefit of shifting USDC off-platform is deferred rather than lost; a second consequence is that Open USD's near-full pass-through of reserve income to distributors shows the prohibition does not stop the float being shared, only who is permitted to pay the holder
+- **Regulatory clarity vs trading-collateral redemptions & bank entry (added 2027-01-02):** Despite GENIUS Act rule finalization, Q4 2026 total stablecoin supply fell -$24.2B (-8.0%) to $278.6B ([web: defillama.com]; Dec slowed to -0.6%), showing regulatory milestones alone do not offset crypto liquidity outflows. Meanwhile, bank-consortium entry (Project Faro: 21 institutions led by Goldman, BofA, Citi pledging ~$270M for an H1 2027 dollar stablecoin) and yield-sharing consortia (OUSD +240% to $1.55B) signal intensifying competition for dollar-stablecoin rails ([[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]).
 
 ## Cross-Border Payments Revolution
 
@@ -180,3 +182,6 @@ The [7 December CPN operating review](https://www.circle.com/blog/cpn-by-the-num
 
 ### 2026-12-09
 - Circle Q3, 7 December CPN review and OCC rule: after-hours settlement demonstrated, five corridors still dominate value; corrected the pending-applicant transition — dollar-access view unchanged; issuer fee-capture evidence weaker.
+
+### 2027-01-02
+- [[Research/2027-01-02 - BTC - Q4 2026 Stablecoin Market Report Supply Down 8 Percent to 278.6B - news]]: §Regulatory Architecture, §Investment Implications: GENIUS Act effective 18 Jan 2027 with OCC/FDIC/Treasury final rules; Q4 supply -8.0% to $278.6B and Project Faro ($270M) highlight bank-consortium entry.

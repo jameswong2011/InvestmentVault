@@ -433,6 +433,8 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 - [[Research/2026-12-31 - 000660 - SK hynix installs validation equipment for a 2027 DRAM on GPU prototype - news]] — SK hynix prepares a 2027 memory-on-GPU prototype; the owner of the bonding step is undecided.
 - [[Research/2027-01-01 - 000660 MU - DDR5 Contract Price Drops as NAND Falls - news]] — PC DDR5 chip contracts and NAND fell as PC inventory rose.
 - [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]] — Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens.
+- [[Research/2027-01-02 - 000660 - Samsung and SK Hynix China Fab License Expiry Leaves 2027 Approval Pending - news]] — Samsung/SK Hynix 2026 China fab licences expired 31 Dec; slower Korean NAND migration could support industry pricing.
+- [[Research/2027-01-02 - 000660 SNDK MU - SanDisk Completes Tape-out on First High Bandwidth Flash Chip - news]] — SanDisk HBF tape-out; confirms Micron 2027 HBM supply sold out with prices/volumes final and Counterpoint 23% 2027 HBM shipment share.
 
 ## Log
 ### 2026-12-25
@@ -709,3 +711,7 @@ Earlier catalyst calendar (dates and expectations as originally recorded):
 ### 2027-01-01
 - [[Research/2027-01-01 - 000660 MU - DDR5 Contract Price Drops as NAND Falls - news]]: §Industry Context, §Bear Case, §Key Metrics: PC DDR5 chip contracts and NAND fell as PC inventory rose — conviction weakened: rising PC inventory and falling contracts support a destocking risk (low).
 - [[Research/2027-01-01 - 000660 MU - Apple Set to Pay Samsung 30 Percent More for DRAM - news]]: §Industry Context, §Bear Case, §Outstanding Questions, §Key Metrics: Apple accepts about 30% higher Samsung mobile DRAM prices while general-purpose NAND weakens — conviction unchanged: stronger mobile pricing offsets weaker PC and NAND pricing (low).
+
+### 2027-01-02
+- [[Research/2027-01-02 - 000660 - Samsung and SK Hynix China Fab License Expiry Leaves 2027 Approval Pending - news]]: Log-only; peer context: Samsung/SK Hynix China fab licence expiry could modestly support NAND supply discipline — conviction unchanged (low).
+- [[Research/2027-01-02 - 000660 SNDK MU - SanDisk Completes Tape-out on First High Bandwidth Flash Chip - news]]: Log-only; peer/architecture context: Micron 2027 HBM supply reported sold out (Counterpoint 23% 2027 shipment share), while SanDisk HBF adds a 2028 outside option — conviction unchanged (low).

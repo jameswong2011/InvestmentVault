@@ -810,6 +810,7 @@ Extending the clock to 2035 dates the maximum-leverage point and the shape beyon
 | 2034–35 | $1.9–2.6T | ~1.5–1.7x | Headroom reopens; a second borrowing leg becomes possible |
 
 Base-path comparison: digestion's organic re-acceleration compounds from the §VII base 2031 exit ($1.30–1.50T) at ~8–12% to roughly **$1.8–2.2T by 2035**, so the two scenarios converge in the low-$2T range mid-decade. The race pulls ~$3T of spending forward into 2027–2031 (cumulative 2027–2035 ≈ $15–17T vs ≈ $12.5–14T base) and pays for it with a harder 2031–33; the base defers it and pays with the 2028–29 pause. Date and depth differ; the destination does not, by construction, since both paths share the same terminal demand.
+**Benchmark rate tightening into 2027 (added 2027-01-02):** US 10-year Treasury yields closing 2026 at 5.2% with 10Y TIPS real yields near 3%, record $220B January Treasury issuance ([1×: Bloomberg]), and >=2 more 25bp Fed hikes priced by mid-2027 ([web: arcamax.com]) tighten the financing ceiling on externally funded AI infrastructure builds and raise the hurdle rate on long-duration AI capex returns ([[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]]).
 
 ## Addendum — 2026-08-12: Financing platforms, siting friction, and announced-MW conversion
 
@@ -1122,6 +1123,8 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]]: Advanced optical DSP waits extend as far as the end of 2028. Updated §Executive judgment.
 - [[Research/2027-01-01 - NBIS CRWV - CoreWeave Bond Spread Falls to 928 Basis Points From 2026 Peak - news]]: CoreWeave's bond spread narrowed and its Meta-backed project loan closed. Updated §Executive judgment.
 
+### 2027-01-02
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]]: §XI: 5.2% year-end 10Y Treasury and ~3% real yields tighten the financing ceiling and hurdle rate for externally funded AI capex.
 ## Related Research
 - [[Research/2026-12-25 - 000660 NBIS NVDA - Man Group Sees Hyperscaler Capex Expectations Peaking in 2027 - deep-dive]] — Man Group 2027 outlook (early Dec, undated): hyperscaler capex expectations 'appear to have peaked' and look biased to the downside in 2027; an expectations call, not a forecast that spending falls
 - [[Research/2026-08-12 - NVDA AVGO TSM 000660 - Alphabet Raises 2026 Capex to 205B - news]]
@@ -1274,3 +1277,5 @@ The note’s core split (structural demand vs cyclical spend; functional vs fina
 - [[Research/2027-01-01 - NBIS 000660 MRVL ANT - Big Tech 2027 Capex to Outspend Rest of SP 500 - news]] — Forecast 2027 hyperscaler capex of $1.2tn relies increasingly on external financing.
 - [[Research/2027-01-01 - MRVL AVGO - Broadcom Marvell AI Chip Shortage Pushes DSP Waits to Two Years - news]] — Advanced optical DSP waits extend as far as the end of 2028.
 - [[Research/2027-01-01 - NBIS CRWV - CoreWeave Bond Spread Falls to 928 Basis Points From 2026 Peak - news]] — CoreWeave's bond spread narrowed and its Meta-backed project loan closed.
+- [[Research/2027-01-02 - NBIS BTC ANT NET - US Treasury Benchmark Ends the Year at Highest Level Since 1999 - news]] — US 10Y at 5.2% and ~3% real yields tighten the external financing ceiling for 2027 AI capex.
+
