@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connections · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="on">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+
+<h1>How news items join companies: ticker</h1>
+<p class="small"><a href="links.html">← themes and what they imply together</a></p>
+<p class="lede">A line is one labelled story tagged to one company. A story with lines to several companies is the connection. Stories are grouped by the brief's section label; the news workflow has already merged same-event items into one story before the desk sees it, and the merged count is shown. No embedding is stored, so nothing here measures similarity.</p>
+<div class="filters">
+  <span class="small">Window</span>
+  <a class="btn on" href="links-stories-8aff5d1f70f502b4b892.html">7d</a><a class="btn " href="links-stories-5c216c308ed091d56531.html">14d</a><a class="btn " href="links-stories-979848b078bf6ac550eb.html">30d</a><a class="btn " href="links-stories-e991d5fbd544306a9231.html">90d</a>
+  <span class="small" style="margin-left:0.8rem">Companies per story, at least</span>
+  <a class="btn " href="links-stories-8be873ff855ea4fd261e.html">2</a><a class="btn on" href="links-stories-8aff5d1f70f502b4b892.html">3</a><a class="btn " href="links-stories-60842161b9736929a0bb.html">4</a>
+  <span class="small">703 labelled stories in the window, 8 match.</span>
+</div>
+<div class="filters">
+  <span class="small">Cluster</span>
+  <a class="btn " href="links-stories-caabf9ca48e2d98ae98a.html">all</a>
+  <a class="btn " href="links-stories-647bbc609d93a8ceda43.html" data-tip="478 labelled stories, 95 touch two or more companies, 69 companies">thematic <span class="muted">95</span></a><a class="btn on" href="links-stories-8aff5d1f70f502b4b892.html" data-tip="71 labelled stories, 26 touch two or more companies, 36 companies">ticker <span class="muted">26</span></a><a class="btn " href="links-stories-9a1a61138d18ce2807f8.html" data-tip="21 labelled stories, 18 touch two or more companies, 15 companies">Semicap &amp; materials <span class="muted">18</span></a><a class="btn " href="links-stories-0a6bd0e4a89d043d9e09.html" data-tip="20 labelled stories, 12 touch two or more companies, 19 companies">Semis / hardware / datacenter <span class="muted">12</span></a><a class="btn " href="links-stories-c413ce81e2c104fbea0f.html" data-tip="17 labelled stories, 10 touch two or more companies, 10 companies">Custom silicon &amp; compute <span class="muted">10</span></a><a class="btn " href="links-stories-47c7a3681712c51e05ff.html" data-tip="11 labelled stories, 10 touch two or more companies, 15 companies">Foundry &amp; packaging <span class="muted">10</span></a><a class="btn " href="links-stories-dda8c5b5ec5779ba85e4.html" data-tip="11 labelled stories, 10 touch two or more companies, 9 companies">Photonics &amp; optical <span class="muted">10</span></a><a class="btn " href="links-stories-9af2e1fdb8730590d550.html" data-tip="20 labelled stories, 8 touch two or more companies, 10 companies">Memory &amp; storage <span class="muted">8</span></a><a class="btn " href="links-stories-9b6c2b822cb8e5fdc2c2.html" data-tip="10 labelled stories, 7 touch two or more companies, 11 companies">Neoclouds &amp; AI infrastructure <span class="muted">7</span></a><a class="btn " href="links-stories-21672fb8d6fd639a1ab5.html" data-tip="21 labelled stories, 2 touch two or more companies, 10 companies">Software &amp; platforms <span class="muted">2</span></a><a class="btn " href="links-stories-5f67df37be2a9cf867c1.html" data-tip="6 labelled stories, 2 touch two or more companies, 7 companies">Major outlets <span class="muted">2</span></a><a class="btn " href="links-stories-97af7cdb9a694980e284.html" data-tip="5 labelled stories, 2 touch two or more companies, 5 companies">General tech news <span class="muted">2</span></a><a class="btn " href="links-stories-ab53bc5b8d44df6c6c50.html" data-tip="4 labelled stories, 1 touch two or more companies, 3 companies">China / Asia <span class="muted">1</span></a>
+</div>
+
+
+<div class="viz">
+<svg viewBox="0 0 1160 414" role="img" aria-label="Stories on the left joined to the companies they were labelled against">
+  <text class="lab" x="4" y="12">Story, first day, score</text>
+  <text class="lab" x="960" y="12">Company · cohort · stories drawn</text>
+  
+  <g class="story">
+    
+    <line data-tk="285A.T" x1="612" y1="24.0" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>285A.T: on, polarity -1</title></line>
+    
+    <line data-tk="6976.T" x1="612" y1="24.0" x2="952" y2="195.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>6976.T: on, polarity 1</title></line>
+    
+    <line data-tk="6981.T" x1="612" y1="24.0" x2="952" y2="214.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>6981.T: on, polarity 2</title></line>
+    
+    <line data-tk="SNDK" x1="612" y1="24.0" x2="952" y2="176.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>SNDK: side, polarity -1</title></line>
+    
+    <a href="#s-384d1371ef"><text x="4" y="28.0" data-tip="2026-12-30 · score 9.0 · 4 companies · Slowing Memory Price Hikes: Will AI Inflation Recede? Capacitors and Silicon Wafers May Take Over Price Increases">12-30 · 9.0 · Slowing Memory Price Hikes: Will AI Inflation Recede? Capacitors and Silicon…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="000660.KS" x1="612" y1="71.5" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>000660.KS: side, polarity -1</title></line>
+    
+    <line data-tk="AMAT" x1="612" y1="71.5" x2="952" y2="271.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AMAT: side, polarity 1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="71.5" x2="952" y2="366.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>LRCX: side, polarity 1</title></line>
+    
+    <line data-tk="MU" x1="612" y1="71.5" x2="952" y2="385.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>MU: on, polarity -1</title></line>
+    
+    <a href="#s-2a786199af"><text x="4" y="75.5" data-tip="2026-12-31 · score 8.0 · 4 companies · Nanya Technology disclosed NT$171.9 billion in chip-equipment orders in 2026 · The Inference">12-31 · 8.0 · Nanya Technology disclosed NT$171.9 billion in chip-equipment orders in 2026…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AIXA.DE" x1="612" y1="119.0" x2="952" y2="252.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AIXA.DE: side, polarity -1</title></line>
+    
+    <line data-tk="ASM.AS" x1="612" y1="119.0" x2="952" y2="309.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>ASM.AS: side, polarity -1</title></line>
+    
+    <line data-tk="BESI.AS" x1="612" y1="119.0" x2="952" y2="328.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>BESI.AS: side, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="119.0" x2="952" y2="157.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -1</title></line>
+    
+    <a href="#s-c0b3fb4af3"><text x="4" y="123.0" data-tip="2026-12-29 · score 8.0 · 4 companies · White House text tells GOP lawmakers chip bill will lead to Chinese attack on Taiwan, calls island part of China">12-29 · 8.0 · White House text tells GOP lawmakers chip bill will lead to Chinese attack on…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AVGO" x1="612" y1="166.5" x2="952" y2="119.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AVGO: side, polarity 1</title></line>
+    
+    <line data-tk="LITE" x1="612" y1="166.5" x2="952" y2="347.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>LITE: on, polarity -1</title></line>
+    
+    <line data-tk="MRVL" x1="612" y1="166.5" x2="952" y2="138.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>MRVL: side, polarity 1</title></line>
+    
+    <a href="#s-196f03d8bc"><text x="4" y="170.5" data-tip="2027-01-02 · score 9.0 · 3 companies · Optical Transceiver Spot Market: Urgent Order Price Hikes Up to 30%, Driven by Shortages of Four Key Materials">01-02 · 9.0 · Optical Transceiver Spot Market: Urgent Order Price Hikes Up to 30%, Driven b…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AAOI" x1="612" y1="214.0" x2="952" y2="233.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>AAOI: on, polarity -2</title></line>
+    
+    <line data-tk="AVGO" x1="612" y1="214.0" x2="952" y2="119.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>AVGO: on, polarity 1</title></line>
+    
+    <line data-tk="MRVL" x1="612" y1="214.0" x2="952" y2="138.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>MRVL: on, polarity 1</title></line>
+    
+    <a href="#s-a2d6df8be7"><text x="4" y="218.0" data-tip="2027-01-01 · score 8.0 · 3 companies · AI Chip Shortages Force 2-Year Waits for Broadcom and Marvell DSPs | KuCoin">01-01 · 8.0 · AI Chip Shortages Force 2-Year Waits for Broadcom and Marvell DSPs | KuCoin</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="000660.KS" x1="612" y1="261.5" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>000660.KS: on</title></line>
+    
+    <line data-tk="285A.T" x1="612" y1="261.5" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>285A.T: side, polarity 1</title></line>
+    
+    <line data-tk="SNDK" x1="612" y1="261.5" x2="952" y2="176.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>SNDK: side, polarity 1</title></line>
+    
+    <a href="#s-e978cd41d8"><text x="4" y="265.5" data-tip="2026-12-30 · score 8.0 · 3 companies · High-bandwidth NAND emerges for AI inference, with a $34 billion market forecast by 2032">12-30 · 8.0 · High-bandwidth NAND emerges for AI inference, with a $34 billion market forec…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="000660.KS" x1="612" y1="309.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>000660.KS: side, polarity -1</title></line>
+    
+    <line data-tk="AMD" x1="612" y1="309.0" x2="952" y2="290.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AMD: side, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="309.0" x2="952" y2="157.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -1</title></line>
+    
+    <a href="#s-7d9439ba63"><text x="4" y="313.0" data-tip="2026-12-29 · score 8.0 · 3 companies · NVIDIA shares fall after Trump declines to sign chip bill | Mugglehead">12-29 · 8.0 · NVIDIA shares fall after Trump declines to sign chip bill | Mugglehead</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="CRWV" x1="612" y1="356.5" x2="952" y2="24.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>CRWV: on, polarity -2</title></line>
+    
+    <line data-tk="ORCL" x1="612" y1="356.5" x2="952" y2="43.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>ORCL: on, polarity -1</title></line>
+    
+    <line data-tk="SPCX" x1="612" y1="356.5" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>SPCX: side, polarity -1</title></line>
+    
+    <a href="#s-6f8d08a2f2"><text x="4" y="360.5" data-tip="2026-12-29 · score 8.0 · 3 companies · Cost to insure Oracle and SpaceX debt hits records, SoftBank&#39;s at highest since 2009">12-29 · 8.0 · Cost to insure Oracle and SpaceX debt hits records, SoftBank&#39;s at highest sin…</text></a>
+  </g>
+  
+  
+  <a href="name-CRWV.html#company-timeline" data-co="CRWV"><text class="lab" x="960" y="28.0">CRWV</text><text x="1040" y="28.0">SKYY · 1</text></a>
+  
+  <a href="name-ORCL.html#company-timeline" data-co="ORCL"><text class="lab" x="960" y="47.0">ORCL</text><text x="1040" y="47.0">SKYY · 1</text></a>
+  
+  <a href="name-SPCX.html#company-timeline" data-co="SPCX"><text class="lab" x="960" y="66.0">SPCX</text><text x="1040" y="66.0">SKYY · 1</text></a>
+  
+  <a href="name-000660.KS.html#company-timeline" data-co="000660.KS"><text class="lab" x="960" y="85.0">000660.KS</text><text x="1040" y="85.0">SMH · 3</text></a>
+  
+  <a href="name-285A.T.html#company-timeline" data-co="285A.T"><text class="lab" x="960" y="104.0">285A.T</text><text x="1040" y="104.0">SMH · 2</text></a>
+  
+  <a href="name-AVGO.html#company-timeline" data-co="AVGO"><text class="lab" x="960" y="123.0">AVGO</text><text x="1040" y="123.0">SMH · 2</text></a>
+  
+  <a href="name-MRVL.html#company-timeline" data-co="MRVL"><text class="lab" x="960" y="142.0">MRVL</text><text x="1040" y="142.0">SMH · 2</text></a>
+  
+  <a href="name-NVDA.html#company-timeline" data-co="NVDA"><text class="lab" x="960" y="161.0">NVDA</text><text x="1040" y="161.0">SMH · 2</text></a>
+  
+  <a href="name-SNDK.html#company-timeline" data-co="SNDK"><text class="lab" x="960" y="180.0">SNDK</text><text x="1040" y="180.0">SMH · 2</text></a>
+  
+  <a href="name-6976.T.html#company-timeline" data-co="6976.T"><text class="lab" x="960" y="199.0">6976.T</text><text x="1040" y="199.0">SMH · 1</text></a>
+  
+  <a href="name-6981.T.html#company-timeline" data-co="6981.T"><text class="lab" x="960" y="218.0">6981.T</text><text x="1040" y="218.0">SMH · 1</text></a>
+  
+  <a href="name-AAOI.html#company-timeline" data-co="AAOI"><text class="lab" x="960" y="237.0">AAOI</text><text x="1040" y="237.0">SMH · 1</text></a>
+  
+  <a href="name-AIXA.DE.html#company-timeline" data-co="AIXA.DE"><text class="lab" x="960" y="256.0">AIXA.DE</text><text x="1040" y="256.0">SMH · 1</text></a>
+  
+  <a href="name-AMAT.html#company-timeline" data-co="AMAT"><text class="lab" x="960" y="275.0">AMAT</text><text x="1040" y="275.0">SMH · 1</text></a>
+  
+  <a href="name-AMD.html#company-timeline" data-co="AMD"><text class="lab" x="960" y="294.0">AMD</text><text x="1040" y="294.0">SMH · 1</text></a>
+  
+  <a href="name-ASM.AS.html#company-timeline" data-co="ASM.AS"><text class="lab" x="960" y="313.0">ASM.AS</text><text x="1040" y="313.0">SMH · 1</text></a>
+  
+  <a href="name-BESI.AS.html#company-timeline" data-co="BESI.AS"><text class="lab" x="960" y="332.0">BESI.AS</text><text x="1040" y="332.0">SMH · 1</text></a>
+  
+  <a href="name-LITE.html#company-timeline" data-co="LITE"><text class="lab" x="960" y="351.0">LITE</text><text x="1040" y="351.0">SMH · 1</text></a>
+  
+  <a href="name-LRCX.html#company-timeline" data-co="LRCX"><text class="lab" x="960" y="370.0">LRCX</text><text x="1040" y="370.0">SMH · 1</text></a>
+  
+  <a href="name-MU.html#company-timeline" data-co="MU"><text class="lab" x="960" y="389.0">MU</text><text x="1040" y="389.0">SMH · 1</text></a>
+  
+</svg>
+<div class="legend">
+  <span class="key"><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="var(--series-1)" stroke-width="1.8"/></svg> on-claim</span>
+  <span class="key"><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="var(--series-1)" stroke-width="1" stroke-opacity="0.45"/></svg> side (thinner, fainter)</span>
+  <span class="key"><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="var(--critical)" stroke-width="1.8"/></svg> ✕ kill or kill pending</span>
+  <span>Hover a story or a company to light its lines. Companies are ordered by benchmark cohort.</span>
+</div>
+</div>
+
+<div class="grid2">
+  <div class="card">
+    <h3 style="margin-top:0">Pairs that share the most stories</h3>
+    <table>
+      <tr><th>Pair</th><th class="num">Shared stories</th><th class="num">With a kill label</th></tr>
+      
+      <tr><td><a href="name-285A.T.html#company-timeline">285A.T</a> · <a href="name-SNDK.html#company-timeline">SNDK</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AVGO.html#company-timeline">AVGO</a> · <a href="name-MRVL.html#company-timeline">MRVL</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-285A.T.html#company-timeline">285A.T</a> · <a href="name-6976.T.html#company-timeline">6976.T</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-285A.T.html#company-timeline">285A.T</a> · <a href="name-6981.T.html#company-timeline">6981.T</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-6976.T.html#company-timeline">6976.T</a> · <a href="name-6981.T.html#company-timeline">6981.T</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-6976.T.html#company-timeline">6976.T</a> · <a href="name-SNDK.html#company-timeline">SNDK</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-6981.T.html#company-timeline">6981.T</a> · <a href="name-SNDK.html#company-timeline">SNDK</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-AMAT.html#company-timeline">AMAT</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-LRCX.html#company-timeline">LRCX</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMAT.html#company-timeline">AMAT</a> · <a href="name-LRCX.html#company-timeline">LRCX</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMAT.html#company-timeline">AMAT</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-LRCX.html#company-timeline">LRCX</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AIXA.DE.html#company-timeline">AIXA.DE</a> · <a href="name-ASM.AS.html#company-timeline">ASM.AS</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AIXA.DE.html#company-timeline">AIXA.DE</a> · <a href="name-BESI.AS.html#company-timeline">BESI.AS</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AIXA.DE.html#company-timeline">AIXA.DE</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-ASM.AS.html#company-timeline">ASM.AS</a> · <a href="name-BESI.AS.html#company-timeline">BESI.AS</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-ASM.AS.html#company-timeline">ASM.AS</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-BESI.AS.html#company-timeline">BESI.AS</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AVGO.html#company-timeline">AVGO</a> · <a href="name-LITE.html#company-timeline">LITE</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-LITE.html#company-timeline">LITE</a> · <a href="name-MRVL.html#company-timeline">MRVL</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AAOI.html#company-timeline">AAOI</a> · <a href="name-AVGO.html#company-timeline">AVGO</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AAOI.html#company-timeline">AAOI</a> · <a href="name-MRVL.html#company-timeline">MRVL</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-285A.T.html#company-timeline">285A.T</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-SNDK.html#company-timeline">SNDK</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-AMD.html#company-timeline">AMD</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMD.html#company-timeline">AMD</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-CRWV.html#company-timeline">CRWV</a> · <a href="name-ORCL.html#company-timeline">ORCL</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-CRWV.html#company-timeline">CRWV</a> · <a href="name-SPCX.html#company-timeline">SPCX</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+    </table>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">Clusters in the window</h3>
+    <table>
+      <tr><th>Section label</th><th class="num">Labelled</th><th class="num">Multi-company</th><th class="num">Companies</th></tr>
+      
+      <tr><td><a href="links-stories-647bbc609d93a8ceda43.html">thematic</a></td><td class="num">478</td><td class="num">95</td><td class="num">69</td></tr>
+      
+      <tr><td><a href="links-stories-8aff5d1f70f502b4b892.html">ticker</a></td><td class="num">71</td><td class="num">26</td><td class="num">36</td></tr>
+      
+      <tr><td><a href="links-stories-9a1a61138d18ce2807f8.html">Semicap &amp; materials</a></td><td class="num">21</td><td class="num">18</td><td class="num">15</td></tr>
+      
+      <tr><td><a href="links-stories-0a6bd0e4a89d043d9e09.html">Semis / hardware / datacenter</a></td><td class="num">20</td><td class="num">12</td><td class="num">19</td></tr>
+      
+      <tr><td><a href="links-stories-c413ce81e2c104fbea0f.html">Custom silicon &amp; compute</a></td><td class="num">17</td><td class="num">10</td><td class="num">10</td></tr>
+      
+      <tr><td><a href="links-stories-47c7a3681712c51e05ff.html">Foundry &amp; packaging</a></td><td class="num">11</td><td class="num">10</td><td class="num">15</td></tr>
+      
+      <tr><td><a href="links-stories-dda8c5b5ec5779ba85e4.html">Photonics &amp; optical</a></td><td class="num">11</td><td class="num">10</td><td class="num">9</td></tr>
+      
+      <tr><td><a href="links-stories-9af2e1fdb8730590d550.html">Memory &amp; storage</a></td><td class="num">20</td><td class="num">8</td><td class="num">10</td></tr>
+      
+      <tr><td><a href="links-stories-9b6c2b822cb8e5fdc2c2.html">Neoclouds &amp; AI infrastructure</a></td><td class="num">10</td><td class="num">7</td><td class="num">11</td></tr>
+      
+      <tr><td><a href="links-stories-21672fb8d6fd639a1ab5.html">Software &amp; platforms</a></td><td class="num">21</td><td class="num">2</td><td class="num">10</td></tr>
+      
+      <tr><td><a href="links-stories-5f67df37be2a9cf867c1.html">Major outlets</a></td><td class="num">6</td><td class="num">2</td><td class="num">7</td></tr>
+      
+      <tr><td><a href="links-stories-97af7cdb9a694980e284.html">General tech news</a></td><td class="num">5</td><td class="num">2</td><td class="num">5</td></tr>
+      
+      <tr><td><a href="links-stories-ab53bc5b8d44df6c6c50.html">China / Asia</a></td><td class="num">4</td><td class="num">1</td><td class="num">3</td></tr>
+      
+      <tr><td><span>Consumer, media &amp; industrial</span></td><td class="num">6</td><td class="num">0</td><td class="num">3</td></tr>
+      
+      <tr><td><span>Industry publications</span></td><td class="num">1</td><td class="num">0</td><td class="num">1</td></tr>
+      
+      <tr><td><span>Datacenter power &amp; cooling</span></td><td class="num">1</td><td class="num">0</td><td class="num">1</td></tr>
+      
+    </table>
+  </div>
+</div>
+
+<h2>The stories drawn</h2>
+<div class="card" style="padding:0">
+<table>
+  <tr><th>Day</th><th class="num">Score</th><th>Story</th><th>Companies and labels</th><th>Sources</th></tr>
+  
+  <tr id="s-384d1371ef">
+    <td class="nowrap">2026-12-30</td><td class="num">9.0</td>
+    <td><b>Slowing Memory Price Hikes: Will AI Inflation Recede? Capacitors and Silicon Wafers May Take Over Price Increases</b><br><span class="small">ticker</span><br><span class="small">Goldman Sachs expects memory price growth to slow from about 300% in 2026 to 10–15% in 2027, followed by a roughly 15% decline in 2028 as new factories open. For SNDK and 285A, that would make the pricing floors and enforceable volumes in long-term agreements…</span></td>
+    <td><a href="name-285A.T.html#company-timeline">285A.T</a> <span class="chip in">on -1</span> <a href="name-6976.T.html#company-timeline">6976.T</a> <span class="chip in">on +1</span> <a href="name-6981.T.html#company-timeline">6981.T</a> <span class="chip in">on +2</span> <a href="name-SNDK.html#company-timeline">SNDK</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://longbridge.com/en/news/309929865" target="_blank" rel="noopener noreferrer">longbridge.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-2a786199af">
+    <td class="nowrap">2026-12-31</td><td class="num">8.0</td>
+    <td><b>Nanya Technology disclosed NT$171.9 billion in chip-equipment orders in 2026 · The Inference</b><br><span class="small">ticker</span><br><span class="small">Nanya Technology disclosed NT$171.9 billion of chip-equipment orders across 38 filings in 2026, with ASML accounting for NT$44.95 billion, or 26%, and the latest filing covering NT$1.595 billion for Axcelis. The orders suggest near-term booking support for AM…</span></td>
+    <td><a href="name-000660.KS.html#company-timeline">000660.KS</a> <span class="chip ">side -1</span> <a href="name-AMAT.html#company-timeline">AMAT</a> <span class="chip ">side +1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip ">side +1</span> <a href="name-MU.html#company-timeline">MU</a> <span class="chip in">on -1</span> </td>
+    <td class="small"><a href="https://theinference.org/article/nanya-s-38-equipment-filings-give-toolmakers-the-first-customer-level-look-at-2027-memory-orders" target="_blank" rel="noopener noreferrer">theinference.org ↗</a></td>
+  </tr>
+  
+  <tr id="s-c0b3fb4af3">
+    <td class="nowrap">2026-12-29</td><td class="num">8.0</td>
+    <td><b>White House text tells GOP lawmakers chip bill will lead to Chinese attack on Taiwan, calls island part of China</b><br><span class="small">ticker</span><br><span class="small">A holiday message sent on Trump’s behalf called for an emergency meeting with lawmakers and claimed the chip export bill made a Chinese attack on Taiwan “inevitable,” according to Axios. Trump had said on December 24 that he would sign the bill, which passed…</span></td>
+    <td><a href="name-AIXA.DE.html#company-timeline">AIXA.DE</a> <span class="chip ">side -1</span> <a href="name-ASM.AS.html#company-timeline">ASM.AS</a> <span class="chip ">side -1</span> <a href="name-BESI.AS.html#company-timeline">BESI.AS</a> <span class="chip ">side -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://stockanalysis.com/news/white-house-chip-bill-taiwan-attack-warning/" target="_blank" rel="noopener noreferrer">stockanalysis.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-196f03d8bc">
+    <td class="nowrap">2027-01-02</td><td class="num">9.0</td>
+    <td><b>Optical Transceiver Spot Market: Urgent Order Price Hikes Up to 30%, Driven by Shortages of Four Key Materials</b><br><span class="small">ticker</span><br><span class="small">TrendForce reported that urgent 1.6T transceiver quotes rose 25–30% at year-end, versus about 10% for 800G, as manufacturers prioritised large customers and left less stock for spot buyers. Broadcom and Lumentum raised laser prices, with customers reporting 8…</span></td>
+    <td><a href="name-AVGO.html#company-timeline">AVGO</a> <span class="chip ">side +1</span> <a href="name-LITE.html#company-timeline">LITE</a> <span class="chip in">on -1</span> <a href="name-MRVL.html#company-timeline">MRVL</a> <span class="chip ">side +1</span> </td>
+    <td class="small"><a href="https://longbridge.com/en/news/310158380" target="_blank" rel="noopener noreferrer">longbridge.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-a2d6df8be7">
+    <td class="nowrap">2027-01-01</td><td class="num">8.0</td>
+    <td><b>AI Chip Shortages Force 2-Year Waits for Broadcom and Marvell DSPs | KuCoin</b><br><span class="small">ticker · 4 merged sources</span><br><span class="small">TrendForce says customers already wait more than a year for Broadcom and Marvell’s advanced optical DSPs, with some new orders potentially slipping to end-2028. AAOI expected to deliver just $50 million–$70 million of roughly $450 million in 1.6T orders in Q4…</span></td>
+    <td><a href="name-AAOI.html#company-timeline">AAOI</a> <span class="chip in">on -2</span> <a href="name-AVGO.html#company-timeline">AVGO</a> <span class="chip in">on +1</span> <a href="name-MRVL.html#company-timeline">MRVL</a> <span class="chip in">on +1</span> </td>
+    <td class="small"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOTkgzbzV4dXJkdGdtRnNqaGZ3TTJzTVNUNzd0cTcwZ1lfWm1YUV9tdV9BRDJnMjROdk0wc0lhQ1JNR0tQM2daVVN6OGFQajdTbU9aZGpqUzVlSkk0QmsyRElyeEk4N0lLN1FOMW01SW5ISXNvWkFSME1pazVfV0k2MzVqd0hoWkc4T1ZzVWZLdGlnWXRLWm8yMUlBOEVoLVc3Q0E?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE0xNTc2TmVKS09Tb1hlQllmaGwxalVVNWZMNUx0UDlVT2FKSkxBOGg0aU1VczRmX2NHb3NlenA1ajVQb2pHT1N6M2IwTy1jTWZqOVBvTUNLZnRERHdqajNJMkNVekFhNmxjaVBUV3hZUVU4WWh2bDhYckY1RQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://kucoin.com/news/flash/ai-chip-shortages-force-2-year-waits-for-broadcom-and-marvell-dsps" target="_blank" rel="noopener noreferrer">kucoin.com ↗</a> · <a href="https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage" target="_blank" rel="noopener noreferrer">www.benzinga.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-e978cd41d8">
+    <td class="nowrap">2026-12-30</td><td class="num">8.0</td>
+    <td><b>High-bandwidth NAND emerges for AI inference, with a $34 billion market forecast by 2032</b><br><span class="small">ticker</span><br><span class="small">Yole forecasts a $34 billion potential market for high-bandwidth NAND by 2032, with data centres accounting for about 76%, and projects enterprise SSD bit demand up 75% year on year in 2026. For read-heavy inference, high-bandwidth NAND could offer 8–16 times…</span></td>
+    <td><a href="name-000660.KS.html#company-timeline">000660.KS</a> <span class="chip in">on</span> <a href="name-285A.T.html#company-timeline">285A.T</a> <span class="chip ">side +1</span> <a href="name-SNDK.html#company-timeline">SNDK</a> <span class="chip ">side +1</span> </td>
+    <td class="small"><a href="https://www.etnews.com/20261229000216" target="_blank" rel="noopener noreferrer">etnews.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-7d9439ba63">
+    <td class="nowrap">2026-12-29</td><td class="num">8.0</td>
+    <td><b>NVIDIA shares fall after Trump declines to sign chip bill | Mugglehead</b><br><span class="small">ticker</span><br><span class="small">On December 27, Trump reversed his December 24 pledge to sign the Export Controls Modernization Act and said he would let it proceed unsigned. The bill would require denial of licenses for the most powerful data-center chips bound for China, at least 15 days’…</span></td>
+    <td><a href="name-000660.KS.html#company-timeline">000660.KS</a> <span class="chip ">side -1</span> <a href="name-AMD.html#company-timeline">AMD</a> <span class="chip ">side -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://mugglehead.com/chip-stocks-trump-export-controls-bill-without-signature/" target="_blank" rel="noopener noreferrer">mugglehead.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-6f8d08a2f2">
+    <td class="nowrap">2026-12-29</td><td class="num">8.0</td>
+    <td><b>Cost to insure Oracle and SpaceX debt hits records, SoftBank&#39;s at highest since 2009</b><br><span class="small">ticker</span><br><span class="small">Five-year credit default swaps hit record annual costs above 3% for SpaceX and 4.2% for Oracle in December, up from Oracle’s previous record of 3.56% on November 25. CoreWeave’s cost exceeded 14% at the end of November before easing slightly. The widening sug…</span></td>
+    <td><a href="name-CRWV.html#company-timeline">CRWV</a> <span class="chip in">on -2</span> <a href="name-ORCL.html#company-timeline">ORCL</a> <span class="chip in">on -1</span> <a href="name-SPCX.html#company-timeline">SPCX</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/" target="_blank" rel="noopener noreferrer">stockanalysis.com ↗</a></td>
+  </tr>
+  
+</table>
+</div>
+
+
+  <footer class="note">A read-only copy of a private research desk, updated 02 Jan 2027 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>

@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connections · Desk</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/desk.css">
+  <link rel="stylesheet" href="static/decisions.css">
+  
+  
+  <link rel="stylesheet" href="static/responsive.css"><script defer src="static/responsive.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body class="published-desk">
+<header class="bar">
+  <strong>Desk</strong>
+  <button type="button" id="desk-menu" aria-controls="desk-navigation" aria-expanded="false" hidden>Menu</button>
+  <nav id="desk-navigation" aria-label="Desk sections">
+    <a href="index.html" class="">Today</a>
+    <a href="decisions.html" class="">Decisions</a>
+    <a href="history.html" class="">History</a>
+    <a href="macro.html" class="">Macro</a>
+    <a href="timeline.html" class="">Timeline</a>
+    <a href="links.html" class="on">Connections</a>
+    <a href="tracker.html" class="">Tracker</a>
+    <a href="search.html" class="">Search</a>
+    <a href="notes.html" class="">Notes</a>
+    <a href="research-book.html" class="">Research</a>
+    
+  </nav>
+
+  <span class="meta" data-tip="When this page was rendered. A tab left open does not refresh itself.">shadow mode · no orders · screen on gpt-6.2-sol at high · recommendations on gpt-6.2-astra at xhigh · rendered 22:30 AEDT</span>
+</header>
+<main>
+  
+
+<h1>How news items join companies: Semicap &amp; materials</h1>
+<p class="small"><a href="links.html">← themes and what they imply together</a></p>
+<p class="lede">A line is one labelled story tagged to one company. A story with lines to several companies is the connection. Stories are grouped by the brief's section label; the news workflow has already merged same-event items into one story before the desk sees it, and the merged count is shown. No embedding is stored, so nothing here measures similarity.</p>
+<div class="filters">
+  <span class="small">Window</span>
+  <a class="btn on" href="links-stories-9a1a61138d18ce2807f8.html">7d</a><a class="btn " href="links-stories-26fa047fe9988ee183e7.html">14d</a><a class="btn " href="links-stories-c8a11c17959b6e4ff98d.html">30d</a><a class="btn " href="links-stories-163cd1d32909b8e0885d.html">90d</a>
+  <span class="small" style="margin-left:0.8rem">Companies per story, at least</span>
+  <a class="btn " href="links-stories-75819dcf097cba978205.html">2</a><a class="btn on" href="links-stories-9a1a61138d18ce2807f8.html">3</a><a class="btn " href="links-stories-7b64b1a4b2553083fb42.html">4</a>
+  <span class="small">703 labelled stories in the window, 14 match.</span>
+</div>
+<div class="filters">
+  <span class="small">Cluster</span>
+  <a class="btn " href="links-stories-caabf9ca48e2d98ae98a.html">all</a>
+  <a class="btn " href="links-stories-647bbc609d93a8ceda43.html" data-tip="478 labelled stories, 95 touch two or more companies, 69 companies">thematic <span class="muted">95</span></a><a class="btn " href="links-stories-8aff5d1f70f502b4b892.html" data-tip="71 labelled stories, 26 touch two or more companies, 36 companies">ticker <span class="muted">26</span></a><a class="btn on" href="links-stories-9a1a61138d18ce2807f8.html" data-tip="21 labelled stories, 18 touch two or more companies, 15 companies">Semicap &amp; materials <span class="muted">18</span></a><a class="btn " href="links-stories-0a6bd0e4a89d043d9e09.html" data-tip="20 labelled stories, 12 touch two or more companies, 19 companies">Semis / hardware / datacenter <span class="muted">12</span></a><a class="btn " href="links-stories-c413ce81e2c104fbea0f.html" data-tip="17 labelled stories, 10 touch two or more companies, 10 companies">Custom silicon &amp; compute <span class="muted">10</span></a><a class="btn " href="links-stories-47c7a3681712c51e05ff.html" data-tip="11 labelled stories, 10 touch two or more companies, 15 companies">Foundry &amp; packaging <span class="muted">10</span></a><a class="btn " href="links-stories-dda8c5b5ec5779ba85e4.html" data-tip="11 labelled stories, 10 touch two or more companies, 9 companies">Photonics &amp; optical <span class="muted">10</span></a><a class="btn " href="links-stories-9af2e1fdb8730590d550.html" data-tip="20 labelled stories, 8 touch two or more companies, 10 companies">Memory &amp; storage <span class="muted">8</span></a><a class="btn " href="links-stories-9b6c2b822cb8e5fdc2c2.html" data-tip="10 labelled stories, 7 touch two or more companies, 11 companies">Neoclouds &amp; AI infrastructure <span class="muted">7</span></a><a class="btn " href="links-stories-21672fb8d6fd639a1ab5.html" data-tip="21 labelled stories, 2 touch two or more companies, 10 companies">Software &amp; platforms <span class="muted">2</span></a><a class="btn " href="links-stories-5f67df37be2a9cf867c1.html" data-tip="6 labelled stories, 2 touch two or more companies, 7 companies">Major outlets <span class="muted">2</span></a><a class="btn " href="links-stories-97af7cdb9a694980e284.html" data-tip="5 labelled stories, 2 touch two or more companies, 5 companies">General tech news <span class="muted">2</span></a><a class="btn " href="links-stories-ab53bc5b8d44df6c6c50.html" data-tip="4 labelled stories, 1 touch two or more companies, 3 companies">China / Asia <span class="muted">1</span></a>
+</div>
+
+
+<div class="viz">
+<svg viewBox="0 0 1160 300" role="img" aria-label="Stories on the left joined to the companies they were labelled against">
+  <text class="lab" x="4" y="12">Story, first day, score</text>
+  <text class="lab" x="960" y="12">Company · cohort · stories drawn</text>
+  
+  <g class="story">
+    
+    <line data-tk="AMAT" x1="612" y1="24.0" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>AMAT: on, polarity -1</title></line>
+    
+    <line data-tk="KLAC" x1="612" y1="24.0" x2="952" y2="119.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>KLAC: on, polarity -1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="24.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>LRCX: on, polarity -1</title></line>
+    
+    <line data-tk="MU" x1="612" y1="24.0" x2="952" y2="138.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>MU: side, polarity 1</title></line>
+    
+    <a href="#s-d42d737d54"><text x="4" y="28.0" data-tip="2027-01-01 · score 9.0 · 4 companies · Semiconductor Equipment : China Chip Industry Depends on Foreign Equipment as New US Export Curbs Loom , ETTelecom">01-01 · 9.0 · Semiconductor Equipment : China Chip Industry Depends on Foreign Equipment as…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="ASM.AS" x1="612" y1="43.0" x2="952" y2="195.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>ASM.AS: side, polarity -1</title></line>
+    
+    <line data-tk="CRWV" x1="612" y1="43.0" x2="952" y2="24.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>CRWV: side, polarity -1</title></line>
+    
+    <line data-tk="NBIS" x1="612" y1="43.0" x2="952" y2="43.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>NBIS: on, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="43.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>NVDA: on, polarity -1</title></line>
+    
+    <a href="#s-5ad1159701"><text x="4" y="47.0" data-tip="2026-12-30 · score 9.0 · 4 companies · U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions">12-30 · 9.0 · U.S. Congress passes the Export Controls Modernization Act of 2026 codifying…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AMAT" x1="612" y1="62.0" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AMAT: side, polarity -1</title></line>
+    
+    <line data-tk="KLAC" x1="612" y1="62.0" x2="952" y2="119.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>KLAC: side, polarity -1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="62.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>LRCX: side, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="62.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -1</title></line>
+    
+    <a href="#s-1204bcb781"><text x="4" y="66.0" data-tip="2026-12-27 · score 9.0 · 4 companies · &#34;Veto Machine&#34; Trump To Sign The Nvidia Bill After All, And Now It&#39;s Beijing&#39;s Move | ZeroHedge">12-27 · 9.0 · &#34;Veto Machine&#34; Trump To Sign The Nvidia Bill After All, And Now It&#39;s Beijing&#39;…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AMAT" x1="612" y1="81.0" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AMAT: side, polarity -1</title></line>
+    
+    <line data-tk="AMD" x1="612" y1="81.0" x2="952" y2="176.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AMD: side, polarity -1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="81.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>LRCX: side, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="81.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -1</title></line>
+    
+    <a href="#s-3d0ff5bc84"><text x="4" y="85.0" data-tip="2026-12-27 · score 9.0 · 4 companies · Congress Sends Trump an AI Chip Export Bill With Diversion Safeguards, Fines Up to $1.2 Million and a 10-Year Limitations Period | Counsel House">12-27 · 9.0 · Congress Sends Trump an AI Chip Export Bill With Diversion Safeguards, Fines…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AMD" x1="612" y1="100.0" x2="952" y2="176.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AMD: side, polarity -1</title></line>
+    
+    <line data-tk="CRWV" x1="612" y1="100.0" x2="952" y2="24.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>CRWV: side, polarity -1</title></line>
+    
+    <line data-tk="NBIS" x1="612" y1="100.0" x2="952" y2="43.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>NBIS: on, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="100.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -1</title></line>
+    
+    <a href="#s-19536abbec"><text x="4" y="104.0" data-tip="2027-01-02 · score 8.0 · 4 companies · Export Controls Modernization Act Takes Effect in 2027 | Pomegra">01-02 · 8.0 · Export Controls Modernization Act Takes Effect in 2027 | Pomegra</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="285A.T" x1="612" y1="119.0" x2="952" y2="214.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>285A.T: on, polarity -1</title></line>
+    
+    <line data-tk="CRWV" x1="612" y1="119.0" x2="952" y2="24.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>CRWV: side, polarity -1</title></line>
+    
+    <line data-tk="MU" x1="612" y1="119.0" x2="952" y2="138.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>MU: on, polarity 2</title></line>
+    
+    <line data-tk="NBIS" x1="612" y1="119.0" x2="952" y2="43.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>NBIS: on, polarity -1</title></line>
+    
+    <a href="#s-43a8460dda"><text x="4" y="123.0" data-tip="2027-01-01 · score 8.0 · 4 companies · Mobile DRAM +21% QoQ Max in Q1 2027; HBM Squeeze | 456X Evening Brief, December 30, 2026">01-01 · 8.0 · Mobile DRAM +21% QoQ Max in Q1 2027; HBM Squeeze | 456X Evening Brief, Decemb…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="000660.KS" x1="612" y1="138.0" x2="952" y2="157.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>000660.KS: on, polarity 1</title></line>
+    
+    <line data-tk="285A.T" x1="612" y1="138.0" x2="952" y2="214.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>285A.T: on, polarity -1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="138.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>LRCX: on, polarity -1</title></line>
+    
+    <line data-tk="MU" x1="612" y1="138.0" x2="952" y2="138.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>MU: on, polarity 1</title></line>
+    
+    <a href="#s-ec713bccfe"><text x="4" y="142.0" data-tip="2027-01-01 · score 8.0 · 4 companies · SK Hynix&#39;s China Wafer Fabs Face a Paperwork Cliff While Seoul Bets EUR 6.53 Billion on Home Soil">01-01 · 8.0 · SK Hynix&#39;s China Wafer Fabs Face a Paperwork Cliff While Seoul Bets EUR 6.53…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="000660.KS" x1="612" y1="157.0" x2="952" y2="157.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>000660.KS: on, polarity -1</title></line>
+    
+    <line data-tk="6857.T" x1="612" y1="157.0" x2="952" y2="233.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>6857.T: side, polarity 1</title></line>
+    
+    <line data-tk="6981.T" x1="612" y1="157.0" x2="952" y2="252.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>6981.T: side, polarity 1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="157.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>NVDA: on, polarity -1</title></line>
+    
+    <a href="#s-ae11d74927"><text x="4" y="161.0" data-tip="2026-12-30 · score 8.0 · 4 companies · OpenAI Burns $13.5B, Tops Anthropic&#39;s Losses | 456X Morning Brief, December 28, 2026">12-30 · 8.0 · OpenAI Burns $13.5B, Tops Anthropic&#39;s Losses | 456X Morning Brief, December 2…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AMAT" x1="612" y1="176.0" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>AMAT: on, polarity 1</title></line>
+    
+    <line data-tk="ASM.AS" x1="612" y1="176.0" x2="952" y2="195.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>ASM.AS: side, polarity 1</title></line>
+    
+    <line data-tk="KLAC" x1="612" y1="176.0" x2="952" y2="119.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>KLAC: side, polarity 1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="176.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>LRCX: on, polarity 1</title></line>
+    
+    <a href="#s-17e7c2abe0"><text x="4" y="180.0" data-tip="2026-12-29 · score 8.0 · 4 companies · Global fab build-out enters the delivery phase as equipment and materials demand strengthens | AIBase">12-29 · 8.0 · Global fab build-out enters the delivery phase as equipment and materials dem…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AMAT" x1="612" y1="195.0" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>AMAT: on, polarity -1</title></line>
+    
+    <line data-tk="KLAC" x1="612" y1="195.0" x2="952" y2="119.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>KLAC: side, polarity -1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="195.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>LRCX: side, polarity -2</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="195.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -2</title></line>
+    
+    <a href="#s-35c60a6f0c"><text x="4" y="199.0" data-tip="2026-12-28 · score 8.0 · 4 companies · Trump Says He&#39;ll Sign US Chip Export Bill Days After Trade War Warning - EUROPE SAYS">12-28 · 8.0 · Trump Says He&#39;ll Sign US Chip Export Bill Days After Trade War Warning - EURO…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AMAT" x1="612" y1="214.0" x2="952" y2="100.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AMAT: side, polarity -1</title></line>
+    
+    <line data-tk="KLAC" x1="612" y1="214.0" x2="952" y2="119.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>KLAC: side, polarity -1</title></line>
+    
+    <line data-tk="LRCX" x1="612" y1="214.0" x2="952" y2="81.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>LRCX: side, polarity -1</title></line>
+    
+    <a href="#s-31927ceb07"><text x="4" y="218.0" data-tip="2027-01-02 · score 9.0 · 3 companies · Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show By Reuters">01-02 · 9.0 · Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="000660.KS" x1="612" y1="233.0" x2="952" y2="157.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>000660.KS: on, polarity -2</title></line>
+    
+    <line data-tk="AMD" x1="612" y1="233.0" x2="952" y2="176.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>AMD: on, polarity 1</title></line>
+    
+    <line data-tk="MU" x1="612" y1="233.0" x2="952" y2="138.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>MU: side, polarity -1</title></line>
+    
+    <a href="#s-ca2b7a1448"><text x="4" y="237.0" data-tip="2026-12-29 · score 8.0 · 3 companies · Samsung to Lead DRAM Market With 38 % Share in 2026 as AI Memory Demand Reshapes Chip Industry - TelecomLead Samsung Leads DRAM Market With 38 % Share in 2026">12-29 · 8.0 · Samsung to Lead DRAM Market With 38 % Share in 2026 as AI Memory Demand Resha…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="AIXA.DE" x1="612" y1="252.0" x2="952" y2="271.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>AIXA.DE: side, polarity -1</title></line>
+    
+    <line data-tk="ASM.AS" x1="612" y1="252.0" x2="952" y2="195.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>ASM.AS: side, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="252.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -1</title></line>
+    
+    <a href="#s-6811113e6f"><text x="4" y="256.0" data-tip="2026-12-29 · score 8.0 · 3 companies · Congress Codifies AI Chip Export Controls: What The Export Controls Modernization Act Of 2026 Means For Chip Exporters, Data Centers And Their Customers | Legal 500">12-29 · 8.0 · Congress Codifies AI Chip Export Controls: What The Export Controls Moderniza…</text></a>
+  </g>
+  
+  <g class="story">
+    
+    <line data-tk="CRWV" x1="612" y1="271.0" x2="952" y2="24.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>CRWV: side, polarity -1</title></line>
+    
+    <line data-tk="NBIS" x1="612" y1="271.0" x2="952" y2="43.0"
+          stroke="var(--series-1)"
+          stroke-width="1.6" stroke-opacity="0.75"><title>NBIS: on, polarity -1</title></line>
+    
+    <line data-tk="NVDA" x1="612" y1="271.0" x2="952" y2="62.0"
+          stroke="var(--series-1)"
+          stroke-width="1" stroke-opacity="0.4"><title>NVDA: side, polarity -1</title></line>
+    
+    <a href="#s-b49187eb0e"><text x="4" y="275.0" data-tip="2026-12-27 · score 8.0 · 3 companies · Congress Passes Sweeping Export Controls Package, With Key Details To Follow In BIS Rulemaking | Legal 500">12-27 · 8.0 · Congress Passes Sweeping Export Controls Package, With Key Details To Follow…</text></a>
+  </g>
+  
+  
+  <a href="name-CRWV.html#company-timeline" data-co="CRWV"><text class="lab" x="960" y="28.0">CRWV</text><text x="1040" y="28.0">SKYY · 4</text></a>
+  
+  <a href="name-NBIS.html#company-timeline" data-co="NBIS"><text class="lab" x="960" y="47.0">NBIS</text><text x="1040" y="47.0">SKYY · 4</text></a>
+  
+  <a href="name-NVDA.html#company-timeline" data-co="NVDA"><text class="lab" x="960" y="66.0">NVDA</text><text x="1040" y="66.0">SMH · 8</text></a>
+  
+  <a href="name-LRCX.html#company-timeline" data-co="LRCX"><text class="lab" x="960" y="85.0">LRCX</text><text x="1040" y="85.0">SMH · 7</text></a>
+  
+  <a href="name-AMAT.html#company-timeline" data-co="AMAT"><text class="lab" x="960" y="104.0">AMAT</text><text x="1040" y="104.0">SMH · 6</text></a>
+  
+  <a href="name-KLAC.html#company-timeline" data-co="KLAC"><text class="lab" x="960" y="123.0">KLAC</text><text x="1040" y="123.0">SMH · 5</text></a>
+  
+  <a href="name-MU.html#company-timeline" data-co="MU"><text class="lab" x="960" y="142.0">MU</text><text x="1040" y="142.0">SMH · 4</text></a>
+  
+  <a href="name-000660.KS.html#company-timeline" data-co="000660.KS"><text class="lab" x="960" y="161.0">000660.KS</text><text x="1040" y="161.0">SMH · 3</text></a>
+  
+  <a href="name-AMD.html#company-timeline" data-co="AMD"><text class="lab" x="960" y="180.0">AMD</text><text x="1040" y="180.0">SMH · 3</text></a>
+  
+  <a href="name-ASM.AS.html#company-timeline" data-co="ASM.AS"><text class="lab" x="960" y="199.0">ASM.AS</text><text x="1040" y="199.0">SMH · 3</text></a>
+  
+  <a href="name-285A.T.html#company-timeline" data-co="285A.T"><text class="lab" x="960" y="218.0">285A.T</text><text x="1040" y="218.0">SMH · 2</text></a>
+  
+  <a href="name-6857.T.html#company-timeline" data-co="6857.T"><text class="lab" x="960" y="237.0">6857.T</text><text x="1040" y="237.0">SMH · 1</text></a>
+  
+  <a href="name-6981.T.html#company-timeline" data-co="6981.T"><text class="lab" x="960" y="256.0">6981.T</text><text x="1040" y="256.0">SMH · 1</text></a>
+  
+  <a href="name-AIXA.DE.html#company-timeline" data-co="AIXA.DE"><text class="lab" x="960" y="275.0">AIXA.DE</text><text x="1040" y="275.0">SMH · 1</text></a>
+  
+</svg>
+<div class="legend">
+  <span class="key"><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="var(--series-1)" stroke-width="1.8"/></svg> on-claim</span>
+  <span class="key"><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="var(--series-1)" stroke-width="1" stroke-opacity="0.45"/></svg> side (thinner, fainter)</span>
+  <span class="key"><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="var(--critical)" stroke-width="1.8"/></svg> ✕ kill or kill pending</span>
+  <span>Hover a story or a company to light its lines. Companies are ordered by benchmark cohort.</span>
+</div>
+</div>
+
+<div class="grid2">
+  <div class="card">
+    <h3 style="margin-top:0">Pairs that share the most stories</h3>
+    <table>
+      <tr><th>Pair</th><th class="num">Shared stories</th><th class="num">With a kill label</th></tr>
+      
+      <tr><td><a href="name-AMAT.html#company-timeline">AMAT</a> · <a href="name-LRCX.html#company-timeline">LRCX</a></td><td class="num">6</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMAT.html#company-timeline">AMAT</a> · <a href="name-KLAC.html#company-timeline">KLAC</a></td><td class="num">5</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-KLAC.html#company-timeline">KLAC</a> · <a href="name-LRCX.html#company-timeline">LRCX</a></td><td class="num">5</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-CRWV.html#company-timeline">CRWV</a> · <a href="name-NBIS.html#company-timeline">NBIS</a></td><td class="num">4</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-CRWV.html#company-timeline">CRWV</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">3</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-NBIS.html#company-timeline">NBIS</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">3</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMAT.html#company-timeline">AMAT</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">3</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-LRCX.html#company-timeline">LRCX</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">3</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-LRCX.html#company-timeline">LRCX</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-ASM.AS.html#company-timeline">ASM.AS</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-KLAC.html#company-timeline">KLAC</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMD.html#company-timeline">AMD</a> · <a href="name-NVDA.html#company-timeline">NVDA</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-285A.T.html#company-timeline">285A.T</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">2</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMAT.html#company-timeline">AMAT</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-KLAC.html#company-timeline">KLAC</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-ASM.AS.html#company-timeline">ASM.AS</a> · <a href="name-CRWV.html#company-timeline">CRWV</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-ASM.AS.html#company-timeline">ASM.AS</a> · <a href="name-NBIS.html#company-timeline">NBIS</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMAT.html#company-timeline">AMAT</a> · <a href="name-AMD.html#company-timeline">AMD</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMD.html#company-timeline">AMD</a> · <a href="name-LRCX.html#company-timeline">LRCX</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMD.html#company-timeline">AMD</a> · <a href="name-CRWV.html#company-timeline">CRWV</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-AMD.html#company-timeline">AMD</a> · <a href="name-NBIS.html#company-timeline">NBIS</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-285A.T.html#company-timeline">285A.T</a> · <a href="name-CRWV.html#company-timeline">CRWV</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-285A.T.html#company-timeline">285A.T</a> · <a href="name-NBIS.html#company-timeline">NBIS</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-CRWV.html#company-timeline">CRWV</a> · <a href="name-MU.html#company-timeline">MU</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-MU.html#company-timeline">MU</a> · <a href="name-NBIS.html#company-timeline">NBIS</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-285A.T.html#company-timeline">285A.T</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-LRCX.html#company-timeline">LRCX</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-285A.T.html#company-timeline">285A.T</a> · <a href="name-LRCX.html#company-timeline">LRCX</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+      <tr><td><a href="name-000660.KS.html#company-timeline">000660.KS</a> · <a href="name-6857.T.html#company-timeline">6857.T</a></td><td class="num">1</td><td class="num"></td></tr>
+      
+    </table>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">Clusters in the window</h3>
+    <table>
+      <tr><th>Section label</th><th class="num">Labelled</th><th class="num">Multi-company</th><th class="num">Companies</th></tr>
+      
+      <tr><td><a href="links-stories-647bbc609d93a8ceda43.html">thematic</a></td><td class="num">478</td><td class="num">95</td><td class="num">69</td></tr>
+      
+      <tr><td><a href="links-stories-8aff5d1f70f502b4b892.html">ticker</a></td><td class="num">71</td><td class="num">26</td><td class="num">36</td></tr>
+      
+      <tr><td><a href="links-stories-9a1a61138d18ce2807f8.html">Semicap &amp; materials</a></td><td class="num">21</td><td class="num">18</td><td class="num">15</td></tr>
+      
+      <tr><td><a href="links-stories-0a6bd0e4a89d043d9e09.html">Semis / hardware / datacenter</a></td><td class="num">20</td><td class="num">12</td><td class="num">19</td></tr>
+      
+      <tr><td><a href="links-stories-c413ce81e2c104fbea0f.html">Custom silicon &amp; compute</a></td><td class="num">17</td><td class="num">10</td><td class="num">10</td></tr>
+      
+      <tr><td><a href="links-stories-47c7a3681712c51e05ff.html">Foundry &amp; packaging</a></td><td class="num">11</td><td class="num">10</td><td class="num">15</td></tr>
+      
+      <tr><td><a href="links-stories-dda8c5b5ec5779ba85e4.html">Photonics &amp; optical</a></td><td class="num">11</td><td class="num">10</td><td class="num">9</td></tr>
+      
+      <tr><td><a href="links-stories-9af2e1fdb8730590d550.html">Memory &amp; storage</a></td><td class="num">20</td><td class="num">8</td><td class="num">10</td></tr>
+      
+      <tr><td><a href="links-stories-9b6c2b822cb8e5fdc2c2.html">Neoclouds &amp; AI infrastructure</a></td><td class="num">10</td><td class="num">7</td><td class="num">11</td></tr>
+      
+      <tr><td><a href="links-stories-21672fb8d6fd639a1ab5.html">Software &amp; platforms</a></td><td class="num">21</td><td class="num">2</td><td class="num">10</td></tr>
+      
+      <tr><td><a href="links-stories-5f67df37be2a9cf867c1.html">Major outlets</a></td><td class="num">6</td><td class="num">2</td><td class="num">7</td></tr>
+      
+      <tr><td><a href="links-stories-97af7cdb9a694980e284.html">General tech news</a></td><td class="num">5</td><td class="num">2</td><td class="num">5</td></tr>
+      
+      <tr><td><a href="links-stories-ab53bc5b8d44df6c6c50.html">China / Asia</a></td><td class="num">4</td><td class="num">1</td><td class="num">3</td></tr>
+      
+      <tr><td><span>Consumer, media &amp; industrial</span></td><td class="num">6</td><td class="num">0</td><td class="num">3</td></tr>
+      
+      <tr><td><span>Industry publications</span></td><td class="num">1</td><td class="num">0</td><td class="num">1</td></tr>
+      
+      <tr><td><span>Datacenter power &amp; cooling</span></td><td class="num">1</td><td class="num">0</td><td class="num">1</td></tr>
+      
+    </table>
+  </div>
+</div>
+
+<h2>The stories drawn</h2>
+<div class="card" style="padding:0">
+<table>
+  <tr><th>Day</th><th class="num">Score</th><th>Story</th><th>Companies and labels</th><th>Sources</th></tr>
+  
+  <tr id="s-d42d737d54">
+    <td class="nowrap">2027-01-01</td><td class="num">9.0</td>
+    <td><b>Semiconductor Equipment : China Chip Industry Depends on Foreign Equipment as New US Export Curbs Loom , ETTelecom</b><br><span class="small">Semicap &amp; materials · 5 merged sources</span><br><span class="small">The U.S. Export Controls Modernization Act, expected to become law January 1, would extend curbs on advanced chipmaking equipment to resale and servicing inside China. Washington would have 150 days, subject to extension, to issue restrictions and assess alli…</span></td>
+    <td><a href="name-AMAT.html#company-timeline">AMAT</a> <span class="chip in">on -1</span> <a href="name-KLAC.html#company-timeline">KLAC</a> <span class="chip in">on -1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip in">on -1</span> <a href="name-MU.html#company-timeline">MU</a> <span class="chip ">side +1</span> </td>
+    <td class="small"><a href="https://www.techmeme.com/261231/p3" target="_blank" rel="noopener noreferrer">techmeme ↗</a> · <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0NsU0pIYU5aMnRiblJta0x5Z09xZW1Hclg4Z1JzNE8wajF2WEVrSGdLajlYTzRRdzlWa3NKalJnVW1aOE84STRlQ2o4dWFCY2lWd3Q3dDFiRlpLQlRzbXhsbVlsbzFHbktXOGVRUWpyTkFaMDh4eWVTSjZPSHFjal9CUTNkcDMteGpJRWtYV0tSbnM?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://telecom.economictimes.indiatimes.com/news/devices/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom/137186216" target="_blank" rel="noopener noreferrer">telecom.economictimes.indiatimes.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-5ad1159701">
+    <td class="nowrap">2026-12-30</td><td class="num">9.0</td>
+    <td><b>U.S. Congress passes the Export Controls Modernization Act of 2026 codifying and expanding advanced semiconductor and remote access restrictions</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">The US House passed the Export Controls Modernization Act 331–0 on December 21 after unanimous Senate consent, and the measure is expected to become law January 1, 2027 without President Trump’s signature. It would extend licensing to remote and cloud access…</span></td>
+    <td><a href="name-ASM.AS.html#company-timeline">ASM.AS</a> <span class="chip ">side -1</span> <a href="name-CRWV.html#company-timeline">CRWV</a> <span class="chip ">side -1</span> <a href="name-NBIS.html#company-timeline">NBIS</a> <span class="chip in">on -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip in">on -1</span> </td>
+    <td class="small"><a href="https://hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026" target="_blank" rel="noopener noreferrer">hlc.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-1204bcb781">
+    <td class="nowrap">2026-12-27</td><td class="num">9.0</td>
+    <td><b>&#34;Veto Machine&#34; Trump To Sign The Nvidia Bill After All, And Now It&#39;s Beijing&#39;s Move | ZeroHedge</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">Trump said December 24 he would sign the Export Controls Modernization Act after warning a day earlier of a trade war, when Polymarket put veto odds near 70%. The bill would bar China licenses for Nvidia Blackwell and higher-end chips and cap H200 shipments a…</span></td>
+    <td><a href="name-AMAT.html#company-timeline">AMAT</a> <span class="chip ">side -1</span> <a href="name-KLAC.html#company-timeline">KLAC</a> <span class="chip ">side -1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip ">side -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://zerohedge.com/ai/veto-machine-trump-sign-nvidia-bill-after-all-and-now-its-beijings-move" target="_blank" rel="noopener noreferrer">zerohedge.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-3d0ff5bc84">
+    <td class="nowrap">2026-12-27</td><td class="num">9.0</td>
+    <td><b>Congress Sends Trump an AI Chip Export Bill With Diversion Safeguards, Fines Up to $1.2 Million and a 10-Year Limitations Period | Counsel House</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">Trump said December 24 he would sign the unanimously passed chip export bill, which would raise maximum civil penalties from $300,000 to $1.2 million or from twice to four times the transaction value and set a 10-year enforcement window. Commerce would have o…</span></td>
+    <td><a href="name-AMAT.html#company-timeline">AMAT</a> <span class="chip ">side -1</span> <a href="name-AMD.html#company-timeline">AMD</a> <span class="chip ">side -1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip ">side -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://counselhouse.org/news/congress-sends-trump-an-ai-chip-export-bill-with-diversion-safeguards-fines-up" target="_blank" rel="noopener noreferrer">counselhouse.org ↗</a></td>
+  </tr>
+  
+  <tr id="s-19536abbec">
+    <td class="nowrap">2027-01-02</td><td class="num">8.0</td>
+    <td><b>Export Controls Modernization Act Takes Effect in 2027 | Pomegra</b><br><span class="small">Semicap &amp; materials · 2 merged sources</span><br><span class="small">The Export Controls Modernization Act took effect January 1, requiring denial of licenses for top-tier AI chips including Nvidia’s B200 and AMD’s MI350X class to China and other countries of concern. H200 sales remain potentially eligible under individual lic…</span></td>
+    <td><a href="name-AMD.html#company-timeline">AMD</a> <span class="chip ">side -1</span> <a href="name-CRWV.html#company-timeline">CRWV</a> <span class="chip ">side -1</span> <a href="name-NBIS.html#company-timeline">NBIS</a> <span class="chip in">on -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://tradersagency.com/blog/chip-export-law-set-to-take-effect-january-1-2027-without-trumps-signature-tightening-china-restrictions" target="_blank" rel="noopener noreferrer">tradersagency.com ↗</a> · <a href="https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027" target="_blank" rel="noopener noreferrer">pomegra.io ↗</a></td>
+  </tr>
+  
+  <tr id="s-43a8460dda">
+    <td class="nowrap">2027-01-01</td><td class="num">8.0</td>
+    <td><b>Mobile DRAM +21% QoQ Max in Q1 2027; HBM Squeeze | 456X Evening Brief, December 30, 2026</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">OrnnExchange’s actual B200 rental rate fell 22% from $9.94 per GPU-hour on November 8 to $7.73 on December 28, while average quotes from Nebius, Lambda, RunPod and Hyperstack rose from $7.55 to $8.05. The reversal from a $2.39 premium to a $0.32 discount is a…</span></td>
+    <td><a href="name-285A.T.html#company-timeline">285A.T</a> <span class="chip in">on -1</span> <a href="name-CRWV.html#company-timeline">CRWV</a> <span class="chip ">side -1</span> <a href="name-MU.html#company-timeline">MU</a> <span class="chip in">on +2</span> <a href="name-NBIS.html#company-timeline">NBIS</a> <span class="chip in">on -1</span> </td>
+    <td class="small"><a href="https://456xresearch.substack.com/p/mobile-dram-21-qoq-max-in-q1-2027" target="_blank" rel="noopener noreferrer">456xresearch.substack.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-ec713bccfe">
+    <td class="nowrap">2027-01-01</td><td class="num">8.0</td>
+    <td><b>SK Hynix&#39;s China Wafer Fabs Face a Paperwork Cliff While Seoul Bets EUR 6.53 Billion on Home Soil</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">SK hynix disclosed a €6.53 billion ASML DUV order for staged delivery through December 2028, reportedly for Yongin and M15X in South Korea, as US equipment authorizations for Wuxi and Dalian await renewal. A lapse would require individual approvals for contro…</span></td>
+    <td><a href="name-000660.KS.html#company-timeline">000660.KS</a> <span class="chip in">on +1</span> <a href="name-285A.T.html#company-timeline">285A.T</a> <span class="chip in">on -1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip in">on -1</span> <a href="name-MU.html#company-timeline">MU</a> <span class="chip in">on +1</span> </td>
+    <td class="small"><span target="_blank" rel="noopener noreferrer">ad-hoc-news.de ↗</span></td>
+  </tr>
+  
+  <tr id="s-ae11d74927">
+    <td class="nowrap">2026-12-30</td><td class="num">8.0</td>
+    <td><b>OpenAI Burns $13.5B, Tops Anthropic&#39;s Losses | 456X Morning Brief, December 28, 2026</b><br><span class="small">Semicap &amp; materials · 2 merged sources</span><br><span class="small">Korean media report that SK hynix is prioritizing mass production of 8-high 32GB HBM4E over 12-high 48GB stacks, a potential inflection point for base-die demand. At 96GB, three smaller stacks use the same 24 DRAM dies as two larger ones but require 50% more…</span></td>
+    <td><a href="name-000660.KS.html#company-timeline">000660.KS</a> <span class="chip in">on -1</span> <a href="name-6857.T.html#company-timeline">6857.T</a> <span class="chip ">side +1</span> <a href="name-6981.T.html#company-timeline">6981.T</a> <span class="chip ">side +1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip in">on -1</span> </td>
+    <td class="small"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmdyMWZJb0xUYjZOc0xrUXEyS0xPdkhNdmUwdm9ERkdTVjd3cE90azZaV3RieHEwRGxOVC0xS0N2ZDdYYXY4VWpvdjJoaDJDaW1OS0JyOXk2bEU4azU0UEZVMjZGOUh0Wm5XcHc1TV9lcHRMR0VTVll6UFh5dlVxWHZxZ3JVeFk1RWQtbC1GQVVsdTNUV3RzenQtZ0FDcnlyTFViR0YzdlctX3ZzT1RJOWN0b1hOYTZZVkFKUQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://456xresearch.substack.com/p/openai-burns-135b-tops-anthropics" target="_blank" rel="noopener noreferrer">456xresearch.substack.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-17e7c2abe0">
+    <td class="nowrap">2026-12-29</td><td class="num">8.0</td>
+    <td><b>Global fab build-out enters the delivery phase as equipment and materials demand strengthens | AIBase</b><br><span class="small">Semicap &amp; materials · 2 merged sources</span><br><span class="small">SEMI raised its global semiconductor equipment sales forecast to $182 billion in 2026, $240 billion in 2027 and $279 billion in 2028, implying growth of 35%, 32% and 16% respectively. Fabs entering production are projected to rise from 13 to 23 in 2027 even a…</span></td>
+    <td><a href="name-AMAT.html#company-timeline">AMAT</a> <span class="chip in">on +1</span> <a href="name-ASM.AS.html#company-timeline">ASM.AS</a> <span class="chip ">side +1</span> <a href="name-KLAC.html#company-timeline">KLAC</a> <span class="chip ">side +1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip in">on +1</span> </td>
+    <td class="small"><a href="https://news.aibase.com/flash/476848830296745779" target="_blank" rel="noopener noreferrer">news.aibase.com ↗</a> · <a href="https://vlsi.kr/en/semi-equipment-279b-2028-memory-en" target="_blank" rel="noopener noreferrer">vlsi.kr ↗</a></td>
+  </tr>
+  
+  <tr id="s-35c60a6f0c">
+    <td class="nowrap">2026-12-28</td><td class="num">8.0</td>
+    <td><b>Trump Says He&#39;ll Sign US Chip Export Bill Days After Trade War Warning - EUROPE SAYS</b><br><span class="small">Semicap &amp; materials · 2 merged sources</span><br><span class="small">On December 24, Trump said he would sign the Export Controls Modernization Act after warning days earlier that it could trigger a trade war, one day after Washington and Beijing agreed to extend their truce by six months. The bill would require Commerce to de…</span></td>
+    <td><a href="name-AMAT.html#company-timeline">AMAT</a> <span class="chip in">on -1</span> <a href="name-KLAC.html#company-timeline">KLAC</a> <span class="chip ">side -1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip ">side -2</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -2</span> </td>
+    <td class="small"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjJ5RjAyMHdvd19YekF2WmsyMnR5MkR4QWh1bC12MkcxQ1g5UmhKZmpLNy1JTmo3bzRFbzJiRHIyNVk1a1c5QnFMSEg4TDJBejF1aWdCQ0o0ZTdWbjRkOWREUnE1N1ltR1FQVVE4MUJRTExkSlRmYWlJcHZzaUItUmFfa0xORDdzU3VySFNGLTF1TElpdDJHdDJ4MVoyVkN0V1BPQTNZX3hEMWZnQzdnbnhFendYbDjSAbwBQVVfeXFMT0ZiVG1hdU9MekpLekFXZW9WeWpPS3lka2RWUWE5UVN0dncxTXIzeWVQRzlkVm1WcmMyYl94V3RsXzZQWFMwT2xKQTBVUkdpeE4xWHlCR014QjIySkdfREl5a2o2ck1NZkUzeDNXMHNfTUMwQXNBNkt5SlhnUjU2cFZ5OEp6Tzc2QkdsLWRXQm1HWUQ3STR0Q3BBS3FOX2lwdTdCSUNWTzB4Nlg3ZmZmMXRMOTF6eVhXc1R1Y0M?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVDdDbVgtNDhnZnFaTVhoUVRLbk5jX3VicHpWeURpeUotMTluNW1veHVLb1A1bGRKMEtMVE51dlVMeHhkSElUOVRQWWItbi1CZ1lwTWdUeEJhSlpwYU5qRFRRaWIxemdfQllTeWFFTUszYmtGYnUyREFOS3BmTV9ldHlheEduZUQ0MFJOckZNMk9XY3lOWWttSWlUb0tsREpjWTVONVdST0VtaW5vd1YwNG0tY1l3cnpNVFhtMmpONC1CdGZfa0xWblhNc1pPcjJWQnFNN2hUT082em1uOFJSYWlWSkJsMDR4?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hV2lNWUFkXzR0UUtSTmRwNUZqbTF5X3pUSFJCUG1sZXpyRE9SNnYxRFM5S012VkRXOExUOXVMUzhmWjFQaUV0YXVYR0RWR3N0aHdhSTFxbmJQbFFJcE1PWFViUmVkZw?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-31927ceb07">
+    <td class="nowrap">2027-01-02</td><td class="num">9.0</td>
+    <td><b>Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show By Reuters</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">Reuters found that SMIC’s Beijing unit put the replacement cost of an ASML immersion lithography machine at 821 million yuan in August 2025, 59% above its original book cost of 516 million yuan. Shanghai Jita also ordered five Tokyo Electron machines on Novem…</span></td>
+    <td><a href="name-AMAT.html#company-timeline">AMAT</a> <span class="chip ">side -1</span> <a href="name-KLAC.html#company-timeline">KLAC</a> <span class="chip ">side -1</span> <a href="name-LRCX.html#company-timeline">LRCX</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://investing.com/news/stock-market-news/exclusivechina-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show-5108425" target="_blank" rel="noopener noreferrer">investing.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-ca2b7a1448">
+    <td class="nowrap">2026-12-29</td><td class="num">8.0</td>
+    <td><b>Samsung to Lead DRAM Market With 38 % Share in 2026 as AI Memory Demand Reshapes Chip Industry - TelecomLead Samsung Leads DRAM Market With 38 % Share in 2026</b><br><span class="small">Semicap &amp; materials · 2 merged sources</span><br><span class="small">Counterpoint forecasts Samsung will regain the global DRAM revenue lead in 2026 with 38% share, up from 34% in 2025, while SK hynix falls from 35% to 28% and CXMT rises from 6% to 9%. For 000660, that seven-point loss suggests competitive pressure even as Cou…</span></td>
+    <td><a href="name-000660.KS.html#company-timeline">000660.KS</a> <span class="chip in">on -2</span> <a href="name-AMD.html#company-timeline">AMD</a> <span class="chip in">on +1</span> <a href="name-MU.html#company-timeline">MU</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOSS1Uc2dOcU1QVUNRY2JZRjYtMVhKZ1gxUDJuVGpXWE1qc0M2NzlxVkdyd3dtaU9pbU9Gak5UYXhxdWNIMVE0OTU5dDQzTkdiTHZUQzRBZWQ3eDA3c3JFZWdUUEt2cEkxeDZzTEVhUVBxVkFhNk9yQzRVQS02UDJxWTFNcnlVT1FlRUJrQTZ3c0NxZ0NSNHZhUmtRd9IBowFBVV95cUxNZ0pUYzhyWm1EWFQ0dHJuZFRobnVfaDJjam9leDdJVW5SZjRubDkzaEd2cWtyY0NpMzFLQnNLbDNheTZkb3VzTWFiaVNUbV9ybDFJSURMNXlFU3Z1OGQ3V0Z4V010TExlM29ORU5zVFN0a3dKYm15ajRtYlBPQWZzMkhBTEhZZmJGZzBTVHJtd2R6TFFmYmRPeXdUUkE2SVYxaTBF?oc=5" target="_blank" rel="noopener noreferrer">news.google.com ↗</a> · <a href="https://telecomlead.com/semiconductor/samsung-dram-market-share-2026-ai-memory-customers-129235" target="_blank" rel="noopener noreferrer">telecomlead.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-6811113e6f">
+    <td class="nowrap">2026-12-29</td><td class="num">8.0</td>
+    <td><b>Congress Codifies AI Chip Export Controls: What The Export Controls Modernization Act Of 2026 Means For Chip Exporters, Data Centers And Their Customers | Legal 500</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">Congress unanimously passed the Export Controls Modernization Act of 2026, which awaits presidential signature and follows the November 19 BIS rule restricting remote access to advanced chips in third countries. The bill gives Congress more say over advanced…</span></td>
+    <td><a href="name-AIXA.DE.html#company-timeline">AIXA.DE</a> <span class="chip ">side -1</span> <a href="name-ASM.AS.html#company-timeline">ASM.AS</a> <span class="chip ">side -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://legal500.com/intelligence/global/government-public-sector/congress-codifies-ai-chip-export-controls-what-the-export-controls-modernization-act-of-2026-means-for-chip-exporters-data-centers-and-their-customers" target="_blank" rel="noopener noreferrer">legal500.com ↗</a></td>
+  </tr>
+  
+  <tr id="s-b49187eb0e">
+    <td class="nowrap">2026-12-27</td><td class="num">8.0</td>
+    <td><b>Congress Passes Sweeping Export Controls Package, With Key Details To Follow In BIS Rulemaking | Legal 500</b><br><span class="small">Semicap &amp; materials</span><br><span class="small">The House unanimously passed S. 6088 on December 21 after Senate passage on December 20, setting mandatory license denials for the most advanced data-center chips destined for entities in countries of concern. The restricted tier starts at total processing pe…</span></td>
+    <td><a href="name-CRWV.html#company-timeline">CRWV</a> <span class="chip ">side -1</span> <a href="name-NBIS.html#company-timeline">NBIS</a> <span class="chip in">on -1</span> <a href="name-NVDA.html#company-timeline">NVDA</a> <span class="chip ">side -1</span> </td>
+    <td class="small"><a href="https://legal500.com/intelligence/united-states/international-law/congress-passes-sweeping-export-controls-package-with-key-details-to-follow-in-bis-rulemaking" target="_blank" rel="noopener noreferrer">legal500.com ↗</a></td>
+  </tr>
+  
+</table>
+</div>
+
+
+  <footer class="note">A read-only copy of a private research desk, updated 02 Jan 2027 22:30 AEDT Sydney. Shadow mode: nothing here is an order, and nothing here is investment advice.</footer>
+  
+</main>
+<div id="tip" role="tooltip"></div>
+<script src="static/desk.js"></script>
+</body>
+</html>
